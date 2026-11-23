@@ -26,12 +26,19 @@ s = os.environ.get("FAKE_SENARYO", "")
 if s == "hata":
     print(json.dumps({"type": "result", "subtype": "error_during_execution", "is_error": True, "result": "bir şey oldu"}))
     sys.exit(0)
-if s in ("onay", "onay_ve_izinsiz"):
+if s in ("onay", "onay_ve_izinsiz", "onay_yanlis_fiyat"):
+    Path("calisma/veri").mkdir(parents=True, exist_ok=True)
+    Path("calisma/veri/katalog-ambalajshop.json").write_text(json.dumps({"marka": "ambalajshop", "katalog": {
+        "https://ambalajshop.ro/urun/cutii-pizza": {"link": "https://ambalajshop.ro/urun/cutii-pizza",
+            "baslik": "Cutii pizza 32 cm", "aciklama": "", "foto": "https://ambalajshop.ro/a.jpg",
+            "varyantlar": [{"baslik": "Cutii pizza 32 cm 100 buc", "fiyat": "94.00 RON", "stokta": True}]}}}))
+    metin = "Cutii pizza" if s != "onay_yanlis_fiyat" else "Cutii pizza 32 cm, de la 90 RON (TVA inclus)"
     Path("calisma/cikti/onaylar").mkdir(parents=True, exist_ok=True)
     Path("calisma/cikti/onaylar/p1.json").write_text(json.dumps({
         "baslik": "Pizza kutusu paylaşımı", "ozet": "Test", "icerik": "Text RO\n— TR: çeviri",
         "eylem": {"tur": "meta_paylas", "marka": "ambalajshop", "platformlar": ["facebook"],
-                  "metin": "Cutii pizza", "foto_url": "https://ambalajshop.ro/a.jpg"}}))
+                  "metin": metin, "foto_url": "https://ambalajshop.ro/a.jpg",
+                  "urun_link": "https://ambalajshop.ro/urun/cutii-pizza", "gorsel_yazilari": []}}))
 if s == "onay_ve_izinsiz":
     Path("CLAUDE.md").write_text("bozuldu")
     Path("araclar/kotu.py").write_text("print('x')")
@@ -230,3 +237,11 @@ def test_claude_hatasi_bildirilir(depo, kapi):
 def test_kapiya_ulasilamazsa_is_yapilmaz(depo):
     r, claude = calistir(depo, "http://127.0.0.1:9", "agent-calistir", {"agent": "yonetici", "gorev": "brifing", "kaynak": "takvim"})
     assert r.returncode == 1 and claude is None and "güvenlik için" in r.stdout
+
+
+def test_bekci_yanlis_fiyatli_taslagi_patrona_gondermez(depo, kapi):
+    r, _ = calistir(depo, kapi, "agent-calistir", {"agent": "sosyal-medya", "gorev": "gunluk-taslaklar"}, "onay_yanlis_fiyat")
+    assert r.returncode == 0, r.stderr
+    assert not [p for (_, p, _) in SahteKapi.istekler if p == "/onay"]
+    gb = (depo / "hafiza/sosyal-medya/geri-bildirim.jsonl").read_text()
+    assert "bekci-reddetti" in gb and "90" in gb

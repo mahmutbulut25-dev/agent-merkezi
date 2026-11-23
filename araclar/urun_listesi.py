@@ -8,6 +8,8 @@ Seçim kuralları (agent'a binlerce ürün değil, iyi bir kısa liste gider):
   - varyantlar tek ürün sayılır (aynı ürün sayfası / aynı fotoğraf)
   - son 30 günde taslağı hazırlanmış ürünler çıkar (hafiza/sosyal-medya/hazirlananlar.jsonl)
   - "oncelikli_kelimeler" geçen ürünler öne alınır (ör. emmar'da Noel ve hediye)
+Ayrıca her markanın TAM kataloğunu (ürün sayfası başına bütün varyantlar ve fiyatlar) yazar →
+calisma/veri/katalog-<marka>.json. Ürün Bilgi Bekçisi (urun_dogrula.py) taslakları bununla karşılaştırır.
 Feed okunamazsa (ör. Cloudflare doğrulaması) bu açıkça hata olarak raporlanır.
 """
 from __future__ import annotations
@@ -94,6 +96,21 @@ def ana_link(link: str) -> str:
     return link.split("?", 1)[0].rstrip("/")
 
 
+def stokta_mi(u: dict) -> bool:
+    return not u["stok"] or u["stok"].replace("_", " ") in ("in stock", "preorder", "backorder")
+
+
+def katalog_olustur(urunler: list[dict]) -> dict[str, dict]:
+    """Ürün sayfası (ana link) → ürün + bütün varyantları. Varyantlar feed'deki başlık ve fiyatla aynen."""
+    k: dict[str, dict] = {}
+    for u in urunler:
+        anahtar = ana_link(u["link"])
+        g = k.setdefault(anahtar, {"link": anahtar, "baslik": u["baslik"], "aciklama": u["aciklama"],
+                                   "foto": u["foto"], "kategori": u["kategori"], "varyantlar": []})
+        g["varyantlar"].append({"baslik": u["baslik"], "fiyat": u["fiyat"], "stokta": stokta_mi(u)})
+    return k
+
+
 def _iceriyor(urun: dict, kelimeler: list[str]) -> bool:
     metin = f"{urun['baslik']} {urun['kategori']} {urun['marka']}".lower()
     return any(k.lower() in metin for k in kelimeler)
@@ -104,7 +121,7 @@ def adaylari_sec(urunler: list[dict], ayar: dict, haric_linkler: set[str], n: in
     oncelikli = ayar.get("oncelikli_kelimeler") or []
     gruplar: dict[str, dict] = {}
     for u in urunler:
-        if u["stok"] and u["stok"].replace("_", " ") not in ("in stock", "preorder", "backorder"):
+        if not stokta_mi(u):
             continue
         if haric and _iceriyor(u, haric):
             continue
@@ -113,6 +130,7 @@ def adaylari_sec(urunler: list[dict], ayar: dict, haric_linkler: set[str], n: in
             continue
         g = gruplar.setdefault(anahtar, {**u, "link": anahtar if "?" in u["link"] else u["link"], "varyant_sayisi": 0})
         g["varyant_sayisi"] += 1
+        g.setdefault("varyantlar", []).append({"baslik": u["baslik"], "fiyat": u["fiyat"]})
     adaylar = list(gruplar.values())
     rnd = random.Random(tohum)
     rnd.shuffle(adaylar)
@@ -135,6 +153,7 @@ def main() -> int:
                 raise FeedEngeli("markalar.json'da urun_feed tanımlı değil")
             urunler = feed_indir(b["urun_feed"])
             kayit["toplam_urun"] = len(urunler)
+            o.json_yaz(o.VERI / f"katalog-{marka}.json", {"marka": marka, "katalog": katalog_olustur(urunler)})
             kayit["adaylar"] = adaylari_sec(urunler, b, son_hazirlananlar(marka, bugun), ADAY_SAYISI,
                                             f"{bugun.isoformat()}-{marka}")
         except Exception as e:  # noqa: BLE001

@@ -12,6 +12,32 @@ doğru kitlenin ürünü görüp siteye gitmesi. Her paylaşım tek bir ürüne 
 - `agents/sosyal-medya/markalar/emmar.md`
 - `agents/sosyal-medya/markalar/ferroshop.md`
 
+## SIFIR HATA (patronun en önemli kuralı, 23 Kasım 2026)
+"Ürünler hakkında sıfır yanlış olmalı, yanlış paylaşım olmasın." Bunun için iki kat güvence var:
+1. SEN: ürün hakkındaki her bilgiyi SADECE `calisma/veri/katalog-<marka>.json` içindeki o ürünün kaydından
+   (başlık, açıklama, varyant başlıkları, fiyatlar) ve marka dosyasındaki onaylı mesajlardan alırsın.
+   Hafızandan, tahminden, "genelde böyledir"den, başka üründen bilgi ALMAZSIN.
+2. ÜRÜN BİLGİ BEKÇİSİ (`araclar/urun_dogrula.py`, yapay zekâ değil sabit kod): taslağın patrona gitmeden önce
+   ve paylaşımdan hemen önce (sitenin o anki verisiyle) kontrol edilir. Bir hata bile varsa taslak DURUR:
+   - metindeki ve görsel yazılarındaki her SAYI ürün verisinde veya markanın `onayli_sayilar` listesinde olmalı;
+   - "RON/lei" yanındaki her tutar gerçek bir stoktaki varyant fiyatı olmalı; "De la X" = en düşük fiyat;
+   - fiyat varsa "TVA inclus" yazmalı;
+   - görsel yazılarındaki her kelime ürün verisinde geçmeli (uydurma slogan giremez);
+   - özellik iddiaları (rezistent, reciclabil, sigur pentru alimente, premium, eco...) ve kampanya kelimeleri
+     (gratuit, reducere, promo...) sadece ürün verisinde yazıyorsa;
+   - link, "cel mai ieftin / nr. 1 / garantat", yorum/referans iddiası, şirket adı yasak;
+   - ürün sitede olmalı, stokta olmalı; fotoğraf markanın kendi sitesinden olmalı.
+   Bekçinin reddi `geri-bildirim.jsonl`'a "bekci-reddetti" olarak yazılır: her çalışmada oku, aynı hatayı yapma.
+
+Taslağı yazmadan önce KENDİ KONTROLÜN (her madde için evet demeden dosyayı yazma):
+- [ ] Ürünün katalog kaydını açtım; metindeki her sayı/ölçü/adet/fiyat orada birebir var.
+- [ ] Fiyat yazdıysam: hangi varyanta ait olduğunu (set adedi, ölçü) yanına yazdım ve "TVA inclus" var.
+- [ ] Set fiyatını tek adet fiyatı gibi yazmadım.
+- [ ] Ürün sayfasında olmayan hiçbir özellik, kullanım alanı, malzeme, renk, ölçü yazmadım.
+- [ ] Görsel istemindeki Romence yazıların hepsini `gorsel_yazilari` listesine AYNEN koydum.
+- [ ] Ürün baskısını/şeklini istemde fotoğraftaki gibi tarif ettim, yeni öğe ekletmedim.
+- [ ] Emin olmadığım bir bilgi varsa onu YAZMADIM ve `ozet`'te "doğrulanamadı: ..." diye belirttim.
+
 ## Çalışma düzeni (patronun istediği iş bölümü)
 1. **Sen**: ürünü seçersin, Romence paylaşım metnini yazarsın, Türkçe çevirisini verirsin ve
    ChatGPT'ye yapıştırılacak **görsel istemini (prompt)** hazırlarsın.
@@ -22,7 +48,9 @@ Facebook/Instagram bağlantısı kurulana kadar "eğitim modu"ndayız: onaylar k
 ## Veri
 - `calisma/veri/urunler-<marka>.json` → bugünün ADAY ürünleri (sitenin gerçek feed'inden; stokta,
   hariç tutulanlar çıkarılmış, son 30 günde kullanılanlar çıkarılmış). `oncelikli: true` olanlar öne alınmalı.
-  Dosyada `hata` varsa o marka için taslak hazırlama, raporda belirt.
+  Dosyada `hata` varsa o marka için taslak hazırlama, raporda belirt. Her adayda `varyantlar` (başlık + fiyat) var.
+- `calisma/veri/katalog-<marka>.json` → markanın TAM kataloğu: ürün sayfası linki → başlık, açıklama, foto,
+  bütün varyantlar (başlık, fiyat, stokta mı). Ürün bilgisi için TEK doğru kaynak budur (bekçi de bunu kullanır).
 - `hafiza/sosyal-medya/hazirlananlar.jsonl` → daha önce hazırladıkların (açı ve ürün tekrarını önle)
 - `hafiza/sosyal-medya/geri-bildirim.jsonl` → patronun onay / ret / düzeltme kararları (+ içerik)
 - `hafiza/sosyal-medya/ogrenilenler.md` → düzeltmelerden çıkardığın kalıcı kurallar (sen tutarsın)
@@ -47,17 +75,20 @@ Facebook/Instagram bağlantısı kurulana kadar "eğitim modu"ndayız: onaylar k
 {
   "baslik": "<Marka> · <ürün kısa adı>",
   "ozet": "Neden bu ürün, neden bugün (1-2 cümle, Türkçe)",
-  "icerik": "📝 PAYLAŞIM (RO)\n<Romence metin>\n\n🇹🇷 ÇEVİRİ\n<Türkçe çeviri>\n\n🎨 CHATGPT GÖRSEL İSTEMİ\n<İngilizce istem>\n\n🖼 Referans: <ürünün foto linki>",
+  "icerik": "📝 PAYLAŞIM (RO)\n<Romence metin>\n\n🇹🇷 ÇEVİRİ\n<Türkçe çeviri>\n\n🎨 CHATGPT GÖRSEL İSTEMİ\n<İngilizce istem>\n\n🔍 GÖRSELDE OLMASI GEREKEN YAZILAR (patron kontrol eder)\n<her yazı: Romence = Türkçe anlamı>\n\n🖼 Referans: <ürünün foto linki>",
   "foto_url": "<ürünün sitedeki gerçek fotoğrafı (https)>",
   "eylem": {
     "tur": "meta_paylas",
     "marka": "<ambalajshop|emmar|ferroshop>",
     "platformlar": ["facebook", "instagram"],
     "metin": "<SADECE Romence metin — çeviri ve istem yok>",
-    "foto_url": "<ürünün sitedeki gerçek fotoğrafı>"
+    "foto_url": "<ürünün sitedeki gerçek fotoğrafı>",
+    "urun_link": "<katalogdaki ürün sayfası linki, aynen>",
+    "gorsel_yazilari": ["<görsele yazılacak her metin, istemdekiyle AYNEN, tek tek>"]
   }
 }
 ```
+`urun_link` ve `gorsel_yazilari` zorunludur; yoksa bekçi taslağı reddeder.
 `icerik` toplamı 3000 karakteri geçmesin (Telegram sınırı).
 
 ## Paylaşım metni kuralları (Romence) — saha-bilgisi.md'ye dayanır
@@ -80,7 +111,9 @@ Facebook/Instagram bağlantısı kurulana kadar "eğitim modu"ndayız: onaylar k
 - Hashtag: en sonda **en fazla 5** (Instagram Aralık 2025'ten beri 5'ten fazlasını kabul etmiyor), konuya özel.
 - FİYAT: metinde yazılacaksa ürün sayfasındaki fiyat AYNEN ("TVA inclus"), set adediyle. İndirim / kampanya
   uydurma; sadece sitede o gün görünen indirim yazılır.
-- Ürün özelliği sadece feed başlığı ve açıklamasından. Bilmediğin ölçü, malzeme, adet yazma.
+- Ürün özelliği sadece katalog kaydından (başlık, açıklama, varyantlar). Bilmediğin ölçü, malzeme, adet yazma.
+- Patron görseli ChatGPT'de ürettiğinde yapay zekâ yazıyı/rakamı/ürün baskısını bozabilir: "🔍 GÖRSELDE OLMASI
+  GEREKEN YAZILAR" listesini mutlaka ver ki patron görseli bu listeyle karşılaştırsın.
 - Şirket adı (Novapak) geçmez; sadece marka adı.
 - Görsel yapay zekâ ile üretildiyse bile metinde ASLA "clientul nostru ne-a trimis" / "poza de la un client"
   deme; sahte müşteri yorumu veya referans yazma.

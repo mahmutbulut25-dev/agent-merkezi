@@ -24,6 +24,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import ortak as o  # noqa: E402
+import urun_dogrula  # noqa: E402
 import uygula  # noqa: E402
 
 MAKS_ONAY = 10
@@ -35,7 +36,9 @@ ONAY_SEMASI = """{
   "foto_url": "https://... (varsa)",
   "eylem": { ...aşağıdaki türlerden biri... }
 }"""
-EYLEM_TURLERI = """- {"tur": "meta_paylas", "marka": "ambalajshop|emmar|ferroshop", "platformlar": ["facebook", "instagram"], "metin": "Romence paylaşım metni (en fazla 2200 karakter, en fazla 30 hashtag)", "foto_url": "https://..."}
+EYLEM_TURLERI = """- {"tur": "meta_paylas", "marka": "ambalajshop|emmar|ferroshop", "platformlar": ["facebook", "instagram"], "metin": "Romence paylaşım metni (en fazla 2200 karakter, en fazla 5 hashtag)", "foto_url": "https://<markanın sitesi>/...", "urun_link": "https://<markanın sitesi>/<ürün sayfası>", "gorsel_yazilari": ["görsele yazılacak her metin parçası, tek tek"]}
+  ⚠️ meta_paylas taslakları Ürün Bilgi Bekçisi'nden geçer: metindeki ve görsel yazılarındaki her sayı ve fiyat
+  calisma/veri/katalog-<marka>.json içindeki o ürünün verisinde olmalı; yoksa taslak patrona gitmeden reddedilir.
 - {"tur": "bilgi"}   ← dış dünyada işlem yok; sadece onay kaydı (ör. blog taslağı onayı)"""
 
 
@@ -161,6 +164,16 @@ def onay_sonucu(olay, kapi, durum) -> int:
             o.telegram_gonder(f"⏸ '{kayit.get('baslik')}' uygulanmadı çünkü sistem durdurulmuş.")
             return 0
         try:
+            eylem = kayit.get("eylem") or {}
+            if eylem.get("tur") == "meta_paylas":
+                # Paylaşımdan HEMEN önce sitenin o anki verisiyle son kontrol (fiyat değişmiş olabilir).
+                try:
+                    katalog = urun_dogrula.canli_katalog(eylem.get("marka"))
+                except Exception as e:  # noqa: BLE001
+                    raise RuntimeError(f"ürün bilgisi canlı doğrulanamadı, güvenlik için paylaşılmadı ({e})")
+                h = urun_dogrula.kontrol(eylem, katalog)
+                if h:
+                    raise RuntimeError("⛔ Ürün Bilgi Bekçisi durdurdu (site verisi değişmiş): " + "; ".join(h[:6]))
             aciklama = uygula.uygula(kayit.get("eylem"))
             kapi.onay_sonuc(onay_id, "uygulandi", aciklama)
             o.telegram_gonder(f"✅ Uygulandı: {kayit.get('baslik')}\n{aciklama}")
@@ -342,6 +355,17 @@ def ayar_kontrol(eski: dict, patron_istegi: bool) -> list[str]:
     return ["🛠 Ayar değişikliği:\n" + "\n".join(fark)] if fark else []
 
 
+def bekci_red_kaydet(ad: str, taslak: dict, hatalar: list[str]) -> None:
+    """Bekçinin reddi de agent'ın öğrenme kaynağıdır (patronun kararları gibi geri-bildirim.jsonl'a yazılır)."""
+    yol = o.HAFIZA / ad / "geri-bildirim.jsonl"
+    yol.parent.mkdir(parents=True, exist_ok=True)
+    with yol.open("a", encoding="utf-8") as f:
+        f.write(json.dumps({"zaman": o.zaman_bilgisi()["tarih"], "baslik": taslak.get("baslik"),
+                            "karar": "bekci-reddetti", "hatalar": hatalar[:10],
+                            "metin": str((taslak.get("eylem") or {}).get("metin", ""))[:800]},
+                           ensure_ascii=False) + "\n")
+
+
 def ciktilari_isle(ad: str, a: dict, kapi, durum) -> dict:
     s = {"onaylar": [], "eylemler": [], "tetiklenen": [], "hatalar": []}
     seviye = a.get("seviye", 0)
@@ -359,6 +383,10 @@ def ciktilari_isle(ad: str, a: dict, kapi, durum) -> dict:
             h = uygula.dogrula(eylem)
             if h:
                 raise ValueError("; ".join(h))
+            h = urun_dogrula.kontrol(eylem)
+            if h:
+                bekci_red_kaydet(ad, g, h)
+                raise ValueError("⛔ Ürün Bilgi Bekçisi durdurdu: " + "; ".join(h[:6]))
             onay_id = kapi.onay_olustur({
                 "agent": ad, "agent_ad": a["ad"], "baslik": g.get("baslik") or dosya.stem,
                 "ozet": g.get("ozet", ""), "icerik": g.get("icerik", ""),
