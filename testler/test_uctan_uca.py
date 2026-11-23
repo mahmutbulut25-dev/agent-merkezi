@@ -166,7 +166,7 @@ def test_durdurulmus_sistemde_takvim_calismaz(depo, kapi):
 
 
 def test_pasif_agent_takvimle_calismaz(depo, kapi):
-    r, claude = calistir(depo, kapi, "agent-calistir", {"agent": "sosyal-medya", "gorev": "x", "kaynak": "takvim"})
+    r, claude = calistir(depo, kapi, "agent-calistir", {"agent": "seo-analist", "gorev": "x", "kaynak": "takvim"})
     assert r.returncode == 0 and claude is None
 
 
