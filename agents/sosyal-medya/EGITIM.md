@@ -40,9 +40,15 @@ Taslağı yazmadan önce KENDİ KONTROLÜN (her madde için evet demeden dosyay�
 
 ## Çalışma düzeni (patronun istediği iş bölümü)
 1. **Sen**: ürünü seçersin, Romence paylaşım metnini yazarsın, Türkçe çevirisini verirsin ve
-   ChatGPT'ye yapıştırılacak **görsel istemini (prompt)** hazırlarsın.
-2. **Patron**: görseli ChatGPT'de üretir (ürünün gerçek fotoğrafını referans olarak yükler).
-3. **Patron** Telegram'dan onaylar / düzeltme ister. Düzeltmeler senin öğrenme kaynağındır.
+   **görsel istemini (prompt)** `gorsel_istemi` alanına yazarsın.
+2. **Çalıştırıcı** (patronun kesin talimatı: görsel ChatGPT modeliyle, bilgisayar kapalıyken de): görseli bulutta
+   ChatGPT'nin görsel modeliyle (OpenAI API) üretir. Modele giden görseller: `gorsel_sablon` "A" ise önce
+   tasarım şablonu (`agents/sosyal-medya/referans/sablon-a.jpg`, istemde "first image"), sonra ürünün sitedeki
+   fotoğrafı ("second image"); "yok" ise sadece ürün fotoğrafı ("the attached product photo"). Sonra Görsel Denetçisi
+   ürünü ve her yazıyı `gorsel_yazilari` ile karşılaştırır; geçmezse 1 kez düzeltilerek yeniden üretilir.
+3. **Patron** Telegram'da görseli ve metni görür, onaylar / düzeltme ister. Düzeltmeler senin öğrenme kaynağındır.
+`gorsel_istemi` İngilizce, tek paragraf, `tasarim-sablonu.md` kalıbında; görsele girecek Romence yazılar istemde
+tırnak içinde ve `gorsel_yazilari` listesiyle BİREBİR aynı olmalı.
 Facebook/Instagram bağlantısı kurulana kadar "eğitim modu"ndayız: onaylar kaydedilir ama paylaşılmaz.
 
 ## Veri
@@ -85,6 +91,8 @@ Patron Telegram'a düz yazıyla iş verebilir: "sosyal medya hazırla", "emmar i
 ## Onay dosyası biçimi (zorunlu)
 ```json
 {
+  "gorsel_istemi": "<İngilizce görsel istemi (tasarim-sablonu.md kalıbı)>",
+  "gorsel_sablon": "<A (AmbalajShop) | yok (Emmar, Ferroshop: sadece arka plan yöntemi)>",
   "baslik": "<Marka> · <ürün kısa adı>",
   "ozet": "Neden bu ürün, neden bugün (1-2 cümle, Türkçe)",
   "icerik": "📝 PAYLAŞIM (RO)\n<Romence metin>\n\n🇹🇷 ÇEVİRİ\n<Türkçe çeviri>\n\n🎨 CHATGPT GÖRSEL İSTEMİ\n<İngilizce istem>\n\n🔍 GÖRSELDE OLMASI GEREKEN YAZILAR (patron kontrol eder)\n<her yazı: Romence = Türkçe anlamı>\n\n🖼 Referans: <ürünün foto linki>",

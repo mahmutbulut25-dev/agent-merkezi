@@ -116,3 +116,11 @@ def test_gorselde_uydurma_slogan_durdurulur():
 def test_metinde_uydurma_ozellik_durdurulur():
     h = ud.kontrol(eylem(metin=DOGRU_METIN + "\nRezistente la grăsime și reciclabile."), KATALOG)
     assert any("rezistent" in x for x in h) and any("reciclabil" in x for x in h)
+
+
+def test_kapida_uretilmis_gorsel_kabul_edilir(monkeypatch):
+    monkeypatch.setenv("KAPI_URL", "https://kapi.dev")
+    e = eylem(foto_url="https://kapi.dev/gorsel/" + "a" * 32 + ".jpg", urun_foto=KATALOG[LINK]["foto"])
+    assert ud.kontrol(e, KATALOG) == []
+    e2 = eylem(foto_url="https://kapi.dev/gorsel/" + "a" * 32 + ".jpg", urun_foto="https://baska.com/x.jpg")
+    assert any("urun_foto" in x for x in ud.kontrol(e2, KATALOG))

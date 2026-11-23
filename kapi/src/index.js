@@ -57,8 +57,29 @@ async function yonlendir(request, env, ctx) {
     return json(await kurulumYap(env, url.origin));
   }
 
+  // Üretilen sosyal medya görselleri: herkese açık ama tahmin edilemez adres (Telegram ve Meta buradan okur).
+  const gorselEslesme = yol.match(/^\/gorsel\/([a-f0-9]{32})\.jpg$/);
+  if (gorselEslesme && (yontem === "GET" || yontem === "HEAD")) {
+    const veri = await env.KV.get(`gorsel:${gorselEslesme[1]}`, { type: "arrayBuffer" });
+    if (!veri) return new Response("bulunamadı", { status: 404 });
+    return new Response(yontem === "HEAD" ? null : veri, {
+      headers: { "Content-Type": "image/jpeg", "Cache-Control": "public, max-age=86400" },
+    });
+  }
+
   // Buradan sonrası yalnızca GitHub tarafındaki çalıştırıcı içindir.
   if (!yetkili(request, env)) return json({ hata: "yetkisiz" }, 401);
+
+  if (yol === "/gorsel" && yontem === "POST") {
+    const g = await request.json();
+    let bayt;
+    try { bayt = Uint8Array.from(atob(g.veri_b64 || ""), (c) => c.charCodeAt(0)); } catch (e) { return json({ hata: "geçersiz veri" }, 400); }
+    if (bayt.length < 3 || bayt[0] !== 0xff || bayt[1] !== 0xd8) return json({ hata: "sadece JPEG kabul edilir" }, 400);
+    if (bayt.length > 8 * 1024 * 1024) return json({ hata: "görsel 8 MB'tan büyük" }, 400);
+    const id = [...crypto.getRandomValues(new Uint8Array(16))].map((b) => b.toString(16).padStart(2, "0")).join("");
+    await env.KV.put(`gorsel:${id}`, bayt.buffer, { expirationTtl: 90 * 86400 });
+    return json({ url: `${url.origin}/gorsel/${id}.jpg` });
+  }
 
   if (yol === "/durum" && yontem === "GET") return json(await durumOzeti(env));
 

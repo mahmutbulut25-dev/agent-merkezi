@@ -57,6 +57,9 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           META_HESAPLAR: ${{ secrets.META_HESAPLAR }}
           GSC_HESAP_JSON: ${{ secrets.GSC_HESAP_JSON }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_GORSEL_MODEL: ${{ vars.OPENAI_GORSEL_MODEL }}
+          OPENAI_GORSEL_GUNLUK: ${{ vars.OPENAI_GORSEL_GUNLUK }}
         run: python3 araclar/calistir.py
 
       - name: Hata alarmı

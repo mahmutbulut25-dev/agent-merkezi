@@ -16,6 +16,7 @@ Kontroller:
 from __future__ import annotations
 
 import json
+import os
 import re
 import unicodedata
 from decimal import Decimal, InvalidOperation
@@ -138,7 +139,12 @@ def kontrol(eylem: dict, katalog: dict | None = None) -> list[str]:
     if _host(link) != site:
         h.append(f"urun_link markanın sitesinde değil: {link}")
     foto = str(eylem.get("foto_url") or "")
-    if _host(foto) != site:
+    kapi = os.environ.get("KAPI_URL", "").rstrip("/")
+    uretilmis = bool(kapi) and foto.startswith(kapi + "/gorsel/")
+    if uretilmis:
+        if _host(str(eylem.get("urun_foto") or "")) != site:
+            h.append("üretilmiş görselin dayandığı ürün fotoğrafı (urun_foto) markanın sitesinden değil")
+    elif _host(foto) != site:
         h.append(f"foto_url markanın kendi sitesinden olmalı: {foto}")
 
     try:

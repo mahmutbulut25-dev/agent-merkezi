@@ -245,3 +245,23 @@ test("serbest iş isteği aktif agent'ı hemen başlatır, pasifse Yönetici'ye 
   await telegramGonder(ortam(), mesaj("sosyal medya hazırla"));
   assert.equal(dispatchler()[0].event_type, "mesaj");
 });
+
+
+test("görsel yükleme parolalı, okuma herkese açık", async () => {
+  const env = ortam();
+  const jpeg = Buffer.from([0xff, 0xd8, 0xff, 0xe0, 1, 2, 3]).toString("base64");
+  const yetkisiz = await kapi.fetch(new Request("https://k.dev/gorsel", { method: "POST", body: JSON.stringify({ veri_b64: jpeg }) }), env, ctx);
+  assert.equal(yetkisiz.status, 401);
+  const r = await kapi.fetch(new Request("https://k.dev/gorsel", { method: "POST", body: JSON.stringify({ veri_b64: jpeg }),
+    headers: { Authorization: "Bearer sir" } }), env, ctx);
+  const { url } = await r.json();
+  assert.match(url, /^https:\/\/k\.dev\/gorsel\/[a-f0-9]{32}\.jpg$/);
+  const g = await kapi.fetch(new Request(url), env, ctx);
+  assert.equal(g.status, 200);
+  assert.equal(g.headers.get("Content-Type"), "image/jpeg");
+  const png = Buffer.from([0x89, 0x50, 0x4e, 0x47]).toString("base64");
+  const red = await kapi.fetch(new Request("https://k.dev/gorsel", { method: "POST", body: JSON.stringify({ veri_b64: png }),
+    headers: { Authorization: "Bearer sir" } }), env, ctx);
+  assert.equal(red.status, 400);
+  assert.equal((await kapi.fetch(new Request("https://k.dev/gorsel/" + "0".repeat(32) + ".jpg"), env, ctx)).status, 404);
+});

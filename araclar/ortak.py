@@ -51,7 +51,7 @@ jetonlari_temizle()
 # Claude'a ASLA geçirilmeyecek ortam değişkenleri
 GIZLI_DEGISKENLER = {
     "TELEGRAM_BOT_TOKEN", "KAPI_SECRET", "GITHUB_TOKEN", "GH_TOKEN", "META_HESAPLAR",
-    "GSC_HESAP_JSON", "ACTIONS_RUNTIME_TOKEN", "ACTIONS_ID_TOKEN_REQUEST_TOKEN",
+    "GSC_HESAP_JSON", "OPENAI_API_KEY", "ACTIONS_RUNTIME_TOKEN", "ACTIONS_ID_TOKEN_REQUEST_TOKEN",
     "ACTIONS_ID_TOKEN_REQUEST_URL",
 }
 
@@ -189,7 +189,7 @@ class Kapi:
         for deneme in range(3):
             try:
                 r = requests.request(
-                    yontem, f"{self.url}{yol}", json=govde, timeout=20,
+                    yontem, f"{self.url}{yol}", json=govde, timeout=60,
                     headers={"Authorization": f"Bearer {self.anahtar}"},
                 )
                 if r.status_code >= 500:
@@ -206,6 +206,11 @@ class Kapi:
 
     def nabiz(self, agent: str, basarili: bool, gorev: str = "", ozet: str = "") -> None:
         self._istek("POST", "/nabiz", {"agent": agent, "basarili": basarili, "gorev": gorev, "ozet": ozet})
+
+    def gorsel_yukle(self, jpeg: bytes) -> str:
+        """Görseli kapıya yükler; herkese açık (tahmin edilemez) adresini döner."""
+        import base64
+        return self._istek("POST", "/gorsel", {"veri_b64": base64.b64encode(jpeg).decode()})["url"]
 
     def onay_olustur(self, govde: dict) -> str:
         return self._istek("POST", "/onay", govde)["id"]

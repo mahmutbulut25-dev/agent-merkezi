@@ -145,3 +145,15 @@ GitHub Secret `GSC_HESAP_JSON` = JSON dosyasının tüm içeriği.
   `CLAUDE_CODE_OAUTH_TOKEN` veya `KAPI_URL` eksik olabilir.
 - **"GitHub'a ulaşılamadı"** → 4b'deki jetonun süresi dolmuş veya izni eksik.
 - **Kalite Kontrol kırmızı** → son değişiklik bir şeyi bozmuş; Claude sohbetinde "kalite kontrol kırmızı" yaz.
+
+## Görsel üretimi (ChatGPT görsel modeli, bulutta)
+Sosyal medya taslaklarının görselleri bilgisayar kapalıyken de ChatGPT'nin görsel modeliyle (OpenAI API) üretilir.
+ChatGPT aboneliğinden AYRI, kullandıkça ödenen bir hizmettir. Anahtar yoksa sistem görsel üretmez, harcama olmaz.
+1. platform.openai.com → hesap aç / giriş yap → Billing: kart ekle, küçük bir bakiye yükle (ör. 10 $).
+2. Settings → Limits: aylık harcama sınırı koy (ör. 20 $). Sınır dolunca OpenAI durdurur.
+3. Gerekirse Settings → Organization → Verify (görsel modelleri için kimlik doğrulaması istenebilir).
+4. API keys → Create new secret key → kopyala.
+5. GitHub → agent-merkezi → Settings → Secrets and variables → Actions → New repository secret:
+   Name: OPENAI_API_KEY  Secret: (kopyaladığın anahtar). Anahtarı başka hiçbir yere yazma.
+İsteğe bağlı (Variables sekmesi): OPENAI_GORSEL_GUNLUK = günlük en fazla görsel (varsayılan 9),
+OPENAI_GORSEL_MODEL = model adı (varsayılan gpt-image-2).

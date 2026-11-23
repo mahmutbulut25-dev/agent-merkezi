@@ -24,6 +24,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import ortak as o  # noqa: E402
+import gorsel_uret  # noqa: E402
 import urun_dogrula  # noqa: E402
 import uygula  # noqa: E402
 
@@ -36,7 +37,8 @@ ONAY_SEMASI = """{
   "foto_url": "https://... (varsa)",
   "eylem": { ...aşağıdaki türlerden biri... }
 }"""
-EYLEM_TURLERI = """- {"tur": "meta_paylas", "marka": "ambalajshop|emmar|ferroshop", "platformlar": ["facebook", "instagram"], "metin": "Romence paylaşım metni (en fazla 2200 karakter, en fazla 5 hashtag)", "foto_url": "https://<markanın sitesi>/...", "urun_link": "https://<markanın sitesi>/<ürün sayfası>", "gorsel_yazilari": ["görsele yazılacak her metin parçası, tek tek"]}
+EYLEM_TURLERI = """  (meta_paylas taslağına ayrıca üst seviyede "gorsel_istemi": "<İngilizce görsel istemi>" ekle: görsel bulutta bununla üretilir)
+- {"tur": "meta_paylas", "marka": "ambalajshop|emmar|ferroshop", "platformlar": ["facebook", "instagram"], "metin": "Romence paylaşım metni (en fazla 2200 karakter, en fazla 5 hashtag)", "foto_url": "https://<markanın sitesi>/...", "urun_link": "https://<markanın sitesi>/<ürün sayfası>", "gorsel_yazilari": ["görsele yazılacak her metin parçası, tek tek"]}
   ⚠️ meta_paylas taslakları Ürün Bilgi Bekçisi'nden geçer: metindeki ve görsel yazılarındaki her sayı ve fiyat
   calisma/veri/katalog-<marka>.json içindeki o ürünün verisinde olmalı; yoksa taslak patrona gitmeden reddedilir.
 - {"tur": "bilgi"}   ← dış dünyada işlem yok; sadece onay kaydı (ör. blog taslağı onayı)"""
@@ -387,9 +389,22 @@ def ciktilari_isle(ad: str, a: dict, kapi, durum) -> dict:
             if h:
                 bekci_red_kaydet(ad, g, h)
                 raise ValueError("⛔ Ürün Bilgi Bekçisi durdurdu: " + "; ".join(h[:6]))
+            ozet = g.get("ozet", "")
+            if (eylem or {}).get("tur") == "meta_paylas" and gorsel_uret.etkin():
+                gs = gorsel_uret.hazirla(g, eylem, kapi)
+                if gs.get("url"):
+                    eylem["urun_foto"] = eylem.get("urun_foto") or eylem.get("foto_url")
+                    eylem["foto_url"] = g["foto_url"] = gs["url"]
+                if gs.get("atlandi"):
+                    ozet = f"⚠️ Görsel üretilmedi: {gs['atlandi']}\n" + ozet
+                elif gs.get("gecti"):
+                    ozet = f"🖼 Görsel ChatGPT modeliyle üretildi ve otomatik denetimden geçti ({gs['deneme']}. deneme).\n" + ozet
+                else:
+                    ozet = ("⚠️ GÖRSEL DENETİMDEN GEÇMEDİ — onaylamadan önce dikkatle bak:\n• "
+                            + "\n• ".join(gs.get("sorunlar") or ["bilinmeyen sorun"]) + "\n" + ozet)
             onay_id = kapi.onay_olustur({
                 "agent": ad, "agent_ad": a["ad"], "baslik": g.get("baslik") or dosya.stem,
-                "ozet": g.get("ozet", ""), "icerik": g.get("icerik", ""),
+                "ozet": ozet, "icerik": g.get("icerik", ""),
                 "foto_url": g.get("foto_url") or (eylem or {}).get("foto_url"),
                 "eylem": eylem, "kaynak_dosya": dosya.name,
             })

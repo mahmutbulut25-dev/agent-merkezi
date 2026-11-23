@@ -1,0 +1,204 @@
+"""Görsel Üretici — sosyal medya görselini bulutta, ChatGPT'nin görsel modeliyle (OpenAI Images API) üretir.
+
+Patronun kesin talimatı: onaya gelen her paylaşımın görseli ChatGPT modeliyle hazırlanmış olmalı,
+bilgisayar kapalıyken de. Akış (taslak Ürün Bilgi Bekçisi'nden GEÇTİKTEN sonra):
+  1. Ürünün sitedeki gerçek fotoğrafı indirilir.
+  2. OpenAI'ye 2 görsel + istem gider: (1) patronun seçtiği tasarım şablonu, (2) ürün fotoğrafı.
+  3. Çıkan görsel Claude'a (Görsel Denetçisi) gösterilir: ürün fotoğraftakiyle aynı mı, görseldeki her
+     yazı beklenen listeyle harfi harfine aynı mı (rakamlar, ă ș ț), fazladan yazı/nesne var mı?
+  4. Denetimden geçmezse sorunlar istem eklenerek 1 kez daha üretilir (taslak başına en fazla 2 deneme).
+  5. Görsel kontrol kapısına yüklenir (herkese açık, tahmin edilemez adres) → Telegram'da onay mesajında
+     görünür, onaylanınca Facebook/Instagram'a bu görsel gider.
+
+Güvenlik ve maliyet:
+  - OPENAI_API_KEY yoksa hiçbir şey yapılmaz (eski düzen: istem metni patrona gider).
+  - Anahtar Claude'a ASLA verilmez (ortak.GIZLI_DEGISKENLER).
+  - Günlük üst sınır: OPENAI_GORSEL_GUNLUK (varsayılan 9 görsel). Sınır dolunca üretim durur.
+"""
+from __future__ import annotations
+
+import base64
+import io
+import json
+import os
+import subprocess
+import tempfile
+from datetime import date
+from pathlib import Path
+
+import requests
+
+import ortak as o
+
+API = "https://api.openai.com/v1/images/edits"
+SABLON = o.KOK / "agents" / "sosyal-medya" / "referans" / "sablon-a.jpg"
+SAYAC = o.HAFIZA / "sosyal-medya" / "gorsel-sayac.json"
+UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36"
+MAKS_DENEME = 2
+
+
+def etkin() -> bool:
+    return bool(os.environ.get("OPENAI_API_KEY", "").strip())
+
+
+def model() -> str:
+    return os.environ.get("OPENAI_GORSEL_MODEL", "").strip() or "gpt-image-2"
+
+
+def gunluk_sinir() -> int:
+    try:
+        return max(0, int(os.environ.get("OPENAI_GORSEL_GUNLUK", "9")))
+    except ValueError:
+        return 9
+
+
+def _sayac_oku() -> dict:
+    try:
+        s = json.loads(SAYAC.read_text(encoding="utf-8"))
+        return s if s.get("tarih") == date.today().isoformat() else {"tarih": date.today().isoformat(), "adet": 0}
+    except Exception:  # noqa: BLE001
+        return {"tarih": date.today().isoformat(), "adet": 0}
+
+
+def kalan_hak() -> int:
+    return max(0, gunluk_sinir() - _sayac_oku()["adet"])
+
+
+def _sayac_artir() -> None:
+    s = _sayac_oku()
+    s["adet"] += 1
+    SAYAC.parent.mkdir(parents=True, exist_ok=True)
+    SAYAC.write_text(json.dumps(s), encoding="utf-8")
+
+
+def png_yap(veri: bytes, en_uzun: int | None = None) -> bytes:
+    from PIL import Image
+    im = Image.open(io.BytesIO(veri)).convert("RGB")
+    if en_uzun and max(im.size) > en_uzun:
+        im.thumbnail((en_uzun, en_uzun))
+    b = io.BytesIO()
+    im.save(b, "PNG")
+    return b.getvalue()
+
+
+def jpeg_yap(veri: bytes) -> bytes:
+    from PIL import Image
+    b = io.BytesIO()
+    Image.open(io.BytesIO(veri)).convert("RGB").save(b, "JPEG", quality=90)
+    return b.getvalue()
+
+
+def foto_indir(url: str) -> bytes:
+    r = requests.get(url, timeout=60, headers={"User-Agent": UA, "Accept": "image/*"})
+    r.raise_for_status()
+    if not r.headers.get("content-type", "").startswith("image/"):
+        raise RuntimeError(f"ürün fotoğrafı yerine başka içerik döndü ({r.headers.get('content-type')}); Cloudflare doğrulaması olabilir")
+    return png_yap(r.content, 1600)
+
+
+def openai_uret(istem: str, gorseller: list[bytes]) -> bytes:
+    """OpenAI Images API (edits): birden çok referans görselle yeni görsel üretir. PNG döner."""
+    dosyalar = [("image[]", (f"g{i}.png", g, "image/png")) for i, g in enumerate(gorseller)]
+    veri = {"model": model(), "prompt": istem, "size": "1024x1536", "quality": "high", "n": "1"}
+    r = requests.post(API, headers={"Authorization": f"Bearer {os.environ['OPENAI_API_KEY'].strip()}"},
+                      data=veri, files=dosyalar, timeout=300)
+    if r.status_code >= 400:
+        try:
+            mesaj = r.json().get("error", {}).get("message", r.text)
+        except Exception:  # noqa: BLE001
+            mesaj = r.text
+        raise RuntimeError(f"OpenAI {r.status_code}: {str(mesaj)[:300]}")
+    return base64.b64decode(r.json()["data"][0]["b64_json"])
+
+
+DENETCI_ISTEMI = """Sen bir sosyal medya görsel denetçisisin. İki dosyayı Read ile aç:
+- ÜRETİLEN GÖRSEL: {gorsel}
+- ÜRÜNÜN GERÇEK FOTOĞRAFI (sitedeki): {urun}
+
+Görselde olması gereken yazılar (birebir, Romence aksanlarıyla, başka yazı OLMAYACAK):
+{yazilar}
+
+Kontrol et:
+1. Görseldeki ürün, gerçek fotoğraftaki ürünle aynı mı? Şekil, renk, açık/kapalı hali, ürünün üzerindeki
+   baskı ve yazılar (her kelime ve çizim) aynı olmalı. Ürünün üzerine yeni kelime/çizim eklenmiş, değiştirilmiş
+   veya silinmiş mi?
+2. Görseldeki her yazıyı tek tek oku. Beklenen listedeki her yazı var mı, harfi harfine doğru mu (rakamlar,
+   virgül, ă â î ș ț)? Bozuk, eksik, fazladan harf ya da rakam var mı?
+3. Listede olmayan fazladan bir yazı var mı (ürünün kendi baskısı hariç)?
+4. Gerçek fotoğrafta olmayan, ürünün parçası sanılabilecek bir şey (yiyecek, kapak, aksesuar) eklenmiş mi?
+5. Logo ve satış butonu okunaklı mı?
+
+SADECE şu JSON ile cevap ver, başka hiçbir şey yazma:
+{{"gecti": true/false, "sorunlar": ["Türkçe kısa sorun 1", "..."], "duzeltme_istemi": "İngilizce, sorunları düzeltmek için tek paragraf talimat (geçtiyse boş)"}}
+Emin olmadığın her şeyi sorun say (gecti=false)."""
+
+
+def denetle(gorsel_yolu: Path, urun_yolu: Path, yazilar: list[str]) -> dict:
+    istem = DENETCI_ISTEMI.format(gorsel=gorsel_yolu, urun=urun_yolu,
+                                  yazilar="\n".join(f"- {y}" for y in yazilar) or "- (liste yok)")
+    komut = ["claude", "-p", "--allowedTools", "Read", "--output-format", "json", "--permission-mode", "dontAsk",
+             "--no-session-persistence", "--model", "sonnet"]
+    try:
+        r = subprocess.run(komut, input=istem, cwd=o.KOK, capture_output=True, text=True, timeout=300,
+                           env=o.claude_ortami())
+        sonuc = ""
+        for satir in reversed((r.stdout or "").strip().splitlines()):
+            try:
+                sonuc = json.loads(satir).get("result", "")
+                break
+            except json.JSONDecodeError:
+                continue
+        bas, son = sonuc.find("{"), sonuc.rfind("}")
+        d = json.loads(sonuc[bas:son + 1])
+        return {"gecti": bool(d.get("gecti")), "sorunlar": [str(x) for x in d.get("sorunlar") or []][:8],
+                "duzeltme_istemi": str(d.get("duzeltme_istemi") or "")}
+    except Exception as e:  # noqa: BLE001
+        return {"gecti": False, "sorunlar": [f"görsel denetimi yapılamadı: {e}"], "duzeltme_istemi": ""}
+
+
+def hazirla(taslak: dict, eylem: dict, kapi, uret=openai_uret, denetci=denetle) -> dict:
+    """Taslak için görsel üretir, denetler, kapıya yükler.
+    Döner: {"url": str|None, "gecti": bool, "sorunlar": [...], "deneme": n} veya {"atlandi": "neden"}."""
+    if not etkin():
+        return {"atlandi": "OPENAI_API_KEY tanımlı değil"}
+    istem = str(taslak.get("gorsel_istemi") or "").strip()
+    if not istem:
+        return {"atlandi": "taslakta gorsel_istemi yok"}
+    if kalan_hak() <= 0:
+        return {"atlandi": f"günlük görsel sınırı doldu ({gunluk_sinir()})"}
+    yazilar = [str(y) for y in eylem.get("gorsel_yazilari") or []]
+    klasor = Path(tempfile.mkdtemp(prefix="gorsel-", dir=o.CALISMA))
+    try:
+        urun = foto_indir(eylem.get("urun_foto") or eylem["foto_url"])
+    except Exception as e:  # noqa: BLE001
+        return {"url": None, "gecti": False, "sorunlar": [f"ürün fotoğrafı indirilemedi: {e}"], "deneme": 0}
+    (klasor / "urun.png").write_bytes(urun)
+    # Şablon A sadece "gorsel_sablon": "A" ise (AmbalajShop). Diğer markalar: sadece ürün fotoğrafı (arka plan yöntemi).
+    referanslar = ([png_yap(SABLON.read_bytes(), 1600)] if str(taslak.get("gorsel_sablon", "A")).upper() == "A" else []) + [urun]
+    son = {"url": None, "gecti": False, "sorunlar": [], "deneme": 0}
+    ek = ""
+    for deneme in range(1, MAKS_DENEME + 1):
+        if kalan_hak() <= 0:
+            son["sorunlar"].append(f"günlük görsel sınırı doldu ({gunluk_sinir()})")
+            break
+        try:
+            _sayac_artir()
+            gorsel = uret(istem + ek, referanslar)
+        except Exception as e:  # noqa: BLE001
+            son["sorunlar"] = [f"görsel üretilemedi: {e}"]
+            son["deneme"] = deneme
+            break
+        yol = klasor / f"deneme-{deneme}.png"
+        yol.write_bytes(gorsel)
+        d = denetci(yol, klasor / "urun.png", yazilar)
+        son.update(gecti=d["gecti"], sorunlar=d["sorunlar"], deneme=deneme, _gorsel=gorsel)
+        if d["gecti"]:
+            break
+        ek = " IMPORTANT CORRECTIONS (previous attempt was wrong): " + (d.get("duzeltme_istemi") or "; ".join(d["sorunlar"]))
+    gorsel = son.pop("_gorsel", None)
+    if gorsel:
+        try:
+            son["url"] = kapi.gorsel_yukle(jpeg_yap(gorsel))
+        except Exception as e:  # noqa: BLE001
+            son["sorunlar"].append(f"görsel kapıya yüklenemedi: {e}")
+    return son
