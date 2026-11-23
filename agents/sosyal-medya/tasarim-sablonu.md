@@ -41,6 +41,9 @@ Dikey 4:5 (1080x1350). Yukarıdan aşağıya:
 Fiyat varsa altın kurdele yerine sağda büyük, hafif eğik kırmızı yuvarlak etiket: kalın altın halka, beyaz yazı.
 Üstte küçük "De la", ortada çok büyük "600,00" ve altında "RON", sonra küçük set bilgisi ("set 500 buc."),
 en altta altın küçük kurdelede "TVA inclus". Ürünle birlikte ilk bakışta görülen 2. öğe fiyattır.
+RAKAMLAR: ChatGPT büyük rakamları sık bozar (23.11.2026'da "600,00" bozuk çıktı, patron fark etti). Görsel
+gelince fiyat rakamlarını büyütüp tek tek kontrol et. Bozuksa etiketi `araclar/fiyat_etiketi.py` ile gerçek
+yazı tipiyle bastır (eski etiketin merkezi ve yarıçapı verilir, üstünü tamamen kapatır).
 Set fiyatını tek adet fiyatı gibi gösterme: set adedi etikette mutlaka yazar. Etiket ürünün baskısını kapatmaz.
 
 ### Karusel (3 slayt) — patronun tiramisu gönderisindeki sıra

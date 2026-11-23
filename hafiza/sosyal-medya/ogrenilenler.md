@@ -7,3 +7,4 @@
 - 2026-11-23: Site fiyatları "TVA inclus". Kişiye özel pizza kutusu sitede 500/1000 buc set (100 değil).
 - 2026-11-23: Patron: "her ürüne göre kendinden katkı yapmadan, orijinine bağlı kalarak paylaşım hazırla." Görsel ve metin sadece ürün sayfasından + onaylı mesajlardan. Ürün fotoğrafında yoksa yiyecek/aksesuar eklenmez; kendi sloganı yazılmaz.
 - 2026-11-23: Patron: "sinyaller çok önemli, ilk bakan ne anlamalı" → saha-bilgisi.md §11 (2 saniyede: ne, kimin için, neden, nereden).
+- 2026-11-23: ChatGPT fiyat rakamlarını bozdu ("600,00"), patron yakaladı. Rakamlar her zaman büyütülüp kontrol edilir; bozuksa araclar/fiyat_etiketi.py ile basılır.
