@@ -1,0 +1,15 @@
+{
+  "zaman": "2026-11-23 20:05",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "patron-mesaji",
+  "kaynak": "telegram",
+  "basarili": true,
+  "sure_sn": 7,
+  "rapor": "Merhaba Mahmut! Ekipte 6 agent var, 2'si aktif:\n\n🟢 Aktif\n• Yönetici (seviye 1): Ekibi koordine eder, sabah brifingi, haftalık karne ve senin mesajların. Brifing her gün 08:30, karne pazartesi 09:00.\n• Site Sağlığı (seviye 0, sadece rapor): Sitelerin açık, hızlı ve SSL'inin geçerli olduğunu kontrol eder. Her gün 07:30 ve 19:30.\n\n⏸️ Kapalı\n• Sosyal Medya (seviye 1): ambalajshop, emmar ve ferroshop Facebook/Instagram paylaşımları. Açılırsa her gün 09:30.\n• SEO Analisti (seviye 0): Anahtar kelime sıralamalarını takip eder. Açılırsa pzt ve per 10:00.\n• Rakip Takip (seviye 0): Rakip sitelerdeki yeni sayfa, ürün ve fiyat değişikliklerini izler. Açılırsa sal ve cum 10:30.\n• Blog Yazarı (seviye 1): SEO Analisti'nin kelimelerine göre Romence blog taslağı yazar. Açılırsa pzt, çar ve cum 11:00.\n\nSeviyeler: 0 = sadece rapor, 1 = taslak hazırlar ve onayına sunar, 2 = kendi alanında doğrudan uygular.\n\nKapalı olanlardan açmamı istediğin var mı?",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": []
+}
