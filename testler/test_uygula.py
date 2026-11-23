@@ -49,6 +49,7 @@ def test_onaylanan_metin_degistirilmeden_gider(monkeypatch):
         return ["Facebook ✓"]
 
     monkeypatch.setattr(meta, "paylas", sahte_paylas)
+    monkeypatch.setenv("META_HESAPLAR", '{"ambalajshop": {}}')
     uygula.uygula(GECERLI)
     assert gelen["metin"] == GECERLI["metin"] and gelen["foto"] == GECERLI["foto_url"]
 
@@ -57,3 +58,8 @@ def test_meta_hesap_yoksa_anlasilir_hata(monkeypatch):
     monkeypatch.delenv("META_HESAPLAR", raising=False)
     with pytest.raises(meta.MetaHatasi, match="META_HESAPLAR"):
         meta.paylas("ambalajshop", ["facebook"], "x", "https://a.ro/a.jpg")
+
+
+def test_meta_yoksa_egitim_modu(monkeypatch):
+    monkeypatch.delenv("META_HESAPLAR", raising=False)
+    assert "Eğitim modu" in uygula.uygula(GECERLI)

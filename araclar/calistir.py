@@ -149,7 +149,8 @@ def onay_sonucu(olay, kapi, durum) -> int:
         o.telegram_gonder(f"⚠️ Onay kaydı okunamadı ({onay_id}): {e}")
         return 1
     ad = kayit.get("agent", "bilinmeyen")
-    geri_bildirim = {"onay_id": onay_id, "baslik": kayit.get("baslik"), "zaman": o.zaman_bilgisi()["tarih"]}
+    geri_bildirim = {"onay_id": onay_id, "baslik": kayit.get("baslik"), "zaman": o.zaman_bilgisi()["tarih"],
+                     "icerik": str(kayit.get("icerik", ""))[:800]}
 
     if karar == "evet":
         if kayit.get("durum") != "onaylandi":
@@ -170,7 +171,7 @@ def onay_sonucu(olay, kapi, durum) -> int:
             geri_bildirim["karar"] = "onaylandi-ama-hata"
             geri_bildirim["hata"] = str(e)[:300]
     elif karar == "hayir":
-        geri_bildirim.update(karar="reddedildi", icerik=str(kayit.get("icerik", ""))[:600])
+        geri_bildirim["karar"] = "reddedildi"
     elif karar == "duzelt":
         geri_bildirim.update(karar="duzeltme-istendi", not_=olay.get("not", ""))
     else:

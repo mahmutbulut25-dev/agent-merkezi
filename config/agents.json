@@ -13,8 +13,16 @@
       "ek_araclar": [],
       "hazirlik": [],
       "takvim": [
-        { "saat": "08:30", "gunler": "her-gun", "gorev": "brifing" },
-        { "saat": "09:00", "gunler": "pzt", "gorev": "haftalik-karne" }
+        {
+          "saat": "08:30",
+          "gunler": "her-gun",
+          "gorev": "brifing"
+        },
+        {
+          "saat": "09:00",
+          "gunler": "pzt",
+          "gorev": "haftalik-karne"
+        }
       ]
     },
     "site-sagligi": {
@@ -27,25 +35,41 @@
       "zaman_asimi_dk": 8,
       "bildir": "sorun-varsa",
       "ek_araclar": [],
-      "hazirlik": ["python3 araclar/site_kontrol.py"],
+      "hazirlik": [
+        "python3 araclar/site_kontrol.py"
+      ],
       "takvim": [
-        { "saat": "07:30", "gunler": "her-gun", "gorev": "gunluk-kontrol" },
-        { "saat": "19:30", "gunler": "her-gun", "gorev": "gunluk-kontrol" }
+        {
+          "saat": "07:30",
+          "gunler": "her-gun",
+          "gorev": "gunluk-kontrol"
+        },
+        {
+          "saat": "19:30",
+          "gunler": "her-gun",
+          "gorev": "gunluk-kontrol"
+        }
       ]
     },
     "sosyal-medya": {
       "ad": "Sosyal Medya",
       "gorev": "ambalajshop, emmar ve ferroshop Facebook/Instagram paylaşımları.",
-      "aktif": false,
+      "aktif": true,
       "seviye": 1,
       "egitim": "agents/sosyal-medya/EGITIM.md",
       "model": "sonnet",
-      "zaman_asimi_dk": 12,
+      "zaman_asimi_dk": 15,
       "bildir": "her-zaman",
       "ek_araclar": [],
-      "hazirlik": ["python3 araclar/urun_listesi.py"],
+      "hazirlik": [
+        "python3 araclar/urun_listesi.py"
+      ],
       "takvim": [
-        { "saat": "09:30", "gunler": "her-gun", "gorev": "gunluk-taslaklar" }
+        {
+          "saat": "10:30",
+          "gunler": "her-gun",
+          "gorev": "gunluk-taslaklar"
+        }
       ]
     },
     "seo-analist": {
@@ -58,9 +82,15 @@
       "zaman_asimi_dk": 15,
       "bildir": "her-zaman",
       "ek_araclar": [],
-      "hazirlik": ["python3 araclar/gsc.py --gun 28"],
+      "hazirlik": [
+        "python3 araclar/gsc.py --gun 28"
+      ],
       "takvim": [
-        { "saat": "10:00", "gunler": "pzt,per", "gorev": "siralama-raporu" }
+        {
+          "saat": "10:00",
+          "gunler": "pzt,per",
+          "gorev": "siralama-raporu"
+        }
       ]
     },
     "rakip-takip": {
@@ -73,9 +103,15 @@
       "zaman_asimi_dk": 15,
       "bildir": "her-zaman",
       "ek_araclar": [],
-      "hazirlik": ["python3 araclar/rakip_takip.py"],
+      "hazirlik": [
+        "python3 araclar/rakip_takip.py"
+      ],
       "takvim": [
-        { "saat": "10:30", "gunler": "sal,cum", "gorev": "rakip-raporu" }
+        {
+          "saat": "10:30",
+          "gunler": "sal,cum",
+          "gorev": "rakip-raporu"
+        }
       ]
     },
     "blog-yazari": {
@@ -87,10 +123,16 @@
       "model": "sonnet",
       "zaman_asimi_dk": 20,
       "bildir": "her-zaman",
-      "ek_araclar": ["WebSearch"],
+      "ek_araclar": [
+        "WebSearch"
+      ],
       "hazirlik": [],
       "takvim": [
-        { "saat": "11:00", "gunler": "pzt,car,cum", "gorev": "blog-taslagi" }
+        {
+          "saat": "11:00",
+          "gunler": "pzt,car,cum",
+          "gorev": "blog-taslagi"
+        }
       ]
     }
   }

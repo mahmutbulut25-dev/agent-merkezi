@@ -1,15 +1,23 @@
 #!/usr/bin/env python3
-"""Hazırlık: her markanın ürünlerini toplar → calisma/veri/urunler-<marka>.json
+"""Hazırlık: her markanın ürün feed'inden bugünün ADAY ürünlerini seçer → calisma/veri/urunler-<marka>.json
 
-Öncelik: markalar.json'daki "urun_feed" (Google Merchant XML feed'i).
-Feed yoksa: sitemap'teki ürün sayfalarından örnek alır ve og:title / og:image / fiyat okur.
+Kaynak: config/markalar.json → "urun_feed" (Google Merchant XML feed'i; sitenin gerçek verisi).
+Seçim kuralları (agent'a binlerce ürün değil, iyi bir kısa liste gider):
+  - stokta olmayanlar çıkar
+  - markanın "haric_kelimeler" listesindeki ürünler çıkar (ör. emmar'da deterjan)
+  - varyantlar tek ürün sayılır (aynı ürün sayfası / aynı fotoğraf)
+  - son 30 günde taslağı hazırlanmış ürünler çıkar (hafiza/sosyal-medya/hazirlananlar.jsonl)
+  - "oncelikli_kelimeler" geçen ürünler öne alınır (ör. emmar'da Noel ve hediye)
+Feed okunamazsa (ör. Cloudflare doğrulaması) bu açıkça hata olarak raporlanır.
 """
 from __future__ import annotations
 
+import json
 import random
 import re
 import sys
 import xml.etree.ElementTree as ET
+from datetime import date, timedelta
 from pathlib import Path
 
 import requests
@@ -17,93 +25,126 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import ortak as o  # noqa: E402
 
-UA = "Mozilla/5.0 (compatible; AgentMerkezi/1.0)"
+UA = "Mozilla/5.0 (compatible; AgentMerkezi/1.0; +https://github.com)"
 G = "{http://base.google.com/ns/1.0}"
-ORNEK_SAYFA = 25
+ADAY_SAYISI = 15
+TEKRAR_GUN = 30
+GECMIS = o.HAFIZA / "sosyal-medya" / "hazirlananlar.jsonl"
 
 
-def feed_oku(url: str) -> list[dict]:
-    r = requests.get(url, timeout=60, headers={"User-Agent": UA})
-    r.raise_for_status()
-    kok = ET.fromstring(r.content)
+class FeedEngeli(RuntimeError):
+    pass
+
+
+def _metin(item, ad: str) -> str:
+    e = item.find(G + ad)
+    if e is None:
+        e = item.find(ad)
+    return (e.text or "").strip() if e is not None and e.text else ""
+
+
+def feed_cozumle(icerik: bytes) -> list[dict]:
+    kok = ET.fromstring(icerik)
     urunler = []
     for item in kok.iter("item"):
-        def al(ad):
-            e = item.find(G + ad)
-            if e is None:
-                e = item.find(ad)
-            return (e.text or "").strip() if e is not None and e.text else ""
         urun = {
-            "id": al("id"), "baslik": al("title"), "fiyat": al("sale_price") or al("price"),
-            "liste_fiyati": al("price"), "link": al("link"), "foto": al("image_link"),
-            "stok": al("availability"), "kategori": al("product_type") or al("google_product_category"),
+            "id": _metin(item, "id"),
+            "baslik": _metin(item, "title"),
+            "aciklama": re.sub(r"\s+", " ", _metin(item, "description"))[:400],
+            "fiyat": _metin(item, "sale_price") or _metin(item, "price"),
+            "link": _metin(item, "link"),
+            "foto": _metin(item, "image_link"),
+            "stok": _metin(item, "availability").lower(),
+            "kategori": _metin(item, "product_type") or _metin(item, "google_product_category"),
+            "marka": _metin(item, "brand"),
         }
-        if urun["baslik"] and urun["link"] and urun["foto"]:
+        if urun["baslik"] and urun["link"] and urun["foto"].startswith("https://"):
             urunler.append(urun)
     return urunler
 
 
-def sitemap_urlleri(site: str, sinir: int = 5000) -> list[str]:
-    urller, kuyruk, gorulen = [], [site.rstrip("/") + "/sitemap.xml"], set()
-    while kuyruk and len(urller) < sinir and len(gorulen) < 15:
-        s = kuyruk.pop(0)
-        if s in gorulen:
-            continue
-        gorulen.add(s)
-        try:
-            r = requests.get(s, timeout=30, headers={"User-Agent": UA})
-            kok = ET.fromstring(r.content)
-        except Exception:  # noqa: BLE001
-            continue
-        for loc in kok.iter():
-            if loc.tag.endswith("loc") and loc.text:
-                u = loc.text.strip()
-                (kuyruk if u.endswith(".xml") else urller).append(u)
-    return urller
-
-
-def sayfa_bilgisi(url: str) -> dict | None:
+def feed_indir(url: str) -> list[dict]:
+    r = requests.get(url, timeout=90, headers={"User-Agent": UA})
+    if r.status_code in (403, 429, 503) and ("cloudflare" in r.headers.get("server", "").lower()
+                                             or r.headers.get("cf-mitigated") == "challenge"):
+        raise FeedEngeli(f"Cloudflare doğrulaması feed'i engelledi ({r.status_code}): {url}")
+    r.raise_for_status()
     try:
-        h = requests.get(url, timeout=20, headers={"User-Agent": UA}).text
-    except Exception:  # noqa: BLE001
-        return None
+        return feed_cozumle(r.content)
+    except ET.ParseError as e:
+        raise FeedEngeli(f"feed XML olarak okunamadı ({e}); büyük ihtimalle doğrulama sayfası döndü: {url}")
 
-    def meta(ozellik):
-        m = re.search(rf'<meta[^>]+(?:property|name)=["\']{re.escape(ozellik)}["\'][^>]+content=["\']([^"\']+)', h, re.I)
-        if not m:
-            m = re.search(rf'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\']{re.escape(ozellik)}["\']', h, re.I)
-        return m.group(1).strip() if m else ""
 
-    baslik, foto = meta("og:title"), meta("og:image")
-    fiyat = meta("product:price:amount") or meta("og:price:amount")
-    if not fiyat:
-        m = re.search(r'"price"\s*:\s*"?([\d.,]+)', h)
-        fiyat = m.group(1) if m else ""
-    if baslik and foto.startswith("https://"):
-        return {"baslik": baslik, "fiyat": fiyat, "link": url, "foto": foto}
-    return None
+def son_hazirlananlar(marka: str, bugun: date) -> set[str]:
+    sinir = (bugun - timedelta(days=TEKRAR_GUN)).isoformat()
+    linkler = set()
+    if not GECMIS.exists():
+        return linkler
+    for satir in GECMIS.read_text(encoding="utf-8").splitlines():
+        try:
+            k = json.loads(satir)
+        except json.JSONDecodeError:
+            continue
+        if k.get("marka") == marka and str(k.get("tarih", "")) >= sinir and k.get("link"):
+            linkler.add(ana_link(k["link"]))
+    return linkler
+
+
+def ana_link(link: str) -> str:
+    return link.split("?", 1)[0].rstrip("/")
+
+
+def _iceriyor(urun: dict, kelimeler: list[str]) -> bool:
+    metin = f"{urun['baslik']} {urun['kategori']} {urun['marka']}".lower()
+    return any(k.lower() in metin for k in kelimeler)
+
+
+def adaylari_sec(urunler: list[dict], ayar: dict, haric_linkler: set[str], n: int, tohum: str) -> list[dict]:
+    haric = ayar.get("haric_kelimeler") or []
+    oncelikli = ayar.get("oncelikli_kelimeler") or []
+    gruplar: dict[str, dict] = {}
+    for u in urunler:
+        if u["stok"] and u["stok"].replace("_", " ") not in ("in stock", "preorder", "backorder"):
+            continue
+        if haric and _iceriyor(u, haric):
+            continue
+        anahtar = ana_link(u["link"])
+        if anahtar in haric_linkler:
+            continue
+        g = gruplar.setdefault(anahtar, {**u, "link": anahtar if "?" in u["link"] else u["link"], "varyant_sayisi": 0})
+        g["varyant_sayisi"] += 1
+    adaylar = list(gruplar.values())
+    rnd = random.Random(tohum)
+    rnd.shuffle(adaylar)
+    if oncelikli:
+        adaylar.sort(key=lambda u: 0 if _iceriyor(u, oncelikli) else 1)
+    for u in adaylar:
+        u["oncelikli"] = bool(oncelikli) and _iceriyor(u, oncelikli)
+    return adaylar[:n]
 
 
 def main() -> int:
+    bugun = date.today()
+    hatalar = []
     for marka, b in o.markalar_yukle().items():
         if not b.get("aktif", True):
             continue
-        kaynak, urunler = "", []
+        kayit = {"marka": marka, "kaynak": b.get("urun_feed") or "", "toplam_urun": 0, "adaylar": []}
         try:
-            if b.get("urun_feed"):
-                urunler, kaynak = feed_oku(b["urun_feed"]), "feed"
-            else:
-                adaylar = [u for u in sitemap_urlleri(b["site"]) if re.search(r"/(produs|product|p)/|-p\d+|\.html$", u)]
-                random.shuffle(adaylar)
-                for u in adaylar[:ORNEK_SAYFA]:
-                    bilgi = sayfa_bilgisi(u)
-                    if bilgi:
-                        urunler.append(bilgi)
-                kaynak = "sitemap-ornek"
+            if not b.get("urun_feed"):
+                raise FeedEngeli("markalar.json'da urun_feed tanımlı değil")
+            urunler = feed_indir(b["urun_feed"])
+            kayit["toplam_urun"] = len(urunler)
+            kayit["adaylar"] = adaylari_sec(urunler, b, son_hazirlananlar(marka, bugun), ADAY_SAYISI,
+                                            f"{bugun.isoformat()}-{marka}")
         except Exception as e:  # noqa: BLE001
-            print(f"{marka}: {e}", file=sys.stderr)
-        o.json_yaz(o.VERI / f"urunler-{marka}.json", {"marka": marka, "kaynak": kaynak, "adet": len(urunler), "urunler": urunler})
-        print(f"{marka}: {len(urunler)} ürün ({kaynak})")
+            kayit["hata"] = str(e)[:300]
+            hatalar.append(f"{marka}: {kayit['hata']}")
+        o.json_yaz(o.VERI / f"urunler-{marka}.json", kayit)
+        print(f"{marka}: {kayit['toplam_urun']} ürün, {len(kayit['adaylar'])} aday" + (f" — HATA: {kayit['hata']}" if "hata" in kayit else ""))
+    if hatalar:
+        print("\n".join(hatalar), file=sys.stderr)
+        return 1
     return 0
 
 

@@ -58,6 +58,11 @@ def _meta_dogrula(e: dict) -> list[str]:
 
 
 def _meta_uygula(e: dict) -> str:
+    import os
+    if not os.environ.get("META_HESAPLAR"):
+        # Eğitim modu: Facebook/Instagram bağlantısı henüz kurulmadı. Onay kayda geçer, paylaşım yapılmaz.
+        return ("🎓 Eğitim modu: onayın kaydedildi ama paylaşılmadı (Facebook/Instagram bağlantısı henüz yok). "
+                "Agent bu onaydan öğrenecek.")
     sonuclar = meta.paylas(e["marka"], e["platformlar"], e["metin"], e["foto_url"])
     return f"{e['marka']}: " + ", ".join(sonuclar)
 

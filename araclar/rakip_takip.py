@@ -15,10 +15,28 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import ortak as o  # noqa: E402
-from urun_listesi import sitemap_urlleri  # noqa: E402
 
 UA = "Mozilla/5.0 (compatible; AgentMerkezi/1.0)"
 HAF = o.HAFIZA / "rakip-takip"
+
+
+def sitemap_urlleri(site: str, sinir: int = 5000) -> list[str]:
+    import xml.etree.ElementTree as ET
+    urller, kuyruk, gorulen = [], [site.rstrip("/") + "/sitemap.xml"], set()
+    while kuyruk and len(urller) < sinir and len(gorulen) < 15:
+        s = kuyruk.pop(0)
+        if s in gorulen:
+            continue
+        gorulen.add(s)
+        try:
+            kok = ET.fromstring(requests.get(s, timeout=30, headers={"User-Agent": UA}).content)
+        except Exception:  # noqa: BLE001
+            continue
+        for loc in kok.iter():
+            if loc.tag.endswith("loc") and loc.text:
+                u = loc.text.strip()
+                (kuyruk if u.endswith(".xml") else urller).append(u)
+    return urller
 
 
 def dosya_adi(ad: str) -> str:
