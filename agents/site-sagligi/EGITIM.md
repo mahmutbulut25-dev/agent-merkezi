@@ -25,6 +25,12 @@ sitemap durumu, SSL'in bitmesine kalan gün ve hazır "sorunlar" listesi.
   • önerilen ilk adım (ör. "sunucudaki Claude'a sunucu durumunu kontrol ettirin")
 - Site tamamen açılmıyorsa ilk satır: `⚠️ ACİL: <site> açılmıyor`.
 
+## Cloudflare bot koruması
+Bir sitede `cloudflare_korumasi: true` görürsen bu ARIZA DEĞİLDİR: Cloudflare, kontrol botumuza
+"Just a moment..." doğrulama sayfası gösteriyor; sunucu ayakta. Bunu sorun olarak raporlama ve
+Cloudflare ayarlarının değiştirilmesini ÖNERME (patron güvenlik ayarlarına dokunulmasını istemiyor).
+Sadece gecmis.md satırına `cf-koruma` notu düş. Bu sitelerde SSL ve yanıt süresi yine geçerli veridir.
+
 ## Eşikler
 - Yanıt > 4000 ms → yavaş. 3 kontrol üst üste > 2500 ms → "yavaşlama eğilimi".
 - SSL < 14 gün → uyarı; < 3 gün → ACİL.

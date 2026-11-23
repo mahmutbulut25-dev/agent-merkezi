@@ -77,3 +77,12 @@ def test_bolunmus_jeton_temizlenir():
 def test_tum_egitim_dosyalari_var():
     for ad, a in o.agents_yukle()["agents"].items():
         assert (o.KOK / a["egitim"]).is_file(), ad
+
+
+def test_cloudflare_dogrulama_sayfasi_ariza_sayilmaz():
+    import site_kontrol as sk
+    assert sk.cloudflare_korumasi_mi(403, {"server": "cloudflare"}, "Just a moment...")
+    assert sk.cloudflare_korumasi_mi(403, {"cf-mitigated": "challenge"}, None)
+    assert not sk.cloudflare_korumasi_mi(200, {"server": "cloudflare"}, "Just a moment...")
+    assert not sk.cloudflare_korumasi_mi(503, {"server": "nginx"}, "Service Unavailable")
+    assert not sk.cloudflare_korumasi_mi(500, {"server": "cloudflare"}, "Internal error")

@@ -35,6 +35,16 @@ def ssl_kalan_gun(alan: str) -> int | None:
         return None
 
 
+def cloudflare_korumasi_mi(kod: int, basliklar, sayfa_basligi) -> bool:
+    """Cloudflare bot korumasının doğrulama sayfası mı? (Site ayakta; sadece bot'umuz sorgulanıyor.)"""
+    if kod not in (403, 429, 503):
+        return False
+    if str(basliklar.get("cf-mitigated", "")).lower() == "challenge":
+        return True
+    sunucu = str(basliklar.get("server", "")).lower()
+    return sunucu == "cloudflare" and (sayfa_basligi or "").strip().lower().startswith("just a moment")
+
+
 def sayfa_kontrol(url: str) -> dict:
     sonuc = {"url": url}
     try:
@@ -46,6 +56,7 @@ def sayfa_kontrol(url: str) -> dict:
         sonuc["boyut_kb"] = round(len(r.content) / 1024)
         m = re.search(r"<title[^>]*>(.*?)</title>", r.text, re.I | re.S)
         sonuc["baslik"] = m.group(1).strip()[:120] if m else None
+        sonuc["cloudflare_korumasi"] = cloudflare_korumasi_mi(r.status_code, r.headers, sonuc["baslik"])
     except requests.RequestException as e:
         sonuc["hata"] = str(e)[:200]
     return sonuc
@@ -57,8 +68,11 @@ def kontrol_et(marka: str, bilgi: dict) -> dict:
     ana = sayfa_kontrol(site + "/")
     sitemap = sayfa_kontrol(site + "/sitemap.xml")
     sorunlar = []
+    korumali = bool(ana.get("cloudflare_korumasi"))
     if "hata" in ana:
         sorunlar.append(f"site açılmıyor: {ana['hata']}")
+    elif korumali:
+        pass  # Cloudflare doğrulama sayfası: sunucu yanıt veriyor, bu bir arıza değil
     else:
         if ana["kod"] >= 400:
             sorunlar.append(f"ana sayfa HTTP {ana['kod']}")
@@ -66,7 +80,7 @@ def kontrol_et(marka: str, bilgi: dict) -> dict:
             sorunlar.append(f"yavaş: {ana['sure_ms']} ms")
         if not ana.get("baslik"):
             sorunlar.append("sayfa başlığı (title) bulunamadı")
-    if "hata" in sitemap or sitemap.get("kod", 500) >= 400:
+    if not sitemap.get("cloudflare_korumasi") and ("hata" in sitemap or sitemap.get("kod", 500) >= 400):
         sorunlar.append("sitemap.xml erişilemiyor")
     kalan = ssl_kalan_gun(alan) if alan else None
     if kalan is None:
@@ -74,7 +88,7 @@ def kontrol_et(marka: str, bilgi: dict) -> dict:
     elif kalan < 14:
         sorunlar.append(f"SSL sertifikası {kalan} gün içinde bitiyor")
     return {"marka": marka, "site": site, "ana_sayfa": ana, "sitemap": sitemap,
-            "ssl_kalan_gun": kalan, "sorunlar": sorunlar}
+            "ssl_kalan_gun": kalan, "cloudflare_korumasi": korumali, "sorunlar": sorunlar}
 
 
 def main() -> int:
