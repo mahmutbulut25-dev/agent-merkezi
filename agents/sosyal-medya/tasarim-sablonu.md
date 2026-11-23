@@ -25,9 +25,9 @@ Dikey 4:5 (1080x1350). Yukarıdan aşağıya:
    Yanında altın ışık çizgileri ve ince altın çizgi şef şapkası ikonu.
 3. ALTIN ROZET KURDELE: solda daire içinde elmas ikonu; 2 satır kalite mesajı
    (1. satır büyük kalın, 2. satır küçük italik).
-4. KAHRAMAN ÜRÜN: ürün, kendi amacına uygun yiyecekle DOLU (ürünün şekli birebir aynı) + önünde aynı ürünün
-   BOŞ hâli ve kapağı. Müşteri hem kullanımı hem gerçek ürünü görür. Kutu ürünlerde: kutu fotoğraftaki gibi
-   kapalı ve aynı açıda; yiyecek kutunun YANINDA (tahta servis tahtasında), kutunun içine konmaz.
+4. KAHRAMAN ÜRÜN: ürün sitedeki fotoğrafında NASIL görünüyorsa öyle (aynı açı, kapalı/açık, dolu/boş).
+   Sitedeki fotoğrafta yiyecekle doluysa (ör. tiramisu kaserolü) dolu gösterilir + yanında boş hâli olabilir.
+   Sitedeki fotoğrafta yiyecek YOKSA görsele yiyecek eklenmez (ör. pizza kutusunun yanına pizza konmaz).
 5. ARKA PLAN: açık renk mermer tezgâh, sıcak yumuşak gün ışığı; kenarlarda bulanık aksesuar (meyve, nane,
    kahve çekirdeği, aynı üründen 1-2 bulanık örnek). Kalabalık yok, orta alan temiz.
 6. FAYDA SATIRI: 4 ikon yan yana; altın halka içinde koyu yeşil çizgi ikon, altında koyu yeşil kalın
@@ -54,6 +54,22 @@ Dikey 4:5 (1080x1350). Yukarıdan aşağıya:
 - Yanda 1-2 yuvarlak özellik ikonu (yeşil daire, sarı kenar, beyaz ikon + kısa yazı).
 - Sağ altta sarı daire/hap içinde FİYAT: "104,71 lei" + küçük "/set de 100 bucăți".
 - Arka plan: gerçekçi işletme sahnesi (kafe tezgâhı, pizzeria fırını), sıcak ışık; ürün önde ve net.
+
+## ORİJİNE SADIKLIK — KENDİNDEN KATKI YOK (patron kuralı, 23 Kasım 2026, en yüksek öncelik)
+Her paylaşım YALNIZCA o ürünün sitedeki sayfasına dayanır. Hazırlamadan önce ürün sayfasını aç ve şunları
+not et: ürün adı, açıklama cümlesi, varyantlar (renk, ölçü, set adedi), fiyat ve "TVA inclus", sayfadaki
+teslimat notu. Paylaşımda bunların DIŞINDA bilgi olmaz.
+- Görseldeki ve metindeki her kelime ya ürün sayfasından birebir alınır ya da patronun onayladığı
+  mesajlardandır (marka dosyası). Kendi sloganını, kendi fayda iddianı uydurma
+  (YANLIŞ örnek: "Logo-ul Tău la Fiecare Livrare", "Sigur pentru Alimente" — sayfada yoksa yazılmaz).
+- Mümkünse sayfadaki kelimeyi aynen kullan (sayfa "logoul dumneavoastră" diyorsa "Logo-ul Tău" yazma).
+- Görselde ürünün fotoğrafta olmayan bir parçası, rengi, kapağı, aksesuarı, içeriği olmaz; satılmayan bir
+  şey ürünün parçasıymış gibi gösterilmez (AB haksız ticari uygulamalar kuralı: yanıltıcı görsel yasak).
+- Arka plan sadece ortamı gösterir (tezgâh, bulanık mekân); sahne ürün sayfasındaki kullanım amacından
+  çıkmaz (sayfa "pentru pizza" diyorsa bulanık bir pizzeria arka planı olur, başka sektör olmaz).
+- Sayfa bilgisinde çelişki/hata görürsen (ör. set fiyatının "/ buc" yazılması) o bilgiyi kullanma, raporda
+  patrona bildir.
+- Her taslağın `ozet` kısmına "Kaynak: <ürün sayfası linki>" yaz.
 
 ## Görseldeki yazı kuralları (HATA OLMASIN)
 - Görsele yazılan her bilgi ürün sayfasından doğrulanmış olmalı: ölçü, renk, adet, malzeme, set içeriği.
@@ -82,14 +98,16 @@ gold light rays and a thin gold chef-hat line icon, gold ribbon badge with a dia
 with warm soft daylight and blurred props, row of 4 benefit icons in gold rings with dark green text and thin
 gold dividers, red pill CTA button with a white cart icon and a cursor hand. The product is the one in the second
 image — keep it EXACTLY as it is (same shape, color, print, text and angle); do not redraw or restyle it.
-<Yiyecek/sahne cümlesi>. Use exactly these Romanian texts with correct diacritics (ă, â, î, ș, ț) and nothing else:
+<Sahne cümlesi: sadece arka plan; ürünün fotoğrafında olmayan yiyecek/aksesuar ekleme>. Use exactly these Romanian texts with correct diacritics (ă, â, î, ș, ț) and nothing else:
 ribbon: "<...>"; small word: "pentru"; script word: "<...>"; badge: "<...>" / "<...>"; icons: "<...>", "<...>",
 "<...>", "<...>"; button: "Comandă Acum" / "pe ambalajshop.ro". No other text, no prices, no reviews, no people."
 
 ## Kontrol listesi (görsel patrona gitmeden önce)
-1. Ürün fotoğraftakiyle aynı mı? (şekil, renk, baskı, yazı)
+1. Ürün fotoğraftakiyle aynı mı? (şekil, renk, baskı, yazı) Fotoğrafta olmayan bir şey eklenmiş mi?
 2. Logo doğru ve okunaklı mı?
 3. Görseldeki her Romence kelime doğru mu (harf harf)? Fazladan/uydurma yazı var mı?
 4. Her iddia ürün sayfasında var mı? Fiyat sitedekiyle aynı mı?
 5. Sahte yorum, kişi adı, yıldız puanı yok mu?
 6. 4:5 dikey mi, yazılar telefonda okunuyor mu?
+7. İLK BAKIŞ TESTİ (saha-bilgisi.md §11): görseli küçültüp 1-2 saniye bak. "Ne satılıyor, kime, neden
+   şimdi, nereden" anlaşılıyor mu? Anlaşılmıyorsa yazıyı azalt, ürünü büyüt.

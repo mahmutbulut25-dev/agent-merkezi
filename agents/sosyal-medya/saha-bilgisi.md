@@ -108,6 +108,37 @@ Uzun süre yayında kalan reklam genelde iyi performans gösteren reklamdır. "c
 3. Mesaj: tek somut fayda (logo baskı / minimum sipariş yok / hızlı kargo). Genel "indirim" dili kullanma.
 4. Kişiselleştirme ("cu logo-ul tău") güçlü bir açı — logo baskılı kutu ürünümüz var.
 
+## 11. İLK BAKIŞ SİNYALLERİ — kullanıcı ilk 1-2 saniyede ne anlamalı (araştırma, 23 Kasım 2026)
+Bulgular:
+- Facebook'un yaptırdığı test: mobilde bir içeriğe ortalama 1,7 saniye bakılıyor (masaüstü 2,5 sn).
+  Mesaj 0,25 saniyede bile hatırlanabiliyor. Yani karar ilk bakışta veriliyor.
+- Meta'nın kreatif önerileri: reklam başına TEK fayda, fikir ilk 3 saniyede, 4:5 veya 1:1 format.
+- Görsel üstündeki yazı: 20% kuralı artık zorunlu değil ama Meta hâlâ az yazıyı öneriyor; çok yazılı
+  görsellerin erişimi düşebiliyor. Asıl metin açıklamaya (caption) gider.
+- Journal of Marketing (2026, Farace ve ark.): görsel sakin/statikse büyük ve ortada yazı işe yarayabiliyor;
+  görsel hareketli/kalabalıksa büyük ortadaki yazı ikinci bir odak yaratıp etkileşimi DÜŞÜRÜYOR. Kötü
+  yerleştirilmiş yazı gönderiyi dağınık gösteriyor.
+- Yüksek performanslı reklamın TEK baskın giriş noktası var; her şey önemli görünürse hiçbir şey öne çıkmaz.
+  İyi hiyerarşi 3 şeyi netleştirir: ne olduğu, neden önemli olduğu, ne yapılacağı.
+- Fiyat bilgisi anlık etkileşimi artırıyor (2025 literatür taraması); fiyatsız reklam daha çok premium
+  markalara uygun. Bizim hesapta da insanlar yorumda fiyat soruyor.
+- Instagram sıralaması (Mosseri): en önemli 3 sinyal izlenme süresi, erişim başına beğeni, erişim başına DM ile
+  gönderme. Takipçi olmayanlara ulaşmada DM ile gönderme en güçlü sinyal.
+
+KURAL — her görsel bu 4 soruya 2 saniyede cevap vermeli (yukarıdan aşağıya bu sırayla göz gezer):
+1. NE? → en büyük öğe ÜRÜN (görselin en az ~%40'ı), ürün adı başlıkta.
+2. KİMİN İÇİN? → başlıkta kullanım/sektör kelimesi (pizza, cofetărie, cafea...).
+3. NEDEN BUNU ALAYIM? → TEK ana fayda/bilgi rozette (ör. fiyat "TVA inclus" veya ölçü/renk seçeneği).
+4. NEREDEN / NE YAPAYIM? → altta satış butonu + marka logosu.
+Ek kurallar:
+- Tek odak: ürün. Arka plan bulanık ve sade; ürünle yarışan ikinci bir nesne yok.
+- Görseldeki yazı ≈ 25 kelimeyi geçmez; ayrıntı caption'a gider.
+- Yazı kontrastlı ve telefonda okunur büyüklükte; en küçük yazı bile tek bakışta okunmalı.
+- Caption'ın İLK SATIRI görselin söylediğini tekrar eder ve tek başına anlaşılır (akışta sadece ilk satır görünür).
+- Paylaşılabilirlik: işletme sahibinin ortağına/çalışanına DM ile gönderebileceği netlikte bilgi
+  (ölçü, seçenek, fiyat). Bilgi net değilse kimse göndermez.
+- Her gönderide aynı logo, aynı renkler, aynı yerleşim: kullanıcı markayı yazıyı okumadan tanımalı.
+
 ## Kaynaklar
 - Buffer, "How the Instagram Algorithm Works" (2026) ve "Best Content Format on Social Platforms in 2026"
 - Shopify, Hootsuite, Later — Instagram algoritması 2026
@@ -119,3 +150,9 @@ Uzun süre yayında kalan reklam genelde iyi performans gösteren reklamdır. "c
 - NapoleonCat / DataReportal — Romanya sosyal medya kullanıcıları 2026
 - Convince & Convert — marka görsellerinde insan/el araştırması; Shopify — ürün fotoğrafı testleri
 - Meta Reklam Kütüphanesi (Romanya, "cutii pizza", aktif reklamlar, 23 Kasım 2026)
+- Fors Marsh / Facebook (2016): mobilde içeriğe ortalama 1,7 sn bakış; 0,25 sn'de hatırlama.
+- Meta kreatif önerileri (madgicx.com/blog/meta-ad-creative-best-practices, 2026).
+- Farace, Villarroel Ordenes, Herhausen, Grewal, de Ruyter — "Standing Out While Fitting In", Journal of Marketing 90(1), 2026.
+- leadenforce.com — görsel hiyerarşi ve Facebook TO; metadatasupport (Meta) görsel yazı önerileri.
+- Fiyat bilgisi literatür taraması, IJRISS 9(13), 2025.
+- Mosseri: watch time / likes per reach / sends per reach (Buffer, Social Media Today, 2025-2026).

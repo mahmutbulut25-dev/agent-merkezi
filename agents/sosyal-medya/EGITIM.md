@@ -31,7 +31,11 @@ Facebook/Instagram bağlantısı kurulana kadar "eğitim modu"ndayız: onaylar k
 1. geri-bildirim.jsonl ve ogrenilenler.md'yi oku. Patronun düzelttiği hatayı ASLA tekrarlama.
    Yeni bir genel kural çıkarırsan ogrenilenler.md'ye tek satır ekle (tarihli).
 2. Her aktif marka için **1 taslak** hazırla (görev başka sayı söylemiyorsa).
-3. Ürünü adaylardan seç: önce `oncelikli`, sonra mevsime/güne en uygun olan. Aynı markada son
+3. ÜRÜN SAYFASINI OKU (WebFetch ile ürün linki): ad, açıklama, varyantlar, fiyat, "TVA inclus", teslimat
+   notu. Paylaşıma SADECE bunlar ve marka dosyasındaki onaylı mesajlar girer (tasarim-sablonu.md
+   "ORİJİNE SADIKLIK"). Kendi sloganını/fayda iddianı ekleme. Sayfa açılmazsa (Cloudflare doğrulaması)
+   sadece feed'deki başlık, açıklama ve fiyatı kullan; raporda "ürün sayfası açılamadı" yaz.
+   Ürünü adaylardan seç: önce `oncelikli`, sonra mevsime/güne en uygun olan. Aynı markada son
    kullanılan "açı"yı tekrarlama (açı listesi marka dosyalarında).
 4. Taslağı `calisma/cikti/onaylar/<marka>.json` olarak yaz (biçim aşağıda).
 5. `hafiza/sosyal-medya/hazirlananlar.jsonl`'a satır ekle:

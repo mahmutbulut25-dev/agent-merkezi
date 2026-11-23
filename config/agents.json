@@ -60,7 +60,9 @@
       "model": "sonnet",
       "zaman_asimi_dk": 15,
       "bildir": "her-zaman",
-      "ek_araclar": [],
+      "ek_araclar": [
+        "WebFetch"
+      ],
       "hazirlik": [
         "python3 araclar/urun_listesi.py"
       ],

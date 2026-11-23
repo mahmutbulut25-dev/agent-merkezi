@@ -5,3 +5,5 @@
 - 2026-11-23: Patron ambalajshop için kendi tasarım dilini seçti (tiramisu kaserolü gönderisi) → tasarim-sablonu.md. Görsele giren her yazı ve iddia ürün sayfasından doğrulanır; Romence harfler tek tek kontrol edilir.
 - 2026-11-23: Görsele ASLA uydurma müşteri yorumu/isim/yıldız koyma (patronun eski tiramisu karuselinde "Andreea V." yorumu vardı — gerçek olup olmadığı patrona soruldu).
 - 2026-11-23: Site fiyatları "TVA inclus". Kişiye özel pizza kutusu sitede 500/1000 buc set (100 değil).
+- 2026-11-23: Patron: "her ürüne göre kendinden katkı yapmadan, orijinine bağlı kalarak paylaşım hazırla." Görsel ve metin sadece ürün sayfasından + onaylı mesajlardan. Ürün fotoğrafında yoksa yiyecek/aksesuar eklenmez; kendi sloganı yazılmaz.
+- 2026-11-23: Patron: "sinyaller çok önemli, ilk bakan ne anlamalı" → saha-bilgisi.md §11 (2 saniyede: ne, kimin için, neden, nereden).
