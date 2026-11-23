@@ -66,6 +66,14 @@ def test_claude_ortaminda_gizli_yok(monkeypatch):
     assert ortam["CLAUDE_CODE_OAUTH_TOKEN"] == "jeton"
 
 
+def test_bolunmus_jeton_temizlenir():
+    ortam = {"CLAUDE_CODE_OAUTH_TOKEN": "sk-ant-oat01-abc\ndef \r\n", "KAPI_URL": " https://k.dev\n", "BASKA": "a b"}
+    o.jetonlari_temizle(ortam)
+    assert ortam["CLAUDE_CODE_OAUTH_TOKEN"] == "sk-ant-oat01-abcdef"
+    assert ortam["KAPI_URL"] == "https://k.dev"
+    assert ortam["BASKA"] == "a b"
+
+
 def test_tum_egitim_dosyalari_var():
     for ad, a in o.agents_yukle()["agents"].items():
         assert (o.KOK / a["egitim"]).is_file(), ad

@@ -35,6 +35,19 @@ SEVIYE_ACIKLAMA = {
 }
 BILDIR_SECENEKLERI = {"her-zaman", "sorun-varsa", "asla"}
 
+# Jeton/anahtar değişkenleri: kopyala-yapıştırda araya giren boşluk ve satır sonları temizlenir
+# (ör. Terminal'den kopyalanan uzun jeton 80. karakterde ikiye bölünebiliyor).
+TEMIZLENECEK_JETONLAR = ("CLAUDE_CODE_OAUTH_TOKEN", "TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID", "KAPI_SECRET", "KAPI_URL")
+
+
+def jetonlari_temizle(ortam=os.environ) -> None:
+    for ad in TEMIZLENECEK_JETONLAR:
+        if ad in ortam:
+            ortam[ad] = "".join(ortam[ad].split())
+
+
+jetonlari_temizle()
+
 # Claude'a ASLA geçirilmeyecek ortam değişkenleri
 GIZLI_DEGISKENLER = {
     "TELEGRAM_BOT_TOKEN", "KAPI_SECRET", "GITHUB_TOKEN", "GH_TOKEN", "META_HESAPLAR",
