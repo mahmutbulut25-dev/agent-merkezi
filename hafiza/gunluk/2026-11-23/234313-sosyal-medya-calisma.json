@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-11-23 23:43",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar · patronun isteği: \"Sosyal medya için üret\"",
+  "kaynak": "manuel",
+  "basarili": true,
+  "sure_sn": 48,
+  "rapor": "⚠️ 2 taslak hazır, AmbalajShop için taslak yok.\n\n⚠️ AmbalajShop: Cloudflare, ürün listesini engelledi (403). AmbalajShop'un aday ürünü ve kataloğu yok. Ürün bilgisini uyduramam, o yüzden taslak hazırlamadım. Siteyi açıp bir ürün adı verirsen onunla hazırlarım.\n\n- Emmar: Noel napronu, kırmızı zemin üstüne beyaz kar tanesi, 6'lı paket, 33 × 44 cm. Ürün vitrini açısı. Fiyat yazmadım. Bilgilerin hepsi katalog kaydından. Görsel istemi isteğe bağlı: ürün aynen kalır, arka plan Romen evi. İstemezsen ürün fotoğrafını doğrudan paylaşabilirsin.\n- Ferroshop: Kollu küresel vana 1-1/4 FF. Kanca: \"yüksek debili tesisatta çap önemli\". Gövde pirinç, nikel kaplama, uzun kol. Fiyat yazmadım. Görsel istemi: ürün aynen, atölye tezgâhı arka planı.\n- Her iki taslakta görselde yazı yok, link yok, hashtag 5 tane.\n- Hafızadaki geri bildirim dosyası yoktu. Hazırlananlar kaydına iki ürünü ekledim.\n- Bu çalışmada Bash izni verilmedi, bu yüzden Ürün Bilgi Bekçisi'ni çalıştıramadım. Kontrolü katalog kayıtlarını elle okuyarak yaptım.\n\nEmmar ve Ferroshop taslaklarını onaylıyor musun? AmbalajShop için hangi ürünü istersin?",
+  "onaylar": [
+    "Emmar · Noel masa napronu (kırmızı, kar tanesi) [e79d1cf5]",
+    "Ferroshop · Küresel vana 1-1/4 FF [9dcf8c6d]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [
+    "python3 araclar/urun_listesi.py: ambalajshop: Cloudflare doğrulaması feed'i engelledi (403): https://www.ambalajshop.ro/google-feed.xml"
+  ],
+  "notlar": []
+}
