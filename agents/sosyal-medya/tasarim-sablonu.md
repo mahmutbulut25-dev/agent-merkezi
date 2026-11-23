@@ -37,6 +37,12 @@ Dikey 4:5 (1080x1350). Yukarıdan aşağıya:
 8. Renk paleti: kırmızı, altın, koyu yeşil, çikolata kahve, krem/mermer beyazı.
 9. Görseldeki toplam yazı ≈ 25 kelime. Daha fazlası telefonda okunmaz.
 
+### Fiyat etiketi (patron isteği, 23 Kasım 2026: "fiyat daha belirgin olsun")
+Fiyat varsa altın kurdele yerine sağda büyük, hafif eğik kırmızı yuvarlak etiket: kalın altın halka, beyaz yazı.
+Üstte küçük "De la", ortada çok büyük "600,00" ve altında "RON", sonra küçük set bilgisi ("set 500 buc."),
+en altta altın küçük kurdelede "TVA inclus". Ürünle birlikte ilk bakışta görülen 2. öğe fiyattır.
+Set fiyatını tek adet fiyatı gibi gösterme: set adedi etikette mutlaka yazar. Etiket ürünün baskısını kapatmaz.
+
 ### Karusel (3 slayt) — patronun tiramisu gönderisindeki sıra
 1. Slayt 1: yukarıdaki tam şablon (ürün + 4 fayda + buton).
 2. Slayt 2: "Expediere în aceeași zi!" (kırmızı kurdele, kamyon ikonu) + altın rozet
