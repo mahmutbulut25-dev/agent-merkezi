@@ -1,0 +1,15 @@
+{
+  "zaman": "2026-11-23 20:05",
+  "agent": "site-sagligi",
+  "tur": "calisma",
+  "gorev": "gunluk-kontrol",
+  "kaynak": "manuel",
+  "basarili": true,
+  "sure_sn": 14,
+  "rapor": "⚠️ ambalajshop.ro ve emmar.ro ana sayfaları 403 veriyor (uyarı seviyesi).\n\n• ambalajshop.ro: ana sayfa ve sitemap.xml HTTP 403 döndü. Sayfa başlığı \"Just a moment...\". Yanıt süresi 414 ms.\n• emmar.ro: ana sayfa HTTP 403, başlık yine \"Just a moment...\". Sitemap açılıyor (200, 1550 ms). SSL'de 46 gün var.\n• Olası sebep: Cloudflare bot koruması kontrol botumuzu engelliyor olabilir. Sunucu yanıt veriyor ve hızlı. Bu yüzden gerçek bir çökme olduğunu sanmıyorum. Müşterilerin de engellenip engellenmediğini doğrulayamadım.\n• İlk adım: iki siteyi telefondan açıp bakın. Açılıyorsa kontrol botunun IP'sini Cloudflare'de izinli listeye aldırın. Açılmıyorsa sunucudaki Claude'a durumu kontrol ettirin.\n\n✅ ferroshop.ro: 200, 1701 ms, SSL 67 gün. Sorun yok.\n\nSSL süreleri güvenli: ambalajshop 68 gün, emmar 46 gün, ferroshop 67 gün.\n\nNot: Bu ilk kayıt olduğu için eğilim analizi yapamadım. Hafıza dosyasına kaydı ekledim.\n\nKarar: Cloudflare ayarına bakmamı ister misiniz? Onay dosyası yazamıyorum (seviye 0). Bu yüzden sunucu tarafına sizin iletmeniz gerekir.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": []
+}
