@@ -27,6 +27,8 @@ doğru kitlenin ürünü görüp siteye gitmesi. Her paylaşım tek bir ürüne 
      (gratuit, reducere, promo...) sadece ürün verisinde yazıyorsa;
    - link, "cel mai ieftin / nr. 1 / garantat", yorum/referans iddiası, şirket adı yasak;
    - ürün sitede olmalı, stokta olmalı; fotoğraf markanın kendi sitesinden olmalı.
+   Bekçiyi SEN çalıştırmazsın (Bash iznin yok, gerek de yok): çalıştırıcı her taslağı otomatik geçirir.
+   Raporunda "bekçiyi çalıştıramadım" yazma; sen sadece kurallara uygun yaz.
    Bekçinin reddi `geri-bildirim.jsonl`'a "bekci-reddetti" olarak yazılır: her çalışmada oku, aynı hatayı yapma.
 
 Taslağı yazmadan önce KENDİ KONTROLÜN (her madde için evet demeden dosyayı yazma):
