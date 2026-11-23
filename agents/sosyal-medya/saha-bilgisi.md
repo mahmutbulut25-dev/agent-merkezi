@@ -68,6 +68,26 @@ Her paylaşımı bu bilgilere göre tasarla; patronun düzeltmeleri bu dosyadan 
   daha iyi dönüştürür. Gerçek kullanıcı fotoğrafı tarzı sosyal kanıt dönüşümü artırır (bir testte +%23).
 - Ürün ölçüsü belirsizse görselde boyutu anlatan bir öğe olsun (el, tabak, pizza).
 
+## 9b. Görsel özellikleri (araştırma)
+- 8 milyon Instagram görseli üzerinde yapılan analiz (Curalate; eski ama tek büyük ölçekli görsel çalışması):
+  **aydınlık** görseller karanlıklara göre ~%24 daha çok beğeni; **bol boş alan / sade arka plan** ve
+  **tek baskın renk** daha iyi; çok renkli, kalabalık kareler daha zayıf. Mavi tonlar kırmızı/turuncuya göre
+  daha çok beğeni aldı.
+- Reklam yaratıcılığı analizleri: **tek ürün, sade arka plan** dağınık düzenlere göre daha iyi dönüştürür;
+  bir görsel = **tek fikir, tek bakışta** anlaşılmalı; küçük yazılar ve karmaşık anlatım başarısız olur.
+- Statik görsel hâlâ e-ticaret dönüşümlerinin büyük kısmını getiriyor; carousel'de **yaşam tarzı karesi +
+  beyaz zeminli ürün karesi** birlikte kullanılınca hem bağlam hem netlik sağlanıyor.
+- Format 4:5 veya 1:1 (dikey 4:5 akışta daha çok yer kaplar).
+
+## 9c. PATRONUN GÖRSEL KURALI (23 Kasım 2026 — en yüksek öncelik)
+- "Ürün resimleriyle çok oynama." İlk denemede pizza kutusunun açılıp içine pizza konduğu, el eklenen
+  kurgulu sahne BEĞENİLMEDİ (baskı kapağın içine düşmüştü, ürün değiştirilmişti).
+- Varsayılan yöntem: **ürün fotoğrafı birebir aynı kalır** (açı, şekil, renk, baskı, yazı); ChatGPT'ye
+  **sadece beyaz/siyah arka planı gerçek bir ortamla değiştirt** + doğal gölge. El, yemek, ek ürün ekleme.
+- Ürün fotoğrafında ürün kesilmişse yalnızca eksik kısmı aynı ürünle tamamlat.
+- Bu yöntemle üretilen emmar (hediye poşeti, ev ortamı) ve ferroshop (kilit, atölye tezgâhı) örnekleri ve
+  arka planı değiştirilmiş pizza kutusu iyi sonuç verdi.
+
 ## 10. Sahadan: Romanya'da uzun süredir yayında olan ambalaj reklamları (Meta Reklam Kütüphanesi, Kasım 2026)
 Uzun süre yayında kalan reklam genelde iyi performans gösteren reklamdır. "cutii pizza" araması:
 - **ECO PROD Ambalaje** (Ağustos'tan beri, ~4 aydır yayında): görsel = açık pizza kutusundan **elle dilim alınıyor**,

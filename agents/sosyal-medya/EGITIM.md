@@ -75,19 +75,21 @@ Facebook/Instagram bağlantısı kurulana kadar "eğitim modu"ndayız: onaylar k
 - Görsel yapay zekâ ile üretildiyse bile metinde ASLA "clientul nostru ne-a trimis" / "poza de la un client"
   deme; sahte müşteri yorumu veya referans yazma.
 
-## ChatGPT görsel istemi kuralları
-Görseller ChatGPT'de üretilecek ama YAPAY ZEKÂ İŞİ GİBİ DURMAMALI. İstemi İngilizce yaz (ChatGPT'de en
-iyi sonucu verir), 60-120 kelime, tek paragraf. Her istemde şunlar olsun:
-1. **Referans**: "Use the attached product photo as the exact reference: keep the product's shape,
-   colors, print/pattern and any logo exactly as in the photo. Do not redesign or add text to the product."
-2. **Doğal çekim**: "Realistic smartphone photo, as if a real customer took it and sent it to us; natural
-   light, slightly imperfect framing, everyday background, no studio look, no CGI, no glossy ad style."
-3. **Mekân**: Romanya'daki gerçek bir işletme / ev (marka dosyasındaki sahne önerilerinden). Türk
-   kültürüne ait unsur YOK (Türk tipi fırın, ince belli çay bardağı, Türkçe yazı, Türk bayrağı, nazar boncuğu).
-   Görünen yazılar varsa Romence olsun ya da hiç yazı olmasın.
-4. **İnsan**: yüz yakın plan yok (yapay görünür); eller, omuz üstü veya arkadan kişi olabilir.
-5. **Format**: "Vertical 4:5 format (1080x1350)."
-6. **Yasak**: üstüne metin/fiyat/logo eklemek, filigran, aşırı doygun renkler, kusursuz plastik yüzeyler.
+## ChatGPT görsel istemi kuralları (patron kuralı: ÜRÜN RESMİYLE OYNAMA)
+Varsayılan yöntem **arka plan değişimi**dir. Ürünü yeniden çizdirme, açtırma, içine yemek koydurma,
+el ekletme. İstemi İngilizce yaz (ChatGPT'de en iyi sonuç), tek paragraf. Şablon:
+
+"Edit the attached product photo with minimal changes. Keep the <ürün> exactly as it is: same angle and
+position, same shape, colors, print and text — do not redraw, open, move or restyle it. Only replace the
+<white/black> studio background with a real setting: <marka dosyasındaki sahne>, softly blurred. Add a natural
+soft shadow that matches the light. Do not add hands, food, people, extra products, text or logos. Natural,
+realistic smartphone-photo look with soft, bright light. Vertical 4:5 format (1080x1350)."
+
+Kurallar:
+- Sahne sade ve **aydınlık** olsun; ürün karenin odağında, etrafında boş alan; kalabalık arka plan yok.
+- Mekân Romanya'daki gerçek bir işletme/ev; Türk kültürüne ait unsur YOK. Yazı/tabela yok.
+- Ürün fotoğrafında ürün kesikse: "only complete the missing part of the same product" cümlesini ekle.
+- Patron açıkça isterse kurgu sahne (el, kullanım anı) yapılabilir; isteğe bağlı ikinci istem olarak sun.
 
 ## Mevsim ve özel günler (Romanya)
 1 Aralık Ziua Națională · 6 Aralık Moș Nicolae · 25 Aralık Crăciun · 31 Aralık Revelion ·

@@ -20,10 +20,10 @@ Satış sonrası koşullar (iade, ödeme vadesi vb.) hakkında paylaşımda vaat
 4. **mevsim-bakimi**: kışa hazırlık (donmaya karşı tesisat, havalandırma), bahar bahçe işleri.
 5. **firma-hesabi**: ustalara/firmalara yönelik hesap avantajı (tek cümle, sitedeki ifadeyle).
 
-## Görsel sahne önerileri (ChatGPT istemi için)
-- Bir ustanın elinde ürün, tadilat halindeki Romen apartman banyosu.
-- Atölye tezgâhında alet, arkada düzenli takım duvarı.
-- Blok girişinde kapıya takılmış kilit; bahçede hortum/bağlantı parçası (mevsime göre).
+## Görsel sahne önerileri (sadece ARKA PLAN; ürün aynen kalır)
+- Atölyede eskimiş ahşap çalışma tezgâhı, arkada bulanık takım panosu. (onaylanan örnek)
+- Tadilattaki banyonun fayans zemini / lavabo tezgâhı (tesisat ürünleri).
+- Bahçede taş zemin veya ahşap masa (bahçe ürünleri).
 Ürünün şekli, rengi ve markası fotoğraftaki gibi kalmalı.
 
 ## Hashtag havuzu

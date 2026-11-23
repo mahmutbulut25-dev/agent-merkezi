@@ -22,8 +22,8 @@ Bir paylaşımda en fazla birini kullan.
   ürünü değiştirmeyen, sadece sahneyi kuran bir istem olarak yaz: ürün fotoğraftaki haliyle birebir,
   arka plan doğal bir Romen evi (ör. yılbaşı ağacı yanı, pencere önü, yemek masası).
   Patron isterse bu istemi kullanır, istemezse doğrudan ürün fotoğrafını paylaşır.
-- Sahne önerileri: blok dairesinde salon + yılbaşı ağacı; mutfak masasında hediye paketleme;
-  pencere pervazında süs; çocuk odasında Moș Nicolae çizmesi (6 Aralık).
+- Sahne önerileri (sadece arka plan; ürün aynen kalır): blok dairesinde salon + bulanık yılbaşı ağacı,
+  ahşap sehpa (onaylanan örnek); pencere pervazı; yemek masası.
 
 ## İçerik açıları (sırayla dönüştür)
 1. **hediye-fikri**: kime, hangi bütçe hissi (fiyat yazmadan), neden güzel.
