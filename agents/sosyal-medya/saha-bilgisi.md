@@ -22,7 +22,7 @@ Her paylaşımı bu bilgilere göre tasarla; patronun düzeltmeleri bu dosyadan 
 ## 3. Hashtag
 - Instagram Aralık 2025'ten beri gönderi başına **en fazla 5 hashtag**'e izin veriyor.
 - Hashtag artık erişim aracı değil; keşif **açıklama metnindeki doğal anahtar kelimelerle** oluyor (Instagram SEO).
-- Kural: **en fazla 3 hashtag**, konuya özel. Asıl iş: metinde ürünü ve ihtiyacı doğal Romence kelimelerle
+- Kural: **en fazla 5 hashtag** (Instagram sınırı), konuya özel. Asıl iş: metinde ürünü ve ihtiyacı doğal Romence kelimelerle
   anlat (ör. "cutii de pizza personalizate", "ambalaje pentru livrare").
 
 ## 4. Link
@@ -80,6 +80,10 @@ Her paylaşımı bu bilgilere göre tasarla; patronun düzeltmeleri bu dosyadan 
 - Format 4:5 veya 1:1 (dikey 4:5 akışta daha çok yer kaplar).
 
 ## 9c. PATRONUN GÖRSEL KURALI (23 Kasım 2026 — en yüksek öncelik)
+- GÜNCELLEME (aynı gün): ambalajshop için patron kendi tasarım dilini seçti → `tasarim-sablonu.md`
+  (Şablon A/B: logo, başlık kurdelesi, fayda ikonları, satış butonu). Aşağıdaki "ürün aynen kalır" kuralı
+  orada da geçerli; "sadece arka plan, yazı yok" yöntemi emmar ve ferroshop için patron yeni stil onaylayana
+  kadar sürer.
 - "Ürün resimleriyle çok oynama." İlk denemede pizza kutusunun açılıp içine pizza konduğu, el eklenen
   kurgulu sahne BEĞENİLMEDİ (baskı kapağın içine düşmüştü, ürün değiştirilmişti).
 - Varsayılan yöntem: **ürün fotoğrafı birebir aynı kalır** (açı, şekil, renk, baskı, yazı); ChatGPT'ye
