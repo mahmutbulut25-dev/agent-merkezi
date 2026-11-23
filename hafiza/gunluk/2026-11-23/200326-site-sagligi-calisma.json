@@ -1,0 +1,15 @@
+{
+  "zaman": "2026-11-23 20:03",
+  "agent": "site-sagligi",
+  "tur": "calisma",
+  "gorev": "gunluk-kontrol",
+  "kaynak": "manuel",
+  "basarili": false,
+  "sure_sn": 2,
+  "rapor": "❌ Site Sağlığı hata verdi: Invalid auth token · Fix external auth token · Invalid Authorization header value from CLAUDE_CODE_OAUTH_TOKEN: it contains a line break at character 80 (110 characters on 2 lines).",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": []
+}
