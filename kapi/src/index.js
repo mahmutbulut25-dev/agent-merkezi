@@ -163,16 +163,62 @@ async function telegramIsle(env, g) {
     }
   }
 
+  // Açık iş isteği mi? ("sosyal medya hazırla", "emmar için paylaşım üret", "siteleri kontrol et")
+  // → Yönetici'yi beklemeden ilgili agent hemen başlar. Soru, ayar, olumsuz cümle → Yönetici'ye gider.
+  const istek = serbestKomutAnla(metin);
+  if (istek) {
+    if ((await durumGetir(env)).durduruldu) return yaz(env, "🔴 Sistem durdurulmuş. Önce DEVAM yazın.");
+    let a = null;
+    try { a = ((await agentlariGetir(env)).agents || {})[istek.agent]; } catch (e) { a = null; }
+    if (a && a.aktif) {
+      const varsayilan = a.takvim && a.takvim[0] ? a.takvim[0].gorev : "manuel";
+      const gorev = kisalt(`${varsayilan} · patronun isteği: "${metin}"`, 300);
+      const ok = await dagit(env, "agent-calistir", { agent: istek.agent, gorev, kaynak: "manuel" });
+      return yaz(env, ok ? `▶️ ${a.ad} başladı.
+İsteğiniz: "${kisalt(metin, 200)}"
+Sonuç birkaç dakika içinde gelecek.`
+                         : "⚠️ Başlatılamadı (GitHub'a ulaşılamadı). Biraz sonra tekrar deneyin.");
+    }
+  }
+
   // Diğer her şey Yönetici'ye gider.
   const ok = await dagit(env, "mesaj", { metin: kisalt(metin, 3000), mesaj_id: m.message_id });
   await yaz(env, ok ? "⏳ Yönetici'ye iletildi, birazdan cevap gelecek."
                     : "⚠️ Mesaj iletilemedi (GitHub'a ulaşılamadı). Biraz sonra tekrar deneyin.");
 }
 
+// --- Serbest yazılı komut tanıma (yapay zekâ değil, sabit kurallar; emin değilse null → Yönetici) ---
+function sadeTr(metin) {
+  return metin.toLocaleLowerCase("tr-TR")
+    .replace(/ı/g, "i").replace(/ş|ș|ş/g, "s").replace(/ğ/g, "g").replace(/ü/g, "u").replace(/ö/g, "o")
+    .replace(/ç/g, "c").replace(/ț|ţ/g, "t").replace(/ă|â/g, "a").replace(/î/g, "i")
+    .normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
+}
+const SERBEST_AGENTLAR = [
+  ["sosyal-medya", /sosyal medya|paylasim|\bpost|instagram|facebook|gonderi/],
+  ["site-sagligi", /site sagli|siteleri? kontrol|site kontrol|siteler(i)? (acik|calisiyor)/],
+  ["seo-analist", /\bseo\b|anahtar kelime|siralama/],
+  ["rakip-takip", /rakip/],
+  ["blog-yazari", /\bblog/],
+];
+const SERBEST_EYLEM = /(hazirla|uret|olustur|calistir|baslat|kontrol et|yaz\b|yazsin|yap\b|yapsin|cikar\b|cikart|getir|bak\b|baksin)/;
+const SERBEST_OLUMSUZ = /(hazirla|uret|olustur|calistir|baslat|yaz|yap|cikar|getir|bak)(ma|me)\w*|durdur|iptal|kapat|sil\b|kaldir|degistir|\bayar|saat|seviye|\baktif|pasif/;
+const SERBEST_SORU = /\?|\bnasil\b|\bne durumda|\bneden\b|\bniye\b|\bkac\b|\bhangi\b|\b(mi|mu)(\b|sin|yim|yiz|dir)|\bne zaman/;
+
+export function serbestKomutAnla(metin) {
+  const s = sadeTr(metin || "").trim();
+  if (!s || s.length > 400) return null;
+  if (SERBEST_SORU.test(s) || SERBEST_OLUMSUZ.test(s) || !SERBEST_EYLEM.test(s)) return null;
+  const bulunan = SERBEST_AGENTLAR.filter(([, re]) => re.test(s)).map(([ad]) => ad);
+  return bulunan.length === 1 ? { agent: bulunan[0] } : null;
+}
+
 const YARDIM_METNI = [
   "🧭 Agent Merkezi",
   "",
   "Normal yazın: mesajınız Yönetici'ye gider ve size cevap verir.",
+  "İş isteklerini de düz yazabilirsiniz, ilgili agent hemen başlar:",
+  "• \"sosyal medya hazırla\" · \"emmar için paylaşım üret\" · \"siteleri kontrol et\"",
   "",
   "Hızlı komutlar:",
   "/durum — sistem durumu ve son çalışmalar",

@@ -70,6 +70,18 @@ Facebook/Instagram bağlantısı kurulana kadar "eğitim modu"ndayız: onaylar k
    `{"tarih": "YYYY-MM-DD", "marka": "...", "urun": "...", "link": "...", "aci": "..."}`
 6. Raporun: marka başına tek satır ("ambalajshop: Noel desenli pizza kutusu — sezon açısı").
 
+## Patron serbest yazarak istediğinde (görev: `... · patronun isteği: "..."`)
+Patron Telegram'a düz yazıyla iş verebilir: "sosyal medya hazırla", "emmar için paylaşım üret",
+"ambalajshop pizza kutusu için paylaşım hazırla", "örnek sosyal medya hazırla". O zaman:
+- Normal akışı (yukarıdaki adımlar, SIFIR HATA kuralları, bekçi) AYNEN uygula; sadece kapsamı isteğe göre daralt.
+- Marka söylediyse sadece o marka; söylemediyse aktif her marka için 1 taslak.
+- Ürün söylediyse ürünü `katalog-<marka>.json` içinde ara (aday listesinde olması gerekmez). Katalogda
+  bulamazsan veya birden fazla ürün uyuyorsa uydurma: taslak hazırlama, raporda hangi ürünleri bulduğunu
+  (en fazla 5, Türkçe kısa adlarıyla) yaz ve patrona hangisini istediğini sor.
+- "örnek / deneme" dese bile taslak gerçek kurallarla hazırlanır; paylaşım yine sadece patron onayıyla olur.
+- İstek sosyal medya dışında bir şeyse (fiyat değiştir, reklam aç, bütçe) yapma; raporda bunun senin işin
+  olmadığını söyle.
+
 ## Onay dosyası biçimi (zorunlu)
 ```json
 {

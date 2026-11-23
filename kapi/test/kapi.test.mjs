@@ -1,7 +1,7 @@
 // Kontrol kapısı testleri — `node --test kapi/test/`
 import { test, beforeEach } from "node:test";
 import assert from "node:assert/strict";
-import kapi, { yerelZaman, gunUyar, saatTiki } from "../src/index.js";
+import kapi, { yerelZaman, gunUyar, saatTiki, serbestKomutAnla } from "../src/index.js";
 
 // --- Sahte KV ---------------------------------------------------------------
 class SahteKV {
@@ -211,4 +211,37 @@ test("nöbetçi: nabız geldiyse alarm yok", async () => {
   await env.KV.put("nabiz:site-sagligi", JSON.stringify({ zaman: new Date("2026-11-23T05:33:00Z").getTime(), basarili: true }));
   await saatTiki(env, new Date("2026-11-23T07:00:00Z"));
   assert.equal(telegramlar().filter((t) => /bitirmedi/.test(t.govde.text || "")).length, 0);
+});
+
+
+test("serbest yazılı iş istekleri tanınır", () => {
+  for (const m of ["sosyal medya hazırla", "Örnek sosyal medya hazırla", "sosyal medya üret", "emmar için paylaşım üret",
+                   "ambalajshop pizza kutusu için instagram gönderisi hazırla", "siteleri kontrol et", "Sosyal medya çalıştır"]) {
+    assert.ok(serbestKomutAnla(m), m);
+  }
+  assert.equal(serbestKomutAnla("sosyal medya hazırla").agent, "sosyal-medya");
+  assert.equal(serbestKomutAnla("siteleri kontrol et").agent, "site-sagligi");
+});
+
+test("soru, ayar ve olumsuz cümle Yönetici'ye kalır", () => {
+  for (const m of ["sosyal medya ne durumda?", "sosyal medya hazırladı mı", "bugün paylaşım hazırlama",
+                   "sosyal medyayı 12:00'ye al", "sosyal medyayı durdur", "sosyal medya paylaşımları nasıl gidiyor",
+                   "selam", "dün ne oldu", "sosyal medya ve blog hazırla", "sosyal medyayı seviye 2 yap"]) {
+    assert.equal(serbestKomutAnla(m), null, m);
+  }
+});
+
+test("serbest iş isteği aktif agent'ı hemen başlatır, pasifse Yönetici'ye gider", async () => {
+  agentsJson.agents["sosyal-medya"].aktif = true;
+  await telegramGonder(ortam(), mesaj("emmar için sosyal medya hazırla"));
+  const d = dispatchler()[0];
+  assert.equal(d.event_type, "agent-calistir");
+  assert.equal(d.client_payload.agent, "sosyal-medya");
+  assert.match(d.client_payload.gorev, /patronun isteği: "emmar için sosyal medya hazırla"/);
+  assert.match(telegramlar().at(-1).govde.text, /Sosyal Medya başladı/);
+
+  cagrilar = [];
+  agentsJson.agents["sosyal-medya"].aktif = false;
+  await telegramGonder(ortam(), mesaj("sosyal medya hazırla"));
+  assert.equal(dispatchler()[0].event_type, "mesaj");
 });
