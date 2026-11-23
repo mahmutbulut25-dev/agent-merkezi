@@ -50,8 +50,8 @@ def _meta_dogrula(e: dict) -> list[str]:
         h.append("metin boş")
     elif len(metin) > 2200:
         h.append("metin 2200 karakteri aşıyor (Instagram sınırı)")
-    elif metin.count("#") > 30:
-        h.append("30'dan fazla hashtag var (Instagram sınırı)")
+    elif len(__import__("re").findall(r"#\w", metin)) > 5:
+        h.append("5'ten fazla hashtag var (Instagram sınırı: 5)")
     if not _https_mi(e.get("foto_url", "")):
         h.append("foto_url https ile başlayan geçerli bir adres olmalı")
     return h

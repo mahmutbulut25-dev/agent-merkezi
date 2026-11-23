@@ -24,7 +24,7 @@ def test_bilinmeyen_tur_reddedilir():
 
 @pytest.mark.parametrize("alan,deger", [
     ("marka", "bilinmeyen"), ("platformlar", ["tiktok"]), ("metin", ""),
-    ("metin", "x" * 2201), ("foto_url", "http://guvensiz.ro/a.jpg"), ("metin", "#a " * 31),
+    ("metin", "x" * 2201), ("foto_url", "http://guvensiz.ro/a.jpg"), ("metin", "#a " * 6),
 ])
 def test_kural_disi_alanlar(alan, deger):
     e = dict(GECERLI, **{alan: deger})
