@@ -1,0 +1,97 @@
+{
+  "_aciklama": "Agent kayıt defteri. seviye: 0=sadece rapor, 1=taslak+onay, 2=otomatik. Saatler Bükreş saatidir ve 15 dakikanın katı olmalıdır (ör. 08:30, 11:00, 20:15). gunler: 'her-gun' veya 'pzt,sal,car,per,cum,cmt,paz'.",
+  "agents": {
+    "yonetici": {
+      "ad": "Yönetici",
+      "gorev": "Ekibi koordine eder; sabah brifingi, haftalık karne, patronun mesajlarına cevap.",
+      "aktif": true,
+      "seviye": 1,
+      "egitim": "agents/yonetici/EGITIM.md",
+      "model": "sonnet",
+      "zaman_asimi_dk": 12,
+      "bildir": "her-zaman",
+      "ek_araclar": [],
+      "hazirlik": [],
+      "takvim": [
+        { "saat": "08:30", "gunler": "her-gun", "gorev": "brifing" },
+        { "saat": "09:00", "gunler": "pzt", "gorev": "haftalik-karne" }
+      ]
+    },
+    "site-sagligi": {
+      "ad": "Site Sağlığı",
+      "gorev": "Sitelerin açık, hızlı ve SSL'inin geçerli olduğunu kontrol eder.",
+      "aktif": true,
+      "seviye": 0,
+      "egitim": "agents/site-sagligi/EGITIM.md",
+      "model": "sonnet",
+      "zaman_asimi_dk": 8,
+      "bildir": "sorun-varsa",
+      "ek_araclar": [],
+      "hazirlik": ["python3 araclar/site_kontrol.py"],
+      "takvim": [
+        { "saat": "07:30", "gunler": "her-gun", "gorev": "gunluk-kontrol" },
+        { "saat": "19:30", "gunler": "her-gun", "gorev": "gunluk-kontrol" }
+      ]
+    },
+    "sosyal-medya": {
+      "ad": "Sosyal Medya",
+      "gorev": "ambalajshop, emmar ve ferroshop Facebook/Instagram paylaşımları.",
+      "aktif": false,
+      "seviye": 1,
+      "egitim": "agents/sosyal-medya/EGITIM.md",
+      "model": "sonnet",
+      "zaman_asimi_dk": 12,
+      "bildir": "her-zaman",
+      "ek_araclar": [],
+      "hazirlik": ["python3 araclar/urun_listesi.py"],
+      "takvim": [
+        { "saat": "09:30", "gunler": "her-gun", "gorev": "gunluk-taslaklar" }
+      ]
+    },
+    "seo-analist": {
+      "ad": "SEO Analisti",
+      "gorev": "Anahtar kelime sıralamalarını takip eder, yükselmek için iş listesi çıkarır.",
+      "aktif": false,
+      "seviye": 0,
+      "egitim": "agents/seo-analist/EGITIM.md",
+      "model": "sonnet",
+      "zaman_asimi_dk": 15,
+      "bildir": "her-zaman",
+      "ek_araclar": [],
+      "hazirlik": ["python3 araclar/gsc.py --gun 28"],
+      "takvim": [
+        { "saat": "10:00", "gunler": "pzt,per", "gorev": "siralama-raporu" }
+      ]
+    },
+    "rakip-takip": {
+      "ad": "Rakip Takip",
+      "gorev": "Rakip sitelerdeki yeni sayfa, ürün ve fiyat değişikliklerini takip eder.",
+      "aktif": false,
+      "seviye": 0,
+      "egitim": "agents/rakip-takip/EGITIM.md",
+      "model": "sonnet",
+      "zaman_asimi_dk": 15,
+      "bildir": "her-zaman",
+      "ek_araclar": [],
+      "hazirlik": ["python3 araclar/rakip_takip.py"],
+      "takvim": [
+        { "saat": "10:30", "gunler": "sal,cum", "gorev": "rakip-raporu" }
+      ]
+    },
+    "blog-yazari": {
+      "ad": "Blog Yazarı",
+      "gorev": "SEO Analisti'nin hedef kelimelerine göre Romence blog yazıları hazırlar.",
+      "aktif": false,
+      "seviye": 1,
+      "egitim": "agents/blog-yazari/EGITIM.md",
+      "model": "sonnet",
+      "zaman_asimi_dk": 20,
+      "bildir": "her-zaman",
+      "ek_araclar": ["WebSearch"],
+      "hazirlik": [],
+      "takvim": [
+        { "saat": "11:00", "gunler": "pzt,car,cum", "gorev": "blog-taslagi" }
+      ]
+    }
+  }
+}

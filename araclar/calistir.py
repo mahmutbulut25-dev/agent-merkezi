@@ -1,0 +1,422 @@
+#!/usr/bin/env python3
+"""Agent Merkezi — Çalıştırıcı.
+
+Her GitHub Actions işinde bu dosya çalışır. Sırası:
+  1. Olayı oku (takvim, patron mesajı, onay sonucu, manuel).
+  2. Kontrol kapısına sor: sistem durdurulmuş mu? (Kapıya ulaşamazsa güvenlik için durur.)
+  3. Hazırlık verilerini topla (araclar/*.py) → calisma/veri/
+  4. Claude'u agent'ın eğitimiyle çalıştır. Claude'un elinde gizli anahtar YOKTUR; sadece dosya okur/yazar.
+  5. İzin dışı dosya değişikliklerini geri al, ayar değişikliklerini denetle.
+  6. Çıktıları işle: onaylar → kapı (Telegram düğmeleri), eylemler → uygula.py, tetikleme → GitHub.
+  7. Raporu Telegram'a gönder, günlüğe yaz, depoya kaydet, kapıya nabız gönder.
+"""
+from __future__ import annotations
+
+import json
+import os
+import shlex
+import shutil
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import ortak as o  # noqa: E402
+import uygula  # noqa: E402
+
+MAKS_ONAY = 10
+MAKS_TETIKLE = 5
+ONAY_SEMASI = """{
+  "baslik": "Kısa başlık (Türkçe)",
+  "ozet": "Patron için Türkçe açıklama: ne, neden, ne zaman",
+  "icerik": "Uygulanacak içerik (ör. Romence paylaşım metni) + altında Türkçe çevirisi",
+  "foto_url": "https://... (varsa)",
+  "eylem": { ...aşağıdaki türlerden biri... }
+}"""
+EYLEM_TURLERI = """- {"tur": "meta_paylas", "marka": "ambalajshop|emmar|ferroshop", "platformlar": ["facebook", "instagram"], "metin": "Romence paylaşım metni (en fazla 2200 karakter, en fazla 30 hashtag)", "foto_url": "https://..."}
+- {"tur": "bilgi"}   ← dış dünyada işlem yok; sadece onay kaydı (ör. blog taslağı onayı)"""
+
+
+# ---------------------------------------------------------------------------
+# Olay
+# ---------------------------------------------------------------------------
+def olay_oku() -> dict:
+    ad = os.environ.get("GITHUB_EVENT_NAME", "")
+    yol = os.environ.get("GITHUB_EVENT_PATH")
+    veri = o.json_oku(Path(yol), {}) if yol else {}
+    if ad == "workflow_dispatch":
+        g = veri.get("inputs", {}) or {}
+        return {"tur": "agent-calistir", "agent": g.get("agent", ""), "gorev": g.get("gorev") or "manuel", "kaynak": "manuel"}
+    if ad == "repository_dispatch":
+        return {"tur": veri.get("action"), **(veri.get("client_payload") or {})}
+    if len(sys.argv) >= 2:  # yerel deneme: python3 araclar/calistir.py site-sagligi
+        return {"tur": "agent-calistir", "agent": sys.argv[1], "gorev": sys.argv[2] if len(sys.argv) > 2 else "manuel", "kaynak": "manuel"}
+    raise SystemExit("Olay bulunamadı")
+
+
+# ---------------------------------------------------------------------------
+# Ana akış
+# ---------------------------------------------------------------------------
+def main() -> int:
+    olay = olay_oku()
+    kapi = o.Kapi()
+    try:
+        durum = kapi.durum()
+    except Exception as e:  # noqa: BLE001
+        o.telegram_gonder(f"⚠️ Çalıştırıcı kontrol kapısına ulaşamadı; güvenlik için iş yapılmadı.\n{e}")
+        return 1
+
+    tur = olay.get("tur")
+    if tur == "onay-sonucu":
+        return onay_sonucu(olay, kapi, durum)
+    if tur == "mesaj":
+        return agent_calistir("yonetici", "patron-mesaji", "telegram", kapi, durum, mesaj=olay.get("metin", ""))
+    if tur == "agent-calistir":
+        return agent_calistir(olay.get("agent", ""), olay.get("gorev", "manuel"), olay.get("kaynak", "?"), kapi, durum)
+    o.telegram_gonder(f"⚠️ Bilinmeyen olay türü: {tur}")
+    return 1
+
+
+def agent_calistir(ad, gorev, kaynak, kapi, durum, mesaj=None, duzeltme=None) -> int:
+    kayit = o.agents_yukle()
+    a = kayit.get("agents", {}).get(ad)
+    if not a:
+        o.telegram_gonder(f"⚠️ '{ad}' adında agent yok (görev: {gorev}).")
+        return 1
+
+    patron_istegi = mesaj is not None or duzeltme is not None or kaynak == "manuel"
+    if durum.get("durduruldu") and mesaj is None:
+        o.gunluk_yaz({"agent": ad, "tur": "atlandi", "gorev": gorev, "neden": "sistem durduruldu"})
+        o.kaydet_ve_gonder(f"{ad}: atlandı (durduruldu)", ["hafiza"])
+        return 0
+    if not a.get("aktif") and not patron_istegi:
+        o.gunluk_yaz({"agent": ad, "tur": "atlandi", "gorev": gorev, "neden": "agent pasif"})
+        o.kaydet_ve_gonder(f"{ad}: atlandı (pasif)", ["hafiza"])
+        return 0
+
+    calisma_hazirla()
+    if ad == "yonetici":
+        o.json_yaz(o.VERI / "kapi_durum.json", durum)
+    hazirlik_hatalari = hazirlik_calistir(ad, a)
+
+    istem = istem_olustur(ad, a, gorev, kaynak, mesaj, duzeltme, hazirlik_hatalari)
+    baslangic = time.time()
+    sonuc = claude_calistir(a, istem)
+    sure = round(time.time() - baslangic)
+
+    notlar: list[str] = []
+    geri_alinan = o.izinsiz_degisiklikleri_geri_al(izinli_yollar(ad))
+    if geri_alinan:
+        notlar.append("🛡 İzin dışı dosya değişiklikleri geri alındı: " + ", ".join(geri_alinan[:5]))
+    if ad == "yonetici":
+        notlar += ayar_kontrol(kayit, patron_istegi=mesaj is not None)
+
+    ciktilar = ciktilari_isle(ad, a, kapi, durum)
+    rapor = sonuc["metin"].strip()
+    basarili = not sonuc["hata"]
+
+    bildir = a.get("bildir", "her-zaman")
+    sorun = (not basarili) or rapor.startswith("⚠") or bool(ciktilar["hatalar"]) or bool(notlar)
+    if mesaj is not None or duzeltme is not None or kaynak == "manuel" or bildir == "her-zaman" \
+            or (bildir == "sorun-varsa" and sorun):
+        o.telegram_gonder(rapor_hazirla(ad, a, rapor, ciktilar, notlar, basarili))
+
+    o.gunluk_yaz({
+        "agent": ad, "tur": "calisma", "gorev": gorev, "kaynak": kaynak, "basarili": basarili,
+        "sure_sn": sure, "rapor": rapor[:2000], "onaylar": ciktilar["onaylar"], "eylemler": ciktilar["eylemler"],
+        "tetiklenen": ciktilar["tetiklenen"], "hatalar": ciktilar["hatalar"] + hazirlik_hatalari,
+        "notlar": notlar,
+    })
+    o.kaydet_ve_gonder(f"{a['ad']}: {gorev}", ["hafiza", "config/agents.json"])
+    if kaynak == "takvim":
+        try:
+            kapi.nabiz(ad, basarili, gorev, rapor[:300])
+        except Exception as e:  # noqa: BLE001
+            print(f"nabız gönderilemedi: {e}", file=sys.stderr)
+    return 0
+
+
+# ---------------------------------------------------------------------------
+# Onay sonucu
+# ---------------------------------------------------------------------------
+def onay_sonucu(olay, kapi, durum) -> int:
+    onay_id, karar = olay.get("onay_id"), olay.get("karar")
+    try:
+        kayit = kapi.onay_getir(onay_id)
+    except Exception as e:  # noqa: BLE001
+        o.telegram_gonder(f"⚠️ Onay kaydı okunamadı ({onay_id}): {e}")
+        return 1
+    ad = kayit.get("agent", "bilinmeyen")
+    geri_bildirim = {"onay_id": onay_id, "baslik": kayit.get("baslik"), "zaman": o.zaman_bilgisi()["tarih"]}
+
+    if karar == "evet":
+        if kayit.get("durum") != "onaylandi":
+            o.telegram_gonder(f"⚠️ '{kayit.get('baslik')}' onaylı görünmüyor (durum: {kayit.get('durum')}); uygulanmadı.")
+            return 1
+        if durum.get("durduruldu"):
+            kapi.onay_sonuc(onay_id, "bekletildi", "sistem durduruldu")
+            o.telegram_gonder(f"⏸ '{kayit.get('baslik')}' uygulanmadı çünkü sistem durdurulmuş.")
+            return 0
+        try:
+            aciklama = uygula.uygula(kayit.get("eylem"))
+            kapi.onay_sonuc(onay_id, "uygulandi", aciklama)
+            o.telegram_gonder(f"✅ Uygulandı: {kayit.get('baslik')}\n{aciklama}")
+            geri_bildirim["karar"] = "onaylandi"
+        except Exception as e:  # noqa: BLE001
+            kapi.onay_sonuc(onay_id, "hata", str(e))
+            o.telegram_gonder(f"❌ Uygulanamadı: {kayit.get('baslik')}\nSebep: {e}")
+            geri_bildirim["karar"] = "onaylandi-ama-hata"
+            geri_bildirim["hata"] = str(e)[:300]
+    elif karar == "hayir":
+        geri_bildirim.update(karar="reddedildi", icerik=str(kayit.get("icerik", ""))[:600])
+    elif karar == "duzelt":
+        geri_bildirim.update(karar="duzeltme-istendi", not_=olay.get("not", ""))
+    else:
+        o.telegram_gonder(f"⚠️ Bilinmeyen onay kararı: {karar}")
+        return 1
+
+    # Öğrenme döngüsü: patronun her kararı agent'ın hafızasına yazılır.
+    gb_yolu = o.HAFIZA / ad / "geri-bildirim.jsonl"
+    gb_yolu.parent.mkdir(parents=True, exist_ok=True)
+    with gb_yolu.open("a", encoding="utf-8") as f:
+        f.write(json.dumps({k.rstrip("_"): v for k, v in geri_bildirim.items()}, ensure_ascii=False) + "\n")
+    o.gunluk_yaz({"agent": ad, "tur": "onay", **{k.rstrip("_"): v for k, v in geri_bildirim.items()}})
+    o.kaydet_ve_gonder(f"{ad}: onay {geri_bildirim['karar']}", ["hafiza"])
+
+    if karar == "duzelt":
+        return agent_calistir(ad, "duzeltme", "onay", kapi, durum, duzeltme={
+            "onceki_onay_id": onay_id,
+            "baslik": kayit.get("baslik"), "ozet": kayit.get("ozet"), "icerik": kayit.get("icerik"),
+            "foto_url": kayit.get("foto_url"), "eylem": kayit.get("eylem"),
+            "patronun_notu": olay.get("not", ""),
+        })
+    return 0
+
+
+# ---------------------------------------------------------------------------
+# Hazırlık
+# ---------------------------------------------------------------------------
+def calisma_hazirla() -> None:
+    shutil.rmtree(o.CALISMA, ignore_errors=True)
+    for k in (o.VERI, o.CIKTI / "onaylar", o.CIKTI / "eylemler", o.CIKTI / "tetikle"):
+        k.mkdir(parents=True, exist_ok=True)
+
+
+def hazirlik_calistir(ad: str, a: dict) -> list[str]:
+    hatalar = []
+    for komut in a.get("hazirlik") or []:
+        if not komut.startswith("python3 araclar/"):
+            hatalar.append(f"izin verilmeyen hazırlık komutu: {komut}")
+            continue
+        try:
+            r = subprocess.run(shlex.split(komut), cwd=o.KOK, capture_output=True, text=True, timeout=300,
+                               env={**os.environ, "AGENT_ADI": ad})
+            if r.returncode != 0:
+                hatalar.append(f"{komut}: {(r.stderr or r.stdout)[-400:].strip()}")
+        except subprocess.TimeoutExpired:
+            hatalar.append(f"{komut}: 5 dakikada bitmedi")
+    if hatalar:
+        (o.VERI / "hazirlik-hatalari.txt").write_text("\n".join(hatalar), encoding="utf-8")
+    return hatalar
+
+
+def izinli_yollar(ad: str) -> list[str]:
+    if ad == "yonetici":
+        return ["config/agents.json", "hafiza/yonetici/"]
+    return [f"hafiza/{ad}/"]
+
+
+# ---------------------------------------------------------------------------
+# İstem
+# ---------------------------------------------------------------------------
+def istem_olustur(ad, a, gorev, kaynak, mesaj, duzeltme, hazirlik_hatalari) -> str:
+    z = o.zaman_bilgisi()
+    seviye = a.get("seviye", 0)
+    veri_dosyalari = sorted(p.name for p in o.VERI.glob("*") if p.is_file())
+    hafiza_klasoru = o.HAFIZA / ad
+    hafiza_dosyalari = sorted(str(p.relative_to(o.KOK)) for p in hafiza_klasoru.rglob("*") if p.is_file()) \
+        if hafiza_klasoru.exists() else []
+
+    b = [
+        f"Sen \"{a['ad']}\" agent'ısın (kod adı: {ad}).",
+        f"Yetki seviyen: {seviye} — {o.SEVIYE_ACIKLAMA[seviye]}.",
+        f"Şu an: {z['tarih']} {z['saat']} (Bükreş), {z['gun']}.",
+        f"Görev: {gorev}  (tetikleyen: {kaynak})",
+        "",
+        "Önce CLAUDE.md (anayasa) ve eğitim talimatlarına göre hareket et.",
+        f"Hazırlık verileri (calisma/veri/): {', '.join(veri_dosyalari) or 'yok'}",
+    ]
+    if hazirlik_hatalari:
+        b.append("⚠️ Bazı veriler toplanamadı (calisma/veri/hazirlik-hatalari.txt). Raporunda belirt.")
+    b.append(f"Kalıcı hafızan ({hafiza_klasoru.relative_to(o.KOK)}/): {', '.join(hafiza_dosyalari[-30:]) or 'henüz boş'}")
+    b.append("Patronun geçmiş kararları hafızandaki geri-bildirim.jsonl dosyasındadır; varsa mutlaka oku ve ondan öğren.")
+
+    if mesaj is not None:
+        b += ["", "PATRONUN TELEGRAM MESAJI:", '"""', mesaj, '"""',
+              "Bu mesaja cevap ver. Cevabın doğrudan patrona gidecek."]
+    if duzeltme is not None:
+        b += ["", "DÜZELTME İSTENDİ. Patron önceki taslağını şu notla geri çevirdi:",
+              json.dumps(duzeltme, ensure_ascii=False, indent=2),
+              "Nota göre taslağı yeniden hazırla ve yeniden onaya sun. Notta öğrendiğin genel bir kural varsa "
+              "hafızandaki ogrenilenler.md dosyasına ekle."]
+
+    b += ["", "ÇIKTI SÖZLEŞMESİ",
+          "- Son cevabın = patrona Telegram'dan gidecek rapor. Türkçe, kısa, düz metin."]
+    if seviye >= 1:
+        b += ["- Onaya sunulacak her iş için calisma/cikti/onaylar/ klasörüne AYRI bir JSON dosyası yaz:",
+              ONAY_SEMASI, "  İzinli eylem türleri:", EYLEM_TURLERI,
+              f"- Bir çalışmada en fazla {MAKS_ONAY} onay."]
+    else:
+        b.append("- Seviye 0'sın: onay veya eylem dosyası YAZMA. Sadece rapor ver.")
+    if seviye >= 2:
+        b.append('- Doğrudan uygulanacak iş: calisma/cikti/eylemler/<ad>.json → {"aciklama": "...", "eylem": {...}}')
+    if ad == "yonetici":
+        b += ["- Başka bir agent'ı çalıştırmak için: calisma/cikti/tetikle/<ad>.json → "
+              '{"agent": "kod-adi", "gorev": "görev adı veya kısa talimat"}',
+              "- Ayar değişikliği için config/agents.json dosyasını düzenleyebilirsin (yapıyı bozma). "
+              "Yetki yükselten değişiklikler sadece patron açıkça istediyse kabul edilir."]
+    return "\n".join(b)
+
+
+# ---------------------------------------------------------------------------
+# Claude
+# ---------------------------------------------------------------------------
+def claude_calistir(a: dict, istem: str) -> dict:
+    egitim = (o.KOK / a["egitim"]).read_text(encoding="utf-8")
+    araclar = ["Read", "Glob", "Grep", "Write", "Edit"] + list(a.get("ek_araclar") or [])
+    komut = [
+        "claude", "-p",
+        "--allowedTools", ",".join(araclar),
+        "--output-format", "json",
+        "--permission-mode", "dontAsk",
+        "--no-session-persistence",
+        "--append-system-prompt", egitim,
+    ]
+    if a.get("model"):
+        komut += ["--model", a["model"]]
+    dk = int(a.get("zaman_asimi_dk", 10))
+    try:
+        r = subprocess.run(komut, input=istem, cwd=o.KOK, capture_output=True, text=True,
+                           timeout=dk * 60, env=o.claude_ortami())
+    except subprocess.TimeoutExpired:
+        return {"hata": True, "metin": f"❌ {a['ad']} {dk} dakikada bitiremedi (zaman aşımı)."}
+    except FileNotFoundError:
+        return {"hata": True, "metin": "❌ Claude Code kurulu değil (npm install -g @anthropic-ai/claude-code)."}
+    return claude_ciktisini_coz(r.stdout, r.stderr, r.returncode, a["ad"])
+
+
+def claude_ciktisini_coz(stdout: str, stderr: str, kod: int, ad: str) -> dict:
+    veri = None
+    for satir in reversed((stdout or "").strip().splitlines()):
+        try:
+            veri = json.loads(satir)
+            break
+        except json.JSONDecodeError:
+            continue
+    if isinstance(veri, dict) and "result" in veri:
+        hata = bool(veri.get("is_error")) or veri.get("subtype") not in (None, "success")
+        metin = str(veri.get("result") or "").strip() or "(agent boş cevap verdi)"
+        return {"hata": hata, "metin": (f"❌ {ad} hata verdi: " + metin) if hata else metin}
+    ayrinti = (stderr or stdout or "").strip()[-600:]
+    return {"hata": True, "metin": f"❌ {ad} çalıştırılamadı (çıkış kodu {kod}).\n{ayrinti}"}
+
+
+# ---------------------------------------------------------------------------
+# Denetim ve çıktılar
+# ---------------------------------------------------------------------------
+def ayar_kontrol(eski: dict, patron_istegi: bool) -> list[str]:
+    yeni = o.agents_yukle()
+    if yeni == eski:
+        return []
+    hatalar = o.agents_dogrula(yeni)
+    if hatalar:
+        o.git("checkout", "--", "config/agents.json", kontrol=False)
+        return ["⚠️ Ayar değişikliği geçersizdi, geri alındı:\n- " + "\n- ".join(hatalar[:5])]
+    fark, yukseltme = o.agents_farki(eski, yeni)
+    if yukseltme and not patron_istegi:
+        o.git("checkout", "--", "config/agents.json", kontrol=False)
+        return ["🛡 Yönetici patron isteği olmadan yetki yükseltmeye çalıştı; geri alındı:\n" + "\n".join(fark)]
+    return ["🛠 Ayar değişikliği:\n" + "\n".join(fark)] if fark else []
+
+
+def ciktilari_isle(ad: str, a: dict, kapi, durum) -> dict:
+    s = {"onaylar": [], "eylemler": [], "tetiklenen": [], "hatalar": []}
+    seviye = a.get("seviye", 0)
+
+    for i, dosya in enumerate(sorted((o.CIKTI / "onaylar").glob("*.json"))):
+        if seviye < 1:
+            s["hatalar"].append(f"{dosya.name}: seviye 0 onay sunamaz")
+            continue
+        if i >= MAKS_ONAY:
+            s["hatalar"].append(f"en fazla {MAKS_ONAY} onay; fazlası atlandı")
+            break
+        try:
+            g = json.loads(dosya.read_text(encoding="utf-8"))
+            eylem = g.get("eylem")
+            h = uygula.dogrula(eylem)
+            if h:
+                raise ValueError("; ".join(h))
+            onay_id = kapi.onay_olustur({
+                "agent": ad, "agent_ad": a["ad"], "baslik": g.get("baslik") or dosya.stem,
+                "ozet": g.get("ozet", ""), "icerik": g.get("icerik", ""),
+                "foto_url": g.get("foto_url") or (eylem or {}).get("foto_url"),
+                "eylem": eylem, "kaynak_dosya": dosya.name,
+            })
+            s["onaylar"].append(f"{g.get('baslik') or dosya.stem} [{onay_id}]")
+        except Exception as e:  # noqa: BLE001
+            s["hatalar"].append(f"{dosya.name}: {e}")
+
+    for dosya in sorted((o.CIKTI / "eylemler").glob("*.json")):
+        if seviye < 2:
+            s["hatalar"].append(f"{dosya.name}: doğrudan eylem için seviye 2 gerekli; uygulanmadı")
+            continue
+        if durum.get("durduruldu"):
+            s["hatalar"].append(f"{dosya.name}: sistem durdurulmuş; uygulanmadı")
+            continue
+        try:
+            g = json.loads(dosya.read_text(encoding="utf-8"))
+            s["eylemler"].append(f"{g.get('aciklama', dosya.stem)} → {uygula.uygula(g.get('eylem'))}")
+        except Exception as e:  # noqa: BLE001
+            s["hatalar"].append(f"{dosya.name}: {e}")
+
+    tetik = sorted((o.CIKTI / "tetikle").glob("*.json"))
+    if tetik and ad != "yonetici":
+        s["hatalar"].append("sadece Yönetici başka agent'ı tetikleyebilir")
+        tetik = []
+    agents = o.agents_yukle().get("agents", {})
+    for dosya in tetik[:MAKS_TETIKLE]:
+        try:
+            g = json.loads(dosya.read_text(encoding="utf-8"))
+            hedef = g.get("agent")
+            if hedef not in agents or hedef == "yonetici":
+                raise ValueError(f"geçersiz hedef agent: {hedef}")
+            if durum.get("durduruldu"):
+                raise ValueError("sistem durdurulmuş")
+            if not o.github_dagit("agent-calistir", {"agent": hedef, "gorev": str(g.get("gorev", "manuel"))[:300], "kaynak": "manuel"}):
+                raise RuntimeError("GitHub tetiklemeyi kabul etmedi")
+            s["tetiklenen"].append(f"{agents[hedef]['ad']} ({g.get('gorev', 'manuel')})")
+        except Exception as e:  # noqa: BLE001
+            s["hatalar"].append(f"{dosya.name}: {e}")
+    return s
+
+
+def rapor_hazirla(ad, a, rapor, c, notlar, basarili) -> str:
+    ikon = "🧭" if ad == "yonetici" else ("🤖" if basarili else "❌")
+    p = [f"{ikon} {a['ad']}", "", rapor]
+    if c["onaylar"]:
+        p += ["", f"📥 Onayınıza sunuldu ({len(c['onaylar'])}): ayrı mesajlarda düğmeleriyle geliyor."]
+    if c["eylemler"]:
+        p += ["", "✅ Uygulandı:"] + [f"• {x}" for x in c["eylemler"]]
+    if c["tetiklenen"]:
+        p += ["", "▶️ Başlatıldı:"] + [f"• {x}" for x in c["tetiklenen"]]
+    if c["hatalar"]:
+        p += ["", "⚠️ İşlenemeyen çıktılar:"] + [f"• {x}" for x in c["hatalar"][:6]]
+    if notlar:
+        p += [""] + notlar
+    return "\n".join(p)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

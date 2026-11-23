@@ -1,0 +1,75 @@
+#!/usr/bin/env python3
+"""Hazırlık: rakip sitelerdeki değişiklikleri bulur → calisma/veri/rakip-degisiklikler.json
+
+- Sitemap'i okur, önceki taramayla karşılaştırır: yeni eklenen / kaldırılan sayfalar.
+- "izlenecek_sayfalar" listesindeki sayfaların başlık ve fiyatını okur, değişeni bildirir.
+Önceki tarama hafiza/rakip-takip/ klasöründe saklanır.
+"""
+from __future__ import annotations
+
+import re
+import sys
+from pathlib import Path
+
+import requests
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import ortak as o  # noqa: E402
+from urun_listesi import sitemap_urlleri  # noqa: E402
+
+UA = "Mozilla/5.0 (compatible; AgentMerkezi/1.0)"
+HAF = o.HAFIZA / "rakip-takip"
+
+
+def dosya_adi(ad: str) -> str:
+    return re.sub(r"[^a-z0-9-]+", "-", ad.lower()).strip("-") or "rakip"
+
+
+def sayfa_ozeti(url: str) -> dict:
+    try:
+        h = requests.get(url, timeout=20, headers={"User-Agent": UA}).text
+    except Exception as e:  # noqa: BLE001
+        return {"hata": str(e)[:150]}
+    baslik = re.search(r"<title[^>]*>(.*?)</title>", h, re.I | re.S)
+    fiyat = re.search(r'(?:product:price:amount["\'][^>]+content=["\']|"price"\s*:\s*"?)([\d.,]+)', h)
+    return {"baslik": baslik.group(1).strip()[:150] if baslik else "", "fiyat": fiyat.group(1) if fiyat else ""}
+
+
+def main() -> int:
+    rakipler = o.json_oku(o.KOK / "config" / "rakipler.json", {}).get("rakipler", [])
+    rakipler = [r for r in rakipler if r.get("site") and "ornek-rakip" not in r["site"]]
+    if not rakipler:
+        (o.VERI / "rakip-NOT.txt").write_text("config/rakipler.json henüz doldurulmadı.", encoding="utf-8")
+        print("Rakip listesi boş.")
+        return 0
+
+    rapor = []
+    for r in rakipler:
+        ad = dosya_adi(r.get("ad", r["site"]))
+        onceki = o.json_oku(HAF / f"{ad}.json", {"urller": [], "sayfalar": {}})
+        urller = sorted(set(sitemap_urlleri(r["site"]))) if r.get("sitemap", True) else []
+        ilk_tarama = not onceki["urller"]
+        yeni = sorted(set(urller) - set(onceki["urller"])) if urller else []
+        kaldirilan = sorted(set(onceki["urller"]) - set(urller)) if urller else []
+
+        sayfalar, degisenler = {}, []
+        for u in r.get("izlenecek_sayfalar", [])[:50]:
+            s = sayfa_ozeti(u)
+            sayfalar[u] = s
+            e = onceki["sayfalar"].get(u)
+            if e and (e.get("fiyat") != s.get("fiyat") or e.get("baslik") != s.get("baslik")):
+                degisenler.append({"url": u, "onceki": e, "simdi": s})
+
+        o.json_yaz(HAF / f"{ad}.json", {"urller": urller or onceki["urller"], "sayfalar": sayfalar or onceki["sayfalar"]})
+        rapor.append({
+            "rakip": r.get("ad"), "marka": r.get("marka"), "site": r["site"], "ilk_tarama": ilk_tarama,
+            "toplam_sayfa": len(urller), "yeni_sayfalar": [] if ilk_tarama else yeni[:100],
+            "kaldirilan_sayfalar": [] if ilk_tarama else kaldirilan[:100], "degisen_sayfalar": degisenler,
+        })
+    o.json_yaz(o.VERI / "rakip-degisiklikler.json", {"zaman": o.zaman_bilgisi(), "rakipler": rapor})
+    print(f"{len(rapor)} rakip tarandı.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

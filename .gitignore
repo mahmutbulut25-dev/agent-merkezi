@@ -1,0 +1,9 @@
+calisma/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+.wrangler/
+.dev.vars
+*.json.key
+gsc-hesap.json

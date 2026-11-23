@@ -1,0 +1,20 @@
+# Agent Merkezi — Kontrol Kapısı
+# Gizli değerler buraya YAZILMAZ. Şu komutlarla girilir:
+#   npx wrangler secret put TELEGRAM_BOT_TOKEN
+#   npx wrangler secret put KAPI_SECRET
+#   npx wrangler secret put GITHUB_TOKEN
+
+name = "agent-merkezi-kapi"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[triggers]
+crons = ["*/15 * * * *"]
+
+[[kv_namespaces]]
+binding = "KV"
+id = "BURAYA_KV_ID_GELECEK"
+
+[vars]
+GITHUB_REPO = "GITHUB_KULLANICI_ADI/agent-merkezi"
+TELEGRAM_CHAT_ID = ""

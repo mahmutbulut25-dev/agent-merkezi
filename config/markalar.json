@@ -1,0 +1,32 @@
+{
+  "_aciklama": "Markalar ve siteleri. Gizli bilgi (jeton, şifre) bu dosyaya ASLA yazılmaz; onlar GitHub Secrets'tadır. urun_feed: Google Merchant XML feed adresi (varsa). gsc_mulk: Search Console mülkü, ör. 'sc-domain:ambalajshop.ro'.",
+  "markalar": {
+    "ambalajshop": {
+      "ad": "AmbalajShop.ro",
+      "site": "https://ambalajshop.ro",
+      "kitle": "B2B: pizzacı, fast-food, restoran, pastane, kafe, catering, otel",
+      "dil": "ro",
+      "urun_feed": "",
+      "gsc_mulk": "",
+      "aktif": true
+    },
+    "emmar": {
+      "ad": "Emmar.ro",
+      "site": "https://emmar.ro",
+      "kitle": "B2C: Noel, hediye, parti ve ev ürünleri",
+      "dil": "ro",
+      "urun_feed": "",
+      "gsc_mulk": "",
+      "aktif": true
+    },
+    "ferroshop": {
+      "ad": "Ferroshop.ro",
+      "site": "https://ferroshop.ro",
+      "kitle": "Ustalar, firmalar ve bireysel: tesisat, hırdavat, el aletleri, bahçe",
+      "dil": "ro",
+      "urun_feed": "",
+      "gsc_mulk": "",
+      "aktif": true
+    }
+  }
+}

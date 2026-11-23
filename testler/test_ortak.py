@@ -1,0 +1,71 @@
+import copy
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "araclar"))
+
+import ortak as o  # noqa: E402
+
+
+def test_gercek_ayar_dosyasi_gecerli():
+    assert o.agents_dogrula(o.agents_yukle()) == []
+
+
+def test_hatali_saat_ve_seviye_yakalanir():
+    k = copy.deepcopy(o.agents_yukle())
+    a = k["agents"]["site-sagligi"]
+    a["seviye"] = 5
+    a["takvim"][0]["saat"] = "07:20"
+    a["takvim"][0]["gunler"] = "pazartesi"
+    hatalar = " ".join(o.agents_dogrula(k))
+    assert "seviye" in hatalar and "15 dakikanın" in hatalar and "günleri" in hatalar
+
+
+def test_hazirlik_komutu_kisitli():
+    k = copy.deepcopy(o.agents_yukle())
+    k["agents"]["site-sagligi"]["hazirlik"] = ["curl http://kotu.site"]
+    assert any("hazırlık" in h for h in o.agents_dogrula(k))
+
+
+def test_fark_yetki_yukseltmesini_tanir():
+    eski = o.agents_yukle()
+    yeni = copy.deepcopy(eski)
+    yeni["agents"]["site-sagligi"]["seviye"] = 2
+    satirlar, yukseltme = o.agents_farki(eski, yeni)
+    assert yukseltme and any("0 → 2" in s for s in satirlar)
+
+
+def test_fark_takvim_degisikligi_yukseltme_degil():
+    eski = o.agents_yukle()
+    yeni = copy.deepcopy(eski)
+    yeni["agents"]["site-sagligi"]["takvim"][0]["saat"] = "08:00"
+    satirlar, yukseltme = o.agents_farki(eski, yeni)
+    assert not yukseltme and any("takvim" in s for s in satirlar)
+
+
+def test_fark_pasif_yapmak_yukseltme_degil():
+    eski = o.agents_yukle()
+    yeni = copy.deepcopy(eski)
+    yeni["agents"]["site-sagligi"]["aktif"] = False
+    _, yukseltme = o.agents_farki(eski, yeni)
+    assert not yukseltme
+
+
+def test_parcala_uzun_mesaj():
+    metin = "\n".join(f"satır {i} " + "x" * 50 for i in range(300))
+    parcalar = o.parcala(metin)
+    assert len(parcalar) > 1 and all(len(p) <= 3900 for p in parcalar)
+
+
+def test_claude_ortaminda_gizli_yok(monkeypatch):
+    monkeypatch.setenv("KAPI_SECRET", "gizli")
+    monkeypatch.setenv("META_HESAPLAR", "{}")
+    monkeypatch.setenv("CLAUDE_CODE_OAUTH_TOKEN", "jeton")
+    ortam = o.claude_ortami()
+    assert "KAPI_SECRET" not in ortam and "META_HESAPLAR" not in ortam
+    assert ortam["CLAUDE_CODE_OAUTH_TOKEN"] == "jeton"
+
+
+def test_tum_egitim_dosyalari_var():
+    for ad, a in o.agents_yukle()["agents"].items():
+        assert (o.KOK / a["egitim"]).is_file(), ad

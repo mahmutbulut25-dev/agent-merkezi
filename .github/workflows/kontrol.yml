@@ -1,0 +1,31 @@
+name: Kalite Kontrol
+
+# Depoya yapılan her değişiklikte: testler, ayar doğrulaması ve kapı kodunun sözdizimi.
+# Kırmızı (başarısız) görünüyorsa değişiklik bir şeyi bozmuş demektir.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Ayar doğrulama
+        run: python3 araclar/ortak.py dogrula
+      - name: Python testleri
+        run: python3 -m pytest -q testler
+      - name: Kapı testleri
+        run: node --test kapi/test/*.test.mjs

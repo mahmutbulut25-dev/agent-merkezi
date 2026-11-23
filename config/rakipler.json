@@ -1,0 +1,12 @@
+{
+  "_aciklama": "Takip edilecek rakipler. Her rakip için site ve (varsa) sitemap adresi. Rakip Takip agent'ı aktif edilmeden önce bu listeyi doldurun.",
+  "rakipler": [
+    {
+      "marka": "ambalajshop",
+      "ad": "ORNEK-RAKIP",
+      "site": "https://ornek-rakip.ro",
+      "sitemap": "https://ornek-rakip.ro/sitemap.xml",
+      "izlenecek_sayfalar": []
+    }
+  ]
+}
