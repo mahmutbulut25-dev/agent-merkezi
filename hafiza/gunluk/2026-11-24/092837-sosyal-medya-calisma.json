@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-11-24 09:28",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "Bugünün AmbalajShop (11:00) ve Emmar (19:30) taslaklarını çerçeveli reklam şablonuyla yeniden hazırla (önceki AmbalajShop taslağı görselsiz gitmişti, Emmar Bekçide kalmıştı). Ferroshop bugün tamam, ona dokunma. Ürün seçimini sabah seçtiğin ürünlerle (AmbalajShop: lingură din fibră lemnoasă + șervețel seti; Emmar: brad artificial pliabil 180 cm) koru. Görsel yazılarında ürün başlığı, kategori ve onaylı metinleri kullan.",
+  "kaynak": "?",
+  "basarili": true,
+  "sure_sn": 72,
+  "rapor": "Bugünün AmbalajShop ve Emmar taslaklarını çerçeveli reklam şablonuyla yeniden hazırladım. Ürünler aynı kaldı. Bekçiyi çalıştıramadım, kuralları elle kontrol ettim. Görseller de henüz üretilmedi, onları çalıştırıcı üretecek.\n\n📦 AmbalajShop, yayın 11:00: Set lingură din fibră lemnoasă + șervețel, 100 buc.\n- Fiyat rozeti: \"Doar 27,98 RON, TVA inclus, set 100 buc.\"\n- Kategori şeridi: \"Tacâmuri\" (katalogdaki kategori adı).\n- Fayda ikonları ürün verisinden: lingură din fibră lemnoasă, șervețel inclus, pachet de 100 buc.\n- Köşedeki uygulama fotoğrafı: paket servis çorba kabının yanında kaşık ve peçete.\n\n🎄 Emmar, yayın 19:30: Brad artificial pliabil 180 cm, 150 LED.\n- Fiyat rozeti: \"Doar 534,99 RON, TVA inclus\". Fiyat 1 ağaç için.\n- Kategori şeridi: \"Crăciun\" / \"Brazi artificiali și accesorii\".\n- İkonlar: pliabil, 150 LED-uri lumină albă, 8 jocuri de lumini, temporizator.\n- Köşedeki uygulama fotoğrafı: ışıklı ağaç, salon köşesi.\n- Metinden \"Livrare rapidă\" satırını çıkardım, çünkü Emmar marka dosyasında yok. Mesajı görselde de kullanmadım.\n\nHer iki görselde de ürün alanı boş bırakılıyor. Çalıştırıcı oraya sitedeki gerçek fotoğrafı koyacak. Ürün verisinde olmayan hiçbir yazı veya sayı girmedi. İki üründe de doğrulanamayan ölçü/ağırlık gibi bilgiler paylaşıma girmedi.\n\nÜrün bilgi kartlarını taslakların içine yazdım. `urun-bilgi` dosyalarına yeni satır eklemedim, çünkü fiyatlar değişmedi.\n\nFerroshop'a dokunmadım.\n\nKarar: iki taslağı onaylıyor musun, yoksa değiştirmek istediğin bir şey var mı?",
+  "onaylar": [
+    "AmbalajShop · Set lingură din fibră lemnoasă + șervețel, 100 buc [cbbccd01]",
+    "Emmar · Brad artificial pliabil 180 cm, 150 LED [4a6255f2]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=194sn deneme=2 gecti=False atlandi=None sorunlar=['Ana ürünün arkasında yapay zekânın çizdiği ikinci bir kaşık kalıntısı var (üst kısımda, gerçek kaşığın arkasından taşıyor).', 'Ürünün sol ve sağında yatay kırmızı/sarı bulanık çizgi ve renk şeritleri var. Bunlar ürünün arka plan kalıntısı, ürün doğal oturmuyor.', 'Bulanık şeritler fiyat rozetinin altına ve ürünün arkasına taşmış, görüntü kirli ve bozuk duruyor.', 'Ürünün altında yapay gölge ve leke var, gerçek fotoğrafta yok.', 'Yazılar (Tacâmuri, Lingură din fibră lemnoasă + Șervețel, Doar, 27,98, RON, TVA inclus, s",
+    "görsel [emmar]: süre=159sn deneme=2 gecti=False atlandi=None sorunlar=['Ürünün arkasında ve solunda bulanık, dikdörtgen biçimli kırmızı/pembe/beyaz bir gölge-leke kalıntısı var. Yapay zekânın çizdiği ikinci bir ürünün ya da yerleştirme artığı gibi duruyor, ürün doğal oturmuyor.', 'Ürünün alt kısmı gerçek fotoğrafa göre çok daha geniş ve etek gibi çizilmiş. Gerçek üründe alt kısım dar ve ince, burada ise yayvan bir taban var. Ürünün şekli değişmiş olabilir, doğrulanamadı.', 'Yazılar tek tek okundu ve beklenen listeyle uyumlu görünüyor (Crăciun, Brazi artificiali și accesorii, 534,99, RON, TVA i"
+  ]
+}
