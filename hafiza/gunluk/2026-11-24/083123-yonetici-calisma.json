@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-11-24 08:31",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "brifing",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 20,
+  "rapor": "⚠️ 2 konu dikkat istiyor\n\nSorunlar:\n• SEO Uzmanı: AmbalajShop ve Emmar'ın llms.txt dosyası yurt dışından \"403 Engellendi\" verdi. Ferroshop'ta sorun yok. Bu yapay zekâ botlarının bu iki siteye girmesini engelliyor olabilir, ama kesin kanıt değil. Önerisi, Cloudflare'de bu botlara istisna tanımlanması. Bu öneri onay bekleyenler arasında.\n• Rakip Takip: 8 rakibin hepsi ilk taramada olduğu için karşılaştırma yapılamadı. Değişiklik raporu bir sonraki taramada (Cuma 07:30) başlar. Bu bir hata değil.\n\nOnay bekleyenler: 5 iş, en eskisi yaklaşık 9 saattir bekliyor. 24 saati geçen yok.\n• Emmar · Noel masa napronu (Sosyal Medya)\n• Ferroshop · Küresel vana 1-1/4 FF (Sosyal Medya)\n• Emmar ana sayfa Google başlığı, açıklama ve H1 (SEO)\n• Ferroshop ana sayfa Google başlığı, açıklama ve H1 (SEO)\n• AmbalajShop + Emmar Cloudflare istisnası (SEO)\n\nDün ve bu gece:\n• Site Sağlığı: dün 20:03'teki çalışma hata verdi, tekrar denemesi başarılı oldu. Bu sabah bütün siteler sağlıklı.\n• Sosyal Medya: Ferroshop silikon CS28 reklamı için 3 deneme yapıldı. Ürün Bilgi Bekçisi ilkini reddetti, çünkü görselde ürün verisinde olmayan yazılar vardı. Sonra 2 taslak daha hazırlandı. Emmar ve Ferroshop için 2 taslak bekliyor.\n• SEO Uzmanı: yol haritasının ilk çalışmasını yaptı, günlük taramayı tamamladı.\n• Yönetici: dünkü hatalı çalışma tekrarlandı.\n\nBugünün planı:\n• 08:45 Sosyal Medya: günlük taslaklar\n• 19:30 Site Sağlığı: akşam kontrolü\n• Rakip Takip ve SEO bugünkü çalışmalarını yaptı.\n• Blog Yazarı kapalı.\n\nKarar: Cloudflare istisnasını önce onaylamanı öneririm. Yapay zekâ görünürlüğü o istisnaya bağlı.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
