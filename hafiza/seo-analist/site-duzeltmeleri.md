@@ -12,7 +12,7 @@ Durum: [ ] bekliyor · [o] onaya sunuldu (tarih) · [x] uygulandı
     Title (≈55 kr.): Instalații sanitare, feronerie și scule | Ferroshop.ro
     Meta (≈150 kr.): Robinete, fitinguri, țeavă PPR, feronerie, dibluri și scule. Stoc real, actualizat zilnic, facturare pentru firme, livrare rapidă în toată România.
     H1: Instalații sanitare, feronerie și scule pentru meseriași și casă
-- [o 2026-11-24] Cloudflare (AmbalajShop, Emmar): KANIT (24.11, 2. tur): ambalajshop.ro/llms.txt ve emmar.ro/llms.txt yurt dışı otomatik okumada 403; ferroshop.ro/llms.txt 200. → onay: calisma/cikti/onaylar/cloudflare-yapay-zeka-istisnasi.json (WAF Skip kuralı: verified_bot_category AI + Search, /llms.txt /robots.txt /sitemap.xml). Onay sonrası tekrar test et.
+- [☑ 2026-11-24] Cloudflare (AmbalajShop, Emmar): YANLIŞ ALARM. GitHub sunucusundan 403 görülmüştü; yapay zekâ asistanının ABD'den canlı okuması llms.txt, robots.txt, ana sayfa ve ürün sayfasını sorunsuz açtı (24.11, yönetim sohbeti). Değişiklik gerekmiyor.
 ## P2 — 24.11 (2. tur) eklenenler
 - [ ] Ferroshop https://ferroshop.ro/urun/surub-autofiletant-pentru-gips-carton-35x25-4945 ("pret suruburi rigips" hedefi)
     Title mevcut: "Surub autofiletant pentru gips-carton 3.5×25 mm"

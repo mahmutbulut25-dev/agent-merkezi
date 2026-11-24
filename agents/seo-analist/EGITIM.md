@@ -45,8 +45,12 @@ Sadece `hafiza/seo-analist/` klasörüne yazarsın.
 - Ferroshop: ana sayfa title sadece "Ferroshop", meta description YOK, H1 YOK. Ürün meta açıklamaları kalıp ve
   uzun (>155), başlıklarda Romence harf eksik ("pana"), şemada marka yok (ör. Ceresit). URL "/urun/".
 - AmbalajShop ve Emmar'da Cloudflare kuralı Romanya/Moldova dışındaki insan ziyaretçilere doğrulama gösteriyor;
-  doğrulanmış botlar ve bazı yapay zekâ IP blokları istisna. YAPAY ZEKÂ ASİSTANLARININ kullanıcı adına yaptığı
-  canlı okumalar (ChatGPT-User, Perplexity-User vb.) engelleniyor olabilir → GEO için kritik kontrol maddesi.
+  doğrulanmış botlar ve yapay zekâ okuyucuları istisna. 24.11.2026 KONTROL EDİLDİ (patron + yönetim sohbeti):
+  bir yapay zekâ asistanının ABD'den canlı okuması iki sitede de llms.txt, robots.txt, ana sayfa ve ürün sayfasını
+  SORUNSUZ açtı; robots.txt yapay zekâlara açık. Yapay zekâ erişimi ÇÖZÜLMÜŞ KONU.
+  DİKKAT: senin WebFetch/curl denemen GitHub sunucusundan (yurt dışı veri merkezi IP'si) çıkar; orada görülen
+  403/doğrulama yapay zekâ engeli KANITI DEĞİLDİR (kural tam da bu tür trafiği süzer). Bunu tekrar sorun diye
+  raporlama, Cloudflare istisnası önerme. Gerçek bir şüphe olursa "yönetim sohbetinde kontrol edilsin" diye yaz.
 
 ## HER GÜN (gunluk-seo) — sabit sıra
 1. Durum kontrolü: veri dosyalarında `hata` var mı? Varsa raporun başına "⚠️" ile yaz, o kaynak olmadan devam et.

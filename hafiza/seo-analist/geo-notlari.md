@@ -1,5 +1,5 @@
 # GEO (yapay zekâ görünürlüğü) notları
-GEO listesi ilerlemesi: 1 ◐ · 2-10 ☐
+GEO listesi ilerlemesi: 1 ☑ · 2-10 ☐
 
 ## 2026-11-24 — Madde 1: Cloudflare'de yapay zekâ okuyucuları
 Durum: Ön denetime göre AmbalajShop ve Emmar'da RO/MD dışındaki insan ziyaretçilere doğrulama (challenge) var; doğrulanmış botlar istisna. Risk: ChatGPT/Perplexity/Claude "kullanıcı adına" canlı okumaları (ChatGPT-User, Perplexity-User, Claude-User) çoğunlukla ABD/AB IP'lerinden gelir ve "doğrulanmış arama botu" sayılmayabilir → sayfa yerine doğrulama ekranı okurlar → bizi kaynak gösteremezler.
@@ -16,3 +16,6 @@ Sıradaki GEO adımı (yarın): Madde 2 — llms.txt tutarlılığı (AmbalajSho
 - Madde 2 llms.txt — Ferroshop: 2568 aktif ürün (katalog 2566 ✓ tutarlı), 67 kategori, NOVAPAK AMBALAJE S.R.L., CUI RO50775666, Șos. Afumați 96, 077190 Voluntari, Ilfov, tel +40 749 245 152 / +40 745 305 935, office@ferroshop.ro, L-V 08:00-17:30. → Bu bilgiler Organization şeması (madde 3) için referans; Google İşletme Profili ve Facebook ile aynı olmalı.
 - AmbalajShop/Emmar llms.txt okunamadı → istisna uygulanınca tekrar kontrol (AmbalajShop "503 produse" ↔ meta "1.000 variante").
 GEO listesi ilerlemesi: 1 ◐ (onayda) · 2 ◐ (Ferroshop ☑, diğer ikisi engelde) · 3-10 ☐
+
+## 2026-11-24 (yönetim sohbeti) — Madde 1 KAPANDI: yapay zekâ erişimi açık
+Yapay zekâ asistanının ABD'den canlı okuması: ambalajshop.ro ve emmar.ro llms.txt, robots.txt, ana sayfa, ürün sayfası → hepsi gerçek içerik, engel yok. Emmar robots.txt 18 yapay zekâ tarayıcısını açıkça davet ediyor. GitHub'dan görülen 403 veri merkezi IP'si yüzünden (yanlış alarm). GEO listesi: 1 ☑. Not: Emmar ana sayfasında H1 yok (ana sayfa önerisi bunu kapsıyor).

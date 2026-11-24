@@ -11,7 +11,7 @@ Durum: ☐ başlamadı · ◐ sürüyor · ☑ bitti
 ☑ Anahtar kelime betiği "urunumuz_var" eşleştirme hatası düzeltmesi — yazılımcı (24.11 düzeltildi; öneri: eşanlamlı sözlüğü)
 ## Faz 1 — Hızlı kazançlar (1-3. hafta)
 ◐ Emmar ve Ferroshop ana sayfa title/meta/H1 (P1) — Romence metinler 24.11'de onaya sunuldu
-◐ Cloudflare yapay zekâ okuyucuları (P1) — 24.11: AmbalajShop/Emmar llms.txt yurt dışından 403 (Ferroshop açık) → WAF istisnası onaya sunuldu
+☑ Cloudflare yapay zekâ okuyucuları — 24.11 kontrol: yapay zekâ asistanı ABD'den iki siteyi de sorunsuz okudu; GitHub'dan görülen 403 yanlış alarmdı (veri merkezi IP'si). İstisna gerekmiyor; onay (ab5414dc) reddedilmeli
 ☐ AmbalajShop ürün tutarsızlıkları (şampanya bardağı 120/250 ml, perete dublu 20/100 buc) — P2
 ☐ Ürün şemasına brand/gtin, alt metinleri, Romence harfler (P2)
 ## Faz 2 — İçerik motoru (2. haftadan itibaren, sürekli)
