@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-11-24 05:19",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar · patronun isteği: \"sadece ferroshop için 1 taslak hazırla (görsel testi)\"",
+  "kaynak": "manuel",
+  "basarili": true,
+  "sure_sn": 45,
+  "rapor": "Ferroshop için 1 taslak hazır. Bekçi henüz çalışmadı, çalıştırıcı geçirecek.\n\n⚠️ AmbalajShop feed'i Cloudflare yüzünden alınamadı (403). Bu istek sadece Ferroshop olduğu için işi etkilemedi. Ürün sayfasını açmadım, katalog ve feed verisini kullandım.\n\nÜrün: Ceresit CS28 silikon, 315°C'ye kadar dayanıklı, 280 ml. Fiyat 50,19 RON (TVA inclus) ve stokta.\n- Açı: ürün vitrini. Dün de Ferroshop'ta vitrin açısı kullanılmıştı, ürün farklı.\n- Metin sadece katalogdaki bilgilerle yazıldı: 315°C, 280 ml, \"finisaj, lipire și etanșare\", fiyat. Teslimat veya iade vaadi yok. Sonunda kısa bir soru ve 5 hashtag var.\n- Görsel: Ferroshop için Şablon A yok, bu yüzden eski yöntem kullanıldı. Ürün fotoğraftaki gibi kalıyor, arka plan eskimiş atölye tezgâhı ve bulanık takım panosu. Görsele yazı, fiyat veya logo eklenmiyor. `gorsel_yazilari` bu yüzden boş.\n- Görsel gelince şunlara bakın: ürünün kendi etiketi fotoğraftakiyle aynı mı ve görselde fazladan yazı veya öğe var mı.\n\nDosyalar:\n- `calisma/cikti/onaylar/ferroshop.json`\n- `hafiza/sosyal-medya/hazirlananlar.jsonl` (kayıt eklendi)\n\nNot: `geri-bildirim.jsonl` henüz yok, bu yüzden okuyacak bir geçmiş karar yoktu. Bash iznim olmadığı için ürün sayfasını WebFetch ile de açmadım.\n\nTaslak onayınıza hazır; görsel gelince kontrol edip karar verin.",
+  "onaylar": [
+    "Ferroshop · Silicon CS28 Ceresit 280 ml [0cec6748]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [
+    "python3 araclar/urun_listesi.py: ambalajshop: Cloudflare doğrulaması feed'i engelledi (403): https://www.ambalajshop.ro/google-feed.xml"
+  ],
+  "notlar": []
+}
