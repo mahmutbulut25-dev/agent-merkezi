@@ -1,6 +1,10 @@
 """Facebook sayfası ve Instagram hesabına fotoğraflı paylaşım (Meta Graph API).
 
-Hesap bilgileri GitHub Secrets'taki META_HESAPLAR değişkeninden okunur (JSON):
+EN KOLAY YOL: GitHub Secrets'a tek bir META_TOKEN (Business Manager "sistem kullanıcısı" jetonu, süresiz).
+Sistem, jetonun eriştiği sayfaları ve bağlı Instagram hesaplarını kendisi bulur; sayfa adı/kullanıcı adı
+marka adını içeriyorsa (ambalajshop, emmar, ferroshop) o markaya eşler.
+
+Elle ayar (isteğe bağlı) META_HESAPLAR (JSON):
 {
   "ambalajshop": {"token": "...", "fb_sayfa_id": "123", "ig_hesap_id": "178..."},
   "emmar":       {"token": "...", "fb_sayfa_id": "456", "ig_hesap_id": ""}
@@ -23,10 +27,33 @@ class MetaHatasi(RuntimeError):
     pass
 
 
+def bagli_mi() -> bool:
+    return bool(os.environ.get("META_HESAPLAR", "").strip() or os.environ.get("META_TOKEN", "").strip())
+
+
+def kesfet(token: str, markalar: list[str]) -> dict:
+    """Jetonun eriştiği sayfalar + bağlı Instagram hesapları → {marka: {token, fb_sayfa_id, ig_hesap_id}}."""
+    veri = _cevap(requests.get(f"{GRAPH}/me/accounts", params={
+        "fields": "id,name,username,access_token,instagram_business_account{id,username}",
+        "limit": 100, "access_token": token}, timeout=30))
+    sonuc: dict = {}
+    for s in veri.get("data", []):
+        ig = s.get("instagram_business_account") or {}
+        ad = " ".join([s.get("name", ""), s.get("username", "") or "", ig.get("username", "") or ""]).lower().replace(" ", "")
+        for m in markalar:
+            if m.lower() in ad and m not in sonuc:
+                sonuc[m] = {"token": s.get("access_token") or token, "fb_sayfa_id": s["id"],
+                            "ig_hesap_id": ig.get("id", ""), "sayfa_adi": s.get("name", "")}
+    return sonuc
+
+
 def hesaplar() -> dict:
     ham = os.environ.get("META_HESAPLAR", "")
+    if not ham and os.environ.get("META_TOKEN", "").strip():
+        import ortak
+        return kesfet(os.environ["META_TOKEN"].strip(), list(ortak.markalar_yukle().keys()))
     if not ham:
-        raise MetaHatasi("META_HESAPLAR tanımlı değil (GitHub Secrets)")
+        raise MetaHatasi("Facebook/Instagram bağlantısı yok (META_TOKEN tanımlı değil)")
     try:
         return json.loads(ham)
     except json.JSONDecodeError as e:

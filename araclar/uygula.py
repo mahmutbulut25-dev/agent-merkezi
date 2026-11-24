@@ -59,7 +59,7 @@ def _meta_dogrula(e: dict) -> list[str]:
 
 def _meta_uygula(e: dict) -> str:
     import os
-    if not os.environ.get("META_HESAPLAR"):
+    if not (os.environ.get("META_HESAPLAR") or os.environ.get("META_TOKEN")):
         # Eğitim modu: Facebook/Instagram bağlantısı henüz kurulmadı. Onay kayda geçer, paylaşım yapılmaz.
         return ("🎓 Eğitim modu: onayın kaydedildi ama paylaşılmadı (Facebook/Instagram bağlantısı henüz yok). "
                 "Agent bu onaydan öğrenecek.")

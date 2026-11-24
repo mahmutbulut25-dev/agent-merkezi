@@ -56,6 +56,7 @@ jobs:
           KAPI_SECRET: ${{ secrets.KAPI_SECRET }}
           GITHUB_TOKEN: ${{ github.token }}
           META_HESAPLAR: ${{ secrets.META_HESAPLAR }}
+          META_TOKEN: ${{ secrets.META_TOKEN }}
           GSC_HESAP_JSON: ${{ secrets.GSC_HESAP_JSON }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_GORSEL_MODEL: ${{ vars.OPENAI_GORSEL_MODEL }}

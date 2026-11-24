@@ -56,10 +56,29 @@ def test_onaylanan_metin_degistirilmeden_gider(monkeypatch):
 
 def test_meta_hesap_yoksa_anlasilir_hata(monkeypatch):
     monkeypatch.delenv("META_HESAPLAR", raising=False)
-    with pytest.raises(meta.MetaHatasi, match="META_HESAPLAR"):
+    monkeypatch.delenv("META_TOKEN", raising=False)
+    with pytest.raises(meta.MetaHatasi, match="META_TOKEN"):
         meta.paylas("ambalajshop", ["facebook"], "x", "https://a.ro/a.jpg")
 
 
 def test_meta_yoksa_egitim_modu(monkeypatch):
     monkeypatch.delenv("META_HESAPLAR", raising=False)
     assert "Eğitim modu" in uygula.uygula(GECERLI)
+
+
+def test_meta_sayfa_kesfi(monkeypatch):
+    import meta
+
+    class C:
+        def json(self):
+            return {"data": [
+                {"id": "1", "name": "Ambalaj Shop", "username": "ambalajshop.ro", "access_token": "p1",
+                 "instagram_business_account": {"id": "ig1", "username": "ambalajshop.ro"}},
+                {"id": "2", "name": "FerroShop.ro", "access_token": "p2"},
+                {"id": "3", "name": "Başka sayfa", "access_token": "p3"}]}
+        status_code = 200
+    monkeypatch.setattr(meta.requests, "get", lambda *a, **k: C())
+    h = meta.kesfet("t", ["ambalajshop", "emmar", "ferroshop"])
+    assert h["ambalajshop"] == {"token": "p1", "fb_sayfa_id": "1", "ig_hesap_id": "ig1", "sayfa_adi": "Ambalaj Shop"}
+    assert h["ferroshop"]["fb_sayfa_id"] == "2" and h["ferroshop"]["ig_hesap_id"] == ""
+    assert "emmar" not in h
