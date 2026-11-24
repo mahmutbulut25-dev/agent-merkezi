@@ -3,9 +3,9 @@ Ayrıntılı belge: patrona verilen "SEO ve Yapay Zekâ Görünürlüğü Yol Ha
 Durum: ☐ başlamadı · ◐ sürüyor · ☑ bitti
 
 ## Faz 0 — Ölçüm altyapısı (1. hafta)
-☐ Google Search Console: 3 mülk + hizmet hesabı erişimi (GSC_HESAP_JSON) — patron
-☐ Bing Webmaster Tools: 3 site + sitemap — patron
-☐ IndexNow anahtar dosyası (Bing/Yandex anında dizinleme) — yazılımcı
+◐ Google Search Console: AmbalajShop'un GSC hesabı ZATEN VAR (patron bilgisi); Emmar/Ferroshop kontrol edilecek. Agent'ın okuması için hizmet hesabı erişimi (GSC_HESAP_JSON) — patron + yönetim sohbeti
+◐ Bing Webmaster Tools: AmbalajShop ZATEN KAYITLI ve değişen sayfalar saatte bir IndexNow ile bildiriliyor (patron bilgisi); Emmar/Ferroshop kontrol edilecek
+◐ IndexNow: AmbalajShop'ta çalışıyor; Emmar/Ferroshop kontrol edilecek
 ◐ Günlük anahtar kelime araştırması (Google önerileri) — agent, 24.11'de başladı
 ◐ Ürün SEO denetimi + haftalık PageSpeed — agent
 ☑ Anahtar kelime betiği "urunumuz_var" eşleştirme hatası düzeltmesi — yazılımcı (24.11 düzeltildi; öneri: eşanlamlı sözlüğü)
