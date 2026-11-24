@@ -26,13 +26,14 @@ s = os.environ.get("FAKE_SENARYO", "")
 if s == "hata":
     print(json.dumps({"type": "result", "subtype": "error_during_execution", "is_error": True, "result": "bir şey oldu"}))
     sys.exit(0)
-if s in ("onay", "onay_ve_izinsiz", "onay_yanlis_fiyat"):
+if s in ("onay", "onay_ve_izinsiz", "onay_yanlis_fiyat", "onay_duzeltilir"):
     Path("calisma/veri").mkdir(parents=True, exist_ok=True)
     Path("calisma/veri/katalog-ambalajshop.json").write_text(json.dumps({"marka": "ambalajshop", "katalog": {
         "https://ambalajshop.ro/urun/cutii-pizza": {"link": "https://ambalajshop.ro/urun/cutii-pizza",
             "baslik": "Cutii pizza 32 cm", "aciklama": "", "foto": "https://ambalajshop.ro/a.jpg",
             "varyantlar": [{"baslik": "Cutii pizza 32 cm 100 buc", "fiyat": "94.00 RON", "stokta": True}]}}}))
-    metin = "Cutii pizza" if s != "onay_yanlis_fiyat" else "Cutii pizza 32 cm, de la 90 RON (TVA inclus)"
+    yanlis = s == "onay_yanlis_fiyat" or (s == "onay_duzeltilir" and "OTOMATİK DÜZELTME" not in istem)
+    metin = "Cutii pizza 32 cm, de la 90 RON (TVA inclus)" if yanlis else "Cutii pizza"
     Path("calisma/cikti/onaylar").mkdir(parents=True, exist_ok=True)
     Path("calisma/cikti/onaylar/p1.json").write_text(json.dumps({
         "baslik": "Pizza kutusu paylaşımı", "ozet": "Test", "icerik": "Text RO\n— TR: çeviri",
@@ -127,7 +128,7 @@ def calistir(depo, kapi_url, olay_turu, yuk, senaryo="", tmp=None):
     env.update(
         PATH=f"{depo.parent / 'bin'}:{env['PATH']}", GITHUB_EVENT_NAME="repository_dispatch",
         GITHUB_EVENT_PATH=str(olay), KAPI_URL=kapi_url, KAPI_SECRET="test-sirri",
-        META_HESAPLAR='{"x":1}', FAKE_SENARYO=senaryo, FAKE_KAYIT=str(kayit),
+        META_HESAPLAR='{"x":1}', FAKE_SENARYO=senaryo, GORSEL_URETIMI="kapali", FAKE_KAYIT=str(kayit),
     )
     r = subprocess.run([sys.executable, "araclar/calistir.py"], cwd=depo, env=env, capture_output=True, text=True, timeout=120)
     claude = json.loads(kayit.read_text()) if kayit.exists() else None
@@ -245,3 +246,25 @@ def test_bekci_yanlis_fiyatli_taslagi_patrona_gondermez(depo, kapi):
     assert not [p for (_, p, _) in SahteKapi.istekler if p == "/onay"]
     gb = (depo / "hafiza/sosyal-medya/geri-bildirim.jsonl").read_text()
     assert "bekci-reddetti" in gb and "90" in gb
+
+
+def test_bekci_reddi_ajana_bir_kez_otomatik_duzelttirilir(depo, kapi):
+    r, claude = calistir(depo, kapi, "agent-calistir", {"agent": "sosyal-medya", "gorev": "gunluk-taslaklar"}, "onay_duzeltilir")
+    assert r.returncode == 0, r.stderr
+    assert "OTOMATİK DÜZELTME TURU" in claude["istem"] and "90" in claude["istem"]
+    assert [p for (_, p, _) in SahteKapi.istekler if p == "/onay"]
+
+
+def test_gorselsiz_taslak_onaya_gitmez(depo, kapi):
+    """Patron kesin talimatı: ChatGPT çerçeveli görseli üretilemeyen taslak onaya gönderilmez."""
+    olay = depo.parent / "olay.json"
+    olay.write_text(json.dumps({"action": "agent-calistir", "client_payload": {"agent": "sosyal-medya", "gorev": "g"}}))
+    env = {k: v for k, v in os.environ.items() if not k.startswith(("TELEGRAM", "GITHUB"))}
+    env.update(PATH=f"{depo.parent / 'bin'}:{env['PATH']}", GITHUB_EVENT_NAME="repository_dispatch",
+               GITHUB_EVENT_PATH=str(olay), KAPI_URL=kapi, KAPI_SECRET="test-sirri", META_HESAPLAR='{"x":1}',
+               FAKE_SENARYO="onay", FAKE_KAYIT=str(depo.parent / "k.json"))
+    r = subprocess.run([sys.executable, "araclar/calistir.py"], cwd=depo, env=env, capture_output=True, text=True, timeout=120)
+    assert r.returncode == 0, r.stderr
+    assert not [p for (_, p, _) in SahteKapi.istekler if p == "/onay"]
+    gunluk = "".join(f.read_text() for f in (depo / "hafiza/gunluk").rglob("*sosyal-medya-calisma.json"))
+    assert "görsel üretilemedi" in gunluk

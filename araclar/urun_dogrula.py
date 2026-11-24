@@ -59,6 +59,20 @@ GORSEL_GENEL = {"de", "la", "ron", "lei", "tva", "inclus", "buc", "set", "seturi
                 "doar", "pret", "acum", "comanda", "pe", "site", "online", "loc", "inainte"}
 
 
+# Romence çekim ekleri (tekil/çoğul/belirli): diblu↔dibluri, cifra↔cifre, lumanare↔lumanari, tacam↔tacamuri.
+EKLER = {"", "a", "e", "i", "u", "uri", "ri", "le", "ul", "ului", "ele", "lor", "ii", "ia", "ie", "ile", "elor", "ilor"}
+
+
+def ayni_kok(a: str, b: str) -> bool:
+    """İki (aksansız) Romence kelime aynı kökten mi — sadece çekim eki farkı? ('carton'≠'cartofi')."""
+    if a == b:
+        return True
+    i = 0
+    while i < min(len(a), len(b)) and a[i] == b[i]:
+        i += 1
+    return i >= 4 and a[i:] in EKLER and b[i:] in EKLER
+
+
 def sade(metin: str) -> str:
     """Aksanları kaldırır, küçük harfe çevirir (ș/ş, ț/ţ farkı da gider)."""
     n = unicodedata.normalize("NFKD", metin or "")
@@ -163,7 +177,9 @@ def kontrol(eylem: dict, katalog: dict | None = None) -> list[str]:
     # Kaynak: ürünün kendi verisi + markanın onaylı sayıları
     oz = " ".join(f"{k} {v}" for k, v in (urun.get("ozellikler") or {}).items()
                   if k not in ("gtin", "mpn", "google_kategori"))
-    kaynak = " ".join([urun.get("baslik", ""), urun.get("aciklama", ""), oz, urun.get("marka_adi", "")]
+    # kategori yolu da ürün verisidir (sitede ürünün üstünde görünür: "Crăciun > Brazi artificiali", "Tacâmuri")
+    kategori = str(urun.get("kategori") or "").replace(">", " ").replace("&gt;", " ")
+    kaynak = " ".join([urun.get("baslik", ""), urun.get("aciklama", ""), oz, urun.get("marka_adi", ""), kategori]
                       + [f"{v['baslik']} {v['fiyat']} {v.get('eski_fiyat', '')}" for v in urun["varyantlar"]])
     onayli = " ".join((ayar.get("onayli_sayilar") or []) + (ayar.get("onayli_gorsel_metinler") or []))
     from datetime import date
@@ -205,6 +221,8 @@ def kontrol(eylem: dict, katalog: dict | None = None) -> list[str]:
             if k in GORSEL_GENEL or k in kaynak_kelimeler:
                 continue
             if len(k) >= 5 and any(w.startswith(k[:5]) for w in kaynak_kelimeler if len(w) >= 5):
+                continue
+            if any(ayni_kok(k, w) for w in kaynak_kelimeler):  # Romence tekil/çoğul: tacam↔tacamuri
                 continue
             h.append(f"görsel: '{g}' içindeki '{k}' kelimesi ürün verisinde yok (uydurma slogan/özellik olabilir)")
     if any(t for t, _ in tutarlar(metin)) and "tva" not in sade(metin):

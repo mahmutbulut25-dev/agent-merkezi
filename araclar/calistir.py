@@ -140,9 +140,19 @@ def agent_calistir(ad, gorev, kaynak, kapi, durum, mesaj=None, duzeltme=None) ->
     istem = istem_olustur(ad, a, gorev, kaynak, mesaj, duzeltme, hazirlik_hatalari)
     baslangic = time.time()
     sonuc = claude_calistir(a, istem)
+    notlar: list[str] = []
+    # Bekçi ön kontrolü: reddedilecek taslak varsa ajana hataları verip BİR KEZ otomatik düzelttir
+    # (24 Kasım: 'Tacâmuri'/'Crăciun' yüzünden iki marka sessizce düşmüştü).
+    if not sonuc["hata"] and ad != "yonetici":
+        red = bekci_on_kontrol()
+        if red:
+            duz = claude_calistir(a, istem + "\n\n" + bekci_duzeltme_istemi(red))
+            notlar.append("🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: "
+                          + "; ".join(f"{d}: {h[0]}" for d, h in red.items())[:500])
+            if not duz["hata"] and duz["metin"].strip():
+                sonuc = duz
     sure = round(time.time() - baslangic)
 
-    notlar: list[str] = []
     geri_alinan = o.izinsiz_degisiklikleri_geri_al(izinli_yollar(ad))
     if geri_alinan:
         notlar.append("🛡 İzin dışı dosya değişiklikleri geri alındı: " + ", ".join(geri_alinan[:5]))
@@ -246,6 +256,38 @@ def onay_sonucu(olay, kapi, durum) -> int:
 # ---------------------------------------------------------------------------
 # Hazırlık
 # ---------------------------------------------------------------------------
+def bekci_on_kontrol() -> dict[str, list[str]]:
+    """Onay dosyalarındaki paylaşım taslaklarını Bekçi'den geçirir. {dosya_adı: [hatalar]} (boş = hepsi temiz)."""
+    red: dict[str, list[str]] = {}
+    for dosya in sorted((o.CIKTI / "onaylar").glob("*.json")):
+        try:
+            eylem = json.loads(dosya.read_text(encoding="utf-8")).get("eylem")
+        except Exception as e:  # noqa: BLE001
+            red[dosya.name] = [f"JSON okunamadı: {e}"]
+            continue
+        if (eylem or {}).get("tur") != "meta_paylas":
+            continue
+        try:
+            h = uygula.dogrula(eylem) + urun_dogrula.kontrol(eylem)
+        except Exception as e:  # noqa: BLE001
+            h = [f"kontrol yapılamadı: {e}"]
+        if h:
+            red[dosya.name] = h[:8]
+    return red
+
+
+def bekci_duzeltme_istemi(red: dict[str, list[str]]) -> str:
+    satirlar = ["## OTOMATİK DÜZELTME TURU (çalıştırıcıdan)",
+                "Ürün Bilgi Bekçisi (sabit kod) aşağıdaki taslakları REDDEDECEK. Sadece bu dosyaları düzelt, diğerlerine "
+                "dokunma. Kural: görsele ve metne giren her kelime/sayı ürünün başlığı, açıklaması, özellikleri, kategorisi "
+                "veya markanın onaylı metinlerinde geçmeli. Uymayan kelimeyi ürün verisindeki karşılığıyla değiştir ya da "
+                "çıkar; ürünü/fiyatı değiştirme. Bitince kısa Türkçe rapor ver."]
+    for d, h in red.items():
+        satirlar.append(f"- calisma/cikti/onaylar/{d}:")
+        satirlar += [f"    • {x}" for x in h]
+    return "\n".join(satirlar)
+
+
 def calisma_hazirla() -> None:
     shutil.rmtree(o.CALISMA, ignore_errors=True)
     for k in (o.VERI, o.CIKTI / "onaylar", o.CIKTI / "eylemler", o.CIKTI / "tetikle"):
@@ -429,12 +471,15 @@ def ciktilari_isle(ad: str, a: dict, kapi, durum) -> dict:
                         f"gecti={gs.get('gecti')} atlandi={gs.get('atlandi')} sorunlar={gs.get('sorunlar')}")
                 print(_not, flush=True)
                 s["notlar"].append(_not[:600])
-                if gs.get("url"):
-                    eylem["urun_foto"] = eylem.get("urun_foto") or eylem.get("foto_url")
-                    eylem["foto_url"] = g["foto_url"] = gs["url"]
-                if gs.get("atlandi"):
-                    ozet = f"⚠️ Görsel üretilmedi: {gs['atlandi']}\n" + ozet
-                elif gs.get("gecti"):
+                if not gs.get("url"):
+                    # Patron kesin talimatı: onaya giden her paylaşım çerçeveli ChatGPT görseliyle gelir.
+                    # Görselsiz (sadece site fotoğraflı) taslak onaya GÖNDERİLMEZ.
+                    neden = gs.get("atlandi") or "; ".join(gs.get("sorunlar") or ["bilinmeyen neden"])
+                    raise ValueError(f"görsel üretilemedi ({neden[:200]}) — taslak onaya gönderilmedi. "
+                                     f"Tekrar için Telegram'a '{eylem.get('marka')} sosyal medya yeniden hazırla' yaz.")
+                eylem["urun_foto"] = eylem.get("urun_foto") or eylem.get("foto_url")
+                eylem["foto_url"] = g["foto_url"] = gs["url"]
+                if gs.get("gecti"):
                     ozet = f"🖼 Görsel ChatGPT modeliyle üretildi ve otomatik denetimden geçti ({gs['deneme']}. deneme).\n" + ozet
                 else:
                     ozet = ("⚠️ GÖRSEL DENETİMDEN GEÇMEDİ — onaylamadan önce dikkatle bak:\n• "

@@ -44,12 +44,19 @@ Fiyat her taslakta görselde OLACAK (katalogdaki stoktaki fiyat; set ise set ade
    - metindeki ve görsel yazılarındaki her SAYI ürün verisinde veya markanın `onayli_sayilar` listesinde olmalı;
    - "RON/lei" yanındaki her tutar gerçek bir stoktaki varyant fiyatı olmalı; "De la X" = en düşük fiyat;
    - fiyat varsa "TVA inclus" yazmalı;
-   - görsel yazılarındaki her kelime ürün verisinde geçmeli (uydurma slogan giremez);
+   - görsel yazılarındaki her kelime ürün verisinde geçmeli (uydurma slogan giremez). Ürün verisi = başlık,
+     açıklama, özellikler, varyantlar VE ürünün `kategori` yolu (ör. "Crăciun > Brazi artificiali" → "Crăciun"
+     ve "Brazi artificiali" kullanılabilir). Romence tekil/çoğul farkı sorun değil (tacâm/tacâmuri);
    - özellik iddiaları (rezistent, reciclabil, sigur pentru alimente, premium, eco...) ve kampanya kelimeleri
      (gratuit, reducere, promo...) sadece ürün verisinde yazıyorsa;
    - link, "cel mai ieftin / nr. 1 / garantat", yorum/referans iddiası, şirket adı yasak;
    - ürün sitede olmalı, stokta olmalı; fotoğraf markanın kendi sitesinden olmalı.
    Bekçiyi SEN çalıştırmazsın (Bash iznin yok, gerek de yok): çalıştırıcı her taslağı otomatik geçirir.
+   Bekçi bir sorun bulursa çalıştırıcı seni AYNI çalışmada bir kez daha çağırır ("OTOMATİK DÜZELTME TURU"):
+   sadece listelenen hatayı düzelt. Raporunda "bekçiyi çalıştıramadım / Bash izni yok" YAZMA — bu normal
+   işleyiş, patron için gürültü.
+   Görsel: onaya giden her paylaşım ChatGPT çerçeveli görseliyle gider. Görsel üretilemezse çalıştırıcı taslağı
+   onaya GÖNDERMEZ ve nedenini patrona yazar (site fotoğrafıyla "yedek" taslak yok).
    Raporunda "bekçiyi çalıştıramadım" yazma; sen sadece kurallara uygun yaz.
    Bekçinin reddi `geri-bildirim.jsonl`'a "bekci-reddetti" olarak yazılır: her çalışmada oku, aynı hatayı yapma.
 

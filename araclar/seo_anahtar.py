@@ -94,18 +94,7 @@ DOLGU = {
     "romania", "emag", "dedeman", "hornbach", "leroy", "merlin", "buc", "bucati", "set", "model", "modele", "mare",
     "mic", "mici", "mari", "nou", "noi", "livrare", "rapida", "acasa", "lei", "ron", "the", "and",
 }
-# Romence çekim ekleri (tekil/çoğul/belirli): diblu↔dibluri, cifra↔cifre, lumanare↔lumanari, surub↔suruburi.
-EKLER = {"", "a", "e", "i", "u", "uri", "ri", "le", "ul", "ului", "ele", "lor", "ii", "ia", "ie", "ile", "elor", "ilor", "ul"}
-
-
-def ayni_kok(a: str, b: str) -> bool:
-    """İki Romence kelime aynı kökten mi (sadece çekim eki farkı)?"""
-    if a == b:
-        return True
-    i = 0
-    while i < min(len(a), len(b)) and a[i] == b[i]:
-        i += 1
-    return i >= 4 and a[i:] in EKLER and b[i:] in EKLER
+from urun_dogrula import EKLER, ayni_kok  # noqa: E402,F401  (Bekçi ile aynı Romence kök kuralı)
 
 
 def anlamli_kelimeler(kelime: str) -> set[str]:

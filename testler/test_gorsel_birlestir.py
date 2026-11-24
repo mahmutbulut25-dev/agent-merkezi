@@ -37,3 +37,18 @@ def test_beyaz_zeminli_urun_kesilip_ortaya_yerlesir(monkeypatch):
 
 def test_yerlesim_eki_bos_alani_tarif_eder():
     assert "EMPTY" in gb.YERLESIM_EKI and "5% to 64%" in gb.YERLESIM_EKI and "25% to 74%" in gb.YERLESIM_EKI
+
+
+def test_kahraman_alanina_cizilen_urun_silinir():
+    """ChatGPT boş alana ürün çizerse gerçek ürün yapıştırılmadan önce silinir (24.11: 4 hortum)."""
+    import io
+    from PIL import Image, ImageDraw
+    import gorsel_birlestir as gb
+    W, H = 600, 750
+    zemin = Image.new("RGB", (W, H), (230, 225, 215))
+    x0, y0, x1, y1 = int(0.05 * W), int(0.25 * H), int(0.64 * W), int(0.74 * H)
+    ImageDraw.Draw(zemin).rectangle((x0 + 60, y0 + 60, x1 - 60, y1 - 60), fill=(20, 20, 200))  # sahte çizim
+    temiz = gb.kahraman_temizle(zemin.convert("RGBA"), (x0, y0, x1, y1)).convert("RGB")
+    r, g, b = temiz.getpixel(((x0 + x1) // 2, (y0 + y1) // 2))
+    assert b < 240 and abs(r - 230) < 12 and abs(g - 225) < 12  # mavi gitti, zemin rengi geldi
+    assert temiz.getpixel((W - 5, 5)) == (230, 225, 215)  # alan dışı değişmedi

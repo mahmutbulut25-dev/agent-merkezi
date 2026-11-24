@@ -88,10 +88,54 @@ def _kirp(im: Image.Image) -> Image.Image:
     return im.crop(kutu) if kutu else im
 
 
+def kahraman_temizle(zemin: Image.Image, kutu_px: tuple[int, int, int, int]) -> Image.Image:
+    """Alanın kenar renklerinden yumuşak bir zemin üretip içini kaplar (Coons dolgu + yumuşak geçiş).
+    ChatGPT boş bırakılması gereken alana ürün çizdiyse, gerçek ürün yapıştırılmadan önce o çizim silinir
+    (24 Kasım: Ferroshop racord görselinde 2 yerine 4 hortum görünmüştü)."""
+    import numpy as np
+    x0, y0, x1, y1 = kutu_px
+    a = np.asarray(zemin.convert("RGB"), dtype=np.float32)
+    w, h = x1 - x0, y1 - y0
+    if w < 8 or h < 8:
+        return zemin
+    p = max(2, min(w, h) // 60)  # kenardan biraz içeri: çerçeve çizgisini değil zemini örnekle
+
+    def yumusat(seri):  # kenar boyunca gürültüyü/yazıyı bastır
+        k = max(3, len(seri) // 12)
+        cek = np.ones(k) / k
+        return np.stack([np.convolve(np.pad(seri[:, c], (k, k), mode="edge"), cek, mode="same")[k:-k]
+                         for c in range(3)], axis=1)
+
+    ust = yumusat(np.median(a[y0:y0 + p, x0:x1], axis=0))
+    alt = yumusat(np.median(a[y1 - p:y1, x0:x1], axis=0))
+    sol = yumusat(np.median(a[y0:y1, x0:x0 + p], axis=1))
+    sag = yumusat(np.median(a[y0:y1, x1 - p:x1], axis=1))
+    u = np.linspace(0, 1, w)[None, :, None]
+    v = np.linspace(0, 1, h)[:, None, None]
+    c00, c10, c01, c11 = ust[0], ust[-1], alt[0], alt[-1]
+    dolgu = ((1 - v) * ust[None] + v * alt[None] + (1 - u) * sol[:, None] + u * sag[:, None]
+             - ((1 - u) * (1 - v) * c00 + u * (1 - v) * c10 + (1 - u) * v * c01 + u * v * c11))
+    dolgu = np.clip(dolgu, 0, 255).astype(np.uint8)
+    yama = Image.fromarray(dolgu, "RGB").convert("RGBA")
+    # hafif doku: tamamen düz görünmesin
+    yama = yama.filter(ImageFilter.GaussianBlur(1))
+    maske = Image.new("L", (w, h), 0)
+    from PIL import ImageDraw
+    pay = max(4, min(w, h) // 25)
+    ImageDraw.Draw(maske).rectangle((pay, pay, w - pay, h - pay), fill=255)
+    maske = maske.filter(ImageFilter.GaussianBlur(pay / 1.5))
+    out = zemin.copy()
+    out.paste(yama, (x0, y0), maske)
+    return out
+
+
 def birlestir(tasarim: bytes, urun_foto: bytes, kutu=KAHRAMAN_KUTU) -> bytes:
     """Tasarımın kahraman alanına gerçek ürünü (gölgesiyle) yerleştirir, PNG döner."""
     zemin = _yukle(tasarim).convert("RGBA")
     W, H = zemin.size
+    kutu_px = (int(kutu[0] * W), int(kutu[1] * H), int(kutu[2] * W), int(kutu[3] * H))
+    # Her zaman temizle: ChatGPT "boş bırak" talimatına her seferinde uymuyor; ölçüyle tahmin etmek güvenilir değil.
+    zemin = kahraman_temizle(zemin, kutu_px)
     urun = arka_plan_kaldir(urun_foto)
     x0, y0, x1, y1 = int(kutu[0] * W), int(kutu[1] * H), int(kutu[2] * W), int(kutu[3] * H)
     kw, kh = int((x1 - x0) * 0.92), int((y1 - y0) * 0.94)

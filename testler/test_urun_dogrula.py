@@ -132,3 +132,13 @@ def test_indirim_sadece_gercekse():
     k = {LINK: {**KATALOG[LINK], "varyantlar": [{**KATALOG[LINK]["varyantlar"][0], "eski_fiyat": "45.00 RON"}]
                 + KATALOG[LINK]["varyantlar"][1:]}}
     assert ud.kontrol(eylem(gorsel_yazilari=["Doar", "38,12", "RON", "în loc de 45,00 RON", "TVA inclus"]), k) == []
+
+
+def test_kategori_ve_romence_cogul_gorselde_kabul():
+    """24.11.2026: 'Tacâmuri' / 'Crăciun' / 'Brazi artificiali' ürünün kategorisinde olduğu hâlde reddedilmişti."""
+    k = {LINK: dict(KATALOG[LINK], kategori="Ambalaje > Tacâmuri > Crăciun")}
+    assert ud.kontrol(eylem(gorsel_yazilari=["Tacâmuri", "Crăciun", "Cutie cartofi"]), k) == []
+    h = ud.kontrol(eylem(gorsel_yazilari=["Super ofertă de iarnă"]), k)
+    assert any("super" in x or "iarna" in x for x in h)
+    assert ud.ayni_kok("tacam", "tacamuri") and ud.ayni_kok("lumanare", "lumanari")
+    assert not ud.ayni_kok("carton", "cartofi")

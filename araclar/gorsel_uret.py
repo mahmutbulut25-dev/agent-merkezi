@@ -18,7 +18,7 @@ bilgisayar kapalıyken de. Akış (taslak Ürün Bilgi Bekçisi'nden GEÇTİKTEN
 Güvenlik ve maliyet:
   - Hesap bağlı değilse ve OPENAI_API_KEY yoksa görsel üretilmez (istem metni patrona gider).
   - Anahtar Claude'a ASLA verilmez (ortak.GIZLI_DEGISKENLER).
-  - Günlük üst sınır: OPENAI_GORSEL_GUNLUK (varsayılan 9 görsel). Sınır dolunca üretim durur.
+  - Günlük üst sınır: OPENAI_GORSEL_GUNLUK (varsayılan 15 deneme; 3 marka × 2 deneme + düzeltmeler). Sınır dolunca üretim durur.
 """
 from __future__ import annotations
 
@@ -54,7 +54,10 @@ def api_var() -> bool:
 
 
 def etkin() -> bool:
-    """Bir üretim yolu olabilir mi? (Hesap bağlantısı kapıda kontrol edilir; kapı yoksa sadece API.)"""
+    """Bir üretim yolu olabilir mi? (Hesap bağlantısı kapıda kontrol edilir; kapı yoksa sadece API.)
+    GORSEL_URETIMI=kapali → tamamen kapalı (testler / acil durum)."""
+    if os.environ.get("GORSEL_URETIMI", "").strip().lower() == "kapali":
+        return False
     return api_var() or bool(os.environ.get("KAPI_URL", "").strip())
 
 
@@ -74,9 +77,9 @@ def model() -> str:
 
 def gunluk_sinir() -> int:
     try:
-        return max(0, int(os.environ.get("OPENAI_GORSEL_GUNLUK", "9")))
+        return max(0, int(os.environ.get("OPENAI_GORSEL_GUNLUK", "").strip() or "15"))
     except ValueError:
-        return 9
+        return 15
 
 
 def _sayac_oku() -> dict:
