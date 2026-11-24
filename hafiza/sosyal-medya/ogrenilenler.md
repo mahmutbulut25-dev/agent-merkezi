@@ -9,4 +9,5 @@
 - 2026-11-23: Patron: "sinyaller çok önemli, ilk bakan ne anlamalı" → saha-bilgisi.md §11 (2 saniyede: ne, kimin için, neden, nereden).
 - 2026-11-23: ChatGPT fiyat rakamlarını bozdu ("600,00"), patron yakaladı. Rakamlar her zaman büyütülüp kontrol edilir; bozuksa araclar/fiyat_etiketi.py ile basılır.
 - 2026-11-23: Kontrol listesi 1. madde işe yaradı: ChatGPT patates kutusunun baskısında 'Mozza Sticks' yerine 'Burger', 'chilly Cheese' yerine 'Pizza' yazmıştı. Ürün baskısı fotoğrafla kelime kelime karşılaştırılır; fark varsa baskı öğeleri tek tek sayılarak düzeltme istenir.
+- 2026-11-24: Ferroshop silikon görseli denetimden geçmedi (etiketteki küçük yazılar yeniden çizilip bozuldu). Üstünde küçük etiket yazısı olan ürünlerde istem "ürünü sabit kesit say, etiket dahil hiçbir yazıya dokunma, sadece arka planı değiştir, ürünü büyük koy" diye yazılır.
 - 2026-11-23: Patron: "ürünler hakkında sıfır yanlış olmalı, bu çok önemli." → Ürün Bilgi Bekçisi kuruldu (araclar/urun_dogrula.py). Taslak her sayı, fiyat, görsel kelimesi ve özellik iddiası için katalogla karşılaştırılır; hata varsa patrona gitmez.

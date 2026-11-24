@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-11-24 05:27",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "duzeltme",
+  "kaynak": "onay",
+  "basarili": true,
+  "sure_sn": 33,
+  "rapor": "⚠️ Ferroshop silikon taslağını yeniden hazırladım ve onaya sundum. Not belirsizdi, bu yüzden düzeltmeyi görsel denetimin uyarısına göre yaptım.\n\n- Patronun notu (\"Merkez claudeye yazdım düzeltme için\") bir ayrıntı vermiyordu. Başka bir isteğin varsa yaz.\n- Sorun görseldeydi. Yapay zekâ ürün etiketindeki küçük yazıları yeniden çizip bozmuştu (\"Vrutlo...\" satırı ve 260°C kutusu).\n- Yeni görsel istemi ürünü ve etiketi olduğu gibi korumasını söylüyor. Sadece arka plan (eski ahşap tezgâh, bulanık takım panosu) değişiyor. Ürün büyük ve önde duruyor.\n- Metin ve fiyat (50,19 RON, TVA inclus) aynı kaldı. Katalogdaki ürün kaydıyla karşılaştırdım, uyuyor.\n- Görsele yazı eklenmiyor. Görsel gelince etiketi gerçek fotoğrafla karşılaştır. Yine bozulursa ürünü orijinal fotoğraftan kesip sadece arka plana yerleştirmeyi deneriz.\n- Genel kuralı ogrenilenler.md'ye ekledim: küçük etiket yazısı olan üründe etikete dokunulmaz, sadece arka plan değişir.\n- Ürün bilgi bekçisi çalışmadı, çalıştırıcı çalıştıracak.\n- AmbalajShop verisi toplanamadı (Cloudflare 403). Bugün onun için taslak hazırlamadım.\n\nBu hâliyle görseli üretmeye geçelim mi?",
+  "onaylar": [
+    "Ferroshop · Silicon CS28 Ceresit 280 ml (düzeltme) [47e4bbca]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [
+    "python3 araclar/urun_listesi.py: ambalajshop: Cloudflare doğrulaması feed'i engelledi (403): https://www.ambalajshop.ro/google-feed.xml"
+  ],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ferroshop]: süre=10sn deneme=1 gecti=False atlandi=None sorunlar=['görsel üretilemedi: Codex görsel üretemedi: I left the original photo untouched and did not create `sonuc.png`.\\ntokens used\\n7,681\\nThe built-in image editor can replace the background, but it can’t lock the cartridge pixels or guarantee that every label detail stays identical. I left the original photo untouched and did not create `sonuc.png`.']"
+  ]
+}
