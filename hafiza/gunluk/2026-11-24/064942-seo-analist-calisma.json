@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-11-24 06:49",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo (ilk çalışma: yol haritası başlangıcı)",
+  "kaynak": "manuel",
+  "basarili": true,
+  "sure_sn": 261,
+  "rapor": "⚠️ Anahtar kelime betiği \"elimizde bu ürün yok\" alanını yanlış dolduruyor. Örnek: Ferroshop'ta dübel, vida, hırdavat; Emmar'da rakamlı pasta mumu için \"ürün yok\" diyor, oysa katalogda yüzlercesi var. Bugün hepsini katalogdan elle kontrol ettim. Yazılımcının bu eşleştirmeyi düzeltmesi gerekiyor. Search Console bağlı olmadığı için sıralama verisi yok.\n\nİlk SEO günü bitti: 274 yeni arama kelimesi tarandı, 16'sı sayfalara eşlendi, 2 yazı planı ve 2 onay hazır.\n\n🛒 AmbalajShop: En iyi kelimeler \"pret pahare carton\" (karton bardak fiyatı) ve \"pahare plastic 200ml\" (200 ml plastik bardak). Fiyatlarımız rakiplerle yarışabilir, ama ürün başlıklarında ml yazmıyor ve başlıklar iki kez tekrarlanıyor. İki hata buldum:\n- Şampanya bardağının adresinde 250 ml, başlığında 120 ml yazıyor.\n- Çift cidarlı bardakta açıklama 100 adet, seçenekler 20 adet diyor.\n\n🎄 Emmar: \"lumanari cifre pret\" (rakamlı mum fiyatı) aranıyor. Rakipler tek tek satıyor, biz 12'li paket satıyoruz (23,99 RON); sayfada bu fark öne çıkmalı. \"suveniruri romania online / en gros\" (Romanya hediyelik eşyası, internetten / toptan) için kategorimiz hazır.\n\n🔧 Ferroshop: \"pret dibluri 6x40\" (6x40 dübel fiyatı) ve \"ce dibluri se folosesc la rigips\" (alçıpana hangi dübel kullanılır) önemli. Ürün açıklamaları tek kalıptan basılmış ve bazıları yanlış: asma kilit için \"mobilya montajında kullanılır\" yazıyor.\n\nBugünün 3 işi:\n1. Patron: Emmar ve Ferroshop ana sayfa başlık/açıklama onayı (2 onay dosyası, Romence metin ve Türkçe çevirisi hazır), sonra yazılımcı uygular.\n2. Patron veya yazılımcı: Cloudflare'de ChatGPT, Perplexity ve Claude okuyucuları engelleniyor mu, son 7 günün güvenlik kayıtlarına bakılsın (adımlar hafızamda yazılı).\n3. Blog Yazarı: 2 yazı planı hazır. Biri \"alçıpana hangi dübel\", diğeri \"kahve için hangi boy karton bardak\".\n\nKarar gerekiyor: Aranan ama sitemizde olmayan 2 ürün var: kişiye özel baskılı karton bardak (AmbalajShop) ve mantolama dübeli (Ferroshop). Bu ürünleri eklemeyi düşünür müsünüz?",
+  "onaylar": [
+    "Emmar ana sayfa: Google başlığı, açıklama ve H1 [9d40e0cf]",
+    "Ferroshop ana sayfa: Google başlığı, açıklama ve H1 [fe113877]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}

@@ -8,15 +8,21 @@ Durum: ☐ başlamadı · ◐ sürüyor · ☑ bitti
 ☐ IndexNow anahtar dosyası (Bing/Yandex anında dizinleme) — yazılımcı
 ◐ Günlük anahtar kelime araştırması (Google önerileri) — agent, 24.11'de başladı
 ◐ Ürün SEO denetimi + haftalık PageSpeed — agent
+☐ Anahtar kelime betiği "urunumuz_var" eşleştirme hatası düzeltmesi — yazılımcı (24.11'de bulundu)
 ## Faz 1 — Hızlı kazançlar (1-3. hafta)
-☐ Emmar ve Ferroshop ana sayfa title/meta/H1 (P1)
-☐ Cloudflare yapay zekâ okuyucuları kontrolü (P1)
+◐ Emmar ve Ferroshop ana sayfa title/meta/H1 (P1) — Romence metinler 24.11'de onaya sunuldu
+◐ Cloudflare yapay zekâ okuyucuları kontrolü (P1) — kontrol adımları geo-notlari.md, patron/yazılımcı bekleniyor
+☐ AmbalajShop ürün tutarsızlıkları (şampanya bardağı 120/250 ml, perete dublu 20/100 buc) — P2
 ☐ Ürün şemasına brand/gtin, alt metinleri, Romence harfler (P2)
 ## Faz 2 — İçerik motoru (2. haftadan itibaren, sürekli)
-☐ Anahtar kelime haritası: her marka için ilk 50 kelime → sayfa
+◐ Anahtar kelime haritası: her marka için ilk 50 kelime → sayfa (24.11: 16 kelime eşlendi)
+◐ İlk 2 brief (Ferroshop rigips dübeli, AmbalajShop kahve bardağı boyları) — 24.11
 ☐ Kategori rehber metinleri + SSS
 ☐ Blog altyapısı (sitenin blogu + dış bloglar) ve Blog Yazarı'nın aktif edilmesi
 ## Faz 3 — Otorite ve GEO (2. aydan itibaren)
 ☐ Google İşletme Profili, sektör dizinleri, tutarlı şirket bilgisi
 ☐ Sezon takvimi (Crăciun, Paște, Mărțișor…) 6-8 hafta önceden içerik
+   → Crăciun için yeni blog için geç (≈4 hafta); kategori sayfası iyileştirmesi yeterli. Revelion (pahare șampanie, Emmar party) ve
+     Dragobete/Mărțișor (24 Şub/1 Mart) içerikleri EN GEÇ 5-10 Ocak 2027'de yayında olmalı → brief'ler Aralık ortasında.
+Ürün fırsatları (patron kararı): kişiye özel karton bardak (AmbalajShop), polistiren izolasyon dübeli (Ferroshop) — aranıyor, katalogda yok.
 ☐ Aylık ölçüm ve yol haritası güncellemesi

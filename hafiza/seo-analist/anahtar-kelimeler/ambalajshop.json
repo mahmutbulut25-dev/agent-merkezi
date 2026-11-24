@@ -1,0 +1,795 @@
+{
+"igiena si curatenie": {
+"kelime": "igiena si curatenie",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": false
+},
+"produse igiena si curatenie": {
+"kelime": "produse igiena si curatenie",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": false
+},
+"ambalaje cofetarie patiserie": {
+"kelime": "ambalaje cofetarie patiserie",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": false
+},
+"pahare cristal": {
+"kelime": "pahare cristal",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": false
+},
+"pahare sampanie": {
+"kelime": "pahare sampanie",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": true
+},
+"pahare": {
+"kelime": "pahare",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": true
+},
+"pahare vin": {
+"kelime": "pahare vin",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": true
+},
+"pahare miri si nasi": {
+"kelime": "pahare miri si nasi",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": false
+},
+"pahare cristal bohemia": {
+"kelime": "pahare cristal bohemia",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": false
+},
+"pahare unica folosinta": {
+"kelime": "pahare unica folosinta",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": true
+},
+"pahare cocktail": {
+"kelime": "pahare cocktail",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": true
+},
+"pahare sampanie plastic": {
+"kelime": "pahare sampanie plastic",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": true
+},
+"pahare pepco": {
+"kelime": "pahare pepco",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": false
+},
+"pahare pret": {
+"kelime": "pahare pret",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": true
+},
+"pret pahare cristal": {
+"kelime": "pret pahare cristal",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": false
+},
+"pret pahare unica folosinta": {
+"kelime": "pret pahare unica folosinta",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": true
+},
+"pret pahare de cristal bohemia": {
+"kelime": "pret pahare de cristal bohemia",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": false
+},
+"pret pahare vin": {
+"kelime": "pret pahare vin",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": true
+},
+"pret pahare sampanie": {
+"kelime": "pret pahare sampanie",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": true
+},
+"pret pahare sampanie cristal bohemia": {
+"kelime": "pret pahare sampanie cristal bohemia",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": true
+},
+"pret pahare carton": {
+"kelime": "pret pahare carton",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": true
+},
+"pret pahare plastic 200ml": {
+"kelime": "pret pahare plastic 200ml",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": true
+},
+"pret pahare metro": {
+"kelime": "pret pahare metro",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": false
+},
+"pahare en gros": {
+"kelime": "pahare en gros",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": false
+},
+"pahare sticla en gros": {
+"kelime": "pahare sticla en gros",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": false
+},
+"pahare ieftine en gros": {
+"kelime": "pahare ieftine en gros",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": false
+},
+"pahare online": {
+"kelime": "pahare online",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": true
+},
+"pahare bazarul online": {
+"kelime": "pahare bazarul online",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": false
+},
+"joc cu pahare online": {
+"kelime": "joc cu pahare online",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": false
+},
+"practic online pahare": {
+"kelime": "practic online pahare",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": false
+},
+"pahare ieftine": {
+"kelime": "pahare ieftine",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": true
+},
+"pahare ieftine de sticla": {
+"kelime": "pahare ieftine de sticla",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": false
+},
+"pahare ieftine producator": {
+"kelime": "pahare ieftine producator",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": false
+},
+"pahare ieftine cu picior": {
+"kelime": "pahare ieftine cu picior",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": false
+},
+"pahare ieftine de vin": {
+"kelime": "pahare ieftine de vin",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": true
+},
+"set pahare ieftine": {
+"kelime": "set pahare ieftine",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": true
+},
+"pahare sampanie ieftine": {
+"kelime": "pahare sampanie ieftine",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": true
+},
+"pahare tuica ieftine": {
+"kelime": "pahare tuica ieftine",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": false
+},
+"pahare apa ieftine": {
+"kelime": "pahare apa ieftine",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": false
+},
+"cel mai bun cristal pentru pahare": {
+"kelime": "cel mai bun cristal pentru pahare",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": false
+},
+"pahare pentru frappe": {
+"kelime": "pahare pentru frappe",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": false
+},
+"pahare pentru desert": {
+"kelime": "pahare pentru desert",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": false
+},
+"pahare pentru cocktail": {
+"kelime": "pahare pentru cocktail",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": true
+},
+"pahare pentru cafea": {
+"kelime": "pahare pentru cafea",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": false
+},
+"pahare pentru vin": {
+"kelime": "pahare pentru vin",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": true
+},
+"pahare pentru lumanari": {
+"kelime": "pahare pentru lumanari",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": false
+},
+"pahare pentru tiramisu": {
+"kelime": "pahare pentru tiramisu",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": false
+},
+"pahare pentru bere": {
+"kelime": "pahare pentru bere",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": true
+},
+"pahare pentru miri si nasi": {
+"kelime": "pahare pentru miri si nasi",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": false
+},
+"pahare pentru aperol spritz": {
+"kelime": "pahare pentru aperol spritz",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urunumuz_var": false
+},
+"ce pahare sunt la mc": {
+"kelime": "ce pahare sunt la mc",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false
+},
+"ce pahare sunt la mcdonalds": {
+"kelime": "ce pahare sunt la mcdonalds",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false
+},
+"in ce pahare se bea romul": {
+"kelime": "in ce pahare se bea romul",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false
+},
+"in ce pahare se bea prosecco": {
+"kelime": "in ce pahare se bea prosecco",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false
+},
+"din ce pahare se bea vinul": {
+"kelime": "din ce pahare se bea vinul",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": true
+},
+"in ce pahare se bea vinul rosu": {
+"kelime": "in ce pahare se bea vinul rosu",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false
+},
+"in ce pahare se servesc bauturile": {
+"kelime": "in ce pahare se servesc bauturile",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false
+},
+"in ce pahare se bea ginul": {
+"kelime": "in ce pahare se bea ginul",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false
+},
+"in ce pahare se bea lichiorul": {
+"kelime": "in ce pahare se bea lichiorul",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false
+},
+"ce inseamna pahare sparte in vis": {
+"kelime": "ce inseamna pahare sparte in vis",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false
+},
+"pahare personalizate": {
+"kelime": "pahare personalizate",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urunumuz_var": false
+},
+"pahare personalizate nunta": {
+"kelime": "pahare personalizate nunta",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urunumuz_var": false
+},
+"pahare personalizate botez": {
+"kelime": "pahare personalizate botez",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urunumuz_var": false
+},
+"pahare personalizate cu nume": {
+"kelime": "pahare personalizate cu nume",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urunumuz_var": false
+},
+"pahare personalizate nasi": {
+"kelime": "pahare personalizate nasi",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urunumuz_var": false
+},
+"pahare personalizate cu poza": {
+"kelime": "pahare personalizate cu poza",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urunumuz_var": false
+},
+"pahare personalizate carton": {
+"kelime": "pahare personalizate carton",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urunumuz_var": true
+},
+"pahare personalizate cafea": {
+"kelime": "pahare personalizate cafea",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urunumuz_var": false
+},
+"pahare personalizate miri": {
+"kelime": "pahare personalizate miri",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urunumuz_var": false
+},
+"pahare personalizate plastic": {
+"kelime": "pahare personalizate plastic",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urunumuz_var": true
+},
+"pahare bucuresti": {
+"kelime": "pahare bucuresti",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urunumuz_var": false
+},
+"gravura pahare bucuresti": {
+"kelime": "gravura pahare bucuresti",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urunumuz_var": false
+},
+"pahare cristal bucuresti": {
+"kelime": "pahare cristal bucuresti",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urunumuz_var": false
+},
+"pahare personalizate bucuresti": {
+"kelime": "pahare personalizate bucuresti",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"yerel",
+"ozel"
+],
+"urunumuz_var": false
+},
+"pahare riedel bucuresti": {
+"kelime": "pahare riedel bucuresti",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urunumuz_var": false
+},
+"magazin pahare bucuresti": {
+"kelime": "magazin pahare bucuresti",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma",
+"yerel"
+],
+"urunumuz_var": false
+},
+"pahare cristal bohemia bucuresti": {
+"kelime": "pahare cristal bohemia bucuresti",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urunumuz_var": false
+},
+"pahare carton personalizate bucuresti": {
+"kelime": "pahare carton personalizate bucuresti",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"yerel",
+"ozel"
+],
+"urunumuz_var": true
+},
+"pahare de vin bucuresti": {
+"kelime": "pahare de vin bucuresti",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urunumuz_var": true
+}
+}
