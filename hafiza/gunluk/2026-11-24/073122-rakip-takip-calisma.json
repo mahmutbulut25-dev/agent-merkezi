@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-11-24 07:31",
+  "agent": "rakip-takip",
+  "tur": "calisma",
+  "gorev": "rakip-raporu",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 9,
+  "rapor": "⚠️ Rakip raporu (24.11): bugün karşılaştırma yapılamadı, 8 rakibin hepsi ilk taramada.\n\n- İlk tarama olduğu için yeni veya kaldırılan sayfa, fiyat ya da başlık değişikliği yok. Karşılaştırma bir sonraki taramada başlayacak.\n- Sayfa envanteri çıkarılan rakipler:\n  - Sanito: 10.289 sayfa\n  - Sanitino: 5.730 sayfa\n  - Wepack: 5.068 sayfa\n  - Sofipex: 182 sayfa\n- ⚠️ Dört rakipte 0 sayfa görünüyor: Snick Ambalaje, Evopack, BraziPremium ve Romstal. Siteler taramayı engelliyor, site adresi yanlış ya da tarayıcıda sorun var. Hangisi olduğunu doğrulayamadım. Bu rakipler şimdilik izlenemiyor.\n- Rakip sayfalarında şüpheli bir talimat görmedim.\n- `notlar.md` dosyası yok, yeni dosya açmadım. Yazılacak önemli bir gözlem de yoktu. Patron geri bildirimi (`geri-bildirim.jsonl`) da yok.\n\nKarar: 0 sayfalı dört rakibin tarama ayarına bakılmasını ister misin?",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
