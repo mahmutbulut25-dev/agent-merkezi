@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-11-24 08:35",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "patron-mesaji",
+  "kaynak": "telegram",
+  "basarili": true,
+  "sure_sn": 7,
+  "rapor": "Kısa cevap: evet, ama işin türüne göre değişiyor.\n\n• Saat, açma/kapama, seviye gibi ayarlar: bana buradan yazman yeterli, ben değiştiririm. Örnek: \"sosyal medyayı 12:00'ye al\".\n• Anlık iş başlatma: buradan söylersen ilgili agent'ı çalıştırırım.\n• Yeni agent kurmak veya bir agent'ın eğitim dosyasını değiştirmek: bunu ben yapamam. Claude uygulamasındaki yönetim sohbetinde birlikte tasarlanır.\n• Şifre, jeton ve para/reklam bütçesi işleri: ben yapamam, bunları senin yapman gerekir.\n\n\"Bunu\" derken neyi kastettiğini tam anlayamadım. Hangisini organize etmek istiyorsun? Örneğin belirli bir agent mı, paylaşım takvimi mi, yoksa yeni bir iş mi?",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
