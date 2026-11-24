@@ -70,6 +70,28 @@ async function yonlendir(request, env, ctx) {
   // Buradan sonrası yalnızca GitHub tarafındaki çalıştırıcı içindir.
   if (!yetkili(request, env)) return json({ hata: "yetkisiz" }, 401);
 
+  // ChatGPT (Codex) oturumu: çalıştırıcının şifrelediği auth.json burada durur (kapı içeriği çözemez).
+  if (yol === "/codex/auth" && yontem === "GET") return json({ veri: (await env.KV.get("codex:auth")) || "" });
+  if (yol === "/codex/auth" && yontem === "POST") {
+    const g = await request.json();
+    if (typeof g.veri !== "string" || g.veri.length < 20 || g.veri.length > 200000) return json({ hata: "geçersiz" }, 400);
+    await env.KV.put("codex:auth", g.veri);
+    await env.KV.put("codex:auth-zaman", String(Date.now()));
+    return json({ ok: true });
+  }
+  if (yol === "/codex/kilit" && yontem === "POST") {
+    const g = await request.json();
+    const mevcut = await env.KV.get("codex:kilit");
+    if (mevcut && mevcut !== g.sahip) return json({ ok: false });
+    await env.KV.put("codex:kilit", String(g.sahip || ""), { expirationTtl: 1200 });
+    return json({ ok: true });
+  }
+  if (yol === "/codex/kilit-birak" && yontem === "POST") {
+    const g = await request.json();
+    if ((await env.KV.get("codex:kilit")) === g.sahip) await env.KV.delete("codex:kilit");
+    return json({ ok: true });
+  }
+
   if (yol === "/gorsel" && yontem === "POST") {
     const g = await request.json();
     let bayt;
@@ -159,6 +181,11 @@ async function telegramIsle(env, g) {
       case "/dur": return komutDur(env);
       case "/devam": return komutDevam(env);
       case "/onaylar": return komutOnaylar(env);
+      case "/chatgpt_bagla": {
+        const ok = await dagit(env, "codex-giris", {});
+        return yaz(env, ok ? "🔗 ChatGPT bağlantısı hazırlanıyor. 1-2 dakika içinde giriş linki ve kod gelecek."
+                           : "⚠️ Başlatılamadı (GitHub'a ulaşılamadı). Biraz sonra tekrar deneyin.");
+      }
       case "/agentlar": return komutAgentlar(env);
       case "/calistir": return komutCalistir(env, arguman);
       case "/iptal": {
@@ -249,6 +276,7 @@ const YARDIM_METNI = [
   "/dur veya DUR — bütün agent'ları durdur",
   "/devam veya DEVAM — yeniden başlat",
   "/iptal — bekleyen düzeltme notunu iptal et",
+  "/chatgpt_bagla — görseller için ChatGPT hesabını bağla (bir kere)",
 ].join("\n");
 
 async function komutDurum(env) {

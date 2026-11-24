@@ -8,7 +8,7 @@ name: Agent Çalıştırıcı
 
 on:
   repository_dispatch:
-    types: [agent-calistir, mesaj, onay-sonucu]
+    types: [agent-calistir, mesaj, onay-sonucu, codex-giris]
   workflow_dispatch:
     inputs:
       agent:
@@ -44,8 +44,8 @@ jobs:
       - name: Python paketleri
         run: pip install -r requirements.txt
 
-      - name: Claude Code
-        run: npm install -g @anthropic-ai/claude-code
+      - name: Claude Code ve Codex (ChatGPT hesabıyla görsel)
+        run: npm install -g @anthropic-ai/claude-code @openai/codex
 
       - name: Agent'ı çalıştır
         env:

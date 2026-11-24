@@ -265,3 +265,26 @@ test("görsel yükleme parolalı, okuma herkese açık", async () => {
   assert.equal(red.status, 400);
   assert.equal((await kapi.fetch(new Request("https://k.dev/gorsel/" + "0".repeat(32) + ".jpg"), env, ctx)).status, 404);
 });
+
+
+test("ChatGPT oturumu: saklama parolalı, kilit tek sahipli", async () => {
+  const env = ortam();
+  const istek = (yol, govde, parola = true) => kapi.fetch(new Request("https://k.dev" + yol, {
+    method: govde ? "POST" : "GET", body: govde ? JSON.stringify(govde) : undefined,
+    headers: parola ? { Authorization: "Bearer sir" } : {} }), env, ctx);
+  assert.equal((await istek("/codex/auth", null, false)).status, 401);
+  assert.equal((await (await istek("/codex/auth")).json()).veri, "");
+  await istek("/codex/auth", { veri: "x".repeat(40) });
+  assert.equal((await (await istek("/codex/auth")).json()).veri, "x".repeat(40));
+  assert.equal((await (await istek("/codex/kilit", { sahip: "a" })).json()).ok, true);
+  assert.equal((await (await istek("/codex/kilit", { sahip: "b" })).json()).ok, false);
+  await istek("/codex/kilit-birak", { sahip: "b" });
+  assert.equal((await (await istek("/codex/kilit", { sahip: "b" })).json()).ok, false);
+  await istek("/codex/kilit-birak", { sahip: "a" });
+  assert.equal((await (await istek("/codex/kilit", { sahip: "b" })).json()).ok, true);
+});
+
+test("/chatgpt_bagla bağlantı işini başlatır", async () => {
+  await telegramGonder(ortam(), mesaj("/chatgpt_bagla"));
+  assert.equal(dispatchler()[0].event_type, "codex-giris");
+});

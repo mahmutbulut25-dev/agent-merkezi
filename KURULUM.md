@@ -146,14 +146,16 @@ GitHub Secret `GSC_HESAP_JSON` = JSON dosyasının tüm içeriği.
 - **"GitHub'a ulaşılamadı"** → 4b'deki jetonun süresi dolmuş veya izni eksik.
 - **Kalite Kontrol kırmızı** → son değişiklik bir şeyi bozmuş; Claude sohbetinde "kalite kontrol kırmızı" yaz.
 
-## Görsel üretimi (ChatGPT görsel modeli, bulutta)
-Sosyal medya taslaklarının görselleri bilgisayar kapalıyken de ChatGPT'nin görsel modeliyle (OpenAI API) üretilir.
-ChatGPT aboneliğinden AYRI, kullandıkça ödenen bir hizmettir. Anahtar yoksa sistem görsel üretmez, harcama olmaz.
-1. platform.openai.com → hesap aç / giriş yap → Billing: kart ekle, küçük bir bakiye yükle (ör. 10 $).
-2. Settings → Limits: aylık harcama sınırı koy (ör. 20 $). Sınır dolunca OpenAI durdurur.
-3. Gerekirse Settings → Organization → Verify (görsel modelleri için kimlik doğrulaması istenebilir).
-4. API keys → Create new secret key → kopyala.
-5. GitHub → agent-merkezi → Settings → Secrets and variables → Actions → New repository secret:
-   Name: OPENAI_API_KEY  Secret: (kopyaladığın anahtar). Anahtarı başka hiçbir yere yazma.
-İsteğe bağlı (Variables sekmesi): OPENAI_GORSEL_GUNLUK = günlük en fazla görsel (varsayılan 9),
-OPENAI_GORSEL_MODEL = model adı (varsayılan gpt-image-2).
+## Görsel üretimi — kendi ChatGPT hesabınla (EK ÜCRET YOK)
+Sosyal medya görselleri bilgisayar kapalıyken de bulutta, senin ChatGPT hesabınla üretilir. OpenAI'nin resmî
+Codex aracı kullanılır: ayrı ücret yok, ChatGPT planının Codex kullanım hakkından düşer (ücretsiz planda görsel yok;
+Plus ve üstünde var). Bir kere bağlanır:
+1. (Gerekirse) ChatGPT → Ayarlar → Güvenlik → "Codex için cihaz kodu ile giriş" seçeneğini aç.
+2. Telegram'a /chatgpt_bagla yaz. 1-2 dakika içinde bir link ve kod gelir.
+3. Linki aç, kendi ChatGPT hesabınla gir, kodu yaz. "✅ ChatGPT hesabın bağlandı" mesajı gelir.
+Oturum bilgisi şifreli olarak kontrol kapısında durur; depoya, loglara, Claude'a gitmez. Oturum düşerse
+(şifre değişikliği, çıkış vb.) sistem haber verir, tekrar /chatgpt_bagla yazman yeterli.
+Günlük görsel sınırı: GitHub → Variables → OPENAI_GORSEL_GUNLUK (varsayılan 9).
+
+İsteğe bağlı, ÜCRETLİ yedek yol: OPENAI_API_KEY secret'ı eklenirse ve hesap bağlı değilse API kullanılır.
+Hesap bağlıyken API anahtarı hiç kullanılmaz.

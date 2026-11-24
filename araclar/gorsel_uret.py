@@ -1,4 +1,9 @@
-"""Görsel Üretici — sosyal medya görselini bulutta, ChatGPT'nin görsel modeliyle (OpenAI Images API) üretir.
+"""Görsel Üretici — sosyal medya görselini bulutta, ChatGPT'nin görsel modeliyle üretir.
+
+İki yol var, öncelik sırasıyla:
+  1. PATRONUN CHATGPT HESABI (varsayılan, EK ÜCRET YOK): Codex CLI, ChatGPT aboneliğiyle (codex_hesap.py).
+     Telegram'dan /chatgpt_bagla ile bir kere bağlanır.
+  2. OpenAI Images API (ücretli, sadece OPENAI_API_KEY tanımlıysa ve hesap bağlı değilse).
 
 Patronun kesin talimatı: onaya gelen her paylaşımın görseli ChatGPT modeliyle hazırlanmış olmalı,
 bilgisayar kapalıyken de. Akış (taslak Ürün Bilgi Bekçisi'nden GEÇTİKTEN sonra):
@@ -11,7 +16,7 @@ bilgisayar kapalıyken de. Akış (taslak Ürün Bilgi Bekçisi'nden GEÇTİKTEN
      görünür, onaylanınca Facebook/Instagram'a bu görsel gider.
 
 Güvenlik ve maliyet:
-  - OPENAI_API_KEY yoksa hiçbir şey yapılmaz (eski düzen: istem metni patrona gider).
+  - Hesap bağlı değilse ve OPENAI_API_KEY yoksa görsel üretilmez (istem metni patrona gider).
   - Anahtar Claude'a ASLA verilmez (ortak.GIZLI_DEGISKENLER).
   - Günlük üst sınır: OPENAI_GORSEL_GUNLUK (varsayılan 9 görsel). Sınır dolunca üretim durur.
 """
@@ -37,8 +42,23 @@ UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML,
 MAKS_DENEME = 2
 
 
-def etkin() -> bool:
+def api_var() -> bool:
     return bool(os.environ.get("OPENAI_API_KEY", "").strip())
+
+
+def etkin() -> bool:
+    """Bir üretim yolu olabilir mi? (Hesap bağlantısı kapıda kontrol edilir; kapı yoksa sadece API.)"""
+    return api_var() or bool(os.environ.get("KAPI_URL", "").strip())
+
+
+def yol_sec(kapi):
+    """(isim, üretici) döner veya (None, neden)."""
+    import codex_hesap
+    if codex_hesap.bagli_mi(kapi):
+        return "chatgpt-hesabi", (lambda istem, g: codex_hesap.gorsel_uret(istem, g, kapi))
+    if api_var():
+        return "openai-api", openai_uret
+    return None, "ChatGPT hesabı bağlı değil (Telegram'a /chatgpt_bagla yazın)"
 
 
 def model() -> str:
@@ -156,16 +176,18 @@ def denetle(gorsel_yolu: Path, urun_yolu: Path, yazilar: list[str]) -> dict:
         return {"gecti": False, "sorunlar": [f"görsel denetimi yapılamadı: {e}"], "duzeltme_istemi": ""}
 
 
-def hazirla(taslak: dict, eylem: dict, kapi, uret=openai_uret, denetci=denetle) -> dict:
+def hazirla(taslak: dict, eylem: dict, kapi, uret=None, denetci=denetle) -> dict:
     """Taslak için görsel üretir, denetler, kapıya yükler.
     Döner: {"url": str|None, "gecti": bool, "sorunlar": [...], "deneme": n} veya {"atlandi": "neden"}."""
-    if not etkin():
-        return {"atlandi": "OPENAI_API_KEY tanımlı değil"}
     istem = str(taslak.get("gorsel_istemi") or "").strip()
     if not istem:
         return {"atlandi": "taslakta gorsel_istemi yok"}
     if kalan_hak() <= 0:
         return {"atlandi": f"günlük görsel sınırı doldu ({gunluk_sinir()})"}
+    if uret is None:
+        _, uret = yol_sec(kapi)
+        if isinstance(uret, str):
+            return {"atlandi": uret}
     yazilar = [str(y) for y in eylem.get("gorsel_yazilari") or []]
     klasor = Path(tempfile.mkdtemp(prefix="gorsel-", dir=o.CALISMA))
     try:

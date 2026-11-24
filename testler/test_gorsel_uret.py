@@ -40,9 +40,24 @@ TASLAK = {"gorsel_istemi": "Create a post in the style of image 1 with the produ
 EYLEM = {"tur": "meta_paylas", "foto_url": "https://ambalajshop.ro/storage/a.webp", "gorsel_yazilari": ["Comandă Acum"]}
 
 
-def test_anahtar_yoksa_hicbir_sey_yapilmaz(monkeypatch):
+def test_hesap_bagli_degil_ve_anahtar_yoksa_uretim_yok(monkeypatch):
     monkeypatch.delenv("OPENAI_API_KEY", raising=False)
-    assert gu.hazirla(TASLAK, dict(EYLEM), SahteKapi(), uret=lambda *a: pytest.fail("harcama!"))["atlandi"]
+
+    class K(SahteKapi):
+        def codex_auth_getir(self):
+            return ""
+    s = gu.hazirla(TASLAK, dict(EYLEM), K())
+    assert "chatgpt_bagla" in s["atlandi"]
+
+
+def test_hesap_bagliysa_ucretli_api_degil_hesap_kullanilir(monkeypatch):
+    monkeypatch.setenv("OPENAI_API_KEY", "sk-test")
+
+    class K(SahteKapi):
+        def codex_auth_getir(self):
+            return "sifreli"
+    isim, _ = gu.yol_sec(K())
+    assert isim == "chatgpt-hesabi"
 
 
 def test_ilk_denemede_gecer(ortam):

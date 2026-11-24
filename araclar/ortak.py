@@ -212,6 +212,22 @@ class Kapi:
         import base64
         return self._istek("POST", "/gorsel", {"veri_b64": base64.b64encode(jpeg).decode()})["url"]
 
+    # ChatGPT (Codex) oturumu: şifreli auth.json ve eşzamanlı kullanım kilidi
+    def codex_auth_getir(self) -> str:
+        return self._istek("GET", "/codex/auth").get("veri") or ""
+
+    def codex_auth_kaydet(self, sifreli: str) -> None:
+        self._istek("POST", "/codex/auth", {"veri": sifreli})
+
+    def codex_kilit(self, sahip: str) -> bool:
+        return bool(self._istek("POST", "/codex/kilit", {"sahip": sahip}).get("ok"))
+
+    def codex_kilit_birak(self, sahip: str) -> None:
+        try:
+            self._istek("POST", "/codex/kilit-birak", {"sahip": sahip})
+        except Exception:  # noqa: BLE001
+            pass
+
     def onay_olustur(self, govde: dict) -> str:
         return self._istek("POST", "/onay", govde)["id"]
 

@@ -24,6 +24,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import ortak as o  # noqa: E402
+import codex_hesap  # noqa: E402
 import gorsel_uret  # noqa: E402
 import urun_dogrula  # noqa: E402
 import uygula  # noqa: E402
@@ -78,6 +79,8 @@ def main() -> int:
         return onay_sonucu(olay, kapi, durum)
     if tur == "mesaj":
         return agent_calistir("yonetici", "patron-mesaji", "telegram", kapi, durum, mesaj=olay.get("metin", ""))
+    if tur == "codex-giris":
+        return codex_hesap.giris(kapi)
     if tur == "agent-calistir":
         return agent_calistir(olay.get("agent", ""), olay.get("gorev", "manuel"), olay.get("kaynak", "?"), kapi, durum)
     o.telegram_gonder(f"⚠️ Bilinmeyen olay türü: {tur}")

@@ -44,7 +44,7 @@ Taslağı yazmadan önce KENDİ KONTROLÜN (her madde için evet demeden dosyay�
 1. **Sen**: ürünü seçersin, Romence paylaşım metnini yazarsın, Türkçe çevirisini verirsin ve
    **görsel istemini (prompt)** `gorsel_istemi` alanına yazarsın.
 2. **Çalıştırıcı** (patronun kesin talimatı: görsel ChatGPT modeliyle, bilgisayar kapalıyken de): görseli bulutta
-   ChatGPT'nin görsel modeliyle (OpenAI API) üretir. Modele giden görseller: `gorsel_sablon` "A" ise önce
+   patronun ChatGPT hesabıyla (Codex, ek ücret yok) üretir. Modele giden görseller: `gorsel_sablon` "A" ise önce
    tasarım şablonu (`agents/sosyal-medya/referans/sablon-a.jpg`, istemde "first image"), sonra ürünün sitedeki
    fotoğrafı ("second image"); "yok" ise sadece ürün fotoğrafı ("the attached product photo"). Sonra Görsel Denetçisi
    ürünü ve her yazıyı `gorsel_yazilari` ile karşılaştırır; geçmezse 1 kez düzeltilerek yeniden üretilir.
