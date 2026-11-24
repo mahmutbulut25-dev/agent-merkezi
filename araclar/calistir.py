@@ -394,7 +394,12 @@ def ciktilari_isle(ad: str, a: dict, kapi, durum) -> dict:
                 raise ValueError("⛔ Ürün Bilgi Bekçisi durdurdu: " + "; ".join(h[:6]))
             ozet = g.get("ozet", "")
             if (eylem or {}).get("tur") == "meta_paylas" and gorsel_uret.etkin():
+                _t = time.time()
                 gs = gorsel_uret.hazirla(g, eylem, kapi)
+                _not = (f"görsel [{eylem.get('marka')}]: süre={int(time.time() - _t)}sn deneme={gs.get('deneme')} "
+                        f"gecti={gs.get('gecti')} atlandi={gs.get('atlandi')} sorunlar={gs.get('sorunlar')}")
+                print(_not, flush=True)
+                s["notlar"].append(_not[:600])
                 if gs.get("url"):
                     eylem["urun_foto"] = eylem.get("urun_foto") or eylem.get("foto_url")
                     eylem["foto_url"] = g["foto_url"] = gs["url"]
