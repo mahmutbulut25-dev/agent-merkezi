@@ -75,30 +75,36 @@
       ]
     },
     "seo-analist": {
-      "ad": "SEO Analisti",
-      "gorev": "Anahtar kelime sıralamalarını takip eder, yükselmek için iş listesi çıkarır.",
-      "aktif": false,
-      "seviye": 0,
+      "ad": "SEO Uzmanı",
+      "gorev": "Her gün anahtar kelime araştırması, ürün ve teknik SEO denetimi, rakip ve arama sonucu analizi, yapay zekâ görünürlüğü (GEO); yol haritasını yürütür, Blog Yazarı'na içerik planı verir.",
+      "aktif": true,
+      "seviye": 1,
       "egitim": "agents/seo-analist/EGITIM.md",
-      "model": "sonnet",
-      "zaman_asimi_dk": 15,
+      "model": "opus",
+      "zaman_asimi_dk": 25,
       "bildir": "her-zaman",
-      "ek_araclar": [],
+      "ek_araclar": [
+        "WebSearch",
+        "WebFetch"
+      ],
       "hazirlik": [
+        "python3 araclar/urun_listesi.py",
+        "python3 araclar/seo_anahtar.py",
+        "python3 araclar/seo_denetim.py",
         "python3 araclar/gsc.py --gun 28"
       ],
       "takvim": [
         {
-          "saat": "10:00",
-          "gunler": "pzt,per",
-          "gorev": "siralama-raporu"
+          "saat": "07:00",
+          "gunler": "her-gun",
+          "gorev": "gunluk-seo"
         }
       ]
     },
     "rakip-takip": {
       "ad": "Rakip Takip",
       "gorev": "Rakip sitelerdeki yeni sayfa, ürün ve fiyat değişikliklerini takip eder.",
-      "aktif": false,
+      "aktif": true,
       "seviye": 0,
       "egitim": "agents/rakip-takip/EGITIM.md",
       "model": "sonnet",
@@ -110,7 +116,7 @@
       ],
       "takvim": [
         {
-          "saat": "10:30",
+          "saat": "07:30",
           "gunler": "sal,cum",
           "gorev": "rakip-raporu"
         }
@@ -118,7 +124,7 @@
     },
     "blog-yazari": {
       "ad": "Blog Yazarı",
-      "gorev": "SEO Analisti'nin hedef kelimelerine göre Romence blog yazıları hazırlar.",
+      "gorev": "SEO Uzmanı'nın brief'lerinden Romence, doğrulanmış, yapay zekânın kaynak göstereceği blog yazıları hazırlar (site blogu + dış bloglar).",
       "aktif": false,
       "seviye": 1,
       "egitim": "agents/blog-yazari/EGITIM.md",
@@ -128,11 +134,13 @@
       "ek_araclar": [
         "WebSearch"
       ],
-      "hazirlik": [],
+      "hazirlik": [
+        "python3 araclar/urun_listesi.py"
+      ],
       "takvim": [
         {
-          "saat": "11:00",
-          "gunler": "pzt,car,cum",
+          "saat": "10:00",
+          "gunler": "pzt,sal,car,per,cum",
           "gorev": "blog-taslagi"
         }
       ]

@@ -1,11 +1,52 @@
 {
-  "_aciklama": "Takip edilecek rakipler. Her rakip için site ve (varsa) sitemap adresi. Rakip Takip agent'ı aktif edilmeden önce bu listeyi doldurun.",
+  "_aciklama": "Takip edilecek rakipler (24.11.2026 ilk liste: Google sonuçları ve Meta Reklam Kütüphanesi incelemesi). SEO Uzmanı yeni rakip bulursa raporunda önerir; listeye patronun onayıyla eklenir. Büyük pazar yerleri (eMAG, Altex, Dedeman) sitemap ile taranmaz, sadece aramalarda gözlenir.",
   "rakipler": [
     {
       "marka": "ambalajshop",
-      "ad": "ORNEK-RAKIP",
-      "site": "https://ornek-rakip.ro",
-      "sitemap": "https://ornek-rakip.ro/sitemap.xml",
+      "ad": "Snick Ambalaje",
+      "site": "https://snick-ambalaje.com",
+      "izlenecek_sayfalar": []
+    },
+    {
+      "marka": "ambalajshop",
+      "ad": "Evopack",
+      "site": "https://evopack.ro",
+      "izlenecek_sayfalar": []
+    },
+    {
+      "marka": "ambalajshop",
+      "ad": "Sanito",
+      "site": "https://www.sanito.ro",
+      "izlenecek_sayfalar": []
+    },
+    {
+      "marka": "ambalajshop",
+      "ad": "Sofipex",
+      "site": "https://www.sofipex.ro",
+      "izlenecek_sayfalar": []
+    },
+    {
+      "marka": "ambalajshop",
+      "ad": "Wepack",
+      "site": "https://wepack.ro",
+      "izlenecek_sayfalar": []
+    },
+    {
+      "marka": "emmar",
+      "ad": "BraziPremium",
+      "site": "https://brazipremium.ro",
+      "izlenecek_sayfalar": []
+    },
+    {
+      "marka": "ferroshop",
+      "ad": "Romstal",
+      "site": "https://www.romstal.ro",
+      "izlenecek_sayfalar": []
+    },
+    {
+      "marka": "ferroshop",
+      "ad": "Sanitino",
+      "site": "https://www.sanitino.ro",
       "izlenecek_sayfalar": []
     }
   ]

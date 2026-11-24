@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Markalar ve siteleri. Gizli bilgi (jeton, şifre) bu dosyaya ASLA yazılmaz. urun_feed: Google Merchant XML feed adresi. haric_kelimeler: sosyal medyada paylaşılmayacak ürünler (başlık/kategoride geçerse). oncelikli_kelimeler: öne çıkarılacak ürünler. gsc_mulk: Search Console mülkü, ör. 'sc-domain:ambalajshop.ro'. onayli_sayilar: patronun onayladığı mesajlardaki sayılar (Ürün Bilgi Bekçisi bunların dışındaki her sayıyı ürün verisinde arar). onayli_gorsel_metinler: markanın kendi sitesinde yazan mesajlar (görselde fayda ikonu olarak kullanılabilir). paylasim_saati: onaylanan paylaşımın yayınlanacağı en etkili saat (Bükreş). paylasim_gunleri: taslak hazırlanacak günler.",
+  "_aciklama": "Markalar ve siteleri. Gizli bilgi (jeton, şifre) bu dosyaya ASLA yazılmaz. urun_feed: Google Merchant XML feed adresi. haric_kelimeler: sosyal medyada paylaşılmayacak ürünler (başlık/kategoride geçerse). oncelikli_kelimeler: öne çıkarılacak ürünler. gsc_mulk: Search Console mülkü, ör. 'sc-domain:ambalajshop.ro'. onayli_sayilar: patronun onayladığı mesajlardaki sayılar (Ürün Bilgi Bekçisi bunların dışındaki her sayıyı ürün verisinde arar). onayli_gorsel_metinler: markanın kendi sitesinde yazan mesajlar (görselde fayda ikonu olarak kullanılabilir). paylasim_saati: onaylanan paylaşımın yayınlanacağı en etkili saat (Bükreş). paylasim_gunleri: taslak hazırlanacak günler. seo_tohumlar: SEO Uzmanı'nın günlük anahtar kelime araştırmasında kullandığı başlangıç kelimeleri (Romence, aksansız).",
   "markalar": {
     "ambalajshop": {
       "ad": "AmbalajShop.ro",
@@ -39,7 +39,25 @@
         "Expediere în aceeași zi"
       ],
       "paylasim_saati": "11:00",
-      "paylasim_gunleri": "pzt,sal,car,per,cum"
+      "paylasim_gunleri": "pzt,sal,car,per,cum",
+      "seo_tohumlar": [
+        "cutii pizza",
+        "cutii burger",
+        "caserole unica folosinta",
+        "pahare carton",
+        "pungi hartie",
+        "ambalaje unica folosinta",
+        "boluri supa unica folosinta",
+        "tacamuri unica folosinta",
+        "cutii pizza personalizate",
+        "pungi cu logo",
+        "ambalaje cofetarie",
+        "caserole aluminiu",
+        "cutii tort",
+        "cutii cartofi prajiti",
+        "ambalaje horeca",
+        "folie stretch"
+      ]
     },
     "emmar": {
       "ad": "Emmar.ro",
@@ -93,7 +111,22 @@
         "en-gros și en-detail"
       ],
       "paylasim_saati": "19:30",
-      "paylasim_gunleri": "pzt,sal,car,per,cum,cmt"
+      "paylasim_gunleri": "pzt,sal,car,per,cum,cmt",
+      "seo_tohumlar": [
+        "decoratiuni craciun",
+        "globuri craciun",
+        "pungi cadou",
+        "ambalaje cadou",
+        "baloane",
+        "lumanari tort",
+        "decoratiuni petrecere",
+        "instalatie craciun",
+        "servetele craciun",
+        "cadouri craciun",
+        "decoratiuni masa craciun",
+        "decoratiuni craciun en gros",
+        "ornamente brad"
+      ]
     },
     "ferroshop": {
       "ad": "Ferroshop.ro",
@@ -118,7 +151,24 @@
         "Livrare gratuită de la 500 lei"
       ],
       "paylasim_saati": "09:30",
-      "paylasim_gunleri": "pzt,sal,car,per,cum"
+      "paylasim_gunleri": "pzt,sal,car,per,cum",
+      "seo_tohumlar": [
+        "robinet",
+        "baterie sanitara",
+        "fitinguri",
+        "teava ppr",
+        "silicon",
+        "spuma poliuretanica",
+        "pompa apa",
+        "filtru apa",
+        "racorduri",
+        "feronerie",
+        "suruburi",
+        "dibluri",
+        "lacat",
+        "scule",
+        "materiale instalatii sanitare"
+      ]
     }
   }
 }

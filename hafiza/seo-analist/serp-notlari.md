@@ -1,0 +1,1 @@
+# Arama sonucu (SERP) notları
