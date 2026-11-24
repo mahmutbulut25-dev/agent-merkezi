@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-11-24 09:38",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "Patron kararı: görselin TAMAMINI ChatGPT yapacak (ürün dahil, sitedeki gerçek fotoğrafa birebir bakarak). Bugünün AmbalajShop (lingură din fibră lemnoasă + șervețel seti) ve Emmar (brad artificial pliabil 180 cm) taslaklarını bu kurala göre yeniden hazırla; gorsel_istemi içinde ürünü ikinci görseldeki gerçek fotoğraf gibi büyük kahraman olarak tarif et. Önceki iki taslak (cbbccd01, 4a6255f2) bozuk görselliydi. Ferroshop bugün tamam, dokunma.",
+  "kaynak": "?",
+  "basarili": true,
+  "sure_sn": 78,
+  "rapor": "✅ AmbalajShop ve Emmar taslakları yeniden hazırlandı, `calisma/cikti/onaylar/` altında. Ferroshop'a dokunmadım.\n\nHer iki istemde de görselin tamamını ChatGPT çiziyor. Ürün, ikinci görseldeki gerçek fotoğrafın birebir kopyası olarak büyük kahraman hâlinde (genişliğin yaklaşık %55-60'ı) tarif edildi. İstemlerde şunlar var:\n- stil referansına göre logo ve ince çerçeve\n- başlık şeridi\n- fiyat rozeti\n- köşede uygulama fotoğrafı\n- fayda ikonları\n- \"Comandă Acum\" butonu\n\nÜrünü yapıştırma talimatı yok.\n\n🛒 AmbalajShop: Lingură din fibră lemnoasă + șervețel seti\n- Fiyat: 100 adetlik set için 27,98 RON, TVA inclus.\n- Görsel yazıları: kategori \"Tacâmuri\", \"pentru Supe\", fiyat rozeti, ikonlar ve buton. İkonlarda markanın onaylı mesajları kullanıldı: \"Livrare în toată România\" ve \"Expediere în aceeași zi\".\n- Metin: \"Supe și deserturi la pachet: ai și lingura?\" kancasıyla başlıyor. İçindeki her bilgi katalog açıklamasından geliyor.\n\n🌲 Emmar: Brad artificial pliabil 180 cm, 150 LED\n- Fiyat: 534,99 RON, TVA inclus (bir ağaç için).\n- Görsel yazıları: \"Crăciun\", \"Brad artificial pliabil\", \"180 cm\", fiyat rozeti, \"150 LED-uri lumină albă\", \"8 jocuri de lumini\", \"Livrare rapidă în toată România\". Önceki bekçi reddi \"Brazi\" kelimesindendi. Bu kelime artık görselde yok.\n- Metin: önceki sürümle aynı. Bekçi o metni reddetmemişti, sorun görseldeydi.\n\n⚠️ Ürün fotoğraflarını açıp göremedim, bu ortamda görsel dosyası okuyamadım. İstemlerde ürünü \"ikinci görseldeki gibi\" diye tarif ettim, renk ya da baskı uydurmadım. Kaşık setinin görünüşünü Görsel Denetçisi gerçek fotoğrafla karşılaştıracak.\n\n⚠️ `hazirlananlar.jsonl` ve `urun-bilgi/*.jsonl` dosyalarına yeni satır ekleyemedim, çünkü bu çalışmada Bash izni yoktu. Bu iki ürün için önceki taslaklarda kayıtlar zaten vardı. Ürün bilgi kartları taslakların `icerik` bölümünde duruyor.\n\nKarar sizde: görseller gelince onaylayacak mısınız, düzeltme mi isteyeceksiniz?",
+  "onaylar": [
+    "AmbalajShop · Set lingură din fibră lemnoasă + șervețel [f2a1f1ad]",
+    "Emmar · Brad artificial pliabil 180 cm, 150 LED [daa03603]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=162sn deneme=2 gecti=True atlandi=None sorunlar=[]",
+    "görsel [emmar]: süre=157sn deneme=2 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
