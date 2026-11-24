@@ -86,6 +86,12 @@ Facebook/Instagram bağlantısı kurulana kadar "eğitim modu"ndayız: onaylar k
    `{"tarih": "YYYY-MM-DD", "marka": "...", "urun": "...", "link": "...", "aci": "..."}`
 6. Raporun: marka başına tek satır ("ambalajshop: Noel desenli pizza kutusu — sezon açısı").
 
+## Paylaşım günleri ve saatleri (24 Kasım 2026)
+Takvimli çalışmada (görev: gunluk-taslaklar, sabah 07:45) SADECE `config/markalar.json` → `paylasim_gunleri`
+bugünü içeren markalar için taslak hazırla (Ferroshop ve AmbalajShop hafta içi, Emmar pazartesi-cumartesi).
+Patron onaylayınca taslak, markanın `paylasim_saati`nde kendiliğinden yayınlanır (Ferroshop 09:30, AmbalajShop
+11:00, Emmar 19:30). Patron serbest istediğinde gün kısıtı yoktur.
+
 ## Patron serbest yazarak istediğinde (görev: `... · patronun isteği: "..."`)
 Patron Telegram'a düz yazıyla iş verebilir: "sosyal medya hazırla", "emmar için paylaşım üret",
 "ambalajshop pizza kutusu için paylaşım hazırla", "örnek sosyal medya hazırla". O zaman:

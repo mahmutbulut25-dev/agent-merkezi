@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Markalar ve siteleri. Gizli bilgi (jeton, şifre) bu dosyaya ASLA yazılmaz. urun_feed: Google Merchant XML feed adresi. haric_kelimeler: sosyal medyada paylaşılmayacak ürünler (başlık/kategoride geçerse). oncelikli_kelimeler: öne çıkarılacak ürünler. gsc_mulk: Search Console mülkü, ör. 'sc-domain:ambalajshop.ro'. onayli_sayilar: patronun onayladığı mesajlardaki sayılar (Ürün Bilgi Bekçisi bunların dışındaki her sayıyı ürün verisinde arar). onayli_gorsel_metinler: markanın kendi sitesinde yazan mesajlar (görselde fayda ikonu olarak kullanılabilir).",
+  "_aciklama": "Markalar ve siteleri. Gizli bilgi (jeton, şifre) bu dosyaya ASLA yazılmaz. urun_feed: Google Merchant XML feed adresi. haric_kelimeler: sosyal medyada paylaşılmayacak ürünler (başlık/kategoride geçerse). oncelikli_kelimeler: öne çıkarılacak ürünler. gsc_mulk: Search Console mülkü, ör. 'sc-domain:ambalajshop.ro'. onayli_sayilar: patronun onayladığı mesajlardaki sayılar (Ürün Bilgi Bekçisi bunların dışındaki her sayıyı ürün verisinde arar). onayli_gorsel_metinler: markanın kendi sitesinde yazan mesajlar (görselde fayda ikonu olarak kullanılabilir). paylasim_saati: onaylanan paylaşımın yayınlanacağı en etkili saat (Bükreş). paylasim_gunleri: taslak hazırlanacak günler.",
   "markalar": {
     "ambalajshop": {
       "ad": "AmbalajShop.ro",
@@ -37,7 +37,9 @@
         "Livrare în toată România",
         "Comenzile primite până la ora 10:00 (luni–vineri) pleacă în aceeași zi",
         "Expediere în aceeași zi"
-      ]
+      ],
+      "paylasim_saati": "11:00",
+      "paylasim_gunleri": "pzt,sal,car,per,cum"
     },
     "emmar": {
       "ad": "Emmar.ro",
@@ -89,7 +91,9 @@
         "Plata ramburs la curier",
         "Livrare gratuită de la 250 lei",
         "en-gros și en-detail"
-      ]
+      ],
+      "paylasim_saati": "19:30",
+      "paylasim_gunleri": "pzt,sal,car,per,cum,cmt"
     },
     "ferroshop": {
       "ad": "Ferroshop.ro",
@@ -112,7 +116,9 @@
         "Facturare pentru firme",
         "Stoc real, actualizat zilnic",
         "Livrare gratuită de la 500 lei"
-      ]
+      ],
+      "paylasim_saati": "09:30",
+      "paylasim_gunleri": "pzt,sal,car,per,cum"
     }
   }
 }

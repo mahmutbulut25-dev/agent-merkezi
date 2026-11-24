@@ -55,7 +55,12 @@ Her paylaşımı bu bilgilere göre tasarla; patronun düzeltmeleri bu dosyadan 
 - AmbalajShop ve Ferroshop (işletme sahipleri, ustalar): **Facebook öncelikli**.
 - Emmar (bireysel, hediye): Instagram + Facebook birlikte.
 
-## 8. Saat (test edilecek varsayımlar)
+## 8. Saat (24 Kasım 2026 araştırması + başlangıç planı; kendi istatistiklerimize göre ayarlanacak)
+- Buffer 2026 (milyonlarca gönderi): Facebook hafta içi 08:00-12:00, en iyisi perşembe 09:00; Instagram hafta içi
+  09:00 ve 18:00. Sprout Social 2026 (~2 milyar etkileşim): genel tepe salı-çarşamba 12:00-18:00, Facebook
+  öğleden sonradan akşama uzanan dalga, en kötü gün pazar/hafta sonu. Saatler yerel saattir.
+- Başlangıç planı: Ferroshop (usta/firma) 09:30 hafta içi · AmbalajShop (HoReCa, öğle yoğunluğundan önce) 11:00
+  hafta içi · Emmar (bireysel, hediye/Noel) 19:30 pazartesi-cumartesi.
 - Küresel Instagram verisinde akşam 19:00-21:00 en güçlü pencere; başka bir araştırma 09:00-12:00 ve cuma diyor.
 - Varsayım: HoReCa sahipleri öğle yoğunluğundan önce (10:00-11:30) ve gece kapanıştan sonra bakar;
   bireysel alıcılar akşam 19:00-21:00. Paylaşım bağlantısı kurulunca bu saatleri test edip

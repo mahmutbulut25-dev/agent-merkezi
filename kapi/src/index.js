@@ -354,6 +354,13 @@ async function dugmeIsle(env, cq) {
 
   const kayit = await onayGetir(env, id);
   if (!kayit) return cevapla("Bu onayın süresi dolmuş.");
+  if (kayit.durum === "planlandi" && karar === "h") {
+    kayit.durum = "reddedildi";
+    await onayKaydet(env, kayit);
+    await env.KV.delete(`plan:${id}`);
+    await dagit(env, "onay-sonucu", { onay_id: id, karar: "hayir" });
+    return cevapla("Planlı paylaşım iptal edildi");
+  }
   if (kayit.durum !== "bekliyor") return cevapla(`Bu iş zaten sonuçlanmış: ${kayit.durum}`);
   if ((await durumGetir(env)).durduruldu && karar === "e") return cevapla("Sistem durdurulmuş. Önce DEVAM yazın.");
 
@@ -366,6 +373,18 @@ async function dugmeIsle(env, cq) {
     });
   };
 
+  if (karar === "e" && kayit.paylasim_saati) {
+    // En etkili saate kadar beklet: saati geçtiyse hemen paylaşılır.
+    const z = yerelZaman(new Date());
+    if (z.dakika < dakikaya(kayit.paylasim_saati)) {
+      kayit.durum = "planlandi";
+      kayit.plan = { tarih: z.tarih, saat: kayit.paylasim_saati };
+      await onayKaydet(env, kayit);
+      await env.KV.put(`plan:${id}`, "1", { metadata: kayit.plan, expirationTtl: 3 * 86400 });
+      await dugmeleriKaldir(`⏰ Onaylandı — bugün ${kayit.paylasim_saati}'da paylaşılacak`);
+      return cevapla(`${kayit.paylasim_saati}'da paylaşılacak`);
+    }
+  }
   if (karar === "e") {
     kayit.durum = "onaylandi";
     await onayKaydet(env, kayit);
@@ -412,6 +431,7 @@ async function onayOlustur(env, g) {
     foto_url: g.foto_url && /^https:\/\//.test(g.foto_url) ? g.foto_url : null,
     eylem: g.eylem || null,
     kaynak_dosya: g.kaynak_dosya || null,
+    paylasim_saati: /^\d{2}:\d{2}$/.test(g.paylasim_saati || "") ? g.paylasim_saati : null,
     durum: "bekliyor",
     zaman: Date.now(),
   };
@@ -425,6 +445,7 @@ async function onayMesajiGonder(env, kayit, hatirlatma) {
     `${hatirlatma ? "🔁" : "🟡"} <b>ONAY BEKLİYOR</b> — ${esc(kayit.agent_ad)}`,
     `<b>${esc(kayit.baslik)}</b>`,
   ];
+  if (kayit.paylasim_saati) satirlar.push(`⏰ Onaylarsan ${kayit.paylasim_saati}'da paylaşılır (saat geçtiyse hemen).`);
   if (kayit.ozet) satirlar.push("", esc(kayit.ozet));
   if (kayit.icerik) satirlar.push("", "<i>İçerik:</i>", esc(kayit.icerik));
   const metin = kisalt(satirlar.join("\n"), 4000);
@@ -494,6 +515,28 @@ export async function saatTiki(env, simdi) {
   }
   const durum = await durumGetir(env);
   const baslatilan = [];
+
+  // 0) Saati gelen planlı paylaşımlar
+  if (!durum.durduruldu) {
+    const planlar = await env.KV.list({ prefix: "plan:" });
+    for (const k of planlar.keys) {
+      const p = k.metadata || {};
+      const vakti = p.tarih < z.tarih || (p.tarih === z.tarih && z.dakika >= dakikaya(p.saat || "00:00"));
+      if (!vakti) continue;
+      const id = k.name.slice(5);
+      const kayit = await onayGetir(env, id);
+      if (!kayit || kayit.durum !== "planlandi") { await env.KV.delete(k.name); continue; }
+      kayit.durum = "onaylandi";
+      await onayKaydet(env, kayit);
+      if (await dagit(env, "onay-sonucu", { onay_id: id, karar: "evet" })) {
+        await env.KV.delete(k.name);
+        baslatilan.push(`paylasim:${id}`);
+      } else {
+        kayit.durum = "planlandi";
+        await onayKaydet(env, kayit);
+      }
+    }
+  }
 
   for (const [ad, a] of Object.entries(kayit.agents || {})) {
     if (!a.aktif) continue;

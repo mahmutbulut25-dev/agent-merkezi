@@ -422,6 +422,8 @@ def ciktilari_isle(ad: str, a: dict, kapi, durum) -> dict:
                 "ozet": ozet, "icerik": g.get("icerik", ""),
                 "foto_url": g.get("foto_url") or (eylem or {}).get("foto_url"),
                 "eylem": eylem, "kaynak_dosya": dosya.name,
+                "paylasim_saati": (o.markalar_yukle().get((eylem or {}).get("marka", ""), {}).get("paylasim_saati")
+                                   if (eylem or {}).get("tur") == "meta_paylas" else None),
             })
             s["onaylar"].append(f"{g.get('baslik') or dosya.stem} [{onay_id}]")
         except Exception as e:  # noqa: BLE001

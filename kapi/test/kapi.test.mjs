@@ -288,3 +288,29 @@ test("/chatgpt_bagla bağlantı işini başlatır", async () => {
   await telegramGonder(ortam(), mesaj("/chatgpt_bagla"));
   assert.equal(dispatchler()[0].event_type, "codex-giris");
 });
+
+
+test("onaylanan paylaşım en etkili saate planlanır ve saati gelince yayınlanır", async () => {
+  const env = ortam();
+  const sabahErken = new Date("2026-11-24T05:00:00Z"); // Bükreş 07:00
+  const gercekDate = globalThis.Date;
+  class SahteTarih extends gercekDate { constructor(...a) { super(...(a.length ? a : [sabahErken.getTime()])); } static now() { return sabahErken.getTime(); } }
+  globalThis.Date = SahteTarih;
+  try {
+    const r = await kapi.fetch(new Request("https://k.dev/onay", { method: "POST", headers: { Authorization: "Bearer sir" },
+      body: JSON.stringify({ agent: "sosyal-medya", baslik: "Ferroshop · test", eylem: { tur: "meta_paylas" }, paylasim_saati: "09:30" }) }), env, ctx);
+    const { id } = await r.json();
+    cagrilar = [];
+    await telegramGonder(env, { callback_query: { id: "c1", from: { id: Number(SAHIP) }, data: `o|${id}|e`,
+      message: { chat: { id: Number(SAHIP) }, message_id: 9 } } });
+    assert.equal(dispatchler().length, 0, "09:30'dan önce yayınlanmamalı");
+    assert.ok(await env.KV.get(`plan:${id}`));
+  } finally { globalThis.Date = gercekDate; }
+  // 09:00 → henüz değil, 09:30 → yayınla
+  await saatTiki(env, new Date("2026-11-24T07:00:00Z"));
+  assert.equal(dispatchler().filter((d) => d.event_type === "onay-sonucu").length, 0);
+  await saatTiki(env, new Date("2026-11-24T07:30:00Z"));
+  const d = dispatchler().filter((x) => x.event_type === "onay-sonucu");
+  assert.equal(d.length, 1);
+  assert.equal(await env.KV.get(`plan:${(d[0].client_payload || {}).onay_id}`), null);
+});
