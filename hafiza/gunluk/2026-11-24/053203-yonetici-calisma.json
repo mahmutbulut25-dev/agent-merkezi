@@ -1,0 +1,18 @@
+{
+  "zaman": "2026-11-24 05:32",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "patron-mesaji",
+  "kaynak": "telegram",
+  "basarili": true,
+  "sure_sn": 14,
+  "rapor": "Ferroshop CS28 silikon için Sosyal Medya agent'ını başlattım. Sonuç ayrıca gelecek.\n\n• Son çerçeveli reklam taslağı Ürün Bilgi Bekçisi'nden geçmemişti. Görseldeki \"Doar\", \"Livrare rapidă\", \"Plată securizată\" ve \"Retur simplu\" yazıları ürün verisinde yok.\n• Agent'a görsel yazılarını sadece katalogdaki ve markanın onaylı metinleriyle sınırlamasını söyledim. Ürün etiketine dokunmayacak, çerçeveli şablonu kullanacak, sahte indirim koymayacak.\n• Fiyat olarak 50,19 RON (TVA dahil) kullanılacak.\n\nHazır olunca taslak onayınıza gelecek.\n\nŞu an onay bekleyen 2 iş var: Emmar Noel masa napronu ve Ferroshop küresel vana 1-1/4 FF.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [
+    "Sosyal Medya (Patron isteği: Ferroshop · Silicon CS28 Ceresit 280 ml paylaşımını YENİDEN hazırla. Önceki çerçeveli reklam taslağını Ürün Bilgi Bekçisi reddetti (görselde uydurma yazılar: 'Doar', 'Livrare rapidă', 'Plată securizată', 'Retur simplu' — ürün verisinde yok). Görsel yazılarını sadece katalogdaki ve markanın onayli_gorsel_metinler listesindeki ifadelerle sınırla; ürün etiketine dokunma; çerçeveli ana reklam şablonunu uygula; sahte indirim yok. Metin ve fiyat (50,19 RON TVA inclus) katalogla doğrulansın.)"
+  ],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
