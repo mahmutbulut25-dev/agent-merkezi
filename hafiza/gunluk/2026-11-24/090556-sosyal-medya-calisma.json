@@ -1,0 +1,18 @@
+{
+  "zaman": "2026-11-24 09:05",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "duzeltme",
+  "kaynak": "onay",
+  "basarili": true,
+  "sure_sn": 57,
+  "rapor": "Emmar brad taslağını yeniden hazırlayıp onaya sundum. Notunuzu tam anlayamadım. Bekçiyi (`urun_dogrula.py`) çalıştıramadım, bu yüzden kontrolü elle yaptım.\n\n\"Eğitimdeki verilere göre değil\" notunu şöyle yorumladım: taslak yalnızca katalog kaydına, Emmar marka dosyasına ve onaylı görsel mesajlara dayanmalı. Başka bir şeyi kastettiyseniz söyleyin, ona göre tekrar hazırlarım.\n\n- **Metin:** \"Livrare rapidă\" satırını paylaşım metninden çıkardım, çünkü Emmar marka dosyasında onaylı mesaj olarak yok. Ürün bilgileri aynı kaldı: 180 cm, 150 LED, 8 ışık oyunu, 534,99 RON ve TVA inclus.\n- **Görsel:** Yazıları kısalttım. Kategori şeridi katalogdaki kategori adından geliyor (\"Brazi artificiali\"). Daha önce bekçiyi durduran \"Crăciun\" kelimesi görselde yok.\n- **Görsel istemi:** Çerçeveli reklam şablonuna göre yeniden yazıldı. Ortadaki ürün alanı boş, gerçek fotoğrafı çalıştırıcı yerleştirecek.\n- **Hafıza:** Çıkardığım kuralı `ogrenilenler.md` dosyasına ekledim.\n- **Dosya:** `calisma/cikti/onaylar/emmar.json`\n\n⚠️ Önceki taslakta \"günlük görsel sınırı doldu (9)\" uyarısı vardı. Bu sınır hâlâ geçerliyse görsel üretilmeyebilir.\n\nOnaylarsanız taslak 19:30'da yayınlanır. Eğitim modunda yalnızca kaydedilir. Bu hâliyle onaylıyor musunuz, yoksa nota göre neyi değiştireyim?",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [
+    "emmar.json: ⛔ Ürün Bilgi Bekçisi durdurdu: görsel: 'Brazi artificiali' içindeki 'brazi' kelimesi ürün verisinde yok (uydurma slogan/özellik olabilir)"
+  ],
+  "notlar": [],
+  "gorsel": []
+}
