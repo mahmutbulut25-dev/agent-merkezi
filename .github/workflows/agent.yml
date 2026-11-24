@@ -44,6 +44,12 @@ jobs:
       - name: Python paketleri
         run: pip install -r requirements.txt
 
+      - name: Arka plan temizleme modeli (önbellek)
+        uses: actions/cache@v4
+        with:
+          path: ~/.u2net
+          key: rembg-isnet-general-use-v1
+
       - name: Claude Code ve Codex (ChatGPT hesabıyla görsel)
         run: npm install -g @anthropic-ai/claude-code @openai/codex
 
@@ -61,6 +67,7 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_GORSEL_MODEL: ${{ vars.OPENAI_GORSEL_MODEL }}
           OPENAI_GORSEL_GUNLUK: ${{ vars.OPENAI_GORSEL_GUNLUK }}
+          U2NET_HOME: ~/.u2net
         run: python3 araclar/calistir.py
 
       - name: Hata alarmı

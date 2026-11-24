@@ -33,6 +33,7 @@ def ortam(monkeypatch, tmp_path):
     monkeypatch.setattr(gu, "SAYAC", tmp_path / "sayac.json")
     monkeypatch.setattr(gu.o, "CALISMA", tmp_path)
     monkeypatch.setattr(gu, "foto_indir", lambda url: _png())
+    monkeypatch.setitem(sys.modules, "rembg", None)  # testte model indirilmesin
     return tmp_path
 
 

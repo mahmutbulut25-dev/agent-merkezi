@@ -142,7 +142,8 @@ def gorsel_uret(istem: str, gorseller: list[bytes], kapi, zaman_asimi_sn: int = 
         yollar.append(p)
     if len(yollar) == 2:
         referans = ("Attached images: the FIRST attached image is the brand style reference (logo, colors, ad layout), "
-                    "the SECOND is the real product photo (keep the product exactly as it is).")
+                    "the SECOND is the real product photo: use it ONLY for the small application inset; "
+                    "keep the central hero zone EMPTY (the real photo is placed there afterwards).")
     else:
         referans = "The attached image is the real product photo."
     komut = ["codex", "exec", "--skip-git-repo-check", "--ephemeral", "--sandbox", "workspace-write",

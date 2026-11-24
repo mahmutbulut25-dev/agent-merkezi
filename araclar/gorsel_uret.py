@@ -33,6 +33,7 @@ from pathlib import Path
 
 import requests
 
+import gorsel_birlestir as gb
 import ortak as o
 
 API = "https://api.openai.com/v1/images/edits"
@@ -145,9 +146,9 @@ Görselde olması gereken yazılar (birebir, Romence aksanlarıyla, başka yazı
 {yazilar}
 
 Kontrol et:
-1. Görseldeki ürün, gerçek fotoğraftaki ürünle aynı mı? Şekil, renk, açık/kapalı hali, ürünün üzerindeki
-   baskı ve yazılar (her kelime ve çizim) aynı olmalı. Ürünün üzerine yeni kelime/çizim eklenmiş, değiştirilmiş
-   veya silinmiş mi?
+1. Ortadaki büyük ürün, gerçek fotoğraftaki ürün mü (sistem gerçek fotoğrafı yerleştirdi)? Arkasında ya da yanında
+   yapay zekânın çizdiği İKİNCİ bir ürün/gölge kalıntısı var mı? Ürün doğal oturuyor mu, üstüne yazı/rozet binmiş mi?
+   Köşedeki küçük uygulama fotoğrafındaki ürün kabaca aynı ürün mü (renk, tip)?
 2. Görseldeki her yazıyı tek tek oku. Beklenen listedeki her yazı var mı, harfi harfine doğru mu (rakamlar,
    virgül, ă â î ș ț)? Bozuk, eksik, fazladan harf ya da rakam var mı?
 3. Listede olmayan fazladan bir yazı var mı (ürünün kendi baskısı hariç)?
@@ -211,9 +212,16 @@ def hazirla(taslak: dict, eylem: dict, kapi, uret=None, denetci=denetle) -> dict
             break
         try:
             _sayac_artir()
-            gorsel = uret(istem + ek, referanslar)
+            tasarim = uret(istem + "\n" + gb.YERLESIM_EKI + ek, referanslar)
         except Exception as e:  # noqa: BLE001
             son["sorunlar"] = [f"görsel üretilemedi: {e}"]
+            son["deneme"] = deneme
+            break
+        try:
+            # Ortadaki ürün: sitedeki GERÇEK fotoğraf (yapay zekâ çizimi değil) → etiket/baskı birebir doğru.
+            gorsel = gb.birlestir(tasarim, urun)
+        except Exception as e:  # noqa: BLE001
+            son["sorunlar"] = [f"gerçek ürün fotoğrafı yerleştirilemedi: {e}"]
             son["deneme"] = deneme
             break
         yol = klasor / f"deneme-{deneme}.png"
