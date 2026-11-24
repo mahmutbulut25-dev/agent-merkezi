@@ -85,8 +85,16 @@ def main() -> int:
         for m in o.markalar_yukle():
             try:
                 v = json.loads((o.VERI / f"urunler-{m}.json").read_text(encoding="utf-8"))
-                satirlar.append(f"• {m}: ❌ {v['hata']}" if v.get("hata") else
-                                f"• {m}: ✓ {v.get('toplam_urun', 0)} ürün, {len(v.get('adaylar', []))} aday")
+                if v.get("hata"):
+                    satirlar.append(f"• {m}: ❌ {v['hata']}")
+                    continue
+                foto = next((a.get("foto") for a in v.get("adaylar", []) if a.get("foto")), "")
+                try:
+                    gorsel_uret.foto_indir(foto)
+                    foto_durum = "fotoğraf ✓"
+                except Exception as e:  # noqa: BLE001
+                    foto_durum = f"fotoğraf ❌ ({str(e)[:120]})"
+                satirlar.append(f"• {m}: ✓ {v.get('toplam_urun', 0)} ürün, {len(v.get('adaylar', []))} aday · {foto_durum}")
             except Exception as e:  # noqa: BLE001
                 satirlar.append(f"• {m}: ❌ okunamadı ({e})")
         rapor = "\n".join(satirlar)
