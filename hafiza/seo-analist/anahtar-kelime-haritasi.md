@@ -1,6 +1,6 @@
 # Anahtar kelime haritası (SEO Uzmanı tutar — bir URL = bir ana kelime)
 Puan = niyet (satın alma 4 / yerel 3 / özel 3 / bilgi 2 / genel 0) + kalıcılık (≥3 gün +2) + ürün var (+2) + uzun kuyruk (+1) + RO'ya özgü (+1).
-NOT: Hazırlık betiğinin "urunumuz_var" alanı Ferroshop ve Emmar'da hatalı (dibluri/suruburi/feronerie/lumanari cifre "yok" diyor, katalogda VAR). Ürün varlığını katalogdan elle doğruluyorum.
+NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-çoğul tanınıyor (dibluri polistiren → kismi, doğru). Kalan kör nokta: eşanlamlılar (rigips↔gips-carton, pahar desert↔cupă desert) → "kismi" çıkıyor, katalogdan elle bakıyorum.
 "Kategori sayfası" yazan yerlerde URL katalogda yok → yazılımcı/patron gerçek URL'yi teyit etmeli.
 
 | kelime | marka | niyet | hedef URL | durum | ilk tarih |
@@ -21,3 +21,13 @@ NOT: Hazırlık betiğinin "urunumuz_var" alanı Ferroshop ve Emmar'da hatalı (
 | magazin feronerie online (6) | ferroshop | satın alma | Ferroshop "Feronerie și fixare" üst kategori (URL teyit) | eşlendi | 2026-11-24 |
 | ce dibluri se folosesc la rigips (5) | ferroshop | bilgi | YENİ blog: dibluri pentru rigips (brief yazıldı) | brief | 2026-11-24 |
 | dibluri polistiren / pentru polistiren de 10 cm | ferroshop | genel+bilgi | ÜRÜN YOK (izolasyon "ciupercă" dübeli katalogda yok) | ürün fırsatı → patron | 2026-11-24 |
+| pret suruburi rigips / pret suruburi autofiletante rigips (7) | ferroshop | satın alma | https://ferroshop.ro/urun/surub-autofiletant-pentru-gips-carton-35x25-4945 | eşlendi; başlıkta "rigips" yok → düzeltme P2 | 2026-11-24 |
+| suruburi pentru rigips / ce suruburi se folosesc la rigips (5) | ferroshop | bilgi | rigips dübel brief'ine yan kelime (ayrı yazı açma) | brief'e eklendi | 2026-11-24 |
+| ce suruburi se folosesc la acoperis (5) | ferroshop | bilgi | İLERİ brief (Şubat, çatı sezonu): renkli RAL autoforant lemn/tablă vidaları katalogda var | bekliyor | 2026-11-24 |
+| feronerie termopan / maco / roto / winkhaus (çok varyant) | ferroshop | genel+satın alma | ÜRÜN YOK (PVC pencere donanımı katalogda yok) | ürün fırsatı sinyali (güçlü küme) | 2026-11-24 |
+| dibluri fischer (2) | ferroshop | genel | Fischer markası katalogda yok → hedefleme | izle | 2026-11-24 |
+| pahare pentru desert / pahare pentru tiramisu (7) | ambalajshop | satın alma | "Ambalaje cofetărie patiserie" → cupe desert (URL teyit); örn. https://ambalajshop.ro/urun/cupa-desert-kubik-160-ml-ambalaj-profesional-TIgMQ | eşlendi; sitede "pahar" kelimesi yok → kategori metni P2 | 2026-11-24 |
+| pret pahare unica folosinta (7) | ambalajshop | satın alma | AmbalajShop "Pahare" kategorisi (pret pahare carton ile aynı sayfa, yan kelime) | eşlendi | 2026-11-24 |
+| pahare pentru frappe (5) | ambalajshop | genel | https://ambalajshop.ro/urun/pahar-pet-transparent-10-oz-300-ml-o95-mm-50-bucset-zkns0 (+ capac băuturi reci); açıklamaya "frappe, ice coffee" eklenebilir | izle | 2026-11-24 |
+| pahare personalizate carton / cafea (6) | ambalajshop | özel | ÜRÜN YOK (bardak); not: katalogda "Cutii pizza/burger personalizate" VAR → baskı hizmeti mevcut, bardağa genişletilebilir mi? patron | ürün fırsatı → patron | 2026-11-24 |
+| pahare plastic (2) | ambalajshop | genel | "Pahare" kategorisi (baş kelime, ayrı sayfa açma) | eşlendi | 2026-11-24 |

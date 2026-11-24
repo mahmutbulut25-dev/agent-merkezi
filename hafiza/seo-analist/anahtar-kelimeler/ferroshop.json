@@ -3,71 +3,78 @@
 "kelime": "feronerie",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "feronerie termopan": {
 "kelime": "feronerie termopan",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie mobila": {
 "kelime": "feronerie mobila",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "feronerie roto": {
 "kelime": "feronerie roto",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie termopan leroy merlin": {
 "kelime": "feronerie termopan leroy merlin",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie blum": {
 "kelime": "feronerie blum",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie geam termopan": {
 "kelime": "feronerie geam termopan",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie baia mare": {
 "kelime": "feronerie baia mare",
@@ -83,983 +90,1081 @@
 "kelime": "feronerie usa termopan",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie termopan dedeman": {
 "kelime": "feronerie termopan dedeman",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "pret feronerie geam termopan": {
 "kelime": "pret feronerie geam termopan",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "pret feronerie usa termopan": {
 "kelime": "pret feronerie usa termopan",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "pret feronerie roto": {
 "kelime": "pret feronerie roto",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie blum pret": {
 "kelime": "feronerie blum pret",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie maco pret": {
 "kelime": "feronerie maco pret",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie gu pret": {
 "kelime": "feronerie gu pret",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "feronerie winkhaus pret": {
 "kelime": "feronerie winkhaus pret",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie hettich preturi": {
 "kelime": "feronerie hettich preturi",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie osciloculisanta pret": {
 "kelime": "feronerie osciloculisanta pret",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie siegenia pret": {
 "kelime": "feronerie siegenia pret",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie en gros": {
 "kelime": "feronerie en gros",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "feronerie online": {
 "kelime": "feronerie online",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "magazin feronerie online": {
 "kelime": "magazin feronerie online",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "feronerie pentru genti": {
 "kelime": "feronerie pentru genti",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie pentru usi glisante": {
 "kelime": "feronerie pentru usi glisante",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie pentru obloane din lemn": {
 "kelime": "feronerie pentru obloane din lemn",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": true
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie pentru usi": {
 "kelime": "feronerie pentru usi",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "feronerie pentru mobila": {
 "kelime": "feronerie pentru mobila",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "feronerie pentru paturi": {
 "kelime": "feronerie pentru paturi",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie pentru masa extensibila": {
 "kelime": "feronerie pentru masa extensibila",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie pentru termopane": {
 "kelime": "feronerie pentru termopane",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie pentru pat": {
 "kelime": "feronerie pentru pat",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie pentru lemn": {
 "kelime": "feronerie pentru lemn",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "feronerie ce inseamna": {
 "kelime": "feronerie ce inseamna",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "ce e aia feronerie": {
 "kelime": "ce e aia feronerie",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie bucuresti": {
 "kelime": "feronerie bucuresti",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "feronerie bucuresti carte": {
 "kelime": "feronerie bucuresti carte",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "magazin feronerie bucuresti": {
 "kelime": "magazin feronerie bucuresti",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma",
 "yerel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "feronerie gu bucuresti": {
 "kelime": "feronerie gu bucuresti",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "feronerie roto bucuresti": {
 "kelime": "feronerie roto bucuresti",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie mobila bucuresti": {
 "kelime": "feronerie mobila bucuresti",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "feronerie agb bucuresti": {
 "kelime": "feronerie agb bucuresti",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie maco bucuresti": {
 "kelime": "feronerie maco bucuresti",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie winkhaus bucuresti": {
 "kelime": "feronerie winkhaus bucuresti",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie termopane bucuresti": {
 "kelime": "feronerie termopane bucuresti",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "suruburi holsuruburi": {
 "kelime": "suruburi holsuruburi",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "suruburi lemn": {
 "kelime": "suruburi lemn",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suruburi": {
 "kelime": "suruburi",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suruburi autoforante": {
 "kelime": "suruburi autoforante",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suruburi tabla": {
 "kelime": "suruburi tabla",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suruburi autoforante metal dedeman": {
 "kelime": "suruburi autoforante metal dedeman",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "suruburi lemn 300 mm dedeman": {
 "kelime": "suruburi lemn 300 mm dedeman",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suruburi panouri sandwich": {
 "kelime": "suruburi panouri sandwich",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "suruburi dulgherie": {
 "kelime": "suruburi dulgherie",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suruburi beton": {
 "kelime": "suruburi beton",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "suruburi pretensionate": {
 "kelime": "suruburi pretensionate",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "suruburi pret": {
 "kelime": "suruburi pret",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suruburi pret kg": {
 "kelime": "suruburi pret kg",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suruburi pret md": {
 "kelime": "suruburi pret md",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "pret suruburi autofiletante tabla": {
 "kelime": "pret suruburi autofiletante tabla",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "pret suruburi fundatie": {
 "kelime": "pret suruburi fundatie",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "pret suruburi pt lemn": {
 "kelime": "pret suruburi pt lemn",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "pret suruburi tabla": {
 "kelime": "pret suruburi tabla",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "pret suruburi autofiletante rigips": {
 "kelime": "pret suruburi autofiletante rigips",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "pret suruburi rigips": {
 "kelime": "pret suruburi rigips",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "suruburi en-gros": {
 "kelime": "suruburi en-gros",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suruburi online": {
 "kelime": "suruburi online",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "joc cu suruburi online": {
 "kelime": "joc cu suruburi online",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "magazin online suruburi": {
 "kelime": "magazin online suruburi",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suruburi ieftine": {
 "kelime": "suruburi ieftine",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suruburi ieftine ro": {
 "kelime": "suruburi ieftine ro",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suruburi lemn ieftine": {
 "kelime": "suruburi lemn ieftine",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suruburi dulgherie ieftine": {
 "kelime": "suruburi dulgherie ieftine",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "cel mai bun degripant suruburi": {
 "kelime": "cel mai bun degripant suruburi",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "suruburi pentru lemn": {
 "kelime": "suruburi pentru lemn",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suruburi pentru beton": {
 "kelime": "suruburi pentru beton",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "suruburi pentru panouri sandwich": {
 "kelime": "suruburi pentru panouri sandwich",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "suruburi pentru tabla": {
 "kelime": "suruburi pentru tabla",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suruburi pentru rigips": {
 "kelime": "suruburi pentru rigips",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "suruburi pentru termopane": {
 "kelime": "suruburi pentru termopane",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "suruburi pentru fundatie": {
 "kelime": "suruburi pentru fundatie",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "suruburi pentru mobila": {
 "kelime": "suruburi pentru mobila",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suruburi pentru lemn cu cap hexagonal": {
 "kelime": "suruburi pentru lemn cu cap hexagonal",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "suruburi pentru cofrat": {
 "kelime": "suruburi pentru cofrat",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "ce suruburi se folosesc la rigips": {
 "kelime": "ce suruburi se folosesc la rigips",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "ce suruburi trebuie scoase de la masina de spalat": {
 "kelime": "ce suruburi trebuie scoase de la masina de spalat",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": true
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "ce suruburi se folosesc la lemn": {
 "kelime": "ce suruburi se folosesc la lemn",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "ce suruburi se folosesc la pal": {
 "kelime": "ce suruburi se folosesc la pal",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "ce suruburi se folosesc la acoperis": {
 "kelime": "ce suruburi se folosesc la acoperis",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "ce suruburi se folosesc la osb": {
 "kelime": "ce suruburi se folosesc la osb",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "ce suruburi se folosesc la mobila": {
 "kelime": "ce suruburi se folosesc la mobila",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "ce sunt suruburile": {
 "kelime": "ce sunt suruburile",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "yok"
 },
 "cu ce suruburi se prinde policarbonatul": {
 "kelime": "cu ce suruburi se prinde policarbonatul",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "unde gasesc suruburi auto": {
 "kelime": "unde gasesc suruburi auto",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "suruburi bucuresti": {
 "kelime": "suruburi bucuresti",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "magazin suruburi bucuresti": {
 "kelime": "magazin suruburi bucuresti",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma",
 "yerel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "sea suruburi bucuresti": {
 "kelime": "sea suruburi bucuresti",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "depozit suruburi bucuresti": {
 "kelime": "depozit suruburi bucuresti",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "suruburi inox bucuresti": {
 "kelime": "suruburi inox bucuresti",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "dibluri polistiren": {
 "kelime": "dibluri polistiren",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "dibluri rigips": {
 "kelime": "dibluri rigips",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "dibluri": {
 "kelime": "dibluri",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "dibluri beton": {
 "kelime": "dibluri beton",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "dibluri bca": {
 "kelime": "dibluri bca",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "dibluri caramida": {
 "kelime": "dibluri caramida",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "dibluri pentru rigips": {
 "kelime": "dibluri pentru rigips",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "dibluri lemn": {
 "kelime": "dibluri lemn",
@@ -1075,361 +1180,397 @@
 "kelime": "dibluri beton dedeman",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "dibluri rigips dedeman": {
 "kelime": "dibluri rigips dedeman",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "dibluri pret": {
 "kelime": "dibluri pret",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "pret dibluri polistiren": {
 "kelime": "pret dibluri polistiren",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "pret dibluri beton": {
 "kelime": "pret dibluri beton",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "pret dibluri 6x40": {
 "kelime": "pret dibluri 6x40",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "pret dibluri polistiren dedeman": {
 "kelime": "pret dibluri polistiren dedeman",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "dibluri fier pret": {
 "kelime": "dibluri fier pret",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "dibluri ieftine": {
 "kelime": "dibluri ieftine",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "dibluri pentru bca": {
 "kelime": "dibluri pentru bca",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "dibluri pentru polistiren": {
 "kelime": "dibluri pentru polistiren",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "dibluri pentru polistiren de 5 cm": {
 "kelime": "dibluri pentru polistiren de 5 cm",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "dibluri pentru caramida": {
 "kelime": "dibluri pentru caramida",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "dibluri pentru beton": {
 "kelime": "dibluri pentru beton",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "dibluri pentru vata bazaltica": {
 "kelime": "dibluri pentru vata bazaltica",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "dibluri pentru lemn": {
 "kelime": "dibluri pentru lemn",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "dibluri pentru caramida porotherm": {
 "kelime": "dibluri pentru caramida porotherm",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "dibluri pentru polistiren de 10": {
 "kelime": "dibluri pentru polistiren de 10",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "ce dibluri se folosesc la polistiren de 10 cm": {
 "kelime": "ce dibluri se folosesc la polistiren de 10 cm",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "ce dibluri se folosesc la polistiren de 5 cm": {
 "kelime": "ce dibluri se folosesc la polistiren de 5 cm",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "ce dibluri se folosesc la rigips": {
 "kelime": "ce dibluri se folosesc la rigips",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "ce dibluri se folosesc la bca": {
 "kelime": "ce dibluri se folosesc la bca",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "ce dibluri se folosesc la caramida porotherm": {
 "kelime": "ce dibluri se folosesc la caramida porotherm",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "ce dibluri se folosesc la polistiren de 15 cm": {
 "kelime": "ce dibluri se folosesc la polistiren de 15 cm",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "ce dibluri se folosesc la vata bazaltica": {
 "kelime": "ce dibluri se folosesc la vata bazaltica",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "ce dibluri se folosesc la caramida": {
 "kelime": "ce dibluri se folosesc la caramida",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "ce dibluri se folosesc la plinta parchet": {
 "kelime": "ce dibluri se folosesc la plinta parchet",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "dibluri ce sunt": {
 "kelime": "dibluri ce sunt",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "lacatus": {
 "kelime": "lacatus",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "yok"
 },
 "lacat": {
 "kelime": "lacat",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": true
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "lacat dedeman": {
 "kelime": "lacat dedeman",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "lacatus mecanic": {
 "kelime": "lacatus mecanic",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "lacat cu cifru": {
 "kelime": "lacat cu cifru",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "lacate": {
 "kelime": "lacate",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "lacat leroy merlin": {
 "kelime": "lacat leroy merlin",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "lacat bicicleta": {
 "kelime": "lacat bicicleta",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "lacatus bucuresti": {
 "kelime": "lacatus bucuresti",
@@ -1445,297 +1586,359 @@
 "kelime": "lacat rosu la masina de spalat samsung",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": true
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "lacat pret": {
 "kelime": "lacat pret",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma",
 "bilgi"
 ],
-"urunumuz_var": true
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "lacat dedeman pret": {
 "kelime": "lacat dedeman pret",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma",
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "lacat mic pret": {
 "kelime": "lacat mic pret",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma",
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "lacat abloy pret": {
 "kelime": "lacat abloy pret",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma",
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "lacat mare pret": {
 "kelime": "lacat mare pret",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma",
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "lacat cu cifru pret": {
 "kelime": "lacat cu cifru pret",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma",
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "copie cheie lacat pret": {
 "kelime": "copie cheie lacat pret",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma",
 "bilgi"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "cel mai bun lacat": {
 "kelime": "cel mai bun lacat",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 2,
+"niyet": [
+"genel"
+],
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
+},
+"lacat pentru troler": {
+"kelime": "lacat pentru troler",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 2,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
+},
+"lacat pentru bicicleta": {
+"kelime": "lacat pentru bicicleta",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 2,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
+},
+"lacat pentru frigider": {
+"kelime": "lacat pentru frigider",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 2,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
+},
+"lacat pentru exterior": {
+"kelime": "lacat pentru exterior",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 2,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
+},
+"lacat pentru valiza": {
+"kelime": "lacat pentru valiza",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 2,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
+},
+"lacat pentru trotineta": {
+"kelime": "lacat pentru trotineta",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 2,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
+},
+"lacat pentru poarta": {
+"kelime": "lacat pentru poarta",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 2,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
+},
+"lacat pentru dulap": {
+"kelime": "lacat pentru dulap",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 2,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
+},
+"lacat pentru usa": {
+"kelime": "lacat pentru usa",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 2,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
+},
+"lacat pentru remorca": {
+"kelime": "lacat pentru remorca",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 2,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
+},
+"lacatus ce inseamna": {
+"kelime": "lacatus ce inseamna",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 2,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false,
+"urun_eslesmesi": "yok"
+},
+"lacatus ce face": {
+"kelime": "lacatus ce face",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 2,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false,
+"urun_eslesmesi": "yok"
+},
+"lacatuserie ce inseamna": {
+"kelime": "lacatuserie ce inseamna",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 2,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false,
+"urun_eslesmesi": "yok"
+},
+"ce inseamna lacatus mecanic": {
+"kelime": "ce inseamna lacatus mecanic",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 2,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
+},
+"ce inseamna lacatul la masina de spalat": {
+"kelime": "ce inseamna lacatul la masina de spalat",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 2,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
+},
+"ce este lacatuseria": {
+"kelime": "ce este lacatuseria",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 2,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false,
+"urun_eslesmesi": "yok"
+},
+"ce face lacatusul mecanic": {
+"kelime": "ce face lacatusul mecanic",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 2,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
+},
+"ce inseamna lacat la mesaje": {
+"kelime": "ce inseamna lacat la mesaje",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 2,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
+},
+"ce inseamna lacat in vis": {
+"kelime": "ce inseamna lacat in vis",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 2,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
+},
+"ce inseamna lacatus naval": {
+"kelime": "ce inseamna lacatus naval",
+"ilk": "2026-11-24",
+"son": "2026-11-24",
+"gorulme": 2,
+"niyet": [
+"bilgi"
+],
+"urunumuz_var": false,
+"urun_eslesmesi": "yok"
+},
+"feronerie maco": {
+"kelime": "feronerie maco",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
 "gorulme": 1,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": true
-},
-"lacat pentru troler": {
-"kelime": "lacat pentru troler",
-"ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 1,
-"niyet": [
-"bilgi"
-],
+"urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"lacat pentru bicicleta": {
-"kelime": "lacat pentru bicicleta",
+"dibluri fischer": {
+"kelime": "dibluri fischer",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
 "gorulme": 1,
 "niyet": [
-"bilgi"
+"genel"
 ],
+"urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"lacat pentru frigider": {
-"kelime": "lacat pentru frigider",
+"lacat in engleza": {
+"kelime": "lacat in engleza",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
 "gorulme": 1,
 "niyet": [
 "bilgi"
 ],
-"urunumuz_var": false
-},
-"lacat pentru exterior": {
-"kelime": "lacat pentru exterior",
-"ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 1,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false
-},
-"lacat pentru valiza": {
-"kelime": "lacat pentru valiza",
-"ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 1,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false
-},
-"lacat pentru trotineta": {
-"kelime": "lacat pentru trotineta",
-"ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 1,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false
-},
-"lacat pentru poarta": {
-"kelime": "lacat pentru poarta",
-"ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 1,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": true
-},
-"lacat pentru dulap": {
-"kelime": "lacat pentru dulap",
-"ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 1,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false
-},
-"lacat pentru usa": {
-"kelime": "lacat pentru usa",
-"ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 1,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false
-},
-"lacat pentru remorca": {
-"kelime": "lacat pentru remorca",
-"ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 1,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false
-},
-"lacatus ce inseamna": {
-"kelime": "lacatus ce inseamna",
-"ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 1,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false
-},
-"lacatus ce face": {
-"kelime": "lacatus ce face",
-"ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 1,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false
-},
-"lacatuserie ce inseamna": {
-"kelime": "lacatuserie ce inseamna",
-"ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 1,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false
-},
-"ce inseamna lacatus mecanic": {
-"kelime": "ce inseamna lacatus mecanic",
-"ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 1,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false
-},
-"ce inseamna lacatul la masina de spalat": {
-"kelime": "ce inseamna lacatul la masina de spalat",
-"ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 1,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": true
-},
-"ce este lacatuseria": {
-"kelime": "ce este lacatuseria",
-"ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 1,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false
-},
-"ce face lacatusul mecanic": {
-"kelime": "ce face lacatusul mecanic",
-"ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 1,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false
-},
-"ce inseamna lacat la mesaje": {
-"kelime": "ce inseamna lacat la mesaje",
-"ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 1,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false
-},
-"ce inseamna lacat in vis": {
-"kelime": "ce inseamna lacat in vis",
-"ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 1,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false
-},
-"ce inseamna lacatus naval": {
-"kelime": "ce inseamna lacatus naval",
-"ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 1,
-"niyet": [
-"bilgi"
-],
+"urun_eslesmesi": "kismi",
 "urunumuz_var": false
 }
 }

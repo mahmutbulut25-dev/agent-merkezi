@@ -3,220 +3,242 @@
 "kelime": "lumanari cu cifre",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "lumanari tort cu cifre": {
 "kelime": "lumanari tort cu cifre",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": true
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "lumanari cifre": {
 "kelime": "lumanari cifre",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "lumanari cifre tort": {
 "kelime": "lumanari cifre tort",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": true
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "lumanari cifre pepco": {
 "kelime": "lumanari cifre pepco",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "lumanari cifre jumbo": {
 "kelime": "lumanari cifre jumbo",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "lumanari cifre kaufland": {
 "kelime": "lumanari cifre kaufland",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "lumanari cifre aurii": {
 "kelime": "lumanari cifre aurii",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": true
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "lumanari cifre lidl": {
 "kelime": "lumanari cifre lidl",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "lumanari cifre auchan": {
 "kelime": "lumanari cifre auchan",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "lumanari cifre pret": {
 "kelime": "lumanari cifre pret",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "lumanari cifre pentru tort": {
 "kelime": "lumanari cifre pentru tort",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": true
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suveniruri din romania": {
 "kelime": "suveniruri din romania",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": true
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suveniruri romania ieftine": {
 "kelime": "suveniruri romania ieftine",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suveniruri romania en gros": {
 "kelime": "suveniruri romania en gros",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suveniruri romania carturesti": {
 "kelime": "suveniruri romania carturesti",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "suveniruri romania dracula": {
 "kelime": "suveniruri romania dracula",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": true
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suveniruri romania emag": {
 "kelime": "suveniruri romania emag",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suveniruri romania online": {
 "kelime": "suveniruri romania online",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suveniruri romania bucuresti": {
 "kelime": "suveniruri romania bucuresti",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 },
 "suveniruri romania auchan": {
 "kelime": "suveniruri romania auchan",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "suveniruri romania magazin": {
 "kelime": "suveniruri romania magazin",
 "ilk": "2026-11-24",
 "son": "2026-11-24",
-"gorulme": 1,
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
-"urunumuz_var": false
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
 }
 }

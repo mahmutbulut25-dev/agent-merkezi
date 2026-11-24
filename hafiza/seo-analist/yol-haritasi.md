@@ -8,10 +8,10 @@ Durum: ☐ başlamadı · ◐ sürüyor · ☑ bitti
 ☐ IndexNow anahtar dosyası (Bing/Yandex anında dizinleme) — yazılımcı
 ◐ Günlük anahtar kelime araştırması (Google önerileri) — agent, 24.11'de başladı
 ◐ Ürün SEO denetimi + haftalık PageSpeed — agent
-☐ Anahtar kelime betiği "urunumuz_var" eşleştirme hatası düzeltmesi — yazılımcı (24.11'de bulundu)
+☑ Anahtar kelime betiği "urunumuz_var" eşleştirme hatası düzeltmesi — yazılımcı (24.11 düzeltildi; öneri: eşanlamlı sözlüğü)
 ## Faz 1 — Hızlı kazançlar (1-3. hafta)
 ◐ Emmar ve Ferroshop ana sayfa title/meta/H1 (P1) — Romence metinler 24.11'de onaya sunuldu
-◐ Cloudflare yapay zekâ okuyucuları kontrolü (P1) — kontrol adımları geo-notlari.md, patron/yazılımcı bekleniyor
+◐ Cloudflare yapay zekâ okuyucuları (P1) — 24.11: AmbalajShop/Emmar llms.txt yurt dışından 403 (Ferroshop açık) → WAF istisnası onaya sunuldu
 ☐ AmbalajShop ürün tutarsızlıkları (şampanya bardağı 120/250 ml, perete dublu 20/100 buc) — P2
 ☐ Ürün şemasına brand/gtin, alt metinleri, Romence harfler (P2)
 ## Faz 2 — İçerik motoru (2. haftadan itibaren, sürekli)

@@ -9,3 +9,10 @@ Patronun/yazılımcının yapacağı kontrol (para gerektirmez):
 2. Varsa: coğrafi doğrulama kuralına istisna ekle → "Verified Bot" kategorisi + yukarıdaki user-agent'lar (Cloudflare "AI Crawlers / AI Assistants" bot kategorileri varsa onları "Allow"). Ferroshop'ta bu kural yok → karşılaştırma için referans.
 3. Cloudflare "AI Scrape Shield / Block AI bots" ayarı açıksa KAPAT (robots.txt'teki izinle çelişir).
 Sıradaki GEO adımı (yarın): Madde 2 — llms.txt tutarlılığı (AmbalajShop 503 ürün ↔ "1.000 variante").
+
+## 2026-11-24 (2. tur) — Madde 1 KANIT + Madde 2 başladı
+- WebFetch (yurt dışı, doğrulanmamış otomatik okuyucu): ambalajshop.ro/llms.txt → 403, emmar.ro/llms.txt → 403, ferroshop.ro/llms.txt → 200. Fark = RO/MD dışı doğrulama kuralı. Kullanıcı adına okuyan yapay zekâ ajanları da büyük olasılıkla aynı engele takılıyor (Cloudflare Events ile kesinleşecek).
+- Onaya sunuldu: calisma/cikti/onaylar/cloudflare-yapay-zeka-istisnasi.json (WAF Skip kuralı). Durum: madde 1 ◐ (onay bekliyor).
+- Madde 2 llms.txt — Ferroshop: 2568 aktif ürün (katalog 2566 ✓ tutarlı), 67 kategori, NOVAPAK AMBALAJE S.R.L., CUI RO50775666, Șos. Afumați 96, 077190 Voluntari, Ilfov, tel +40 749 245 152 / +40 745 305 935, office@ferroshop.ro, L-V 08:00-17:30. → Bu bilgiler Organization şeması (madde 3) için referans; Google İşletme Profili ve Facebook ile aynı olmalı.
+- AmbalajShop/Emmar llms.txt okunamadı → istisna uygulanınca tekrar kontrol (AmbalajShop "503 produse" ↔ meta "1.000 variante").
+GEO listesi ilerlemesi: 1 ◐ (onayda) · 2 ◐ (Ferroshop ☑, diğer ikisi engelde) · 3-10 ☐

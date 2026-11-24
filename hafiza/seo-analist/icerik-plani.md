@@ -22,6 +22,7 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
   • Diblu driva metal cu surub 15x29 INDEX — 84,49 RON — https://ferroshop.ro/urun/diblu-driva-metal-cu-surub-15x29-index-5592
   • Diblu 10 fluture surub GKW, 100 buc — 47,59 RON — https://ferroshop.ro/urun/diblu-10-fluture-surub-gkw-100buc-4900
   • Driva ürünlerinde paket adedi katalogda YOK → adet yazma. Hepsi stokta, Voluntari (Ilfov) stoğundan.
+  • (eklendi 24.11, 2. tur) "Ce șuruburi se folosesc la rigips" H2'si için: Surub autofiletant pentru gips-carton, cod EVP9600, ölçüler 3,5×25 / 3,5×35 / 3,5×45 / 3,5×55 / 4,2×70 / 4,2×90 mm, fiyat 4,59–16,79 RON — https://ferroshop.ro/urun/surub-autofiletant-pentru-gips-carton-35x25-4945 . Paket adedi katalogda YOK → adet ve "lei/buc" YAZMA. Yan kelimeler: pret suruburi rigips, suruburi pentru rigips.
 - Yönlendirilecek sayfalar: yukarıdaki 4 üründen en fazla 3'ü (driva plastic, driva metal, fluture) — çapa metni doğal ("diblurile driva din polipropilenă").
 - SSS önerileri: Ce dibluri se folosesc la rigips? / Ce șuruburi se folosesc la rigips? / Pot monta un televizor pe rigips? / Ce diferență este între diblu driva și diblu fluture? / Ce burghiu folosesc pentru diblu fluture? (cevap: ambalajdaki çapı izle, sayı uydurma)
 - Yayın yeri: sitenin kendi blogu (ferroshop.ro/blog kurulana kadar dış blog "tadilat rehberi"), FAQPage şeması ile.

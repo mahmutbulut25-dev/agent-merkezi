@@ -12,7 +12,21 @@ Durum: [ ] bekliyor · [o] onaya sunuldu (tarih) · [x] uygulandı
     Title (≈55 kr.): Instalații sanitare, feronerie și scule | Ferroshop.ro
     Meta (≈150 kr.): Robinete, fitinguri, țeavă PPR, feronerie, dibluri și scule. Stoc real, actualizat zilnic, facturare pentru firme, livrare rapidă în toată România.
     H1: Instalații sanitare, feronerie și scule pentru meseriași și casă
-- [ ] Cloudflare (AmbalajShop, Emmar): yapay zekâ asistanlarının kullanıcı adına okuma yapan ajanları (ChatGPT-User, OAI-SearchBot, PerplexityBot/Perplexity-User, Claude-User, Bingbot) doğrulamaya takılıyor mu? → geo-notlari.md'de kontrol adımları; patrona rapor ile soruldu (2026-11-24).
+- [o 2026-11-24] Cloudflare (AmbalajShop, Emmar): KANIT (24.11, 2. tur): ambalajshop.ro/llms.txt ve emmar.ro/llms.txt yurt dışı otomatik okumada 403; ferroshop.ro/llms.txt 200. → onay: calisma/cikti/onaylar/cloudflare-yapay-zeka-istisnasi.json (WAF Skip kuralı: verified_bot_category AI + Search, /llms.txt /robots.txt /sitemap.xml). Onay sonrası tekrar test et.
+## P2 — 24.11 (2. tur) eklenenler
+- [ ] Ferroshop https://ferroshop.ro/urun/surub-autofiletant-pentru-gips-carton-35x25-4945 ("pret suruburi rigips" hedefi)
+    Title mevcut: "Surub autofiletant pentru gips-carton 3.5×25 mm"
+    Önerilen title (≈58 kr.): Șuruburi autofiletante pentru rigips (gips-carton) 3,5×25 mm
+    Meta (≈150 kr.): Șuruburi autofiletante pentru rigips (gips-carton), de la 3,5×25 la 4,2×90 mm, cod EVP9600. În stoc în Voluntari (Ilfov), livrare în toată România.
+    Açıklama (kalıp cümle "mobilier, tâmplărie" yerine): Șuruburi autofiletante pentru fixarea plăcilor de rigips (gips-carton). Dimensiuni disponibile: 3,5×25, 3,5×35, 3,5×45, 3,5×55, 4,2×70 și 4,2×90 mm. Cod produs EVP9600.
+    + Sayfada paket adedi (kaç bucăți) MUTLAKA yazmalı — katalogda yok, fiyat neye ait doğrulanamadı (rakip Hornbach her sayfada adet yazıyor).
+    Neden: insanlar "rigips" diye arıyor, sayfada kelime hiç yok; kalıp açıklama yanlış kullanım söylüyor.
+- [ ] AmbalajShop cupe desert ("pahare pentru desert/tiramisu" hedefi) — kategori "Ambalaje cofetărie patiserie" (veya cupe desert alt filtresi) giriş metni:
+    RO: Cupe și pahare pentru desert de unică folosință, de la 25 cc la 300 cc, pentru tiramisu, mousse, panna cotta sau candy bar. Peste 10 modele (Diamante, Kubik, Cupido, Minerva, Nuvola, SODO și altele), vândute la set de 20–300 buc, pentru cofetării, catering și evenimente.
+    TR: 25–300 cc arası tek kullanımlık tatlı kapları/bardakları; tiramisu, mousse, panna cotta, candy bar için. 10'dan fazla model, 20–300'lük setler; pastane, catering, etkinlik için.
+    SSS: "Ce pahare se folosesc pentru tiramisu?" → "Pentru porții individuale se folosesc de obicei cupe transparente de 120–160 cc (de ex. Diamante 120 cc sau Kubik 160 cc), iar pentru mini-deserturi la candy bar cupe de 25–60 cc." / "Câte bucăți are un set?" → "Majoritatea modelelor se vând la set de 50 buc; Mont Real Mini 20 buc, Arissa 25 buc, cupa rectangulară 300 cc 300 buc."
+    Ürün başlıklarına eşanlamlı: "Cupă (pahar) pentru desert Kubik, 160 cc – 50 buc/set". Neden: talep "pahare" kelimesiyle geliyor, sitede yok.
+- [ ] AmbalajShop https://ambalajshop.ro/urun/pahar-transparent-pentru-vin-210-ml-set-100-buc-PaJ8G → URL "210 ml / 100 buc", başlık "160 ml – 10 buc/set — 160 ml – 50 buc/set", açıklama "din sticlă alimentară" (cam?) + "set de 50". Hacim, adet ve malzeme teyit edilip TEK değere indirilmeli (URL değişirse 301). Neden: yanlış ürün bilgisi iade/güven kaybı; yapay zekâ çelişkili sayfayı alıntılamaz.
 ## P2
 - [ ] Ferroshop ürün açıklamaları KALIP ve yer yer YANLIŞ: ör. "Lacat 25mm" açıklaması "Se folosește la montajul și fixarea elementelor de mobilier, tâmplărie și construcții" (asma kilit için anlamsız). Tüm "Sisteme fixare/Feronerie" ürünlerine aynı cümle basılmış. → Kategoriye özel şablon (lacăt: "Lacăt din oțel/alamă, cu X chei…" sadece feed'deki özelliklerle). Neden: yapay zekâ ve Google yanlış/tekrar eden içeriği alıntılamaz; "thin content".
 - [ ] Ferroshop başlıkları: 683 ürün (%26,6) kısa başlık (ör. "Lacat 25mm (GS-AL25)") → şablon: "Lacăt oțel 25 mm, 3 chei – GS-AL25" (sadece katalogdaki özelliklerle). 158 başlıkta Romence harf eksik (Lacat→Lacăt, Surub→Șurub, pana→până, si→și). 37 BÜYÜK HARF başlık (colțar ürünleri).
@@ -32,5 +46,5 @@ Durum: [ ] bekliyor · [o] onaya sunuldu (tarih) · [x] uygulandı
 - [ ] Kategori sayfalarına kısa rehber + SSS (FAQPage): öncelik AmbalajShop "Pahare" (oz↔ml tablosu), Emmar "Lumânări cu cifre" (12'li paket farkı), Ferroshop "Sisteme fixare".
 
 ## Yazılımcıya (veri hattı)
-- [ ] seo-anahtar betiğinde "urunumuz_var" eşleştirmesi hatalı: Ferroshop'ta "dibluri", "suruburi", "feronerie", Emmar'da "lumanari cifre" için "yok" diyor; katalogda yüzlerce ürün var (ör. "Diblu…", "Surub autoforant…", kategori "Feronerie și fixare", "Lumânări cu cifre"). Muhtemel sebep: çoğul/tekil (dibluri↔diblu, suruburi↔surub) ve aksan (ș/ă) normalizasyonu yok; kategori adı aranmıyor. Düzeltme: aksansızlaştır + kök eşleştirme + kategori alanını da ara.
+- [x 2026-11-24, commit 64babc7] seo-anahtar betiğinde "urunumuz_var" eşleştirmesi hatalı (düzeltildi; kalan: eşanlamlı sözlüğü önerisi — rigips↔gips-carton, pahar desert↔cupă desert, lacăt↔lacat): Ferroshop'ta "dibluri", "suruburi", "feronerie", Emmar'da "lumanari cifre" için "yok" diyor; katalogda yüzlerce ürün var (ör. "Diblu…", "Surub autoforant…", kategori "Feronerie și fixare", "Lumânări cu cifre"). Muhtemel sebep: çoğul/tekil (dibluri↔diblu, suruburi↔surub) ve aksan (ș/ă) normalizasyonu yok; kategori adı aranmıyor. Düzeltme: aksansızlaştır + kök eşleştirme + kategori alanını da ara.
 - [ ] AmbalajShop tohumları bugün "Pahare" gibi genel kelimelerden geldi → kristal bardak, düğün bardağı gürültüsü. Tohumlara ürün tipi ekle ("pahare carton", "pahare plastic", "pahare unica folosinta").

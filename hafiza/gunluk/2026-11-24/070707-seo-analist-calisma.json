@@ -1,0 +1,18 @@
+{
+  "zaman": "2026-11-24 07:07",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 209,
+  "rapor": "⚠️ AmbalajShop ve Emmar yapay zekâ asistanlarına büyük olasılıkla kapalı. Bugün iki sitenin llms.txt dosyası (yapay zekâlar için hazırlanan tanıtım dosyası) yurt dışından okunurken \"403 Engellendi\" verdi. Aynı test Ferroshop'ta sorunsuz açıldı. Bu güçlü bir işaret ama kesin kanıt değil; yazılımcı Cloudflare kayıtlarına bakarak 2 dakikada kesinleştirebilir.\n\nKelime betiği düzeltmesi çalışıyor. Bugün yeni kelime az çıktı (3 markada toplam 4), en değerli fırsatlar şunlar:\n\n🍰 AmbalajShop: \"pahare pentru desert / tiramisu\" (tatlı bardağı) aranıyor. Elimizde 13 model tatlı kabı var ama sitede \"pahar\" kelimesi geçmiyor, biz \"cupă\" diyoruz. Kategori metni ve SSS Romence olarak hazır.\n🔩 Ferroshop: \"pret suruburi rigips\" (alçıpan vidası fiyatı) aranıyor. Ürün var ama başlıkta \"rigips\" yok, sadece \"gips-carton\" yazıyor. Yeni başlık ve meta açıklama hazır. Pakette kaç adet olduğu katalogda yok; sayfaya mutlaka yazılmalı.\n🎄 Emmar: yeni talep yok. Ana sayfa önerisi onayınızı bekliyor.\n⚠️ Yeni tutarsızlık: AmbalajShop şarap bardağı sayfası. Linkte 210 ml / 100 adet, başlıkta 160 ml / 10–50 adet yazıyor, açıklama \"cam\" diyor.\n💡 Ürün sinyali: Ferroshop'ta PVC pencere donanımı (feronerie termopan/maco) çok aranıyor ama katalogda yok.\n\nBugünün 3 işi:\n1. Yazılımcı: Cloudflare'de yapay zekâ ve arama botlarına istisna kuralı (ücretsiz, 10 dakika).\n2. Yazılımcı: Ferroshop alçıpan vidası başlığı ve AmbalajShop tatlı kabı kategori metni.\n3. Patron/depo: şarap bardağının gerçek hacmi, adedi ve malzemesi.\n\nKarar: Cloudflare istisnası onayınızda. Onaylıyor musunuz?",
+  "onaylar": [
+    "AmbalajShop + Emmar: yapay zekâ ve arama botlarına Cloudflare istisnası [ab5414dc]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
