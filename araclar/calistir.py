@@ -136,6 +136,7 @@ def agent_calistir(ad, gorev, kaynak, kapi, durum, mesaj=None, duzeltme=None) ->
         "sure_sn": sure, "rapor": rapor[:2000], "onaylar": ciktilar["onaylar"], "eylemler": ciktilar["eylemler"],
         "tetiklenen": ciktilar["tetiklenen"], "hatalar": ciktilar["hatalar"] + hazirlik_hatalari,
         "notlar": notlar,
+        "gorsel": ciktilar.get("notlar", []),
     })
     o.kaydet_ve_gonder(f"{a['ad']}: {gorev}", ["hafiza", "config/agents.json"])
     if kaynak == "takvim":
@@ -372,7 +373,7 @@ def bekci_red_kaydet(ad: str, taslak: dict, hatalar: list[str]) -> None:
 
 
 def ciktilari_isle(ad: str, a: dict, kapi, durum) -> dict:
-    s = {"onaylar": [], "eylemler": [], "tetiklenen": [], "hatalar": []}
+    s = {"onaylar": [], "eylemler": [], "tetiklenen": [], "hatalar": [], "notlar": []}
     seviye = a.get("seviye", 0)
 
     for i, dosya in enumerate(sorted((o.CIKTI / "onaylar").glob("*.json"))):
