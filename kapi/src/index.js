@@ -381,7 +381,15 @@ async function dugmeIsle(env, cq) {
       kayit.plan = { tarih: z.tarih, saat: kayit.paylasim_saati };
       await onayKaydet(env, kayit);
       await env.KV.put(`plan:${id}`, "1", { metadata: kayit.plan, expirationTtl: 3 * 86400 });
-      await dugmeleriKaldir(`⏰ Onaylandı — bugün ${kayit.paylasim_saati}'da paylaşılacak`);
+      if (mesaj) {
+        await tg(env, "editMessageReplyMarkup", {
+          chat_id: mesaj.chat.id, message_id: mesaj.message_id,
+          reply_markup: { inline_keyboard: [[
+            { text: `⏰ ${kayit.paylasim_saati}'da paylaşılacak`, callback_data: "x|0|0" },
+            { text: "❌ Vazgeç", callback_data: `o|${id}|h` },
+          ]] },
+        });
+      }
       return cevapla(`${kayit.paylasim_saati}'da paylaşılacak`);
     }
   }
