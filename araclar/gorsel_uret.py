@@ -36,7 +36,13 @@ import requests
 import ortak as o
 
 API = "https://api.openai.com/v1/images/edits"
-SABLON = o.KOK / "agents" / "sosyal-medya" / "referans" / "sablon-a.jpg"
+REFERANS_KLASORU = o.KOK / "agents" / "sosyal-medya" / "referans"
+
+
+def stil_referansi(marka: str):
+    """Markanın tasarım/stil referansı (logo, renkler, çerçeveli reklam düzeni). Patron kuralı: HER reklamda çerçeve."""
+    p = REFERANS_KLASORU / f"stil-{marka}.jpg"
+    return p if p.exists() else None
 SAYAC = o.HAFIZA / "sosyal-medya" / "gorsel-sayac.json"
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36"
 MAKS_DENEME = 2
@@ -195,8 +201,8 @@ def hazirla(taslak: dict, eylem: dict, kapi, uret=None, denetci=denetle) -> dict
     except Exception as e:  # noqa: BLE001
         return {"url": None, "gecti": False, "sorunlar": [f"ürün fotoğrafı indirilemedi: {e}"], "deneme": 0}
     (klasor / "urun.png").write_bytes(urun)
-    # Şablon A sadece "gorsel_sablon": "A" ise (AmbalajShop). Diğer markalar: sadece ürün fotoğrafı (arka plan yöntemi).
-    referanslar = ([png_yap(SABLON.read_bytes(), 1600)] if str(taslak.get("gorsel_sablon", "A")).upper() == "A" else []) + [urun]
+    stil = stil_referansi(str(eylem.get("marka", "")))
+    referanslar = ([png_yap(stil.read_bytes(), 1600)] if stil else []) + [urun]
     son = {"url": None, "gecti": False, "sorunlar": [], "deneme": 0}
     ek = ""
     for deneme in range(1, MAKS_DENEME + 1):

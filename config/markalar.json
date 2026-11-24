@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Markalar ve siteleri. Gizli bilgi (jeton, şifre) bu dosyaya ASLA yazılmaz. urun_feed: Google Merchant XML feed adresi. haric_kelimeler: sosyal medyada paylaşılmayacak ürünler (başlık/kategoride geçerse). oncelikli_kelimeler: öne çıkarılacak ürünler. gsc_mulk: Search Console mülkü, ör. 'sc-domain:ambalajshop.ro'. onayli_sayilar: patronun onayladığı mesajlardaki sayılar (Ürün Bilgi Bekçisi bunların dışındaki her sayıyı ürün verisinde arar).",
+  "_aciklama": "Markalar ve siteleri. Gizli bilgi (jeton, şifre) bu dosyaya ASLA yazılmaz. urun_feed: Google Merchant XML feed adresi. haric_kelimeler: sosyal medyada paylaşılmayacak ürünler (başlık/kategoride geçerse). oncelikli_kelimeler: öne çıkarılacak ürünler. gsc_mulk: Search Console mülkü, ör. 'sc-domain:ambalajshop.ro'. onayli_sayilar: patronun onayladığı mesajlardaki sayılar (Ürün Bilgi Bekçisi bunların dışındaki her sayıyı ürün verisinde arar). onayli_gorsel_metinler: markanın kendi sitesinde yazan mesajlar (görselde fayda ikonu olarak kullanılabilir).",
   "markalar": {
     "ambalajshop": {
       "ad": "AmbalajShop.ro",
@@ -32,6 +32,11 @@
         "10:00",
         "30%",
         "5.000"
+      ],
+      "onayli_gorsel_metinler": [
+        "Livrare în toată România",
+        "Comenzile primite până la ora 10:00 (luni–vineri) pleacă în aceeași zi",
+        "Expediere în aceeași zi"
       ]
     },
     "emmar": {
@@ -76,7 +81,14 @@
         "set cadou"
       ],
       "onayli_sayilar": [
+        "250",
         "40%"
+      ],
+      "onayli_gorsel_metinler": [
+        "Livrare rapidă în toată România",
+        "Plata ramburs la curier",
+        "Livrare gratuită de la 250 lei",
+        "en-gros și en-detail"
       ]
     },
     "ferroshop": {
@@ -89,7 +101,18 @@
       "aktif": true,
       "haric_kelimeler": [],
       "oncelikli_kelimeler": [],
-      "onayli_sayilar": []
+      "onayli_sayilar": [
+        "500"
+      ],
+      "onayli_gorsel_metinler": [
+        "Livrare rapidă în toată România",
+        "Produse de calitate",
+        "Plată securizată",
+        "Retur simplu",
+        "Facturare pentru firme",
+        "Stoc real, actualizat zilnic",
+        "Livrare gratuită de la 500 lei"
+      ]
     }
   }
 }

@@ -55,7 +55,8 @@ KAYNAKTA_OLMALI = ["gratuit", "reducere", "promo", "oferta", "lichidare", "stoc 
 # Görsel yazılarında ürün verisinde olmasa da kullanılabilecek genel kelimeler (buton, birim, bağlaç, marka).
 GORSEL_GENEL = {"de", "la", "ron", "lei", "tva", "inclus", "buc", "set", "seturi", "bax", "comanda", "acum", "pe",
                 "si", "sau", "cu", "in", "din", "pentru", "livrare", "toata", "romania", "cm", "mm", "ml", "kg",
-                "x", "ambalajshop", "ro", "emmar", "ferroshop", "shop", "ambalaj", "nou", "disponibil", "disponibile"}
+                "x", "ambalajshop", "ro", "emmar", "ferroshop", "shop", "ambalaj", "nou", "disponibil", "disponibile",
+                "doar", "pret", "acum", "comanda", "pe", "site", "online", "loc", "inainte"}
 
 
 def sade(metin: str) -> str:
@@ -161,12 +162,13 @@ def kontrol(eylem: dict, katalog: dict | None = None) -> list[str]:
 
     # Kaynak: ürünün kendi verisi + markanın onaylı sayıları
     kaynak = " ".join([urun.get("baslik", ""), urun.get("aciklama", "")]
-                      + [f"{v['baslik']} {v['fiyat']}" for v in urun["varyantlar"]])
-    onayli = " ".join(ayar.get("onayli_sayilar") or [])
+                      + [f"{v['baslik']} {v['fiyat']} {v.get('eski_fiyat', '')}" for v in urun["varyantlar"]])
+    onayli = " ".join((ayar.get("onayli_sayilar") or []) + (ayar.get("onayli_gorsel_metinler") or []))
     from datetime import date
     yil = date.today().year
     izinli_sayilar = sayilar(kaynak) | sayilar(onayli) | {str(yil), str(yil + 1)}
     fiyatlar = {sayi_normal(re.sub(r"[^\d.,]", "", v["fiyat"])) for v in stoktaki if v.get("fiyat")}
+    eski_fiyatlar = {sayi_normal(re.sub(r"[^\d.,]", "", v["eski_fiyat"])) for v in stoktaki if v.get("eski_fiyat")}
     fiyatlar.discard(None)
     en_dusuk = min(fiyatlar, key=Decimal) if fiyatlar else None
 
@@ -190,9 +192,9 @@ def kontrol(eylem: dict, katalog: dict | None = None) -> list[str]:
                 h.append(f"{yer}: '{ifade}' ürün verisinde yok (kampanya/indirim uydurulamaz)")
     for yer, parca in (("metin", metin), ("görsel", " ".join(str(g) for g in gorsel))):
         for tutar, de_la in tutarlar(parca):
-            if tutar not in fiyatlar:
+            if tutar not in fiyatlar and tutar not in eski_fiyatlar:
                 h.append(f"{yer}: {tutar} RON gerçek bir varyant fiyatı değil (stoktaki fiyatlar: {', '.join(sorted(fiyatlar, key=Decimal))})")
-            elif de_la and tutar != en_dusuk:
+            elif de_la and tutar not in eski_fiyatlar and tutar != en_dusuk:
                 h.append(f"{yer}: 'De la {tutar} RON' yanlış; en düşük stoktaki fiyat {en_dusuk} RON")
     # Görseldeki her kelime ürün verisinde (veya genel listede) olmalı: uydurma slogan/özellik görsele giremez.
     kaynak_kelimeler = set(re.findall(r"[a-z]+", sade_kaynak + " " + sade(onayli)))

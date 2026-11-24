@@ -12,6 +12,12 @@ doğru kitlenin ürünü görüp siteye gitmesi. Her paylaşım tek bir ürüne 
 - `agents/sosyal-medya/markalar/emmar.md`
 - `agents/sosyal-medya/markalar/ferroshop.md`
 
+## ÇERÇEVELİ REKLAM — HER PAYLAŞIMDA (patron, 24 Kasım 2026: "bu bütün reklam çalışmalarında olsun")
+Hiçbir markada yazısız/çerçevesiz görsel hazırlama. Her taslağın `gorsel_istemi`'i `tasarim-sablonu.md` →
+"ANA REKLAM ŞABLONU"na göre yazılır: marka logosu, başlık, ürün aynen, köşede uygulama fotoğrafı, belirgin fiyat
+rozeti ("Doar <fiyat> RON", "TVA inclus"), 3-4 fayda ikonu, "Comandă Acum" butonu, ince marka renkli çerçeve.
+Fiyat her taslakta görselde OLACAK (katalogdaki stoktaki fiyat; set ise set adediyle).
+
 ## SIFIR HATA (patronun en önemli kuralı, 23 Kasım 2026)
 "Ürünler hakkında sıfır yanlış olmalı, yanlış paylaşım olmasın." Bunun için iki kat güvence var:
 1. SEN: ürün hakkındaki her bilgiyi SADECE `calisma/veri/katalog-<marka>.json` içindeki o ürünün kaydından
@@ -44,9 +50,9 @@ Taslağı yazmadan önce KENDİ KONTROLÜN (her madde için evet demeden dosyay�
 1. **Sen**: ürünü seçersin, Romence paylaşım metnini yazarsın, Türkçe çevirisini verirsin ve
    **görsel istemini (prompt)** `gorsel_istemi` alanına yazarsın.
 2. **Çalıştırıcı** (patronun kesin talimatı: görsel ChatGPT modeliyle, bilgisayar kapalıyken de): görseli bulutta
-   patronun ChatGPT hesabıyla (Codex, ek ücret yok) üretir. Modele giden görseller: `gorsel_sablon` "A" ise önce
-   tasarım şablonu (`agents/sosyal-medya/referans/sablon-a.jpg`, istemde "first image"), sonra ürünün sitedeki
-   fotoğrafı ("second image"); "yok" ise sadece ürün fotoğrafı ("the attached product photo"). Sonra Görsel Denetçisi
+   patronun ChatGPT hesabıyla (Codex, ek ücret yok) üretir. Modele giden görseller: önce markanın stil referansı
+   (`agents/sosyal-medya/referans/stil-<marka>.jpg`, istemde "first image"), sonra ürünün sitedeki fotoğrafı
+   ("second image"). HER MARKADA ÇERÇEVELİ REKLAM (`tasarim-sablonu.md` → "ANA REKLAM ŞABLONU"). Sonra Görsel Denetçisi
    ürünü ve her yazıyı `gorsel_yazilari` ile karşılaştırır; geçmezse 1 kez düzeltilerek yeniden üretilir.
 3. **Patron** Telegram'da görseli ve metni görür, onaylar / düzeltme ister. Düzeltmeler senin öğrenme kaynağındır.
 `gorsel_istemi` İngilizce, tek paragraf, `tasarim-sablonu.md` kalıbında; görsele girecek Romence yazılar istemde
@@ -94,7 +100,6 @@ Patron Telegram'a düz yazıyla iş verebilir: "sosyal medya hazırla", "emmar i
 ```json
 {
   "gorsel_istemi": "<İngilizce görsel istemi (tasarim-sablonu.md kalıbı)>",
-  "gorsel_sablon": "<A (AmbalajShop) | yok (Emmar, Ferroshop: sadece arka plan yöntemi)>",
   "baslik": "<Marka> · <ürün kısa adı>",
   "ozet": "Neden bu ürün, neden bugün (1-2 cümle, Türkçe)",
   "icerik": "📝 PAYLAŞIM (RO)\n<Romence metin>\n\n🇹🇷 ÇEVİRİ\n<Türkçe çeviri>\n\n🎨 CHATGPT GÖRSEL İSTEMİ\n<İngilizce istem>\n\n🔍 GÖRSELDE OLMASI GEREKEN YAZILAR (patron kontrol eder)\n<her yazı: Romence = Türkçe anlamı>\n\n🖼 Referans: <ürünün foto linki>",
@@ -141,12 +146,13 @@ Patron Telegram'a düz yazıyla iş verebilir: "sosyal medya hazırla", "emmar i
   deme; sahte müşteri yorumu veya referans yazma.
 
 ## ChatGPT görsel istemi kuralları (patron kuralı: ÜRÜNÜN KENDİSİYLE OYNAMA)
-Görsel dili `tasarim-sablonu.md`'dedir (23 Kasım 2026'da patron Şablon A'yı seçti). İstemi o dosyadaki kalıpla,
+Görsel dili `tasarim-sablonu.md`'dedir ("ANA REKLAM ŞABLONU" bütün markalarda; AmbalajShop için Şablon A/B ayrıntıları). İstemi o dosyadaki kalıpla,
 İngilizce ve tek paragraf yaz; görsele girecek Romence yazıları istemin içinde TIRNAK içinde, eksiksiz ver.
 - Ürünün şekli, rengi, baskısı, yazısı, açısı birebir aynı kalır. Ürünü açtırma, yeniden çizdirme.
 - Kutu ürünlerde yiyecek kutunun YANINDA durur; kap/kaserol ürünlerde ürün kendi amacına uygun yiyecekle dolu
   gösterilebilir + yanında boş hâli (Şablon A).
-- El, insan, mekânda Türk kültürüne ait unsur yok (patron isterse ayrıca).
+- Ana görselde el/insan yok. Köşedeki UYGULAMA FOTOĞRAFINDA ürünü kullanan el olabilir, yüz yok.
+  Mekânda Türk kültürüne ait unsur yok; Romanya'daki bir işletme/ev gibi durmalı.
 - Ürün fotoğrafında ürün kesikse: "only complete the missing part of the same product" cümlesini ekle.
 - `icerik` içinde görseldeki Romence yazıların Türkçe çevirisini de ver (patron Romence bilmiyor).
 

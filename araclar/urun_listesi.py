@@ -54,6 +54,8 @@ def feed_cozumle(icerik: bytes) -> list[dict]:
             "baslik": _metin(item, "title"),
             "aciklama": re.sub(r"\s+", " ", _metin(item, "description"))[:400],
             "fiyat": _metin(item, "sale_price") or _metin(item, "price"),
+            # Sadece feed'de GERÇEK indirim (sale_price) varsa eski fiyat dolu olur; yoksa indirim gösterilemez.
+            "eski_fiyat": _metin(item, "price") if _metin(item, "sale_price") else "",
             "link": _metin(item, "link"),
             "foto": _metin(item, "image_link"),
             "stok": _metin(item, "availability").lower(),
@@ -107,7 +109,8 @@ def katalog_olustur(urunler: list[dict]) -> dict[str, dict]:
         anahtar = ana_link(u["link"])
         g = k.setdefault(anahtar, {"link": anahtar, "baslik": u["baslik"], "aciklama": u["aciklama"],
                                    "foto": u["foto"], "kategori": u["kategori"], "varyantlar": []})
-        g["varyantlar"].append({"baslik": u["baslik"], "fiyat": u["fiyat"], "stokta": stokta_mi(u)})
+        g["varyantlar"].append({"baslik": u["baslik"], "fiyat": u["fiyat"], "eski_fiyat": u.get("eski_fiyat", ""),
+                                "stokta": stokta_mi(u)})
     return k
 
 

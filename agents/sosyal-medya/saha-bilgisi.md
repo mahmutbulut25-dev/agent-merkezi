@@ -82,8 +82,7 @@ Her paylaşımı bu bilgilere göre tasarla; patronun düzeltmeleri bu dosyadan 
 ## 9c. PATRONUN GÖRSEL KURALI (23 Kasım 2026 — en yüksek öncelik)
 - GÜNCELLEME (aynı gün): ambalajshop için patron kendi tasarım dilini seçti → `tasarim-sablonu.md`
   (Şablon A/B: logo, başlık kurdelesi, fayda ikonları, satış butonu). Aşağıdaki "ürün aynen kalır" kuralı
-  orada da geçerli; "sadece arka plan, yazı yok" yöntemi emmar ve ferroshop için patron yeni stil onaylayana
-  kadar sürer.
+  orada da geçerli. 24 Kasım 2026: çerçeveli reklam BÜTÜN markalarda (sadece-arka-plan yöntemi kaldırıldı).
 - "Ürün resimleriyle çok oynama." İlk denemede pizza kutusunun açılıp içine pizza konduğu, el eklenen
   kurgulu sahne BEĞENİLMEDİ (baskı kapağın içine düşmüştü, ürün değiştirilmişti).
 - Varsayılan yöntem: **ürün fotoğrafı birebir aynı kalır** (açı, şekil, renk, baskı, yazı); ChatGPT'ye

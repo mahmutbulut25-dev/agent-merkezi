@@ -4,10 +4,48 @@ Bu dosya patronun kendi hesaplarındaki paylaşımların incelenmesiyle yazıld�
 facebook.com/ambalajshop.ro). Patron "bunun gibi olabilir" diyerek ŞABLON A'yı (tiramisu kaserolü) seçti.
 Görsel istemi yazarken bu dosya `EGITIM.md`'deki eski "sadece arka plan, yazı yok" kuralının YERİNE geçer.
 Değişmeyen tek kural: ÜRÜNÜN KENDİSİ (şekli, rengi, baskısı, yazısı) birebir aynı kalır.
-KAPSAM: bu şablonlar AmbalajShop içindir. Emmar ve Ferroshop için patron kendi stilini onaylayana kadar
-eski yöntem (ürün aynen, sadece arka plan) sürer.
+KAPSAM (24 Kasım 2026, patron): ÇERÇEVELİ REKLAM TASARIMI BÜTÜN MARKALARDA, HER PAYLAŞIMDA ZORUNLU.
+"Sadece arka plan, yazısız görsel" yöntemi KALDIRILDI. Aşağıdaki "ANA REKLAM ŞABLONU" her markaya uygulanır.
 
-## Hangi şablon ne zaman
+## ANA REKLAM ŞABLONU — 3 marka (patron isteği, 24 Kasım 2026)
+Her marka aynı düzeni kendi logosu ve renkleriyle kullanır. Dikey 4:5 (1080x1350). Öğeler:
+1. ÇERÇEVE: görselin etrafında ince, marka renginde hafif bir çerçeve (kampanya/promosyon havası).
+2. LOGO: sol üstte, stil referansındaki logo AYNEN (yazısı, renkleri bozulmadan).
+3. BAŞLIK: kurdele/şerit içinde ürün kategorisi + altında büyük, kalın ürün adı (kısa, ürün verisinden).
+4. ÜRÜN (kahraman): sitedeki fotoğraftaki ürün AYNEN, görselin ~%40'ı, net ve önde.
+5. UYGULAMA FOTOĞRAFI: bir köşede (genelde sağ alt veya sol alt), yuvarlak köşeli kare küçük kutu
+   (~görsel genişliğinin %28'i), marka renginde ince kenarlık. İçinde ürünün KULLANIM ANI: sadece ürün
+   sayfasında yazan kullanım (ör. "etanșare" → silikonun bir derzi doldurduğu yakın plan; "napron" → kurulmuş
+   bir Noel sofrasında ürün). Bu kutuda yazı yok, yüz yok (el olabilir), ürün yine aynı görünür.
+6. FİYAT ETİKETİ: promosyon/indirim havasında belirgin rozet (patlama yıldızı ya da yuvarlak etiket, marka
+   vurgu renginde): "Doar" + büyük fiyat + "RON" + "TVA inclus" (+ set adedi varsa).
+   ⚠️ ÜSTÜ ÇİZİLİ ESKİ FİYAT, "-%..", "reducere" SADECE katalogda o varyantın `eski_fiyat` alanı doluysa
+   (sitede gerçek indirim). Yoksa indirim havası sadece rozetin görünümüyle verilir; sahte indirim YASAK
+   (AB Omnibus kuralı: eski fiyat son 30 günün gerçek fiyatı olmalı).
+7. FAYDA SATIRI: 3-4 küçük ikon + kısa metin: ürün verisinden ya da markanın `onayli_gorsel_metinler`
+   listesinden (config/markalar.json). Uydurma fayda yok.
+8. SATIŞ BUTONU: "Comandă Acum" / "pe <marka sitesi>".
+Görseldeki toplam yazı ≈ 25-30 kelime. Her yazı `gorsel_yazilari` listesinde aynen yer alır.
+
+Marka renkleri ve stil referansları (çalıştırıcı bunları modele "first image" olarak verir):
+- AmbalajShop → `referans/stil-ambalajshop.jpg` (patronun tiramisu reklamı): kırmızı kurdele, altın rozet,
+  koyu yeşil yazı, mermer zemin. Çerçeve: ince altın/kırmızı.
+- Ferroshop → `referans/stil-ferroshop.jpg` (sitenin kendi banner'ı): lacivert + turuncu, kalın italik lacivert
+  başlık, turuncu kavis ve turuncu buton, bulanık atölye/şantiye arka planı. Çerçeve: ince turuncu.
+- Emmar → `referans/stil-emmar.jpg` (logo + sitenin banner'ı): logo turuncu→pembe→mavi geçişli; lacivert yazı,
+  turuncu/pembe vurgular, mevsime uygun sıcak bulanık arka plan (Kasım–Aralık: Noel ışıkları).
+  Çerçeve: ince turuncu-pembe geçişli.
+
+İstem kalıbı (İngilizce, tek paragraf): "Create a vertical 4:5 promotional social media ad for <site>. Use the
+FIRST image only as the brand style reference (logo exactly as shown, colors, typography, ad style). The SECOND
+image is the real product photo: keep the product EXACTLY as it is (shape, colors, label, print, text); do not
+redraw or restyle it. Layout: thin <renk> frame around the whole ad; logo top-left; <başlık düzeni>; the product as
+the large hero; in the <köşe> corner a rounded-square inset photo with a thin <renk> border showing <kullanım anı>
+(no text, no faces); a bold promotional price badge <rozet tarifi>; a row of <n> small icons with short texts; a
+<renk> pill button. Use exactly these Romanian texts with correct diacritics and nothing else: ..."
+
+
+## Hangi şablon ne zaman (AmbalajShop içi seçenekler; ikisi de ANA REKLAM ŞABLONU öğelerini içerir)
 - ŞABLON A "Premium Mermer" → pastane/tatlı/yemek ambalajı, şık sunum isteyen ürünler, özel baskı.
   3 slaytlık karusel. Fiyat yok, satış çağrısı var.
 - ŞABLON B "Yeşil Çerçeve — Fiyatlı" → standart, sık alınan ürünler (karton bardak, standart pizza kutusu,
@@ -27,7 +65,8 @@ Dikey 4:5 (1080x1350). Yukarıdan aşağıya:
    (1. satır büyük kalın, 2. satır küçük italik).
 4. KAHRAMAN ÜRÜN: ürün sitedeki fotoğrafında NASIL görünüyorsa öyle (aynı açı, kapalı/açık, dolu/boş).
    Sitedeki fotoğrafta yiyecekle doluysa (ör. tiramisu kaserolü) dolu gösterilir + yanında boş hâli olabilir.
-   Sitedeki fotoğrafta yiyecek YOKSA görsele yiyecek eklenmez (ör. pizza kutusunun yanına pizza konmaz).
+   Sitedeki fotoğrafta yiyecek YOKSA kahraman ürünün yanına/içine yiyecek eklenmez (ör. pizza kutusunun yanına
+   pizza konmaz). Kullanım, sadece köşedeki ayrı UYGULAMA FOTOĞRAFI kutusunda gösterilir.
 5. ARKA PLAN: açık renk mermer tezgâh, sıcak yumuşak gün ışığı; kenarlarda bulanık aksesuar (meyve, nane,
    kahve çekirdeği, aynı üründen 1-2 bulanık örnek). Kalabalık yok, orta alan temiz.
 6. FAYDA SATIRI: 4 ikon yan yana; altın halka içinde koyu yeşil çizgi ikon, altında koyu yeşil kalın
@@ -74,6 +113,9 @@ teslimat notu. Paylaşımda bunların DIŞINDA bilgi olmaz.
 - Mümkünse sayfadaki kelimeyi aynen kullan (sayfa "logoul dumneavoastră" diyorsa "Logo-ul Tău" yazma).
 - Görselde ürünün fotoğrafta olmayan bir parçası, rengi, kapağı, aksesuarı, içeriği olmaz; satılmayan bir
   şey ürünün parçasıymış gibi gösterilmez (AB haksız ticari uygulamalar kuralı: yanıltıcı görsel yasak).
+- İSTİSNA — köşedeki UYGULAMA FOTOĞRAFI: ürünün kullanım anını gösterir (patron isteği). Sadece ürün sayfasında
+  yazan kullanım gösterilir; ürünü olduğundan farklı (başka renk/boy/özellik) göstermez; set içeriğinden fazlası
+  ürünün parçasıymış gibi gösterilmez.
 - Arka plan sadece ortamı gösterir (tezgâh, bulanık mekân); sahne ürün sayfasındaki kullanım amacından
   çıkmaz (sayfa "pentru pizza" diyorsa bulanık bir pizzeria arka planı olur, başka sektör olmaz).
 - Sayfa bilgisinde çelişki/hata görürsen (ör. set fiyatının "/ buc" yazılması) o bilgiyi kullanma, raporda

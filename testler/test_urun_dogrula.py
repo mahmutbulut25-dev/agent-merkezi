@@ -124,3 +124,11 @@ def test_kapida_uretilmis_gorsel_kabul_edilir(monkeypatch):
     assert ud.kontrol(e, KATALOG) == []
     e2 = eylem(foto_url="https://kapi.dev/gorsel/" + "a" * 32 + ".jpg", urun_foto="https://baska.com/x.jpg")
     assert any("urun_foto" in x for x in ud.kontrol(e2, KATALOG))
+
+
+def test_indirim_sadece_gercekse():
+    h = ud.kontrol(eylem(gorsel_yazilari=["Doar", "38,12", "RON", "în loc de 45,00 RON", "TVA inclus"]), KATALOG)
+    assert any("45" in x for x in h), "feed'de olmayan eski fiyat uydurulamaz"
+    k = {LINK: {**KATALOG[LINK], "varyantlar": [{**KATALOG[LINK]["varyantlar"][0], "eski_fiyat": "45.00 RON"}]
+                + KATALOG[LINK]["varyantlar"][1:]}}
+    assert ud.kontrol(eylem(gorsel_yazilari=["Doar", "38,12", "RON", "în loc de 45,00 RON", "TVA inclus"]), k) == []
