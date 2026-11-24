@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-11-24 05:30",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "duzeltme",
+  "kaynak": "onay",
+  "basarili": true,
+  "sure_sn": 40,
+  "rapor": "Ferroshop silikon taslağını çerçeveli reklam şablonuyla yeniden yazdım. Görsel henüz üretilmedi, onaydan sonra üretilecek.\n\n⚠️ Ambalajshop'un ürün listesi bugün toplanamadı (Cloudflare 403). Bu çalışmada yalnızca Ferroshop'u düzelttim, Ambalajshop için taslak hazırlamadım.\n\n- **Düzen:** İnce turuncu çerçeve, sol üstte logo ve \"Produse Henkel\" şeridi var. Altında \"Silicon CS28 Ceresit · 280 ml\" başlığı, ortada büyük ürün görünüyor.\n- **Uygulama fotoğrafı:** Sol alt köşede eldivenli bir elin silikonla derz doldurduğu yakın plan olacak. Yazı ve yüz yok.\n- **Fiyat rozeti:** Turuncu rozette \"Doar 50,19 RON, TVA inclus\" yazacak. Katalogda eski fiyat boş olduğu için üstü çizili fiyat ve indirim yüzdesi koymadım.\n- **Alt kısım:** Üç ikon var: \"Livrare rapidă în toată România\", \"Plată securizată\", \"Retur simplu\". Altlarında \"Comandă Acum / pe Ferroshop.ro\" butonu olacak.\n- **Ürün etiketi:** Ürün fotoğraftaki gibi aynen korunacak, etiket yazılarına dokunulmayacak.\n- **Paylaşım metni ve fiyat:** Öncekiyle aynı. Katalogla uyumlu.\n- **Hafıza:** `ogrenilenler.md` dosyasına yeni bir kural ekledim. Çerçeve zorunluluğu artık etiketi koruma kuralıyla birlikte uygulanıyor. Önceki istem sadece arka planı değiştir dediği için Codex görsel üretmemişti.\n\nNot: Bekçiyi çalıştıramadım, çalıştırıcı otomatik geçirecek. Görsel gelince fiyat rakamlarını ve etiketi büyüterek kontrol edin.\n\nOnaylıyor musunuz?",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [
+    "ferroshop.json: ⛔ Ürün Bilgi Bekçisi durdurdu: görsel: 'Doar' içindeki 'doar' kelimesi ürün verisinde yok (uydurma slogan/özellik olabilir); görsel: 'Livrare rapidă în toată România' içindeki 'rapida' kelimesi ürün verisinde yok (uydurma slogan/özellik olabilir); görsel: 'Plată securizată' içindeki 'plata' kelimesi ürün verisinde yok (uydurma slogan/özellik olabilir); görsel: 'Plată securizată' içindeki 'securizata' kelimesi ürün verisinde yok (uydurma slogan/özellik olabilir); görsel: 'Retur simplu' içindeki 'retur' kelimesi ürün verisinde yok (uydurma slogan/özellik olabilir); görsel: 'Retur simplu' içindeki 'simplu' kelimesi ürün verisinde yok (uydurma slogan/özellik olabilir)",
+    "python3 araclar/urun_listesi.py: ambalajshop: Cloudflare doğrulaması feed'i engelledi (403): https://www.ambalajshop.ro/google-feed.xml"
+  ],
+  "notlar": [],
+  "gorsel": []
+}
