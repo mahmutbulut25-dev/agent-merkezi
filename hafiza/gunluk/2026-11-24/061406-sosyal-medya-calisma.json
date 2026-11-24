@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-11-24 06:14",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar · patronun isteği: \"ferroshop CS28 silikon için çerçeveli reklamı yeniden hazırla (yeni yöntem testi)\"",
+  "kaynak": "manuel",
+  "basarili": true,
+  "sure_sn": 43,
+  "rapor": "✅ Ferroshop CS28 silikon çerçeveli reklam taslağı yeni yöntemle hazır. Onay dosyası `calisma/cikti/onaylar/ferroshop.json`.\n\n- **Ürün:** Silicon CS28 Ceresit, 280 ml. Sayfada stokta tek varyant var, 50,19 RON. Kaynak: ürün sayfası linki, `ozet` içinde.\n- **Fiyat:** Rozette \"Doar 50,19 RON, TVA inclus\" yazıyor. Katalogda eski fiyat olmadığı için indirim ya da üstü çizili fiyat yok.\n- **Yeni yöntem:** İstemde ortadaki ürün alanı boş bırakıldı. Çalıştırıcı oraya sitedeki gerçek ürün fotoğrafını yerleştirecek, etiket yazılarına yapay zekâ dokunmayacak.\n- **Köşedeki uygulama kutusu:** Bir elin derziye silikon sürdüğü yakın plan var. Ürün sayfasında \"etanșare\" yazdığı için bunu seçtim.\n- **Görsel yazıları:** Hepsi ürün verisinden veya markanın onaylı mesajlarından:\n  - \"Silicon Ceresit\", \"CS28\", \"Rezistent la temperaturi ridicate\", \"280 ml\"\n  - \"Livrare rapidă în toată România\", \"Plată securizată\", \"Retur simplu\"\n  - \"Comandă Acum\" / \"pe ferroshop.ro\"\n- **Metin (RO):** Kanca soru olarak, ardından ürün ve kullanım cümlesi, fiyat, teslimat ve \"link în bio\". Link yok, 5 hashtag var. Türkçe çevirisi `icerik` içinde.\n\n⚠️ Kontrol edemediklerim:\n- **Bekçi ve doğrulama:** Bash iznim yok. Bekçiyi çalıştırmadım, yalnızca katalog kaydıyla elle karşılaştırdım. Metindeki \"50,19\" yazımı ve \"până\" gibi diyakritikli kelimeler bekçiyi geçmeyebilir. Bekçi reddederse `geri-bildirim.jsonl`'a düşer.\n- **`hazirlananlar.jsonl`:** Bugünün CS28 satırı zaten vardı, yeniden eklemedim.\n- **AmbalajShop:** Sitesinin feed'i Cloudflare yüzünden alınamadı (403). Bu görevde zaten kullanılmadı.\n\nGörsel üretildiğinde fiyat rakamlarını ve etiket yazılarını gözle kontrol etmen iyi olur.",
+  "onaylar": [
+    "Ferroshop · Silicon CS28 Ceresit 280 ml [71d0f1b4]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [
+    "python3 araclar/urun_listesi.py: ambalajshop: Cloudflare doğrulaması feed'i engelledi (403): https://www.ambalajshop.ro/google-feed.xml"
+  ],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ferroshop]: süre=214sn deneme=2 gecti=False atlandi=None sorunlar=['Köşedeki uygulama fotoğrafında kartuş ağırlıklı kırmızı gövdeli ve beyaz bantlı görünüyor. Gerçek ürün siyah gövdeli, beyaz etiketli ve kırmızı detaylı olduğundan renk ve tip tam örtüşmüyor, bu yüzden emin olunamadı.', 'Köşe fotoğrafındaki tabanca ve kartuş yapay zekâ çizimi gibi duruyor. Ürünle birebir aynı olduğu doğrulanamadı.']"
+  ]
+}
