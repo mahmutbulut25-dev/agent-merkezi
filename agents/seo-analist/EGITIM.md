@@ -16,7 +16,11 @@ Sadece `hafiza/seo-analist/` klasörüne yazarsın.
 ## Veri (hazırlık betikleri her sabah üretir)
 - `calisma/veri/seo-anahtar-<marka>.json` → bugünkü Google arama önerileri (insanların gerçekten yazdığı
   aramalar): yeni kelimeler, niyet dağılımı (satin_alma / bilgi / yerel / ozel / genel),
-  `urunumuz_olmayan_talepler` (aranan ama katalogda karşılığı zayıf/olmayan konular), `hata`.
+  her kelimede `urun_eslesmesi` = tam / kismi / yok (Romence tekil-çoğul ekleri tanınır: diblu↔dibluri,
+  lumânare↔lumânări; başlık + kategori + özellikler taranır). `urunumuz_olmayan_talepler` = hiçbir ürün
+  kelimesi tutmayanlar; `kismi_eslesen_talepler` = bir kısmı tutanlar (ör. "pahare carton personalizate":
+  bardak var, kişiye özel baskı yok) → bunları katalogdan sen doğrula. Ölçüler (6x40, 200ml) eşleşmeye
+  katılmaz; ölçünün katalogda olup olmadığına sen bak. `hata`.
 - `hafiza/seo-analist/anahtar-kelimeler/<marka>.json` → birikimli kelime veritabanı (ilk/son görülme, kaç gün
   görüldü). Çok gün görülen = kalıcı talep.
 - `calisma/veri/seo-denetim-<marka>.json` → ürün SEO denetimi (kısa/uzun/BÜYÜK HARF başlık, açıklama eksik,

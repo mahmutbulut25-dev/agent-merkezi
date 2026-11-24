@@ -18,6 +18,25 @@ def test_niyet_ve_urun_eslesmesi():
     assert not sa.urunumuz_var_mi("sacosa iuta", basliklar)
 
 
+def test_romence_tekil_cogul_eslesmesi():
+    """İlk canlı çalışmada bulunan hata: dibluri/diblu, lumanari/lumanare, cifre/cifra eşleşmiyordu."""
+    urunler = [
+        sa.anlamli_kelimeler("Diblu 6x40 din polipropilena cu surub KRX Dibluri"),
+        sa.anlamli_kelimeler("Lumânare cifra 0 tort, 12 buc Lumânări cu cifre"),
+        sa.anlamli_kelimeler("Surub autoforant tabla 4,8x20 rosu"),
+        sa.anlamli_kelimeler("Pahare din carton 8 oz alb 50 buc"),
+    ]
+    assert sa.eslesme("pret dibluri 6x40", urunler) == "tam"
+    assert sa.eslesme("lumanari cifre pret", urunler) == "tam"
+    assert sa.eslesme("pret suruburi autoforante tabla", urunler) == "tam"
+    assert sa.eslesme("pahare carton personalizate bucuresti", urunler) == "kismi"
+    assert sa.eslesme("dibluri polistiren", urunler) == "kismi"
+    assert sa.eslesme("sacose iuta", urunler) == "yok"
+    # benzer başlayan ama farklı kelimeler eşleşmez
+    assert not sa.ayni_kok("carton", "cartofi")
+    assert sa.ayni_kok("pahar", "pahare")
+
+
 def test_urun_denetimi():
     k = {
         "https://a.ro/1": {"baslik": "CUTII CARTOFI PRAJITI STREET FOOD", "aciklama": "scurt", "marka_adi": "",

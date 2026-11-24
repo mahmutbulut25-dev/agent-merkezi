@@ -71,19 +71,64 @@ def katalog_kategorileri(marka: str, adet: int = 12) -> list[str]:
 
 
 def urun_eslesmesi(marka: str) -> list[set[str]]:
-    """Katalogdaki ürün başlıklarının kelime kümeleri (bir arama için ürünümüz var mı?)."""
+    """Katalogdaki her ürünün kelime kümesi: başlık + kategori + özellikler (bir arama için ürünümüz var mı?)."""
     try:
         k = json.loads((o.VERI / f"katalog-{marka}.json").read_text(encoding="utf-8")).get("katalog", {})
     except Exception:  # noqa: BLE001
         return []
-    return [set(re.findall(r"[a-z]{3,}", sade(u.get("baslik", "")))) for u in k.values()]
+    kumeler = []
+    for u in k.values():
+        oz = u.get("ozellikler") or {}
+        metin = " ".join([u.get("baslik") or "", u.get("kategori") or "",
+                          " ".join(f"{a} {b}" for a, b in oz.items()) if isinstance(oz, dict) else ""])
+        kumeler.append(set(re.findall(r"[a-z]{3,}", sade(metin))))
+    return kumeler
+
+
+# Aramada ürünü tanımlamayan kelimeler (soru, fiyat, yer, genel sıfat, bağlaç).
+DOLGU = {
+    "pret", "preturi", "pentru", "online", "ieftin", "ieftine", "ieftini", "cel", "cea", "cele", "cei", "mai", "bun",
+    "bune", "buna", "calitate", "oferta", "reducere", "reduceri", "magazin", "vanzare", "cumpar", "cumpara", "unde",
+    "ce", "cum", "care", "cat", "cate", "cati", "fel", "tip", "tipuri", "folosesc", "foloseste", "folosit", "folosire",
+    "pentru", "din", "cu", "fara", "sau", "si", "la", "de", "pe", "se", "sunt", "este", "gros", "engros", "bucuresti",
+    "romania", "emag", "dedeman", "hornbach", "leroy", "merlin", "buc", "bucati", "set", "model", "modele", "mare",
+    "mic", "mici", "mari", "nou", "noi", "livrare", "rapida", "acasa", "lei", "ron", "the", "and",
+}
+# Romence çekim ekleri (tekil/çoğul/belirli): diblu↔dibluri, cifra↔cifre, lumanare↔lumanari, surub↔suruburi.
+EKLER = {"", "a", "e", "i", "u", "uri", "ri", "le", "ul", "ului", "ele", "lor", "ii", "ia", "ie", "ile", "elor", "ilor", "ul"}
+
+
+def ayni_kok(a: str, b: str) -> bool:
+    """İki Romence kelime aynı kökten mi (sadece çekim eki farkı)?"""
+    if a == b:
+        return True
+    i = 0
+    while i < min(len(a), len(b)) and a[i] == b[i]:
+        i += 1
+    return i >= 4 and a[i:] in EKLER and b[i:] in EKLER
+
+
+def anlamli_kelimeler(kelime: str) -> set[str]:
+    return {w for w in re.findall(r"[a-z]{3,}", sade(kelime)) if w not in DOLGU}
+
+
+def eslesme(kelime: str, urunler: list[set[str]]) -> str:
+    """'tam' = aramadaki bütün ürün kelimeleri tek bir üründe var; 'kismi' = en az biri var; 'yok' = hiçbiri yok.
+    Ölçü/numara (6x40, 200ml) kelime sayılmaz; onları ajan katalogdan kontrol eder."""
+    kk = anlamli_kelimeler(kelime)
+    if not kk:
+        return "kismi"  # ürün kelimesi yok (ör. sadece "pret 6x40") → karar ajanın
+    en_iyi = 0
+    for b in urunler:
+        n = sum(1 for w in kk if any(ayni_kok(w, x) for x in b))
+        if n == len(kk):
+            return "tam"
+        en_iyi = max(en_iyi, n)
+    return "kismi" if en_iyi else "yok"
 
 
 def urunumuz_var_mi(kelime: str, basliklar: list[set[str]]) -> bool:
-    kk = {w for w in re.findall(r"[a-z]{3,}", sade(kelime)) if w not in {"pret", "pentru", "online", "ieftine", "cel", "mai", "bun"}}
-    if not kk:
-        return False
-    return any(len(kk & b) >= max(1, min(2, len(kk))) for b in basliklar)
+    return eslesme(kelime, basliklar) == "tam"
 
 
 def main() -> int:
@@ -119,15 +164,19 @@ def main() -> int:
                     anahtar = sade(kel)
                     if anahtar in bugunku:
                         continue
+                    es = eslesme(kel, basliklar) if basliklar else "bilinmiyor"
                     bugunku[anahtar] = {"kelime": kel, "tohum": sorgu, "niyet": niyet_bul(kel),
-                                        "urunumuz_var": urunumuz_var_mi(kel, basliklar)}
+                                        "urun_eslesmesi": es, "urunumuz_var": es == "tam"}
                     kayit = db.get(anahtar)
                     if kayit:
                         kayit["son"] = bugun
                         kayit["gorulme"] = kayit.get("gorulme", 1) + 1
+                        kayit["urun_eslesmesi"] = es
+                        kayit["urunumuz_var"] = es == "tam"
                     else:
                         db[anahtar] = {"kelime": kel, "ilk": bugun, "son": bugun, "gorulme": 1,
-                                       "niyet": bugunku[anahtar]["niyet"], "urunumuz_var": bugunku[anahtar]["urunumuz_var"]}
+                                       "niyet": bugunku[anahtar]["niyet"], "urun_eslesmesi": es,
+                                       "urunumuz_var": es == "tam"}
                         yeni.append(bugunku[anahtar])
             except Exception as e:  # noqa: BLE001
                 engel = str(e)[:200]
@@ -144,7 +193,9 @@ def main() -> int:
             "bugun_bulunan": len(bugunku), "yeni_kelime": len(yeni), "toplam_veritabani": len(db),
             "niyet_dagilimi": gruplar,
             "yeni_kelimeler": yeni[:150],
-            "urunumuz_olmayan_talepler": [v["kelime"] for v in bugunku.values() if not v["urunumuz_var"]][:60],
+            # sadece hiçbir ürün kelimesi tutmayanlar; 'kismi' olanlar ayrı (ajan katalogdan doğrular)
+            "urunumuz_olmayan_talepler": [v["kelime"] for v in bugunku.values() if v["urun_eslesmesi"] == "yok"][:60],
+            "kismi_eslesen_talepler": [v["kelime"] for v in bugunku.values() if v["urun_eslesmesi"] == "kismi"][:60],
             "hata": engel,
         })
         print(f"{marka}: {len(bugunku)} öneri, {len(yeni)} yeni, veritabanı {len(db)}" + (f" (durdu: {engel})" if engel else ""))
