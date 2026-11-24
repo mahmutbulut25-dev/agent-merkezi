@@ -1,0 +1,23 @@
+{
+  "zaman": "2026-11-24 08:50",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 118,
+  "rapor": "Üç taslak hazır; bitirdim, son rapor aşağıda.\n\n3 marka için taslak hazırladım, onay bekliyor (çerçeveli reklam şablonuyla):\n\n- Ferroshop (yayın 09:30): Racord flexibil monocomandă 1/2, 40 cm, 9,69 RON. Silikon tekrarı olmasın diye farklı ürün seçtim.\n- AmbalajShop (yayın 11:00): odun lifi kaşık + peçete seti, 100 adet, 27,98 RON. Paket çorba ve tatlı için.\n- Emmar (yayın 19:30): katlanabilir yapay Noel ağacı, 180 cm, 150 LED, 534,99 RON. Fiyat tek ağaç için.\n\nTaslakların hepsi katalog kaydına göre yazıldı (RON ve TVA inclus), Romence metin, Türkçe çeviri, görsel istemi ve görsel yazı listesi içeriyor. Ürün bilgi kartlarını `hafiza/sosyal-medya/urun-bilgi/` altına yazdım. Ürün sayfalarını açmadım, sadece katalog verisini kullandım.\n\n⚠️ Bekçiyi çalıştıramadım. Bu oturumda Bash izni yok, bu yüzden taslaklar bekçiden geçmeden yazıldı. Çalıştırıcı geçirecek. Reddederse nedenini geri-bildirim dosyasında göreceğim.\n\nDoğrulanamayan bilgiler paylaşıma girmedi: racordda basınç ve sıcaklık değeri, kaşıkta uzunluk ve ısı dayanımı, ağaçta çap ve ağırlık.\n\nKarar gerekmiyor. Görseller üretilince onayına sunulacak.",
+  "onaylar": [
+    "Ferroshop · Racord flexibil monocomandă 1/2, 40 cm [f578b6e0]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [
+    "ambalajshop.json: ⛔ Ürün Bilgi Bekçisi durdurdu: görsel: 'Tacâmuri' içindeki 'tacamuri' kelimesi ürün verisinde yok (uydurma slogan/özellik olabilir)",
+    "emmar.json: ⛔ Ürün Bilgi Bekçisi durdurdu: görsel: 'Crăciun' içindeki 'craciun' kelimesi ürün verisinde yok (uydurma slogan/özellik olabilir)"
+  ],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ferroshop]: süre=164sn deneme=2 gecti=False atlandi=None sorunlar=['Gerçek fotoğrafta 2 hortum var, görselde 4 hortum görünüyor. Alttaki iki küçük hortum yapay zekâ tarafından çizilmiş ikinci bir ürün kalıntısı.', 'Ana ürün gerçek fotoğraftan yerleştirilmiş ama çoğaltılmış gibi duruyor. Üst çift ile alt çift farklı boyutta ve gölgeli, doğal durmuyor.', 'Beklenen yazıların hepsi doğru okunuyor (Racorduri flexibile, Racord flexibil, monocomandă, 40 cm, Doar, 9,69, RON, TVA inclus, Livrare rapidă în toată România, Plată securizată, Retur simplu, Comandă Acum, pe ferroshop.ro). Ancak ürün "
+  ]
+}
