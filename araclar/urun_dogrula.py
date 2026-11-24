@@ -161,7 +161,9 @@ def kontrol(eylem: dict, katalog: dict | None = None) -> list[str]:
         h.append("ürün stokta değil")
 
     # Kaynak: ürünün kendi verisi + markanın onaylı sayıları
-    kaynak = " ".join([urun.get("baslik", ""), urun.get("aciklama", "")]
+    oz = " ".join(f"{k} {v}" for k, v in (urun.get("ozellikler") or {}).items()
+                  if k not in ("gtin", "mpn", "google_kategori"))
+    kaynak = " ".join([urun.get("baslik", ""), urun.get("aciklama", ""), oz, urun.get("marka_adi", "")]
                       + [f"{v['baslik']} {v['fiyat']} {v.get('eski_fiyat', '')}" for v in urun["varyantlar"]])
     onayli = " ".join((ayar.get("onayli_sayilar") or []) + (ayar.get("onayli_gorsel_metinler") or []))
     from datetime import date

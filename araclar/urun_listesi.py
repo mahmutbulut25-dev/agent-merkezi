@@ -45,6 +45,26 @@ def _metin(item, ad: str) -> str:
     return (e.text or "").strip() if e is not None and e.text else ""
 
 
+OZELLIK_ALANLARI = {"gtin": "gtin", "mpn": "mpn", "color": "renk", "material": "malzeme", "size": "olcu",
+                    "pattern": "desen", "unit_pricing_measure": "birim", "condition": "durum",
+                    "google_product_category": "google_kategori"}
+
+
+def _ozellikler(item) -> dict:
+    o = {}
+    for alan, ad in OZELLIK_ALANLARI.items():
+        v = _metin(item, alan)
+        if v:
+            o[ad] = v
+    # g:product_detail → {attribute_name: attribute_value}
+    for d in item.findall(G + "product_detail"):
+        a = d.find(G + "attribute_name")
+        v = d.find(G + "attribute_value")
+        if a is not None and v is not None and a.text and v.text:
+            o[a.text.strip()[:60]] = v.text.strip()[:200]
+    return o
+
+
 def feed_cozumle(icerik: bytes) -> list[dict]:
     kok = ET.fromstring(icerik)
     urunler = []
@@ -61,6 +81,10 @@ def feed_cozumle(icerik: bytes) -> list[dict]:
             "stok": _metin(item, "availability").lower(),
             "kategori": _metin(item, "product_type") or _metin(item, "google_product_category"),
             "marka": _metin(item, "brand"),
+            # Ürün bilgisi (sosyal medya ve SEO için): tam açıklama, teknik özellikler, ek fotoğraflar
+            "aciklama_tam": re.sub(r"\s+", " ", _metin(item, "description"))[:2000],
+            "ozellikler": _ozellikler(item),
+            "ek_fotolar": [e.text.strip() for e in item.findall(G + "additional_image_link") if e.text][:5],
         }
         if urun["baslik"] and urun["link"] and urun["foto"].startswith("https://"):
             urunler.append(urun)
@@ -107,10 +131,15 @@ def katalog_olustur(urunler: list[dict]) -> dict[str, dict]:
     k: dict[str, dict] = {}
     for u in urunler:
         anahtar = ana_link(u["link"])
-        g = k.setdefault(anahtar, {"link": anahtar, "baslik": u["baslik"], "aciklama": u["aciklama"],
-                                   "foto": u["foto"], "kategori": u["kategori"], "varyantlar": []})
+        g = k.setdefault(anahtar, {"link": anahtar, "baslik": u["baslik"], "aciklama": u.get("aciklama_tam") or u["aciklama"],
+                                   "foto": u["foto"], "kategori": u["kategori"], "marka_adi": u.get("marka", ""),
+                                   "ozellikler": {}, "ek_fotolar": u.get("ek_fotolar", []), "varyantlar": []})
+        if len(u.get("aciklama_tam") or "") > len(g["aciklama"]):
+            g["aciklama"] = u["aciklama_tam"]
+        for ad, deger in (u.get("ozellikler") or {}).items():
+            g["ozellikler"].setdefault(ad, deger)
         g["varyantlar"].append({"baslik": u["baslik"], "fiyat": u["fiyat"], "eski_fiyat": u.get("eski_fiyat", ""),
-                                "stokta": stokta_mi(u)})
+                                "stokta": stokta_mi(u), "ozellikler": u.get("ozellikler", {})})
     return k
 
 

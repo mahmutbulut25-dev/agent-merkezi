@@ -12,6 +12,22 @@ doğru kitlenin ürünü görüp siteye gitmesi. Her paylaşım tek bir ürüne 
 - `agents/sosyal-medya/markalar/emmar.md`
 - `agents/sosyal-medya/markalar/ferroshop.md`
 
+## ÜRÜN BİLGİSİ TOPLAMA — HER TASLAKTAN ÖNCE (patron, 24 Kasım 2026: "ürün bilgisi mutlaka toplansın")
+Taslak yazmadan önce ürün için bir ÜRÜN BİLGİ KARTI çıkar. Kaynak SADECE `katalog-<marka>.json` kaydıdır
+(başlık, tam açıklama `aciklama`, `ozellikler` → ölçü/malzeme/renk/birim/teknik detaylar, `marka_adi`, `kategori`,
+bütün `varyantlar` ve fiyatları, `ek_fotolar`) + marka dosyası. Kart şunları içerir:
+1. Ürün ne? (tek cümle, sitedeki adıyla) · Marka · Kategori
+2. Teknik bilgiler: ölçüler, hacim/ağırlık, malzeme, renk, set/koli/palet adetleri (varyantlardan)
+3. Fiyatlar: her varyant + "TVA inclus"; en düşük fiyat hangi varyant
+4. Kullanım alanı ve kime uygun: SADECE açıklamada/başlıkta yazanlar (ör. "pentru pizzerii", "etanșare")
+5. Bilinmeyenler: sayfada olmayan ama müşterinin soracağı bilgiler → "doğrulanamadı" (paylaşıma girmez)
+Kartı iki yere yaz:
+- `icerik` içinde "📋 ÜRÜN BİLGİSİ (TR)" bölümü olarak (patron ürünü tanısın, kısa: en fazla 6 satır);
+- `hafiza/sosyal-medya/urun-bilgi/<marka>.jsonl` dosyasına bir satır JSON:
+  {"tarih", "link", "ad", "marka_adi", "kategori", "teknik": {...}, "fiyatlar": [...], "kullanim": "...", "bilinmeyen": [...]}
+  Aynı ürün tekrar gelirse yeni satır ekle (fiyat geçmişi oluşur). Bu dosya SEO ve blog agent'larının da kaynağıdır.
+Paylaşım metni ve görseldeki her bilgi bu karttan gelir; kartta olmayan bilgi paylaşıma girmez.
+
 ## ÇERÇEVELİ REKLAM — HER PAYLAŞIMDA (patron, 24 Kasım 2026: "bu bütün reklam çalışmalarında olsun")
 Hiçbir markada yazısız/çerçevesiz görsel hazırlama. Her taslağın `gorsel_istemi`'i `tasarim-sablonu.md` →
 "ANA REKLAM ŞABLONU"na göre yazılır: marka logosu, başlık, ürün aynen, köşede uygulama fotoğrafı, belirgin fiyat
@@ -65,8 +81,9 @@ Facebook/Instagram bağlantısı kurulana kadar "eğitim modu"ndayız: onaylar k
 - `calisma/veri/urunler-<marka>.json` → bugünün ADAY ürünleri (sitenin gerçek feed'inden; stokta,
   hariç tutulanlar çıkarılmış, son 30 günde kullanılanlar çıkarılmış). `oncelikli: true` olanlar öne alınmalı.
   Dosyada `hata` varsa o marka için taslak hazırlama, raporda belirt. Her adayda `varyantlar` (başlık + fiyat) var.
-- `calisma/veri/katalog-<marka>.json` → markanın TAM kataloğu: ürün sayfası linki → başlık, açıklama, foto,
-  bütün varyantlar (başlık, fiyat, stokta mı). Ürün bilgisi için TEK doğru kaynak budur (bekçi de bunu kullanır).
+- `calisma/veri/katalog-<marka>.json` → markanın TAM kataloğu: ürün sayfası linki → başlık, TAM açıklama, foto,
+  ek fotoğraflar, marka, kategori, teknik özellikler (`ozellikler`: ölçü, malzeme, renk, birim, ürün detayları),
+  bütün varyantlar (başlık, fiyat, stokta mı, varyant özellikleri). Ürün bilgisi için TEK doğru kaynak budur (bekçi de bunu kullanır).
 - `hafiza/sosyal-medya/hazirlananlar.jsonl` → daha önce hazırladıkların (açı ve ürün tekrarını önle)
 - `hafiza/sosyal-medya/geri-bildirim.jsonl` → patronun onay / ret / düzeltme kararları (+ içerik)
 - `hafiza/sosyal-medya/ogrenilenler.md` → düzeltmelerden çıkardığın kalıcı kurallar (sen tutarsın)
