@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-11-24 08:56",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "patron-mesaji",
+  "kaynak": "telegram",
+  "basarili": true,
+  "sure_sn": 12,
+  "rapor": "Mesajı iki şekilde anlayabilirim:\n\n• Sosyal Medya'nın son çalışmasının sonucunu mu soruyorsunuz?\n• Yoksa Sosyal Medya agent'ını şimdi çalıştırmamı mı istiyorsunuz?\n\nŞu an onayınızı bekleyen 2 Sosyal Medya taslağı var:\n• Emmar · Noel masa napronu (kırmızı, kar tanesi)\n• Ferroshop · Küresel vana 1-1/4 FF\n\nHangisini istiyorsunuz: rapor mu, yeni çalışma mı?",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
