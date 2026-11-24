@@ -81,7 +81,9 @@ def main() -> int:
         return agent_calistir("yonetici", "patron-mesaji", "telegram", kapi, durum, mesaj=olay.get("metin", ""))
     if tur == "meta-kontrol":
         import meta
-        o.telegram_gonder(meta.kontrol_raporu())
+        rapor = meta.kontrol_raporu()
+        print(rapor, flush=True)  # gizli bilgi içermez: sadece marka, sayfa adı, izin durumu
+        o.telegram_gonder(rapor)
         return 0
     if tur == "codex-giris":
         return codex_hesap.giris(kapi)
