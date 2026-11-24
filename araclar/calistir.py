@@ -79,6 +79,20 @@ def main() -> int:
         return onay_sonucu(olay, kapi, durum)
     if tur == "mesaj":
         return agent_calistir("yonetici", "patron-mesaji", "telegram", kapi, durum, mesaj=olay.get("metin", ""))
+    if tur == "feed-kontrol":
+        r = subprocess.run([sys.executable, "araclar/urun_listesi.py"], cwd=o.KOK, capture_output=True, text=True, timeout=300)
+        satirlar = ["📦 Ürün listesi kontrolü (taslak üretilmedi)"]
+        for m in o.markalar_yukle():
+            try:
+                v = json.loads((o.VERI / f"urunler-{m}.json").read_text(encoding="utf-8"))
+                satirlar.append(f"• {m}: ❌ {v['hata']}" if v.get("hata") else
+                                f"• {m}: ✓ {v.get('toplam_urun', 0)} ürün, {len(v.get('adaylar', []))} aday")
+            except Exception as e:  # noqa: BLE001
+                satirlar.append(f"• {m}: ❌ okunamadı ({e})")
+        rapor = "\n".join(satirlar)
+        print(rapor, flush=True)
+        o.telegram_gonder(rapor)
+        return 0
     if tur == "meta-kontrol":
         import meta
         rapor = meta.kontrol_raporu()

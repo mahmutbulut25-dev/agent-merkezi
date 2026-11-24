@@ -181,6 +181,10 @@ async function telegramIsle(env, g) {
       case "/dur": return komutDur(env);
       case "/devam": return komutDevam(env);
       case "/onaylar": return komutOnaylar(env);
+      case "/feed_kontrol": {
+        const ok = await dagit(env, "feed-kontrol", {});
+        return yaz(env, ok ? "📦 Ürün listeleri kontrol ediliyor..." : "⚠️ Başlatılamadı.");
+      }
       case "/meta_kontrol": {
         const ok = await dagit(env, "meta-kontrol", {});
         return yaz(env, ok ? "🔎 Facebook/Instagram bağlantısı kontrol ediliyor (paylaşım yapılmaz)..." : "⚠️ Başlatılamadı.");
@@ -282,6 +286,7 @@ const YARDIM_METNI = [
   "/iptal — bekleyen düzeltme notunu iptal et",
   "/chatgpt_bagla — görseller için ChatGPT hesabını bağla (bir kere)",
   "/meta_kontrol — Facebook/Instagram bağlantısını paylaşmadan dene",
+  "/feed_kontrol — sitelerin ürün listeleri okunabiliyor mu",
 ].join("\n");
 
 async function komutDurum(env) {
