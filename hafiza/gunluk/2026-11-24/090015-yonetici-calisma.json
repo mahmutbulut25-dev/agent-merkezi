@@ -1,0 +1,18 @@
+{
+  "zaman": "2026-11-24 09:00",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "patron-mesaji",
+  "kaynak": "telegram",
+  "basarili": true,
+  "sure_sn": 23,
+  "rapor": "⚠️ Haklısınız: bugün Emmar ve AmbalajShop paylaşımları size ulaşmadı.\n\nSebep:\n• Sosyal Medya bugün 08:50'de 3 marka için taslak hazırladı.\n• Ürün Bilgi Bekçisi, Emmar ve AmbalajShop taslaklarını görsel yazıları yüzünden durdurdu. Bekçi, ürün verisinde olmayan kelimeleri uydurma sayıyor.\n• AmbalajShop'ta \"Tacâmuri\", Emmar'da \"Crăciun\" kelimesi katalogda yok.\n• Sadece Ferroshop taslağı geçti, sizi de o yüzden ulaştı.\n\nYaptığım:\n• Sosyal Medya'yı yeniden başlattım. Bu iki marka için görsel yazılarını sadece katalogdaki ürün adı ve fiyatla sınırlayıp yeni taslak hazırlayacak.\n• Taslaklar hazır olunca onayınıza düşecek. Sonucu ayrıca bildireceğim.\n\nNot:\n• Onay bekleyen eski bir Emmar taslağı var: \"Noel masa napronu (kırmızı, kar tanesi)\". Dün akşamdan beri duruyor.\n\nBu sorun tekrar ederse Bekçi kuralını Claude uygulamasındaki yönetim sohbetinde birlikte ayarlayalım.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [
+    "Sosyal Medya (Patron bugün Emmar ve AmbalajShop paylaşımlarının gelmediğini bildirdi. Bu iki marka için bugünkü taslakları yeniden hazırla. 08:50 çalışmasında Ürün Bilgi Bekçisi bunları görsel yazıları yüzünden durdurdu: AmbalajShop'ta 'Tacâmuri', Emmar'da 'Crăciun' kelimesi ürün verisinde yok. Görsel yazılarına sadece katalogdaki ürün adı, fiyat ve sabit ibareleri koy; katalogda geçmeyen kelimeleri (kategori/bayram sloganları dahil) görsel yazısına ekleme. Metinde bayram anılacaksa bunu görsel yazılarının dışında tut. Ferroshop zaten onaylandı, tekrar hazırlama. Bekçiden geçirip onaya sun.)"
+  ],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
