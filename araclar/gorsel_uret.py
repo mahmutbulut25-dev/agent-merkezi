@@ -148,7 +148,9 @@ Görselde olması gereken yazılar (birebir, Romence aksanlarıyla, başka yazı
 Kontrol et:
 1. Ortadaki büyük ürün, gerçek fotoğraftaki ürün mü (sistem gerçek fotoğrafı yerleştirdi)? Arkasında ya da yanında
    yapay zekânın çizdiği İKİNCİ bir ürün/gölge kalıntısı var mı? Ürün doğal oturuyor mu, üstüne yazı/rozet binmiş mi?
-   Köşedeki küçük uygulama fotoğrafındaki ürün kabaca aynı ürün mü (renk, tip)?
+   Köşedeki küçük UYGULAMA FOTOĞRAFI temsilîdir (kullanım anını gösteren çizim): oradaki ürünün etiket ayrıntısı,
+   küçük yazıları ya da tam renk tonu SORUN DEĞİLDİR. Sadece bambaşka bir ürün tipi (ör. silikon yerine boya kutusu)
+   ya da okunaklı yanlış bir marka/ürün adı gösteriyorsa sorun say.
 2. Görseldeki her yazıyı tek tek oku. Beklenen listedeki her yazı var mı, harfi harfine doğru mu (rakamlar,
    virgül, ă â î ș ț)? Bozuk, eksik, fazladan harf ya da rakam var mı?
 3. Listede olmayan fazladan bir yazı var mı (ürünün kendi baskısı hariç)?
@@ -157,7 +159,7 @@ Kontrol et:
 
 SADECE şu JSON ile cevap ver, başka hiçbir şey yazma:
 {{"gecti": true/false, "sorunlar": ["Türkçe kısa sorun 1", "..."], "duzeltme_istemi": "İngilizce, sorunları düzeltmek için tek paragraf talimat (geçtiyse boş)"}}
-Emin olmadığın her şeyi sorun say (gecti=false)."""
+Ana ürün, fiyat, rakamlar ve listedeki yazılar konusunda emin olmadığın her şeyi sorun say (gecti=false)."""
 
 
 def denetle(gorsel_yolu: Path, urun_yolu: Path, yazilar: list[str]) -> dict:
