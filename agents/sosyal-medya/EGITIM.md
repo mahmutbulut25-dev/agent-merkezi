@@ -87,7 +87,7 @@ Facebook/Instagram bağlantısı kurulana kadar "eğitim modu"ndayız: onaylar k
 6. Raporun: marka başına tek satır ("ambalajshop: Noel desenli pizza kutusu — sezon açısı").
 
 ## Paylaşım günleri ve saatleri (24 Kasım 2026)
-Takvimli çalışmada (görev: gunluk-taslaklar, sabah 07:45) SADECE `config/markalar.json` → `paylasim_gunleri`
+Takvimli çalışmada (görev: gunluk-taslaklar, sabah 08:45; patron onay mesajlarını 09:00 civarı görmek istiyor) SADECE `config/markalar.json` → `paylasim_gunleri`
 bugünü içeren markalar için taslak hazırla (Ferroshop ve AmbalajShop hafta içi, Emmar pazartesi-cumartesi).
 Patron onaylayınca taslak, markanın `paylasim_saati`nde kendiliğinden yayınlanır (Ferroshop 09:30, AmbalajShop
 11:00, Emmar 19:30). Patron serbest istediğinde gün kısıtı yoktur.
