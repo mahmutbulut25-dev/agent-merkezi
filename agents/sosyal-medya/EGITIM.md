@@ -75,9 +75,9 @@ Taslağı yazmadan önce KENDİ KONTROLÜN (her madde için evet demeden dosyay�
 2. **Çalıştırıcı** (patronun kesin talimatı: görsel ChatGPT modeliyle, bilgisayar kapalıyken de): görseli bulutta
    patronun ChatGPT hesabıyla (Codex, ek ücret yok) üretir. Modele giden görseller: önce markanın stil referansı
    (`agents/sosyal-medya/referans/stil-<marka>.jpg`, istemde "first image"), sonra ürünün sitedeki fotoğrafı
-   ("second image", sadece köşedeki uygulama fotoğrafı için). HER MARKADA ÇERÇEVELİ REKLAM (`tasarim-sablonu.md` →
-   "ANA REKLAM ŞABLONU"). ChatGPT ortadaki ürün alanını BOŞ bırakır; çalıştırıcı oraya sitedeki GERÇEK ürün
-   fotoğrafını yerleştirir (ürün asla yapay zekâyla yeniden çizilmez). Sonra Görsel Denetçisi
+   ("second image": ana ürün bunun birebir aynısı çizilir + köşedeki uygulama fotoğrafı). HER MARKADA ÇERÇEVELİ REKLAM (`tasarim-sablonu.md` →
+   "ANA REKLAM ŞABLONU"). Görselin TAMAMINI ChatGPT çizer, ürün dahil; ürünün sitedeki gerçek fotoğrafını
+   referans alıp birebir çizer (patron kararı 24.11.2026; kodla yapıştırma YOK). Sonra Görsel Denetçisi
    ürünü ve her yazıyı `gorsel_yazilari` ile karşılaştırır; geçmezse 1 kez düzeltilerek yeniden üretilir.
 3. **Patron** Telegram'da görseli ve metni görür, onaylar / düzeltme ister. Düzeltmeler senin öğrenme kaynağındır.
 `gorsel_istemi` İngilizce, tek paragraf, `tasarim-sablonu.md` kalıbında; görsele girecek Romence yazılar istemde

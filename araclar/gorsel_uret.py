@@ -75,6 +75,24 @@ def model() -> str:
     return os.environ.get("OPENAI_GORSEL_MODEL", "").strip() or "gpt-image-2"
 
 
+# Patron kararı (24 Kasım 2026 09:26): "bütün çalışmayı ChatGPT yapsın, böyle bozuk oluyor".
+# Görselin TAMAMINI (ürün dahil) ChatGPT çizer; ürünün sitedeki gerçek fotoğrafı referans olarak verilir.
+# Kod ürünü yapıştırmaz. Eski yöntem (boş alan + gerçek foto yapıştırma) sadece GORSEL_MOD=birlestir ile açılır.
+URUN_SADAKAT_EKI = """
+PRODUCT FIDELITY (very important): The LAST attached image is the REAL product photo from the shop. Show THIS exact
+product as the large hero in the main area (left/center, about 55-60% of the width): same shape, proportions,
+colors, material, quantity of pieces, and the same printed logos/labels/text on the product (copy them exactly, do not
+invent or change any letters; if a tiny print is unreadable keep it as a plain area rather than inventing text).
+Do not add any extra product, food, accessory, lid or object that is not in the real photo, and do not duplicate the
+product. Keep it clean and naturally lit on a simple surface with a soft shadow. No text, badge or icon may overlap
+the product. Put the title and logo above it, the price badge and the small application inset photo in the right
+column, the benefit icons and the button at the bottom. Thin brand-colored frame around the whole image."""
+
+
+def mod() -> str:
+    return (os.environ.get("GORSEL_MOD", "").strip().lower() or "chatgpt")
+
+
 def gunluk_sinir() -> int:
     try:
         return max(0, int(os.environ.get("OPENAI_GORSEL_GUNLUK", "").strip() or "15"))
@@ -149,8 +167,9 @@ Görselde olması gereken yazılar (birebir, Romence aksanlarıyla, başka yazı
 {yazilar}
 
 Kontrol et:
-1. Ortadaki büyük ürün, gerçek fotoğraftaki ürün mü (sistem gerçek fotoğrafı yerleştirdi)? Arkasında ya da yanında
-   yapay zekânın çizdiği İKİNCİ bir ürün/gölge kalıntısı var mı? Ürün doğal oturuyor mu, üstüne yazı/rozet binmiş mi?
+1. Ortadaki büyük ürün, gerçek fotoğraftaki ürünle AYNI mı? Şekil, oran, renk, malzeme, parça sayısı ve ürünün
+   üstündeki baskı/etiket/logo yazıları gerçek fotoğraftakiyle aynı mı (harf harf; uydurma veya bozuk baskı = sorun)?
+   Ürün çoğaltılmış mı, yanında ikinci bir ürün/kalıntı var mı, üstüne yazı/rozet binmiş mi?
    Köşedeki küçük UYGULAMA FOTOĞRAFI temsilîdir (kullanım anını gösteren çizim): oradaki ürünün etiket ayrıntısı,
    küçük yazıları ya da tam renk tonu SORUN DEĞİLDİR. Sadece bambaşka bir ürün tipi (ör. silikon yerine boya kutusu)
    ya da okunaklı yanlış bir marka/ürün adı gösteriyorsa sorun say.
@@ -217,14 +236,15 @@ def hazirla(taslak: dict, eylem: dict, kapi, uret=None, denetci=denetle) -> dict
             break
         try:
             _sayac_artir()
-            tasarim = uret(istem + "\n" + gb.YERLESIM_EKI + ek, referanslar)
+            ek_kural = gb.YERLESIM_EKI if mod() == "birlestir" else URUN_SADAKAT_EKI
+            tasarim = uret(istem + "\n" + ek_kural + ek, referanslar)
         except Exception as e:  # noqa: BLE001
             son["sorunlar"] = [f"görsel üretilemedi: {e}"]
             son["deneme"] = deneme
             break
         try:
             # Ortadaki ürün: sitedeki GERÇEK fotoğraf (yapay zekâ çizimi değil) → etiket/baskı birebir doğru.
-            gorsel = gb.birlestir(tasarim, urun)
+            gorsel = gb.birlestir(tasarim, urun) if mod() == "birlestir" else png_yap(tasarim)
         except Exception as e:  # noqa: BLE001
             son["sorunlar"] = [f"gerçek ürün fotoğrafı yerleştirilemedi: {e}"]
             son["deneme"] = deneme

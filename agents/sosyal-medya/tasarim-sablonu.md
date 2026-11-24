@@ -12,11 +12,12 @@ Her marka aynı düzeni kendi logosu ve renkleriyle kullanır. Dikey 4:5 (1080x1
 1. ÇERÇEVE: görselin etrafında ince, marka renginde hafif bir çerçeve (kampanya/promosyon havası).
 2. LOGO: sol üstte, stil referansındaki logo AYNEN (yazısı, renkleri bozulmadan).
 3. BAŞLIK: kurdele/şerit içinde ürün kategorisi + altında büyük, kalın ürün adı (kısa, ürün verisinden).
-4. ÜRÜN (kahraman): ChatGPT bu alanı BOŞ bırakır (genişliğin %5-64'ü, yüksekliğin %25-74'ü: sadece sade zemin);
-   çalıştırıcı ürünün sitedeki GERÇEK fotoğrafını arka planını temizleyip buraya yerleştirir (araclar/gorsel_birlestir.py).
-   Böylece etiket, baskı, yazı pikseli pikseline doğru olur (24 Kasım 2026, patron onayı). İstemde ürünü bu alana
-   çizdirme; başlık/logo üstte (%0-24), fiyat rozeti + uygulama fotoğrafı sağ sütunda (%66-96 genişlik),
-   ikonlar + buton altta (%75-97). Çalıştırıcı bu yerleşim kuralını istemin sonuna kendisi de ekler.
+4. ÜRÜN (kahraman): görselin TAMAMINI ChatGPT çizer, ürün dahil (patron kararı, 24 Kasım 2026 09:26: "bütün
+   çalışmayı ChatGPT yapsın"). Ürünün sitedeki GERÇEK fotoğrafı ChatGPT'ye referans olarak verilir; ürünü bu
+   fotoğraftaki gibi BİREBİR çizer (şekil, renk, parça sayısı, üstündeki baskı/etiket). Kod ürünü yapıştırmaz.
+   Çalıştırıcı istemin sonuna "ürün sadakati" kuralını kendisi ekler; Görsel Denetçisi ürünü gerçek fotoğrafla
+   karşılaştırır, baskı/etiket bozuksa düzelterek yeniden ürettirir. Ürün solda/ortada büyük (genişliğin ~%55-60'ı);
+   başlık/logo üstte, fiyat rozeti + uygulama fotoğrafı sağ sütunda, ikonlar + buton altta.
 5. UYGULAMA FOTOĞRAFI: bir köşede (genelde sağ alt veya sol alt), yuvarlak köşeli kare küçük kutu
    (~görsel genişliğinin %28'i), marka renginde ince kenarlık. İçinde ürünün KULLANIM ANI: sadece ürün
    sayfasında yazan kullanım (ör. "etanșare" → silikonun bir derzi doldurduğu yakın plan; "napron" → kurulmuş
