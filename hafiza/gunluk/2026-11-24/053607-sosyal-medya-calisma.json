@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-11-24 05:36",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "Patron isteği: Ferroshop · Silicon CS28 Ceresit 280 ml paylaşımını YENİDEN hazırla. Önceki çerçeveli reklam taslağını Ürün Bilgi Bekçisi reddetti (görselde uydurma yazılar: 'Doar', 'Livrare rapidă', 'Plată securizată', 'Retur simplu' — ürün verisinde yok). Görsel yazılarını sadece katalogdaki ve mar",
+  "kaynak": "manuel",
+  "basarili": true,
+  "sure_sn": 43,
+  "rapor": "⚠️ Ferroshop Silicon CS28 Ceresit taslağı yeniden hazırlandı ve onaya sunuldu. Ürün Bilgi Bekçisi'nin onayını henüz almadı.\n\n- **Çıkarılan yazılar:** \"Doar\", \"Livrare rapidă\", \"Plată securizată\" ve \"Retur simplu\" görselden kalktı. Marka dosyasının onaylı listesinde de olsalar bekçi bunları reddetmişti.\n- **Görsel yazıları:** Hepsi katalogdaki ürün kaydından geliyor: Silicon, CS28 Ceresit, 280 ml, 50,19 RON, TVA inclus, Rezistent la 315°C, Finisaj, Lipire, Etanșare. Buton yazıları \"Comandă Acum\" ve \"pe ferroshop.ro\". Bu ikisi ürün kaydında değil, şablondan geliyor. Bekçi onları da reddedebilir.\n- **Fiyat:** Rozette sadece \"50,19 RON\" ve \"TVA inclus\" yazıyor. Ürünün tek varyantı bu fiyatta ve stokta. Katalogda eski fiyat olmadığı için indirim işareti koymadım.\n- **Şablon:** Çerçeve, logo, başlık, ürün, köşedeki uygulama kutusu (silikon derze sürülüyor, yüz yok), 4 fayda ikonu ve buton duruyor. İstemde, ürün etiketindeki yazılara dokunulmaması da belirtildi.\n- **Metin:** Romence metinde URL yok, 5 hashtag var, fiyat yazılı. Türkçe çevirisi dosyada.\n- **Doğrulanamadı:** Ürün sayfasını WebFetch ile açmadım. Bilgiler sadece katalog kaydından geldi.\n- **Veri sorunu:** AmbalajShop feed'i Cloudflare engeli (403) yüzünden toplanamadı. Bu işi etkilemiyor.\n\nDosya: `calisma/cikti/onaylar/ferroshop.json`",
+  "onaylar": [
+    "Ferroshop · Silicon CS28 Ceresit 280 ml [38970c3e]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [
+    "python3 araclar/urun_listesi.py: ambalajshop: Cloudflare doğrulaması feed'i engelledi (403): https://www.ambalajshop.ro/google-feed.xml"
+  ],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ferroshop]: süre=167sn deneme=2 gecti=False atlandi=None sorunlar=[\"Ürün etiketindeki ilk satır değişmiş: gerçek üründe 'Elastic la temperaturi intre -65°C și 260°C', görselde 'Rezistent la temperaturi intre...' yazıyor.\", \"Üst bantta 'CRVENA' yazısı 'CRVENI' olmuş. 'ROȘU' yazısı da gerçek üründeki gibi okunmuyor.\", 'Alt etiketteki küçük Romence, Bulgarca ve Sırpça satırlar bozuk veya okunamaz. Birebir aynı olduğu doğrulanamadı.', \"Etiketteki sağ üst kutu ('280' yazılı) ve diyagram gerçek fotoğraftan farklı çizilmiş. Ürün baskısının birebir aynı olduğu doğrulanamadı.\", \"'Ceresit' ve 'T"
+  ]
+}
