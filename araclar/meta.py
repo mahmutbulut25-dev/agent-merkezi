@@ -126,3 +126,32 @@ def paylas(marka: str, platformlar: list[str], metin: str, foto_url: str) -> lis
     if hatalar and not sonuclar:
         raise MetaHatasi("; ".join(hatalar))
     return sonuclar + [f"{h_} ✗" for h_ in hatalar]
+
+
+def kontrol_raporu() -> str:
+    """Paylaşım yapmadan bağlantıyı dener: hangi markanın sayfası/Instagram'ı bulundu, izinler tamam mı."""
+    import ortak
+    token = os.environ.get("META_TOKEN", "").strip()
+    if not token:
+        return "❌ META_TOKEN tanımlı değil."
+    satirlar = ["🔎 Facebook/Instagram bağlantı kontrolü (paylaşım yapılmadı)"]
+    try:
+        izin = _cevap(requests.get(f"{GRAPH}/me/permissions", params={"access_token": token}, timeout=30))
+        verilen = {p["permission"] for p in izin.get("data", []) if p.get("status") == "granted"}
+        gerekli = ["pages_show_list", "pages_manage_posts", "pages_read_engagement", "instagram_basic",
+                   "instagram_content_publish"]
+        eksik = [g for g in gerekli if g not in verilen]
+        satirlar.append("✅ İzinler tamam" if not eksik else "⚠️ Eksik izin: " + ", ".join(eksik))
+    except MetaHatasi as e:
+        satirlar.append(f"⚠️ İzinler okunamadı: {e}")
+    try:
+        h = kesfet(token, list(ortak.markalar_yukle().keys()))
+    except MetaHatasi as e:
+        return "\n".join(satirlar + [f"❌ Sayfalar okunamadı: {e}"])
+    for m in ortak.markalar_yukle():
+        if m in h:
+            ig = "Instagram ✓" if h[m].get("ig_hesap_id") else "Instagram ✗ (sayfaya bağlı değil)"
+            satirlar.append(f"• {m}: Facebook ✓ ({h[m].get('sayfa_adi')}) · {ig}")
+        else:
+            satirlar.append(f"• {m}: ❌ sayfa bulunamadı")
+    return "\n".join(satirlar)

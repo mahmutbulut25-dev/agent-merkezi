@@ -8,7 +8,7 @@ name: Agent Çalıştırıcı
 
 on:
   repository_dispatch:
-    types: [agent-calistir, mesaj, onay-sonucu, codex-giris]
+    types: [agent-calistir, mesaj, onay-sonucu, codex-giris, meta-kontrol]
   workflow_dispatch:
     inputs:
       agent:

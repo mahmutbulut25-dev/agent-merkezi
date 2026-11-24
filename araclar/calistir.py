@@ -79,6 +79,10 @@ def main() -> int:
         return onay_sonucu(olay, kapi, durum)
     if tur == "mesaj":
         return agent_calistir("yonetici", "patron-mesaji", "telegram", kapi, durum, mesaj=olay.get("metin", ""))
+    if tur == "meta-kontrol":
+        import meta
+        o.telegram_gonder(meta.kontrol_raporu())
+        return 0
     if tur == "codex-giris":
         return codex_hesap.giris(kapi)
     if tur == "agent-calistir":
