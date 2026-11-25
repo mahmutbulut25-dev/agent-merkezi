@@ -136,7 +136,8 @@ export async function sahiplikKontrol(kanal, erisim, blog, v = {}) {
       const { ok, durum, j } = await al("https://api.tumblr.com/v2/user/info");
       if (!ok) return `Tumblr hesap bilgisi okunamadı (${durum}).`;
       const kul = (j.response || {}).user || {};
-      const bloglar = (kul.blogs || []).map((b) => hostAl(b.url) || `${b.name}.tumblr.com`);
+      // Yeni Tumblr adresleri "www.tumblr.com/<ad>" biçiminde gelebilir; blog adı (name) her zaman güvenilir.
+      const bloglar = (kul.blogs || []).map((b) => `${String(b.name || "").toLowerCase()}.tumblr.com`);
       if (!bloglar.includes(hedef)) {
         return `Bu izin "${kul.name || "?"}" Tumblr hesabından geldi; ${hedef} bu hesabın blogları arasında yok (${bloglar.join(", ") || "blog yok"}).`;
       }

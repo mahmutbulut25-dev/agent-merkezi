@@ -314,3 +314,18 @@ test("onaylanan paylaşım en etkili saate planlanır ve saati gelince yayınlan
   assert.equal(d.length, 1);
   assert.equal(await env.KV.get(`plan:${(d[0].client_payload || {}).onay_id}`), null);
 });
+
+test("/tekrar_dene sadece onaylanıp hata alan işleri yeniden uygular", async () => {
+  const env = ortam();
+  const koy = (id, durum) => env.KV.put(`onay:${id}`, JSON.stringify({ id, agent: "blog-yazari", baslik: `B${id}`, durum, zaman: Date.now() }),
+    { metadata: { durum, agent: "blog-yazari", baslik: `B${id}`, zaman: Date.now() } });
+  await koy("aaaaaaaa", "hata");
+  await koy("bbbbbbbb", "bekliyor");
+  await koy("cccccccc", "reddedildi");
+  await telegramGonder(env, mesaj("/tekrar_dene"));
+  const d = dispatchler();
+  assert.equal(d.length, 1);
+  assert.deepEqual(d[0], { event_type: "onay-sonucu", client_payload: { onay_id: "aaaaaaaa", karar: "evet" } });
+  assert.equal(JSON.parse(await env.KV.get("onay:aaaaaaaa")).durum, "onaylandi");
+  assert.equal(JSON.parse(await env.KV.get("onay:bbbbbbbb")).durum, "bekliyor");
+});

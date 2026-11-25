@@ -31,7 +31,7 @@ beforeEach(() => {
     cagrilar.push({ url: u, govde: init.body ? String(init.body) : "" });
     if (u.includes("/contents/config/blog-agi.json")) return new Response(JSON.stringify(BLOG_AGI));
     if (u.includes("api.telegram.org")) return new Response(JSON.stringify({ ok: true }));
-    if (u.includes("api.tumblr.com/v2/user/info")) return new Response(JSON.stringify({ response: { user: { name: tumblrKullanici, blogs: [{ name: tumblrBlog, url: `https://${tumblrBlog}.tumblr.com/` }] } } }));
+    if (u.includes("api.tumblr.com/v2/user/info")) return new Response(JSON.stringify({ response: { user: { name: tumblrKullanici, blogs: [{ name: tumblrBlog, url: `https://www.tumblr.com/${tumblrBlog}` }] } } }));
     if (u.includes("blogger/v3/users/self/blogs")) return new Response(JSON.stringify({ items: [{ id: "363", url: "https://ghidulambalajelor.blogspot.com/" }] }));
     if (u.includes("public-api.wordpress.com/rest/v1.1/sites/")) return new Response(JSON.stringify({ ID: 1, URL: "https://horecalazi.wordpress.com", capabilities: { publish_posts: true } }));
     if (u.includes("token")) return new Response(JSON.stringify(jetonCevabi), { status: jetonCevabi.access_token ? 200 : 400 });

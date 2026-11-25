@@ -225,6 +225,7 @@ async function telegramIsle(env, g, koken = "") {
         if (!koken) return yaz(env, "⚠️ Kapı adresi bulunamadı.");
         return yaz(env, await kontrolMesaji(env, koken, await blogAgiGetir(env)));
       }
+      case "/tekrar_dene": return komutTekrarDene(env);
       case "/agentlar": return komutAgentlar(env);
       case "/calistir": return komutCalistir(env, arguman);
       case "/iptal": {
@@ -320,6 +321,7 @@ const YARDIM_METNI = [
   "/feed_kontrol — sitelerin ürün listeleri okunabiliyor mu",
   "/bloglari_bagla — 9 blogun otomatik yayın izinlerini ver (bir kere)",
   "/bloglari_kontrol — blog bağlantıları doğru hesapla mı, yayın yapabilir mi kontrol et",
+  "/tekrar_dene — onayladığın ama hata alan işleri (ör. blog yayını) aynı içerikle yeniden uygula",
 ].join("\n");
 
 async function komutDurum(env) {
@@ -504,6 +506,27 @@ async function onayMesajiGonder(env, kayit, hatirlatma) {
     await tg(env, "sendPhoto", { chat_id: env.TELEGRAM_CHAT_ID, photo: kayit.foto_url, caption: kisalt(kayit.baslik, 900) });
   }
   await tg(env, "sendMessage", { chat_id: env.TELEGRAM_CHAT_ID, text: metin, parse_mode: "HTML", reply_markup: klavye, disable_web_page_preview: true });
+}
+
+// Patronun ONAYLADIĞI ama uygulanırken hata alan işleri (ör. blog bağlantısı düzeltildikten sonra) aynı içerikle
+// yeniden uygular. Onaylanmamış hiçbir şeye dokunmaz.
+async function komutTekrarDene(env) {
+  const liste = await env.KV.list({ prefix: "onay:" });
+  const sinir = Date.now() - 48 * 3600 * 1000;
+  const denenen = [];
+  for (const k of liste.keys) {
+    const md = k.metadata || {};
+    if (md.durum !== "hata" || (md.zaman && md.zaman < sinir)) continue;
+    const kayit = await onayGetir(env, k.name.slice(5));
+    if (!kayit || kayit.durum !== "hata") continue;
+    kayit.durum = "onaylandi";
+    await onayKaydet(env, kayit);
+    if (await dagit(env, "onay-sonucu", { onay_id: kayit.id, karar: "evet" })) denenen.push(kayit.baslik);
+    else { kayit.durum = "hata"; await onayKaydet(env, kayit); }
+  }
+  return yaz(env, denenen.length
+    ? `🔁 Onaylanmış ama hata almış ${denenen.length} iş yeniden uygulanıyor:\n• ${denenen.join("\n• ")}\nSonuç birazdan gelecek.`
+    : "Yeniden denenecek (onaylanmış ama hata almış) iş yok.");
 }
 
 async function onayGetir(env, id) {
