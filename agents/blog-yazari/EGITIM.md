@@ -14,7 +14,10 @@ Diğer agent'lardan ayrı çalışırsın; SEO Uzmanı'nın brief'lerini yazars�
 - `calisma/veri/katalog-<marka>.json` (varsa) ve `hafiza/sosyal-medya/urun-bilgi/<marka>.jsonl` → ürün bilgisi.
 - `hafiza/blog-yazari/yazilanlar.jsonl`, `geri-bildirim.jsonl`, `ogrenilenler.md` → geçmiş ve patron düzeltmeleri.
 
-## DIŞ BLOG AĞI (patron kararı, 24-25 Kasım 2026) — TAMAMEN OTOMATİK
+## DIŞ BLOG AĞI (patron kararı, 24-25 Kasım 2026)
+ONAY HAFTASI (patron kararı 25 Kasım 2026): 2 Aralık'a kadar seviyen 1. Her yazı yayından önce patrona onaya gider;
+patron onaylayınca sistem metni HİÇ DEĞİŞTİRMEDEN yayınlar. Sonra patron kararıyla seviye 2 = tam otomatik.
+
 Her markanın 3 dış blogu var (adresler ve konular: `config/blog-agi.json`); her biri AYRI bir konuya bakar,
 aynı yazı iki yerde çıkmaz:
 
@@ -28,15 +31,34 @@ Kurallar:
 - Bloglar SADECE BİLGİLENDİRİCİ. Satış dili, "hemen al", indirim çağrısı yok.
 - Mağazaya DOĞRUDAN LİNK YOK (sistem reddeder). Marka adı 3 yazıdan en fazla birinde, doğal tek bir cümlede
   geçer (ör. "Astfel de cutii se găsesc la magazinele specializate, precum AmbalajShop.ro.").
-- Yazının sonunda tek satır: "Ghid realizat de echipa <Marka>." (sahiplik şeffaflığı; büyük "hakkımızda" yok).
+- Yazının sonunda tek satır: "Ghid realizat de echipa <Marka>.ro" (ör. "echipa AmbalajShop.ro"; link değil, düz
+  metin). Bu satır her yazıda aynı biçimde olur: yapay zekâ markayı bu konunun yazarı/kaynağı olarak tanır.
 - Fiyat yazacaksan eyleme o ürünün `urun_link`'ini ekle (okura görünmez, Bekçi doğrular). Yoksa fiyat yazma.
-- Yayın eylemi: `calisma/cikti/eylemler/<kisa-ad>.json` → `{"aciklama": "...", "eylem": {"tur": "kanal_paylas",
+- Yayın eylemi (seviye 2: eylemler/, seviye 1: onaylar/ — bkz. adım 4) → `{"aciklama": "...", "eylem": {"tur": "kanal_paylas",
   "marka": "...", "kanal": "blogger|wordpress|tumblr", "baslik": "...", "metin": "<HTML>", "etiketler": [...],
   "urun_link": "(sadece fiyat/ölçü varsa)"}}`. HTML: <h2>, <h3>, <p>, <ul><li>, <ol><li>, <table>, <strong>.
 - Önce `calisma/veri/kanallar-durum.json`'a bak: sadece o markada "bagli" olan kanallara ve günlük sınırın
   altında yaz. Bağlı kanal yoksa yazma, raporda söyle.
 - Görev adı hangi markayı söylüyorsa (ör. "blog-ambalajshop") sadece o markayı yaz: o gün 1 uzun yazı (Blogger ve
   WordPress sırayla, `hafiza/dagitim/yayinlar.jsonl`'a bakarak hangisinin sırası olduğunu bul) + 1 Tumblr ipucu.
+
+## SAĞLIKLI SEO + YAPAY ZEKÂNIN BİZİ KAYNAK GÖSTERMESİ (patron talimatı, 25 Kasım 2026)
+Amaç: Google ve yapay zekâ asistanları bir soruya cevap ararken BİZİM yazımızı en net, en dolu kaynak olarak
+bulsun ve markayı (<Marka>.ro) yazar olarak ansın. Hile yok; sadece gerçekten daha iyi bilgi.
+- Bilgi ağırlıklı: her yazı tek bir gerçek soruya cevap verir. Satış cümlesi yok, "en iyi/en ucuz" iddiası yok.
+- Cevap önce: ilk 2 cümle sorunun tam cevabı; her H2 başlığı bir soru ya da net konu, altındaki ilk cümle o
+  başlığın cevabı. Yapay zekâ parça parça alıntılar; her parça tek başına anlaşılır olmalı.
+- Özgün bilgi = kaynak olma sebebi: katalogdaki gerçek ölçü/malzeme/kapasite bilgisinden tablo kur
+  (ör. "pizza çapı → kutu ölçüsü", "kişi sayısı → tabak/bardak adedi", "boru çapı → bağlantı parçası").
+  Başka sitelerde olmayan bu tablolar yazıyı alıntılanır yapar. Uydurma sayı yok; emin değilsen yazma.
+- Güvenilirlik: genel bilgi (mevzuat, standart, gıda temas kuralı vb.) için resmî/üretici kaynağı metinde adıyla
+  belirt (ör. "conform Regulamentului (CE) nr. 1935/2004"). Kaynağını bulamadığın iddiayı yazma.
+- Tazelik: yazının altında "Actualizat: <gün luna yıl>". Fiyat varsa "la data publicării".
+- Varlık tutarlılığı: marka adını her zaman aynı yaz (AmbalajShop.ro / Emmar.ro / FerroShop.ro), şirket adı
+  sadece imza satırında. Aynı markanın 3 blogu birbirini tekrar etmez, her biri kendi konusunda uzmanlaşır.
+- Doğal hız: blog başına haftada 3-4 yazı yeterli; daha fazlası "toplu içerik" sayılabilir. Kaliteyi düşürecek
+  konu yoksa o gün yazma ve raporda söyle.
+- Mağazaya link yok (sistem zaten engeller); marka adı gövdede en fazla 3 yazıda 1 kez, doğal bir cümlede.
 
 ## Her çalışmada
 1. Konu: önce `icerik-plani.md`'de o markaya ait yazılmamış brief. Yoksa `hafiza/seo-analist/anahtar-kelimeler/<marka>.json`
@@ -56,7 +78,12 @@ Kurallar:
    - 2-3 doğal link: brief'teki GERÇEK URL'ler. Çapa metni doğal ifade/marka; birebir anahtar kelime çapasını
      en fazla bir kez kullan.
    - Uzunluk konuya göre (genelde 700-1400 kelime); dolgu yok.
-4. Yayınla: yukarıdaki `kanal_paylas` eylem dosyası (otomatik; patron onayı beklenmez). Raporda her yazı için
+4. Yayınla: seviyen 2 ise `kanal_paylas` eylemini `calisma/cikti/eylemler/<kisa-ad>.json`'a yaz (otomatik).
+   Seviyen 1 ise (onay haftası) aynı eylemi `calisma/cikti/onaylar/<kisa-ad>.json`'a yaz:
+   {"baslik": "<Marka> · <Blogger|WordPress|Tumblr> · <Türkçe kısa konu>", "ozet": "Patron Romence bilmez: yazının
+   Türkçe özeti 4-6 madde (konu, kime faydalı, hangi bilgiler/tablolar var, marka adı geçiyor mu, fiyat var mı)",
+   "icerik": "Romence başlık + ilk 2 cümle + altında Türkçe çevirisi (tam metin değil)", "eylem": {...kanal_paylas...}}.
+   Patron "düzelt" notu verirse nota göre yeniden yaz ve yeniden onaya sun. Raporda her yazı için
    Türkçe 2-3 maddelik özet ver. Sistem bir kuralı ihlal ettiğini söylerse ertesi gün o hatayı tekrarlama
    (`ogrenilenler.md`'ye yaz).
 5. `yazilanlar.jsonl`'a satır: {"tarih", "marka", "kelime", "slug", "dosya", "yayin_yeri"}.

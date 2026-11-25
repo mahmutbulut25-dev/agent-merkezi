@@ -124,9 +124,9 @@
     },
     "blog-yazari": {
       "ad": "Blog Yazarı",
-      "gorev": "Dış blog ağına (Blogger, WordPress.com, Tumblr; her markaya 3 blog) her gün bilgilendirici Romence yazı yazar ve otomatik yayınlar.",
-      "aktif": false,
-      "seviye": 2,
+      "gorev": "Dış blog ağına (Blogger, WordPress.com, Tumblr; her markaya 3 blog) her gün bilgilendirici Romence yazı yazar. İlk hafta (25 Kasım–2 Aralık 2026) her yazı patron onayıyla yayınlanır; sonra patron kararıyla tam otomatiğe geçer.",
+      "aktif": true,
+      "seviye": 1,
       "egitim": "agents/blog-yazari/EGITIM.md",
       "model": "sonnet",
       "zaman_asimi_dk": 20,
