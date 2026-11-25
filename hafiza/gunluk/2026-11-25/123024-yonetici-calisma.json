@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-11-25 12:30",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "patron-mesaji",
+  "kaynak": "telegram",
+  "basarili": true,
+  "sure_sn": 23,
+  "rapor": "Durum: günlüklere ve kapı kaydına baktım, cevabı yazıyorum. Dosya yazmadım ve bir şey başlatmadım.\n\nMesajını iki şekilde anlayabiliyorum, o yüzden soruyorum:\n\n• Görseller depoda durmuyor. Bulutta üretilip onay kartıyla Telegram'a gidiyor. Ben buradan resim gönderemiyorum, yeniden gönderme tetikleyen bir yolum da yok.\n• Bugün 5 görsel üretildi (AmbalajShop 2, Emmar 1, Ferroshop 1 ve bir tane daha). Hepsi kalite kontrolünden geçti. Kartlar sende görünmüyorsa çalıştırıcıdan tekrar göndermesi gerekir.\n• \"Tekrar paylaşılan\" derken aynı ürünün iki kez gelen taslaklarını kastediyor olabilirsin. Kapıda AmbalajShop kaşık seti için iki ayrı onay bekliyor (946b54cf ve cbbccd01). Ürün kayıtlarında da Ferroshop küresel vana 23 Kasım'da ve bekleyenlerde ikinci kez geçiyor.\n\nHangisini istiyorsun?\n1. Bugünkü görsellerin kartlarını tekrar görmek mi?\n2. Aynı ürünün tekrar çıkan taslaklarını yan yana sıralamamı mı?",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
