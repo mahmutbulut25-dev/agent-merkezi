@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-11-25 09:56",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop (yeniden sun: 09:50 taslaklari sistem kontrolune takildi, kontrol duzeltildi; bugunku taslaklari gozden gecir, Tumblr en az 300 kelime olsun, Blogger + Tumblr olarak onaya sun)",
+  "kaynak": "manuel",
+  "basarili": true,
+  "sure_sn": 99,
+  "rapor": "FerroShop için 2 yazı (Blogger + Tumblr) onaya hazır. İkisini de baştan yazdım, çünkü önceki taslakların onay dosyaları `onaylar/` klasöründe yoktu. Kelime sayılarını sayamadım, aşağıdaki rakamlar tahmin. Sayım için Bash izni verilmedi.\n\n📝 Blogger: \"Ce dibluri se folosesc la rigips?\" (alçıpana hangi dübel)\n- Yaklaşık 1050 kelime, sınır 900.\n- İçinde dübel tipleri tablosu, nesneye göre seçim tablosu, adım adım montaj, sık hatalar, kısaca kutusu ve 5 soruluk SSS var.\n- Fiyat, kg ve taşıma kapasitesi yok. Kapasite için \"üretici fişine bak\" diyor.\n- Katalogda alçıpan dübeli yok. Metin sadece genel bilgi ve ürün iddiası içermiyor.\n- FerroShop.ro adı sonda düz metin olarak geçiyor, link yok, imza satırı var.\n\n📝 Tumblr: \"Robinet sferic cu mâner fluture\" (kelebek kollu küresel vana)\n- Yaklaşık 350 kelime, sınır 300.\n- MF/FF farkı, 1/2, 3/4 ve 1 inç ölçüleri, açık/kapalı kol konumu ve 3 montaj ipucu var.\n- Ürün bilgileri katalogdan: nikel kaplı pirinç gövde, kırmızı kol, 90° dönüş.\n- Fiyat yok, FerroShop.ro adı ve imza satırı var.\n\nDosyalar `calisma/cikti/onaylar/` altında: `blogger-ferroshop-dibluri-rigips.json` ve `tumblr-ferroshop-robinet-sfera-fluture.json`. Kayıtları `yazilanlar.jsonl`'a ekledim. Üç kanal da bağlı ve günlük sayaçları 0.\n\nBu iki yazıyı onaylıyor musunuz, yoksa düzeltme istiyor musunuz?",
+  "onaylar": [
+    "FerroShop · Blogger · Rigips (alçıpan) için doğru dübel seçimi [dcbd872a]",
+    "FerroShop · Tumblr · Kelebek kollu küresel vana nasıl seçilir [8934c932]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
