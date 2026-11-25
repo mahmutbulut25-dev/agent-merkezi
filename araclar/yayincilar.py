@@ -170,7 +170,7 @@ def _kapak(e: dict) -> str:
 
 
 def blogger(hesap: dict, e: dict) -> str:
-    tok = _google_erisim(hesap)
+    tok = hesap.get("erisim") or _google_erisim(hesap)
     v = _json(requests.post(f"https://www.googleapis.com/blogger/v3/blogs/{hesap['blog_id']}/posts/",
                             headers={"Authorization": f"Bearer {tok}"}, timeout=ZAMAN,
                             json={"title": e["baslik"], "content": _kapak(e) + e["metin"],

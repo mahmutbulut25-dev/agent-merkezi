@@ -21,6 +21,8 @@ def ortam(monkeypatch, tmp_path):
     monkeypatch.setenv("KANAL_HESAPLAR", json.dumps(HESAP))
     monkeypatch.setattr(dagitim, "SAYAC", tmp_path / "sayac.json")
     monkeypatch.setattr(dagitim, "YAYINLAR", tmp_path / "yayinlar.jsonl")
+    monkeypatch.setattr(dagitim, "_kapi_liste", None)
+    monkeypatch.delenv("KAPI_URL", raising=False)
 
 
 def e(**k):
@@ -110,3 +112,37 @@ def test_hata_mesaji_anlasilir(monkeypatch):
 def test_tumblr_npf_basliklar_ve_listeler():
     b = yayincilar._npf("Baslik", "<h2>Unu</h2><p>Text</p><ul><li>a</li></ul>", None)
     assert [x.get("subtype") for x in b] == ["heading1", "heading2", None, "unordered-list-item"]
+
+
+def test_kapida_bagli_blog_kisa_omurlu_anahtarla_yayinlanir(monkeypatch):
+    """Blogger/WordPress/Tumblr anahtarları kapıda; yayın anında kısa ömürlü anahtar istenir."""
+    istenen = []
+
+    class SahteKapi:
+        def kanal_liste(self):
+            return {"emmar": ["wordpress"]}
+
+        def kanal_jeton(self, marka, kanal):
+            istenen.append((marka, kanal))
+            return {"erisim": "KISA", "ek": {"site": "petreceresidecor.wordpress.com"}}
+    monkeypatch.setenv("KAPI_URL", "https://k.dev")
+    monkeypatch.setenv("KAPI_SECRET", "sir")
+    monkeypatch.setattr(dagitim.o, "Kapi", SahteKapi)
+    assert "wordpress" in dagitim.bagli_kanallar("emmar")
+    gelen = {}
+    monkeypatch.setitem(yayincilar.YAYINCILAR, "wordpress", lambda h, x: gelen.update(h) or "https://p.wordpress.com/x")
+    metin = "<h2>Decor</h2><p>" + " ".join(["idee"] * 520) + "</p>"
+    sonuc = uygula.uygula({"tur": "kanal_paylas", "marka": "emmar", "kanal": "wordpress", "baslik": "Idei de decor pentru masa", "metin": metin})
+    assert "yayınlandı" in sonuc
+    assert gelen == {"site": "petreceresidecor.wordpress.com", "token": "KISA"}
+    assert istenen == [("emmar", "wordpress")]
+
+
+def test_kapi_ulasilamazsa_kanal_bagli_sayilmaz(monkeypatch):
+    class BozukKapi:
+        def kanal_liste(self):
+            raise RuntimeError("ağ yok")
+    monkeypatch.setenv("KAPI_URL", "https://k.dev")
+    monkeypatch.setenv("KAPI_SECRET", "sir")
+    monkeypatch.setattr(dagitim.o, "Kapi", BozukKapi)
+    assert "blogger" not in dagitim.bagli_kanallar("emmar")

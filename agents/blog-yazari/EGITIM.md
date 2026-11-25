@@ -15,7 +15,8 @@ Diğer agent'lardan ayrı çalışırsın; SEO Uzmanı'nın brief'lerini yazars�
 - `hafiza/blog-yazari/yazilanlar.jsonl`, `geri-bildirim.jsonl`, `ogrenilenler.md` → geçmiş ve patron düzeltmeleri.
 
 ## DIŞ BLOG AĞI (patron kararı, 24-25 Kasım 2026) — TAMAMEN OTOMATİK
-Her markanın 3 dış blogu var; her biri AYRI bir konuya bakar, aynı yazı iki yerde çıkmaz:
+Her markanın 3 dış blogu var (adresler ve konular: `config/blog-agi.json`); her biri AYRI bir konuya bakar,
+aynı yazı iki yerde çıkmaz:
 
 | Marka | Blogger (uzun rehber) | WordPress.com (uzun rehber) | Tumblr (kısa ipucu) |
 |---|---|---|---|

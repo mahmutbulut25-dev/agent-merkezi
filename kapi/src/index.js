@@ -16,6 +16,8 @@
 //   GITHUB_REPO          : "kullanici/agent-merkezi"
 // ============================================================================
 
+import { baglan, geriDonus, bagliListe, jetonVer, baglantiMesaji, SAGLAYICILAR } from "./kanallar.js";
+
 const TZ = "Europe/Bucharest";
 const GUN_KODLARI = { Sun: "paz", Mon: "pzt", Tue: "sal", Wed: "car", Thu: "per", Fri: "cum", Sat: "cmt" };
 const NOBET_GECIKME_DK = 90; // bu kadar dakikada bitmeyen iş için alarm
@@ -48,7 +50,7 @@ async function yonlendir(request, env, ctx) {
     const beklenen = await webhookSirri(env);
     if (request.headers.get("X-Telegram-Bot-Api-Secret-Token") !== beklenen) return json({ hata: "yetkisiz" }, 401);
     const guncelleme = await request.json();
-    await telegramIsle(env, guncelleme);
+    await telegramIsle(env, guncelleme, url.origin);
     return json({ ok: true });
   }
 
@@ -65,6 +67,13 @@ async function yonlendir(request, env, ctx) {
     return new Response(yontem === "HEAD" ? null : veri, {
       headers: { "Content-Type": "image/jpeg", "Cache-Control": "public, max-age=86400" },
     });
+  }
+
+  // Blog bağlantıları (OAuth): patronun tıkladığı imzalı bağlantı ve platformun geri dönüşü. Herkese açık ama
+  // imzasız/süresi geçmiş istek hiçbir şey yapmaz; anahtarlar şifreli saklanır.
+  if (yol === "/baglan" && yontem === "GET") return baglan(url, env, await blogAgiGetir(env).catch(() => ({})));
+  if (yol === "/oauth/geri" && yontem === "GET") {
+    return geriDonus(url, env, await blogAgiGetir(env).catch(() => ({})), (m) => yaz(env, m));
   }
 
   // Buradan sonrası yalnızca GitHub tarafındaki çalıştırıcı içindir.
@@ -104,6 +113,15 @@ async function yonlendir(request, env, ctx) {
   }
 
   if (yol === "/durum" && yontem === "GET") return json(await durumOzeti(env));
+
+  // Blog kanalları: hangileri bağlı + yayın anında kısa ömürlü erişim anahtarı (kalıcı anahtar kapıdan çıkmaz).
+  if (yol === "/kanal/liste" && yontem === "GET") return json(await bagliListe(env));
+  if (yol === "/kanal/jeton" && yontem === "POST") {
+    const g = await request.json();
+    if (!SAGLAYICILAR[g.kanal] || !/^[a-z0-9-]+$/.test(String(g.marka || ""))) return json({ hata: "geçersiz" }, 400);
+    const v = await jetonVer(env, g.marka, g.kanal);
+    return json(v, v.hata ? 409 : 200);
+  }
 
   if (yol === "/nabiz" && yontem === "POST") {
     const g = await request.json();
@@ -145,7 +163,7 @@ async function yonlendir(request, env, ctx) {
 // ---------------------------------------------------------------------------
 // Telegram
 // ---------------------------------------------------------------------------
-async function telegramIsle(env, g) {
+async function telegramIsle(env, g, koken = "") {
   if (g.callback_query) return dugmeIsle(env, g.callback_query);
   const m = g.message;
   if (!m || !m.chat) return;
@@ -193,6 +211,10 @@ async function telegramIsle(env, g) {
         const ok = await dagit(env, "codex-giris", {});
         return yaz(env, ok ? "🔗 ChatGPT bağlantısı hazırlanıyor. 1-2 dakika içinde giriş linki ve kod gelecek."
                            : "⚠️ Başlatılamadı (GitHub'a ulaşılamadı). Biraz sonra tekrar deneyin.");
+      }
+      case "/bloglari_bagla": {
+        if (!koken) return yaz(env, "⚠️ Kapı adresi bulunamadı.");
+        return yaz(env, await baglantiMesaji(env, koken, await blogAgiGetir(env)));
       }
       case "/agentlar": return komutAgentlar(env);
       case "/calistir": return komutCalistir(env, arguman);
@@ -287,6 +309,7 @@ const YARDIM_METNI = [
   "/chatgpt_bagla — görseller için ChatGPT hesabını bağla (bir kere)",
   "/meta_kontrol — Facebook/Instagram bağlantısını paylaşmadan dene",
   "/feed_kontrol — sitelerin ürün listeleri okunabiliyor mu",
+  "/bloglari_bagla — 9 blogun otomatik yayın izinlerini ver (bir kere)",
 ].join("\n");
 
 async function komutDurum(env) {
@@ -639,6 +662,14 @@ async function dagit(env, olay, yuk) {
 
 async function agentlariGetir(env) {
   const r = await fetch(`https://api.github.com/repos/${env.GITHUB_REPO}/contents/config/agents.json`, {
+    headers: { ...githubBasliklari(env), Accept: "application/vnd.github.raw+json" },
+  });
+  if (!r.ok) throw new Error(`GitHub ${r.status}`);
+  return JSON.parse(await r.text());
+}
+
+async function blogAgiGetir(env) {
+  const r = await fetch(`https://api.github.com/repos/${env.GITHUB_REPO}/contents/config/blog-agi.json`, {
     headers: { ...githubBasliklari(env), Accept: "application/vnd.github.raw+json" },
   });
   if (!r.ok) throw new Error(`GitHub ${r.status}`);

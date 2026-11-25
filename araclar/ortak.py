@@ -212,6 +212,21 @@ class Kapi:
         import base64
         return self._istek("POST", "/gorsel", {"veri_b64": base64.b64encode(jpeg).decode()})["url"]
 
+    # Blog kanalları (Blogger/WordPress/Tumblr): kalıcı anahtarlar kapıda şifreli durur; buraya sadece
+    # hangi kanalların bağlı olduğu ve yayın anında kısa ömürlü erişim anahtarı gelir.
+    def kanal_liste(self) -> dict:
+        return self._istek("GET", "/kanal/liste")
+
+    def kanal_jeton(self, marka: str, kanal: str) -> dict:
+        if not self.url or not self.anahtar:
+            raise RuntimeError("KAPI_URL veya KAPI_SECRET tanımlı değil")
+        r = requests.post(f"{self.url}/kanal/jeton", json={"marka": marka, "kanal": kanal}, timeout=60,
+                          headers={"Authorization": f"Bearer {self.anahtar}"})
+        v = r.json() if r.headers.get("content-type", "").startswith("application/json") else {}
+        if r.status_code != 200 or not v.get("erisim"):
+            raise RuntimeError(f"{kanal} erişim anahtarı alınamadı: {v.get('hata') or r.status_code}")
+        return v
+
     # ChatGPT (Codex) oturumu: şifreli auth.json ve eşzamanlı kullanım kilidi
     def codex_auth_getir(self) -> str:
         return self._istek("GET", "/codex/auth").get("veri") or ""

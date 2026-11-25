@@ -62,9 +62,44 @@ def hesaplar() -> dict:
         return {}
 
 
+# Kapıda (OAuth) yönetilen kanallar: anahtarlar kapıda şifreli durur, yayın anında kısa ömürlü anahtar alınır.
+KAPI_KANALLARI = {"blogger", "wordpress", "tumblr"}
+_kapi_liste: dict | None = None
+
+
+def kapi_bagli() -> dict:
+    """Kapıda bağlı blog kanalları {marka: [kanal]}; kapı yoksa/ulaşılamazsa boş."""
+    global _kapi_liste
+    if _kapi_liste is None:
+        _kapi_liste = {}
+        if os.environ.get("KAPI_URL") and os.environ.get("KAPI_SECRET"):
+            try:
+                _kapi_liste = o.Kapi().kanal_liste() or {}
+            except Exception as e:  # noqa: BLE001
+                print(f"[dagitim] kapı kanal listesi alınamadı: {e}", file=sys.stderr)
+    return _kapi_liste
+
+
 def bagli_kanallar(marka: str) -> list[str]:
     h = hesaplar().get(marka) or {}
-    return [k for k in KANALLAR if isinstance(h.get(k), dict) and h[k]]
+    kapida = set(kapi_bagli().get(marka) or []) & KAPI_KANALLARI
+    return [k for k in KANALLAR if (isinstance(h.get(k), dict) and h[k]) or k in kapida]
+
+
+def hesap_getir(marka: str, kanal: str) -> dict:
+    """Yayın için hesap bilgisi. Kapı kanallarında yayın anında kısa ömürlü anahtar alınır."""
+    h = (hesaplar().get(marka) or {}).get(kanal)
+    if isinstance(h, dict) and h:
+        return h
+    if kanal not in KAPI_KANALLARI:
+        raise RuntimeError(f"{kanal} hesabı yok")
+    v = o.Kapi().kanal_jeton(marka, kanal)
+    ek = v.get("ek") or {}
+    if kanal == "blogger":
+        return {"blog_id": ek.get("blog_id", ""), "erisim": v["erisim"]}
+    if kanal == "wordpress":
+        return {"site": ek.get("site", ""), "token": v["erisim"]}
+    return {"blog": ek.get("blog", ""), "token": v["erisim"]}
 
 
 def _sayac_oku() -> dict:
@@ -153,7 +188,7 @@ def dogrula(e: dict) -> list[str]:
 
 def uygula(e: dict) -> str:
     import yayincilar
-    hesap = hesaplar()[e["marka"]][e["kanal"]]
+    hesap = hesap_getir(e["marka"], e["kanal"])
     url = yayincilar.YAYINCILAR[e["kanal"]](hesap, e)
     say(e["marka"], e["kanal"])
     YAYINLAR.parent.mkdir(parents=True, exist_ok=True)
