@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-11-25 10:31",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop (patron: bugun butun bloglar paylasilsin. Blogger bugun yayinlandi, tekrar yazma. WordPress (baiesibucatarie.wordpress.com, banyo-mutfak yenileme) icin 1 uzun yazi + Tumblr (sfatul-instalatorului) icin 1 ipucu (sabahki kelebek kollu kuresel vana konusu olabilir, en az 300 kelime) yaz ve onaya sun)",
+  "kaynak": "manuel",
+  "basarili": true,
+  "sure_sn": 128,
+  "rapor": "FerroShop için 2 yazı hazırladım ve onaya sundum. Yayınlanan hiçbir şey yok. Bash izni reddedildiği için kelime sayılarını elle tahmin ettim.\n\n1) WordPress (Baie și Bucătărie): \"Ce este robinetul de colț și cum îl alegi la renovarea băii și a bucătăriei?\" Tahmini 1100 kelime.\n- Banyo ve mutfak yenilemede köşe musluk neden takılır, nasıl seçilir ve nasıl monte edilir.\n- Giriş/çıkış ölçüsü tablosu var (1/2×3/8, 1/2×1/2, 1/2×3/4). Ölçüler sadece katalogdan.\n- 6 adımlı montaj, sık hatalar, kısa özet kutusu ve 4 soruluk SSS var.\n- FerroShop.ro adı sonda düz metin olarak geçiyor, imza satırı ve güncelleme tarihi de var. Fiyat ve mağaza linki yok.\n\n2) Tumblr (Sfatul Instalatorului): \"Robinet sferic cu mâner fluture: cum funcționează și ce dimensiune alegi\". Tahmini 380 kelime.\n- Sabahki kelebek kollu küresel vana konusu bu. Kol konumundan açık/kapalı nasıl anlaşılır ve MF/FF farkı anlatılıyor.\n- Katalogdaki 1/2″, 3/4″ ve 1″ ölçülerini gösteren tablo var, ayrıca 4 hızlı ipucu.\n- Site adı ve imza satırı var, fiyat ve link yok.\n\n⚠️ `calisma/cikti/onaylar/` klasörü boştu. Sabahki Tumblr taslağı o klasörde yoktu, o yüzden bu yazıyı baştan yazdım. Eski Blogger alçıpan yazısı yayında, tekrar yazmadım.\n\nKarar: İki yazıyı da onaylıyor musunuz?",
+  "onaylar": [
+    "FerroShop · Tumblr · Kelebek kollu küresel vana: nasıl çalışır, ölçü seçimi [a71e29ae]",
+    "FerroShop · WordPress · Banyo-mutfak yenilemede köşe musluk (robinet de colț) seçimi ve montajı [c01bdf2f]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
