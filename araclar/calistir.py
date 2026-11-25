@@ -238,6 +238,16 @@ def onay_sonucu(olay, kapi, durum) -> int:
                      "icerik": str(kayit.get("icerik", ""))[:800]}
 
     if karar == "evet":
+        # Cloudflare KV bölgeler arası gecikmeli güncellenir: onay düğmesine basıldıktan hemen sonra GitHub'ın
+        # okuduğu kopya birkaç saniye eski ("bekliyor") olabilir. Sadece bu durumda kısa aralıklarla tekrar oku.
+        for _ in range(9):
+            if kayit.get("durum") != "bekliyor":
+                break
+            time.sleep(float(os.environ.get("ONAY_TEKRAR_SN", "10")))
+            try:
+                kayit = kapi.onay_getir(onay_id)
+            except Exception:  # noqa: BLE001
+                pass
         if kayit.get("durum") != "onaylandi":
             o.telegram_gonder(f"⚠️ '{kayit.get('baslik')}' onaylı görünmüyor (durum: {kayit.get('durum')}); uygulanmadı.")
             return 1

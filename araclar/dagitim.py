@@ -129,6 +129,28 @@ def kelime_sayisi(metin: str) -> int:
     return len(re.findall(r"\w+", re.sub(r"<[^>]+>", " ", metin or "")))
 
 
+def _kelimeler(s: str) -> set[str]:
+    return {w for w in re.findall(r"[a-zăâîșşțţ0-9]+", s.lower()) if len(w) > 3}
+
+
+def benzer_yayin(marka: str, baslik: str, esik: float = 0.6) -> str:
+    """Aynı markanın daha önce yayınlanmış (hangi kanal olursa olsun) çok benzer başlıklı yazısı varsa adresini döner."""
+    yeni = _kelimeler(baslik)
+    if len(yeni) < 2 or not YAYINLAR.exists():
+        return ""
+    for satir in YAYINLAR.read_text(encoding="utf-8").splitlines()[-400:]:
+        try:
+            y = json.loads(satir)
+        except ValueError:
+            continue
+        if y.get("marka") != marka:
+            continue
+        eski = _kelimeler(y.get("baslik", ""))
+        if eski and len(yeni & eski) / min(len(yeni), len(eski)) >= esik:
+            return y.get("url", "?")
+    return ""
+
+
 def dogrula(e: dict) -> list[str]:
     """kanal_paylas eyleminin kurallarını kontrol eder. Boş liste = geçti."""
     h: list[str] = []
@@ -145,6 +167,9 @@ def dogrula(e: dict) -> list[str]:
         return [f"{k['ad']} bu marka için bağlı değil"]
     if bugun_sayisi(marka, kanal) >= k["gunluk"]:
         h.append(f"{k['ad']} günlük sınırı ({k['gunluk']}) doldu")
+    benzer = benzer_yayin(marka, e.get("baslik") or "")
+    if benzer:
+        h.append(f"aynı konu bu markada zaten yayında ({benzer}); tekrar yazı SEO'ya zarar verir")
 
     metin = e.get("metin")
     if not isinstance(metin, str) or not metin.strip():

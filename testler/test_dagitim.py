@@ -163,3 +163,13 @@ def test_blogda_genel_bilgi_sayilari_urun_bekcisine_takilmaz():
     metin = UZUN.replace("</p>", " Un pahar de 8 oz are 237 ml; vezi Regulamentul (CE) nr. 1935/2004.</p>", 1)
     assert dagitim.dogrula(e(kanal="blogger", baslik="Ghid pahare carton", metin=metin,
                              urun_link="https://ambalajshop.ro/urun/x")) == []
+
+
+def test_ayni_konu_ikinci_kez_yayinlanmaz(tmp_path, monkeypatch):
+    y = tmp_path / "yayinlar.jsonl"
+    y.write_text(json.dumps({"marka": "ferroshop", "kanal": "tumblr", "url": "https://x/1",
+                             "baslik": "Robinet sferic cu mâner fluture: ce trebuie să știi"}) + "\n")
+    monkeypatch.setattr(dagitim, "YAYINLAR", y)
+    assert dagitim.benzer_yayin("ferroshop", "Robinet sferic cu mâner fluture: cum funcționează") == "https://x/1"
+    assert dagitim.benzer_yayin("ferroshop", "Robinet de colț: cum alegi și montezi corect") == ""
+    assert dagitim.benzer_yayin("emmar", "Robinet sferic cu mâner fluture") == ""

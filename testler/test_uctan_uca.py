@@ -128,7 +128,7 @@ def calistir(depo, kapi_url, olay_turu, yuk, senaryo="", tmp=None):
     env.update(
         PATH=f"{depo.parent / 'bin'}:{env['PATH']}", GITHUB_EVENT_NAME="repository_dispatch",
         GITHUB_EVENT_PATH=str(olay), KAPI_URL=kapi_url, KAPI_SECRET="test-sirri",
-        META_HESAPLAR='{"x":1}', FAKE_SENARYO=senaryo, GORSEL_URETIMI="kapali", FAKE_KAYIT=str(kayit),
+        META_HESAPLAR='{"x":1}', FAKE_SENARYO=senaryo, GORSEL_URETIMI="kapali", ONAY_TEKRAR_SN="0", FAKE_KAYIT=str(kayit),
     )
     r = subprocess.run([sys.executable, "araclar/calistir.py"], cwd=depo, env=env, capture_output=True, text=True, timeout=120)
     claude = json.loads(kayit.read_text()) if kayit.exists() else None
