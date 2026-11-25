@@ -1,0 +1,24 @@
+{
+  "zaman": "2026-11-25 08:53",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 103,
+  "rapor": "3 taslak hazır, onay bekliyor (Ferroshop, Emmar, AmbalajShop).\n\n- **Ferroshop** (09:30): Rigola din inox 500x70, 240,99 RON TVA dahil. Duş kanalı, banyo yenileyen ustalara yönelik. Soru: \"Ce lungime de rigolă alegi?\"\n- **Emmar** (19:30): Noel hediye poşeti, dilek ve kardinal kuşlu, 31×40×12 cm. 12'li paket 29,99 RON TVA dahil. Metinde \"prețul este pentru pachetul de 12 bucăți\" yazıyor, set fiyatı tek adet fiyatı gibi görünmüyor. Açı: sezon geri sayımı.\n- **AmbalajShop** (11:00): Iași baskılı pizza kutusu 32x32 cm, 100'lük set. Natur 99,23 RON, beyaz 104,71 RON. Metin \"De la 99,23 RON\" diyor. Dünkü kaşık setinden farklı olarak fiyatlı Şablon B kullanıldı.\n\nHer taslakta ürün bilgisi, Türkçe çeviri, görsel istemi ve görselde olması gereken yazılar var. Ürün bilgi kayıtlarını `urun-bilgi/` dosyalarına, ürünleri `hazirlananlar.jsonl`'a ekledim.\n\n⚠️ Üç ürünün sayfasını açamadım. Bilgiler katalog ve feed kaydından alındı, taslaklarda belirttim. Doğrulanamayan bilgiler (ağırlık, malzeme kalınlığı, gıdaya uygunluk) paylaşıma girmedi.\n\nBekçiyi çalıştırmadım, otomatik geçecek.\n\nÜç taslağı da onaylıyor musun?",
+  "onaylar": [
+    "AmbalajShop · Cutie Pizza 32x32 cm – Imprimată Iași, 100 buc/set [c0e135f1]",
+    "Emmar · Pungă cadou de Crăciun cu urări și cardinali, pachet 12 [dda0a404]",
+    "Ferroshop · Rigola din inox 500x70 [5e0639b7]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=91sn deneme=1 gecti=True atlandi=None sorunlar=[]",
+    "görsel [emmar]: süre=76sn deneme=1 gecti=True atlandi=None sorunlar=[]",
+    "görsel [ferroshop]: süre=148sn deneme=2 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
