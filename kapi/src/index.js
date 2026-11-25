@@ -46,6 +46,11 @@ async function yonlendir(request, env, ctx) {
 
   if (yol === "/" && yontem === "GET") return new Response("Agent Merkezi kapısı çalışıyor.");
 
+  // Blog bağlantı uygulamasının (Google/WordPress/Tumblr izin ekranı) herkese açık gizlilik sayfası.
+  if (yol === "/gizlilik" && yontem === "GET") {
+    return new Response(GIZLILIK_HTML, { headers: { "Content-Type": "text/html; charset=utf-8" } });
+  }
+
   if (yol === "/telegram" && yontem === "POST") {
     const beklenen = await webhookSirri(env);
     if (request.headers.get("X-Telegram-Bot-Api-Secret-Token") !== beklenen) return json({ hata: "yetkisiz" }, 401);
@@ -768,3 +773,25 @@ function pad(n) {
 function json(obj, status = 200) {
   return new Response(JSON.stringify(obj), { status, headers: { "Content-Type": "application/json; charset=utf-8" } });
 }
+
+// ---------------------------------------------------------------------------
+// Gizlilik sayfası (izin ekranlarında bağlantısı verilir). Sadece gerçekte yapılanı anlatır.
+// ---------------------------------------------------------------------------
+const GIZLILIK_HTML = `<!DOCTYPE html>
+<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Novapak Blog Yayinci – Politica de confidențialitate / Privacy policy</title>
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.6;color:#222}h1{font-size:1.4em}h2{font-size:1.1em;margin-top:2em}</style>
+</head><body>
+<h1>Novapak Blog Yayinci – Politica de confidențialitate</h1>
+<p>Novapak Blog Yayinci este un instrument intern al NOVAPAK AMBALAJE SRL (București, România). Este folosit doar de echipa noastră pentru a publica articole informative pe blogurile proprii (Blogger, WordPress.com, Tumblr).</p>
+<ul>
+<li>Instrumentul accesează doar blogurile proprii pe care le conectăm noi, cu permisiunea de publicare a articolelor.</li>
+<li>Cheile de acces primite sunt păstrate criptat și sunt folosite numai pentru publicarea articolelor noastre.</li>
+<li>Nu colectăm date despre vizitatori, nu vindem și nu transmitem date către terți.</li>
+<li>Accesul poate fi retras oricând din setările contului (Google, WordPress.com sau Tumblr).</li>
+</ul>
+<p>Contact: novapakro@gmail.com</p>
+<h2>Privacy policy (English)</h2>
+<p>Novapak Blog Yayinci is an internal tool of NOVAPAK AMBALAJE SRL (Bucharest, Romania), used only by our team to publish informational articles to our own blogs (Blogger, WordPress.com, Tumblr). It only accesses the blogs we connect ourselves, with permission to publish posts. Access keys are stored encrypted and used only to publish our own articles. We do not collect visitor data and do not sell or share any data with third parties. Access can be revoked at any time from the account settings (Google, WordPress.com or Tumblr).</p>
+<p>Contact: novapakro@gmail.com</p>
+</body></html>`;

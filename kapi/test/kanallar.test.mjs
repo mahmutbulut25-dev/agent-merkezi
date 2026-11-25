@@ -136,3 +136,13 @@ test("Telegram /bloglari_bagla bağlantıları ve eksik uygulamayı listeler", a
   assert.match(metin, /https:\/\/k\.dev\/baglan\?d=/);
   assert.match(metin, /Henüz kurulmamış uygulama: WordPress\.com/);
 });
+
+test("gizlilik sayfası herkese açık HTML döner", async () => {
+  const env = ortam();
+  const r = await kapi.fetch(new Request("https://k.dev/gizlilik"), env, ctx);
+  assert.equal(r.status, 200);
+  assert.match(r.headers.get("Content-Type"), /text\/html/);
+  const metin = await r.text();
+  assert.match(metin, /NOVAPAK AMBALAJE SRL/);
+  assert.match(metin, /Privacy policy/);
+});
