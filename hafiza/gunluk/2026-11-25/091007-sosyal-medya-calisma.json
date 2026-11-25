@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-11-25 09:10",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "duzeltme",
+  "kaynak": "onay",
+  "basarili": true,
+  "sure_sn": 36,
+  "rapor": "Düzeltilmiş AmbalajShop taslağını yazdım ve onaya sundum. Bekçi kontrolü ve görsel üretimi çalıştırıcıda yapılacak, ben çalıştırmadım.\n\nNotunuza göre değişenler:\n- Görselde artık hem natur (kahve) hem beyaz pizza kutusu var. İki kutu üst üste, ikisinde de aynı Iași baskısı görünecek.\n- İki ayrı fiyat rozeti var: Natur 99,23 RON, Albă 104,71 RON. İkisinde de \"TVA inclus\" ve \"100 buc/set\" yazıyor. \"De la 99,23\" ifadesini kaldırdım, çünkü o fiyat sadece kahve kutuya ait.\n- Paylaşım metninde de aynı düzeltme var: iki fiyat kendi renkleriyle ayrı satırlarda yazıyor.\n\nGörsel istemini yeni düzene göre yeniden yazdım. Gönderiyi onaylamadan önce görseldeki iki fiyatı (99,23 ve 104,71) ve kutu baskısını kontrol edin.\n\n\"Birden çok renk ve fiyat varsa ikisini de göster\" kuralını ogrenilenler.md dosyasına ekledim.\n\nÜrün sayfasını açamadım, bilgiler katalog verisinden. Karton cinsi ve gıdaya uygunluk doğrulanamadı, paylaşıma girmedi.",
+  "onaylar": [
+    "AmbalajShop · Cutie Pizza 32x32 cm – Imprimată Iași, 100 buc/set [bc2abeae]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=144sn deneme=1 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
