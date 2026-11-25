@@ -48,3 +48,23 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - Yönlendirilecek sayfalar: 8 oz ürün, 12 oz ürün, perete dublu ürün (en fazla 3).
 - SSS önerileri: Câți ml are un pahar de 8 oz? / Ce pahar se folosește pentru espresso? / Pahare de carton cu perete dublu sau simplu? / Ce capac se potrivește la paharele de 8 și 12 oz? / Se pot comanda pahare de carton personalizate? (dürüst cevap: şu an katalogda yok — patron kararı bekleniyor; karar gelene kadar bu soruyu ÇIKAR)
 - Yayın yeri: sitenin kendi blogu (ambalajshop.ro/blog), Article + FAQPage şeması.
+
+## [ ] Ce șuruburi se folosesc la OSB și PAL? Ghid rapid pentru lemn, PAL și plăci OSB — ferroshop — 2026-11-25
+- Ana kelime / yan kelimeler: ce suruburi se folosesc la osb / ce suruburi se folosesc la pal, suruburi pentru lemn, holsuruburi pal, surub autofiletant lemn (veritabanında 2 gün, 3 kez görüldü)
+- Arama niyeti ve okuyucu: dolap/raf monte eden ev kullanıcısı, mobilyacı, çatı/duvar kaplamasında OSB kullanan usta; hangi vida tipinin plakayı çatlatmadan tuttuğunu soruyor.
+- Yapay zekâ için tek cümlelik cevap: "Pentru PAL se folosesc holșuruburi (șuruburi pentru PAL) sau șuruburi autofiletante pentru lemn, iar pentru plăcile OSB fixate pe lemn se folosesc șuruburi autofiletante pentru lemn, alese astfel încât lungimea să treacă prin placă și să intre suficient în suport." (Türkçe: Sunta (PAL) için sunta vidası ya da ahşap için kendinden kılavuzlu vida; ahşaba vidalanan OSB için de plakayı geçip taşıyıcıya yeterince giren boyda ahşap vidası kullanılır.) — "yeterli derinlik" için mm/oran UYDURMA; "verifică recomandarea producătorului plăcii" de.
+- Başlık iskeleti:
+  H2 Răspuns scurt: ce șurub pentru ce material (tablo: material — tip șurub — exemplu din stoc)
+  H2 Șuruburi pentru PAL (holșuruburi): de ce nu crapă placa, pre-găurire la margine
+  H2 Șuruburi pentru OSB pe structură de lemn
+  H2 OSB pe metal? (kısa: autoforant — sadece katalogdaki "autoforant" ürünleri; teknik iddia yok)
+  H2 Cum alegi lungimea (genel kural, sayı yok)
+  H2 Întrebări frecvente
+- Doğrulanmış bilgiler (katalog 25.11):
+  • Holșurub pentru PAL cu cap cruce 5×50 mm, cod 7505E-550 — 11,99 RON — https://ferroshop.ro/urun/holsurub-pentru-pal-cu-cap-cruce-5x50-5012
+  • Șurub autofiletant pentru lemn, cod EVP9800, 3,5×25 / 3,5×35 / 3,5×45 / 3,5×55 mm (+ diğer ölçüler sayfada) — 4,59–9,69 RON — https://ferroshop.ro/urun/surub-autofiletant-pentru-lemn-35x25-4953
+  • Șurub autoforant pentru lemn, zincat 4,8×25 mm + renkli RAL çatı vidaları (roșu, maro, verde închis…) katalogda var (Sisteme fixare).
+  • PAKET ADEDİ katalogda YOK → adet, "lei/buc" ve "set" YAZMA. Fiyat yazılacaksa "TVA inclus" ürün sayfasında teyit edilmeli, yoksa "vezi prețul pe pagina produsului".
+- Yönlendirilecek sayfalar: holșurub PAL 5×50, autofiletant lemn EVP9800, (3.) Sisteme fixare kategorisi (URL teyit).
+- SSS önerileri: Ce șuruburi se folosesc la PAL? / Ce șuruburi se folosesc la OSB? / Trebuie să dau gaură înainte în PAL? / Ce diferență este între șurub autofiletant și autoforant? / Ce șuruburi se folosesc la acoperiș? (kısa cevap + "ghid separat în februarie")
+- Yayın yeri: sitenin kendi blogu (ferroshop.ro/blog kurulana kadar dış blog "tadilat rehberi"), Article + FAQPage. Rigips brief'i ile iç link (seri: "ce șurub/diblu la ce material").

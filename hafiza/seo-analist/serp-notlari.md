@@ -19,5 +19,14 @@ Kazanmak için: sitede insanların kelimesi "pahare pentru desert" hiç geçmiyo
 Görülenler: Hornbach ağırlıklı (Dresselhaus 3,9×25 mm 250 buc 25,32 lei TVA dahil; çok sayıda varyant sayfası), Altex (DIALL 3,5×45 1000 buc 79 lei), Maxbau'da Rigips 212 vida teknik fişi (PDF: 3,5×25/35/45/55, PH2). Ferroshop görünmedi.
 Kazanmak için: (1) başlıkta "rigips" kelimesi şart (bizde sadece "gips-carton"); (2) paket adedi + birim fiyat görünür olmalı (katalogda adet YOK → 4,59 RON neyin fiyatı doğrulanamadı; Hornbach her sayfada "X bucăți" yazıyor); (3) ölçü tablosu (bizde 6 ölçü: 3,5×25 → 4,2×90). Adet netleşmeden fiyat kıyası yapılamaz.
 
+## 2026-11-25 — "cutii tort ieftine carton 25 buc pret" (ambalajshop)
+Görülenler: eMAG ağırlıklı (3. taraf satıcı vitrinleri; 25'li beyaz tort kutusu 30×30×30 ~103,52 lei, mânerli 28×28×30 ~167,05 lei, vitrinli 25'li ~190,12 lei), Shein kategori, price.ro karşılaştırma, Deliciu de Ciocolată (niş, felie tort kutusu), Action. Niş B2B ambalajcı yok; AmbalajShop görünmedi.
+Sayfa tipi: pazar yeri ürün/satıcı sayfaları; ölçü + adet + fiyat.
+Kazanmak için: biz 7 ölçülü Urban (20×20×12,5 → 33×33×16 cm, 25 buc/set, katalog 42,00 RON'dan), aurii/black, "La Mulți Ani" 35×45×16, felie tort 12×16×7,5 (50 buc) → çeşitte rakipten güçlüyüz. Eksik: kategori sayfasında ölçü tablosu (cm → hangi tort), "cutii tort" kelimesi giriş metninde, SSS. Kategori metni onaya sunuldu.
+
+## 2026-11-25 — "depozit suruburi bucuresti dibluri feronerie" (ferroshop)
+Görülenler: Altex kategori (şuruburi-dibluri-accesorii, çok sayfa), Hornbach (Domnești/Ilfov mağazası, "2 saatte mağazadan teslim", reyon bilgisi), eMAG satıcı sayfaları. Gerçek "depozit/angro" sayfası çıkmadı → yerel B2B boşluk var. Ferroshop görünmedi.
+Kazanmak için: Ferroshop'un fiziksel stoğu Voluntari (Ilfov) — bunu ana sayfa, iletişim ve "Sisteme fixare" kategorisinde "depozit în Voluntari, lângă București" diye yazmak + Organization/LocalBusiness şeması (adres, saat) + Google İşletme Profili. Kişisel teslim alma (ridicare personală) var mı → DOĞRULANAMADI, patrona soruldu; Hornbach'ın en güçlü kozu bu.
+
 ## 2026-11-24 — "lumanari cifre tort pret pachet" (emmar, ek kontrol)
 Görülenler: Action (tekli XL ~4,59 lei), eMAG tekli rakam mumları (~2,90 lei), Shein, Sezamo. Hepsi TEKLİ satış. Emmar 12'li paket satıyor (ör. cifra 0, 12 buc 23,99 RON, katalog) → ayrışma: "pachet 12 bucăți / pentru cofetării și evenimente / en-gros". Kategori sayfasında bu fark ilk cümlede söylenmeli.

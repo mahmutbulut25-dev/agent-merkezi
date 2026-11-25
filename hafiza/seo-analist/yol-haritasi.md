@@ -16,7 +16,9 @@ Durum: ☐ başlamadı · ◐ sürüyor · ☑ bitti
 ☐ Ürün şemasına brand/gtin, alt metinleri, Romence harfler (P2)
 ## Faz 2 — İçerik motoru (2. haftadan itibaren, sürekli)
 ◐ Anahtar kelime haritası: her marka için ilk 50 kelime → sayfa (24.11: 16 kelime eşlendi)
-◐ İlk 2 brief (Ferroshop rigips dübeli, AmbalajShop kahve bardağı boyları) — 24.11
+◐ İlk 2 brief (Ferroshop rigips dübeli, AmbalajShop kahve bardağı boyları) — 24.11; 3. brief (Ferroshop OSB/PAL vidası) — 25.11
+◐ Kategori metni: AmbalajShop cutii tort (onayda 25.11)
+◐ GEO madde 3: Ferroshop Organization şeması (onayda 25.11)
 ☐ Kategori rehber metinleri + SSS
 ☐ Blog altyapısı (sitenin blogu + dış bloglar) ve Blog Yazarı'nın aktif edilmesi
 ## Faz 3 — Otorite ve GEO (2. aydan itibaren)

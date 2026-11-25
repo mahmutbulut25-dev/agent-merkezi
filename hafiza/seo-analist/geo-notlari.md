@@ -17,5 +17,11 @@ Sıradaki GEO adımı (yarın): Madde 2 — llms.txt tutarlılığı (AmbalajSho
 - AmbalajShop/Emmar llms.txt okunamadı → istisna uygulanınca tekrar kontrol (AmbalajShop "503 produse" ↔ meta "1.000 variante").
 GEO listesi ilerlemesi: 1 ◐ (onayda) · 2 ◐ (Ferroshop ☑, diğer ikisi engelde) · 3-10 ☐
 
+## 2026-11-25 — Madde 3: Organization şeması (Ferroshop) ◐
+- Ferroshop llms.txt bilgileriyle (24.11) OnlineStore JSON-LD hazırlandı → onay: calisma/cikti/onaylar/ferroshop-organization-semasi.json. sameAs linkleri bekleniyor (patron).
+- AmbalajShop/Emmar: llms.txt bilgileri bu agent'tan okunamıyor (veri merkezi IP'si, sorun DEĞİL) → aynı şema için adres/telefon/CUI yönetim sohbetinde teyit edilsin. Madde 2 (AmbalajShop "503 produse" ↔ meta "1.000 variante") site-duzeltmeleri P2'de açık.
+- Yerel sinyal: "depozit suruburi bucuresti", "lacat bucuresti" → Voluntari deposu her yerde aynı ifadeyle geçmeli (site, llms.txt, GİP).
+GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4-10 ☐. Sıradaki: madde 4 (ürün şemasına brand/gtin — Ferroshop'ta GTIN %49 dolu, önce onları şemaya bas).
+
 ## 2026-11-24 (yönetim sohbeti) — Madde 1 KAPANDI: yapay zekâ erişimi açık
 Yapay zekâ asistanının ABD'den canlı okuması: ambalajshop.ro ve emmar.ro llms.txt, robots.txt, ana sayfa, ürün sayfası → hepsi gerçek içerik, engel yok. Emmar robots.txt 18 yapay zekâ tarayıcısını açıkça davet ediyor. GitHub'dan görülen 403 veri merkezi IP'si yüzünden (yanlış alarm). GEO listesi: 1 ☑. Not: Emmar ana sayfasında H1 yok (ana sayfa önerisi bunu kapsıyor).

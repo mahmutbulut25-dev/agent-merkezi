@@ -31,3 +31,16 @@ NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-ço
 | pahare pentru frappe (5) | ambalajshop | genel | https://ambalajshop.ro/urun/pahar-pet-transparent-10-oz-300-ml-o95-mm-50-bucset-zkns0 (+ capac băuturi reci); açıklamaya "frappe, ice coffee" eklenebilir | izle | 2026-11-24 |
 | pahare personalizate carton / cafea (6) | ambalajshop | özel | ÜRÜN YOK (bardak); not: katalogda "Cutii pizza/burger personalizate" VAR → baskı hizmeti mevcut, bardağa genişletilebilir mi? patron | ürün fırsatı → patron | 2026-11-24 |
 | pahare plastic (2) | ambalajshop | genel | "Pahare" kategorisi (baş kelime, ayrı sayfa açma) | eşlendi | 2026-11-24 |
+| cutii tort ieftine / cutii pentru tort (7) | ambalajshop | satın alma | "Ambalaje cofetărie patiserie" içinde cutii tort filtresi/alt kategori (URL teyit); örn. https://ambalajshop.ro/urun/cutii-tort-20x20x125-cm-urban-carton-ondulat-m7jsY | eşlendi; kategori metni onayda | 2026-11-25 |
+| cutii prajituri ieftine (7) | ambalajshop | satın alma | https://ambalajshop.ro/urun/cutie-carton-baklava-05-kg-cu-interior-laminat-eNOnW | eşlendi; açıklama "0,5 kg sau 1 kg" ama tek varyant 0,5 kg → düzelt | 2026-11-25 |
+| pret cutii pizza (6) | ambalajshop | satın alma | AmbalajShop "Cutii" kategorisi, pizza filtresi (URL teyit); sezon: https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-craciun-natur-100-bucset-K6zlb | eşlendi | 2026-11-25 |
+| cutii carton en gros (6) | ambalajshop | satın alma | izle — katalog gıda ambalajı; taşıma/koli kutusu yok, niyet karışık | izle | 2026-11-25 |
+| cutii martisoare en gros (6) | ambalajshop/emmar | satın alma (sezon) | ÜRÜN YOK (iki katalogda da mărțișor kutusu yok) → ürün fırsatı, Şubat sezonu | ürün fırsatı → patron | 2026-11-25 |
+| cutii flori en gros / pentru aranjamente florale | ambalajshop | satın alma | YANLIŞ EŞLEŞME: betik "tam" diyor ama "Cutii Fluture… cu Flori" desen adı; çiçek kutusu yok | eşleşme yok | 2026-11-25 |
+| depozit suruburi bucuresti (7) | ferroshop | yerel | Ferroshop "Sisteme fixare" kategori (URL teyit) + ana sayfa/iletişimde "depozit Voluntari, lângă București" | eşlendi | 2026-11-25 |
+| pret dibluri beton / dibluri beton / dibluri bca (6) | ferroshop | satın alma | Ferroshop "Sisteme fixare" dibluri listesi (URL teyit) — KRX 6×40 sayfası "pret dibluri 6x40"a ayrıldı, çakıştırma | kısmi: ürün sayfalarında hangi duvara uygun olduğu YAZMIYOR | 2026-11-25 |
+| lacat bucuresti (6) | ferroshop | yerel | Ferroshop "Feronerie" lacăt filtresi (lacat pret ile aynı sayfa, yan kelime) | eşlendi | 2026-11-25 |
+| magazin online scule si unelte (6) | ferroshop | satın alma | Ferroshop "Scule" üst kategori (URL teyit) | eşlendi | 2026-11-25 |
+| ce suruburi se folosesc la osb / pal (5) | ferroshop | bilgi | YENİ blog (brief 25.11): holșurub pal, șurub autofiletant lemn | brief | 2026-11-25 |
+| scule pentru tencuit / pentru rigips (3) | ferroshop | genel | "Scule" kategori; ürün var: mistrie, drișcă, gletieră, șpaclu | izle (kategori metnine yan kelime) | 2026-11-25 |
+| lacat cu cifru | ferroshop | genel | ÜRÜN YOK (katalogda şifreli kilit yok) | izle | 2026-11-25 |

@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-11-25 07:07",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 219,
+  "rapor": "⚠️ Emmar'da bugün yeni kelime çıkmadı: kelime betiği her gün aynı 4 başlangıç kelimesiyle arıyor, düzeltme notu yazılımcıya bırakıldı. AmbalajShop'ta 66, Ferroshop'ta 64 yeni kelime var.\n\nAmbalajShop:\n- En değerli arama \"cutii tort ieftine\" (ucuz pasta kutusu). Arama sonuçlarında sadece eMAG ve Shein satıcıları görünüyor, ambalajcı yok. Bizde 7 ölçülü pasta kutusu var ama sayfada bunu anlatan metin yok. Hazır Romence metni onaya sundum.\n- \"pret cutii pizza\" (pizza kutusu fiyatı): Noel pizza kutusunun başlığında \"Craciun\" yazıyor, doğrusu \"Crăciun\". Sezon sürerken düzeltilmeli.\n- Mărțișor kutusu toptan aranıyor ama iki katalogda da yok. Şubat için ürün fırsatı.\n\nFerroshop:\n- \"depozit suruburi bucuresti\" (Bükreş vida deposu) ve \"lacat bucuresti\" (Bükreş asma kilit) aranıyor. Arama sonuçlarında gerçek bir depo sayfası yok, Hornbach öne çıkıyor. Bizim Voluntari deposu sitede belirtilmiyor. Adres, telefon ve çalışma saatlerini Google'a ve yapay zekâya bildiren hazır kodu onaya sundum.\n- \"dibluri beton\" (beton dübeli) aranıyor ama hiçbir dübel sayfasında hangi duvara uygun olduğu yazmıyor. Bu bilgi üretici belgelerinden eklenmeli.\n- Blog Yazarı'na \"Ce șuruburi se folosesc la OSB și PAL?\" (OSB ve suntaya hangi vida?) yazısının taslağını hazırladım.\n\nBugünün 3 işi:\n1. Patron: 2 onayı incelesin (pasta kutusu metni, Ferroshop şirket bilgisi kodu).\n2. Yazılımcı: Emmar'ın başlangıç kelimelerini her gün değiştirsin, Noel ve yılbaşı kelimelerini eklesin. \"Crăciun\" başlığını düzeltsin.\n3. Blog Yazarı: OSB/PAL vida yazısı.\n\nKarar: Ferroshop'un Voluntari deposundan müşteri ürünü kendisi gelip alabiliyor mu? Alabiliyorsa siteye \"ridicare personală din Voluntari\" (Voluntari'den teslim alma) yazalım; Hornbach'ın en güçlü kozu bu.",
+  "onaylar": [
+    "AmbalajShop: pasta kutusu (cutii tort) bölümüne giriş metni + SSS [a5a9595c]",
+    "Ferroshop: şirket kimlik şeması (Google + yapay zekâ için adres/telefon/saat) [5b597426]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
