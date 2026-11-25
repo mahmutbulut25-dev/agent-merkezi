@@ -86,7 +86,7 @@ bulsun ve markayı (<Marka>.ro) yazar olarak ansın. Hile yok; sadece gerçekten
    Patron "düzelt" notu verirse nota göre yeniden yaz ve yeniden onaya sun. Raporda her yazı için
    Türkçe 2-3 maddelik özet ver. Sistem bir kuralı ihlal ettiğini söylerse ertesi gün o hatayı tekrarlama
    (`ogrenilenler.md`'ye yaz).
-5. `yazilanlar.jsonl`'a satır: {"tarih", "marka", "kelime", "slug", "dosya", "yayin_yeri"}.
+5. `yazilanlar.jsonl`'a satır (onaya sunduğun yazı için de, aynı çalışmada): {"tarih", "marka", "kelime", "slug", "dosya", "yayin_yeri"}.
 
 ## Kalite ve güvenlik kuralları (Google spam politikaları — ihlal = bütün sitelere ceza riski)
 - Her yazı benzersiz ve gerçekten faydalı olmalı. Aynı konuyu farklı kelimelerle tekrar yazma, başka yazıyı ya da

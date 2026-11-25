@@ -118,6 +118,25 @@ def main() -> int:
     return 1
 
 
+def blog_bugun_yazildi(gorev: str) -> bool:
+    """Blog Yazarı günde marka başına bir kez çalışır: elle erken başlatıldıysa takvimdeki çalışma tekrar yazmaz."""
+    if not str(gorev).startswith("blog-"):
+        return False
+    marka = str(gorev)[5:]
+    bugun = o.zaman_bilgisi()["tarih"]
+    dosya = o.KOK / "hafiza" / "blog-yazari" / "yazilanlar.jsonl"
+    if not dosya.exists():
+        return False
+    for satir in dosya.read_text(encoding="utf-8").splitlines():
+        try:
+            k = json.loads(satir)
+        except ValueError:
+            continue
+        if k.get("marka") == marka and str(k.get("tarih", "")).startswith(bugun):
+            return True
+    return False
+
+
 def agent_calistir(ad, gorev, kaynak, kapi, durum, mesaj=None, duzeltme=None) -> int:
     kayit = o.agents_yukle()
     a = kayit.get("agents", {}).get(ad)
@@ -133,6 +152,11 @@ def agent_calistir(ad, gorev, kaynak, kapi, durum, mesaj=None, duzeltme=None) ->
     if not a.get("aktif") and not patron_istegi:
         o.gunluk_yaz({"agent": ad, "tur": "atlandi", "gorev": gorev, "neden": "agent pasif"})
         o.kaydet_ve_gonder(f"{ad}: atlandı (pasif)", ["hafiza"])
+        return 0
+
+    if ad == "blog-yazari" and kaynak == "takvim" and blog_bugun_yazildi(gorev):
+        o.gunluk_yaz({"agent": ad, "tur": "atlandi", "gorev": gorev, "neden": "bu marka için bugün zaten yazıldı"})
+        o.kaydet_ve_gonder(f"{ad}: atlandı ({gorev}: bugün zaten yazıldı)", ["hafiza"])
         return 0
 
     calisma_hazirla()

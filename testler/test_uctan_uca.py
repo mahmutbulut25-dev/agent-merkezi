@@ -268,3 +268,16 @@ def test_gorselsiz_taslak_onaya_gitmez(depo, kapi):
     assert not [p for (_, p, _) in SahteKapi.istekler if p == "/onay"]
     gunluk = "".join(f.read_text() for f in (depo / "hafiza/gunluk").rglob("*sosyal-medya-calisma.json"))
     assert "görsel üretilemedi" in gunluk
+
+
+def test_blog_yazari_ayni_gun_iki_kez_yazmaz(depo, kapi):
+    sys.path.insert(0, str(KOK / "araclar"))
+    import ortak
+    bugun = ortak.zaman_bilgisi()["tarih"]
+    d = depo / "hafiza/blog-yazari"
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "yazilanlar.jsonl").write_text(json.dumps({"tarih": bugun, "marka": "emmar", "slug": "x"}) + "\n")
+    r, claude = calistir(depo, kapi, "agent-calistir", {"agent": "blog-yazari", "gorev": "blog-emmar", "kaynak": "takvim"})
+    assert r.returncode == 0 and claude is None
+    r, claude = calistir(depo, kapi, "agent-calistir", {"agent": "blog-yazari", "gorev": "blog-ferroshop", "kaynak": "takvim"})
+    assert r.returncode == 0 and claude is not None
