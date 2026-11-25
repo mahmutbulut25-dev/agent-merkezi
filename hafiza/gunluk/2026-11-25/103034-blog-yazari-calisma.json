@@ -1,0 +1,18 @@
+{
+  "zaman": "2026-11-25 10:30",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar (patron: bugun butun bloglar paylasilsin. Blogger ve Tumblr bugun yayinlandi, tekrar yazma. Sadece WordPress (petreceresidecor.wordpress.com, parti ve susleme konusu) icin 1 uzun yazi yaz ve onaya sun)",
+  "kaynak": "manuel",
+  "basarili": true,
+  "sure_sn": 118,
+  "rapor": "📝 Emmar WordPress yazısı onaya hazır. Henüz yayınlanmadı, onayını bekliyor.\n\n- **Yazı:** \"Câte lumânări cu cifre îți trebuie pe tort? Cum formezi orice vârstă\" (petreceresidecor.wordpress.com).\n- **Konu:** Doğum günü pastasında rakam mumlarıyla yaş nasıl oluşturulur. Mum tek rakam taşıdığı için 25 yaş = \"2\" + \"5\", yani iki mum.\n- **İçerik:**\n  - Yaş/mum tablosu.\n  - Paket mantığı (12'li beyaz, 24'lü altın) ve boy tablosu (7,2 cm, 7,3 cm, 6 cm, 7 cm). Bunlar Emmar kataloğundan.\n  - Adım adım yerleştirme ve güvenlik bölümü.\n  - 3 sarbekutlu örnek hesap (5, 7 ve 35 yaş).\n  - SSS ve \"Pe scurt\" özeti.\n- **Kurallar:** Fiyat yok, mağaza linki yok. Emmar.ro adı \"Unde găsești\" paragrafında ve imza satırında düz metin. Yaklaşık 1150 kelime; sayımı elle tahmin ettim, çünkü Bash yetkisi reddedildi.\n- **Brief:** SEO planında Emmar için yazılmamış brief yoktu. Konuyu anahtar kelime listesindeki \"lumanari cu cifre\" aramasından seçtim.\n- **Dosyalar:** Onay dosyası `calisma/cikti/onaylar/emmar-wordpress-lumanari-cifre-tort.json`, taslak `hafiza/blog-yazari/taslaklar/2026-11-25-emmar-wordpress-lumanari-cifre-tort.md`. Taslak .md'de tam gövde yok, sadece meta bilgi ve düz metin hâli var. Tam HTML metin yalnızca onay JSON'unda. `yazilanlar.jsonl` kaydı eklendi.\n\nYazıyı onaylıyor musun, yoksa düzeltme notu mu var?",
+  "onaylar": [
+    "Emmar · WordPress · Doğum günü pastası rakam mumları: yaş nasıl oluşturulur [64f62dbe]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
