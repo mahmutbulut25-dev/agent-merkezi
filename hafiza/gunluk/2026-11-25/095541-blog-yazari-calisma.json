@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-11-25 09:55",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop (yeniden sun: 09:50 taslaklari sistem kontrolune takildi, kontrol duzeltildi; hafiza/blog-yazari/taslaklar'daki bugunku taslaklari kurallara gore gozden gecirip Blogger + Tumblr olarak onaya sun)",
+  "kaynak": "manuel",
+  "basarili": true,
+  "sure_sn": 91,
+  "rapor": "✅ AmbalajShop için 2 yazı onayınıza hazır (Blogger ve Tumblr). Hiçbiri yayında değil.\n\n⚠️ Bugünkü taslak dosyası sadece bir özet notuydu ve `onaylar/` klasörü boştu. Yani 09:50'de sunulan metinler kaybolmuştu. İkisini katalog verisiyle sıfırdan yeniden yazdım. Bash yetkisi reddedildiği için kelime sayılarını sayamadım. Aşağıdaki sayılar tahmindir: Blogger'da ~1100 (alt sınır 900), Tumblr'da ~370 (alt sınır 300). Sistemin sayımı farklı çıkarsa yazı reddedilebilir.\n\n1) Blogger · Karton kahve bardağı boyu (4–16 oz)\n- Kafe, fırın ve benzinlik işletmecisine yönelik.\n- İlk cümle net cevap: espresso 4 oz, cappuccino 7–8 oz, latte 12–16 oz.\n- Tablolar: oz → ml → içecek, ve katalogdan kapak çapları (ø70, ø80, ø90 mm).\n- Ayrıca tek/çift cidar, kol (manșon), haftalık stok hesabı örneği (120 kahve/gün → 17 paket), gıda teması (Reg. CE 1935/2004), 5 soruluk SSS ve \"Pe scurt\" kutusu.\n\n2) Tumblr · Karton bardağa hangi kapak uyar\n- Kapak seçimi bardağın ağız çapına göre yapılır.\n- Çap tablosu, 3 adımlı kontrol listesi, sık yapılan hatalar ve küçük paketle deneme önerisi var.\n- 12 oz sıcak içecek kapağının çapı katalogda doğrulanamadı. Metinde \"önce dene\" diye yazdım.\n\nİkisinde de fiyat ve mağaza linki yok. AmbalajShop.ro adı \"Unde găsești\" paragrafında düz metin olarak geçiyor. Sonda \"Actualizat\" tarihi ve \"Ghid realizat de echipa AmbalajShop.ro\" satırı var.\n\nNot: Bugünkü Emmar ve FerroShop taslakları bu görevin kapsamı dışında, onlara dokunmadım. Eğitim dosyasındaki kurala göre FerroShop taslağı 94 kelimeyle çok kısa, ayrı çalışmada yeniden yazılmalı. Emmar taslağı ise 1556 kelime ve yeterli uzunlukta.\n\nKarar sizde: Her iki yazıyı da onaylıyor musunuz, yoksa değiştirmemi istediğiniz bir yer var mı?",
+  "onaylar": [
+    "AmbalajShop · Blogger · Karton kahve bardağı: hangi boyu seçmeli (4–16 oz) [0826c79e]",
+    "AmbalajShop · Tumblr · Karton bardağa hangi kapak uyar [7cea1365]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
