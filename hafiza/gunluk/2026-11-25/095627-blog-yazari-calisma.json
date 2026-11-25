@@ -1,0 +1,18 @@
+{
+  "zaman": "2026-11-25 09:56",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar (sadece Blogger yazisini yeniden sun: 09:50 taslagi sistem kontrolune takildi, kontrol duzeltildi. Tumblr zaten onayda, tekrar yazma)",
+  "kaynak": "manuel",
+  "basarili": true,
+  "sure_sn": 48,
+  "rapor": "Emmar Blogger yazısını yeniden onaya sundum (Bash izni olmadığı için dosyayı Write ile yazdım).\n\n- Konu: Noel hediye poşeti boyutu nasıl seçilir. Yayın yeri ideidecadouri-ro.blogspot.com.\n- İçerik: katalogdaki gerçek ölçülerden poşet boyut tablosu, hediye ölçme adımları, şişe poşeti, poşet-kutu karşılaştırması, 12'li paket hesabı ve SSS.\n- Uzunluk yaklaşık 1250 kelime (Blogger minimumu 900). Bu sayı `yazilanlar.jsonl`'daki kayda dayanıyor. Metni bu çalışmada yeniden saymadım.\n- Emmar.ro adı düz metin olarak \"Unde găsești\" paragrafında geçiyor. İmza satırı ve güncelleme tarihi var.\n- Metinde fiyat ve mağaza linki yok.\n- Metin 09:50 taslağıyla aynı. Ölçüleri katalogla tekrar karşılaştırmadım.\n- Dosya: `calisma/cikti/onaylar/emmar-blogger-pungi-cadou-dimensiuni.json`.\n- Tumblr yazısını tekrar yazmadım.\n\nKarar: Onay kuyruğunda bu yazıyı kontrol edip onaylar mısın?",
+  "onaylar": [
+    "Emmar · Blogger · Hediye poşeti boyutu nasıl seçilir (yeniden sunum) [1cc0374c]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
