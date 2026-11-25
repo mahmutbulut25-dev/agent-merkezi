@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-11-25 08:31",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "brifing",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 22,
+  "rapor": "⚠️ 2 konu dikkat istiyor\n\nSorunlar:\n• Onay kuyruğunda 10 iş birikmiş. 5'i 24 saatten eski, en eskisi yaklaşık 33 saattir bekliyor. Bunların ikisi dünkü Emmar Noel masa örtüsü ve Ferroshop küresel vana paylaşımları. Noel sezonu sürdüğü için bunlar gecikmesin.\n• AmbalajShop \"odun lifi kaşık + peçete\" paylaşımı kuyrukta iki kez duruyor (946b54cf ve cbbccd01). Aynı ürün dün zaten onaylanmıştı. Biri reddedilirse yeterli.\n• SEO Uzmanı: Emmar'ın kelime betiği her gün aynı 4 kelimeyle arıyor, bu yüzden yeni kelime çıkmıyor. Bunu bir yazılımcının düzeltmesi gerekiyor.\n• Pizza kutusunun başlığında \"Craciun\" yazıyor, doğrusu \"Crăciun\". Bunu da yazılımcı düzeltmeli.\n\nOnay bekleyenler: 10 (SEO 5, Sosyal Medya 5):\n• 24 saatten eski olanlar: Emmar Noel örtüsü, Ferroshop vana, Emmar ve Ferroshop ana sayfa başlık/açıklama, Cloudflare yapay zekâ botu istisnası.\n• Bu sabahkiler: AmbalajShop pasta kutusu metni ve Ferroshop şirket bilgisi kodu.\n\nDün ve bu sabah yapılanlar:\n• Site Sağlığı: 07:31 kontrolü yapıldı, bütün siteler sağlıklı.\n• SEO Uzmanı: 07:07 raporu hazır. AmbalajShop'ta 66, Ferroshop'ta 64 yeni kelime var. 2 yeni onay sundu.\n• Rakip Takip: 24.11'de ilk tarama yapıldı, 8 rakibin sayfa envanteri çıkarıldı. Karşılaştırma bir sonraki taramada başlayacak.\n• Sosyal Medya: dün 3 marka için taslak hazırladı, onay bekliyor.\n\nBugünün planı:\n• 08:45 Sosyal Medya taslakları\n• 19:30 Site Sağlığı kontrolü\n• Rakip Takip bugün çalışmıyor, sıradaki tarama cuma.\n\nKarar: Ferroshop'un Voluntari deposundan müşteri ürünü kendisi gelip alabiliyor mu? Alabiliyorsa siteye \"ridicare personală din Voluntari\" (Voluntari'den teslim alma) yazdıralım.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
