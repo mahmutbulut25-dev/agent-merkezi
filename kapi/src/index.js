@@ -354,7 +354,12 @@ async function komutDevam(env) {
 async function komutOnaylar(env) {
   const d = await durumOzeti(env);
   if (!d.bekleyen_onaylar.length) return yaz(env, "Onay bekleyen iş yok. 👍");
-  for (const o of d.bekleyen_onaylar.slice(0, 10)) {
+  // En yeniler önce; hepsi tek listede görünsün, düğmeli kartlar en yeni 10 için gelsin.
+  const liste = [...d.bekleyen_onaylar].sort((a, b) => (b.zaman || 0) - (a.zaman || 0));
+  const saat = (z) => z ? new Date(z).toLocaleString("tr-TR", { timeZone: "Europe/Bucharest", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }) : "?";
+  await yaz(env, [`📥 Onay bekleyen ${liste.length} iş (en yeni önce):`, ...liste.map((o, i) => `${i + 1}. ${saat(o.zaman)} · ${o.baslik}`),
+    liste.length > 10 ? "\nDüğmeli kartlar en yeni 10 iş için geliyor." : ""].join("\n"));
+  for (const o of liste.slice(0, 10).reverse()) {
     const kayit = await onayGetir(env, o.id);
     if (kayit) await onayMesajiGonder(env, kayit, true);
   }
