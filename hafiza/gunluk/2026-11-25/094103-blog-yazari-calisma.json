@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-11-25 09:41",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "manuel",
+  "basarili": true,
+  "sure_sn": 73,
+  "rapor": "✅ AmbalajShop için 2 yazıyı onayınıza sundum (seviye 1, onay haftası).\n\n1. Blogger (Ghidul Ambalajelor): \"Kahve için karton bardak: hangi boyu seçmeli (4/7/8/12/16 oz)?\"\n   - Espresso, cappuccino ve latte için boy tablosu (oz→ml) var.\n   - Tek ve çift cidar farkı, kapak çapları (8 oz için 80 mm, 14–16 oz için 90 mm) ve stok hesabı örneği var. Örnek: günde 120 kahve × 7 gün ÷ 50 = 17 paket.\n   - 5 soru-cevap var.\n   - Marka adı sadece imza satırında geçiyor: \"Ghid realizat de echipa AmbalajShop.ro\". Mağazaya link yok, fiyat yok.\n2. Tumblr (Sfaturi de Ambalare): \"Kapak, bardağın ağız çapına göre seçilir.\"\n   - Kısa ipucu, uzun rehberle aynı metin değil.\n   - Link ve fiyat yok.\n\n⚠️ İki not:\n- Fiyatları yazıya koymadım. Katalogda 50'li set fiyatları şüpheli derecede düşük (ör. 4 oz için 4,55 RON), doğrulayamadım. Site sorumlusuna iletilmeli.\n- Çift cidarlı bardakta paket adedi katalogda tutarsız (20 mi 100 mü), o yüzden adet yazmadım.\n\nBu çalışmada yalnızca bu iki yazıyı yazdım. Blogger'da günlük sınır 1, bugünkü yazı da onda. WordPress sırası yarın.\n\nHer iki taslağı da onaylıyor musunuz, yoksa düzeltme ister misiniz?",
+  "onaylar": [
+    "AmbalajShop · Blogger · Kahve karton bardak boyu rehberi (4–16 oz) [08fe362d]",
+    "AmbalajShop · Tumblr · Bardak kapağı nasıl seçilir (çap) [486fc32c]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
