@@ -1,0 +1,9 @@
+{
+  "zaman": "2026-11-25",
+  "agent": "seo-analist",
+  "tur": "onay",
+  "onay_id": "5b597426",
+  "baslik": "Ferroshop: şirket kimlik şeması (Google + yapay zekâ için adres/telefon/saat)",
+  "icerik": "NEREYE: ferroshop.ro ana sayfa <head> içine (bir kez):\n\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"OnlineStore\",\n  \"name\": \"Ferroshop\",\n  \"legalName\": \"NOVAPAK AMBALAJE S.R.L.\",\n  \"url\": \"https://ferroshop.ro/\",\n  \"email\": \"office@ferroshop.ro\",\n  \"telephone\": \"+40749245152\",\n  \"vatID\": \"RO50775666\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"Șos. Afumați 96\",\n    \"addressLocality\": \"Voluntari\",\n    \"addressRegion\": \"Ilfov\",\n    \"postalCode\": \"077190\",\n    \"addressCountry\": \"RO\"\n  },\n  \"contactPoint\": [{\"@type\": \"ContactPoint\", \"telephone\": \"+40745305935\", \"contactType\": \"customer service\", \"areaServed\": \"RO\", \"availableLanguage\": \"ro\"}],\n  \"hoursAvailable\": {\"@type\": \"OpeningHoursSpecification\", \"dayOfWeek\": [\"Monday\",\"Tue",
+  "karar": "onaylandi"
+}
