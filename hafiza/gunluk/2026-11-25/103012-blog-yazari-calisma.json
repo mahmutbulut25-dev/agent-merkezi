@@ -1,0 +1,18 @@
+{
+  "zaman": "2026-11-25 10:30",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop (patron: bugun butun bloglar paylasilsin. Blogger ve Tumblr bugun yayinlandi, tekrar yazma. Sadece WordPress (horecalazi.wordpress.com, HoReCa konusu) icin 1 uzun yazi yaz ve onaya sun)",
+  "kaynak": "manuel",
+  "basarili": true,
+  "sure_sn": 119,
+  "rapor": "📝 AmbalajShop'un WordPress yazısı onaya hazır: horecalazi.wordpress.com için pizzacı ve fast-food paket servis kutuları rehberi.\n\n- **Konu:** Paket servis için hangi kutu? Pizza 32/45/50 cm, burger S/M/L/DL, patates kutusu, menü kutusu.\n- **İçerik:** Katalogdaki gerçek ölçülerden 3 tablo var: kutu türleri, pizza çapına göre kutu ve burger boyutları. Ayrıca stok hesabı formülü ve örneği, logo baskısı ipuçları, gıda teması için Reg. (CE) 1935/2004 notu ve 4 soruluk SSS var. Uzunluk 900 kelime sınırının üstünde (yaklaşık 1300 olarak tahmin ettim, Bash reddedildiği için sayamadım).\n- **Kurallar:** Fiyat, RON ve lei yok, mağazaya link yok. AmbalajShop.ro adı sonda \"Unde găsești\" paragrafında düz metin geçiyor. \"Ghid realizat de echipa AmbalajShop.ro\" imzası ve \"Actualizat: 25 noiembrie 2026\" satırı var.\n- **Doğrulanamayanlar:** Patates kutusu ölçüsü ve logolu kutu üretim süresi katalogda yok. Metinde \"belirtilmemiş, sayfadan kontrol et\" diye yazdım.\n- **Tahminler:** Pizza çapı→kutu tablosu \"kutu pizzadan 2-3 cm büyük olsun\" kuralından hesaplandı, metinde \"orientativ\" yazıyor. Aynı şekilde burger boyutlarının kullanım önerileri de metinde \"orientativ\" diye geçiyor ve \"kutuyla dene\" deniyor. 40 pizza/gün örneği de uydurma bir hesap örneği, pazar verisi değil.\n- **Dosyalar:** Onay `calisma/cikti/onaylar/wordpress-ambalajshop-cutii-livrare-horeca.json` dosyasında. Taslak `hafiza/blog-yazari/taslaklar/` altında .html olarak duruyor. `yazilanlar.jsonl`'a satır ekledim.\n\nBlogger ve Tumblr'a dokunmadım, bugün yayınlanmışlardı.\n\nBu yazıyı onaylıyor musunuz, yoksa düzeltme istiyor musunuz?",
+  "onaylar": [
+    "AmbalajShop · WordPress · Pizzacı/fast-food için paket servis kutuları rehberi [dbd15dbc]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
