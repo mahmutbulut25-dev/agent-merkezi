@@ -225,6 +225,10 @@ async function telegramIsle(env, g, koken = "") {
         if (!koken) return yaz(env, "⚠️ Kapı adresi bulunamadı.");
         return yaz(env, await kontrolMesaji(env, koken, await blogAgiGetir(env)));
       }
+      case "/temizle": {
+        const n = await eskiOnaylariTemizle(env, 2);
+        return yaz(env, n ? `🧹 2 saatten eski ${n} bekleyen iş kuyruktan kaldırıldı ve kartları silindi (yayınlanmayacaklar).` : "🧹 Temizlenecek eski iş yok.");
+      }
       case "/tekrar_dene": return komutTekrarDene(env);
       case "/agentlar": return komutAgentlar(env);
       case "/calistir": return komutCalistir(env, arguman);
@@ -322,6 +326,7 @@ const YARDIM_METNI = [
   "/bloglari_bagla — 9 blogun otomatik yayın izinlerini ver (bir kere)",
   "/bloglari_kontrol — blog bağlantıları doğru hesapla mı, yayın yapabilir mi kontrol et",
   "/tekrar_dene — onayladığın ama hata alan işleri (ör. blog yayını) aynı içerikle yeniden uygula",
+  "/temizle — 2 saatten eski bekleyen onayları kuyruktan kaldır (20 saati geçenler zaten kendiliğinden kalkar)",
 ].join("\n");
 
 async function komutDurum(env) {
@@ -401,6 +406,8 @@ async function dugmeIsle(env, cq) {
   if (!kayit) return cevapla("Bu onayın süresi dolmuş.");
   if (kayit.durum === "planlandi" && karar === "h") {
     kayit.durum = "reddedildi";
+    if (cq.message && !(kayit.mesajlar || []).includes(cq.message.message_id)) kayit.mesajlar = [...(kayit.mesajlar || []), cq.message.message_id];
+    await kartlariSil(env, kayit);
     await onayKaydet(env, kayit);
     await env.KV.delete(`plan:${id}`);
     await dagit(env, "onay-sonucu", { onay_id: id, karar: "hayir" });
@@ -410,12 +417,13 @@ async function dugmeIsle(env, cq) {
   if ((await durumGetir(env)).durduruldu && karar === "e") return cevapla("Sistem durdurulmuş. Önce DEVAM yazın.");
 
   const mesaj = cq.message;
-  const dugmeleriKaldir = async (etiket) => {
-    if (!mesaj) return;
-    await tg(env, "editMessageReplyMarkup", {
-      chat_id: mesaj.chat.id, message_id: mesaj.message_id,
-      reply_markup: { inline_keyboard: [[{ text: etiket, callback_data: "x|0|0" }]] },
-    });
+  // Karar verilen işin kartı sohbetten kalkar (sonuç ayrıca "Uygulandı" mesajıyla gelir).
+  const dugmeleriKaldir = async () => {
+    if (mesaj && !(kayit.mesajlar || []).includes(mesaj.message_id)) {
+      kayit.mesajlar = [...(kayit.mesajlar || []), mesaj.message_id];
+    }
+    await kartlariSil(env, kayit);
+    await onayKaydet(env, kayit);
   };
 
   if (karar === "e" && kayit.paylasim_saati) {
@@ -426,15 +434,9 @@ async function dugmeIsle(env, cq) {
       kayit.plan = { tarih: z.tarih, saat: kayit.paylasim_saati };
       await onayKaydet(env, kayit);
       await env.KV.put(`plan:${id}`, "1", { metadata: kayit.plan, expirationTtl: 3 * 86400 });
-      if (mesaj) {
-        await tg(env, "editMessageReplyMarkup", {
-          chat_id: mesaj.chat.id, message_id: mesaj.message_id,
-          reply_markup: { inline_keyboard: [[
-            { text: `⏰ ${kayit.paylasim_saati}'da paylaşılacak`, callback_data: "x|0|0" },
-            { text: "❌ Vazgeç", callback_data: `o|${id}|h` },
-          ]] },
-        });
-      }
+      if (mesaj && !(kayit.mesajlar || []).includes(mesaj.message_id)) kayit.mesajlar = [...(kayit.mesajlar || []), mesaj.message_id];
+      await planSatiriBirak(env, kayit);
+      await onayKaydet(env, kayit);
       return cevapla(`${kayit.paylasim_saati}'da paylaşılacak`);
     }
   }
@@ -447,21 +449,21 @@ async function dugmeIsle(env, cq) {
       await onayKaydet(env, kayit);
       return cevapla("GitHub'a ulaşılamadı, tekrar deneyin.");
     }
-    await dugmeleriKaldir("✅ Onaylandı — uygulanıyor");
+    await dugmeleriKaldir();
     return cevapla("Onaylandı");
   }
   if (karar === "h") {
     kayit.durum = "reddedildi";
     await onayKaydet(env, kayit);
     await dagit(env, "onay-sonucu", { onay_id: id, karar: "hayir" });
-    await dugmeleriKaldir("❌ İptal edildi");
+    await dugmeleriKaldir();
     return cevapla("İptal edildi");
   }
   if (karar === "d") {
     kayit.durum = "duzeltme_bekliyor";
     await onayKaydet(env, kayit);
     await env.KV.put("duzeltme_bekleyen", id, { expirationTtl: 86400 });
-    await dugmeleriKaldir("✏️ Düzeltme bekleniyor");
+    await dugmeleriKaldir();
     await yaz(env, "✏️ Ne değişsin? Bir sonraki mesajınız düzeltme notu olarak iletilecek. (Vazgeçmek için /iptal)");
     return cevapla("Notunuzu yazın");
   }
@@ -507,10 +509,53 @@ async function onayMesajiGonder(env, kayit, hatirlatma) {
     { text: "✏️ Düzelt", callback_data: `o|${kayit.id}|d` },
     { text: "❌ İptal", callback_data: `o|${kayit.id}|h` },
   ]] };
+  await kartlariSil(env, kayit); // aynı işin eski kartı (hatırlatma/listeleme) sohbette ikinci kez durmasın
+  const ids = [];
   if (kayit.foto_url) {
-    await tg(env, "sendPhoto", { chat_id: env.TELEGRAM_CHAT_ID, photo: kayit.foto_url, caption: kisalt(kayit.baslik, 900) });
+    const f = await tg(env, "sendPhoto", { chat_id: env.TELEGRAM_CHAT_ID, photo: kayit.foto_url, caption: kisalt(kayit.baslik, 900) });
+    if (f && f.result && f.result.message_id) ids.push(f.result.message_id);
   }
-  await tg(env, "sendMessage", { chat_id: env.TELEGRAM_CHAT_ID, text: metin, parse_mode: "HTML", reply_markup: klavye, disable_web_page_preview: true });
+  const m = await tg(env, "sendMessage", { chat_id: env.TELEGRAM_CHAT_ID, text: metin, parse_mode: "HTML", reply_markup: klavye, disable_web_page_preview: true });
+  if (m && m.result && m.result.message_id) ids.push(m.result.message_id);
+  kayit.mesajlar = ids;
+  await onayKaydet(env, kayit);
+}
+
+// Sohbeti temiz tutmak için: karar verilen / süresi dolan işin kartlarını siler.
+async function kartlariSil(env, kayit) {
+  for (const mid of kayit.mesajlar || []) {
+    await tg(env, "deleteMessage", { chat_id: env.TELEGRAM_CHAT_ID, message_id: mid });
+  }
+  kayit.mesajlar = [];
+}
+
+// Planlanan paylaşım: büyük kart yerine tek satır + Vazgeç düğmesi kalır.
+async function planSatiriBirak(env, kayit) {
+  await kartlariSil(env, kayit);
+  const m = await tg(env, "sendMessage", {
+    chat_id: env.TELEGRAM_CHAT_ID, text: `⏰ ${kayit.paylasim_saati}'da paylaşılacak: ${kayit.baslik}`,
+    reply_markup: { inline_keyboard: [[{ text: "❌ Vazgeç", callback_data: `o|${kayit.id}|h` }]] },
+  });
+  if (m && m.result && m.result.message_id) kayit.mesajlar = [m.result.message_id];
+}
+
+// Bekleyen iş belli bir süreden eskiyse kuyruktan düşer (eski görsel/fiyat yayına çıkmasın, sohbet şişmesin).
+const ONAY_ZAMAN_ASIMI_SAAT = 20;
+async function eskiOnaylariTemizle(env, saat = ONAY_ZAMAN_ASIMI_SAAT) {
+  const sinir = Date.now() - saat * 3600 * 1000;
+  const liste = await env.KV.list({ prefix: "onay:" });
+  let sayi = 0;
+  for (const k of liste.keys) {
+    const md = k.metadata || {};
+    if (md.durum !== "bekliyor" || !md.zaman || md.zaman > sinir) continue;
+    const kayit = await onayGetir(env, k.name.slice(5));
+    if (!kayit || kayit.durum !== "bekliyor") continue;
+    await kartlariSil(env, kayit);
+    kayit.durum = "suresi_doldu";
+    await onayKaydet(env, kayit);
+    sayi++;
+  }
+  return sayi;
 }
 
 // Patronun ONAYLADIĞI ama uygulanırken hata alan işleri (ör. blog bağlantısı düzeltildikten sonra) aynı içerikle
@@ -601,6 +646,7 @@ export async function saatTiki(env, simdi) {
       const kayit = await onayGetir(env, id);
       if (!kayit || kayit.durum !== "planlandi") { await env.KV.delete(k.name); continue; }
       kayit.durum = "onaylandi";
+      await kartlariSil(env, kayit);
       await onayKaydet(env, kayit);
       if (await dagit(env, "onay-sonucu", { onay_id: id, karar: "evet" })) {
         await env.KV.delete(k.name);
@@ -611,6 +657,8 @@ export async function saatTiki(env, simdi) {
       }
     }
   }
+
+  try { await eskiOnaylariTemizle(env); } catch (e) { /* temizlik başarısız olsa da takvim çalışsın */ }
 
   for (const [ad, a] of Object.entries(kayit.agents || {})) {
     if (!a.aktif) continue;

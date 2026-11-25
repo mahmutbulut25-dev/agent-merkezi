@@ -659,7 +659,15 @@ def ciktilari_isle(ad: str, a: dict, kapi, durum) -> dict:
     return s
 
 
+KISA_RAPORLU = {"blog-yazari", "sosyal-medya"}  # işleri zaten onay kartıyla gelir; uzun rapor sohbeti doldurur
+
+
 def rapor_hazirla(ad, a, rapor, c, notlar, basarili) -> str:
+    if ad in KISA_RAPORLU and basarili and not c["hatalar"] and not c["eylemler"]:
+        if c["onaylar"]:
+            return "\n".join([f"📥 {a['ad']}: {len(c['onaylar'])} iş onaya geldi; Onayınıza sunuldu, kartlar aşağıda."] + notlar)
+        uyari = [s for s in rapor.splitlines() if s.strip().startswith("⚠️")][:2]
+        return "\n".join([f"🤖 {a['ad']}: bugün onaya iş çıkmadı."] + uyari + notlar)
     ikon = "🧭" if ad == "yonetici" else ("🤖" if basarili else "❌")
     p = [f"{ikon} {a['ad']}", "", rapor]
     if c["onaylar"]:

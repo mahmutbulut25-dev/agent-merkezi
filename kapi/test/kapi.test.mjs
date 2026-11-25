@@ -329,3 +329,25 @@ test("/tekrar_dene sadece onaylanıp hata alan işleri yeniden uygular", async (
   assert.equal(JSON.parse(await env.KV.get("onay:aaaaaaaa")).durum, "onaylandi");
   assert.equal(JSON.parse(await env.KV.get("onay:bbbbbbbb")).durum, "bekliyor");
 });
+
+test("karar verilen onayın kartı sohbetten silinir", async () => {
+  const env = ortam();
+  const id = await onayOlustur(env);
+  assert.deepEqual(JSON.parse(await env.KV.get(`onay:${id}`)).mesajlar, [1, 1]); // foto + metin
+  await telegramGonder(env, dugme(id, "h"));
+  const silinen = telegramlar().filter((t) => t.url.endsWith("/deleteMessage")).map((t) => t.govde.message_id);
+  assert.ok(silinen.includes(1) && silinen.includes(9));
+  assert.deepEqual(JSON.parse(await env.KV.get(`onay:${id}`)).mesajlar, []);
+});
+
+test("/temizle eski bekleyenleri kaldırır, yenilere dokunmaz", async () => {
+  const env = ortam();
+  const eski = Date.now() - 5 * 3600 * 1000;
+  await env.KV.put("onay:aaaaaaaa", JSON.stringify({ id: "aaaaaaaa", baslik: "E", durum: "bekliyor", zaman: eski, mesajlar: [77] }),
+    { metadata: { durum: "bekliyor", baslik: "E", zaman: eski } });
+  const yeni = await onayOlustur(env);
+  await telegramGonder(env, mesaj("/temizle"));
+  assert.equal(JSON.parse(await env.KV.get("onay:aaaaaaaa")).durum, "suresi_doldu");
+  assert.equal(JSON.parse(await env.KV.get(`onay:${yeni}`)).durum, "bekliyor");
+  assert.ok(telegramlar().some((t) => t.url.endsWith("/deleteMessage") && t.govde.message_id === 77));
+});
