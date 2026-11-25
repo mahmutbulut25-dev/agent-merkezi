@@ -349,7 +349,10 @@ def kaydet_ve_gonder(mesaj: str, yollar: list[str]) -> bool:
     for deneme in range(4):
         if git("push", kontrol=False).returncode == 0:
             return True
-        git("pull", "--rebase", "--autostash", kontrol=False)
+        if git("pull", "--rebase", "--autostash", kontrol=False).returncode != 0:
+            # Çakışma: yarım kalan rebase'i geri al ki sonraki deneme temiz başlasın (jsonl dosyaları .gitattributes
+            # ile "union" birleşir; buraya düşen gerçek bir çakışmadır).
+            git("rebase", "--abort", kontrol=False)
         time.sleep(2 + deneme * 3)
     return False
 

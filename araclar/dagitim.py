@@ -14,9 +14,10 @@ Hesap bilgileri SADECE GitHub Secrets'taki KANAL_HESAPLAR (JSON) içindedir; age
 Bir kanal bu JSON'da yoksa o marka için "bağlı değil" sayılır: agent'a hiç sunulmaz, eylemi reddedilir.
 
 Kurallar (patron kararları, 24-25 Kasım 2026):
-- Bloglar (blogger, wordpress, tumblr) sadece BİLGİLENDİRİCİ; mağazaya doğrudan link YOK, marka adı en fazla doğal
-  bir cümlede geçer. Sosyal kanallarda (telegram, bluesky, threads) ürün linki normaldir.
-- Fiyat yazılacaksa urun_link zorunlu → Ürün Bilgi Bekçisi o ürünün verisiyle doğrular. urun_link yoksa metinde fiyat olamaz.
+- Bloglar (blogger, wordpress, tumblr) sadece BİLGİLENDİRİCİ; mağazaya doğrudan link YOK ama site adı düz metin
+  olarak geçer (okur ürünü nereden bulacağını bilir). Blogger/WordPress en az 900, Tumblr en az 300 kelime. Sosyal kanallarda (telegram, bluesky, threads) ürün linki normaldir.
+- BLOGLARDA FİYAT KESİNLİKLE YOK (patron kararı 25 Kasım 2026): ürün bilgisi olabilir, fiyat/tutar olamaz.
+- Sosyal kanallarda fiyat yazılacaksa urun_link zorunlu → Ürün Bilgi Bekçisi o ürünün verisiyle doğrular.
 - Her kanalın günlük sınırı var (spam sayılmamak için); aşılırsa eylem reddedilir.
 
 Komut satırı:  python3 araclar/dagitim.py --durum   → calisma/veri/kanallar-durum.json (agent'lar okur, sır içermez)
@@ -40,14 +41,14 @@ KANALLAR: dict[str, dict] = {
     "telegram_kanal": {"ad": "Telegram kanalı", "tip": "sosyal", "max_metin": 1000, "gunluk": 3, "link": True},
     "bluesky": {"ad": "Bluesky", "tip": "sosyal", "max_metin": 300, "gunluk": 4, "link": True},
     "threads": {"ad": "Threads", "tip": "sosyal", "max_metin": 500, "gunluk": 3, "link": True},
-    "tumblr": {"ad": "Tumblr", "tip": "blog", "max_metin": 20000, "min_kelime": 150, "gunluk": 2, "link": False},
-    "blogger": {"ad": "Blogger", "tip": "blog", "max_metin": 60000, "min_kelime": 500, "gunluk": 1, "link": False},
-    "wordpress": {"ad": "WordPress.com", "tip": "blog", "max_metin": 60000, "min_kelime": 500, "gunluk": 1,
+    "tumblr": {"ad": "Tumblr", "tip": "blog", "max_metin": 20000, "min_kelime": 300, "gunluk": 2, "link": False},
+    "blogger": {"ad": "Blogger", "tip": "blog", "max_metin": 60000, "min_kelime": 900, "gunluk": 1, "link": False},
+    "wordpress": {"ad": "WordPress.com", "tip": "blog", "max_metin": 60000, "min_kelime": 900, "gunluk": 1,
                   "link": False},
 }
 
 YASAK_HTML = re.compile(r"<\s*(script|iframe|object|embed|form|style|meta|link)\b", re.I)
-FIYAT = re.compile(r"\d[\d.,]*\s*(ron|lei|leu)\b|\b(ron|lei)\s*\d", re.I)
+FIYAT = re.compile(r"\d[\d.,]*\s*(ron|lei|leu|eur|euro|€|\$)(?![a-zăâîșț])|\b(ron|lei|eur)\s*\d|[€$]\s*\d", re.I)
 LINK = re.compile(r"https?://[^\s\"'<>)]+", re.I)
 
 
@@ -164,6 +165,12 @@ def dogrula(e: dict) -> list[str]:
         kendi = [u for u in linkler if any(_host(u).endswith(_host(m.get("site", ""))) for m in markalar.values())]
         if kendi:
             h.append("blog yazısında mağazalarımıza doğrudan link olmaz (patron kararı): " + ", ".join(kendi[:3]))
+        duz = (e.get("baslik") or "") + " " + re.sub(r"<[^>]+>", " ", metin)
+        if site and site.lower() not in duz.lower():
+            h.append(f"blog yazısında site adı ({site}) düz metin olarak geçmeli (okur ürünü nereden bulacağını bilsin)")
+        m = FIYAT.search(duz)
+        if m:
+            h.append(f"blog yazısında fiyat olmaz (patron kararı): '{m.group(0).strip()}'")
     else:
         yabanci = [u for u in linkler if _host(u) and not _host(u).endswith(site)]
         if yabanci:
@@ -181,7 +188,7 @@ def dogrula(e: dict) -> list[str]:
                  "foto_url": foto if foto else urun_link, "urun_foto": e.get("urun_foto") or urun_link,
                  "gorsel_yazilari": e.get("gorsel_yazilari") or []}
         h += urun_dogrula.kontrol(sahte)
-    elif FIYAT.search(re.sub(r"<[^>]+>", " ", metin)):
+    elif k["tip"] != "blog" and FIYAT.search(re.sub(r"<[^>]+>", " ", metin)):
         h.append("metinde fiyat var ama urun_link yok — fiyat sadece Bekçi'nin doğrulayabileceği bir ürünle yazılır")
     return h
 

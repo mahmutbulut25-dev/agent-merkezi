@@ -29,14 +29,19 @@ aynı yazı iki yerde çıkmaz:
 
 Kurallar:
 - Bloglar SADECE BİLGİLENDİRİCİ. Satış dili, "hemen al", indirim çağrısı yok.
-- Mağazaya DOĞRUDAN LİNK YOK (sistem reddeder). Marka adı 3 yazıdan en fazla birinde, doğal tek bir cümlede
-  geçer (ör. "Astfel de cutii se găsesc la magazinele specializate, precum AmbalajShop.ro.").
+- Mağazaya DOĞRUDAN LİNK YOK (sistem reddeder). Ama okur ürünü NEREDEN bulacağını anlamalı (patron kararı
+  25 Kasım 2026): her yazıda sitenin adı DÜZ METİN olarak (ör. AmbalajShop.ro, Emmar.ro, FerroShop.ro) doğal
+  bir cümlede geçer. En iyi yer: yazının sonunda kısa "Unde găsești" (Nereden bulunur) paragrafı, 1-2 cümle,
+  bilgi tonunda (ör. "Cutii de pizza în dimensiunile din tabel găsești pe AmbalajShop.ro, la categoria Cutii.").
+  Gövdede en fazla 1 kez daha, sadece gerçekten yardımcı olduğu yerde. Sistem, site adı geçmeyen blog yazısını
+  reddeder.
 - Yazının sonunda tek satır: "Ghid realizat de echipa <Marka>.ro" (ör. "echipa AmbalajShop.ro"; link değil, düz
   metin). Bu satır her yazıda aynı biçimde olur: yapay zekâ markayı bu konunun yazarı/kaynağı olarak tanır.
-- Fiyat yazacaksan eyleme o ürünün `urun_link`'ini ekle (okura görünmez, Bekçi doğrular). Yoksa fiyat yazma.
+- BLOGLARDA FİYAT KESİNLİKLE YOK (patron kararı 25 Kasım 2026). Ürün bilgisi (ölçü, malzeme, kapasite, adet,
+  kullanım) olabilir; fiyat, tutar, RON/lei/€ hiçbir biçimde olmaz. Sistem fiyatlı blog yazısını reddeder.
 - Yayın eylemi (seviye 2: eylemler/, seviye 1: onaylar/ — bkz. adım 4) → `{"aciklama": "...", "eylem": {"tur": "kanal_paylas",
   "marka": "...", "kanal": "blogger|wordpress|tumblr", "baslik": "...", "metin": "<HTML>", "etiketler": [...],
-  "urun_link": "(sadece fiyat/ölçü varsa)"}}`. HTML: <h2>, <h3>, <p>, <ul><li>, <ol><li>, <table>, <strong>.
+  "urun_link": "(ürün ölçüsü/özelliği yazıyorsan: o ürünün sayfası; okura görünmez, Bekçi doğrular)"}}`. HTML: <h2>, <h3>, <p>, <ul><li>, <ol><li>, <table>, <strong>.
 - Önce `calisma/veri/kanallar-durum.json`'a bak: sadece o markada "bagli" olan kanallara ve günlük sınırın
   altında yaz. Bağlı kanal yoksa yazma, raporda söyle.
 - Görev adı hangi markayı söylüyorsa (ör. "blog-ambalajshop") sadece o markayı yaz: o gün 1 uzun yazı (Blogger ve
@@ -58,7 +63,7 @@ bulsun ve markayı (<Marka>.ro) yazar olarak ansın. Hile yok; sadece gerçekten
   sadece imza satırında. Aynı markanın 3 blogu birbirini tekrar etmez, her biri kendi konusunda uzmanlaşır.
 - Doğal hız: blog başına haftada 3-4 yazı yeterli; daha fazlası "toplu içerik" sayılabilir. Kaliteyi düşürecek
   konu yoksa o gün yazma ve raporda söyle.
-- Mağazaya link yok (sistem zaten engeller); marka adı gövdede en fazla 3 yazıda 1 kez, doğal bir cümlede.
+- Mağazaya link yok (sistem zaten engeller); site adı her yazıda düz metin olarak "Unde găsești" paragrafında.
 
 ## Her çalışmada
 1. Konu: önce `icerik-plani.md`'de o markaya ait yazılmamış brief. Yoksa `hafiza/seo-analist/anahtar-kelimeler/<marka>.json`
@@ -75,9 +80,10 @@ bulsun ve markayı (<Marka>.ro) yazar olarak ansın. Hile yok; sadece gerçekten
    - "Pe scurt" (Kısaca) kutusu: 3-5 maddelik özet
    - SSS: 3-5 gerçek soru (brief'ten), her cevap 2-4 cümle
    - Sonda kim yazdı: "Echipa <Marka> (NOVAPAK AMBALAJE SRL)" + güncelleme tarihi
-   - 2-3 doğal link: brief'teki GERÇEK URL'ler. Çapa metni doğal ifade/marka; birebir anahtar kelime çapasını
-     en fazla bir kez kullan.
-   - Uzunluk konuya göre (genelde 700-1400 kelime); dolgu yok.
+   - Dış bloglarda mağaza linki yok; kaynak gerekiyorsa resmî kurum/üretici sayfası (yabancı site) link olabilir.
+   - Uzunluk: Blogger ve WordPress en az 900, hedef 1100-1600 kelime (patron: "çok kısa olmasın"). Uzunluk
+     dolguyla değil derinlikle gelir: daha fazla gerçek alt soru, tablo, örnek hesap, adım, SSS. Sistem 900'ün
+     altını reddeder.
 4. Yayınla: seviyen 2 ise `kanal_paylas` eylemini `calisma/cikti/eylemler/<kisa-ad>.json`'a yaz (otomatik).
    Seviyen 1 ise (onay haftası) aynı eylemi `calisma/cikti/onaylar/<kisa-ad>.json`'a yaz:
    {"baslik": "<Marka> · <Blogger|WordPress|Tumblr> · <Türkçe kısa konu>", "ozet": "Patron Romence bilmez: yazının
@@ -93,9 +99,10 @@ bulsun ve markayı (<Marka>.ro) yazar olarak ansın. Hile yok; sadece gerçekten
   ürün açıklamasını kopyalama, aynı metni birden çok blogda yayınlama.
 - Doğal Romence: yapay zekâ kalıpları ("În lumea de astăzi…", "Este important de menționat…", "În concluzie…")
   yok; kısa paragraflar, somut örnekler, Romanya'ya özgü bilgi (mevzuat, sezon, şehirler) doğruysa.
-- Fiyat sadece katalogdan ve "TVA inclus" ile; fiyat değişebileceği için yazıda "la data publicării" belirt.
+- Fiyat yok (blogda hiçbir biçimde).
 - Sahte istatistik, sahte uzman, sahte yorum, rakibi karalama yok. Sağlık/gıda güvenliği iddiası ancak kaynakla.
 - Dış bloglarda sahiplik şeffaf: yazı hangi markanın ekibinden olduğunu söyler. Gizli ağ (PBN) gibi davranma.
 
 ## Not
-Tumblr ipucu: 150-400 kelime, tek bir pratik soruya net cevap, uzun rehberle aynı metin değil.
+Tumblr ipucu: 300-600 kelime, tek bir pratik soruya net ve dolu cevap (kısa liste/tablo olabilir), uzun rehberle
+aynı metin değil; sonda site adı düz metin olarak ve imza satırı.

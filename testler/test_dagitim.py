@@ -13,7 +13,7 @@ import yayincilar  # noqa: E402
 HESAP = {"ambalajshop": {"bluesky": {"handle": "a.bsky.social", "app_sifre": "x"},
                          "blogger": {"blog_id": "1", "client_id": "c", "client_secret": "s", "yenileme": "r"},
                          "telegram_kanal": {"kanal": "@ambalajshop_ro"}}}
-UZUN = "<h2>Ce dimensiune</h2>" + "<p>" + " ".join(["cuvant"] * 520) + "</p>"
+UZUN = "<h2>Ce dimensiune</h2>" + "<p>" + " ".join(["cuvant"] * 920) + "</p><p>Le găsești pe AmbalajShop.ro.</p>"
 
 
 @pytest.fixture(autouse=True)
@@ -131,7 +131,7 @@ def test_kapida_bagli_blog_kisa_omurlu_anahtarla_yayinlanir(monkeypatch):
     assert "wordpress" in dagitim.bagli_kanallar("emmar")
     gelen = {}
     monkeypatch.setitem(yayincilar.YAYINCILAR, "wordpress", lambda h, x: gelen.update(h) or "https://p.wordpress.com/x")
-    metin = "<h2>Decor</h2><p>" + " ".join(["idee"] * 520) + "</p>"
+    metin = "<h2>Decor</h2><p>" + " ".join(["idee"] * 920) + "</p><p>Idei găsești pe Emmar.ro.</p>"
     sonuc = uygula.uygula({"tur": "kanal_paylas", "marka": "emmar", "kanal": "wordpress", "baslik": "Idei de decor pentru masa", "metin": metin})
     assert "yayınlandı" in sonuc
     assert gelen == {"site": "petreceresidecor.wordpress.com", "token": "KISA"}
@@ -146,3 +146,14 @@ def test_kapi_ulasilamazsa_kanal_bagli_sayilmaz(monkeypatch):
     monkeypatch.setenv("KAPI_SECRET", "sir")
     monkeypatch.setattr(dagitim.o, "Kapi", BozukKapi)
     assert "blogger" not in dagitim.bagli_kanallar("emmar")
+
+
+def test_blogda_fiyat_ve_site_adsiz_yazi_reddedilir():
+    fiyatli = UZUN.replace("</p>", " Costă 99,23 RON.</p>", 1)
+    assert any("fiyat olmaz" in x for x in dagitim.dogrula(e(kanal="blogger", baslik="Ghid cutii pizza", metin=fiyatli)))
+    # urun_link verilse bile blogda fiyat olmaz
+    assert any("fiyat olmaz" in x for x in dagitim.dogrula(
+        e(kanal="blogger", baslik="Ghid cutii pizza", metin=fiyatli, urun_link="https://ambalajshop.ro/urun/x")))
+    sitesiz = UZUN.replace("AmbalajShop.ro", "magazine")
+    assert any("site adı" in x for x in dagitim.dogrula(e(kanal="blogger", baslik="Ghid cutii pizza", metin=sitesiz)))
+    assert dagitim.KANALLAR["tumblr"]["min_kelime"] >= 300 and dagitim.KANALLAR["blogger"]["min_kelime"] >= 900
