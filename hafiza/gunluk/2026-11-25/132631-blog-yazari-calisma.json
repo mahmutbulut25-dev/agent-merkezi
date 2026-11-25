@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-11-25 13:26",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop (sadece WordPress: sabah onaylanan 'Ce cutii iti trebuie pentru livrare la o pizzerie sau un fast-food' yazisi baglanti hatasiyla yanlis bloga gitti ve silindi. Ayni konuyu horecalazi.wordpress.com icin yeniden yazip onaya sun. Blogger/Tumblr yazma)",
+  "kaynak": "manuel",
+  "basarili": true,
+  "sure_sn": 127,
+  "rapor": "Düzeltmeler tamam. JSON'u doğrulayamadım, çünkü Bash yetkisi reddedildi. Dört düzeltme de tek satırlık metin üzerinde birebir eşleşmeyle yapıldı, bu yüzden yapı bozulmuş olmamalı.\n\n✅ `wordpress-ambalajshop-cutii-livrare-horeca.json` editör notlarına göre düzeltildi. Sadece o dosyaya dokundum.\n\n- Renk bilgisi: Beyaz seçeneği sadece pizza kutusunda var. 32 cm natur ve beyaz, 45 ve 50 cm beyaz. Burger ve menü kutuları sadece natur.\n- Logo tavsiyesi: Koyu/açık logo renk önerisini sadece pizza kutusuna bağladım. Burger ve menü kutuları için \"natur zeminde logonun nasıl göründüğünü kontrol et\" dedim.\n- SSS: \"în această sursă nu este precizat\" cümlesini \"depinde de furnizor și de cantitate, așa că confirmă-l la comandă\" diye değiştirdim.\n- Patates kutusu: \"nu sunt trecute în descrierea produsului\" cümlesi yerine, okura dönük \"dimensiunile diferă în funcție de model, măsoară o cutie de probă\" ifadesini koydum.\n- Fiyat ve mağaza linki yok. AmbalajShop.ro adı \"Unde găsești\" paragrafında düz metin olarak duruyor. Kelime sayısı yaklaşık 1300 ve 900 sınırının üstünde, ama sayımı çalıştıramadım.\n\n⚠️ `taslaklar/2026-11-25-ambalajshop-wordpress-cutii-livrare-pizzerie-fast-food.html` yedek dosyasını güncellemedim, çünkü editör sadece onay dosyasını işaret etmişti. Yedekte hâlâ eski ifadeler duruyor. İstersen onu da aynı şekilde düzeltirim.\n\nKarar: Düzeltilmiş yazıyı horecalazi.wordpress.com için onaylıyor musun?",
+  "onaylar": [
+    "AmbalajShop · WordPress · Pizzacı/fast-food paket servis kutuları rehberi (yeniden sunum) [c7dd52df]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
