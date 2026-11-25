@@ -95,12 +95,19 @@ def hesap_getir(marka: str, kanal: str) -> dict:
     if kanal not in KAPI_KANALLARI:
         raise RuntimeError(f"{kanal} hesabı yok")
     v = o.Kapi().kanal_jeton(marka, kanal)
-    ek = v.get("ek") or {}
+    # Hedef blog HER ZAMAN config/blog-agi.json'dan gelir (anahtarın kendi bilgisinden değil): anahtar yanlış siteye
+    # aitse yayın başka bir markanın bloguna gitmez, platform reddeder.
+    blog = (o.json_oku(o.KOK / "config" / "blog-agi.json", {}) or {}).get(marka, {}).get(kanal) or {}
+    host = re.sub(r"^https?://", "", str(blog.get("adres", ""))).strip("/")
+    if not host:
+        raise RuntimeError(f"{marka} {kanal} için config/blog-agi.json'da adres yok")
     if kanal == "blogger":
-        return {"blog_id": ek.get("blog_id", ""), "erisim": v["erisim"]}
+        if not blog.get("blog_id"):
+            raise RuntimeError(f"{marka} blogger blog_id yok")
+        return {"blog_id": str(blog["blog_id"]), "erisim": v["erisim"]}
     if kanal == "wordpress":
-        return {"site": ek.get("site", ""), "token": v["erisim"]}
-    return {"blog": ek.get("blog", ""), "token": v["erisim"]}
+        return {"site": host, "token": v["erisim"]}
+    return {"blog": host, "token": v["erisim"]}
 
 
 def _sayac_oku() -> dict:

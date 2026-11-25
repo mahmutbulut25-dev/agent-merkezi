@@ -144,6 +144,13 @@ export async function sahiplikKontrol(kanal, erisim, blog, v = {}) {
       return null;
     }
     if (kanal === "wordpress") {
+      // WordPress.com anahtarı tek bir siteye bağlıdır. Hangi siteye ait olduğunu sor; hedef değilse yanlış bağlantı.
+      const site = v.blog_id || (v.ek && v.ek.site) || "";
+      if (site) {
+        const s = await al(`https://public-api.wordpress.com/rest/v1.1/sites/${encodeURIComponent(site)}?fields=ID,URL`);
+        const gelen = hostAl((s.j || {}).URL || "");
+        if (s.ok && gelen && gelen !== hedef) return `Bu anahtar ${gelen} sitesine ait; beklenen ${hedef}. Doğru siteyi seçerek yeniden bağla.`;
+      }
       const gelen = hostAl(v.blog_url || "");
       if (v.blog_url && gelen !== hedef) return `İzin ${gelen} sitesi için verildi; beklenen ${hedef}.`;
       const { ok, j } = await al(`https://public-api.wordpress.com/rest/v1.1/sites/${hedef}?fields=ID,URL,capabilities`);
@@ -182,7 +189,7 @@ export async function kontrolMesaji(env, koken, blogAgi) {
         continue;
       }
       const j = await jetonVer(env, marka, kanal);
-      const hata = j.hata ? `anahtar alınamadı (${j.hata})` : await sahiplikKontrol(kanal, j.erisim, b, {});
+      const hata = j.hata ? `anahtar alınamadı (${j.hata})` : await sahiplikKontrol(kanal, j.erisim, b, { ek: j.ek });
       if (!hata) { satirlar.push(`✅ ${ad}`); continue; }
       sorun++;
       await env.KV.delete(`kanal:${marka}:${kanal}`);
