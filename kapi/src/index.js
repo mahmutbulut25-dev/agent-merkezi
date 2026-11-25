@@ -16,7 +16,7 @@
 //   GITHUB_REPO          : "kullanici/agent-merkezi"
 // ============================================================================
 
-import { baglan, geriDonus, bagliListe, jetonVer, baglantiMesaji, SAGLAYICILAR } from "./kanallar.js";
+import { baglan, geriDonus, bagliListe, jetonVer, baglantiMesaji, kontrolMesaji, SAGLAYICILAR } from "./kanallar.js";
 
 const TZ = "Europe/Bucharest";
 const GUN_KODLARI = { Sun: "paz", Mon: "pzt", Tue: "sal", Wed: "car", Thu: "per", Fri: "cum", Sat: "cmt" };
@@ -221,6 +221,10 @@ async function telegramIsle(env, g, koken = "") {
         if (!koken) return yaz(env, "⚠️ Kapı adresi bulunamadı.");
         return yaz(env, await baglantiMesaji(env, koken, await blogAgiGetir(env)));
       }
+      case "/bloglari_kontrol": {
+        if (!koken) return yaz(env, "⚠️ Kapı adresi bulunamadı.");
+        return yaz(env, await kontrolMesaji(env, koken, await blogAgiGetir(env)));
+      }
       case "/agentlar": return komutAgentlar(env);
       case "/calistir": return komutCalistir(env, arguman);
       case "/iptal": {
@@ -315,6 +319,7 @@ const YARDIM_METNI = [
   "/meta_kontrol — Facebook/Instagram bağlantısını paylaşmadan dene",
   "/feed_kontrol — sitelerin ürün listeleri okunabiliyor mu",
   "/bloglari_bagla — 9 blogun otomatik yayın izinlerini ver (bir kere)",
+  "/bloglari_kontrol — blog bağlantıları doğru hesapla mı, yayın yapabilir mi kontrol et",
 ].join("\n");
 
 async function komutDurum(env) {

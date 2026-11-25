@@ -100,6 +100,11 @@ export async function geriDonus(url, env, blogAgi, bildir) {
   if (g.k === "blogger" && !v.refresh_token) return sayfa("Blogger kalıcı izin vermedi", "Tekrar dene; izin ekranında bütün kutuları onayla.", 502);
 
   const blog = ((blogAgi || {})[g.m] || {})[g.k] || {};
+  // Doğru hesap mı? İzin, hedef blogun sahibi olmayan bir hesaptan geldiyse kaydetme (yayın 403 alır).
+  const sahiplik = await sahiplikKontrol(g.k, v.access_token, blog, v);
+  if (sahiplik) {
+    return sayfa(`${s.ad}: yanlış hesap`, `${esc(sahiplik)}<br><br>Tarayıcıda ${esc(String(blog.hesap || "").split(" ")[0] || "doğru")} hesabıyla giriş yapıp aynı bağlantıya tekrar tıkla.`, 409);
+  }
   const kayit = {
     marka: g.m, kanal: g.k, zaman: Date.now(),
     yenileme: v.refresh_token || "",
@@ -117,6 +122,75 @@ function ekBilgi(kanal, blog, v) {
   if (kanal === "blogger") return { blog_id: String(blog.blog_id || "") };
   if (kanal === "wordpress") return { site: String(v.blog_id || hostAl(v.blog_url) || hostAl(blog.adres)) };
   return { blog: hostAl(blog.adres) };
+}
+
+// --- Sahiplik kontrolü: izin veren hesap hedef bloga yazabiliyor mu? null = tamam, metin = sorun ----------------
+export async function sahiplikKontrol(kanal, erisim, blog, v = {}) {
+  const hedef = hostAl(blog.adres);
+  const al = async (u) => {
+    const r = await fetch(u, { headers: { Authorization: `Bearer ${erisim}`, Accept: "application/json" } });
+    return { ok: r.ok, durum: r.status, j: await r.json().catch(() => ({})) };
+  };
+  try {
+    if (kanal === "tumblr") {
+      const { ok, durum, j } = await al("https://api.tumblr.com/v2/user/info");
+      if (!ok) return `Tumblr hesap bilgisi okunamadı (${durum}).`;
+      const kul = (j.response || {}).user || {};
+      const bloglar = (kul.blogs || []).map((b) => hostAl(b.url) || `${b.name}.tumblr.com`);
+      if (!bloglar.includes(hedef)) {
+        return `Bu izin "${kul.name || "?"}" Tumblr hesabından geldi; ${hedef} bu hesabın blogları arasında yok (${bloglar.join(", ") || "blog yok"}).`;
+      }
+      return null;
+    }
+    if (kanal === "wordpress") {
+      const gelen = hostAl(v.blog_url || "");
+      if (v.blog_url && gelen !== hedef) return `İzin ${gelen} sitesi için verildi; beklenen ${hedef}.`;
+      const { ok, j } = await al(`https://public-api.wordpress.com/rest/v1.1/sites/${hedef}?fields=ID,URL,capabilities`);
+      if (!ok) return `WordPress sitesi bu hesapla açılamadı (${hedef}).`;
+      if (j.capabilities && j.capabilities.publish_posts === false) return `Bu hesabın ${hedef} sitesinde yayın yetkisi yok.`;
+      return null;
+    }
+    if (kanal === "blogger") {
+      const { ok, durum, j } = await al("https://www.googleapis.com/blogger/v3/users/self/blogs?fields=items(id,url)");
+      if (!ok) return `Blogger blog listesi okunamadı (${durum}).`;
+      const idler = (j.items || []).map((b) => String(b.id));
+      if (blog.blog_id && !idler.includes(String(blog.blog_id))) {
+        return `Bu Google hesabı ${hedef} blogunun yazarı değil (hesaptaki bloglar: ${(j.items || []).map((b) => hostAl(b.url)).join(", ") || "yok"}).`;
+      }
+      return null;
+    }
+  } catch (e) {
+    return `Kontrol yapılamadı: ${e && e.message ? e.message : e}`;
+  }
+  return null;
+}
+
+// Telegram /bloglari_kontrol: bağlı her blogu gerçek izinle dener; yanlış hesaptan bağlananları siler ve yeni bağlantı verir.
+export async function kontrolMesaji(env, koken, blogAgi) {
+  const bagli = await bagliListe(env);
+  const satirlar = ["🔎 Blog bağlantı kontrolü (yazı yayınlanmaz):", ""];
+  let sorun = 0;
+  for (const [marka, bloglar] of Object.entries(blogAgi || {})) {
+    if (marka.startsWith("_") || marka === "notlar" || typeof bloglar !== "object") continue;
+    for (const [kanal, b] of Object.entries(bloglar)) {
+      if (!SAGLAYICILAR[kanal]) continue;
+      const ad = `${marka} · ${SAGLAYICILAR[kanal].ad} (${hostAl(b.adres)})`;
+      if (!(bagli[marka] || []).includes(kanal)) {
+        sorun++;
+        satirlar.push(`❌ ${ad}: bağlı değil → ${await baglantiUret(env, koken, marka, kanal)}`);
+        continue;
+      }
+      const j = await jetonVer(env, marka, kanal);
+      const hata = j.hata ? `anahtar alınamadı (${j.hata})` : await sahiplikKontrol(kanal, j.erisim, b, {});
+      if (!hata) { satirlar.push(`✅ ${ad}`); continue; }
+      sorun++;
+      await env.KV.delete(`kanal:${marka}:${kanal}`);
+      const hesap = String(b.hesap || "").split(" ")[0];
+      satirlar.push(`❌ ${ad}: ${hata}`, `   ${hesap} hesabıyla giriş yapıp yeniden bağla → ${await baglantiUret(env, koken, marka, kanal)}`);
+    }
+  }
+  satirlar.push("", sorun ? `${sorun} blog yeniden bağlanmalı. Bağlantılar 48 saat geçerli.` : "Hepsi doğru hesapla bağlı, yayına hazır.");
+  return satirlar.join("\n");
 }
 
 // --- Çalıştırıcı uçları ----------------------------------------------------------

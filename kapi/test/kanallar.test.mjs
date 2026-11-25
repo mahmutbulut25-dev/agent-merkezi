@@ -21,8 +21,9 @@ const BLOG_AGI = {
   },
   notlar: ["..."],
 };
-let cagrilar, jetonCevabi;
+let cagrilar, jetonCevabi, tumblrKullanici, tumblrBlog;
 beforeEach(() => {
+  tumblrKullanici = "matiskutu"; tumblrBlog = "sfaturideambalare";
   cagrilar = [];
   jetonCevabi = { access_token: "ERISIM1", refresh_token: "YENILEME1", expires_in: 2520 };
   globalThis.fetch = async (url, init = {}) => {
@@ -30,6 +31,9 @@ beforeEach(() => {
     cagrilar.push({ url: u, govde: init.body ? String(init.body) : "" });
     if (u.includes("/contents/config/blog-agi.json")) return new Response(JSON.stringify(BLOG_AGI));
     if (u.includes("api.telegram.org")) return new Response(JSON.stringify({ ok: true }));
+    if (u.includes("api.tumblr.com/v2/user/info")) return new Response(JSON.stringify({ response: { user: { name: tumblrKullanici, blogs: [{ name: tumblrBlog, url: `https://${tumblrBlog}.tumblr.com/` }] } } }));
+    if (u.includes("blogger/v3/users/self/blogs")) return new Response(JSON.stringify({ items: [{ id: "363", url: "https://ghidulambalajelor.blogspot.com/" }] }));
+    if (u.includes("public-api.wordpress.com/rest/v1.1/sites/")) return new Response(JSON.stringify({ ID: 1, URL: "https://horecalazi.wordpress.com", capabilities: { publish_posts: true } }));
     if (u.includes("token")) return new Response(JSON.stringify(jetonCevabi), { status: jetonCevabi.access_token ? 200 : 400 });
     return new Response("{}", { status: 404 });
   };
@@ -145,4 +149,14 @@ test("gizlilik sayfası herkese açık HTML döner", async () => {
   const metin = await r.text();
   assert.match(metin, /NOVAPAK AMBALAJE SRL/);
   assert.match(metin, /Privacy policy/);
+});
+
+
+test("yanlış Tumblr hesabından gelen izin kaydedilmez, açıklayıcı sayfa döner", async () => {
+  const env = ortam();
+  tumblrKullanici = "baskasi"; tumblrBlog = "baska-blog";
+  const { r2 } = await bagla(env, "tumblr");
+  assert.equal(r2.status, 409);
+  assert.match(await r2.text(), /sfaturideambalare\.tumblr\.com bu hesabın blogları arasında yok/);
+  assert.equal(await env.KV.get("kanal:ambalajshop:tumblr"), null);
 });
