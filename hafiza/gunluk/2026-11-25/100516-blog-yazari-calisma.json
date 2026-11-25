@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-11-25 10:05",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop (son sunum: bugunku Blogger ve Tumblr taslaklarini hafiza/blog-yazari/taslaklar ve yazilanlar.jsonl'dan al, yeni editor kontrolu icin ayni icerikle yeniden onaya sun; yeni konu yazma)",
+  "kaynak": "manuel",
+  "basarili": true,
+  "sure_sn": 115,
+  "rapor": "AmbalajShop'un Blogger ve Tumblr taslakları editör kontrolü için yeniden onaya sunuldu. Metinleri baştan yazdım. Yeni konu eklemedim.\n\n⚠️ Eski onay dosyaları silinmişti. Taslak .md dosyasında da yalnızca özet vardı, tam metin yoktu. \"Aynı içerikle\" sunamadım. Aynı konu ve kapsamla katalog verisinden yeniden kurdum.\n\n- **Blogger:** \"Karton kahve bardağı boyutu nasıl seçilir (8/12/16 oz) ve hangi kapak uyar\". Yaklaşık 1100 kelime. İçinde oz→ml tablosu, bardak→kapak çapı tablosu (ø40/70/80/90 mm), manşon bilgisi, hesap örneği, 4 SSS ve kısa özet kutusu var.\n- **Tumblr:** \"Karton bardağa hangi kapak uyar\". Yaklaşık 380 kelime. İçinde kapak tablosu, sıcak/soğuk uyarısı, ipuçları ve hesap örneği var.\n- **Kurallar:** İkisinde de fiyat ve mağaza linki yok. AmbalajShop.ro \"Unde găsești\" paragrafında ve imza satırında düz metin geçiyor. \"Actualizat\" tarihi var.\n- **Doğrulama:** Bardak ve kapak ölçüleri katalogdan. oz→ml değerleri genel dönüşüm, metinde \"yaklaşık\" diye geçiyor. Katalogda 12 oz sıcak içecek kapak çapı doğrulanamadı. Metinde \"önce deneme al\" yazdım, çap vermedim.\n- **Kelime sayısı:** Bash reddedildiği için kelime sayılarını elle tahmin ettim. Blogger'da payım dar. Sistem 900'ün altını reddeder.\n- **Kayıt:** `yazilanlar.jsonl` güncellendi.\n\nOnay dosyaları: `blogger-pahare-carton-cafea.json` ve `tumblr-capac-pahar-carton.json`.",
+  "onaylar": [
+    "AmbalajShop · Blogger · Kahve kartonu bardak boyutu nasıl seçilir (editör kontrolü için yeniden sunum) [1403c23e]",
+    "AmbalajShop · Tumblr · Karton bardağa hangi kapak uyar (editör kontrolü için yeniden sunum) [0f4d172e]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
