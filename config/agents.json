@@ -124,24 +124,63 @@
     },
     "blog-yazari": {
       "ad": "Blog Yazarı",
-      "gorev": "SEO Uzmanı'nın brief'lerinden Romence, doğrulanmış, yapay zekânın kaynak göstereceği blog yazıları hazırlar (site blogu + dış bloglar).",
+      "gorev": "Dış blog ağına (Blogger, WordPress.com, Tumblr; her markaya 3 blog) her gün bilgilendirici Romence yazı yazar ve otomatik yayınlar.",
       "aktif": false,
-      "seviye": 1,
+      "seviye": 2,
       "egitim": "agents/blog-yazari/EGITIM.md",
       "model": "sonnet",
       "zaman_asimi_dk": 20,
       "bildir": "her-zaman",
       "ek_araclar": [
-        "WebSearch"
+        "WebSearch",
+        "WebFetch"
       ],
       "hazirlik": [
-        "python3 araclar/urun_listesi.py"
+        "python3 araclar/urun_listesi.py",
+        "python3 araclar/dagitim.py --kaynak"
       ],
       "takvim": [
         {
           "saat": "10:00",
-          "gunler": "pzt,sal,car,per,cum",
-          "gorev": "blog-taslagi"
+          "gunler": "her-gun",
+          "gorev": "blog-ambalajshop"
+        },
+        {
+          "saat": "10:30",
+          "gunler": "her-gun",
+          "gorev": "blog-emmar"
+        },
+        {
+          "saat": "11:15",
+          "gunler": "her-gun",
+          "gorev": "blog-ferroshop"
+        }
+      ]
+    },
+    "dagitim": {
+      "ad": "Dağıtım",
+      "gorev": "Onaylı ürün paylaşımlarını ve blog yazılarını Telegram kanalı, Bluesky ve Threads'e otomatik yayar.",
+      "aktif": false,
+      "seviye": 2,
+      "egitim": "agents/dagitim/EGITIM.md",
+      "model": "sonnet",
+      "zaman_asimi_dk": 12,
+      "bildir": "her-zaman",
+      "ek_araclar": [],
+      "hazirlik": [
+        "python3 araclar/urun_listesi.py",
+        "python3 araclar/dagitim.py --kaynak"
+      ],
+      "takvim": [
+        {
+          "saat": "12:15",
+          "gunler": "her-gun",
+          "gorev": "oglen-dagitim"
+        },
+        {
+          "saat": "18:15",
+          "gunler": "her-gun",
+          "gorev": "aksam-dagitim"
         }
       ]
     }

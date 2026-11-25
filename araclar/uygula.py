@@ -67,9 +67,22 @@ def _meta_uygula(e: dict) -> str:
     return f"{e['marka']}: " + ", ".join(sonuclar)
 
 
+# --- kanal_paylas: blog ve sosyal kanallara otomatik yayın (Telegram kanalı, Bluesky, Threads, Tumblr,
+#     Blogger, WordPress.com). Kurallar, sınırlar ve Bekçi kontrolü dagitim.py'de. ---
+def _kanal_dogrula(e: dict) -> list[str]:
+    import dagitim
+    return dagitim.dogrula(e)
+
+
+def _kanal_uygula(e: dict) -> str:
+    import dagitim
+    return dagitim.uygula(e)
+
+
 EYLEMLER = {
     "bilgi": (_bilgi_dogrula, _bilgi_uygula),
     "meta_paylas": (_meta_dogrula, _meta_uygula),
+    "kanal_paylas": (_kanal_dogrula, _kanal_uygula),
 }
 
 

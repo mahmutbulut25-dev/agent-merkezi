@@ -42,7 +42,10 @@ EYLEM_TURLERI = """  (meta_paylas taslağına ayrıca üst seviyede "gorsel_iste
 - {"tur": "meta_paylas", "marka": "ambalajshop|emmar|ferroshop", "platformlar": ["facebook", "instagram"], "metin": "Romence paylaşım metni (en fazla 2200 karakter, en fazla 5 hashtag)", "foto_url": "https://<markanın sitesi>/...", "urun_link": "https://<markanın sitesi>/<ürün sayfası>", "gorsel_yazilari": ["görsele yazılacak her metin parçası, tek tek"]}
   ⚠️ meta_paylas taslakları Ürün Bilgi Bekçisi'nden geçer: metindeki ve görsel yazılarındaki her sayı ve fiyat
   calisma/veri/katalog-<marka>.json içindeki o ürünün verisinde olmalı; yoksa taslak patrona gitmeden reddedilir.
-- {"tur": "bilgi"}   ← dış dünyada işlem yok; sadece onay kaydı (ör. blog taslağı onayı)"""
+- {"tur": "bilgi"}   ← dış dünyada işlem yok; sadece onay kaydı (ör. blog taslağı onayı)
+- {"tur": "kanal_paylas", "marka": "...", "kanal": "telegram_kanal|bluesky|threads|tumblr|blogger|wordpress", "metin": "Romence metin (blog kanallarında HTML: <h2>,<p>,<ul><li>,<table>)", "baslik": "blog kanallarında zorunlu", "foto_url": "https://... (isteğe bağlı)", "urun_link": "fiyat/ölçü yazıyorsan zorunlu: o ürünün sayfası", "etiketler": ["isteğe bağlı"]}
+  ⚠️ Sadece calisma/veri/kanallar-durum.json'da o marka için "bagli" görünen kanallara yaz; günlük sınırlara uy.
+  Blog kanallarında mağazaya link YOK. urun_link yoksa metinde fiyat OLAMAZ. Her kanala ayrı, o kanala özgü metin."""
 
 
 # ---------------------------------------------------------------------------

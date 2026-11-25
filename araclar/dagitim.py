@@ -1,0 +1,206 @@
+"""Çok kanallı dağıtım — kanal tanımları, bağlı hesaplar, günlük sınırlar, kurallar.
+
+Hesap bilgileri SADECE GitHub Secrets'taki KANAL_HESAPLAR (JSON) içindedir; agent'lar göremez:
+{
+  "ambalajshop": {
+    "telegram_kanal": {"kanal": "@ambalajshop_ro"},
+    "bluesky":  {"handle": "ambalajshop.bsky.social", "app_sifre": "xxxx-xxxx-xxxx-xxxx"},
+    "threads":  {"kullanici_id": "...", "token": "..."},
+    "tumblr":   {"blog": "ghidambalaje.tumblr.com", "token": "..."},
+    "blogger":  {"blog_id": "...", "client_id": "...", "client_secret": "...", "yenileme": "..."},
+    "wordpress":{"site": "ghidambalaje.wordpress.com", "token": "..."}
+  }
+}
+Bir kanal bu JSON'da yoksa o marka için "bağlı değil" sayılır: agent'a hiç sunulmaz, eylemi reddedilir.
+
+Kurallar (patron kararları, 24-25 Kasım 2026):
+- Bloglar (blogger, wordpress, tumblr) sadece BİLGİLENDİRİCİ; mağazaya doğrudan link YOK, marka adı en fazla doğal
+  bir cümlede geçer. Sosyal kanallarda (telegram, bluesky, threads) ürün linki normaldir.
+- Fiyat yazılacaksa urun_link zorunlu → Ürün Bilgi Bekçisi o ürünün verisiyle doğrular. urun_link yoksa metinde fiyat olamaz.
+- Her kanalın günlük sınırı var (spam sayılmamak için); aşılırsa eylem reddedilir.
+
+Komut satırı:  python3 araclar/dagitim.py --durum   → calisma/veri/kanallar-durum.json (agent'lar okur, sır içermez)
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import ortak as o  # noqa: E402
+
+SAYAC = o.HAFIZA / "dagitim" / "sayac.json"
+YAYINLAR = o.HAFIZA / "dagitim" / "yayinlar.jsonl"
+
+# tip: blog = uzun bilgi yazısı (başlık + HTML gövde) · sosyal = kısa metin
+KANALLAR: dict[str, dict] = {
+    "telegram_kanal": {"ad": "Telegram kanalı", "tip": "sosyal", "max_metin": 1000, "gunluk": 3, "link": True},
+    "bluesky": {"ad": "Bluesky", "tip": "sosyal", "max_metin": 300, "gunluk": 4, "link": True},
+    "threads": {"ad": "Threads", "tip": "sosyal", "max_metin": 500, "gunluk": 3, "link": True},
+    "tumblr": {"ad": "Tumblr", "tip": "blog", "max_metin": 20000, "min_kelime": 150, "gunluk": 2, "link": False},
+    "blogger": {"ad": "Blogger", "tip": "blog", "max_metin": 60000, "min_kelime": 500, "gunluk": 1, "link": False},
+    "wordpress": {"ad": "WordPress.com", "tip": "blog", "max_metin": 60000, "min_kelime": 500, "gunluk": 1,
+                  "link": False},
+}
+
+YASAK_HTML = re.compile(r"<\s*(script|iframe|object|embed|form|style|meta|link)\b", re.I)
+FIYAT = re.compile(r"\d[\d.,]*\s*(ron|lei|leu)\b|\b(ron|lei)\s*\d", re.I)
+LINK = re.compile(r"https?://[^\s\"'<>)]+", re.I)
+
+
+def hesaplar() -> dict:
+    ham = os.environ.get("KANAL_HESAPLAR", "").strip()
+    if not ham:
+        return {}
+    try:
+        v = json.loads(ham)
+        return v if isinstance(v, dict) else {}
+    except json.JSONDecodeError:
+        return {}
+
+
+def bagli_kanallar(marka: str) -> list[str]:
+    h = hesaplar().get(marka) or {}
+    return [k for k in KANALLAR if isinstance(h.get(k), dict) and h[k]]
+
+
+def _sayac_oku() -> dict:
+    return o.json_oku(SAYAC, {}) or {}
+
+
+def bugun_sayisi(marka: str, kanal: str) -> int:
+    return int(((_sayac_oku().get(o.simdi().date().isoformat()) or {}).get(marka) or {}).get(kanal, 0))
+
+
+def say(marka: str, kanal: str) -> None:
+    d = _sayac_oku()
+    gun = o.simdi().date().isoformat()
+    d = {gun: d.get(gun, {})}  # sadece bugünü tut
+    d[gun].setdefault(marka, {})
+    d[gun][marka][kanal] = d[gun][marka].get(kanal, 0) + 1
+    o.json_yaz(SAYAC, d)
+
+
+def _host(url: str) -> str:
+    m = re.match(r"https?://([^/]+)", url or "", re.I)
+    return (m.group(1).lower().removeprefix("www.") if m else "")
+
+
+def kelime_sayisi(metin: str) -> int:
+    return len(re.findall(r"\w+", re.sub(r"<[^>]+>", " ", metin or "")))
+
+
+def dogrula(e: dict) -> list[str]:
+    """kanal_paylas eyleminin kurallarını kontrol eder. Boş liste = geçti."""
+    h: list[str] = []
+    markalar = o.markalar_yukle()
+    marka, kanal = e.get("marka"), e.get("kanal")
+    if marka not in markalar:
+        return [f"bilinmeyen marka: {marka}"]
+    if not markalar[marka].get("aktif", True):
+        return [f"marka pasif: {marka}"]
+    if kanal not in KANALLAR:
+        return [f"bilinmeyen kanal: {kanal} (izinli: {', '.join(KANALLAR)})"]
+    k = KANALLAR[kanal]
+    if kanal not in bagli_kanallar(marka):
+        return [f"{k['ad']} bu marka için bağlı değil"]
+    if bugun_sayisi(marka, kanal) >= k["gunluk"]:
+        h.append(f"{k['ad']} günlük sınırı ({k['gunluk']}) doldu")
+
+    metin = e.get("metin")
+    if not isinstance(metin, str) or not metin.strip():
+        return h + ["metin boş"]
+    if len(metin) > k["max_metin"]:
+        h.append(f"metin {k['ad']} sınırını ({k['max_metin']} karakter) aşıyor")
+    if YASAK_HTML.search(metin):
+        h.append("metinde izin verilmeyen HTML etiketi var (script/iframe/form/style...)")
+
+    site = _host(markalar[marka].get("site", ""))
+    linkler = LINK.findall(metin)
+    if k["tip"] == "blog":
+        baslik = e.get("baslik")
+        if not isinstance(baslik, str) or not (10 <= len(baslik.strip()) <= 120):
+            h.append("blog yazısı için 10-120 karakterlik baslik zorunlu")
+        if kelime_sayisi(metin) < k.get("min_kelime", 0):
+            h.append(f"blog yazısı çok kısa (en az {k['min_kelime']} kelime)")
+        kendi = [u for u in linkler if any(_host(u).endswith(_host(m.get("site", ""))) for m in markalar.values())]
+        if kendi:
+            h.append("blog yazısında mağazalarımıza doğrudan link olmaz (patron kararı): " + ", ".join(kendi[:3]))
+    else:
+        yabanci = [u for u in linkler if _host(u) and not _host(u).endswith(site)]
+        if yabanci:
+            h.append("sosyal paylaşımda sadece markanın kendi sitesine link olabilir: " + ", ".join(yabanci[:3]))
+
+    foto = e.get("foto_url")
+    if foto and not str(foto).startswith("https://"):
+        h.append("foto_url https olmalı")
+
+    urun_link = str(e.get("urun_link") or "")
+    if urun_link:
+        import urun_dogrula
+        sahte = {"tur": "meta_paylas", "marka": marka, "urun_link": urun_link,
+                 "metin": (e.get("baslik") or "") + "\n" + re.sub(r"<[^>]+>", " ", metin),
+                 "foto_url": foto if foto else urun_link, "urun_foto": e.get("urun_foto") or urun_link,
+                 "gorsel_yazilari": e.get("gorsel_yazilari") or []}
+        h += urun_dogrula.kontrol(sahte)
+    elif FIYAT.search(re.sub(r"<[^>]+>", " ", metin)):
+        h.append("metinde fiyat var ama urun_link yok — fiyat sadece Bekçi'nin doğrulayabileceği bir ürünle yazılır")
+    return h
+
+
+def uygula(e: dict) -> str:
+    import yayincilar
+    hesap = hesaplar()[e["marka"]][e["kanal"]]
+    url = yayincilar.YAYINCILAR[e["kanal"]](hesap, e)
+    say(e["marka"], e["kanal"])
+    YAYINLAR.parent.mkdir(parents=True, exist_ok=True)
+    with YAYINLAR.open("a", encoding="utf-8") as f:
+        f.write(json.dumps({"zaman": o.simdi().isoformat(timespec="minutes"), "marka": e["marka"], "kanal": e["kanal"],
+                            "baslik": e.get("baslik", ""), "url": url, "urun_link": e.get("urun_link", ""),
+                            "ozet": yayincilar_ozet(e["metin"])}, ensure_ascii=False) + "\n")
+    return f"{KANALLAR[e['kanal']]['ad']} ({e['marka']}): yayınlandı {url}".strip()
+
+
+def yayincilar_ozet(metin: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", metin or "")).strip()[:200]
+
+
+def kaynak(gun_sayisi: int = 2) -> dict:
+    """Dağıtım için hammadde: son günlerde patronun onayladığı sosyal paylaşımlar + son yayınlar."""
+    from datetime import timedelta
+    bugun = o.simdi().date()
+    onayli = []
+    for i in range(gun_sayisi):
+        klasor = o.GUNLUK / (bugun - timedelta(days=i)).isoformat()
+        for f in sorted(klasor.glob("*-onay.json")):
+            d = o.json_oku(f, {}) or {}
+            if d.get("karar") == "onaylandi" and d.get("agent") in ("sosyal-medya", "blog-yazari"):
+                onayli.append({"agent": d["agent"], "baslik": d.get("baslik", ""), "icerik": str(d.get("icerik", ""))[:3000]})
+    son = []
+    if YAYINLAR.exists():
+        son = [json.loads(x) for x in YAYINLAR.read_text(encoding="utf-8").splitlines()[-60:] if x.strip()]
+    return {"onayli_paylasimlar": onayli, "son_yayinlar": son}
+
+
+def durum() -> dict:
+    """Agent'ların göreceği özet (sır içermez)."""
+    markalar = o.markalar_yukle()
+    return {
+        "kanallar": {k: {x: v[x] for x in ("ad", "tip", "max_metin", "gunluk", "link")} | (
+            {"min_kelime": v["min_kelime"]} if "min_kelime" in v else {}) for k, v in KANALLAR.items()},
+        "markalar": {m: {"bagli": bagli_kanallar(m),
+                         "bugun": {k: bugun_sayisi(m, k) for k in bagli_kanallar(m)}}
+                     for m, a in markalar.items() if a.get("aktif", True)},
+    }
+
+
+if __name__ == "__main__":
+    if "--kaynak" in sys.argv:
+        o.json_yaz(o.VERI / "dagitim-kaynak.json", kaynak())
+    if "--durum" in sys.argv or "--kaynak" in sys.argv:
+        d = durum()
+        o.json_yaz(o.VERI / "kanallar-durum.json", d)
+        print(json.dumps({m: v["bagli"] for m, v in d["markalar"].items()}, ensure_ascii=False))
