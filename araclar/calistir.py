@@ -262,6 +262,12 @@ def onay_sonucu(olay, kapi, durum) -> int:
         try:
             eylem = kayit.get("eylem") or {}
             if eylem.get("tur") == "meta_paylas":
+                # Eski taslak paylaşılmaz: görseli eski yöntemle yapılmış ya da fiyatı değişmiş olabilir (patron kuralı:
+                # bütün görseli ChatGPT çizer). Bir günden eski sosyal medya taslağı yeniden hazırlanmalı.
+                yas_saat = (time.time() * 1000 - float(kayit.get("zaman") or 0)) / 3_600_000
+                if kayit.get("zaman") and yas_saat > 20:
+                    raise RuntimeError(f"taslak {int(yas_saat)} saat önce hazırlanmış (eski görsel/fiyat olabilir); "
+                                       "paylaşılmadı. Sosyal Medya yarın güncel ChatGPT görseliyle yeniden hazırlar.")
                 # Paylaşımdan HEMEN önce sitenin o anki verisiyle son kontrol (fiyat değişmiş olabilir).
                 try:
                     katalog = urun_dogrula.canli_katalog(eylem.get("marka"))
