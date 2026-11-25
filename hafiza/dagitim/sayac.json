@@ -5,12 +5,13 @@
       "tumblr": 1
     },
     "ferroshop": {
-      "blogger": 1
+      "blogger": 1,
+      "tumblr": 1
     },
     "ambalajshop": {
       "blogger": 1,
       "tumblr": 1,
-      "wordpress": 1
+      "wordpress": 0
     }
   }
 }
