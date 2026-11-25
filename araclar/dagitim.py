@@ -160,8 +160,9 @@ def dogrula(e: dict) -> list[str]:
         baslik = e.get("baslik")
         if not isinstance(baslik, str) or not (10 <= len(baslik.strip()) <= 120):
             h.append("blog yazısı için 10-120 karakterlik baslik zorunlu")
-        if kelime_sayisi(metin) < k.get("min_kelime", 0):
-            h.append(f"blog yazısı çok kısa (en az {k['min_kelime']} kelime)")
+        n = kelime_sayisi(metin)
+        if n < k.get("min_kelime", 0):
+            h.append(f"blog yazısı çok kısa ({n} kelime; en az {k['min_kelime']} kelime)")
         kendi = [u for u in linkler if any(_host(u).endswith(_host(m.get("site", ""))) for m in markalar.values())]
         if kendi:
             h.append("blog yazısında mağazalarımıza doğrudan link olmaz (patron kararı): " + ", ".join(kendi[:3]))
@@ -181,6 +182,10 @@ def dogrula(e: dict) -> list[str]:
         h.append("foto_url https olmalı")
 
     urun_link = str(e.get("urun_link") or "")
+    if k["tip"] == "blog":
+        # Bloglar bilgi yazısıdır ve fiyat içermez (yukarıda reddedilir); genel bilgi sayıları (ml, mm, yönetmelik no)
+        # tek bir ürünün verisiyle karşılaştırılamaz. Ürün Bekçisi sosyal paylaşımlar içindir.
+        return h
     if urun_link:
         import urun_dogrula
         sahte = {"tur": "meta_paylas", "marka": marka, "urun_link": urun_link,
@@ -188,7 +193,7 @@ def dogrula(e: dict) -> list[str]:
                  "foto_url": foto if foto else urun_link, "urun_foto": e.get("urun_foto") or urun_link,
                  "gorsel_yazilari": e.get("gorsel_yazilari") or []}
         h += urun_dogrula.kontrol(sahte)
-    elif k["tip"] != "blog" and FIYAT.search(re.sub(r"<[^>]+>", " ", metin)):
+    elif FIYAT.search(re.sub(r"<[^>]+>", " ", metin)):
         h.append("metinde fiyat var ama urun_link yok — fiyat sadece Bekçi'nin doğrulayabileceği bir ürünle yazılır")
     return h
 

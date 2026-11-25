@@ -157,3 +157,9 @@ def test_blogda_fiyat_ve_site_adsiz_yazi_reddedilir():
     sitesiz = UZUN.replace("AmbalajShop.ro", "magazine")
     assert any("site adı" in x for x in dagitim.dogrula(e(kanal="blogger", baslik="Ghid cutii pizza", metin=sitesiz)))
     assert dagitim.KANALLAR["tumblr"]["min_kelime"] >= 300 and dagitim.KANALLAR["blogger"]["min_kelime"] >= 900
+
+
+def test_blogda_genel_bilgi_sayilari_urun_bekcisine_takilmaz():
+    metin = UZUN.replace("</p>", " Un pahar de 8 oz are 237 ml; vezi Regulamentul (CE) nr. 1935/2004.</p>", 1)
+    assert dagitim.dogrula(e(kanal="blogger", baslik="Ghid pahare carton", metin=metin,
+                             urun_link="https://ambalajshop.ro/urun/x")) == []

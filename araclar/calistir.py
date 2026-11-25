@@ -292,10 +292,11 @@ def bekci_on_kontrol() -> dict[str, list[str]]:
         except Exception as e:  # noqa: BLE001
             red[dosya.name] = [f"JSON okunamadı: {e}"]
             continue
-        if (eylem or {}).get("tur") != "meta_paylas":
+        if (eylem or {}).get("tur") not in ("meta_paylas", "kanal_paylas"):
             continue
         try:
             h = uygula.dogrula(eylem) + urun_dogrula.kontrol(eylem)
+            h = [x for x in h if "günlük sınırı" not in x]  # sınır düzeltmeyle çözülmez
         except Exception as e:  # noqa: BLE001
             h = [f"kontrol yapılamadı: {e}"]
         if h:
@@ -308,7 +309,9 @@ def bekci_duzeltme_istemi(red: dict[str, list[str]]) -> str:
                 "Ürün Bilgi Bekçisi (sabit kod) aşağıdaki taslakları REDDEDECEK. Sadece bu dosyaları düzelt, diğerlerine "
                 "dokunma. Kural: görsele ve metne giren her kelime/sayı ürünün başlığı, açıklaması, özellikleri, kategorisi "
                 "veya markanın onaylı metinlerinde geçmeli. Uymayan kelimeyi ürün verisindeki karşılığıyla değiştir ya da "
-                "çıkar; ürünü/fiyatı değiştirme. Bitince kısa Türkçe rapor ver."]
+                "çıkar; ürünü/fiyatı değiştirme. Blog yazısı (kanal_paylas) hatasıysa: kısa ise yeni gerçek bilgi, örnek, "
+                "tablo veya SSS ekleyerek uzat (dolgu yok, hedefin en az 150 kelime üstüne çık); fiyat varsa sil; site adı "
+                "eksikse sona düz metin 'Unde găsești' paragrafı ekle. Bitince kısa Türkçe rapor ver."]
     for d, h in red.items():
         satirlar.append(f"- calisma/cikti/onaylar/{d}:")
         satirlar += [f"    • {x}" for x in h]

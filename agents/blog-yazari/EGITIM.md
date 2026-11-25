@@ -40,8 +40,8 @@ Kurallar:
 - BLOGLARDA FİYAT KESİNLİKLE YOK (patron kararı 25 Kasım 2026). Ürün bilgisi (ölçü, malzeme, kapasite, adet,
   kullanım) olabilir; fiyat, tutar, RON/lei/€ hiçbir biçimde olmaz. Sistem fiyatlı blog yazısını reddeder.
 - Yayın eylemi (seviye 2: eylemler/, seviye 1: onaylar/ — bkz. adım 4) → `{"aciklama": "...", "eylem": {"tur": "kanal_paylas",
-  "marka": "...", "kanal": "blogger|wordpress|tumblr", "baslik": "...", "metin": "<HTML>", "etiketler": [...],
-  "urun_link": "(ürün ölçüsü/özelliği yazıyorsan: o ürünün sayfası; okura görünmez, Bekçi doğrular)"}}`. HTML: <h2>, <h3>, <p>, <ul><li>, <ol><li>, <table>, <strong>.
+  "marka": "...", "kanal": "blogger|wordpress|tumblr", "baslik": "...", "metin": "<HTML>", "etiketler": [...]}}`.
+  Ürün bilgisi (ölçü, malzeme, kapasite) SADECE katalogdan; genel bilgi güvenilir kaynaktan. Uydurma sayı yazma. HTML: <h2>, <h3>, <p>, <ul><li>, <ol><li>, <table>, <strong>.
 - Önce `calisma/veri/kanallar-durum.json`'a bak: sadece o markada "bagli" olan kanallara ve günlük sınırın
   altında yaz. Bağlı kanal yoksa yazma, raporda söyle.
 - Görev adı hangi markayı söylüyorsa (ör. "blog-ambalajshop") sadece o markayı yaz: o gün 1 uzun yazı (Blogger ve
