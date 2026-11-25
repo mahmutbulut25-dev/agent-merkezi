@@ -13,6 +13,7 @@ Her GitHub Actions işinde bu dosya çalışır. Sırası:
 from __future__ import annotations
 
 import json
+import re
 import os
 import shlex
 import shutil
@@ -178,6 +179,16 @@ def agent_calistir(ad, gorev, kaynak, kapi, durum, mesaj=None, duzeltme=None) ->
                           + "; ".join(f"{d}: {h[0]}" for d, h in red.items())[:500])
             if not duz["hata"] and duz["metin"].strip():
                 sonuc = duz
+    # Blog yazıları patrona gitmeden önce BAĞIMSIZ bir editörden geçer (yazanı kendi kendine notlandırmaz).
+    if not sonuc["hata"] and ad == "blog-yazari":
+        sorunlar = editor_kontrol()
+        if any(sorunlar.values()):
+            duz = claude_calistir(a, istem + "\n\n" + editor_duzeltme_istemi(sorunlar))
+            notlar.append("🔁 Editör ilk taslakta sorun buldu; yazar düzeltti.")
+            if not duz["hata"] and duz["metin"].strip():
+                sonuc = duz
+            sorunlar = editor_kontrol()
+        editor_notu_yaz(sorunlar)
     sure = round(time.time() - baslangic)
 
     geri_alinan = o.izinsiz_degisiklikleri_geri_al(izinli_yollar(ad))
@@ -304,6 +315,74 @@ def bekci_on_kontrol() -> dict[str, list[str]]:
     return red
 
 
+EDITOR = {"ad": "Blog Editörü", "egitim": "agents/blog-yazari/EDITOR.md", "model": "sonnet",
+          "zaman_asimi_dk": 8, "araclar": ["Read", "Glob", "Grep"]}
+
+
+def _blog_onaylari() -> list:
+    sonuc = []
+    for dosya in sorted((o.CIKTI / "onaylar").glob("*.json")):
+        try:
+            g = json.loads(dosya.read_text(encoding="utf-8"))
+        except Exception:  # noqa: BLE001
+            continue
+        e = g.get("eylem") or {}
+        if e.get("tur") == "kanal_paylas" and e.get("kanal") in ("blogger", "wordpress", "tumblr"):
+            sonuc.append((dosya, g, e))
+    return sonuc
+
+
+def editor_kontrol() -> dict[str, list[str]]:
+    """Her blog taslağını ayrı bir editör çağrısıyla denetler. {dosya: [sorunlar]} (boş liste = sorunsuz)."""
+    sonuc: dict[str, list[str]] = {}
+    for dosya, g, e in _blog_onaylari():
+        istem = (f"Marka: {e.get('marka')} · Kanal: {e.get('kanal')}\n"
+                 f"Katalog dosyası (ürün bilgisi kontrolü için): calisma/veri/katalog-{e.get('marka')}.json\n\n"
+                 f"BAŞLIK: {e.get('baslik', '')}\n\nMETİN (HTML):\n{e.get('metin', '')}\n\n"
+                 "Sadece JSON döndür: {\"sorunsuz\": true|false, \"sorunlar\": [\"Türkçe kısa madde\", ...]}")
+        r = claude_calistir(EDITOR, istem)
+        if r["hata"]:
+            sonuc[dosya.name] = ["editör kontrolü yapılamadı: " + r["metin"][:200]]
+            continue
+        m = re.search(r"\{.*\}", r["metin"], re.S)
+        try:
+            v = json.loads(m.group(0)) if m else {}
+        except ValueError:
+            v = {}
+        if not isinstance(v, dict) or "sorunsuz" not in v:
+            sonuc[dosya.name] = ["editör cevabı okunamadı"]
+            continue
+        sonuc[dosya.name] = [] if v.get("sorunsuz") else [str(x)[:300] for x in (v.get("sorunlar") or ["belirtilmemiş sorun"])][:8]
+    return sonuc
+
+
+def editor_duzeltme_istemi(sorunlar: dict[str, list[str]]) -> str:
+    satirlar = ["## EDİTÖR DÜZELTME TURU (çalıştırıcıdan)",
+                "Bağımsız editör aşağıdaki blog taslaklarında sorun buldu. Sadece bu dosyaları düzelt (aynı dosya adı), "
+                "diğerlerine dokunma. Kurallar aynı: fiyat yok, mağaza linki yok, site adı düz metin, uzunluk sınırı. "
+                "Bitince kısa Türkçe rapor ver."]
+    for d, h in sorunlar.items():
+        if h:
+            satirlar.append(f"- calisma/cikti/onaylar/{d}:")
+            satirlar += [f"    • {x}" for x in h]
+    return "\n".join(satirlar)
+
+
+def editor_notu_yaz(sorunlar: dict[str, list[str]]) -> None:
+    """Editörün kararını onay mesajının başına yazar; patron her yazıyı okumadan karar verebilsin."""
+    for dosya, g, e in _blog_onaylari():
+        h = sorunlar.get(dosya.name)
+        if h is None:
+            continue
+        if h:
+            not_ = "⚠️ EDİTÖR UYARISI — onaylamadan önce bak:\n• " + "\n• ".join(h)
+        else:
+            not_ = ("✅ Bütün kontrollerden geçti: sistem (fiyat yok, mağaza linki yok, site adı var, uzunluk tamam) "
+                    "+ bağımsız editör (bilgi doğruluğu, Romence, tutarlılık).")
+        g["ozet"] = not_ + "\n\n" + str(g.get("ozet", ""))
+        dosya.write_text(json.dumps(g, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
 def bekci_duzeltme_istemi(red: dict[str, list[str]]) -> str:
     satirlar = ["## OTOMATİK DÜZELTME TURU (çalıştırıcıdan)",
                 "Ürün Bilgi Bekçisi (sabit kod) aşağıdaki taslakları REDDEDECEK. Sadece bu dosyaları düzelt, diğerlerine "
@@ -405,7 +484,7 @@ def istem_olustur(ad, a, gorev, kaynak, mesaj, duzeltme, hazirlik_hatalari) -> s
 # ---------------------------------------------------------------------------
 def claude_calistir(a: dict, istem: str) -> dict:
     egitim = (o.KOK / a["egitim"]).read_text(encoding="utf-8")
-    araclar = ["Read", "Glob", "Grep", "Write", "Edit"] + list(a.get("ek_araclar") or [])
+    araclar = list(a.get("araclar") or (["Read", "Glob", "Grep", "Write", "Edit"] + list(a.get("ek_araclar") or [])))
     komut = [
         "claude", "-p",
         "--allowedTools", ",".join(araclar),
