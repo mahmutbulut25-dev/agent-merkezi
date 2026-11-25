@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-11-25 13:26",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "patron-mesaji",
+  "kaynak": "telegram",
+  "basarili": true,
+  "sure_sn": 19,
+  "rapor": "⚠️ Mesajını tam anlayamadım. \"/bloglari_kontrol\" komutunu blog durumu raporu olarak yorumladım. \"Bugünkü görsel\" ne demek, emin değilim.\n\nBugün blog tarafı (blog-yazari günlüklerinden):\n• Onaylanıp kaydedilen yazılar:\n  – Emmar: Blogger (hediye poşeti boyutu) ve Tumblr (kurdele)\n  – AmbalajShop: Blogger (karton bardak boyu), Tumblr (bardak kapağı) ve WordPress (pizzacı/fast-food kutuları)\n  – FerroShop: Blogger (alçıpan dübeli)\n• Sabahki ilk taslaklar yeni kurallar yüzünden iptal edildi: fiyat yok, site adı düz metin, en az 900 kelime. Yazılar bu kurallarla yeniden yazıldı.\n• 09:50 taslakları sistem kontrolüne takıldı. Kontrol düzeltildi ve taslaklar yeniden sunuldu.\n• Bazı Tumblr onaylarında \"onaylandı ama hata\" kaydı var. Sonradan yeniden sunuldu ve onaylandı.\n• Onay kuyruğunda 10 blog işi hâlâ \"bekliyor\" görünüyor. Çoğu, onaylanan yazıların eski sürümleri veya tekrarı gibi duruyor. Hangilerinin gerçekten yayında olduğunu bu kayıtlardan doğrulayamadım.\n• Henüz yazı yok veya doğrulanamadı: FerroShop WordPress ve Tumblr, Emmar WordPress. Kuyrukta bu üçü için bekleyen işler var.\n\nSorular:\n• \"Görsel\" derken blog yazılarının görsellerini mi, sosyal medya görselini mi, yoksa bugünkü blog özetini görsel olarak mı istiyorsun?\n• Kuyruktaki eski ve tekrar sayılabilecek blog onaylarını ayıklamamı ister misin?",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
