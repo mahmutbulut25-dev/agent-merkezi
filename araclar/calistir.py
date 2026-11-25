@@ -158,6 +158,10 @@ def agent_calistir(ad, gorev, kaynak, kapi, durum, mesaj=None, duzeltme=None) ->
     if ad == "blog-yazari" and kaynak == "takvim" and blog_bugun_yazildi(gorev):
         o.gunluk_yaz({"agent": ad, "tur": "atlandi", "gorev": gorev, "neden": "bu marka için bugün zaten yazıldı"})
         o.kaydet_ve_gonder(f"{ad}: atlandı ({gorev}: bugün zaten yazıldı)", ["hafiza"])
+        try:  # nöbetçi "bitirmedi" alarmı vermesin: atlanan iş de tamamlanmış sayılır
+            kapi.nabiz(ad, True, gorev, "bugün zaten yazıldı, atlandı")
+        except Exception as e:  # noqa: BLE001
+            print(f"nabız gönderilemedi: {e}", file=sys.stderr)
         return 0
 
     calisma_hazirla()
