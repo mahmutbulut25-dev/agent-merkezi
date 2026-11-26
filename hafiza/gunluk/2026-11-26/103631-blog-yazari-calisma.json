@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-11-26 10:36",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 335,
+  "rapor": "Editörün işaretlediği iki dosyayı da düzelttim. Başka dosyaya dokunmadım. JSON'ları düzenledikten sonra çalıştırıp doğrulayamadım, çünkü Bash bu oturumda reddedildi. Taslak .html dosyalarını da güncellemedim.\n\n⚠️ Taslak .html dosyaları, onay JSON'larından farklı kalmış olabilir. Sistem onaylanan JSON'daki metni yayınlıyor.\n\n**Blogger – Romanya suvenirleri**\n- Magnet ölçüleri katalogla uyumlu hale geldi. Tablo, SSS ve \"Pe scurt\" artık 6 × 6 cm ile 10 × 4 cm arasında, modele göre değişen ölçüler diyor. 8 × 6, 9 × 7 ve 10 × 4 cm örnekleri de var.\n- Girişteki \"orice plic\" iddiasını kaldırdım. Yerine \"magnet düz ve hafiftir, 26 cm seramik kaşıklık kutu ister\" yazdım.\n- \"mai ales\" hataları giderildi: \"mai deosebit\" ve \"mai îngrijit\" kullandım. Başlıktaki \"Ce cadou ales\" de düzeldi.\n- \"Unde găsești\" paragrafı: kategori adı katalogda var (\"Idei de cadouri > Suveniruri din România\"). İfadeyi \"categoria … subcategoria …\" olarak düzelttim.\n\n**Tumblr – Rakam balonları**\n- Renkleri katalogla eşledim. 35 cm için auriu, argintiu, roșu yazdım. 100 cm için auriu, argintiu, roșu, multicolor ve holografic bleu/roz yazdım. 70 cm yalnızca auriu. Girişte rengin boyuta göre değiştiğini belirttim.\n- 100 yaş (3 balon) maddesi ve örneği kaldırıldı.\n- Son cümle yeniden yazıldı. Paket 12 aynı balon içerir. İki farklı rakamlı yaş için iki paket gerekir.\n- Tumblr'da SSS ve \"Pe scurt\" bölümü eklemedim, bu platformda zorunlu değil.\n\nDüzeltilen iki yazı onay bekliyor. Onaylıyor musunuz?",
+  "onaylar": [
+    "Emmar · Blogger · Romanya suvenirleri: türler, ölçüler, ocasyona göre seçim [d881d784]",
+    "Emmar · Tumblr · Folyo rakam balonu hangi boyut (35/70/100 cm) [b505bb08]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
