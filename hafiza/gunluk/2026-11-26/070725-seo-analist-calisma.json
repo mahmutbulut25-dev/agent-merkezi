@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-11-26 07:07",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 205,
+  "rapor": "⚠️ Emmar'da üst üste 2. gün yeni arama kelimesi çıkmadı. Veritabanı Noel sezonunun ortasında 22 kelimede kalmış durumda. Yazılımcının arama başlangıç kelimelerine (tohumlarına) Noel kelimelerini eklemesi gerekiyor.\n\nBugün 2 onay hazırladım: AmbalajShop'un logolu kutu sayfaları ve Ferroshop'un barkod şeması. Search Console bağlı olmadığı için sıralama verisi yok.\n\nAmbalajShop (30 yeni kelime)\n🔑 \"cutii personalizate bucuresti / cu logo\" (logolu kutu, Bükreş) en değerli kelime. Logolu pizza, burger ve menü kutusu ile logolu poşet bizde var. Ama sayfa başlıklarında \"cu logo\" (logolu) ifadesi geçmiyor.\n🔎 Arama sonuçlarında Romanya'dan, logolu kutunun fiyatını açıkça yazan yerel bir satıcı görmedim. Çıkanlar yabancı siteler (Packhelp, Vistaprint) ve eMAG'daki baskısız kutular. Fiyatı açık yazmak bizi öne çıkarabilir.\n📦 Kargo kutusu talebi de geliyor (\"cutii carton pentru colete\" = koli kutusu). Katalogda bu ürün yok, ürün fırsatı olarak not ettim.\n\nFerroshop (23 yeni kelime)\n🔑 \"depozit materiale instalatii sanitare\" (sıhhi tesisat malzemesi deposu) ve \"magazin scule bucuresti\" (Bükreş'te alet mağazası).\n🔎 Bu aramalarda Hornbach, Altex ve şirket rehberleri çıkıyor. \"Ilfov'da depomuz var\" diyen net bir mağaza sayfası yok. Bunun için tesisat kategorisine konacak bir giriş metni yazdım.\n🤖 Yapay zekâ görünürlüğü: ürünlerin yaklaşık yarısında barkod (GTIN) ve ürün kodu (MPN) zaten var ama sayfa kodunda yer almıyor. Eklenirse Google'ın ücretsiz alışveriş listelerinde ve yapay zekâ asistanlarında ürün daha kolay tanınır.\n\nBugünün 3 işi\n1. Patron: 2 onay (logolu ürünlerin başlık, açıklama ve sık sorulan sorular metni; Ferroshop barkod şeması).\n2. Yazılımcı: Emmar'ın arama başlangıç kelimelerine Noel kelimelerini eklesin, örneğin \"decoratiuni craciun\" (Noel süsleri), \"globuri brad\" (yılbaşı ağacı topu), \"articole revelion\" (yılbaşı gecesi ürünleri).\n3. Blog Yazarı: daha önce verilen 3 yazı planı hâlâ yazılmayı bekliyor. Bugün yeni plan eklemedim.\n\n❓ Logolu kutularda üretim süresi n",
+  "onaylar": [
+    "AmbalajShop: logolu (kişiye özel) kutu ürünlerine başlık + açıklama + kategori metni [605744e9]",
+    "Ferroshop: ürün şemasına barkod (GTIN) ve ürün kodu eklensin [5824221f]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}

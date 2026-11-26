@@ -44,3 +44,11 @@ NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-ço
 | ce suruburi se folosesc la osb / pal (5) | ferroshop | bilgi | YENİ blog (brief 25.11): holșurub pal, șurub autofiletant lemn | brief | 2026-11-25 |
 | scule pentru tencuit / pentru rigips (3) | ferroshop | genel | "Scule" kategori; ürün var: mistrie, drișcă, gletieră, șpaclu | izle (kategori metnine yan kelime) | 2026-11-25 |
 | lacat cu cifru | ferroshop | genel | ÜRÜN YOK (katalogda şifreli kilit yok) | izle | 2026-11-25 |
+| cutii personalizate bucuresti / cu logo / carton (9) | ambalajshop | yerel+özel | https://ambalajshop.ro/urun/cutii-pizza-personalizate-FhsfO (ana) + "Ambalaje personalizate" kategori (URL teyit); burger/meniu/sacoșe yan sayfalar | eşlendi; title/meta/kategori metni onayda 26.11 | 2026-11-26 |
+| cutii prajituri bucuresti (7) | ambalajshop | yerel | baklava/prăjituri sayfası (cutii prajituri ieftine ile aynı, yan kelime) | eşlendi | 2026-11-26 |
+| cutii pentru tort copii / personalizate tort copii (3) | ambalajshop | genel | cutii tort kategorisi; "La Mulți Ani!" baskılı kutu yan kelime | izle | 2026-11-26 |
+| unde gasesc cutii de carton pentru colete / cutii postale (2) | ambalajshop | genel | ÜRÜN YOK (koli/kargo kutusu katalogda yok) | ürün fırsatı sinyali | 2026-11-26 |
+| depozit materiale instalatii sanitare / materiale (pentru) instalatii sanitare (7) | ferroshop | yerel+satın alma | Ferroshop "Instalații sanitare" üst kategori (URL teyit) | eşlendi; kategori metni P2 | 2026-11-26 |
+| magazin scule bucuresti / scule bucuresti ilfov (6) | ferroshop | yerel | "Scule" kategori (magazin online scule si unelte ile aynı sayfa, yan kelime) | eşlendi | 2026-11-26 |
+| lacat mic (3) | ferroshop | genel | lacăt filtresi; 20 mm ürünler var (GS-B20, GS-G20) | eşlendi | 2026-11-26 |
+| scule personalizate / trusa scule personalizate | ferroshop | özel | ÜRÜN YOK | izle | 2026-11-26 |

@@ -1,6 +1,14 @@
 # Arama sonucu (SERP) notları
 Not: WebSearch sonuçları Google'ın birebir sıralaması DEĞİL; "arama sonuçlarında görülen" olarak okunmalı.
 
+## 2026-11-26 — "cutii pizza personalizate cu logo bucuresti pret" (ambalajshop)
+Görülen: yabancı özel baskı siteleri (Packhelp, Vistaprint — online logo editörü + 3D önizleme, RON fiyat yok), İngiltere/ABD tedarikçileri, eMAG'da baskısız pizza kutusu setleri, Glovo pizzeria sayfaları (alakasız). Romanya'dan logolu kutu için fiyatını açık yazan yerel tedarikçi görülmedi.
+Kazanmak için: logolu ürün sayfalarında başlıkta "personalizate cu logo" + ölçü + set adedi + KDV dahil fiyat (bizde var, görülen rakiplerde yok), kategori sayfasında kısa metin + SSS (min. adet, ölçü, süre, logo formatı). Süre/format bilgisi patrondan gelirse "yerli, fiyat açık" avantajı net olur. → onay ambalajshop-personalizate-title-meta.
+
+## 2026-11-26 — "depozit materiale instalatii sanitare bucuresti ilfov" (ferroshop)
+Görülen: Hornbach (montaj hizmeti + "Instalații sanitare" kategori), Altex sanitare filtreleri, Depozit-Online.ro (Chiajna, Ilfov), Brico Depot şube listesi, termene.ro şirket kartları (Ilfov toptancıları), compari.ro mağaza kartları. Sayfa tipi: zincir kategori sayfaları + şirket rehberleri.
+Kazanmak için: Ferroshop "Instalații sanitare" kategori sayfasında "depozit Voluntari (Ilfov), lângă București" + firmalara fatura + stok; üçüncü taraf kayıtlarda (compari.ro vb.) aynı adres (GEO 10). Google İşletme Profili (GEO 8) bu yerel aramada belirleyici.
+
 ## 2026-11-24 — "pahare carton pret 8 oz 50 buc" (ambalajshop)
 Görülenler: Action (200 ml/50 buc ~4,97 RON), eMAG (240 ml/50 buc ~7,59 Lei, pazar yeri), La Fantana (170 ml/50 buc), Altex/Shein kategori sayfaları, OLX. Niş HoReCa ambalaj mağazası görünmedi; AmbalajShop görünmedi (site: sorgusu da sonuç vermedi → dizin durumu doğrulanamadı, GSC şart).
 Sayfa tipi: pazar yeri ürün/kategori sayfaları; içerikte ml + adet + fiyat açık. Bizde eksik: ürün başlıklarında ml karşılığı yok (sadece "8 oz"), başlıklar ikiye katlanmış ("Pahare din Carton, 8 oz… — Pahare Carton 8 OZ Alb - 50 Buc").

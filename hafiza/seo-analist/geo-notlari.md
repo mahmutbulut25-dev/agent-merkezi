@@ -25,3 +25,8 @@ GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4-10 ☐. Sıradaki: madde 4 (ürün şe
 
 ## 2026-11-24 (yönetim sohbeti) — Madde 1 KAPANDI: yapay zekâ erişimi açık
 Yapay zekâ asistanının ABD'den canlı okuması: ambalajshop.ro ve emmar.ro llms.txt, robots.txt, ana sayfa, ürün sayfası → hepsi gerçek içerik, engel yok. Emmar robots.txt 18 yapay zekâ tarayıcısını açıkça davet ediyor. GitHub'dan görülen 403 veri merkezi IP'si yüzünden (yanlış alarm). GEO listesi: 1 ☑. Not: Emmar ana sayfasında H1 yok (ana sayfa önerisi bunu kapsıyor).
+
+## 2026-11-26 — Madde 4: ürün şemasına brand/gtin ◐
+- Ferroshop: katalogda ürünlerin ~%49'unda gtin + mpn dolu (ör. GS-AL25 → 6421000018354), marka %100 boş. Product JSON-LD'ye gtin13/mpn/sku (+brand sadece doluysa; "Ferroshop" marka diye YAZILMAZ, satıcıdır) → onay: calisma/cikti/onaylar/ferroshop-urun-semasi-gtin.json.
+- AmbalajShop/Emmar GTIN %100 yok → üreticiden barkod gelmeden ilerlemez.
+GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5-10 ☐. Sıradaki: madde 5 (kategori rehber + SSS; tort ve personalizate onayları buna da sayılır; sırada Ferroshop "Sisteme fixare").
