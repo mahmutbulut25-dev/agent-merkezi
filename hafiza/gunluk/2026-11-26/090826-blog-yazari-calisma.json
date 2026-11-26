@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-11-26 09:08",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "manuel",
+  "basarili": true,
+  "sure_sn": 256,
+  "rapor": "✅ Editörün işaretlediği iki taslağı düzelttim. Diğer dosyalara dokunmadım.\n\n**Tatlı kapları (Blogger)**\n- Şeffaflık cümlesi düzeltildi. Artık \"seriile din tabel sunt transparente, cu excepția variantei negre Mont Real Mini\" yazıyor.\n- Kapak ifadesi katalogdaki yazıma göre ayrıldı:\n  - Kova için \"capac separat\" (ayrı kapak) yazıyor.\n  - Dreptunghiulară için \"capac vândut separat\" (ayrı satılan kapak) yazıyor.\n  - Arissa için kap ve kapak ayrı ürün varyantları olarak geçiyor.\n- Bu değişiklik gövdedeki kapak bölümüne, \"Pe scurt\"e, SSS'ye ve tablodaki Arissa satırına uygulandı.\n\n**Alüminyum kaplar (Tumblr)**\n- \"Kapak yok\" maddesi kaldırıldı. Yerine katalogdaki kapak ölçüleri yazıldı:\n  - 320 cc için 140x115 mm\n  - 500 cc için 205x115 mm\n  - 650 cc için 219x127 mm\n  - 930 cc için 210x150 mm\n  - 2 bölmeli model için 218x170 mm\n- Sondaki \"la categoria Caserole\" ifadesi kaldırıldı. Yerine \"caută caserole din aluminiu\" (alüminyum kap ara) yazıldı.\n\nFiyat yok, mağaza linki yok, AmbalajShop.ro adı düz metin olarak duruyor.\n\n⚠️ Düzeltmeleri yalnızca onay JSON'larına yazdım. `hafiza/blog-yazari/taslaklar/` altındaki iki .html taslağı eski halinde kaldı; bu iki dosyayı düzeltme turunun izin verdiği dosyalar arasında görmedim, o yüzden dokunmadım. Yayın, onay JSON'unun metnini kullanıyor. Bash izni de reddedildiği için JSON'ları çalıştırıp doğrulayamadım.\n\nKarar: İki yazı da düzeltilmiş haliyle onayınızı bekliyor. Onaylıyor musunuz?",
+  "onaylar": [
+    "AmbalajShop · Blogger · Tatlı kapları (cupe de desert) kapasiteye göre nasıl seçilir [2ec94f63]",
+    "AmbalajShop · Tumblr · Alüminyum kap (caserolă) kapasite seçimi: 320-930 cc [e6a2d704]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
