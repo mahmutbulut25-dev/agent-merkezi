@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-11-26 09:08",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "manuel",
+  "basarili": true,
+  "sure_sn": 240,
+  "rapor": "✅ Düzelttim: onay dosyasındaki bozuk cümleyi onarıldı.\n\n- `calisma/cikti/onaylar/ferroshop-blogger-suruburi-osb-pal.json` dosyasında, \"Ce înseamnă numerele de pe șurub\" bölümünün son cümlesi artık şöyle: \"...iar diametrul se alege în funcție de sarcină și de dimensiunea piesei.\"\n- Başka hiçbir yere dokunmadım. Fiyat, link ve site adı kuralları aynı kaldı.\n- Aynı dosya adındaki `hafiza/blog-yazari/taslaklar/2026-11-26-ferroshop-blogger-suruburi-osb-pal.html` taslağında eski cümle yok. Orada değişiklik gerekmedi.\n- JSON'un geçerliliğini kontrol edemedim, çünkü Bash izni reddedildi. Düzenleme tek bir metin değişikliğiydi.",
+  "onaylar": [
+    "FerroShop · Blogger · OSB ve sunta (PAL) için doğru vida seçimi [c494c1fd]",
+    "FerroShop · Tumblr · Vida üzerindeki 5×50 ne demek [18a2c64e]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
