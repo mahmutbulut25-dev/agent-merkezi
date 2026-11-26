@@ -1,0 +1,24 @@
+{
+  "zaman": "2026-11-26 08:52",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 116,
+  "rapor": "Perşembe için 3 taslak hazır. Üçü de onayınızı bekliyor.\n\n- **AmbalajShop (yayın 11:00):** Saplı renkli karton kutu, 10×17 cm, 50'lik set, 123,72 RON (TVA dahil). Pastane ve pastacılık işletmelerine yönelik, \"aynı gün kargo\" mesajıyla.\n- **Emmar (yayın 19:30):** Keman şeklinde beyaz Noel çam süsü, 14 cm. Paket 12 set, yani 36 süs, 29,99 RON (TVA dahil). Brad ve hediye poşeti daha önce işlendi, bu yeni bir ürün grubu.\n- **Ferroshop (yayın 09:30):** Duşlu küvet bataryası, hareketli uzun ağızlı, 181,99 RON (TVA dahil). Dün duş kanalı paylaşıldı, bugün batarya.\n\nYazının ve görselin her sayısı ve fiyatı katalogdaki ürün kaydıyla birebir aynı. Sayfada olmayan bilgiler (malzeme, ağırlık, kaplama vb.) paylaşıma girmedi, ürün bilgi kartlarında \"doğrulanamadı\" olarak duruyor.\n\n⚠️ Dikkat edilecekler:\n- Bash iznim olmadığı için bekçiyi ve testleri ben çalıştıramadım. Çalıştırıcı taslakları otomatik kontrol edecek. Hata çıkarsa düzeltme turunda hallederim.\n- Emmar süs paketinde sayfa, 36 süs için 29,99 RON diyor. Bu fiyat düşük görünüyor ve ürün başlığına göre sayfada doğru yazılmış. İsterseniz yayından önce siteden bir kez kontrol edin.\n- Görselleri çalıştırıcı bulutta üretecek, ben üretmedim. Üretilemezse taslak onaya gelmez ve nedeni size yazılır.\n\nÜç taslağın yayınına onay veriyor musunuz?",
+  "onaylar": [
+    "AmbalajShop · Cutii color din carton cu toartă 10×17 cm, 50 buc/set [82d888c6]",
+    "Emmar · Set 3 ornamente vioară albe 14 cm, pachet 12 seturi (36 buc) [dd5ba2be]",
+    "Ferroshop · Baterie cadă cu duș pipă lungă mobilă [1ce72546]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=70sn deneme=1 gecti=True atlandi=None sorunlar=[]",
+    "görsel [emmar]: süre=73sn deneme=1 gecti=True atlandi=None sorunlar=[]",
+    "görsel [ferroshop]: süre=141sn deneme=2 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
