@@ -1,0 +1,9 @@
+{
+  "zaman": "2026-11-26",
+  "agent": "seo-analist",
+  "tur": "onay",
+  "onay_id": "5824221f",
+  "baslik": "Ferroshop: ürün şemasına barkod (GTIN) ve ürün kodu eklensin",
+  "icerik": "NEREYE: Ferroshop ürün sayfası şablonu, mevcut Product JSON-LD içine (her ürün kendi değeriyle, veri boşsa alan HİÇ yazılmaz):\n\n\"gtin13\": \"<ozellikler.gtin>\",   (13 hane ise gtin13; 8 hane ise gtin8; değilse \"gtin\")\n\"mpn\": \"<ozellikler.mpn>\",\n\"sku\": \"<ürün kodu>\",\n\"brand\": {\"@type\": \"Brand\", \"name\": \"<marka_adi>\"},   (SADECE marka verisi doluysa; boşsa yazma, 'Ferroshop' yazma — Ferroshop satıcıdır, üretici değil)\n\"offers\": {... mevcut ... , \"seller\": {\"@type\": \"Organization\", \"name\": \"Ferroshop\"}}\n\nÖrnek (https://ferroshop.ro/urun/lacat-25mm-4073):\n\"gtin13\": \"6421000018354\", \"mpn\": \"GS-AL25\"\n\nAynı alanlar Google Merchant ürün akışında (feed) da 'gtin' ve 'mpn' olarak gönderilmeli.\n\nTR: Barkod ve ürün kodu sayfa koduna eklenir; ziyaretçi bir fark görmez. Marka adı veride boş olduğu için şi",
+  "karar": "onaylandi"
+}
