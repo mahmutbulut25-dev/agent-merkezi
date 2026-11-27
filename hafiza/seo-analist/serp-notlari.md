@@ -44,5 +44,17 @@ Kazanmak için: Emmar zaten paketle satıyor ("Prețul este pentru X bucăți") 
 Görülenler: Action (24 parça ahşap set, perakende), Shein (kaşık/çatal kategorileri, 50-400'lük paketler), eMAG "vesela unica folosinta", truda.io (peçeteli ahşap set), Altex/Okazii. Hepsi perakende/pazar yeri; HoReCa toptan sayfası yok. AmbalajShop görünmedi.
 Kazanmak için: 100'lü set + peçeteli/tuz-biberli paket çeşidi bizde güçlü; eksik olan kategori sayfasında "unică folosință" kelimesi, set adetlerinin özeti ve SSS (plastik yasağı sorusu yapay zekâ için iyi alıntı). Onaya sunuldu (27.11).
 
+## 2026-11-27 (rakip turu) — "ambalaje biodegradabile legislatie plastic unica folosinta horeca" (ambalajshop)
+Görülen (genel): resmi kaynaklar (mmediu.ro broşür + onay kanunu PDF, europa.eu Your Europe, EU TRIS bildirimleri, consilium), haber (economica, capital, zf, playtech 2026: PPWR art. 25 HoReCa yasakları), gandul "comunicate de presă" (sponsorlu). Evamar genel aramada görülmedi ama site içi 6+ rehberi var; yazılarında çelişki var.
+Kazanmak için: resmi metinlere link veren, tablo + SSS + "Actualizat" tarihli, ilk 2 cümlede net cevap veren rehber; rakiplerden farkımız doğruluk ve kaynak. Brief yazıldı.
+
+## 2026-11-27 (rakip turu) — "cutii pizza carton pret en gros" (ambalajshop)
+Görülen: eMAG satıcı vitrinleri (ODRA PAK 32×32 100 buc ~320 lei), yabancı üretici/toptancılar (Mondi, Webstaurant, Packhelp, Bruneau), Glovo. Yerli niş ambalajcı (e-ambalaj dahil) genel aramada görülmedi; e-ambalaj'ın pizzerii kategori + 60'lı set sayfaları site içi aramada var.
+Kazanmak için: bizde 25–32 cm 100 buc/set (Urban 80,66–104,71 RON), 40–50 cm ve 60×40 50 buc/set, şehir baskılı ve sezon modelleri → ayrı, metinli "Cutii pizza" sayfası + ölçü/set tablosu + SSS. Pazartesi onaya.
+
+## 2026-11-27 (rakip turu) — "caserole unica folosinta pret" + "caserole aluminiu cu capac 100 buc pret" (ambalajshop)
+Görülen: Altex (çok sayıda filtre URL'si — kategori sayfası gücü), eMAG, Okazii, Action. Pazar yeri ilanlarında kapasite/kapak bilgisi tutarsız (eMAG 1150/1500 ml çelişkisi, Altex "8 set" fiyatı). Niş rakipler (La Habibi, Batiatus, ProfiPacking) site içi aramada güçlü PET kategori sayfalarıyla.
+Kazanmak için: aluminiu için net tablo (model — ml — ölçü — kapak dahil mi — set adedi) bizi ayırır. PET transparan kapaklı kap katalogda yok → hedefleme, ürün fırsatı.
+
 ## 2026-11-24 — "lumanari cifre tort pret pachet" (emmar, ek kontrol)
 Görülenler: Action (tekli XL ~4,59 lei), eMAG tekli rakam mumları (~2,90 lei), Shein, Sezamo. Hepsi TEKLİ satış. Emmar 12'li paket satıyor (ör. cifra 0, 12 buc 23,99 RON, katalog) → ayrışma: "pachet 12 bucăți / pentru cofetării și evenimente / en-gros". Kategori sayfasında bu fark ilk cümlede söylenmeli.

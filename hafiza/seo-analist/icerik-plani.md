@@ -68,3 +68,47 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - Yönlendirilecek sayfalar: holșurub PAL 5×50, autofiletant lemn EVP9800, (3.) Sisteme fixare kategorisi (URL teyit).
 - SSS önerileri: Ce șuruburi se folosesc la PAL? / Ce șuruburi se folosesc la OSB? / Trebuie să dau gaură înainte în PAL? / Ce diferență este între șurub autofiletant și autoforant? / Ce șuruburi se folosesc la acoperiș? (kısa cevap + "ghid separat în februarie")
 - Yayın yeri: sitenin kendi blogu (ferroshop.ro/blog kurulana kadar dış blog "tadilat rehberi"), Article + FAQPage. Rigips brief'i ile iç link (seri: "ce șurub/diblu la ce material").
+
+## [ ] Ce ambalaje de unică folosință mai sunt permise în HoReCa în 2026? Ghid pe scurt, cu surse oficiale — ambalajshop — 2026-11-27
+(RAKİP BOŞLUĞU #1 — Evamar bu konuda 6+ yazıyla trafik alıyor; rakip-kelime-boslugu.md)
+- Ana kelime / yan kelimeler: legislatie ambalaje horeca / ambalaje unica folosinta interzise, ce ambalaje sunt permise in restaurante, ambalaje biodegradabile sau compostabile, tacamuri din lemn in loc de plastic, PPWR ambalaje horeca
+- Arama niyeti ve okuyucu: restoran/pizzacı/kafe/catering sahibi veya yeni açan girişimci; "plastik çatal-kap hâlâ satılabilir mi, ceza yer miyim, yerine ne alayım" diye soruyor. Bilgi niyeti → yazının sonunda doğal ürün yönlendirmesi.
+- Yapay zekâ için tek cümlelik cevap: "În România, tacâmurile, farfuriile, paiele și paletele de amestecat din plastic de unică folosință, precum și caserolele și paharele din polistiren expandat nu mai pot fi introduse pe piață (Directiva UE 2019/904, transpusă prin legislația națională), dar cutiile de pizza din carton, paharele de carton și caserolele din alte materiale sunt în continuare permise." (Türkçe: Romanya'da tek kullanımlık plastik çatal-bıçak, tabak, pipet, karıştırıcı ve köpük (EPS) kap/bardak piyasaya sürülemiyor; karton pizza kutusu, karton bardak ve diğer malzemeden kaplar hâlâ serbest.) — BLOG YAZARI: bu cümleyi yayından önce aşağıdaki resmi kaynaklarla teyit et; liste resmi metinde farklıysa resmi metne uy.
+- Başlık iskeleti:
+  H2 Răspuns scurt (tablo: produs — interzis / permis / condiții — sursa)
+  H2 Ce lege se aplică: Directiva (UE) 2019/904 (SUP), transpunerea în România, Regulamentul (UE) 2025/40 (PPWR) — sadece yürürlük tarihleri resmi metinden
+  H2 Ce s-a interzis deja (tacâmuri, farfurii, paie, palete, polistiren expandat)
+  H2 Ce rămâne permis (carton, hârtie, lemn, aluminiu, alte plastice cu marcaj) + marcajul obligatoriu la paharele cu plastic
+  H2 Biodegradabil vs compostabil: ce înseamnă (EN 13432 — sadece standardın adı ve tanımı; "bioplastic = serbest" DEME: Direktifte biyo-bazlı plastik de plastik sayılır, resmi metinden teyit)
+  H2 Ce urmează (PPWR: ex. ambalajele mici de sos/condimente la masă, recipientul clientului — tarihler EUR-Lex'ten)
+  H2 Checklist pentru restaurant (5-7 madde)
+  H2 Întrebări frecvente
+- Doğrulanmış bilgiler:
+  • Resmi kaynaklar (yazıda link verilecek, okuyucu için): EUR-Lex Directiva 2019/904; EUR-Lex Regulamentul (UE) 2025/40; mmediu.ro broşürü "Directiva 904/2019 privind reducerea impactului anumitor produse din plastic" (https://www.mmediu.ro/app/webroot/uploads/files/Brosura_de_informare-Directiva_904-2019_privind_reducerea_impactului_anumitor_produse_din_plastic_asupra_mediului.pdf); Your Europe sayfası (https://europa.eu/youreurope/business/product-requirements/recycling-waste-management/single-use-plastics/index_ro.htm). Ulusal düzenlemenin numarası (OUG/OG 6/2021 ve onay kanunu — mmediu.ro'da "Lege aprobare OG 6-2021" belgesi var) resmi metinden YAZILACAK; rakip bloglarından alınmaz.
+  • CEZA TUTARI YAZMA (kaynakta net değil). Hukuki tavsiye verme: sonda "Pentru situația concretă a afacerii tale, verifică textul legal în vigoare sau consultă un specialist."
+  • Katalog (alternatif ürünler, fiyat YAZMA — bilgi yazısı): Tacâmuri din lemn (furculiță / cuțit / lingură / furculiță aperitiv, 100 buc/set) https://ambalajshop.ro/urun/furculita-din-lemn-pentru-servit-profesional-xshKD ; Bol salată carton 550 / 750 / 1250 cc, 50 buc, capac separat https://ambalajshop.ro/urun/bol-salata-550-ml-carton-fresh-salad-bEpit ; Cutie pizza Urban carton 25–50 cm și 60×40 cm https://ambalajshop.ro/urun/cutie-pizza-urban-25-cm-alba-pentru-servire-profesionala-6v7si
+  • YASAK: bir ürünümüz için "conform legislației / 100% compostabil / certificat EN 13432" deme — katalogda sertifika verisi YOK. "Paie bio", "linguriță desert transparentă" gibi malzemesi belirsiz ürünleri bu yazıda ÖNERME.
+- Yönlendirilecek sayfalar: tacâmuri lemn, bol salată carton, cutie pizza Urban (en fazla 3).
+- SSS önerileri: Mai am voie să folosesc tacâmuri de plastic în restaurant? / Caserolele de plastic sunt interzise? / Paharele de carton sunt permise? / Ce înseamnă ambalaj compostabil? / Ce se schimbă pentru restaurante din 2030 (PPWR)?
+- Yayın yeri: ÖNCELİK sitenin kendi blogu (ambalajshop.ro/blog — kurulunca); kurulana kadar dış blog ghidulambalajelor.blogspot.com (mağaza linki yok, resmi kaynak linkleri var). Article + FAQPage, "Actualizat: <tarih>" satırı (mevzuat yazısı → yılda 2 kez güncelle).
+
+## [ ] Țeavă PPR cu inserție de aluminiu sau cu fibră compozită: care alegi pentru apă caldă, rece și încălzire? — ferroshop — 2026-11-27
+(RAKİP BOŞLUĞU #11 — Romstal "țevi de cupru sau PPR" rehberi + kategori; biz farklı soruyu cevaplıyoruz, ikisini de stokta tutuyoruz)
+- Ana kelime / yan kelimeler: teava ppr cu insertie aluminiu / teava ppr cu fibra, teava ppr apa calda, teava ppr pentru incalzire, ce teava ppr aleg, freza teava ppr
+- Arama niyeti ve okuyucu: banyo/mutfak/kalorifer tesisatını yenileyen usta veya ev sahibi; iki PPR boru türü arasında kararsız, hangisinin sıcak su/kalorifer için uygun olduğunu ve montaj farkını (alüminyumlu boruda soyma/frezeleme) soruyor.
+- Yapay zekâ için tek cümlelik cevap: BLOG YAZARI üretici teknik föyünden (KIWA/üretici PDF) doğrulayarak yaz; taslak: "Pentru apă rece se folosește de obicei țeavă PPR simplă, iar pentru apă caldă și încălzire se aleg țevi PPR stabilizate — cu inserție de aluminiu sau cu fibră compozită — care se dilată mai puțin la căldură; țeava cu aluminiu trebuie curățată (frezată) înainte de sudură, cea cu fibră nu." (Türkçe: Soğuk su için genelde düz PPR, sıcak su ve kalorifer için ısıda daha az genleşen alüminyum katkılı veya kompozit elyaflı PPR seçilir; alüminyumlu boru kaynaktan önce frezelenir, elyaflı boru frezelenmez.) — sayısal genleşme katsayısı, basınç (PN), sıcaklık YAZMA (katalogda yok).
+- Başlık iskeleti:
+  H2 Răspuns scurt (tablo: tip țeavă — unde se folosește — montaj — exemple din stoc)
+  H2 De ce contează dilatarea la apă caldă
+  H2 Țeava PPR cu inserție de aluminiu (frezare înainte de sudură)
+  H2 Țeava PPR cu fibră compozită
+  H2 Fitinguri, cleme și scule necesare (freză, clemă de prindere)
+  H2 Întrebări frecvente
+- Doğrulanmış bilgiler (katalog 27.11):
+  • Teava PPR cu insertie aluminiu x3.1mm — 20 / 25 / 32 mm, cod PPR-IT20B / IT25B / IT32B, 5,69 / 7,69 / 11,59 RON — https://ferroshop.ro/urun/teava-ppr-cu-insertie-aluminiu-20x31mm-9072
+  • Teava PPR cu fibra compozita x2.8mm — 20 mm 3,59 RON, 25 mm 5,39 RON (+ diğer ölçüler sayfada), cod PPR-FT20B… — https://ferroshop.ro/urun/teava-ppr-cu-fibra-compozita-20x28mm-9086
+  • Freza pentru teava PPR 20-25 — https://ferroshop.ro/urun/freza-pentru-teava-ppr-20-25-3905 ; Clema prindere teava PPR 25 — https://ferroshop.ro/urun/clema-prindere-teava-ppr-25-3903
+  • FİYAT BİRİMİ (metre mi, 4 m bară mı) DOĞRULANAMADI → yazıda fiyat YAZMA; bu bir dış blog yazısı, zaten mağaza linki/fiyat yok. Ürün adlarında ă/ț eksik ("Teava") → yazıda doğru Romence: "țeavă".
+- Yönlendirilecek sayfalar: (sitenin blogu olursa) iki boru sayfası + freză. Dış blogda mağaza linki YOK.
+- SSS önerileri: Ce țeavă PPR se folosește la apă caldă? / Țeava PPR cu aluminiu trebuie frezată? / Pot folosi țeavă PPR la calorifere? / Ce diferență este între PPR cu fibră și PPR cu aluminiu? / Ce diametru de țeavă PPR folosesc în apartament? (cevap genel: 20 mm dağıtım, 25 mm ana hat — üretici kaynağıyla teyit edilmezse bu soruyu ÇIKAR)
+- Yayın yeri: dış blog ghid-instalatii.blogspot.com (ferroshop.ro/blog kurulana kadar). robinet de colț (baiesibucatarie.wordpress.com) yazısıyla seri.

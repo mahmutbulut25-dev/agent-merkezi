@@ -21,7 +21,9 @@ Durum: ☐ başlamadı · ◐ sürüyor · ☑ bitti
 ◐ GEO madde 3: Ferroshop Organization şeması (onayda 25.11)
 ☐ Kategori rehber metinleri + SSS
 ☐ Blog altyapısı (sitenin blogu + dış bloglar) ve Blog Yazarı'nın aktif edilmesi
+◐ RAKİP KELİME BOŞLUĞU (patron talimatı 27.11, 1. öncelik): rakip-kelime-boslugu.md başlatıldı (12 satır); günde ≥2 satır, pazartesi "saldırı listesi"
 ## Faz 3 — Otorite ve GEO (2. aydan itibaren)
+◐ Ücretsiz link fırsatları: link-firsatlari.md başlatıldı 27.11 (GBP, Bing Places, Apple, ListaFirme, tedarikçi bayi sayfaları); ilk 3 onay 1.12
 ☐ Google İşletme Profili, sektör dizinleri, tutarlı şirket bilgisi
 ☐ Sezon takvimi (Crăciun, Paște, Mărțișor…) 6-8 hafta önceden içerik
    → Crăciun için yeni blog için geç (≈4 hafta); kategori sayfası iyileştirmesi yeterli. Revelion (pahare șampanie, Emmar party) ve

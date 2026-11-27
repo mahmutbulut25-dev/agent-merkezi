@@ -62,3 +62,9 @@ NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-ço
 | tacamuri inox en gros | ambalajshop | satın alma | ÜRÜN YOK (inox) | izle | 2026-11-27 |
 | cutii personalizate iasi / cluj (6) | ambalajshop | yerel+özel | cutii pizza personalizate (ana) — yan kelime; kategori metnine "livrare în toată România" | eşlendi | 2026-11-27 |
 | feronerie pentru ferestre din lemn (3) | ferroshop | genel | kısmi: "Coltar plat fereastra" ürünleri (başlıkta ă/ț eksik) | izle | 2026-11-27 |
+| legislatie ambalaje horeca / ambalaje unica folosinta interzise (rakip: Evamar) | ambalajshop | bilgi | YENİ blog (brief 27.11, rakip boşluğu #1) | brief | 2026-11-27 |
+| cutii pizza / pret cutii pizza en gros (rakip: e-ambalaj) | ambalajshop | satın alma | "Cutii" kategorisi pizza filtresi (URL teyit) — pret cutii pizza ile AYNI sayfa | kategori metni Pazartesi onaya | 2026-11-27 |
+| caserole aluminiu cu capac (pazar yerleri) | ambalajshop | satın alma | "Caserole aluminiu" kategori (URL teyit) | kategori metni sırada | 2026-11-27 |
+| caserole PET transparente cu capac (rakip: La Habibi, Batiatus) | ambalajshop | satın alma | ÜRÜN YOK | ürün fırsatı → patron | 2026-11-27 |
+| teava ppr cu insertie aluminiu / cu fibra (rakip: Romstal) | ferroshop | bilgi | YENİ dış blog (brief 27.11, rakip boşluğu #11) | brief | 2026-11-27 |
+| ghirlande craciun la pachet (rakip: BraziPremium) | emmar | satın alma | Crăciun > ghirlande/coronițe alt kategori (URL teyit) | izle (sezon) | 2026-11-27 |
