@@ -1,0 +1,22 @@
+name: Blog Teşhisi
+
+# Dış blogların arama ve yapay zekâ botlarına açık olup olmadığını kontrol eder.
+# Sadece okuma yapar; anahtar kullanmaz.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tani:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 araclar/blog_tani.py
+      - run: cat calisma/veri/blog-tani.json
