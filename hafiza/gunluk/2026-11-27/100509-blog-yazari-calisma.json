@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-11-27 10:05",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 250,
+  "rapor": "✅ Editörün işaretlediği iki taslağı düzelttim. Taslaklar yeniden onayınızı bekliyor. Dosyalar ayrıca doğrulanmadı.\n\n**Tumblr – pişirme kağıdı (rulo/tabaka)**\n- \"să nu se ondulze\" yanlıştı. \"să nu se onduleze\" olarak düzelttim.\n\n**WordPress – pastane ambalajları**\n- 23 cm tepsi için yazan \"6–8 porții\" ifadesini sildim. Bu rakam katalogda yoktu ve metin kendisiyle çelişiyordu.\n- \"Lățimea folie\" ifadesini \"Lățimea foliei\" yaptım.\n- Cozonac ve pască cümlesini netleştirdim. Artık \"tăvițe din lemn, fiecare produs în tăvița lui\" yazıyor.\n- \"Cel puțin o săptămână înainte\" adımını sildim. \"%10 rezervă\" ifadesini de \"sugestie\" olarak işaretledim. Hem adım listesinde hem \"Pe scurt\" kutusunda artık \"mică rezervă (sugestie)\" yazıyor.\n\nBaşka dosyaya dokunmadım. `taslaklar/` altındaki HTML kopyaları eski hâliyle duruyor. Onaylanan metin JSON'daki metin.",
+  "onaylar": [
+    "AmbalajShop · Tumblr · Pişirme kağıdı: rulo mu, tabaka mı [bf15f227]",
+    "AmbalajShop · WordPress · Pastane/cofetari için ambalaj rehberi (kek, pasta, kozonak) [b8f22e66]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
