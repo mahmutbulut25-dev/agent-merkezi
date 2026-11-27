@@ -240,5 +240,335 @@
 ],
 "urunumuz_var": true,
 "urun_eslesmesi": "tam"
+},
+"decoratiuni craciun": {
+"kelime": "decoratiuni craciun",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni craciun exterior": {
+"kelime": "decoratiuni craciun exterior",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun jumbo": {
+"kelime": "decoratiuni craciun jumbo",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun ieftine": {
+"kelime": "decoratiuni craciun ieftine",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni craciun interior": {
+"kelime": "decoratiuni craciun interior",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun exterior jumbo": {
+"kelime": "decoratiuni craciun exterior jumbo",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun sinsay": {
+"kelime": "decoratiuni craciun sinsay",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun pepco": {
+"kelime": "decoratiuni craciun pepco",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun jysk": {
+"kelime": "decoratiuni craciun jysk",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun dedeman": {
+"kelime": "decoratiuni craciun dedeman",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni craciun pret": {
+"kelime": "decoratiuni craciun pret",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni craciun en gros": {
+"kelime": "decoratiuni craciun en gros",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni craciun online": {
+"kelime": "decoratiuni craciun online",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni craciun ieftine online": {
+"kelime": "decoratiuni craciun ieftine online",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni craciun bazar online": {
+"kelime": "decoratiuni craciun bazar online",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun jumbo online": {
+"kelime": "decoratiuni craciun jumbo online",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun ieftine jumbo": {
+"kelime": "decoratiuni craciun ieftine jumbo",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun ieftine pepco": {
+"kelime": "decoratiuni craciun ieftine pepco",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun exterior ieftine": {
+"kelime": "decoratiuni craciun exterior ieftine",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni brad craciun ieftine": {
+"kelime": "decoratiuni brad craciun ieftine",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni craciun pentru exterior": {
+"kelime": "decoratiuni craciun pentru exterior",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun pentru geam": {
+"kelime": "decoratiuni craciun pentru geam",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni craciun pentru brad": {
+"kelime": "decoratiuni craciun pentru brad",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni craciun pentru masa": {
+"kelime": "decoratiuni craciun pentru masa",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun pentru gradina": {
+"kelime": "decoratiuni craciun pentru gradina",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun pentru curte": {
+"kelime": "decoratiuni craciun pentru curte",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun pentru usa": {
+"kelime": "decoratiuni craciun pentru usa",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun pentru casa": {
+"kelime": "decoratiuni craciun pentru casa",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun pentru copii": {
+"kelime": "decoratiuni craciun pentru copii",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun pentru geamuri": {
+"kelime": "decoratiuni craciun pentru geamuri",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
 }
 }

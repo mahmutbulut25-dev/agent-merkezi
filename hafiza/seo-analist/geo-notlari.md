@@ -29,4 +29,10 @@ Yapay zekâ asistanının ABD'den canlı okuması: ambalajshop.ro ve emmar.ro ll
 ## 2026-11-26 — Madde 4: ürün şemasına brand/gtin ◐
 - Ferroshop: katalogda ürünlerin ~%49'unda gtin + mpn dolu (ör. GS-AL25 → 6421000018354), marka %100 boş. Product JSON-LD'ye gtin13/mpn/sku (+brand sadece doluysa; "Ferroshop" marka diye YAZILMAZ, satıcıdır) → onay: calisma/cikti/onaylar/ferroshop-urun-semasi-gtin.json.
 - AmbalajShop/Emmar GTIN %100 yok → üreticiden barkod gelmeden ilerlemez.
-GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5-10 ☐. Sıradaki: madde 5 (kategori rehber + SSS; tort ve personalizate onayları buna da sayılır; sırada Ferroshop "Sisteme fixare").
+GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5-10 ☐. Sıradaki: madde 5
+
+## 2026-11-27 — Madde 5: kategori rehber + SSS ◐
+- Onaya sunuldu: Emmar Crăciun ana kategori (SSS: en-gros/paket, exterior IP44, geam, masă) ve AmbalajShop Tacâmuri (SSS: AB plastik yasağı 2019/904, set adetleri, livrare seti, pungi). Öncekiler: AmbalajShop cutii tort ☑ onaylandı, personalizate ☑ onaylandı.
+- Alıntılanabilirlik ilkesi: her SSS cevabı ilk cümlede net + sayı/birim (buc, cm, IP44); fiyat yok (değişken).
+- Kalan madde 5 işleri: Ferroshop "Sisteme fixare" (dübel duvar tipi verisi bekleniyor), AmbalajShop "Pahare" (oz↔ml tablosu), Emmar "Lumânări cu cifre".
+GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5 ◐ · 6-10 ☐. Sıradaki: madde 6 (SSS sayfası) — onaylanan kategori SSS'lerini tek sayfada toplamak. (kategori rehber + SSS; tort ve personalizate onayları buna da sayılır; sırada Ferroshop "Sisteme fixare").

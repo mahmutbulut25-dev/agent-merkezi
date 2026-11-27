@@ -2,8 +2,8 @@
 "feronerie": {
 "kelime": "feronerie",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -13,8 +13,8 @@
 "feronerie termopan": {
 "kelime": "feronerie termopan",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -24,8 +24,8 @@
 "feronerie mobila": {
 "kelime": "feronerie mobila",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -35,8 +35,8 @@
 "feronerie roto": {
 "kelime": "feronerie roto",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -46,8 +46,8 @@
 "feronerie termopan leroy merlin": {
 "kelime": "feronerie termopan leroy merlin",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -57,8 +57,8 @@
 "feronerie blum": {
 "kelime": "feronerie blum",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -68,8 +68,8 @@
 "feronerie geam termopan": {
 "kelime": "feronerie geam termopan",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -79,18 +79,19 @@
 "feronerie baia mare": {
 "kelime": "feronerie baia mare",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 1,
+"son": "2026-11-27",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urunumuz_var": false
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
 },
 "feronerie usa termopan": {
 "kelime": "feronerie usa termopan",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -100,8 +101,8 @@
 "feronerie termopan dedeman": {
 "kelime": "feronerie termopan dedeman",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -111,8 +112,8 @@
 "pret feronerie geam termopan": {
 "kelime": "pret feronerie geam termopan",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -122,8 +123,8 @@
 "pret feronerie usa termopan": {
 "kelime": "pret feronerie usa termopan",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -133,8 +134,8 @@
 "pret feronerie roto": {
 "kelime": "pret feronerie roto",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -144,8 +145,8 @@
 "feronerie blum pret": {
 "kelime": "feronerie blum pret",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -155,8 +156,8 @@
 "feronerie maco pret": {
 "kelime": "feronerie maco pret",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -166,8 +167,8 @@
 "feronerie gu pret": {
 "kelime": "feronerie gu pret",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -177,8 +178,8 @@
 "feronerie winkhaus pret": {
 "kelime": "feronerie winkhaus pret",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -188,8 +189,8 @@
 "feronerie hettich preturi": {
 "kelime": "feronerie hettich preturi",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -199,8 +200,8 @@
 "feronerie osciloculisanta pret": {
 "kelime": "feronerie osciloculisanta pret",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -210,8 +211,8 @@
 "feronerie siegenia pret": {
 "kelime": "feronerie siegenia pret",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -221,8 +222,8 @@
 "feronerie en gros": {
 "kelime": "feronerie en gros",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -232,8 +233,8 @@
 "feronerie online": {
 "kelime": "feronerie online",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -243,8 +244,8 @@
 "magazin feronerie online": {
 "kelime": "magazin feronerie online",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -254,8 +255,8 @@
 "feronerie pentru genti": {
 "kelime": "feronerie pentru genti",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -265,8 +266,8 @@
 "feronerie pentru usi glisante": {
 "kelime": "feronerie pentru usi glisante",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -276,8 +277,8 @@
 "feronerie pentru obloane din lemn": {
 "kelime": "feronerie pentru obloane din lemn",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -287,8 +288,8 @@
 "feronerie pentru usi": {
 "kelime": "feronerie pentru usi",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -298,8 +299,8 @@
 "feronerie pentru mobila": {
 "kelime": "feronerie pentru mobila",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -309,8 +310,8 @@
 "feronerie pentru paturi": {
 "kelime": "feronerie pentru paturi",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -320,8 +321,8 @@
 "feronerie pentru masa extensibila": {
 "kelime": "feronerie pentru masa extensibila",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -331,8 +332,8 @@
 "feronerie pentru termopane": {
 "kelime": "feronerie pentru termopane",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -342,8 +343,8 @@
 "feronerie pentru pat": {
 "kelime": "feronerie pentru pat",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -364,8 +365,8 @@
 "feronerie ce inseamna": {
 "kelime": "feronerie ce inseamna",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "bilgi"
 ],
@@ -375,8 +376,8 @@
 "ce e aia feronerie": {
 "kelime": "ce e aia feronerie",
 "ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "bilgi"
 ],
@@ -1488,8 +1489,8 @@
 "lacatus": {
 "kelime": "lacatus",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -1499,8 +1500,8 @@
 "lacat": {
 "kelime": "lacat",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -1510,8 +1511,8 @@
 "lacat dedeman": {
 "kelime": "lacat dedeman",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "bilgi"
 ],
@@ -1521,8 +1522,8 @@
 "lacatus mecanic": {
 "kelime": "lacatus mecanic",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -1532,8 +1533,8 @@
 "lacat cu cifru": {
 "kelime": "lacat cu cifru",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "bilgi"
 ],
@@ -1543,8 +1544,8 @@
 "lacate": {
 "kelime": "lacate",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -1554,8 +1555,8 @@
 "lacat leroy merlin": {
 "kelime": "lacat leroy merlin",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "bilgi"
 ],
@@ -1565,8 +1566,8 @@
 "lacat bicicleta": {
 "kelime": "lacat bicicleta",
 "ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
+"son": "2026-11-27",
+"gorulme": 4,
 "niyet": [
 "bilgi"
 ],
@@ -1576,8 +1577,8 @@
 "lacatus bucuresti": {
 "kelime": "lacatus bucuresti",
 "ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "yerel"
 ],
@@ -1598,8 +1599,8 @@
 "lacat pret": {
 "kelime": "lacat pret",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "satin_alma",
 "bilgi"
@@ -1610,8 +1611,8 @@
 "lacat dedeman pret": {
 "kelime": "lacat dedeman pret",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "satin_alma",
 "bilgi"
@@ -1622,8 +1623,8 @@
 "lacat mic pret": {
 "kelime": "lacat mic pret",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "satin_alma",
 "bilgi"
@@ -1634,8 +1635,8 @@
 "lacat abloy pret": {
 "kelime": "lacat abloy pret",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "satin_alma",
 "bilgi"
@@ -1646,8 +1647,8 @@
 "lacat mare pret": {
 "kelime": "lacat mare pret",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "satin_alma",
 "bilgi"
@@ -1658,8 +1659,8 @@
 "lacat cu cifru pret": {
 "kelime": "lacat cu cifru pret",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "satin_alma",
 "bilgi"
@@ -1670,8 +1671,8 @@
 "copie cheie lacat pret": {
 "kelime": "copie cheie lacat pret",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "satin_alma",
 "bilgi"
@@ -1682,8 +1683,8 @@
 "cel mai bun lacat": {
 "kelime": "cel mai bun lacat",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -1693,8 +1694,8 @@
 "lacat pentru troler": {
 "kelime": "lacat pentru troler",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "bilgi"
 ],
@@ -1704,8 +1705,8 @@
 "lacat pentru bicicleta": {
 "kelime": "lacat pentru bicicleta",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "bilgi"
 ],
@@ -1715,8 +1716,8 @@
 "lacat pentru frigider": {
 "kelime": "lacat pentru frigider",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "bilgi"
 ],
@@ -1726,8 +1727,8 @@
 "lacat pentru exterior": {
 "kelime": "lacat pentru exterior",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "bilgi"
 ],
@@ -1737,8 +1738,8 @@
 "lacat pentru valiza": {
 "kelime": "lacat pentru valiza",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "bilgi"
 ],
@@ -1759,8 +1760,8 @@
 "lacat pentru poarta": {
 "kelime": "lacat pentru poarta",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "bilgi"
 ],
@@ -1770,8 +1771,8 @@
 "lacat pentru dulap": {
 "kelime": "lacat pentru dulap",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "bilgi"
 ],
@@ -1781,8 +1782,8 @@
 "lacat pentru usa": {
 "kelime": "lacat pentru usa",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "bilgi"
 ],
@@ -1792,8 +1793,8 @@
 "lacat pentru remorca": {
 "kelime": "lacat pentru remorca",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "bilgi"
 ],
@@ -1803,8 +1804,8 @@
 "lacatus ce inseamna": {
 "kelime": "lacatus ce inseamna",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "bilgi"
 ],
@@ -1814,8 +1815,8 @@
 "lacatus ce face": {
 "kelime": "lacatus ce face",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "bilgi"
 ],
@@ -1825,8 +1826,8 @@
 "lacatuserie ce inseamna": {
 "kelime": "lacatuserie ce inseamna",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "bilgi"
 ],
@@ -1836,8 +1837,8 @@
 "ce inseamna lacatus mecanic": {
 "kelime": "ce inseamna lacatus mecanic",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "bilgi"
 ],
@@ -1847,8 +1848,8 @@
 "ce inseamna lacatul la masina de spalat": {
 "kelime": "ce inseamna lacatul la masina de spalat",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "bilgi"
 ],
@@ -1858,8 +1859,8 @@
 "ce este lacatuseria": {
 "kelime": "ce este lacatuseria",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "bilgi"
 ],
@@ -1869,8 +1870,8 @@
 "ce face lacatusul mecanic": {
 "kelime": "ce face lacatusul mecanic",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "bilgi"
 ],
@@ -1880,8 +1881,8 @@
 "ce inseamna lacat la mesaje": {
 "kelime": "ce inseamna lacat la mesaje",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "bilgi"
 ],
@@ -1891,8 +1892,8 @@
 "ce inseamna lacat in vis": {
 "kelime": "ce inseamna lacat in vis",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "bilgi"
 ],
@@ -1902,8 +1903,8 @@
 "ce inseamna lacatus naval": {
 "kelime": "ce inseamna lacatus naval",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-11-27",
+"gorulme": 5,
 "niyet": [
 "bilgi"
 ],
@@ -1946,8 +1947,8 @@
 "lacat bucuresti": {
 "kelime": "lacat bucuresti",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "bilgi",
 "yerel"
@@ -1958,8 +1959,8 @@
 "scule 365.ro": {
 "kelime": "scule 365.ro",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -1969,8 +1970,8 @@
 "scule": {
 "kelime": "scule",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -1980,8 +1981,8 @@
 "scule parkside": {
 "kelime": "scule parkside",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -1991,8 +1992,8 @@
 "scule prime": {
 "kelime": "scule prime",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -2002,8 +2003,8 @@
 "scule milwaukee": {
 "kelime": "scule milwaukee",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -2013,8 +2014,8 @@
 "scule parkside lidl": {
 "kelime": "scule parkside lidl",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -2035,8 +2036,8 @@
 "scule365": {
 "kelime": "scule365",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -2046,8 +2047,8 @@
 "scule dewalt": {
 "kelime": "scule dewalt",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -2057,8 +2058,8 @@
 "scule yato": {
 "kelime": "scule yato",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -2068,8 +2069,8 @@
 "scule dewalt pret": {
 "kelime": "scule dewalt pret",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2079,8 +2080,8 @@
 "pret scule electrice ieri si astazi olx": {
 "kelime": "pret scule electrice ieri si astazi olx",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma",
 "bilgi"
@@ -2091,8 +2092,8 @@
 "scule wurth preturi": {
 "kelime": "scule wurth preturi",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2102,8 +2103,8 @@
 "scule hilti pret": {
 "kelime": "scule hilti pret",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2113,8 +2114,8 @@
 "container scule pret": {
 "kelime": "container scule pret",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2124,8 +2125,8 @@
 "trusa scule pret": {
 "kelime": "trusa scule pret",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2135,8 +2136,8 @@
 "scule milwaukee pret": {
 "kelime": "scule milwaukee pret",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2146,8 +2147,8 @@
 "dulap scule pret": {
 "kelime": "dulap scule pret",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2157,8 +2158,8 @@
 "cutie scule pret": {
 "kelime": "cutie scule pret",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2168,8 +2169,8 @@
 "scule bosch pret": {
 "kelime": "scule bosch pret",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2179,8 +2180,8 @@
 "scule en gros": {
 "kelime": "scule en gros",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2190,8 +2191,8 @@
 "scule gross": {
 "kelime": "scule gross",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -2201,8 +2202,8 @@
 "scule online": {
 "kelime": "scule online",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2212,8 +2213,8 @@
 "scule online. ro": {
 "kelime": "scule online. ro",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2223,8 +2224,8 @@
 "online scule parkside lidl": {
 "kelime": "online scule parkside lidl",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2234,8 +2235,8 @@
 "scule parkside online": {
 "kelime": "scule parkside online",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2245,8 +2246,8 @@
 "scule profi online": {
 "kelime": "scule profi online",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2256,8 +2257,8 @@
 "magazin scule online": {
 "kelime": "magazin scule online",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2267,8 +2268,8 @@
 "scule electrice online": {
 "kelime": "scule electrice online",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma",
 "bilgi"
@@ -2279,8 +2280,8 @@
 "scule electrice online ro": {
 "kelime": "scule electrice online ro",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma",
 "bilgi"
@@ -2291,8 +2292,8 @@
 "magazin online scule si unelte": {
 "kelime": "magazin online scule si unelte",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2302,8 +2303,8 @@
 "magazin online scule electrice": {
 "kelime": "magazin online scule electrice",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2313,8 +2314,8 @@
 "scule ieftine": {
 "kelime": "scule ieftine",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2324,8 +2325,8 @@
 "scule ieftine.ro": {
 "kelime": "scule ieftine.ro",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2335,8 +2336,8 @@
 "scule ieftine second hand": {
 "kelime": "scule ieftine second hand",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2346,8 +2347,8 @@
 "scule ieftine si bune": {
 "kelime": "scule ieftine si bune",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2357,8 +2358,8 @@
 "scule ieftine angro": {
 "kelime": "scule ieftine angro",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2368,8 +2369,8 @@
 "scule ieftine uk": {
 "kelime": "scule ieftine uk",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2379,8 +2380,8 @@
 "scule ieftine olx": {
 "kelime": "scule ieftine olx",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2390,8 +2391,8 @@
 "scule ieftine dewalt": {
 "kelime": "scule ieftine dewalt",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2401,8 +2402,8 @@
 "scule ieftine de pescuit": {
 "kelime": "scule ieftine de pescuit",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2412,8 +2413,8 @@
 "scule ieftine romania": {
 "kelime": "scule ieftine romania",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -2423,8 +2424,8 @@
 "cel mai bun brand de scule": {
 "kelime": "cel mai bun brand de scule",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -2434,8 +2435,8 @@
 "scule pentru parchet": {
 "kelime": "scule pentru parchet",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -2445,8 +2446,8 @@
 "scule pentru lemn": {
 "kelime": "scule pentru lemn",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -2456,8 +2457,8 @@
 "scule pentru electricieni": {
 "kelime": "scule pentru electricieni",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -2467,8 +2468,8 @@
 "scule pentru tine": {
 "kelime": "scule pentru tine",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -2478,8 +2479,8 @@
 "scule pentru pescuit": {
 "kelime": "scule pentru pescuit",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -2489,8 +2490,8 @@
 "scule pentru montat parchet": {
 "kelime": "scule pentru montat parchet",
 "ilk": "2026-11-25",
-"son": "2026-11-25",
-"gorulme": 1,
+"son": "2026-11-27",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -2500,8 +2501,8 @@
 "scule pentru rigips": {
 "kelime": "scule pentru rigips",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -2511,8 +2512,8 @@
 "scule pentru potcovit cai": {
 "kelime": "scule pentru potcovit cai",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -2522,8 +2523,8 @@
 "scule pentru copii": {
 "kelime": "scule pentru copii",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -2544,8 +2545,8 @@
 "ce scule se pot inchiria de la dedeman": {
 "kelime": "ce scule se pot inchiria de la dedeman",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "bilgi"
 ],
@@ -2555,8 +2556,8 @@
 "ce scule trebuie sa ai in masina": {
 "kelime": "ce scule trebuie sa ai in masina",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "bilgi"
 ],
@@ -2566,8 +2567,8 @@
 "ce scule trebuie sa ai in casa": {
 "kelime": "ce scule trebuie sa ai in casa",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "bilgi"
 ],
@@ -2577,8 +2578,8 @@
 "ce scule sunt la lidl": {
 "kelime": "ce scule sunt la lidl",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "bilgi"
 ],
@@ -2588,8 +2589,8 @@
 "ce scule ro": {
 "kelime": "ce scule ro",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "bilgi"
 ],
@@ -2599,8 +2600,8 @@
 "ce scule": {
 "kelime": "ce scule",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "bilgi"
 ],
@@ -2610,8 +2611,8 @@
 "ce scule iti trebuie pentru detailing auto": {
 "kelime": "ce scule iti trebuie pentru detailing auto",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "bilgi"
 ],
@@ -2621,8 +2622,8 @@
 "ce scule trebuie sa aiba un electrician": {
 "kelime": "ce scule trebuie sa aiba un electrician",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "bilgi"
 ],
@@ -2632,8 +2633,8 @@
 "scule ce inseamna": {
 "kelime": "scule ce inseamna",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "bilgi"
 ],
@@ -2643,8 +2644,8 @@
 "sculeanca ce sector": {
 "kelime": "sculeanca ce sector",
 "ilk": "2026-11-25",
-"son": "2026-11-26",
-"gorulme": 2,
+"son": "2026-11-27",
+"gorulme": 3,
 "niyet": [
 "bilgi"
 ],
@@ -2654,8 +2655,8 @@
 "lacat cu cifru exterior": {
 "kelime": "lacat cu cifru exterior",
 "ilk": "2026-11-26",
-"son": "2026-11-26",
-"gorulme": 1,
+"son": "2026-11-27",
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
@@ -2676,8 +2677,8 @@
 "lacat pentru container maritim": {
 "kelime": "lacat pentru container maritim",
 "ilk": "2026-11-26",
-"son": "2026-11-26",
-"gorulme": 1,
+"son": "2026-11-27",
+"gorulme": 2,
 "niyet": [
 "bilgi"
 ],
@@ -2687,8 +2688,8 @@
 "scule pentru tabla faltuita": {
 "kelime": "scule pentru tabla faltuita",
 "ilk": "2026-11-26",
-"son": "2026-11-26",
-"gorulme": 1,
+"son": "2026-11-27",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -2709,8 +2710,8 @@
 "scule personalizate": {
 "kelime": "scule personalizate",
 "ilk": "2026-11-26",
-"son": "2026-11-26",
-"gorulme": 1,
+"son": "2026-11-27",
+"gorulme": 2,
 "niyet": [
 "ozel"
 ],
@@ -2720,8 +2721,8 @@
 "trusa scule personalizate": {
 "kelime": "trusa scule personalizate",
 "ilk": "2026-11-26",
-"son": "2026-11-26",
-"gorulme": 1,
+"son": "2026-11-27",
+"gorulme": 2,
 "niyet": [
 "ozel"
 ],
@@ -2731,8 +2732,8 @@
 "set scule personalizate": {
 "kelime": "set scule personalizate",
 "ilk": "2026-11-26",
-"son": "2026-11-26",
-"gorulme": 1,
+"son": "2026-11-27",
+"gorulme": 2,
 "niyet": [
 "ozel"
 ],
@@ -2742,8 +2743,8 @@
 "scule bucuresti": {
 "kelime": "scule bucuresti",
 "ilk": "2026-11-26",
-"son": "2026-11-26",
-"gorulme": 1,
+"son": "2026-11-27",
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
@@ -2753,8 +2754,8 @@
 "scule bucuresti ilfov": {
 "kelime": "scule bucuresti ilfov",
 "ilk": "2026-11-26",
-"son": "2026-11-26",
-"gorulme": 1,
+"son": "2026-11-27",
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
@@ -2764,8 +2765,8 @@
 "amanet scule bucuresti": {
 "kelime": "amanet scule bucuresti",
 "ilk": "2026-11-26",
-"son": "2026-11-26",
-"gorulme": 1,
+"son": "2026-11-27",
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
@@ -2775,8 +2776,8 @@
 "magazin scule bucuresti": {
 "kelime": "magazin scule bucuresti",
 "ilk": "2026-11-26",
-"son": "2026-11-26",
-"gorulme": 1,
+"son": "2026-11-27",
+"gorulme": 2,
 "niyet": [
 "satin_alma",
 "yerel"
@@ -2787,8 +2788,8 @@
 "inchiriez scule bucuresti ilfov": {
 "kelime": "inchiriez scule bucuresti ilfov",
 "ilk": "2026-11-26",
-"son": "2026-11-26",
-"gorulme": 1,
+"son": "2026-11-27",
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
@@ -2798,8 +2799,8 @@
 "inchirieri scule bucuresti": {
 "kelime": "inchirieri scule bucuresti",
 "ilk": "2026-11-26",
-"son": "2026-11-26",
-"gorulme": 1,
+"son": "2026-11-27",
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
@@ -2809,8 +2810,8 @@
 "scule bgs bucuresti": {
 "kelime": "scule bgs bucuresti",
 "ilk": "2026-11-26",
-"son": "2026-11-26",
-"gorulme": 1,
+"son": "2026-11-27",
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
@@ -2820,8 +2821,8 @@
 "scule auto bucuresti": {
 "kelime": "scule auto bucuresti",
 "ilk": "2026-11-26",
-"son": "2026-11-26",
-"gorulme": 1,
+"son": "2026-11-27",
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
@@ -2831,8 +2832,8 @@
 "inchiriez scule bucuresti ilfov ro": {
 "kelime": "inchiriez scule bucuresti ilfov ro",
 "ilk": "2026-11-26",
-"son": "2026-11-26",
-"gorulme": 1,
+"son": "2026-11-27",
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
@@ -2842,8 +2843,8 @@
 "scule yato bucuresti": {
 "kelime": "scule yato bucuresti",
 "ilk": "2026-11-26",
-"son": "2026-11-26",
-"gorulme": 1,
+"son": "2026-11-27",
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
@@ -2853,8 +2854,8 @@
 "materiale instalatii sanitare": {
 "kelime": "materiale instalatii sanitare",
 "ilk": "2026-11-26",
-"son": "2026-11-26",
-"gorulme": 1,
+"son": "2026-11-27",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -2864,8 +2865,8 @@
 "materiale instalatii sanitare dedeman": {
 "kelime": "materiale instalatii sanitare dedeman",
 "ilk": "2026-11-26",
-"son": "2026-11-26",
-"gorulme": 1,
+"son": "2026-11-27",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -2875,8 +2876,8 @@
 "depozit materiale instalatii sanitare": {
 "kelime": "depozit materiale instalatii sanitare",
 "ilk": "2026-11-26",
-"son": "2026-11-26",
-"gorulme": 1,
+"son": "2026-11-27",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -2886,8 +2887,8 @@
 "cod cpv materiale instalatii sanitare": {
 "kelime": "cod cpv materiale instalatii sanitare",
 "ilk": "2026-11-26",
-"son": "2026-11-26",
-"gorulme": 1,
+"son": "2026-11-27",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -2897,7 +2898,29 @@
 "materiale pentru instalatii sanitare": {
 "kelime": "materiale pentru instalatii sanitare",
 "ilk": "2026-11-26",
-"son": "2026-11-26",
+"son": "2026-11-27",
+"gorulme": 2,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sculeni": {
+"kelime": "sculeni",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "yok",
+"urunumuz_var": false
+},
+"feronerie pentru ferestre din lemn": {
+"kelime": "feronerie pentru ferestre din lemn",
+"ilk": "2026-11-27",
+"son": "2026-11-27",
 "gorulme": 1,
 "niyet": [
 "genel"

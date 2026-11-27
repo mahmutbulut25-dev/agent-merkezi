@@ -52,3 +52,13 @@ NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-ço
 | magazin scule bucuresti / scule bucuresti ilfov (6) | ferroshop | yerel | "Scule" kategori (magazin online scule si unelte ile aynı sayfa, yan kelime) | eşlendi | 2026-11-26 |
 | lacat mic (3) | ferroshop | genel | lacăt filtresi; 20 mm ürünler var (GS-B20, GS-G20) | eşlendi | 2026-11-26 |
 | scule personalizate / trusa scule personalizate | ferroshop | özel | ÜRÜN YOK | izle | 2026-11-26 |
+| decoratiuni craciun en gros (8) | emmar | satın alma | Emmar "Crăciun" ana kategori (URL teyit) — ~730 ürün, neredeyse hepsi paket (4-12 buc) | eşlendi; giriş metni+SSS onayda 27.11 | 2026-11-27 |
+| decoratiuni craciun pret / ieftine / online (6) | emmar | satın alma | aynı Crăciun kategorisi (yan kelime, ayrı sayfa açma) | eşlendi | 2026-11-27 |
+| decoratiuni craciun pentru geam / geamuri (3) | emmar | genel | Abțibilduri electrostatice/gel (Figurine și decorațiuni alt kat.); ör. https://emmar.ro/produs/abtibilduri-electrostatice-de-craciun-pentru-geam-cu-mos-craciun-ren-si-brazi-coala-60-90-cm-pachet-6-coli | eşlendi; SSS'de | 2026-11-27 |
+| decoratiuni craciun pentru masa (3) | emmar | genel | "Masa și textile de Crăciun" alt kat. (adında ă eksik → "Masă") | eşlendi | 2026-11-27 |
+| decoratiuni craciun exterior / pentru curte / gradina (3) | emmar | genel | Instalații luminoase IP44 (pilli); ör. https://emmar.ro/produs/perdea-luminoasa-de-craciun-tip-turturi-144-led-uri-multicolore-18-1-m-pe-baterii-3-aa-ip44-pachet-8-bucati | kısmi (sadece IP44 pilli ürünler) | 2026-11-27 |
+| tacamuri de unica folosinta / set tacamuri pret / tacamuri ieftine (6) | ambalajshop | satın alma | AmbalajShop "Tacâmuri" kategori (URL teyit) — 16 ürün lemn/bio/fibră lemnoasă | eşlendi; title+metin+SSS onayda 27.11 | 2026-11-27 |
+| tacamuri (baş kelime) / inox / argint / ikea / copii | ambalajshop | genel | HEDEFLEME — ev tipi metal takım, ürünümüz değil | yok say | 2026-11-27 |
+| tacamuri inox en gros | ambalajshop | satın alma | ÜRÜN YOK (inox) | izle | 2026-11-27 |
+| cutii personalizate iasi / cluj (6) | ambalajshop | yerel+özel | cutii pizza personalizate (ana) — yan kelime; kategori metnine "livrare în toată România" | eşlendi | 2026-11-27 |
+| feronerie pentru ferestre din lemn (3) | ferroshop | genel | kısmi: "Coltar plat fereastra" ürünleri (başlıkta ă/ț eksik) | izle | 2026-11-27 |

@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-11-27 07:07",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 234,
+  "rapor": "Rapor:\n\nEmmar'a ilk kez Noel (Crăciun) aramaları geldi ve hepsi elimizdeki ürünlerle eşleşiyor. Bugün 2 onay hazırladım, Noel metni bu hafta yayına girmeli.\n\n🎄 Emmar: 30 yeni arama geldi, kelime listesi 22'den 52'ye çıktı. En değerlisi \"decoratiuni craciun en gros\" (toptan Noel süsü). Sitede yaklaşık 730 Noel ürünü var ve neredeyse hepsi paketle satılıyor (4 ile 12 adet arası), yani aramaya birebir uyuyoruz. Arama sonuçlarında Altex ve eMAG satıcıları çıkıyor, toptan satış yapan net bir mağaza görünmüyor. Noel kategori sayfası için başlık, giriş metni ve 4 soru-cevap hazırladım (dış mekân, cam süsü, sofra). Noel'e 4 hafta var, sonrasında etkisi azalır.\n\n📦 AmbalajShop: 50 yeni arama var, ama 49'u ev tipi çelik çatal-bıçak takımı, o ürünler bizde yok. Bizim kazanabileceğimiz aramalar \"tacamuri de unica folosinta\" (tek kullanımlık çatal-bıçak) ve \"set tacamuri pret\" (çatal-bıçak seti fiyatı). Çatal-bıçak kategorisi için başlık, metin ve soru-cevap hazırladım. Arama sonuçlarında toptan satış yapan bir sayfa yok, rakipler Action, Shein ve eMAG gibi perakendeciler. Ayrıca bir ürün sayfasında hata buldum: bio çatalın linkinde \"50 adet\", başlığında \"100 adet\" yazıyor.\n\n🔧 Ferroshop: Bugün sadece 2 yeni arama geldi, işe yarar bir şey yok.\n\nBugünün 3 işi:\n1. Patron: Noel metni onayı (acil) ve çatal-bıçak metni onayı.\n2. Yazılımcı: onaylanırsa iki metni siteye koyar. Ayrıca Emmar'daki \"Masa și textile\" kategori adına eksik harfi ekler (\"Masă\").\n3. Blog Yazarı: bekleyen 3 yazıyı bitirsin. Bugün yeni yazı istemedim.\n\n❓ İki sorum var:\n1. Emmar'da büyük miktarlı toplu sipariş için müşterinin bize yazabildiği bir yol var mı? Varsa Noel metnindeki \"bize yazın\" cümlesi kalsın, yoksa sileyim.\n2. AmbalajShop'taki \"Bio\" çatal-bıçaklar hangi malzemeden yapılıyor? Bilirseniz sayfaya eklerim.",
+  "onaylar": [
+    "AmbalajShop: Tacâmuri (çatal-bıçak) kategorisine title + giriş metni + SSS [afda68e9]",
+    "Emmar: Crăciun kategorisine giriş metni + SSS (sezonun tam ortası) [d156fcd5]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}

@@ -36,5 +36,13 @@ Kazanmak için: biz 7 ölçülü Urban (20×20×12,5 → 33×33×16 cm, 25 buc/s
 Görülenler: Altex kategori (şuruburi-dibluri-accesorii, çok sayfa), Hornbach (Domnești/Ilfov mağazası, "2 saatte mağazadan teslim", reyon bilgisi), eMAG satıcı sayfaları. Gerçek "depozit/angro" sayfası çıkmadı → yerel B2B boşluk var. Ferroshop görünmedi.
 Kazanmak için: Ferroshop'un fiziksel stoğu Voluntari (Ilfov) — bunu ana sayfa, iletişim ve "Sisteme fixare" kategorisinde "depozit în Voluntari, lângă București" diye yazmak + Organization/LocalBusiness şeması (adres, saat) + Google İşletme Profili. Kişisel teslim alma (ridicare personală) var mı → DOĞRULANAMADI, patrona soruldu; Hornbach'ın en güçlü kozu bu.
 
+## 2026-11-27 — "decoratiuni craciun en gros" (emmar)
+Görülenler: Altex (ornamente Crăciun kategori + çok sayıda filtre sayfası, 152 parçalık set), eMAG 3. taraf satıcı vitrinleri (globuri, figurine), truda.io tekil "engros" ilanı (brad 165 cm). Klasik B2B toptancı (min. sipariş, paket fiyatı) sayfası öne çıkmadı. Emmar görünmedi.
+Kazanmak için: Emmar zaten paketle satıyor ("Prețul este pentru X bucăți") → kategori sayfasında bunu ilk cümlede söylemek + "en-gros" kelimesi title'da + SSS (exterior IP44, geam, masă) + alt kategori bağlantıları. Onaya sunuldu (27.11). Sezon: 4 hafta kaldı, bu hafta yayında olmalı.
+
+## 2026-11-27 — "tacamuri de unica folosinta lemn pret" (ambalajshop)
+Görülenler: Action (24 parça ahşap set, perakende), Shein (kaşık/çatal kategorileri, 50-400'lük paketler), eMAG "vesela unica folosinta", truda.io (peçeteli ahşap set), Altex/Okazii. Hepsi perakende/pazar yeri; HoReCa toptan sayfası yok. AmbalajShop görünmedi.
+Kazanmak için: 100'lü set + peçeteli/tuz-biberli paket çeşidi bizde güçlü; eksik olan kategori sayfasında "unică folosință" kelimesi, set adetlerinin özeti ve SSS (plastik yasağı sorusu yapay zekâ için iyi alıntı). Onaya sunuldu (27.11).
+
 ## 2026-11-24 — "lumanari cifre tort pret pachet" (emmar, ek kontrol)
 Görülenler: Action (tekli XL ~4,59 lei), eMAG tekli rakam mumları (~2,90 lei), Shein, Sezamo. Hepsi TEKLİ satış. Emmar 12'li paket satıyor (ör. cifra 0, 12 buc 23,99 RON, katalog) → ayrışma: "pachet 12 bucăți / pentru cofetării și evenimente / en-gros". Kategori sayfasında bu fark ilk cümlede söylenmeli.
