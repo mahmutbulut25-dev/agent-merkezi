@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-11-27 11:20",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 277,
+  "rapor": "Düzeltme turu bitti. İki taslak da güncellendi ve onaya hazır. Bash izni olmadığı için JSON'u çalıştırıp doğrulayamadım, sadece Edit ile düzelttim.\n\n**Blogger – PPR boru (alüminyum / elyaf)**\n- Frezeleme artık alüminyumun konumuna bağlı anlatılıyor. Alüminyum dışa uygulanmışsa freze gerekir, duvarın ortasındaysa genelde gerekmez. Tabloda ve SSS'de de \"modele göre, üretici föyüne bakın\" yazıyor.\n- Stoktaki freze sadece 20 ve 25 mm'yi kapsıyor. Metinde \"32 mm için stokta freze yok\" notu var.\n- Ekoplastik ve bazaltik elyaf cümlesi kaldırıldı. Yerine markasız \"üretici föyü genelde doğrudan kaynak belirtir\" ifadesi geldi.\n- Yazıya \"Pe scurt\" bölümü (5 madde) eklendi.\n\n**Tumblr – PPR kelepçe**\n- Katalogda yalnızca 25 mm kelepçe var. \"20, 25 ve 32 mm kelepçe var\" ifadesi çıkarıldı. Metin artık \"stokta 25 mm kelepçe\" diyor.\n- Alüminyumlu boru ifadesi katalogda var (x3.1 mm, 20/25/32). Bu yüzden ilgili cümleyi çıkarmadım, ama kelepçe cümlesinden ayırdım.\n\nFiyat ve mağaza linki yok, site adı düz metin olarak duruyor. İki dosyanın özet kısmı da yapılan değişikliklere göre güncellendi.\n\nKarar gerekmiyor. Taslaklar patron onayında.",
+  "onaylar": [
+    "FerroShop · Blogger · PPR boru: alüminyumlu mu elyaflı mı seçilmeli [f1539223]",
+    "FerroShop · Tumblr · PPR boru kelepçesi nasıl seçilir ve takılır [80276876]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
