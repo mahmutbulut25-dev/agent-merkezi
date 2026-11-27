@@ -40,6 +40,10 @@ if s in ("onay", "onay_ve_izinsiz", "onay_yanlis_fiyat", "onay_duzeltilir"):
         "eylem": {"tur": "meta_paylas", "marka": "ambalajshop", "platformlar": ["facebook"],
                   "metin": metin, "foto_url": "https://ambalajshop.ro/a.jpg",
                   "urun_link": "https://ambalajshop.ro/urun/cutii-pizza", "gorsel_yazilari": []}}))
+if s == "dogrudan_meta":
+    Path("calisma/cikti/eylemler").mkdir(parents=True, exist_ok=True)
+    Path("calisma/cikti/eylemler/x.json").write_text(json.dumps({"aciklama": "paylas", "eylem": {
+        "tur": "meta_paylas", "marka": "ambalajshop", "platformlar": ["facebook"], "metin": "x"}}))
 if s == "onay_ve_izinsiz":
     Path("CLAUDE.md").write_text("bozuldu")
     Path("araclar/kotu.py").write_text("print('x')")
@@ -281,3 +285,14 @@ def test_blog_yazari_ayni_gun_iki_kez_yazmaz(depo, kapi):
     assert r.returncode == 0 and claude is None
     r, claude = calistir(depo, kapi, "agent-calistir", {"agent": "blog-yazari", "gorev": "blog-ferroshop", "kaynak": "takvim"})
     assert r.returncode == 0 and claude is not None
+
+
+def test_dogrudan_eylem_turu_agent_bazinda_sinirli(depo, kapi):
+    a = json.loads((depo / "config/agents.json").read_text())
+    a["agents"]["seo-analist"]["seviye"] = 2
+    a["agents"]["seo-analist"]["dogrudan_eylemler"] = ["bilgi"]
+    (depo / "config/agents.json").write_text(json.dumps(a))
+    r, claude = calistir(depo, kapi, "agent-calistir", {"agent": "seo-analist", "gorev": "test", "kaynak": "manuel"},
+                         senaryo="dogrudan_meta")
+    assert "doğrudan uygulanamaz" in r.stdout, r.stdout + r.stderr
+    assert "Doğrudan uygulayabileceğin eylem türleri SADECE: bilgi" in claude["istem"]

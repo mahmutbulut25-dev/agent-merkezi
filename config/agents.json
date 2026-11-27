@@ -76,9 +76,9 @@
     },
     "seo-analist": {
       "ad": "SEO Uzmanı",
-      "gorev": "Her gün anahtar kelime araştırması, ürün ve teknik SEO denetimi, rakip ve arama sonucu analizi, yapay zekâ görünürlüğü (GEO); yol haritasını yürütür, Blog Yazarı'na içerik planı verir.",
+      "gorev": "Her gün anahtar kelime araştırması, ürün ve teknik SEO denetimi, rakip ve arama sonucu analizi, yapay zekâ görünürlüğü (GEO); öncelik rakiplerin doğal trafik aldığı kelimelerde öne geçmek. Beyaz şapka SEO işlerinde serbest (patron, 27 Kasım 2026): bağlı kendi kanallarımızda link/yazı paylaşır, ücretsiz link fırsatlarını bulur. Site değişikliği ve hesap açma gerektiren işler onaya gider.",
       "aktif": true,
-      "seviye": 1,
+      "seviye": 2,
       "egitim": "agents/seo-analist/EGITIM.md",
       "model": "opus",
       "zaman_asimi_dk": 25,
@@ -91,7 +91,9 @@
         "python3 araclar/urun_listesi.py",
         "python3 araclar/seo_anahtar.py",
         "python3 araclar/seo_denetim.py",
-        "python3 araclar/gsc.py --gun 28"
+        "python3 araclar/gsc.py --gun 28",
+        "python3 araclar/dagitim.py --durum",
+        "python3 araclar/dagitim.py --kaynak"
       ],
       "takvim": [
         {
@@ -99,6 +101,10 @@
           "gunler": "her-gun",
           "gorev": "gunluk-seo"
         }
+      ],
+      "dogrudan_eylemler": [
+        "bilgi",
+        "kanal_paylas"
       ]
     },
     "rakip-takip": {

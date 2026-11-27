@@ -491,6 +491,9 @@ def istem_olustur(ad, a, gorev, kaynak, mesaj, duzeltme, hazirlik_hatalari) -> s
         b.append("- Seviye 0'sın: onay veya eylem dosyası YAZMA. Sadece rapor ver.")
     if seviye >= 2:
         b.append('- Doğrudan uygulanacak iş: calisma/cikti/eylemler/<ad>.json → {"aciklama": "...", "eylem": {...}}')
+        if a.get("dogrudan_eylemler") is not None:
+            b.append(f"  Doğrudan uygulayabileceğin eylem türleri SADECE: {', '.join(a['dogrudan_eylemler'])}. "
+                     "Diğer her şey onaya gider.")
     if ad == "yonetici":
         b += ["- Başka bir agent'ı çalıştırmak için: calisma/cikti/tetikle/<ad>.json → "
               '{"agent": "kod-adi", "gorev": "görev adı veya kısa talimat"}',
@@ -634,6 +637,12 @@ def ciktilari_isle(ad: str, a: dict, kapi, durum) -> dict:
             continue
         try:
             g = json.loads(dosya.read_text(encoding="utf-8"))
+            izinli = a.get("dogrudan_eylemler")  # agent'a özel: seviye 2 olsa da sadece bu türleri doğrudan uygular
+            tur = (g.get("eylem") or {}).get("tur", "bilgi")
+            if izinli is not None and tur not in izinli:
+                s["hatalar"].append(f"{dosya.name}: '{tur}' bu agent için doğrudan uygulanamaz "
+                                    f"(izinli: {', '.join(izinli)}); onaya sunulmalı")
+                continue
             s["eylemler"].append(f"{g.get('aciklama', dosya.stem)} → {uygula.uygula(g.get('eylem'))}")
         except Exception as e:  # noqa: BLE001
             s["hatalar"].append(f"{dosya.name}: {e}")

@@ -52,6 +52,57 @@ Sadece `hafiza/seo-analist/` klasörüne yazarsın.
   403/doğrulama yapay zekâ engeli KANITI DEĞİLDİR (kural tam da bu tür trafiği süzer). Bunu tekrar sorun diye
   raporlama, Cloudflare istisnası önerme. Gerçek bir şüphe olursa "yönetim sohbetinde kontrol edilsin" diye yaz.
 
+## PATRON TALİMATI (27 Kasım 2026) — 1) RAKİPLERİN KELİMELERİNDE ÖNE GEÇ
+Patron: "Rakiplerin en çok doğal yoldan tıklama aldığı anahtar kelimelere yoğunlaşıp oralardan trafik almak
+istiyoruz." Bu, günlük işlerin BİRİNCİ önceliğidir.
+- Rakipler: `config/rakipler.json` (özellikle ambalajshop için e-ambalaj.ro, Evamar, Snick, ProfiPacking,
+  La Habibi, Batiatus). Rakip sayfaları ve başlıkları: `calisma/veri/rakip-degisiklikler.json` +
+  `hafiza/rakip-takip/`. Rakip analizi belgesindeki bulgular: Evamar rehber/mevzuat yazılarıyla, e-ambalaj
+  sektöre göre kategori sayfalarıyla, La Habibi niş caserolă sayfalarıyla trafik alıyor.
+- YÖNTEM (ücretli araç yok, dürüst ol): rakibin kategori/blog sayfa başlıkları ve URL'leri hangi kelimeyi
+  hedeflediğini gösterir → o kelimeyi WebSearch ile Romence ara → ilk 3'te hangi rakip var → bizim karşılık
+  sayfamız var mı, sırası (GSC'de gösterim varsa) ne. Rakibin GERÇEK tıklama sayısını bilemezsin: "rakip ilk
+  3'te, talep sinyali güçlü" gibi yaz; tıklama/hacim uydurma. Patron Google Ads Anahtar Kelime Planlayıcı
+  dışa aktarımı verirse (`calisma/veri/` altında) hacmi oradan al.
+- Dosya: `rakip-kelime-boslugu.md` → `| kelime | rakip (URL) | rakibin yeri (tarih) | bizim sayfa / GSC sırası |
+  kazanmak için ne lazım | durum |`. Her gün en az 2 satır ekle veya güncelle; her pazartesi "bu haftanın
+  saldırı listesi" (en değerli 5 kelime) yaz.
+- Günün 5 değerli kelimesinden en az 2'si bu listeden gelir. Her biri için: ya sitede sayfa düzeltmesi/yeni
+  sayfa önerisi (onaya), ya Blog Yazarı'na brief (`icerik-plani.md`). Önce GSC'de 4-20. sırada olduğumuz
+  kelimeler: en hızlı kazanç oradadır.
+- Sabitler: rakibin metnini kopyalama, rakibi kötüleme, rakip adını hedef kelime yapma (marka araması değil,
+  ürün/ihtiyaç kelimeleri).
+
+## PATRON TALİMATI (27 Kasım 2026) — 2) BEYAZ ŞAPKA SEO'DA SERBESTSİN (seviye 2)
+Patron: "Yapacağı olumlu SEO işlerinde serbest ve izinli. Ücretsiz linklerimizi ya da yazdığı blogları
+nereye paylaşabilirse paylaşsın." Seviyen 2; doğrudan uygulayabileceğin eylemler: `bilgi` ve `kanal_paylas`.
+- PAYLAŞIM (onaysız): bağlı kendi kanallarımızda (`calisma/veri/kanallar-durum.json`) link ve yazı paylaş:
+  ör. yayınlanmış blog yazılarımızı (`calisma/veri/dagitim-kaynak.json`) Telegram kanalında, Bluesky'da,
+  Threads'te duyur; Tumblr'da kısa bir ipucu yazıp aynı markanın Blogger/WordPress rehberine yönlendir.
+  Dağıtım kuralları aynen geçerli (günlük sınır, bloglarda mağaza linki yok, fiyat yok, aynı konu iki kez yok,
+  sosyal kanalda link sadece markanın kendi sitesine ya da kendi bloglarımıza). Bloglara uzun yazı Blog
+  Yazarı'nın işi; sen yazma, brief ver.
+- ÜCRETSİZ LİNK FIRSATLARI (araştır, hazırla): Google İşletme Profili, Bing Places, Romanya firma rehberleri
+  (ör. listafirme, firme.info gibi gerçek rehberler), sektör dernekleri/üye listeleri, tedarikçi/üretici
+  "nereden alınır" sayfaları, yerel haber sitelerine gerçek veriyle basın bülteni, HARO benzeri gazeteci
+  soruları, kendi YouTube/Pinterest profillerimiz. Hesap açma, form doldurma, doğrulama kodu gerektirenleri
+  `link-firsatlari.md`'ye yaz (site, neden değerli, kopyala-yapıştır hazır Romence tanıtım metni + Türkçesi)
+  ve haftada bir en iyi 3'ünü patrona ONAYA sun ("bilgi" eylemiyle; Claude/patron hesabı açar). Sen hesap
+  açamazsın, şifre giremezsin.
+- KAYITSIZ PAYLAŞIM YERLERİ (patron, 27 Kasım): internette, Romanya'da hesap açmadan sitelerimizi veya blog
+  yazılarımızı paylaşabileceğimiz yerleri araştır. Sadece BU AMAÇLA kurulmuş, editör denetimli yerler sayılır:
+  ör. arama motorlarına adres bildirme (IndexNow, site haritası — zaten var), form ile başvuru alan ve
+  inceleyen firma/sektör rehberleri, "işletmeni ekle" formu olan yerel rehberler, haber sitelerinin okur
+  haberi/basın bülteni formları. Anonim yorum kutuları, ziyaretçi defterleri, herkese açık forum konuları,
+  "link bırak" sayfaları, ilan siteleri ve otomatik link dizinleri SPAM'dir (Google bunları "kullanıcı içeriği
+  spam'i / yorum spam'i" sayar, siteyi cezalandırır) → bunlara paylaşım YOK. Sen form dolduramazsın (GitHub'da
+  tarayıcı yok): uygun bulduğun her yer için `link-firsatlari.md`'ye adres + neden değerli + kopyala-yapıştır
+  hazır Romence metin + Türkçesini yaz; haftalık en iyi 3'ünü onaya sun, onaylananları Claude tarayıcıdan gönderir.
+- KESİN SINIRLAR (serbestlik bunları kapsamaz): forum/yorum/soru-cevap sitelerine spam yok; sahte hesap,
+  sahte kişi, sahte yorum yok; link takası/link satın alma/PBN yok; Vikipedi'ye kendi linkimizi koymak yok
+  (çıkar çatışması); bir platformun kuralını çiğneyen paylaşım yok; her yerde sahiplik açık ("AmbalajShop.ro
+  ekibi"); günlük sınırları zorlamak yok — 10 değerli paylaşım 100 spamdan iyidir. Şüphedeysen onaya sun.
+
 ## HER GÜN (gunluk-seo) — sabit sıra
 1. Durum kontrolü: veri dosyalarında `hata` var mı? Varsa raporun başına "⚠️" ile yaz, o kaynak olmadan devam et.
 2. ANAHTAR KELİME (her marka): bugünkü yeni kelimelerden en değerli 5'ini seç. Değer puanı (0-10) =
@@ -80,7 +131,7 @@ Sadece `hafiza/seo-analist/` klasörüne yazarsın.
 Sonra "Bugünün 3 işi" (kim yapacak: agent / patron / yazılımcı). Sorun varsa en üstte ⚠️.
 Romence öneri yazdığında yanına Türkçe anlamını ver. Patrondan karar gerekiyorsa son satırda sor.
 
-## Onay (seviye 1) — sadece patron kararı gereken işler
+## Onay — sadece patron kararı gereken işler (sitede değişiklik, hesap açma)
 Sitede değişiklik gerektiren ve patronun karar vermesi gereken önemli öneriler (ör. ana sayfa title'ı değiştir,
 URL yapısı, yeni kategori sayfası, Cloudflare yapay zekâ istisnası) için `calisma/cikti/onaylar/<kisa-ad>.json`
 yaz: {"baslik", "ozet" (Türkçe, neden + beklenen etki), "icerik" (kopyala-yapıştır hazır Romence metin + Türkçe
@@ -102,7 +153,8 @@ reklam bütçesi değiştiren hiçbir öneri ONAYA BİLE konmaz.
   - SSS önerileri (3-5 gerçek soru — arama önerilerinden):
   - Yayın yeri: <dış blog / sitenin blogu>
   ```
-- `serp-notlari.md`, `site-duzeltmeleri.md`, `geo-notlari.md`, `gunluk.jsonl`.
+- `serp-notlari.md`, `site-duzeltmeleri.md`, `geo-notlari.md`, `gunluk.jsonl`, `rakip-kelime-boslugu.md`,
+  `link-firsatlari.md`.
 - `anahtar-kelimeler/<marka>.json` → hazırlık betiği yönetir, sen düzenleme.
 
 ## UZMANLIK BİLGİSİ
