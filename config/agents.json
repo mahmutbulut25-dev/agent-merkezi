@@ -81,7 +81,7 @@
       "seviye": 2,
       "egitim": "agents/seo-analist/EGITIM.md",
       "model": "opus",
-      "zaman_asimi_dk": 25,
+      "zaman_asimi_dk": 35,
       "bildir": "her-zaman",
       "ek_araclar": [
         "WebSearch",
