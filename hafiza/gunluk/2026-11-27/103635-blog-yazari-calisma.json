@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-11-27 10:36",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 332,
+  "rapor": "Emmar WordPress brioșe yazısını düzelttim. Bash izni reddedildiği için düzeltmeleri tek tek elle yaptım. Sonuçları yeniden kontrol etmedim.\n\n1. **Giriş cümlesi:** \"Un set de 100 de forme îți ajunge pentru toate\" cümlesini değiştirdim. Yeni hali: Ø 6 cm'lik 100'lük bir set yaklaşık 100 brioșe'ye yeter, 50 davetli için (100–108 brioșe) 2 set alınır. Giriş paragrafının Türkçe çevirisi de buna göre güncellendi.\n2. **Tablo ve özet:** 50 davetli satırında \"1 set\" yazıyordu, bunu \"2 seturi de 100 de forme Ø 6 cm\" yaptım. \"Pe scurt\" maddesini de girişle aynı hale getirdim.\n3. **Yazım hatası:** \"măsoar-o\" yerine \"măsoară-o\" yazdım.\n\nDüzeltmeler iki dosyada:\n- `calisma/cikti/onaylar/emmar-wordpress-briose-petrecere.json`\n- `hafiza/blog-yazari/taslaklar/2026-11-27-emmar-wordpress-briose-petrecere-forme-tavi-decor.html`\n\nFiyat ve mağaza linki yok, site adı düz metin olarak duruyor. Başka dosyaya dokunmadım.\n\nTaslak hâlâ onayınızı bekliyor.",
+  "onaylar": [
+    "Emmar · Tumblr · İpek kâğıdı yazısı GERİ ÇEKİLDİ (yayınlanmayacak) [d1d037e9]",
+    "Emmar · WordPress · Parti için kek (brioșe) kalıbı, tepsi ve süs hesabı [ffcde152]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: emmar-tumblr-hartie-matase.json: aynı konu bu markada zaten yayında (https://mici-idei-de-decor.tumblr.com/post/834241458838159360); tekrar yazı SEO'ya zarar verir",
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}

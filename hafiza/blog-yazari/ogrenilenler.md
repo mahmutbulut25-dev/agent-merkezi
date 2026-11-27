@@ -4,4 +4,5 @@
 - Taslak .md dosyası sadece özet olmasın; onaylar/ JSON'u silinirse metin kaybolur. Önce onaylar/ dosyasının varlığını kontrol et. Bash yetkisi bazen reddedilir: kelime sayısını elle tahmin et, payı bol bırak.
 - Bağlantı hatası/yanlış bloga giden yazı: onaylı metni değiştirmeden yeniden sun; taslaklar/*.html tam metni saklar.
 - 26.11.2026: Bash bazen reddediliyor; katalog pretty-printed JSON, Grep ile "baslik" satırı aranıp Read ile okunur. Silinemeyen dosya bırakma (yazilanlar.jsonl.yeni stray dosyası oluştu, silinemedi: hafiza/blog-yazari/yazilanlar.jsonl.yeni — çalıştırıcı temizlesin).
+- 27.11.2026: Bekçi "aynı konu zaten yayında" dedi (ipek kâğıdı ≈ kurdele yazısı, aynı "cutie cadou hesabı" açısı). Konu seçerken hafiza/dagitim/yayinlar.jsonl'daki başlıklara açı olarak da bak, sadece ürüne değil.
 - Katalogda doğrulanmayan çapı (ör. 12 oz sıcak kapak) yazma; "önce dene" de.
