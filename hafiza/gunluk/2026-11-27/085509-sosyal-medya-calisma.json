@@ -1,0 +1,24 @@
+{
+  "zaman": "2026-11-27 08:55",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 125,
+  "rapor": "3 taslağın 3'ü de hazır, onay bekliyor. Ürün Bilgi Bekçisi'ni çalıştıramadım, bu oturumda komut çalıştırma izni kapalı. Çalıştırıcı bekçiyi taslaklara kendisi uygulayacak. Dosyaları yazarken katalogla elle karşılaştırdım.\n\n📝 3 taslak (Cuma, hepsi ChatGPT çerçeveli reklam şablonuyla):\n- **AmbalajShop:** Alüminyum kase 187L, 219 × 127, 650 cc, 100'lük set, 51,79 RON TVA dahil. Aynı gün gönderim mesajı var. Kapak ayrı varyant olduğu için paylaşıma girmedi.\n- **Emmar:** Huş ağacı tarzı ışıklı ağaççık, 60 cm, 18 sıcak beyaz LED, 6/18 saat zamanlayıcı, 4'lü paket 189,99 RON TVA dahil. Noel sezonu açısı.\n- **Ferroshop:** SQUARE tek çubuklu havluluk, ürün kodu ER-JF321, 43,69 RON TVA dahil. Sayfadaki açıklama şablon metin, malzeme ve ölçü yok. O yüzden paylaşımda sadece model, kod ve fiyat var.\n\n⚠️ Notlar:\n- Ferroshop görselinde ürün adı sitedeki gibi \"bara simplu\" yazılacak (aksansız). Paylaşım metninde doğru Romence \"bară simplă\" yazdım.\n- Hafıza dosyalarını güncelledim: `hazirlananlar.jsonl` ve üç markanın `urun-bilgi` dosyaları.\n\nOnay mesajlarını beklediğiniz saatte görmeniz için bir sorun çıkarsa çalıştırıcı bekçi hatasını bana bildirecek, düzeltirim.",
+  "onaylar": [
+    "AmbalajShop · Caserolă aluminiu 187L, 100 buc [8b5592ec]",
+    "Emmar · Copăcel luminos tip mesteacăn, 18 LED, pachet 4 [0de7e03f]",
+    "Ferroshop · Suport prosop bară simplă SQUARE [e3d830e9]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=143sn deneme=2 gecti=True atlandi=None sorunlar=[]",
+    "görsel [emmar]: süre=143sn deneme=2 gecti=True atlandi=None sorunlar=[]",
+    "görsel [ferroshop]: süre=138sn deneme=2 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
