@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Takip edilecek rakipler (24.11.2026 ilk liste: Google sonuçları ve Meta Reklam Kütüphanesi incelemesi). SEO Uzmanı yeni rakip bulursa raporunda önerir; listeye patronun onayıyla eklenir. Büyük pazar yerleri (eMAG, Altex, Dedeman) sitemap ile taranmaz, sadece aramalarda gözlenir.",
+  "_aciklama": "Takip edilecek rakipler (24.11.2026 ilk liste: Google sonuçları ve Meta Reklam Kütüphanesi incelemesi). SEO Uzmanı yeni rakip bulursa raporunda önerir; listeye patronun onayıyla eklenir. Büyük pazar yerleri (eMAG, Altex, Dedeman) sitemap ile taranmaz, sadece aramalarda gözlenir. 27.11.2026: patron pizza kutusu, PET caserolă ve pastane aramalarında çıkan ana rakipleri ekledi (e-ambalaj.ro, Evamar, ProfiPacking, La Habibi, Batiatus; Snick zaten listede).",
   "rakipler": [
     {
       "marka": "ambalajshop",
@@ -47,6 +47,36 @@
       "marka": "ferroshop",
       "ad": "Sanitino",
       "site": "https://www.sanitino.ro",
+      "izlenecek_sayfalar": []
+    },
+    {
+      "marka": "ambalajshop",
+      "ad": "e-ambalaj.ro",
+      "site": "https://www.e-ambalaj.ro",
+      "izlenecek_sayfalar": []
+    },
+    {
+      "marka": "ambalajshop",
+      "ad": "Evamar",
+      "site": "https://evamar.ro",
+      "izlenecek_sayfalar": []
+    },
+    {
+      "marka": "ambalajshop",
+      "ad": "ProfiPacking",
+      "site": "https://www.profipacking.ro",
+      "izlenecek_sayfalar": []
+    },
+    {
+      "marka": "ambalajshop",
+      "ad": "La Habibi",
+      "site": "https://lahabibi.ro",
+      "izlenecek_sayfalar": []
+    },
+    {
+      "marka": "ambalajshop",
+      "ad": "Batiatus",
+      "site": "https://batiatus.ro",
       "izlenecek_sayfalar": []
     }
   ]
