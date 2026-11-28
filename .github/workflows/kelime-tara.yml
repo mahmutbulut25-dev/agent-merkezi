@@ -1,0 +1,37 @@
+name: Kelime Taraması
+
+# Tek konu için derin anahtar kelime taraması (Google arama önerileri). Anahtar kullanmaz.
+
+on:
+  workflow_dispatch:
+    inputs:
+      ad:
+        description: "Konu adı (dosya adı), ör. pizza"
+        required: true
+      tohumlar:
+        description: "Virgülle ayrılmış tohum kelimeler"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  tara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Tara
+        env:
+          AD: ${{ inputs.ad }}
+          TOHUMLAR: ${{ inputs.tohumlar }}
+        run: |
+          args=()
+          IFS=',' read -ra T <<< "$TOHUMLAR"
+          for t in "${T[@]}"; do args+=(--tohum "$(echo "$t" | xargs)"); done
+          python3 araclar/kelime_tara.py --ad "$AD" "${args[@]}"
