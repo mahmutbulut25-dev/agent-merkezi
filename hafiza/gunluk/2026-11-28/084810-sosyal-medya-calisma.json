@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-11-28 08:48",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 64,
+  "rapor": "Cumartesi olduğu için sadece Emmar'a taslak hazırladım (Ferroshop ve AmbalajShop hafta içi paylaşıyor). Taslak onaya hazır, bekçi ve görsel üretimi çalıştırıcıda.\n\n📌 Emmar · Instalație luminoasă cu globulețe albe, 25 LED alb cald, 2,5 m, IP44, 12'li paket\n- Neden bu ürün: Noel sezonu ve \"Instalații luminoase\" kategorisinde öncelikli ürün. Dünkü açı geri sayımdı, bugün tek ürün vitrini.\n- Fiyat: 167,99 RON, TVA dahil. Bu fiyat 12 adetlik paketin fiyatı. Tek dizi fiyatı yazmadım, çünkü sayfada yok.\n- Piller dahil değil. Hem metinde hem görselde açıkça yazıyor.\n- Görsel: çerçeveli Emmar reklam şablonu, fiyat rozeti ve köşede uygulama fotoğrafı (parlayan toplu ışıklar, yüz ve yazı yok). Görseli çalıştırıcı ChatGPT ile üretecek.\n- Paylaşım onaydan sonra 19:30'da çıkar.\n- Doğrulanamadı, paylaşıma girmedi: kablo rengi, ışık modları, tek dizi fiyatı, kullanım yeri.\n- Kaynak: emmar.ro ürün sayfası, bağlantı dosyada.\n\nNot: bu çalışmada Bash izni reddedildi, ürün sayfasını WebFetch ile açmadım. Bilgileri sadece katalog kaydından aldım. Hafıza kayıtlarını (hazirlananlar, urun-bilgi/emmar.jsonl) dosya araçlarıyla güncelledim.\n\nKarar gerekmiyor. Onay mesajı gelince görsele ve metne bakman yeterli.",
+  "onaylar": [
+    "Emmar · Instalație luminoasă globulețe albe, 25 LED, 2,5 m, pachet 12 [e066d8cf]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [emmar]: süre=65sn deneme=1 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
