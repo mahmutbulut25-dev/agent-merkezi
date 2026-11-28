@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-11-28 10:40",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "duzeltme",
+  "kaynak": "onay",
+  "basarili": true,
+  "sure_sn": 82,
+  "rapor": "✅ Çorba kâsesi kapağı yazısını düzeltip yeniden onaya sundum: `ambalajshop-tumblr-capac-bol-supa-v2.json`. Bash izni verilmediği için kelime sayısını makineyle sayamadım. Tahminim yaklaşık 450-480 kelime. Bekçi 300'ün altında derse yeniden genişletirim.\n\n- **Ton:** Notunuza göre kapak artık zorunluluk gibi anlatılmıyor. Kapak müşterinin tercihi: kapaklı da alınır, kapaksız da. Bazı setlerde (karton kâseler) kapak dahil geliyor.\n- **Çıkarılanlar:** \"Kapak 50, kâse 25 kalır\" örneğiyle \"ürün sayfasında maksimum sıcaklık yazar\" cümlesini sildim. İkisi de katalogla uyuşmuyordu.\n- **Eklenenler:** Servis şekline göre seçim listesi (yerinde tüketim, paket, teslimat, karışık menü) ve 4 soruluk SSS. Yeni sayı veya iddia yok.\n- **Kalanlar:** Fiyat yok. AmbalajShop.ro düz metin olarak geçiyor. İmza satırı da duruyor.\n- **Hafıza:** `ogrenilenler.md`'ye kapak notunu daha önce eklemiştim. İçinde zorunluluk tonu yazmama kuralı da var.\n- **Eksik:** `yazilanlar.jsonl` kaydını güncelleyemedim. Kelime sayısı satırı eski (330) kalıyor.\n\nDüzeltilmiş yazıyı onaylıyor musunuz?",
+  "onaylar": [
+    "AmbalajShop · Tumblr · Çorba kâsesi: kapak setle mi geliyor, ayrı mı (düzeltilmiş) [368999a6]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: ambalajshop-tumblr-capac-bol-supa-v2.json: blog yazısı çok kısa (285 kelime; en az 300 kelime)"
+  ],
+  "gorsel": []
+}
