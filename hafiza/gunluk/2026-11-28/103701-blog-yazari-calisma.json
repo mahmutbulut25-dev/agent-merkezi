@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-11-28 10:37",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 367,
+  "rapor": "✅ Emmar Blogger yazısındaki üç editör sorunu da düzeltildi. Aynı değişiklikleri hem onay dosyasına (`emmar-blogger-cadouri-mici-ambalaje.json`) hem de taslak HTML'ine uyguladım. Değişikliklerden sonra dosyaları yeniden doğrulamadım ve JSON'u ayrıştırıp denemedim.\n\n- **\"ofertă\" ifadesi:** \"oferta Emmar.ro\" ve \"din ofertă\" kalmadı. Yerlerine \"din gama Emmar.ro\", \"disponibile pe Emmar.ro\", \"Pe Emmar.ro găsești\" ve \"din sortimentul Emmar.ro\" geldi. Sonuncusu SSS'deki \"din ofertă\" ifadesinin yerine geçti.\n- **Ölçü kuralı:** Artık her yerde aynı: \"her ölçüde 1–2 cm büyük\". Giriş, \"Cum măsori\", Adım 2, \"Pe scurt\" ve SSS bu kurala göre yeniden yazıldı. 9 × 9 × 11 cm örneği 10–11 × 10–11 × 12–13 cm gerektiriyor. 11,5 × 11,5 × 12,5 cm kutu sınırda sığıyor, çünkü iç ölçü dıştan küçük. Hediye kâğıtla sarılıysa 12,5 × 12,5 × 16,5 cm kutuya geçilmesi öneriliyor.\n- **\"Casetele câte 6\":** Artık \"caseta de 9 × 8 × 5,3 cm se vinde câte 6\". Miktar tablosunun başlığı da \"Casetă 9 × 8 × 5,3 cm (pachet 6)\" oldu. Katalogdaki 12'li casetalar yazıda geçmiyor.\n\nFiyat ve mağaza linki yok, \"Emmar.ro\" site adı düz metin olarak duruyor ve imza satırı yerinde. Yazı onay bekliyor. Başka bir şeye dokunmadım.",
+  "onaylar": [
+    "Emmar · Blogger · Küçük hediyeler: kutu, mücevher kutusu mu kese mi? Ölçü rehberi [4eb576cc]",
+    "Emmar · Tumblr · Hediye etiketi: 120 mi 128 li set mi, kaç etiket yeter [2ee8b6dd]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
