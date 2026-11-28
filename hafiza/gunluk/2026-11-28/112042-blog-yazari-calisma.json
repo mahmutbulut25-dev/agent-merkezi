@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-11-28 11:20",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 285,
+  "rapor": "✅ FerroShop Tumblr taslağı (inox racord, boiler/kombi) düzeltildi.\n\n⚠️ Editör notu mesajda yarıda kesilmişti. İkinci maddenin sonunu göremedim. Uyarıyı kendi cümlelerimle yazdım. Editörün başka bir maddesi varsa ilettirmeniz gerekir.\n\n- «cuier tehnic» ifadesini «nișă tehnică» yaptım.\n- «Atenție» uyarısı ekledim. Racord su tesisatı (sıhhi ve termik) içindir, gaz borusunda kullanılmaz. Gaz için ayrı racordlar var. Şüphede yetkili tesisatçıya başvurulmalı.\n- Değişiklik `calisma/cikti/onaylar/` altındaki JSON'a ve `hafiza/blog-yazari/taslaklar/` altındaki HTML taslağına da girdi. İkisi aynı metni taşıyor.\n- Fiyat ve mağaza linki yok. FerroShop.ro adı ve imza satırı yerinde. Diğer dosyalara dokunmadım.\n\nBash izni reddedildiği için düzenlemeleri Edit aracıyla yaptım. JSON'u çalıştırıp doğrulayamadım. Yalnızca metin ve özet alanlarını değiştirdim.\n\nOnay için hazır. Eklediğim uyarı metni uygun mu?",
+  "onaylar": [
+    "FerroShop · Tumblr · Boiler/kombi için inox esnek bağlantı nasıl seçilir [097fc9ff]",
+    "FerroShop · WordPress · Batarya esnek bağlantısı (racord flexibil): uzunluk, diş ve malzeme seçimi [01140ad1]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
