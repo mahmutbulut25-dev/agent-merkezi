@@ -48,6 +48,14 @@ Kazanmak için: 100'lü set + peçeteli/tuz-biberli paket çeşidi bizde güçl�
 Görülen (genel): resmi kaynaklar (mmediu.ro broşür + onay kanunu PDF, europa.eu Your Europe, EU TRIS bildirimleri, consilium), haber (economica, capital, zf, playtech 2026: PPWR art. 25 HoReCa yasakları), gandul "comunicate de presă" (sponsorlu). Evamar genel aramada görülmedi ama site içi 6+ rehberi var; yazılarında çelişki var.
 Kazanmak için: resmi metinlere link veren, tablo + SSS + "Actualizat" tarihli, ilk 2 cümlede net cevap veren rehber; rakiplerden farkımız doğruluk ve kaynak. Brief yazıldı.
 
+## 2026-11-28 — "boluri supa unica folosinta cu capac pret / caserole ciorba la pachet" (ambalajshop)
+Görülen: eMAG satıcı vitrinleri, Altex "caserole" filtre sayfaları (750/500 cc kapaklı setler, "x set" fiyatı kafa karıştırıcı), Shein kraft kâse 1000 ml. Çorba kâsesine ayrılmış yerli HoReCa sayfası görülmedi.
+Kazanmak için: bizde karton 14/16 oz + kapak (25 buc), PP 360–680 ml (450 buc/bax, kapak 560/680 için ayrı), termosudabil kâse var → "Boluri" kategorisine "boluri supă cu capac pentru livrare" title + ölçü/adet/kapak tablosu; Caserole SSS'sinde "ciorbă" cevabı; bilgi yazısı (brief 28.11). Sıcaklık/mikrodalga iddiası YOK (veri yok).
+
+## 2026-11-28 — "globuri craciun en gros set ieftine" (emmar)
+Görülen: Action (100 plastik top 89,95 lei, 60 cam 49,95 lei, 30'lu 25,95 lei), eMAG (36'lı set ~130 lei), Altex (30'lu ~44 lei). Hepsi perakende; "en gros/la pachet" konumlu satıcı görülmedi.
+Kazanmak için: fiyatla değil konumla — "la pachet, preț pe pachet, pentru magazine/birouri" + çeşit (253 ürün). Alt kategori title/giriş onayda. Fiyat karşılaştırması YAZMA (Action seti daha ucuz görünebilir).
+
 ## 2026-11-27 (rakip turu) — "cutii pizza carton pret en gros" (ambalajshop)
 Görülen: eMAG satıcı vitrinleri (ODRA PAK 32×32 100 buc ~320 lei), yabancı üretici/toptancılar (Mondi, Webstaurant, Packhelp, Bruneau), Glovo. Yerli niş ambalajcı (e-ambalaj dahil) genel aramada görülmedi; e-ambalaj'ın pizzerii kategori + 60'lı set sayfaları site içi aramada var.
 Kazanmak için: bizde 25–32 cm 100 buc/set (Urban 80,66–104,71 RON), 40–50 cm ve 60×40 50 buc/set, şehir baskılı ve sezon modelleri → ayrı, metinli "Cutii pizza" sayfası + ölçü/set tablosu + SSS. Pazartesi onaya.

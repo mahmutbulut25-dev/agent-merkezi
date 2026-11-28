@@ -112,3 +112,24 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - Yönlendirilecek sayfalar: (sitenin blogu olursa) iki boru sayfası + freză. Dış blogda mağaza linki YOK.
 - SSS önerileri: Ce țeavă PPR se folosește la apă caldă? / Țeava PPR cu aluminiu trebuie frezată? / Pot folosi țeavă PPR la calorifere? / Ce diferență este între PPR cu fibră și PPR cu aluminiu? / Ce diametru de țeavă PPR folosesc în apartament? (cevap genel: 20 mm dağıtım, 25 mm ana hat — üretici kaynağıyla teyit edilmezse bu soruyu ÇIKAR)
 - Yayın yeri: dış blog ghid-instalatii.blogspot.com (ferroshop.ro/blog kurulana kadar). robinet de colț (baiesibucatarie.wordpress.com) yazısıyla seri.
+
+## [ ] Ambalaje pentru supă și ciorbă la livrare: bol cu capac sau bol termosudabil? — ambalajshop — 2026-11-28
+(RAKİP BOŞLUĞU #13 — genel aramada sadece pazar yerleri; GEO test sorusu "ce caserolă e bună pentru supă la livrare" ile aynı)
+- Ana kelime / yan kelimeler: caserole pentru ciorba / boluri supa cu capac, bol supa unica folosinta, ambalaje supa livrare, bol termosudabil, caserole supa la pachet
+- Arama niyeti ve okuyucu: ciorbă/supă satan restoran, cantină, catering, "meniul zilei" yapan bistro; paket serviste sıvı dökülmesi ve doğru hacim sorunu. Bilgi niyeti.
+- Yapay zekâ için tek cümlelik cevap: "Pentru supă și ciorbă la livrare se folosesc boluri cu capac, din carton (14–16 oz) sau din PP (360–680 ml), iar dacă vrei închidere fără scurgeri, bolurile termosudabile se sigilează cu folie cu o mașină de termosudare." (Türkçe: Paket serviste çorba için kapaklı karton (14–16 oz) veya PP (360–680 ml) kâse kullanılır; sızdırmaz kapatma istiyorsan termosudabil kâseler mühürleme makinesiyle folyoyla kapatılır.) — "%100 sızdırmaz", sıcaklık dayanımı, mikrodalga YAZMA (katalogda veri yok).
+- Başlık iskeleti:
+  H2 Răspuns scurt (tablo: tip bol — capacitate — capac — buc/set — când îl alegi)
+  H2 Ce capacitate alegi pentru o porție de ciorbă (oz ↔ ml: 14 oz ≈ 414 ml, 16 oz ≈ 473 ml — dönüşüm matematik, katalog değil; yazar kontrol etsin)
+  H2 Bol cu capac vs. bol termosudabil sigilat cu folie
+  H2 Cum transporți supa fără să se verse (genel pratik: umplere marjı, poşet drept, ayrı ambalaj ekmek/smântână — sadece genel bilgi)
+  H2 Întrebări frecvente
+- Doğrulanmış bilgiler (katalog 28.11):
+  • Bol supă carton cu capac, 14 oz sau 16 oz, color / negru / kraft, 25 buc/variantă — 7,35–9,49 RON (TVA inclus) — https://ambalajshop.ro/urun/bol-supa-carton-14-oz-cu-capac-colorat-GtNf0
+  • Bol supă PP negru 360 / 460 / 560 / 680 ml, 450 buc/bax, capac pentru 560/680 ml vândut separat — 172,45–228,06 RON/bax (TVA inclus) — https://ambalajshop.ro/urun/bol-supa-pp-360-ml-negru-cutie-450-buc-rUMA3
+  • Bol termosudabil negru cu urechiușe, 450 ml / 12 / 16 / 20 oz, „pentru supe și preparate la pachet" — https://ambalajshop.ro/urun/bol-supa-termosudabil-negru-450-ml-set-50-bucati-URntW (FİYAT YAZMA: 450 ml varyant fiyatı tutarsız, site-duzeltmeleri 28.11)
+  • Mașină de termosudare Reko pentru boluri de supă (ramă rotundă Ø150) — https://ambalajshop.ro/urun/masina-termosudare-rame-pentru-boluri-de-supa-reko-E9Byc
+- Yönlendirilecek sayfalar: bol carton, bol PP, bol termosudabil (dış blogda mağaza linki YOK → sadece site blogunda).
+- SSS önerileri: Ce caserolă folosesc pentru ciorbă la pachet? / Câți ml are un bol de supă de 16 oz? / Capacul este inclus? / Cum sigilez bolurile de supă? / Bolurile de carton țin supa fierbinte? (cevap: veri yok → "verifică specificațiile pe pagina produsului"; uydurma yok)
+- Yayın yeri: dış blog horecalazi.wordpress.com veya ghidulambalajelor.blogspot.com (aynı konu iki kez YOK). DİKKAT: 26.11 Tumblr "caserole aluminiu capacitate" yazısı ciorbăya değiniyor → bu yazı ALÜMİNYUM değil KÂSE konusu, o yazıya tekrar etmeden atıf yapılabilir.
+- Geçen haftanın dersi: (GSC yok, ölçüm yok) — ilk 2 cümle net cevap + tablo kuralı sürüyor.

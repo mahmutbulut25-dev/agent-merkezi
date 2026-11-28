@@ -68,3 +68,13 @@ NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-ço
 | caserole PET transparente cu capac (rakip: La Habibi, Batiatus) | ambalajshop | satın alma | ÜRÜN YOK | ürün fırsatı → patron | 2026-11-27 |
 | teava ppr cu insertie aluminiu / cu fibra (rakip: Romstal) | ferroshop | bilgi | YENİ dış blog (brief 27.11, rakip boşluğu #11) | brief | 2026-11-27 |
 | ghirlande craciun la pachet (rakip: BraziPremium) | emmar | satın alma | Crăciun > ghirlande/coronițe alt kategori (URL teyit) | izle (sezon) | 2026-11-27 |
+| caserole unica folosinta / caserole en gros / pret caserole plastic / caserole ieftine / cu capac ieftine (10+) | ambalajshop | satın alma | "Caserole" kategori (URL teyit) — ANA kelime "caserole de unică folosință"; aluminiu alt sayfası "caserole aluminiu cu capac" ayrı kalır | title+metin+SSS onayda 28.11 | 2026-11-28 |
+| caserole compartimentate | ambalajshop | genel | yan kelime: termosudabile 2 comp. https://ambalajshop.ro/urun/caserola-termosudabila-1-compartiment-culoare-neagra-hSYp5 + aluminiu 2 comp. | eşlendi (SSS) | 2026-11-28 |
+| caserole pentru ciorba / supa | ambalajshop | genel+bilgi | "Boluri" kategori (satın alma) + YENİ bilgi yazısı (brief 28.11) | brief | 2026-11-28 |
+| caserole pentru prajituri | ambalajshop | genel | https://ambalajshop.ro/urun/caserola-neagra-cu-capac-120120-mm-h80-mm-3cgVR (h45 kardeş) | eşlendi | 2026-11-28 |
+| caserole sticla / termice / inox / tupperware / vidat / pentru scoala | ambalajshop | genel | HEDEFLEME — ev tipi saklama kabı, ürünümüz değil | yok say | 2026-11-28 |
+| tacamuri personalizate / plicuri tacamuri personalizate | ambalajshop | özel | ÜRÜN YOK (baskılı çatal kılıfı/peçete katalogda doğrulanmadı) | ürün fırsatı sinyali | 2026-11-28 |
+| globuri craciun en gros / ieftine / set globuri ieftine / mari | emmar | satın alma | Crăciun > Globuri și ornamente pentru brad (253 ürün) | title+giriş+SSS onayda 28.11 | 2026-11-28 |
+| decoratiuni craciun bucuresti / magazin decoratiuni craciun bucuresti (4) | emmar | yerel | Crăciun ana kategori (yan kelime; online mağaza, fiziksel mağaza iddiası YOK) | eşlendi | 2026-11-28 |
+| globuri craciun personalizate / decoratiuni craciun personalizate | emmar | özel | ÜRÜN YOK | izle | 2026-11-28 |
+| accesorii instalatii termice | ferroshop | genel | "Accesorii instalații termice" kategori (URL teyit) | eşlendi | 2026-11-28 |

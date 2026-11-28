@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-11-28 07:07",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 208,
+  "rapor": "Bugün 2 kategori metni onaya gitti, rakip kelime listesine 2 yeni satır eklendi, Blog Yazarı'na 1 yazı planı (brief) verildi. Tek sorun: Search Console bağlı değil, o yüzden arama sıralaması ve tıklama ölçülemiyor.\n\n📦 AmbalajShop: Bugün 46 yeni arama çıktı, en güçlüsü yemek kabı (caserole) ailesi: \"caserole unica folosinta\" (tek kullanımlık kap), \"caserole en gros\" (toptan kap), \"caserole pentru ciorba\" (çorba kabı), \"caserole compartimentate\" (bölmeli kap). Aramada sadece eMAG ve Altex gibi pazar yerleri çıkıyor, ilanlarındaki kapak ve adet bilgisi dağınık. Bizim fırsatımız burada. Kategori metni ve SSS onayda.\n\n🎄 Emmar: \"globuri craciun en gros / set ieftine\" (toptan ve ucuz Noel topu setleri). Aramada Action, eMAG ve Altex'in perakende setleri var, \"paket/toptan\" diye satan yok. Bu alt kategoride 253 paket ürünümüz var. Sezonun ortasındayız, alt kategori metni onayda.\n\n🔧 Ferroshop: Bugün sadece 1 yeni kelime geldi, arama tohumları tükenmiş. Yazılımcıya yeni tohum listesi bıraktım.\n\n⚠️ Katalogda fiyat tutarsızlığı var. Termosudabil (ısıyla mühürlenen) çorba kâsesinde 450 ml 50'li set 38,49 RON, 12 oz (≈355 ml) 50'li set 16,35 RON, 16 oz (≈473 ml) 45'li set 14,95 RON: büyük kâse küçükten ucuz görünüyor. Fiyat ve adet teyit edilmeli.\n\nBugünün 3 işi:\n1. Patron: 2 onayı incelesin (AmbalajShop yemek kabı kategorisi, Emmar Noel topu alt kategorisi).\n2. Blog Yazarı: \"Paket serviste çorba için hangi kâse\" yazısını yazsın (brief hazır).\n3. Yazılımcı: çorba kâsesi fiyatını düzeltsin, Ferroshop'a yeni arama tohumları eklesin.\n\nSosyal kanal paylaşımı yapmadım: bağlı kanallar sadece bloglar, uzun yazı Blog Yazarı'nın işi.\n\nKarar: Çorba kâsesindeki doğru fiyat ve adet hangisi? Yazılımcıya mı iletelim, siz mi bakarsınız?",
+  "onaylar": [
+    "AmbalajShop: Caserole (yemek kabı) kategorisine title + giriş metni + SSS [c3173eee]",
+    "Emmar: 'Globuri și ornamente pentru brad' alt kategorisine title + giriş metni (Noel sezonu) [ea15c97f]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
