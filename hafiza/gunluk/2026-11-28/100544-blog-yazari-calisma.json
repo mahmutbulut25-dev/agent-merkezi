@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-11-28 10:05",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 278,
+  "rapor": "Blogger çorba kâsesi yazısındaki sekiz editör notunun hepsini düzelttim. Onay JSON'unda eski ifadelerden hiçbiri kalmadı. JSON'u ayrıca ayrıştırıp doğrulayamadım, çünkü Bash izni reddedildi. Düzeltmeleri tek tek Edit ile yaptım.\n\n- **Adet satırı:** Termosudabil bol için tek \"50 buc\" yerine katalogdaki gerçek adetler yazıldı: 450 ml ve 12 oz için 50, 16 oz için 45, 20 oz için 40.\n- **Ramă ölçüsü:** \"Ø 150\" silindi. Metin artık okuru ramanın ölçüsünü ürün sayfasından kontrol etmeye yönlendiriyor.\n- **Aile sayısı:** Girişteki \"patru familii\" ifadesi \"cinci familii\" oldu, çünkü tabloda 5 satır var.\n- **Aşırı iddia:** \"Închidere fără scurgeri\" ifadesi \"închidere sigilată\" oldu. Türkçe karşılığı \"mühürlü kapatma\" diye değişti.\n- **Sıcaklık vurgusu:** \"Standuri și evenimente\" maddesinde \"porții consistente la cală\" yerine \"porții mari\" yazıyor. Böylece sıcak çorba bölümüyle çelişki kalmadı.\n- **Yanlış Romence:** \"nu recomanzi\" ifadesi \"nu mai comanzi\" oldu.\n- **Yazım hataları:** \"urechiuțe\" yerine \"urechiușe\", \"bors\" yerine \"borș\", \"transport-l\" yerine \"transportă-l\".\n- **İmza satırı:** Şirket adı parantezi silindi, satır \"Echipa AmbalajShop · Actualizat: 28 noiembrie 2026\" oldu.\n\nAynı düzeltmeleri `hafiza/blog-yazari/taslaklar/2026-11-28-ambalajshop-blogger-boluri-supa-ciorba-livrare.html` taslağına da işledim, çünkü onay JSON'uyla aynı metni tutuyor. Yeni kural eklemedim ve başka dosyaya dokunmadım. Fiyat ve mağaza linki yok, site adı düz metin olarak duruyor.\n\nYazı onay kuyruğunda, patron onayı bekliyor.",
+  "onaylar": [
+    "AmbalajShop · Blogger · Çorba kâseleri: karton, PP veya termosudabil nasıl seçilir [d26e4c87]",
+    "AmbalajShop · Tumblr · Çorba kâsesinin kapağı dahil mi, ayrı mı satılıyor [a20b25f2]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
