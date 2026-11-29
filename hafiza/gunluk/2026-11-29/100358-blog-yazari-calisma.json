@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-11-29 10:03",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 174,
+  "rapor": "✅ AmbalajShop için 2 yazı hazırlandı ve onayına sunuldu (seviye 1, yayın yok).\n\n1. WordPress (horecalazi), ~1150 kelime: \"Pizza kutusu ölçüleri: hangi pizzaya hangi kutu\"\n   - 25 ile 50 cm arası kare kutular ve 60×40 tepsi kutusu için tablo var. Tabloda ölçü, yükseklik, renk, set adedi ve pizza çapı için tavsiye edilen üst sınır yer alıyor. Hepsi katalogdan.\n   - Pizza ölçme adımları, beyaz/natur farkı, aksesuarlar (kağıt, tripod, dilim tepsisi) ve logolu kutu setleri (500/1000) anlatılıyor. Örnek stok hesabı ve 5 soruluk SSS de var.\n   - 25 Kasım'daki \"pizzacı kutuları\" yazısını tekrarlamıyor, sadece pizza ölçüsü konusu.\n2. Tumblr, ~370 kelime: \"Pizza tripodu ne zaman gerekir\"\n   - Tripod pizzanın ortasına konur, kapağın yapışmasını önler. Yazıda üç adımlı kullanım, ne zaman gerekir/gerekmez, set adedi (500) ve örnek stok hesabı var.\n\nİki yazıda da fiyat ve mağaza linki yok. \"AmbalajShop.ro\" düz metin olarak \"Unde găsești\" paragrafında geçiyor ve imza satırı var.\n\n⚠️ Bash izni reddedildi. Kelime sayılarını elle tahmin ettim, sistem sayacı farklı çıkarsa yazıyı genişletirim.\n⚠️ SEO brief'indeki \"32 cm pizza → 32 kutu\" cevabı \"2-3 cm büyük kutu\" kuralıyla çelişiyordu. Yazıda \"yaklaşık 30 cm pizza → 32 kutu\" yazdım. 32 cm'lik pişmiş pizza için 40 cm'lik kutu öneriliyor.\n⚠️ Brief'teki \"pizza la metru\" konusu katalogda olmadığı için yazıya girmedi.\n\nOnay için iki taslak da `calisma/cikti/onaylar/` klasöründe. Yazılar onayını bekliyor, onaylarsan metni değiştirmeden yayınlanır.",
+  "onaylar": [
+    "AmbalajShop · Tumblr · Pizza tripodu (kapağın pizzaya yapışmasını önleyen aparat): ne zaman kullanılır [8ae01388]",
+    "AmbalajShop · WordPress · Pizza kutusu ölçüleri: hangi pizzaya hangi kutu [ab6a8662]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
