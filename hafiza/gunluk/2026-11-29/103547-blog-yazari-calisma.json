@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-11-29 10:35",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 286,
+  "rapor": "✅ Emmar WordPress girland yazısındaki üç sorunu düzelttim. Onay dosyası `emmar-wordpress-ghirlande-craciun.json` ile taslak `.html` dosyası güncellendi.\n\n- **Tutarsızlık:** Giriş artık brad bölümü, \"Pe scurt\" ve SSS ile aynı değerleri veriyor: 7–10 tur, 10–14 m, 4–6 girland. Türkçe çeviriyi de buna göre değiştirdim.\n- **Şirket adı:** Son satırda sadece \"Actualizat: 29 noiembrie 2026\" kaldı. \"Ghid realizat de echipa Emmar.ro\" imzası yerinde duruyor.\n- **İç kaynak dili:** \"Catalogul precizează / nu spune\" ve \"Descrierea din catalog\" ifadeleri \"Descrierea produsului…\" oldu (3 yer).\n\nBash izni verilmediği için JSON'un geçerliliğini çalıştırıp doğrulayamadım. Yalnızca metin parçalarını değiştirdim, yapıya dokunmadım. Diğer dosyalara da dokunmadım.",
+  "onaylar": [
+    "Emmar · Tumblr · Parti masa örtüsü: 108×180 mi 137×183 mü, masaya göre nasıl seçilir [f5620889]",
+    "Emmar · WordPress · Yılbaşı girlandı: ağaç, kapı, masa ve merdiven için kaç metre gerekir [0184f1d7]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
