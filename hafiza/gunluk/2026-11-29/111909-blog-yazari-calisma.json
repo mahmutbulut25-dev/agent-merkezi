@@ -1,0 +1,18 @@
+{
+  "zaman": "2026-11-29 11:19",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 184,
+  "rapor": "📝 FerroShop için 1 Blogger yazısı onayına hazır. Tumblr ipucu yazmadım.\n\n- **Blogger:** \"Dübel ölçüsü nasıl okunur (6×40, 8×80, 10×100) ve uzunluk nasıl seçilir\". Yazı Romence, yaklaşık 1100 kelime olacak şekilde yazıldı. Kelime sayısını sayamadım, bu yüzden tahmini. Sistemin alt sınırı 900.\n- **İçerik:** Dübelin ilk sayısı çap, ikinci sayısı uzunluktur. Çapa göre matkap ucu seçilir. Uzunluk, nesne kalınlığı + sıva + ankraj derinliğinden hesaplanır. Dört örnek hesap, SM, KRX ve HOX dübellerin katalogdaki ölçü tabloları, hatalar listesi ve SSS var.\n- **Kaynak:** Matkap ucu ve ankraj kuralı için Hornbach Romania'nın TOX ürün sayfaları. Hesaplardaki 50 mm ankraj derinliği varsayımdır ve yazıda öyle yazıyor.\n- **Kurallar:** FerroShop.ro adı \"Unde găsești\" paragrafında ve imza satırında düz metin olarak geçiyor. Mağazaya link yok, fiyat yok.\n- **Sıra:** Dün WordPress yazılmıştı, bugün Blogger sırasıydı. Üç kanal bağlı, günlük sınırlar boş.\n- **Tumblr atlandı:** Önerebileceğim tek kısa konu bu yazıyla aynı bilgiyi tekrar edecekti. Aynı konuyu iki yerde yayınlamamak için yazmadım.\n- **Eksik:** SEO planında FerroShop için yazılmamış brief kalmamıştı. Konuyu anahtar kelimelerden ve katalogdan seçtim. Önceki dübel yazısı alçıpan içindi. Bu yazı ölçü okumaya odaklı.\n- **Dosyalar:** Taslak `hafiza/blog-yazari/taslaklar/2026-11-29-ferroshop-blogger-dimensiune-diblu-cum-citesti.html`. Onay dosyası `calisma/cikti/onaylar/ferroshop-blogger-dimensiune-diblu.json`. Kayıt `yazilanlar.jsonl`'a eklendi.\n\nKarar: Bu yazıyı onaylıyor musun, düzeltme istiyor musun? Yarın FerroShop için WordPress sırası.",
+  "onaylar": [
+    "FerroShop · Blogger · Dübel ölçüsü nasıl okunur (6×40, 8×80, 10×100) ve uzunluk nasıl seçilir [ac9c5d94]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
