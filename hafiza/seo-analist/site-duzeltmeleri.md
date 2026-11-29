@@ -42,6 +42,16 @@ Durum: [ ] bekliyor · [o] onaya sunuldu (tarih) · [x] uygulandı
 - [o 2026-11-27] AmbalajShop Tacâmuri kategori title/meta/giriş + SSS → onay: calisma/cikti/onaylar/ambalajshop-tacamuri-kategori-metni.json
 - [ ] AmbalajShop https://ambalajshop.ro/urun/furculite-bio-50-buc-tacamuri-ecologice-6blXq → URL "50 buc", başlık/varyant "100 buc/set". Doğru adet teyit; URL değişirse 301. Ayrıca "Bio" tacâmuri ürünlerinde malzeme (CPLA? nişasta?) yazmıyor, sadece "Compostable" → malzeme patron/yazılımcıdan, açıklamaya eklensin.
 - [ ] AmbalajShop https://ambalajshop.ro/urun/furculita-din-lemn-pentru-servit-profesional-xshKD → başlık "100 BUC/SET" (büyük harf) ama varyantta furculiță aperitiv 1000 buc; başlık önerisi: "Tacâmuri din lemn: furculiță, cuțit, lingură (100 buc) și furculiță aperitiv (1000 buc)".
+## P1 — 29.11 eklenenler (pizza kümesi, patron önceliği 1)
+- [o 2026-11-29] AmbalajShop "Cutii pizza" sayfası title/meta/H1/giriş + ölçü-adet tablosu + 5 SSS (fiyatsız) → onay: calisma/cikti/onaylar/ambalajshop-cutii-pizza-kategori-metni.json
+- [ ] AmbalajShop pizza ürün başlıkları (SERP'te kesiliyor, büyük harf, aksansız):
+    • https://ambalajshop.ro/urun/cutie-pizza-urban-25-cm-alba-pentru-servire-profesionala-6v7si mevcut "Cutie Pizza Urban Albă / Natur — 25 CM Alba 25 X 25 X 3.5 100 Buc" → "Cutii pizza Urban albe și natur, 25–50 cm și 60×40 cm" (TR: Urban pizza kutuları beyaz/doğal, 25–50 cm ve 60×40). Not: 25 cm sadece albă varyantı var; başlıktaki "/ Natur" 25 cm için yanıltıcı.
+    • Şehir baskılı kutularda "Constanta / Braşov / Timişoara / Iaşi" → doğru Romence harf "Constanța / Brașov / Timișoara / Iași" (ş/ţ çengelli eski karakter → virgüllü ș/ț). Constanța ürün URL'sinde yazım hatası: ".../imprimata-costanta-..." → "constanta" (değişirse 301).
+    • "32x32 Cutie Pizza Happy 100 buc/set — 32x32 Cutie Pizza Happy 100 buc/set" (tekrar) → "Cutii pizza Happy 32×32 cm – 100 buc/set".
+    • Cutii pizza personalizate açıklaması tek cümle → ürün sayfası metni (baskı adımları, min. 500/1000 buc, teslim süresi) — patrondan süre/baskı rengi bilgisi gelince onaya.
+    Neden: "cutii pizza 32x32 / 40 cm / personalizate" aramalarında başlık ilk 60 karakterde ölçü + tür söylemeli; çift başlık ve yanlış harf hem Google hem yapay zekâ için güven düşürür.
+## P2 — 29.11 eklenenler
+- [o 2026-11-29] Emmar Ambalaje cadou > Pungi cadou title/meta/giriş + SSS → onay: calisma/cikti/onaylar/emmar-pungi-cadou-alt-kategori.json
 ## P2 — 28.11 eklenenler
 - [o 2026-11-28] AmbalajShop Caserole kategori title/meta/giriş + SSS → onay: calisma/cikti/onaylar/ambalajshop-caserole-kategori-metni.json
 - [o 2026-11-28] Emmar Crăciun > Globuri și ornamente pentru brad title/meta/giriş + SSS → onay: calisma/cikti/onaylar/emmar-globuri-brad-alt-kategori.json

@@ -78,3 +78,9 @@ NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-ço
 | decoratiuni craciun bucuresti / magazin decoratiuni craciun bucuresti (4) | emmar | yerel | Crăciun ana kategori (yan kelime; online mağaza, fiziksel mağaza iddiası YOK) | eşlendi | 2026-11-28 |
 | globuri craciun personalizate / decoratiuni craciun personalizate | emmar | özel | ÜRÜN YOK | izle | 2026-11-28 |
 | accesorii instalatii termice | ferroshop | genel | "Accesorii instalații termice" kategori (URL teyit) | eşlendi | 2026-11-28 |
+| cutii pizza / cutii pizza 32x32 / 40 cm / 50 cm / ieftine / dimensiuni (pizza-kume) | ambalajshop | satın alma | "Cutii pizza" sayfası (Cutii > pizza; URL teyit) — ANA kelime "cutii pizza"; ölçü kelimeleri aynı sayfada tablo ile (ölçü sayfaları ayrı açılmadıkça) | title+giriş+tablo+SSS onayda 29.11 | 2026-11-29 |
+| cutii pizza personalizate cu logo / cutii pizza 32x32 personalizate | ambalajshop | özel | https://ambalajshop.ro/urun/cutii-pizza-personalizate-FhsfO (ANA) — "Cutii pizza" sayfası buna link verir, aynı kelimeyi hedeflemez | eşlendi; ürün sayfası metni sıradaki | 2026-11-29 |
+| pungi cadou / pungi cadou en gros / ieftine / craciun / mici / pentru vin-sticle / pentru cadou (24) | emmar | satın alma | Ambalaje cadou > Pungi cadou alt kategori (URL teyit) | title+giriş+SSS onayda 29.11 | 2026-11-29 |
+| pungi cadou mos nicolae | emmar | genel (sezon 6.12) | Pungi cadou alt kategori (giriş metninde geçiyor) | eşlendi | 2026-11-29 |
+| pungi cadou personalizate / nunta / botez / copii / plastic / jumbo / pepco | emmar | özel/genel | nunta/botez/personalizate: ÜRÜN doğrulanmadı · mağaza adları (jumbo, pepco) HEDEFLEME | izle | 2026-11-29 |
+| caserole personalizate / unde gasesc caserole unica folosinta | ambalajshop | özel/genel | "unde gasesc" → Caserole kategori (yan kelime); personalizate → ÜRÜN YOK | eşlendi / ürün fırsatı | 2026-11-29 |

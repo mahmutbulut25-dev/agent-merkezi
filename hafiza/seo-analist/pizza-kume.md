@@ -137,3 +137,7 @@ Mağaza adlı aramalar (metro, selgros, auchan, dedeman, lidl, carrefour) hedefl
 - 1  ambalaje din carton cutii pizza  [genel]
 - 1  hartie pizza  [genel]
 - 1  hartie de pus sub pizza  [genel]
+
+## İlerleme
+- 29.11: Öncelik 2 (merkez "Cutii pizza" sayfası: title/meta/H1 + ölçü-adet tablosu + 5 SSS, fiyatsız) ONAYA sunuldu → calisma/cikti/onaylar/ambalajshop-cutii-pizza-kategori-metni.json. Öncelik 5 ilk brief: "Dimensiuni cutii pizza" (icerik-plani.md). SERP 29.11: "cutii pizza personalizate cu logo" aramasında Romen tedarikçi YOK (yabancı Packhelp/Vistaprint + eMAG baskısız) → öncelik 1 (logolu kutu ürün sayfası) için patrondan lazım: teslim süresi, baskı renk sayısı, grafik formatı, min. adet teyidi (500/1000). Ürün başlığı düzeltmeleri site-duzeltmeleri.md P1 29.11.
+- Sıradaki: logolu kutu ürün sayfası metni (patron bilgisi gelince) → aksesuar iç link (hârtie, tripod, felie) → ölçü sayfaları (32x32, 40 cm, 50 cm) ancak GSC'de ayrı talep görülürse (yamyamlaşma riski).

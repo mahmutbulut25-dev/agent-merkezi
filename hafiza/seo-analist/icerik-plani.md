@@ -133,3 +133,26 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - SSS önerileri: Ce caserolă folosesc pentru ciorbă la pachet? / Câți ml are un bol de supă de 16 oz? / Capacul este inclus? / Cum sigilez bolurile de supă? / Bolurile de carton țin supa fierbinte? (cevap: veri yok → "verifică specificațiile pe pagina produsului"; uydurma yok)
 - Yayın yeri: dış blog horecalazi.wordpress.com veya ghidulambalajelor.blogspot.com (aynı konu iki kez YOK). DİKKAT: 26.11 Tumblr "caserole aluminiu capacitate" yazısı ciorbăya değiniyor → bu yazı ALÜMİNYUM değil KÂSE konusu, o yazıya tekrar etmeden atıf yapılabilir.
 - Geçen haftanın dersi: (GSC yok, ölçüm yok) — ilk 2 cümle net cevap + tablo kuralı sürüyor.
+
+## [ ] Dimensiuni cutii pizza: ce mărime de cutie alegi pentru fiecare pizza — ambalajshop — 2026-11-29
+(PİZZA KÜMESİ — patron önceliği 1, madde 5 "Romence bilgi rehberleri"; öneri kelimeleri: "cutie pizza dimensiuni", "dimensiuni cutii pizza", "cutii pizza 32x32 / 40 cm / 50 cm / 60x40", "cutie pizza dreptunghiulara", "cutie pizza la metru")
+- Ana kelime / yan kelimeler: dimensiuni cutii pizza / cutie pizza dimensiuni, cutii pizza 32x32, cutie pizza 40 cm, cutie pizza 50 cm, cutie pizza dreptunghiulara 60x40, cutie pizza la metru, hartie pentru pizza
+- Arama niyeti ve okuyucu: yeni pizzacı açan girişimci veya menüye yeni boy ekleyen işletme; "hangi pizza çapına hangi kutu, kaç adet sipariş edeyim" sorusu. Bilgi niyeti → sonda doğal yönlendirme.
+- Yapay zekâ için tek cümlelik cevap: "Cutia de pizza se alege cu latura egală sau puțin mai mare decât diametrul pizzei: pentru pizza de 30–32 cm se folosește de regulă cutia de 32 × 32 cm, pentru pizza familială cutiile de 40, 45 sau 50 cm, iar pentru pizza la tavă cutia dreptunghiulară de 60 × 40 cm." (TR: Kutu, pizza çapına eşit ya da biraz büyük seçilir: 30–32 cm pizza → 32×32; aile boyu → 40/45/50; tepsi pizza → 60×40.)
+- Başlık iskeleti:
+  H2 Răspuns scurt (tablo: diametru pizza — dimensiune cutie — înălțime — tip pizza)
+  H2 Mărimile standard: 25, 28, 30, 32, 40, 45, 50 cm și 60 × 40 cm
+  H2 Înălțimea cutiei: 3,5 cm vs. 4–5 cm (katalog: 25–40 cm → 3,5; 45–50 → 4; 60×40 → 5)
+  H2 Albă sau natur (kraft)? (sadece görünüm/marka algısı; "daha sağlam/daha sıcak tutar" gibi teknik iddia YAZMA — veri yok)
+  H2 Accesorii: hârtie sub blat, înălțător (tripod), tăviță pentru felie
+  H2 Cutii personalizate cu logo: ce mărimi și ce cantitate minimă
+  H2 Întrebări frecvente
+- Doğrulanmış bilgiler (katalog 29.11; bilgi yazısı → FİYAT YAZMA):
+  • Cutie pizza Urban, albă/natur: 25×25×3,5 (albă), 28/30/32 ×3,5 (albă/natur) — 100 buc/set; 40×40×3,5, 45×45×4, 50×50×4, 60×40×5 (albă) — 50 buc/set — https://ambalajshop.ro/urun/cutie-pizza-urban-25-cm-alba-pentru-servire-profesionala-6v7si
+  • Cutii pizza personalizate cu logo: 32×32×3,5 natur/alb 500 buc/set; 45×45×3,5 și 50×50×3,5 alb 1000 buc/set — https://ambalajshop.ro/urun/cutii-pizza-personalizate-FhsfO
+  • Hârtie cu PP pentru pizza 30×30 cm, 1000 buc/bax; Înălțător tripod 500 buc/set; Felie pizza kraft 32/40, 250 buc
+  • "Producător / fabricăm" YAZMA (pizza-kume kuralı). Teslim süresi/baskı rengi doğrulanamadı → yazma.
+- Yönlendirilecek sayfalar: (sadece site blogunda) Cutie pizza Urban, Cutii pizza personalizate, Înălțător. Dış blogda mağaza linki YOK.
+- SSS önerileri: Ce dimensiune are cutia pentru pizza de 32 cm? / Ce înălțime are o cutie de pizza? / Ce cutie folosesc pentru pizza la metru sau la tavă? / Ce hârtie se pune sub pizza în cutie? / Care este cantitatea minimă pentru cutii pizza cu logo?
+- Yayın yeri: önce sitenin blogu (varsa); yoksa dış blog horecalazi.wordpress.com — 25.11 "pizzerie/fast-food kutuları" yazısını TEKRAR ETME, bu yazı sadece ölçü seçimi.
+- Geçen haftanın dersi: (GSC yok) — ilk 2 cümle net cevap + ölçü tablosu; sayılar sadece katalogdan.

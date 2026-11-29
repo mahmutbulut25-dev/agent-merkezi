@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-11-29 07:08",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 253,
+  "rapor": "Pizza kutusu sayfası ve Emmar hediye poşeti sayfası için metinler onayınıza hazır. Search Console bağlı değil, o yüzden sıra ve tıklama ölçülemedi.\n\n⚠️ Ferroshop'ta 3 gündür yeni arama kelimesi gelmiyor, AmbalajShop'ta bugün sadece 4 geldi. Sebep: kelime toplayan betik her gün aynı başlangıç kelimeleriyle (ör. \"Feronerie\", \"Caserole\") arıyor; yazılımcının bunları değiştirmesi gerekiyor.\n\n🍕 AmbalajShop (pizza kutusu, öncelik 1):\n- \"Cutii pizza\" sayfası için başlık, açıklama, giriş metni, ölçü-adet tablosu ve 5 soru-cevap hazırladım. Ölçüler 25 cm'den 60×40'a kadar; logolu kutu 500'lük ve 1000'lik sette.\n- Fiyat yazmadım, çünkü katalogda KDV'nin dahil olup olmadığı belli değil. \"Üreticiyiz\" de demedim.\n- \"Logolu pizza kutusu\" (cutii pizza personalizate cu logo) aramasında hiç Romen tedarikçi çıkmıyor, sadece yabancı siteler var. Bu boşluğu biz doldurabiliriz.\n- Pizza kutusu ölçü rehberi için Blog Yazarı'na yazı planı (brief) verdim.\n- Pizza ürün adlarında hatalar buldum: ad iki kez yazılmış, Romence harfler yanlış, Constanța ürününün adresinde \"costanta\" yazım hatası var.\n\n🎁 Emmar: Bugün gelen 30 yeni aramanın 28'i hediye poşeti: toptan, ucuz, Noel, şarap şişesi için. Katalogda yüzlerce model var, çoğu 12'li paket. Arama sonuçlarında sadece tek tek satanlar çıkıyor (Action, eMAG), paketle satan yok. Alt kategori metni onayda; Moș Nicolae (6 Aralık) öncesi yayında olmalı.\n\n🔧 Ferroshop: Yeni kelime gelmediği için bugün iş yok.\n\nBugünün 3 işi:\n1. Patron: 2 onayı verin (pizza sayfası, hediye poşeti sayfası).\n2. Yazılımcı: Onaylanan metinleri siteye koysun, pizza ürün adlarını düzeltsin.\n3. Blog Yazarı: Pizza kutusu ölçü rehberini yazsın.\n\nBugün sosyal kanallarda paylaşım yapmadım. Bağlı tek kısa kanal Tumblr, onu da her gün blog yazıları kullanıyor; çakışmasın istedim.\n\n❓ Logolu pizza kutusu sayfası için sizden 3 bilgi lazım: teslim süresi kaç gün, kaç renk baskı yapılıyor, en az 500/1000 adet bilgisi doğru mu?",
+  "onaylar": [
+    "AmbalajShop: 'Cutii pizza' sayfasına title + giriş metni + ölçü tablosu + SSS (pizza kümesi, öncelik 1) [26e920f2]",
+    "Emmar: 'Pungi cadou' (hediye poşeti) alt kategorisine title + giriş metni + SSS (Moș Nicolae + Crăciun) [8b846465]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}

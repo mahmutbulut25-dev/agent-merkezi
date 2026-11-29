@@ -52,6 +52,14 @@ Kazanmak için: resmi metinlere link veren, tablo + SSS + "Actualizat" tarihli, 
 Görülen: eMAG satıcı vitrinleri, Altex "caserole" filtre sayfaları (750/500 cc kapaklı setler, "x set" fiyatı kafa karıştırıcı), Shein kraft kâse 1000 ml. Çorba kâsesine ayrılmış yerli HoReCa sayfası görülmedi.
 Kazanmak için: bizde karton 14/16 oz + kapak (25 buc), PP 360–680 ml (450 buc/bax, kapak 560/680 için ayrı), termosudabil kâse var → "Boluri" kategorisine "boluri supă cu capac pentru livrare" title + ölçü/adet/kapak tablosu; Caserole SSS'sinde "ciorbă" cevabı; bilgi yazısı (brief 28.11). Sıcaklık/mikrodalga iddiası YOK (veri yok).
 
+## 2026-11-29 — "cutii pizza personalizate cu logo pret" (ambalajshop, pizza kümesi #1)
+Görülen: neredeyse tamamı yabancı (Packhelp, Vistaprint IE/ES, Webstaurant, theproductboxes.co.uk, hellopro.fr, finn.no), Romanya'dan sadece eMAG satıcı vitrinleri (baskısız 40 cm 50 buc ~247 lei, 32×32 100 buc ~320 lei — fiyatlar arama özetinden, doğrulanmadı). Romen logolu-kutu tedarikçi sayfası GÖRÜLMEDİ.
+Kazanmak için: Romence, net bir logolu kutu sayfası: ölçü (32×32 natur/alb 500 buc; 45/50 alb 1000 buc), min. adet, baskı süreci adımları (grafik gönder → onay → üretim/teslim — süre patron verince), SSS. Şu an ürün sayfası açıklaması 1 cümle → zayıf. Sıradaki onay: logolu kutu ürün sayfası metni (patrondan teslim süresi + baskı rengi bilgisi lazım). "Producător" YOK (pizza-kume kuralı).
+
+## 2026-11-29 — "pungi cadou craciun en gros ieftine" (emmar)
+Görülen: Action (tekli poşet 2,99–4,95 lei, çok sayıda ürün URL'si), Hornbach (tekli L 32×26×13), eMAG (24'lük set ~187 lei, 12'lik KUKARTKA ~78 lei) — hepsi perakende/tekli; "la pachet/en gros" konumlu sayfa yok.
+Kazanmak için: globuri ile aynı formül — "la pachet, preț pe pachet" + ölçü aralığı + şişe poşeti + Moș Nicolae (6.12) zamanlaması. Alt kategori metni onayda. Fiyat karşılaştırması YAZMA.
+
 ## 2026-11-28 — "globuri craciun en gros set ieftine" (emmar)
 Görülen: Action (100 plastik top 89,95 lei, 60 cam 49,95 lei, 30'lu 25,95 lei), eMAG (36'lı set ~130 lei), Altex (30'lu ~44 lei). Hepsi perakende; "en gros/la pachet" konumlu satıcı görülmedi.
 Kazanmak için: fiyatla değil konumla — "la pachet, preț pe pachet, pentru magazine/birouri" + çeşit (253 ürün). Alt kategori title/giriş onayda. Fiyat karşılaştırması YAZMA (Action seti daha ucuz görünebilir).
