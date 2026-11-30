@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-11-30 10:35",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 279,
+  "rapor": "⚠️ Editör notu yarım geldi. Mesaj \"Katalog yalnızca 'imprimeu indicator rutier roșu cu cifra…\" cümlesinde kesildi. Sadece bu ilk bulguyu düzelttim. Başka bulgu varsa göndermemiş olabilirsiniz.\n\n- **Düzeltilen:** Emmar Blogger \"majorat 18 ani\" yazısındaki SSS cevabı \"Ce înseamnă indicator rutier 18\". Katalogda olmayan \"glumă / școala de șoferi\" yorumunu sildim. Cümle artık sadece katalogdaki bilgiyi veriyor: kırmızı \"18\" baskısı, indicator rutier stilinde.\n- **Dosyalar:** onay JSON'unu ve taslak HTML'i aynı şekilde güncelledim. Başka dosyaya dokunmadım.\n- **Doğrulanmadı:** Bash izni reddedildi, bu yüzden JSON'un geçerliliğini komutla test edemedim. Düzenleme tek bir cümleydi ve metin düz bir string içinde kaldı.\n- **Fiyat ve link:** Yazıda fiyat veya mağaza linki yok. Emmar.ro düz metin olarak geçiyor.\n\nEditörün kalan bulguları varsa tam metni tekrar gönderir misiniz?",
+  "onaylar": [
+    "Emmar · Blogger · 18. yaş (majorat) partisi listesi [2a3a8322]",
+    "Emmar · Tumblr · Noel çorabı 18×24 cm: içine ne sığar [6c04b47a]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
