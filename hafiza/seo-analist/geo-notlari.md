@@ -1,4 +1,11 @@
 # GEO (yapay zekâ görünürlüğü) notları
+
+## 2026-11-30 — Haftalık GEO testi kuruldu + madde 7 (Bing/IndexNow) öne alındı
+- geo-olcum.md: 30 sabit soru, taban 0/30. Hornbach (Ferroshop 9/10), Action (Emmar 9/10), Altex/eMAG baskın.
+- Bloglarda bu soruların 6'sına birebir cevap var ama görünmüyor → madde 7 (Bing Webmaster + IndexNow / site haritası gönderimi) dış bloglar için de ŞART; madde 9 (dış bloglar) bulunurluk olmadan işe yaramaz. Deney #1 (deneyler.md).
+- Tumblr robots.txt google-extended, claudebot, ccbot, applebot-extended'i kapatıyor (platform ayarı, bizim değil) → Tumblr yazıları Gemini/Claude/Apple yapay zekâ kullanımına kapalı olabilir; Google/Bing aramasına açık. GEO için uzun ve alıntılanacak içerik Blogger/WordPress'e.
+- Madde 8 (Google İşletme Profili) + 10 (dizinler): haftalık link onayında (link-firsatlari-hafta1).
+GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5 ◐ · 7 ◐ (öneri) · 8 ◐ (onayda) · 6, 9, 10 ☐. Sıradaki: madde 6 (SSS sayfası) onaylanan kategori SSS'leri uygulanınca.
 GEO listesi ilerlemesi: 1 ☑ · 2-10 ☐
 
 ## 2026-11-24 — Madde 1: Cloudflare'de yapay zekâ okuyucuları

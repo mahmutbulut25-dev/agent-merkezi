@@ -83,4 +83,12 @@ NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-ço
 | pungi cadou / pungi cadou en gros / ieftine / craciun / mici / pentru vin-sticle / pentru cadou (24) | emmar | satın alma | Ambalaje cadou > Pungi cadou alt kategori (URL teyit) | title+giriş+SSS onayda 29.11 | 2026-11-29 |
 | pungi cadou mos nicolae | emmar | genel (sezon 6.12) | Pungi cadou alt kategori (giriş metninde geçiyor) | eşlendi | 2026-11-29 |
 | pungi cadou personalizate / nunta / botez / copii / plastic / jumbo / pepco | emmar | özel/genel | nunta/botez/personalizate: ÜRÜN doğrulanmadı · mağaza adları (jumbo, pepco) HEDEFLEME | izle | 2026-11-29 |
+| baterii sanitare / ieftine / baie / bucatarie / de calitate / dedeman (11, 30.11) | ferroshop | satın alma | "Baterii și robineți > Baterii sanitare" ANA (URL teyit) — 5 benzer alt kategori birleşsin; "dedeman" mağaza adı HEDEFLEME | title/meta + rehber brief 30.11 | 2026-11-30 |
+| baterii sanitare grohe / lux / aurii / ferro | ferroshop | genel | ÜRÜN YOK (marka/lux/auriu doğrulanmadı) | yok say | 2026-11-30 |
+| ambalaje cadou / ambalaje cadouri craciun / ambalaje cutii cadou / ambalaje pentru cadou (5, 30.11) | emmar | genel | "Ambalaje cadou" üst kategori (URL teyit) — Pungi cadou alt sayfası ayrı kelime ("pungi cadou"), çakışma yok | eşlendi; üst kategori title sırada | 2026-11-30 |
+| ambalaje cadouri transparente | emmar | genel | doğrulanmadı (celofan/folie transparentă katalogda aranacak) | izle | 2026-11-30 |
+| pungi cadou bucuresti | emmar | yerel | Pungi cadou alt kategori (yan kelime; fiziksel mağaza iddiası YOK) | eşlendi | 2026-11-30 |
+| pungi cadou personalizate / cu nume / nunta / cluj | emmar | özel | ÜRÜN YOK (rakip boşluğu #17) | ürün fırsatı | 2026-11-30 |
+| hartie pentru pizza / hartie cutii pizza / hartie de pus sub pizza | ambalajshop | genel+bilgi | https://ambalajshop.ro/urun/hartie-cu-pp-pentru-pizza-30x30-cm-1000-buccutie-0pQc5 (satın alma) + bilgi yazısı (brief 30.11) | onay+brief 30.11 | 2026-11-30 |
+| suport hartie igienica si prosoape | ambalajshop | genel | kısmi; dispenser ürünü katalogda doğrulanmadı | izle | 2026-11-30 |
 | caserole personalizate / unde gasesc caserole unica folosinta | ambalajshop | özel/genel | "unde gasesc" → Caserole kategori (yan kelime); personalizate → ÜRÜN YOK | eşlendi / ürün fırsatı | 2026-11-29 |

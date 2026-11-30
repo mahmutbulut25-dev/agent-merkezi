@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-11-30 07:10",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 393,
+  "rapor": "⚠️ Yapay zekâ görünürlük testinin ilk ölçümü 0/30: 30 gerçek alıcı sorusunun hiçbirinde ne sitelerimiz ne de bloglarımız çıktı. Bu soruların 6'sına bloglarımızda birebir cevap var, yani eksik olan içerik değil, yazıların bulunması.\n⚠️ Haftalık hız ölçümü (PageSpeed) üç sitede de alınamadı (Google \"çok fazla istek\" hatası). Yazılımcının ücretsiz bir API anahtarı eklemesi gerekiyor.\n\n🔴 Bu haftanın 1. işi (patron + yönetim sohbeti, ücretsiz): 6 dış blogun site haritasını Google Search Console ve Bing Webmaster'a eklemek. Search Console erişimi de kurulsun; o olmadan sıra ve tıklama ölçemiyorum.\n\n🍕 AmbalajShop: 15 pizza kutusu ürün başlığını düzelttim ve onaya koydum. Şu an başlıklar ikiye katlanıyor, ör. \"Cutie Pizza… — 32 CM Natur 32 X 32 X 3.5 100 Buc\"; önerim \"Cutii pizza 32×32 cm … – 100 buc/set\" (Romence: 32×32 cm pizza kutusu, 100'lük set). Constanța ürün adresindeki yazım hatası da düzeltilecek. Blog Yazarı'na \"pizzanın altına hangi kâğıt konur\" yazısı için brief verdim.\n🎄 Emmar: 13 yeni kelime var. \"Pungi cadou personalizate\" (kişiye özel hediye poşeti) aranıyor ama katalogda böyle bir ürün yok; bu bir ürün fırsatı.\n🔧 Ferroshop: 11 yeni \"baterii sanitare\" (batarya) kelimesi geldi. Bu aramada sonuçların tamamı Altex; bizde 77,69 RON'dan başlayan modeller var, fiyat avantajı gerçek. Sitede birbirine benzeyen 5 ayrı batarya kategorisi var, tek ana sayfada toplanmalı; düzeltme metni hazır, yarın onaya gidecek. Seçim rehberi için brief verdim.\n\nBugünün işleri:\n1. Patron: blog site haritalarını Search Console ve Bing'e eklemek (bu bir deney; 14 Aralık'ta sonucunu ölçeceğim).\n2. Yazılımcı: pizza başlıkları onaylanırsa uygulamak ve PageSpeed API anahtarını eklemek.\n3. Agent (ben): yarın Ferroshop batarya kategorisi onayı; 7 Aralık'ta aynı 30 soruyla tekrar ölçüm.\n\nOnayınıza 2 iş bıraktım: pizza ürün başlıkları ve ücretsiz kayıt üçlüsü (Google İşletme Profili, Bing Places, ListaFirme).\nKayıtlar için 3 bilgi lazım: Voluntari'de müşteri ürünü kendisi teslim alabiliyor mu,",
+  "onaylar": [
+    "AmbalajShop: pizza kutusu ürün başlıkları düzeltmesi (çift başlık, yanlış harf) + aksesuar iç linkleri [09f7b965]",
+    "Ücretsiz görünürlük — haftanın 3'ü: Google İşletme Profili, Bing Places, ListaFirme [691a7b18]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}

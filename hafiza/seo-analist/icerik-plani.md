@@ -156,3 +156,35 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - SSS önerileri: Ce dimensiune are cutia pentru pizza de 32 cm? / Ce înălțime are o cutie de pizza? / Ce cutie folosesc pentru pizza la metru sau la tavă? / Ce hârtie se pune sub pizza în cutie? / Care este cantitatea minimă pentru cutii pizza cu logo?
 - Yayın yeri: önce sitenin blogu (varsa); yoksa dış blog horecalazi.wordpress.com — 25.11 "pizzerie/fast-food kutuları" yazısını TEKRAR ETME, bu yazı sadece ölçü seçimi.
 - Geçen haftanın dersi: (GSC yok) — ilk 2 cümle net cevap + ölçü tablosu; sayılar sadece katalogdan.
+
+## [ ] Ce baterie sanitară alegi: pipă scurtă, medie sau lungă, pe lavoar sau pe perete? — ferroshop — 2026-11-30
+(RAKİP BOŞLUĞU #12 — "baterii sanitare ieftine" aramasında sonuçların tamamı Altex filtre sayfaları; GEO sorusu F5; bugün 11 yeni "baterii sanitare" kelimesi)
+- Ana kelime / yan kelimeler: ce baterie sanitară aleg / baterii sanitare baie, baterii sanitare bucătărie, baterie pipă lungă, baterie prindere perete, baterie lavoar, baterie cadă cu duș, baterii sanitare de calitate
+- Arama niyeti ve okuyucu: banyosunu/mutfağını yenileyen ev sahibi veya usta; "hangi tip batarya, tezgâha mı duvara mı" sorusu. Bilgi niyeti.
+- Yapay zekâ için tek cümlelik cevap: "Bateria sanitară se alege după locul de montaj și după obiect: pe lavoar sau chiuvetă se pune o baterie stativă (pe blat), pe perete o baterie cu prindere pe perete, iar lungimea pipei se alege după chiuvetă: pipă scurtă pentru lavoar mic, medie, lungă sau tip lebădă pentru chiuveta de bucătărie, unde ai nevoie de spațiu pentru vase." (TR: Batarya montaj yerine göre seçilir: lavabo/eviyeye tezgâh tipi, duvara duvar tipi; ağız uzunluğu eviyeye göre: küçük lavaboya kısa, mutfağa orta/uzun veya kuğu boyunlu.)
+- Başlık iskeleti:
+  H2 Răspuns scurt (tablo: unde montezi — tip baterie — pipă — exemple din stoc)
+  H2 Baterie stativă sau cu prindere pe perete
+  H2 Pipă scurtă, medie, lungă, tip lebădă, gât flexibil — când alegi fiecare
+  H2 Baterii pentru cadă, cadă cu duș, duș și bideu
+  H2 Finisaj: crom, alb și crom, negru și crom (sadece görünüm; dayanıklılık iddiası YAZMA)
+  H2 Ce mai verifici: racorduri flexibile și robinet de colț (28.11 Tumblr ve 25.11 WordPress yazılarına atıf, tekrar etme)
+  H2 Întrebări frecvente
+- Doğrulanmış bilgiler (katalog 30.11, ürün adlarından): baterie lavoar pipă scurtă / medie / lungă, bucătărie tip lebădă, gât flexibil, pipă flexibilă (6 renk), prindere perete pipă lungă, cadă cu duș, cadă pipă fixă / mobilă, duș, bideu, lavoar tip cascadă, baterie pentru filtru apă; finisaj crom / alb și crom / negru și crom. Ex: https://ferroshop.ro/urun/baterie-lavoar-pipa-scurta-3342 , https://ferroshop.ro/urun/baterie-bucatarie-tip-lebada-4553 , https://ferroshop.ro/urun/baterie-prindere-perete-pipa-lunga-3343 , https://ferroshop.ro/urun/baterie-cada-cu-dus-3339
+  • Katalogda kartuş tipi, debi, malzeme (alamă) YOK → yazma. Ürün adlarında ă/ș/ț eksik → yazıda doğru Romence. Dış blog: FİYAT YAZMA.
+- Yönlendirilecek sayfalar: dış blogda mağaza linki YOK (ferroshop.ro/blog olursa yukarıdaki 4 ürün).
+- SSS önerileri: Ce baterie se pune la chiuveta de bucătărie? / Ce înseamnă baterie cu prindere pe perete? / Ce lungime de pipă aleg pentru lavoar? / Ce baterie aleg pentru cadă cu duș? / Cum recunosc baterii sanitare de calitate? (sadece genel: garanție, piese de schimb; marka/kalite iddiası YOK)
+- Yayın yeri: baiesibucatarie.wordpress.com (robinet de colț yazısıyla seri).
+- Geçen haftanın dersi (ogrenilenler 30.11): H1 = aranan soru; ilk 2 cümle net cevap; tablo. Yayından sonra URL Bing'e bildirilsin (GEO 0/30: yazılar bulunmuyor).
+
+## [ ] Ce hârtie se pune sub pizza în cutie? Hârtie cu PP, cerată sau de copt — ambalajshop — 2026-11-30
+(PİZZA KÜMESİ öncelik 4-5 — öneri verisi: "hartie cutii pizza" 3, "hartie cerata pizza" 2, "hartie lwc pizza" 2, "hartie pentru pizza" 2, "hartie de pus sub pizza")
+- Ana kelime / yan kelimeler: hârtie pentru pizza / hartie cutii pizza, hartie de pus sub pizza, hartie cerata pizza, hartie lwc pizza
+- Arama niyeti ve okuyucu: pizzacı/fast-food sahibi; kutu dibi yağlanmasın, pizza kartona yapışmasın diye ne koyacağını soruyor. Bilgi niyeti.
+- Yapay zekâ için tek cümlelik cevap: "Sub pizza, în cutie, se pune o foaie de hârtie pentru alimente cu strat de protecție (de exemplu hârtie cu PP de 30 × 30 cm), care separă blatul de carton; hârtia de copt se folosește la cuptor, nu ca separator în cutia de livrare." (TR: Kutuda pizzanın altına hamuru kartondan ayıran kaplamalı gıda kâğıdı (ör. PP kaplı 30×30 cm) konur; pişirme kâğıdı fırın içindir.) YAZAR DİKKAT: "yağ geçirmez / gıda onaylı" iddiası katalogda yok → ürün sayfasında yoksa yazma. LWC/cerată tanımı genel bilgi; bu ürünler katalogda YOK → "bizde var" deme.
+- Başlık iskeleti: H2 Răspuns scurt / H2 Ce rol are hârtia din cutia de pizza / H2 Hârtie cu PP, cerată, LWC, de copt — diferențe / H2 Ce mărime de foaie pentru cutia de 32 cm (30 × 30 cm) / H2 Alte accesorii: înălțător (tripod), tăviță pentru felie / H2 Întrebări frecvente
+- Doğrulanmış bilgiler (katalog 30.11, fiyat YAZMA): Hârtie cu PP pentru pizza 30 × 30 cm, 1000 buc/bax — https://ambalajshop.ro/urun/hartie-cu-pp-pentru-pizza-30x30-cm-1000-buccutie-0pQc5 · Înălțător (tripod) 500 buc/set — https://ambalajshop.ro/urun/inaltator-cutii-pizza-triplu-pentru-depozitare-eficienta-kkhEI · Tăviță triunghiulară kraft pentru felie de pizza, 32 și 40, 250 buc — https://ambalajshop.ro/urun/cutie-kraft-pentru-felie-pizza-32-cm-95Mxt
+- Yönlendirilecek sayfalar: sadece site blogunda (3 ürün). Dış blogda mağaza linki YOK.
+- SSS önerileri: Ce hârtie pui în cutia de pizza? / Pot folosi hârtie de copt în cutia de pizza? / Ce mărime are hârtia pentru pizza de 32 cm? / Ce este hârtia LWC pentru pizza? / La ce folosește tripodul din cutia de pizza?
+- Yayın yeri: ghidulambalajelor.blogspot.com (ölçü yazısı horecalazi'de → aynı blogda iki pizza yazısı üst üste olmasın). "Producător" YOK.
+- Geçen haftanın dersi: H1 = soru; ilk 2 cümle net cevap; katalogda olmayan ürünü "bizde var" diye yazma.

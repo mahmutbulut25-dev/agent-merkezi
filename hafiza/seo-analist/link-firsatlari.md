@@ -53,5 +53,7 @@ RO: Bună ziua, suntem Ferroshop.ro (NOVAPAK AMBALAJE S.R.L., Voluntari, Ilfov) 
 TR: Merhaba, biz Ferroshop.ro'yuz (NOVAPAK AMBALAJE S.R.L., Voluntari, Ilfov); ürünlerinizi tüm Romanya'ya teslimatla online satıyoruz. Sitenizde "Nereden alınır" sayfası veya bayi listesi varsa bizi ekler misiniz: Ferroshop.ro – https://ferroshop.ro . Teşekkürler, Ferroshop.ro ekibi.
 
 ## Haftalık onay planı
+- 30.11.2026 (Pazartesi — not: 1.12 Salı'ydı, tarih düzeltildi): Hafta 1 üçlüsü TEK onayda gönderildi → calisma/cikti/onaylar/link-firsatlari-hafta1.json (GBP + Bing Places + ListaFirme; patrondan 3 bilgi: teslim alma, AmbalajShop tel/e-posta, saatler). Durum #1, #2, #4: ◐ onayda.
+- Hafta 2 (07.12) adayları: Apple Business Connect, Google Merchant ücretsiz listeleme teyidi, tedarikçi bayi sayfaları (patron tedarikçi listesi verirse).
 - Hafta 1 (Pazartesi 1.12.2026, onaya): 1) Google İşletme Profili — Ferroshop + AmbalajShop  2) Bing Places (GBP içe aktarma)  3) ListaFirme bildirimi.
   (27.11'de günlük 2 onay hakkı Emmar Crăciun + AmbalajShop Tacâmuri ile doldu → onay dosyaları Pazartesi.)

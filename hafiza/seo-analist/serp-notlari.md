@@ -1,5 +1,14 @@
 # Arama sonucu (SERP) notları
 Not: WebSearch sonuçları Google'ın birebir sıralaması DEĞİL; "arama sonuçlarında görülen" olarak okunmalı.
+Not (30.11): arama aracı ABD'den arıyor → yabancı siteler (walmart, droppe, takeaware) şişiyor; Romanya'daki gerçek SERP farklı olabilir. Karar için GSC şart.
+
+## 2026-11-30 — "cutii pizza 32x32 pret 100 buc" (ambalajshop, pizza kümesi)
+Görülen: eMAG satıcı vitrinleri (ODRA PAK 32×32 alb 100 buc ≈320 lei, "ultimul produs în stoc"), yabancı toptancılar (Antalis/aio.lv, Noipack/droppe, takeaware.nl, csj-emballages), Shein, Glovo. Yerli niş ambalaj mağazası ürün sayfası görülmedi. Sayfa tipi: pazar yeri ilanı + yabancı ürün sayfası; hepsinde başlıkta ÖLÇÜ + ADET + renk ilk 50 karakterde.
+Kazanmak için: bizim 32×32 ürünlerinde (Urban, şehir baskılı, Happy, Crăciun) başlık "Cutii pizza 32×32 cm … – 100 buc/set" kalıbına girmeli (şu an "Cutie Pizza … — 32 CM Natur 32 X 32 X 3.5 100 Buc/set" çift başlık) + Product şemasında fiyat/stok. → onay ambalajshop-pizza-urun-basliklari (30.11). Fiyat karşılaştırması YAZMA.
+
+## 2026-11-30 — "baterii sanitare ieftine baie bucatarie pret" (ferroshop, rakip #12)
+Görülen: sonuçların TAMAMI Altex kategori + filtre sayfaları (baterii-bucatarie, baterii-baie, tip pipă fixă, monocomandă, brand filtreleri; sayfalama p/3…p/22). Altex'te en ucuz görülenler ≈150–160 lei. GEO testinde de "baterii sanitare ieftine pentru baie" = 19/19 Altex. Niş tesisat mağazası görülmedi.
+Kazanmak için: kategori sayfası gücü + filtre (tip pipă: scurtă/medie/lungă, montaj: perete/lavoar/stativă, cameră: baie/bucătărie/duș/bideu). Bizde ~40+ baterie 77,69 RON'dan başlıyor (katalog 30.11) → "ieftine" niyetine fiyat avantajı GERÇEK, ama 5 ayrı alt kategori ("Baterii sanitare", "…pentru baie și bucătărie", "gama 600", "ECO", "instant") isim çakışması yaratıyor → tek ana "Baterii sanitare" sayfası + title/meta + tip filtresi (site-duzeltmeleri P1 30.11) + seçim rehberi brief'i (icerik-plani 30.11).
 
 ## 2026-11-26 — "cutii pizza personalizate cu logo bucuresti pret" (ambalajshop)
 Görülen: yabancı özel baskı siteleri (Packhelp, Vistaprint — online logo editörü + 3D önizleme, RON fiyat yok), İngiltere/ABD tedarikçileri, eMAG'da baskısız pizza kutusu setleri, Glovo pizzeria sayfaları (alakasız). Romanya'dan logolu kutu için fiyatını açık yazan yerel tedarikçi görülmedi.

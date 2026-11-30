@@ -1,6 +1,15 @@
 # SEO yol haritası — durum (SEO Uzmanı her pazartesi günceller)
 Ayrıntılı belge: patrona verilen "SEO ve Yapay Zekâ Görünürlüğü Yol Haritası" (24.11.2026).
 Durum: ☐ başlamadı · ◐ sürüyor · ☑ bitti
+Son güncelleme: 2026-11-30 (Pazartesi, hafta 1 sonu)
+## Hafta 1 özeti (24–30.11)
+- Onaya giden/onaylanan: 10 onay ONAYLANDI (kategori metinleri: tort, personalizate, tacâmuri, caserole, cutii pizza; Emmar Crăciun, globuri, pungi cadou; Ferroshop Organization + GTIN şeması). Uygulama durumu sitede DOĞRULANMADI → yazılımcı "uygulandı" tarihlerini bildirsin (deney ölçümü için şart).
+- Ölçüm: GSC hâlâ bağlı değil; PageSpeed 30.11'de API 429 hatası; GEO taban puanı 0/30 (geo-olcum.md).
+- ⚠️ EN BÜYÜK ENGEL: bulunurluk — içerik var, aramada yok. Hafta 2'nin 1. işi: GSC erişimi + blog site haritalarının GSC/Bing'e gönderimi (deney #1).
+## Faz 0 ek (30.11)
+◐ GEO ölçümü kuruldu (30 sabit soru, her pazartesi) — taban 0/30
+☐ Dış blogların site haritaları GSC + Bing'e (patron/yönetim) — deney #1
+☐ PageSpeed API anahtarı (yazılımcı, ücretsiz) — 30.11 ölçüm alınamadı
 
 ## Faz 0 — Ölçüm altyapısı (1. hafta)
 ◐ Google Search Console: AmbalajShop'un GSC hesabı ZATEN VAR (patron bilgisi); Emmar/Ferroshop kontrol edilecek. Agent'ın okuması için hizmet hesabı erişimi (GSC_HESAP_JSON) — patron + yönetim sohbeti
