@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-11-30 10:05",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 273,
+  "rapor": "Pizza kutusu yazısındaki iki editör notunu düzelttim. Metne başka dokunuş yok.\n\n- **\"Pe scurt\" ilk madde:** Artık \"De obicei se folosește foaie pentru pizza (de exemplu hârtie cu PP), nu hârtie de copt, care poate fi folosită, dar e făcută pentru tavă\" diyor. Bu, \"Pot folosi hârtie de copt?\" bölümü ve SSS ile çelişmiyor.\n- **İkinci H2'nin ilk cümlesi:** \"İki tür kutuda iyi durur\" iddiasını çıkardım. Yerine şunu yazdım: \"doar hârtia cu PP din catalog este descrisă ca foaie pentru cutia de pizza, hârtia de copt este făcută pentru cuptor, iar cerata se folosește mai ales la învelit\". LWC için doğrulanamayan iddia kalmadı.\n- **Dosyalar:** Aynı iki değişiklik hem `calisma/cikti/onaylar/ambalajshop-blogger-hartie-sub-pizza.json` hem de `hafiza/blog-yazari/taslaklar/2026-11-30-ambalajshop-blogger-hartie-sub-pizza-in-cutie.html` içinde yapıldı.\n- **Doğrulama:** JSON'un geçerliliğini kontrol edemedim, çünkü Bash izni reddedildi. İki düzenleme de tırnak veya kaçış karakteri içermiyor, bu yüzden bozulma riski düşük.\n\nFiyat yok, mağaza linki yok. Site adı AmbalajShop.ro düz metin olarak duruyor.",
+  "onaylar": [
+    "AmbalajShop · Blogger · Pizza kutusunun altına hangi kâğıt konur [8c8e1bd6]",
+    "AmbalajShop · Tumblr · Sos kabı (sosieră) hangi boyut ve kapak seçilir [67c88d10]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
