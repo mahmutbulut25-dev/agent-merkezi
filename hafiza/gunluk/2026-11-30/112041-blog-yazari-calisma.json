@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-11-30 11:20",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 287,
+  "rapor": "✅ FerroShop Tumblr kartuş yazısının \"Unde găsești\" paragrafını düzelttim. Üç noktayı da giderdim.\n\n- Eski cümle \"40 mm kartuş ve perlator\" diyordu, katalogda bunlar yok. Yeni cümle şunu söylüyor: \"1/2 inç seramik diskli kartuşlar, dublă comandă bataryalar için, FerroShop.ro'da 'Baterii și robineți > Robineti apa' kategorisinde.\" Bu, RB-CCR12 ve RB-CCR18 ürünlerine dayanıyor.\n- Katalogda olmayan \"piese de schimb\" alt kategorisini kaldırdım. Yerine gerçek kategori adını yazdım.\n- Perlator satış iddiasını sildim. Perlatorun ne olduğunu anlatan bilgi bölümü yerinde duruyor.\n- Fiyat ve link yok. Site adı düz metin, imza satırı da duruyor.\n- Değişiklik iki dosyada: onay JSON'unun `eylem.metin` alanı ve taslak HTML. JSON'daki Türkçe özete de düzeltme notu ekledim.\n\n⚠️ Yazının gövdesi hâlâ \"40 mm\" ve \"monocomandă\" üzerine kurulu. Editör sadece son paragrafı işaretlediği için gövdeye dokunmadım. Katalogdaki kartuşlar ise dublă comandă için. Gövdeyi baştan yazmamı ister misin, yoksa bu hâliyle mi onaya gitsin?",
+  "onaylar": [
+    "FerroShop · Tumblr · Seramik kartuş 40 mm: bataryaya uyuyor mu nasıl kontrol edilir [d62ad419]",
+    "FerroShop · WordPress · Batarya nasıl seçilir: ağız uzunluğu, tezgâh/duvar tipi [875cc268]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
