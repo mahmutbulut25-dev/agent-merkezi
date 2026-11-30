@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-11-30 09:01",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "haftalik-karne",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 39,
+  "rapor": "📊 Haftalık karne (24–30 Kasım)\n\n✅ 7 günde 0 hatalı çalışma. Tek eksik: SEO'da PageSpeed ölçümü alınamadı. Onay bekleyen 5 iş var, en eskisi yaklaşık 2 saattir bekliyor.\n\n• Site Sağlığı: 13 çalışma, 13 başarılı, 0 hata. Dikkat çeken bir sorun yok.\n• Sosyal Medya: 17 çalışma, 17 başarılı. 20 taslak sunuldu: 15 onay, 4 düzeltme, 1 ret. Ürün Bilgi Bekçisi ayrıca 4 taslağı sana gitmeden reddetti. 26–28 Kasım arasındaki 8 taslağın 8'i düzeltmesiz onaylandı. Düzeltmeler ve ret ilk iki güne ait: çerçeveli reklam görseli, katalog dışı bilgi ve pizza kutusu renk/fiyat.\n• Blog Yazarı: 25 çalışma, 25 başarılı. 21 yazı sunuldu: 17 onay, 1 düzeltme (çorba kâsesi kapağı), 0 ret. 3 yazıda yayın sorunu çıktı: 2'sinde Tumblr 403 hatası, 1'inde aynı konunun zaten yayında olması. İlk ikisi yeniden sunulup onaylandı.\n• SEO Uzmanı: 9 çalışma, 9 başarılı. 10 onay kaydı, hepsi onaylandı, 0 ret. Son ölçümde yapay zekâ görünürlüğü 0/30 çıktı.\n• Rakip Takip: 2 çalışma, 2 başarılı. Büyük bir hamle yok.\n• Yönetici: 18 çalışma, 18 başarılı.\n\nÖneriler:\n• Sosyal Medya: seviye 2'ye şimdi geçmeyin. Son 8 taslak temiz ama görsel/çerçeve konusunda yeni düzeltme çıkmadığını bir hafta daha izleyelim.\n• Blog Yazarı: ilk hafta 2 Aralık'ta bitiyor. 21 yazıda 0 ret var. Tam otomatiğe geçişi o gün konuşalım. Önce Tumblr 403 hatasının sebebine bakılmalı, ayrıca aynı konunun tekrar yazılması engellenmeli.\n• SEO: yapay zekâ görünürlüğü (0/30) ve PageSpeed ölçümünün alınamaması bu haftanın öncelikli konusu olsun.\n\nBu raporu günlük dosyalarından elle saydım. Rakamlar yaklaşıktır, kesin sayım istersen söyle.\n\nKarar gerekiyor: Blog Yazarı'nın tam otomatiğe geçişini 2 Aralık'ta görüşelim mi?",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
