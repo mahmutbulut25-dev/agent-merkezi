@@ -1,0 +1,9 @@
+{
+  "zaman": "2026-11-30",
+  "agent": "seo-analist",
+  "tur": "onay",
+  "onay_id": "09f7b965",
+  "baslik": "AmbalajShop: pizza kutusu ürün başlıkları düzeltmesi (çift başlık, yanlış harf) + aksesuar iç linkleri",
+  "icerik": "NEREYE: AmbalajShop ürün sayfaları — SEO title + H1 (ürün adı). URL'ler değişmez (Constanța hariç, aşağıda).\n\n1) ŞABLON: <title> ve H1 = sadece ürün ana adı; ' — <varyant adı>' eki kaldırılsın (varyant seçicide kalır). Başlığın sonuna ' | AmbalajShop' (60 karakteri aşıyorsa marka eki atlanır).\n\n2) BAŞLIKLAR (mevcut → önerilen):\n• https://ambalajshop.ro/urun/cutie-pizza-urban-25-cm-alba-pentru-servire-profesionala-6v7si\n  'Cutie Pizza Urban Albă / Natur — 25 CM Alba 25 X 25 X 3.5 100 Buc' → 'Cutii pizza Urban albe și natur, 25–50 cm și 60×40 cm'\n• https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-bucuresti-alba-kraft-xZuQI → 'Cutii pizza 32×32 cm imprimate București, albe / kraft – 100 buc'\n• https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-cluj-alba-kraft-QwGER → 'Cutii ",
+  "karar": "onaylandi"
+}
