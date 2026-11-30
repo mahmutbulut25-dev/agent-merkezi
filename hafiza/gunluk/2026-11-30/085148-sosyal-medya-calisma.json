@@ -1,0 +1,24 @@
+{
+  "zaman": "2026-11-30 08:51",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 119,
+  "rapor": "3 taslak hazır (Emmar, AmbalajShop, Ferroshop). Görseller çalıştırıcı tarafından üretilecek.\n\n⚠️ Ürün sayfalarını WebFetch ile açmadım. Bilgiler sadece katalog kayıtlarından geldi. Bash izni de yoktu.\n\n- Emmar · Noel Baba şapkası, kırmızı, beyaz kenarlı, 12'li paket, 26,99 RON. Açı: sezon geri sayımı (Moș Nicolae ve Noel yaklaşıyor). Yayın 19:30.\n- AmbalajShop · Doner Box 16 / 26 OZ, sette 50 adet. Fiyatlar: 16 OZ 21,19 RON, 26 OZ 22,36 RON, ikisi de görselde ve metinde. Döner/kebap dükkânları için. Yayın 11:00.\n- Ferroshop · WIND duş perdesi 180x200 cm, 31,99 RON. Sayfada sadece ad, ölçü, kod ve fiyat var. Metin bunlarla sınırlı tutuldu. Yayın 09:30.\n\nDoğrulanamadı, paylaşıma girmedi:\n- Şapka: kumaş kalınlığı ve yaş uyumu.\n- Doner Box: ebat (cm) ve yağa dayanıklılık.\n- Perdea: malzeme, desen ve halka dahil mi.\n\nHazırlananlar kaydı ve ürün bilgi kartları güncellendi. Taslaklar `calisma/cikti/onaylar/` içinde.\n\nFerroshop perdesi zayıf bir seçim, çünkü sayfada ürün bilgisi çok az. İsterseniz daha bilgili bir ürünle (örneğin ısıtma tesisatı parçası) yeniden hazırlarım. Onaylıyor musunuz, yoksa değiştireyim mi?",
+  "onaylar": [
+    "AmbalajShop · Doner Box 16 / 26 OZ, 50 buc/set [d8384cfc]",
+    "Emmar · Căciulă de Moș Crăciun roșie, pachet 12 [c37e39e5]",
+    "Ferroshop · Perdea dus WIND 180x200cm [b2f8f18b]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=74sn deneme=1 gecti=True atlandi=None sorunlar=[]",
+    "görsel [emmar]: süre=71sn deneme=1 gecti=True atlandi=None sorunlar=[]",
+    "görsel [ferroshop]: süre=74sn deneme=1 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
