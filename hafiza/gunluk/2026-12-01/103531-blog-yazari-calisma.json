@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-01 10:35",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 265,
+  "rapor": "✅ Emmar WordPress yazısındaki 3 editör notu düzeltildi. Yazı hâlâ onay bekliyor.\n\n- **Naproan ölçüsü:** \"caiet mare\" benzetmesi çıkarıldı. Yerine \"cât o coală mai mare decât A3\" yazıldı.\n- **Şişe cümlesi:** \"Catalogul nu precizează…\" yerine \"Ambalajul nu specifică ce sticle încap, așa că măsoară…\" yazıldı.\n- **Masa örtüsü cümlesi:** \"am scris separat, într-un ghid dedicat\" cümlesi tamamen silindi. Böyle bir yazının yayında olduğunu doğrulayamadım.\n\nFiyat ve mağaza linki yok. Onay JSON'u ile `hafiza/blog-yazari/taslaklar/` altındaki taslak dosyasını aynı şekilde güncelledim. Diğer dosyalara dokunmadım.",
+  "onaylar": [
+    "Emmar · Tumblr · Altın saçaklı perde: fotoğraf fonu için kaç adet [dfffde63]",
+    "Emmar · WordPress · Noel/yılbaşı partisi: kaç davetliye kaç aksesuar paketi [f2e22685]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
