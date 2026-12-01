@@ -1,5 +1,10 @@
 # GEO (yapay zekâ görünürlüğü) notları
 
+## 2026-12-01 — Madde 5 (kategori rehber + SSS) devam: Emmar Baloane
+- Emmar Baloane ana kategorisine 5 SSS (paket fiyatı, cifre ölçüleri 35/70/100, arcade, Revelion, jumbo) onayda. Soru E7 ("ce mărime de balon cu cifră aleg 70 sau 100 cm") için site tarafında alıntılanabilir cevap → blog E7 yazısı ile birlikte 07.12 testinde izlenecek.
+- Ferroshop Baterii sanitare birleştirme onayda → F5 ("baterii sanitare ieftine pentru baie") için tek güçlü sayfa.
+- Madde 5 sayacı: onaylanan/onayda kategori SSS'leri = cutii tort, Crăciun, Tacâmuri, Caserole, Globuri, Pungi cadou, Cutii pizza, Baloane (8). Uygulandığı teyit edilen: doğrulanamadı (yazılımcıdan "uygulandı" bilgisi gelmedi) → madde 6 (SSS sayfası) uygulama teyidi gelince.
+
 ## 2026-11-30 — Haftalık GEO testi kuruldu + madde 7 (Bing/IndexNow) öne alındı
 - geo-olcum.md: 30 sabit soru, taban 0/30. Hornbach (Ferroshop 9/10), Action (Emmar 9/10), Altex/eMAG baskın.
 - Bloglarda bu soruların 6'sına birebir cevap var ama görünmüyor → madde 7 (Bing Webmaster + IndexNow / site haritası gönderimi) dış bloglar için de ŞART; madde 9 (dış bloglar) bulunurluk olmadan işe yaramaz. Deney #1 (deneyler.md).

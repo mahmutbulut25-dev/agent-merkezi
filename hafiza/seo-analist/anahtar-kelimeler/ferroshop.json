@@ -2942,8 +2942,8 @@
 "accesorii instalatii termice": {
 "kelime": "accesorii instalatii termice",
 "ilk": "2026-11-28",
-"son": "2026-11-30",
-"gorulme": 3,
+"son": "2026-12-01",
+"gorulme": 4,
 "niyet": [
 "genel"
 ],
@@ -2953,8 +2953,8 @@
 "baterii sanitare": {
 "kelime": "baterii sanitare",
 "ilk": "2026-11-30",
-"son": "2026-11-30",
-"gorulme": 1,
+"son": "2026-12-01",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -2964,8 +2964,8 @@
 "baterii sanitare lux": {
 "kelime": "baterii sanitare lux",
 "ilk": "2026-11-30",
-"son": "2026-11-30",
-"gorulme": 1,
+"son": "2026-12-01",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -2975,8 +2975,8 @@
 "baterii sanitare grohe": {
 "kelime": "baterii sanitare grohe",
 "ilk": "2026-11-30",
-"son": "2026-11-30",
-"gorulme": 1,
+"son": "2026-12-01",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -2986,8 +2986,8 @@
 "baterii sanitare dedeman": {
 "kelime": "baterii sanitare dedeman",
 "ilk": "2026-11-30",
-"son": "2026-11-30",
-"gorulme": 1,
+"son": "2026-12-01",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -2997,8 +2997,8 @@
 "baterii sanitare aurii": {
 "kelime": "baterii sanitare aurii",
 "ilk": "2026-11-30",
-"son": "2026-11-30",
-"gorulme": 1,
+"son": "2026-12-01",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -3008,8 +3008,8 @@
 "baterii sanitare de calitate": {
 "kelime": "baterii sanitare de calitate",
 "ilk": "2026-11-30",
-"son": "2026-11-30",
-"gorulme": 1,
+"son": "2026-12-01",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -3019,8 +3019,8 @@
 "baterii sanitare baie": {
 "kelime": "baterii sanitare baie",
 "ilk": "2026-11-30",
-"son": "2026-11-30",
-"gorulme": 1,
+"son": "2026-12-01",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -3030,8 +3030,8 @@
 "baterii sanitare ferro": {
 "kelime": "baterii sanitare ferro",
 "ilk": "2026-11-30",
-"son": "2026-11-30",
-"gorulme": 1,
+"son": "2026-12-01",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -3041,8 +3041,8 @@
 "baterii sanitare lux ro": {
 "kelime": "baterii sanitare lux ro",
 "ilk": "2026-11-30",
-"son": "2026-11-30",
-"gorulme": 1,
+"son": "2026-12-01",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -3052,8 +3052,8 @@
 "baterii sanitare bucatarie": {
 "kelime": "baterii sanitare bucatarie",
 "ilk": "2026-11-30",
-"son": "2026-11-30",
-"gorulme": 1,
+"son": "2026-12-01",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -3063,12 +3063,122 @@
 "baterii sanitare ieftine": {
 "kelime": "baterii sanitare ieftine",
 "ilk": "2026-11-30",
-"son": "2026-11-30",
-"gorulme": 1,
+"son": "2026-12-01",
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
+},
+"sisteme fixare panouri fotovoltaice": {
+"kelime": "sisteme fixare panouri fotovoltaice",
+"ilk": "2026-12-01",
+"son": "2026-12-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sisteme fixare": {
+"kelime": "sisteme fixare",
+"ilk": "2026-12-01",
+"son": "2026-12-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"sisteme fixare lemn": {
+"kelime": "sisteme fixare lemn",
+"ilk": "2026-12-01",
+"son": "2026-12-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"sisteme fixare tevi": {
+"kelime": "sisteme fixare tevi",
+"ilk": "2026-12-01",
+"son": "2026-12-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sisteme fixare panouri solare": {
+"kelime": "sisteme fixare panouri solare",
+"ilk": "2026-12-01",
+"son": "2026-12-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sisteme fixare rigips": {
+"kelime": "sisteme fixare rigips",
+"ilk": "2026-12-01",
+"son": "2026-12-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sisteme fixare cabluri": {
+"kelime": "sisteme fixare cabluri",
+"ilk": "2026-12-01",
+"son": "2026-12-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sisteme fixare mobila": {
+"kelime": "sisteme fixare mobila",
+"ilk": "2026-12-01",
+"son": "2026-12-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"sisteme fixare sticla": {
+"kelime": "sisteme fixare sticla",
+"ilk": "2026-12-01",
+"son": "2026-12-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sisteme fixare folie solar": {
+"kelime": "sisteme fixare folie solar",
+"ilk": "2026-12-01",
+"son": "2026-12-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
 }
 }

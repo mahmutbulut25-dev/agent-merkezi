@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-12-01 07:07",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 193,
+  "rapor": "📊 Bugün öne çıkan: Emmar'da balona talep yükseldi (55 yeni arama kelimesi). 2 onay hazırladım, ikisi de sitede değişiklik istiyor.\n\n⚠️ Search Console hâlâ bağlı değil. Sıra ve tıklama ölçülemiyor.\n\n🎈 Emmar: Bugün en çok aranan kelimeler \"baloane ieftine / en-gros / jumbo / arcadă\" (ucuz, toptan, jumbo ve kemer balon). Bunların hepsi katalogda var.\n- Arama sonuçlarında eMAG, Action, Shein ve Sezamo çıkıyor. \"Paket/toptan balon\" diye öne çıkan bir site yok.\n- Fiyatımız avantajlı: 100 cm rakamlı balonun 12'li paketi 65,99 RON, yani tanesi yaklaşık 5,50 RON. eMAG'da aynı balon tanesi yaklaşık 25 lei.\n- \"Happy New Year\" balonları yanlış alt kategoride (\"Baloane cu cifre și litere\" = rakamlı ve harfli balonlar). Yılbaşına 4 hafta var; ayrı bir yılbaşı bölümüne alınmalı.\n\n🔧 Ferroshop: Batarya için 5 benzer sayfamız var ve aynı aramada birbirinin önünü kesiyor. Bunları tek bir ana sayfada topluyoruz.\n- Bu aramada şu an sadece Altex çıkıyor. Bizde 77,69 RON'dan başlayan modeller var.\n\n📦 AmbalajShop: Yeni pizza kelimesi gelmedi.\n- Pizza sayfası ve ürün başlığı onaylarını verdiniz ama sitede uygulandığına dair bilgi bende yok.\n- \"Caserole pentru microunde\" (mikrodalgaya uygun yemek kabı) aranıyor. Ürünlerimizin mikrodalgaya uygun olup olmadığı katalogda yazmıyor, bu yüzden bu konuda bir şey yazmadım.\n\nBugünün 3 işi:\n1. Patron: 2 onay → Emmar balon kategorisi metni (başlık, giriş yazısı, 5 soru-cevap) ve Ferroshop bataryaların tek sayfada toplanması.\n2. Yazılımcı: Onaylanmış pizza sayfası ve başlıklar sitede uygulandı mı? Uygulandıysa haber versin, ölçmeye başlayayım.\n3. Blog Yazarı: Bekleyen 9 yazı planı var, bugün yenisini eklemedim. Önce pizza ölçüleri ve batarya seçimi yazıları.\n\n❓ Logolu pizza kutusu sayfası için hâlâ 3 bilgi eksik: teslim süresi, baskı renk sayısı ve en az sipariş adedi (500 mü, 1000 mi). Bunları gönderebilir misiniz?",
+  "onaylar": [
+    "Emmar: 'Baloane' (balon) kategorisine title + giriş metni + SSS (Revelion ve doğum günü talebi) [f29c8006]",
+    "Ferroshop: 'Baterii sanitare' (batarya) sayfalarını tek ana sayfada topla + title/meta/H1 [cce45b6c]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}

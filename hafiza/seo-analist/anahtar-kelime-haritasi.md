@@ -91,4 +91,14 @@ NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-ço
 | pungi cadou personalizate / cu nume / nunta / cluj | emmar | özel | ÜRÜN YOK (rakip boşluğu #17) | ürün fırsatı | 2026-11-30 |
 | hartie pentru pizza / hartie cutii pizza / hartie de pus sub pizza | ambalajshop | genel+bilgi | https://ambalajshop.ro/urun/hartie-cu-pp-pentru-pizza-30x30-cm-1000-buccutie-0pQc5 (satın alma) + bilgi yazısı (brief 30.11) | onay+brief 30.11 | 2026-11-30 |
 | suport hartie igienica si prosoape | ambalajshop | genel | kısmi; dispenser ürünü katalogda doğrulanmadı | izle | 2026-11-30 |
+| baloane / baloane ieftine / en-gros / folie en gros / pret / ieftine online / set ieftine / pentru petrecere (01.12) | emmar | satın alma | "Baloane" ana kategori (URL teyit) — ANA kelime "baloane la pachet" | title+giriş+SSS onayda 01.12 | 2026-12-01 |
+| baloane jumbo / baloane jumbo pret | emmar | satın alma | https://emmar.ro/produs/balon-jumbo-din-latex-rosu-90-cm-pachet-12-bucati (tek ürün; kategori SSS'de) | eşlendi | 2026-12-01 |
+| arcada baloane pret / ieftine / baloane pentru arcada | emmar | satın alma | Baloane > Seturi și arcade din baloane (URL teyit) | eşlendi; alt kategori title sırada | 2026-12-01 |
+| baloane pentru botez / majorat / brad / aniversare | emmar | genel | Baloane ana kategori (yan kelime); majorat → "18" baskılı lateks setler | eşlendi | 2026-12-01 |
+| baloane ieftine bucuresti | emmar | yerel | Baloane ana kategori (fiziksel mağaza iddiası YOK) | eşlendi | 2026-12-01 |
+| baloane cu heliu / heliu ieftine / pret baloane heliu / ce baloane se pot umfla cu heliu | emmar | genel+bilgi | heliu dolumu/tüpü katalogda YOK; "heliyumla dolar mı" bilgisi doğrulanmadı → hedefleme | izle (ürün fırsatı?) | 2026-12-01 |
+| baloane personalizate / cu fum / explozive / de sapun / chisinau / md / ce sunt baloanele drog / club | emmar | — | ÜRÜN YOK veya hedef dışı (Moldova, uyuşturucu bağlamı) → YOK SAY | yok say | 2026-12-01 |
+| sisteme fixare / lemn / mobila (01.12) | ferroshop | genel | "Sisteme fixare" kategori (URL teyit) | eşlendi | 2026-12-01 |
+| sisteme fixare panouri fotovoltaice / solare / tevi / cabluri / rigips / sticla | ferroshop | genel | kısmi; fotovoltaik montaj ürünü doğrulanmadı · rigips → dibluri rigips brief'i (24.11) | izle | 2026-12-01 |
+| caserole pentru microunde | ambalajshop | genel | kısmi; mikrodalga uygunluğu katalogda yazmıyor → DOĞRULANAMADI, iddia etme | izle (veri patrondan) | 2026-12-01 |
 | caserole personalizate / unde gasesc caserole unica folosinta | ambalajshop | özel/genel | "unde gasesc" → Caserole kategori (yan kelime); personalizate → ÜRÜN YOK | eşlendi / ürün fırsatı | 2026-11-29 |

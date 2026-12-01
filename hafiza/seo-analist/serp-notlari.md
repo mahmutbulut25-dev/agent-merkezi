@@ -2,6 +2,12 @@
 Not: WebSearch sonuçları Google'ın birebir sıralaması DEĞİL; "arama sonuçlarında görülen" olarak okunmalı.
 Not (30.11): arama aracı ABD'den arıyor → yabancı siteler (walmart, droppe, takeaware) şişiyor; Romanya'daki gerçek SERP farklı olabilir. Karar için GSC şart.
 
+## 2026-12-01 — "baloane en gros ieftine pachet" (emmar)
+Görülen: Sezamo/Partycenter (20'li set ≈17,59 RON), Shein (62'li ≈21,84 lei), eMAG satıcı vitrinleri (100'lü lateks ≈128,94 lei), Trendyol (50'li ≈39,90 lei), Action (25'li lateks 4,95 RON), Okazii. Sayfa tipi: pazar yeri vitrini + perakende ürün sayfası; "en gros / la pachet / pentru revânzare" diye konumlanan yerli toptan sayfası GÖRÜLMEDİ.
+Kazanmak için: Baloane kategori sayfası title'ında "la pachet, en-gros" + "preț pe pachet" netliği + alt tiplere (cifre, latex, jumbo, arcade) link + SSS → onay emmar-baloane-kategori-metni (01.12). Action'la ucuz lateks fiyatında yarışma; çeşit (cifre 100 cm, seturi arcade) ve paket öne.
+## 2026-12-01 — "baloane folie cifre 100 cm pret" (emmar)
+Görülen: eMAG (tek balon 100 cm ≈25,46 lei; Anagram vitrinleri), Action (86 cm 3,99 RON, sadece 3-5 rakamları). Hepsi TEK balon. Bizde 100 cm 12'li paket 65,99 RON (≈5,50 RON/balon, katalog 01.12) → gerçek fark, ama sayfada "pachet 12 × aynı cifră" çok net olmalı (müşteri 65,99'u tek balon sanmasın). Kategori SSS'si bunu cevaplıyor (onay 01.12). Fiyat karşılaştırmasını müşteri metnine YAZMA.
+
 ## 2026-11-30 — "cutii pizza 32x32 pret 100 buc" (ambalajshop, pizza kümesi)
 Görülen: eMAG satıcı vitrinleri (ODRA PAK 32×32 alb 100 buc ≈320 lei, "ultimul produs în stoc"), yabancı toptancılar (Antalis/aio.lv, Noipack/droppe, takeaware.nl, csj-emballages), Shein, Glovo. Yerli niş ambalaj mağazası ürün sayfası görülmedi. Sayfa tipi: pazar yeri ilanı + yabancı ürün sayfası; hepsinde başlıkta ÖLÇÜ + ADET + renk ilk 50 karakterde.
 Kazanmak için: bizim 32×32 ürünlerinde (Urban, şehir baskılı, Happy, Crăciun) başlık "Cutii pizza 32×32 cm … – 100 buc/set" kalıbına girmeli (şu an "Cutie Pizza … — 32 CM Natur 32 X 32 X 3.5 100 Buc/set" çift başlık) + Product şemasında fiyat/stok. → onay ambalajshop-pizza-urun-basliklari (30.11). Fiyat karşılaştırması YAZMA.
