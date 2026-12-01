@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-01 10:05",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 300,
+  "rapor": "Düzeltmeler tamam. Rapor:\n\n✅ Editör notlarına göre 2 blog taslağını düzelttim. Onaylar JSON'ları ve taslak .html dosyaları aynı şekilde güncellendi.\n\n**Tumblr · Karton salata kâsesi**\n- Kapak bölümü katalogla uyumlu yazıldı. Ø145 mm kapak 550 ve 750 cc'ye birlikte uyuyor, Ø187 mm kapak 1250 cc'ye uyuyor.\n- Giriş cümlesinde artık iki kapak ölçüsü var.\n- Örnek hesap düzeldi: 120 kapak için 3 set (150 adet), çünkü kapaklar da 50'şerli satılıyor. 550 ve 750 cc karışık alınırsa aynı kapak ortak sayılıyor.\n- Kapak zorunluymuş gibi bir ton yok. Önceki patron düzeltmesine uygun olarak \"dilersen\" diye yazıldı.\n\n**WordPress · HoReCa tek kullanımlık ambalaj**\n- \"Monitorul Oficial'de Ağustos 2021'de yayımlandı\" ifadesini çıkardım. Bu tarih doğrulanamadı.\n- Ordonanța Guvernului nr. 6/2021 numarası duruyor, ama artık \"Ministerul Mediului sitesinde geçen\" diye yazılı. SEO notlarında mmediu.ro'da \"Lege aprobare OG 6-2021\" belgesi olduğu yazıyordu. Bash reddedildiği için numarayı ve OG/OUG türünü resmî metinden teyit edemedim.\n- Mesajın son maddesi (\"Aynı…\") yarıda kesilmişti. Dosyada \"august 2021\" veya \"Monitorul Oficial\" başka yerde kalmadı.\n\n⚠️ Bash bu çalışmada reddedildi. Düzeltmeleri Edit ile yaptım; JSON geçerliliğini ayrıca çalıştırıp doğrulayamadım.\n\nKarar: OG 6/2021 numarasını resmî kaynaktan teyit edemedim. Numarayı da çıkarıp sadece \"legislația națională\" mı yazalım, yoksa bu haliyle mi onaylıyorsun?",
+  "onaylar": [
+    "AmbalajShop · Tumblr · Karton salata kâsesi 550/750/1250 cc ve ayrı kapak [c06ae604]",
+    "AmbalajShop · WordPress · HoReCa: tek kullanımlık ambalajlardan hangileri yasak, hangileri serbest [4d84698b]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
