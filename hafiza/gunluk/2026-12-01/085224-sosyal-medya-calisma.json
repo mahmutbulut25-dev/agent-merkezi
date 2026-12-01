@@ -1,0 +1,24 @@
+{
+  "zaman": "2026-12-01 08:52",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 138,
+  "rapor": "Üç marka için de bugünün taslağını hazırladım. Üçü de onayınızı bekliyor, henüz hiçbiri paylaşılmadı. Ürün Bilgi Bekçisi'ni bu oturumda çalıştıramadım, çünkü Bash izni yoktu. Bekçi çalıştırıcıda taslakları otomatik kontrol eder. Ürün bilgilerini katalogla elle karşılaştırdım.\n\n- **AmbalajShop:** Set Bis din Fibră Lemnoasă + Șervețel, 100 adet/set (çatal, bıçak ve peçete). Fiyat 44,29 RON (TVA dahil). Paylaşım saati 11:00.\n- **Emmar:** Işıklı bronz görünümlü Noel feneri, 14 cm, 8'li paket. Fiyat 255,99 RON (TVA dahil) ve bu fiyat tek fener için değil, 8'li paket için. Moș Nicolae'ye günler kala sezon açısıyla hazırladım. Paylaşım saati 19:30.\n- **Ferroshop:** Lacat 32mm (GS-G32). Fiyat 14,99 RON (TVA dahil). Paylaşım saati 09:30.\n\nHer taslak çerçeveli reklam şablonunda ve görsel istemi İngilizce olarak dosyada. Ürün bilgisi ve görselde olması gereken yazılar (Türkçe anlamlarıyla) taslak dosyalarındaki `icerik` alanında. Üç ürün de stokta ve fiyatlar kataloğa göre.\n\n⚠️ Üç şey dikkatinizi isteyebilir:\n- AmbalajShop'ta \"Șervețele de Masă Albe\" ürününü seçmedim. Katalogda 100'lük set 1,97 RON görünüyor ve bu fiyat şüpheli. Sitedeki fiyatı kontrol etmeniz iyi olur.\n- Ferroshop kilidinin malzeme ve anahtar sayısı sayfada yok. Bu yüzden paylaşıma girmedi.\n- Ferroshop sayfasında kilidin kullanım alanı yok. Metin bu yüzden sadece kategoriyi ve kodu söylüyor.\n\nÜrün bilgi kayıtlarını ve `hazirlananlar.jsonl` satırlarını güncelledim.\n\nÜç taslaktan istemediğiniz ya da değiştirmek istediğiniz var mı?",
+  "onaylar": [
+    "AmbalajShop · Set Bis din Fibră Lemnoasă + Șervețel, 100 buc/set [e4ab5acc]",
+    "Emmar · Felinar decorativ de Crăciun cu lumină, 14 cm, pachet 8 [74b2dba4]",
+    "Ferroshop · Lacat 32mm (GS-G32) [b2836e52]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=80sn deneme=1 gecti=True atlandi=None sorunlar=[]",
+    "görsel [emmar]: süre=76sn deneme=1 gecti=True atlandi=None sorunlar=[]",
+    "görsel [ferroshop]: süre=77sn deneme=1 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
