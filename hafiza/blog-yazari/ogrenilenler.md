@@ -1,5 +1,7 @@
 # Öğrenilenler
 
+- 01.12.2026 FerroShop: Bash baştan/sonradan reddedildi (don't ask mode); kelime sayısı elle tahmin (~1250 / ~400). icerik-plani.md'deki 4 FerroShop brief'i de kullanıldı; konu katalogdan seçildi (robinet dublu serviciu / perlatörlü servis musluğu). Katalogda dökme demir '1*3/4' ürününün adı ile açıklaması çelişiyor (giriş 3/4", stuț 1"): yazıda uyarı verildi. Fontă ve ceramic modellerde sıcaklık katalogda yok: "nespecificată" yazıldı. SEO Uzmanı'ndan yeni FerroShop brief'i iste. Sıra: FerroShop 30'unda WordPress → 2 Aralık WordPress; 1 Aralık Blogger yazıldı.
+
 - 25.11.2026 patron kuralları: bloglarda fiyat yok (RON/lei/€ hiç), site adı düz metin "Unde găsești" paragrafında, Blogger/WordPress ≥900, Tumblr ≥300 kelime. Sabahki 640 ve 170 kelimelik taslaklar bu yüzden iptal edildi.
 - Taslak .md dosyası sadece özet olmasın; onaylar/ JSON'u silinirse metin kaybolur. Önce onaylar/ dosyasının varlığını kontrol et. Bash yetkisi bazen reddedilir: kelime sayısını elle tahmin et, payı bol bırak.
 - Bağlantı hatası/yanlış bloga giden yazı: onaylı metni değiştirmeden yeniden sun; taslaklar/*.html tam metni saklar.

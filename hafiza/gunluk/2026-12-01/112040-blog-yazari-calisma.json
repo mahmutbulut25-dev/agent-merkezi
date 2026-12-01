@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-01 11:20",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 278,
+  "rapor": "Editörün işaret ettiği iki sorunu da düzelttim. Dosya adı aynı: `ferroshop-tumblr-robinet-serviciu-perlator.json`.\n\n- **Katalogda olmayan bilgi:** \"Cartuș ceramic față de alte mecanisme\" bölümünü yeniden yazdım. Bilyeli vana için \"90° dönüş\" ve ventilli vana için \"rozetle kademeli ayar\" cümleleri çıktı. Başlık \"De ce contează cartușul ceramic\" oldu. Bölümde artık yalnızca kataloğun EL-052 için söylediği var: kayar hareket ve sızdırmaz kapanma.\n- **Dilbilgisi:** \"Unde găsești\" cümlesi şimdi \"Robinetul de serviciu de 1/2\" cu perlator îl găsești pe FerroShop.ro…\" diye başlıyor.\n- **Neyi güncelledim:** Onay JSON'unu ve HTML taslağını. Başka dosyaya dokunmadım.\n- **Doğrulama:** Düzeltilmiş metni yeniden okumadım. Edit araçları dosyaların güncellendiğini bildirdi.\n- **Kurallar:** Fiyat yok, mağaza linki yok. FerroShop.ro düz metin olarak geçiyor.\n- **Bilinen sınır:** Düzeltme turu mesajı \"Cartuș ceramic\" bölümünün ardından yarıda kesilmişti. İkinci maddenin sonunu göremedim, yalnızca görünen iki noktayı düzelttim. Editör başka bir madde de bildirdiyse bir sonraki turda iletilmesi gerekir.",
+  "onaylar": [
+    "FerroShop · Blogger · Bahçe musluğu (dublu serviciu): bilyalı, ventilli, seramik kartuşlu nasıl seçilir [34c97a94]",
+    "FerroShop · Tumblr · Perlatörlü servis musluğu: perlatör ne işe yarar, takmadan önce ne kontrol edilir [dbcfb16b]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
