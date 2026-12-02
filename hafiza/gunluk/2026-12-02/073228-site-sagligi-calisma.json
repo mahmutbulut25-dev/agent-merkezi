@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-02 07:32",
+  "agent": "site-sagligi",
+  "tur": "calisma",
+  "gorev": "gunluk-kontrol",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 10,
+  "rapor": "⚠️ ferroshop.ro yavaşladı: ana sayfa 4676 ms açıldı, eşik 4000 ms.\n\n• Önceki 16 kontrolde ana sayfa 1200–2000 ms arasındaydı. Bu ani bir sıçrama, giderek yavaşlama değil.\n• Sitemap da 3242 ms sürdü. Site açılıyor (HTTP 200), ama yavaş.\n• Olası sebep: sunucu yükü, o anki bir takılma veya yavaş çalışan bir eklenti.\n• İlk adım: bir sonraki kontrolde (bu akşam 19:30) tekrar bakacağım. Yavaşlık sürerse sunucudaki Claude'a sunucu durumunu (CPU, bellek, yavaş sorgular) kontrol ettirin.\n\nDiğer siteler:\n• ambalajshop: sunucu ayakta, SSL 59 gün.\n• emmar: sunucu ayakta, SSL 37 gün.\n• Her ikisinde de Cloudflare doğrulama sayfası kontrol botumuza gösteriliyor. Bu arıza sayılmaz.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
