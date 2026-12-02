@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-12-02 10:34",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 234,
+  "rapor": "Emmar için 2 yazı onaya hazır (Blogger ve Tumblr). Hiçbiri henüz yayınlanmadı.\n\n1) Blogger: \"Pilli Noel ışıkları: perde mi, buz sarkıtı mı?\" (~1200 kelime)\n- Katalog verisiyle iki model karşılaştırılıyor: 2×2 m perde (200 LED) ve 1,8×1 m buz sarkıtı (144 LED).\n- Yazıda şunlar var: pencereye mi duvara mı uygun olduğu, IP44'ün anlamı, 3×AA pil tablosu, montaj adımları ve SSS.\n- Marka adı Emmar.ro \"Unde găsești\" paragrafında ve imza satırında geçiyor. Fiyat ve link yok.\n\n2) Tumblr: \"LED mum 5×11 cm mi, 3,8×4 cm pastil mi?\" (~400 kelime)\n- Karşılaştırma tablosu, hangi yere hangisi uygun, 20 kişilik masa için basit hesap ve teslimde kontrol listesi var.\n- Fiyat ve link yok. Katalogda pil ömrü yazmıyor, yazıda da yazmıyor.\n\n⚠️ Üç eksik var:\n- Kelime sayılarını elle tahmin ettim, çünkü Bash bu çalışmada reddedildi. Bekçi sayacı 900'ün altında çıkarsa Blogger yazısına bölüm eklerim.\n- IP44 açıklamasını (IEC 60529) web'den doğrulamadım, genel bilgi olarak yazdım.\n- SEO Uzmanı'nın planında Emmar brief'i yok, konuları ürün verisinden seçtim. Yeni Emmar brief'i gerekiyor.\n\nDosyalar: `calisma/cikti/onaylar/emmar-blogger-lumini-craciun-baterii.json` ve `emmar-tumblr-lumanari-led.json`. Tam metinler `hafiza/blog-yazari/taslaklar/` altında.\n\nKarar: İki yazıyı onaylıyor musun?",
+  "onaylar": [
+    "Emmar · Blogger · Pilli Noel ışıkları: perde mi, buz sarkıtı mı (2 × 2 m / 1,8 × 1 m) [04070fb8]",
+    "Emmar · Tumblr · LED mum: 5×11 cm mi, 3,8×4 cm pastil mi [000f1d1d]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
