@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-12-02 07:07",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 190,
+  "rapor": "⚠️ Search Console hâlâ bağlı değil. Sıralama ve tıklama ölçülemiyor; pizza deneyi de bu yüzden başlayamadı.\n\nBugün 77 yeni arama geldi (AmbalajShop 30, Emmar 46, Ferroshop 1). En güçlü iki talep için sayfa metni hazırlayıp onaya sundum.\n\n📦 AmbalajShop: \"boluri supa / ieftine / pentru supă / pentru salată\" (çorba ve salata kâsesi) talebi geldi. Aramada tek kullanımlık kâseye ayrılmış yerli bir kategori sayfası görmedim. Rakip Snick bir haber sitesindeki tanıtım yazısıyla çıkıyor. Boluri sayfası için title, giriş metni ve SSS onayda.\n🎂 Emmar: \"lumanari tort pret / spiralate / aurii\" (doğum günü pasta mumu) için 18 yeni arama var. Aramada sadece eMAG, Action ve Okazii'nin tekli ilanları çıkıyor; paket satan yerli bir sayfa görmedim. Bizde 170'ten fazla ürün var. Kategori metni ve SSS onayda; müşterinin fiyatı tek mum fiyatı sanmaması için \"fiyat paket fiyatıdır\" cümlesi de içinde.\n🎈 Emmar: \"baloane personalizate\" (isim, logo veya fotoğraf baskılı balon) için 16 yeni arama geldi; aynı talep geçen hafta hediye poşetinde de görüldü. Bu ürün bizde yok, satış fırsatı olabilir.\n🔧 Ferroshop: sadece 1 yeni kelime var. Arama önerilerini toplayan betiğe verilen başlangıç kelimeleri 4 gündür yeni sonuç getirmiyor; yazılımcı yenilerini eklemeli (robinet, teava ppr, dibluri…).\n🍕 Pizza: bugün yeni kelime gelmedi. Onaylanan pizza sayfası ve başlıklar sitede uygulandı mı, teyit bekleniyor.\n\nBugünün 3 işi:\n1. Patron: 2 onayı incelesin (Boluri sayfası, pasta mumu sayfası).\n2. Yazılımcı: pizza onaylarının uygulanıp uygulanmadığını teyit etsin ve Ferroshop başlangıç kelimelerini yenilesin.\n3. Blog Yazarı: 9 açık brief bekliyor; önce çorba ve pizza yazıları.\n\n❓ Logolu pizza kutusu için teslim süresi, baskı renk sayısı ve en az sipariş adedi (500/1000) bilgisini ne zaman verebilirsiniz? Bu bilgiler gelmeden en değerli pizza sayfasının metnini yazamıyorum.",
+  "onaylar": [
+    "AmbalajShop: 'Boluri' (çorba/salata kâsesi) kategorisine title + giriş metni + SSS [9e6a37d5]",
+    "Emmar: 'Lumânări și decor pentru tort' (doğum günü mumu) kategorisine title + giriş metni + SSS [3fb3e61d]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}

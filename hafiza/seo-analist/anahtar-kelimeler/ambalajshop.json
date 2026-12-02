@@ -3036,8 +3036,8 @@
 "tavi si forme de copt": {
 "kelime": "tavi si forme de copt",
 "ilk": "2026-11-29",
-"son": "2026-12-01",
-"gorulme": 3,
+"son": "2026-12-02",
+"gorulme": 4,
 "niyet": [
 "genel"
 ],
@@ -3047,8 +3047,8 @@
 "suport hartie igienica si prosoape": {
 "kelime": "suport hartie igienica si prosoape",
 "ilk": "2026-11-30",
-"son": "2026-12-01",
-"gorulme": 2,
+"son": "2026-12-02",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -3080,8 +3080,8 @@
 "sacose si pungi": {
 "kelime": "sacose si pungi",
 "ilk": "2026-12-01",
-"son": "2026-12-01",
-"gorulme": 1,
+"son": "2026-12-02",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -3091,10 +3091,340 @@
 "pack wise srl sacose si pungi biodegradabile": {
 "kelime": "pack wise srl sacose si pungi biodegradabile",
 "ilk": "2026-12-01",
-"son": "2026-12-01",
+"son": "2026-12-02",
+"gorulme": 2,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri supa": {
+"kelime": "boluri supa",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
 "gorulme": 1,
 "niyet": [
 "genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"boluri ciorba": {
+"kelime": "boluri ciorba",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri": {
+"kelime": "boluri",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"boluri sticla": {
+"kelime": "boluri sticla",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri supa pepco": {
+"kelime": "boluri supa pepco",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri pisici": {
+"kelime": "boluri pisici",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri tibetane": {
+"kelime": "boluri tibetane",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri plastic": {
+"kelime": "boluri plastic",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri inox": {
+"kelime": "boluri inox",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri supa jumbo": {
+"kelime": "boluri supa jumbo",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri pret": {
+"kelime": "boluri pret",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"boluri tibetane pret": {
+"kelime": "boluri tibetane pret",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri ieftine": {
+"kelime": "boluri ieftine",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"boluri supa ieftine": {
+"kelime": "boluri supa ieftine",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"boluri ceramica ieftine": {
+"kelime": "boluri ceramica ieftine",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri portelan ieftine": {
+"kelime": "boluri portelan ieftine",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri ciorba ieftine": {
+"kelime": "boluri ciorba ieftine",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri sticla ieftine": {
+"kelime": "boluri sticla ieftine",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri plastic ieftine": {
+"kelime": "boluri plastic ieftine",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri pentru pisici": {
+"kelime": "boluri pentru pisici",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri pentru ciorba": {
+"kelime": "boluri pentru ciorba",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri pentru salata": {
+"kelime": "boluri pentru salata",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"boluri pentru caini": {
+"kelime": "boluri pentru caini",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri pentru supa": {
+"kelime": "boluri pentru supă",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"boluri pentru bomboane": {
+"kelime": "boluri pentru bomboane",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri pentru sosuri": {
+"kelime": "boluri pentru sosuri",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri pentru alune": {
+"kelime": "boluri pentru alune",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri pentru paste": {
+"kelime": "boluri pentru paste",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri pentru air fryer": {
+"kelime": "boluri pentru air fryer",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ce sunt bolurile tibetane": {
+"kelime": "ce sunt bolurile tibetane",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"bilgi"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false

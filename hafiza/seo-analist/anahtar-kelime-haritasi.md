@@ -102,3 +102,15 @@ NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-ço
 | sisteme fixare panouri fotovoltaice / solare / tevi / cabluri / rigips / sticla | ferroshop | genel | kısmi; fotovoltaik montaj ürünü doğrulanmadı · rigips → dibluri rigips brief'i (24.11) | izle | 2026-12-01 |
 | caserole pentru microunde | ambalajshop | genel | kısmi; mikrodalga uygunluğu katalogda yazmıyor → DOĞRULANAMADI, iddia etme | izle (veri patrondan) | 2026-12-01 |
 | caserole personalizate / unde gasesc caserole unica folosinta | ambalajshop | özel/genel | "unde gasesc" → Caserole kategori (yan kelime); personalizate → ÜRÜN YOK | eşlendi / ürün fırsatı | 2026-11-29 |
+| boluri supa / boluri pentru supă / boluri supa ieftine / boluri pret / boluri ieftine (02.12) | ambalajshop | satın alma | "Boluri" kategori — ANA kelime "boluri pentru supă și salată" | title+giriş+SSS onayda 02.12 | 2026-12-02 |
+| boluri ciorba / boluri pentru ciorba / ciorba ieftine | ambalajshop | genel | "Boluri" kategori (yan kelime; matcher "kısmi" dedi ama çorba kâsesi VAR) + çorba bilgi yazısı (brief 28.11) | eşlendi | 2026-12-02 |
+| boluri pentru salata | ambalajshop | genel | "Boluri" kategori + https://ambalajshop.ro/urun/bol-salata-550-ml-carton-fresh-salad-bEpit | eşlendi | 2026-12-02 |
+| boluri sticla/inox/ceramica/portelan/plastic/pisici/caini/tibetane/air fryer/pepco | ambalajshop | — | ev tipi / hedef dışı → YOK SAY | yok say | 2026-12-02 |
+| lumanari tort / lumanari pentru tort / lumanari tort pret (02.12) | emmar | satın alma | "Lumânări și decor pentru tort" ana kategori — ANA kelime "lumânări pentru tort la pachet" | title+giriş+SSS onayda 02.12 | 2026-12-02 |
+| lumanari tort spirala / pentru tort spiralate | emmar | genel | Lumânări și decor pentru tort > Seturi de lumânări pentru tort (ör. https://emmar.ro/produs/set-10-lumanari-spiralate-pentru-tort-aurii-14-cm-pachet-12-seturi-120-buc) | eşlendi | 2026-12-02 |
+| lumanari tort aurii / lumanari tort cifre (yan) | emmar | genel | "Lumânări cu cifre" alt kategori (yan kelime; ana: lumanari cifre pret 24.11) | eşlendi | 2026-12-02 |
+| lumanari tort care nu se sting / jumbo / ondulate / nunta | emmar | bilgi/genel | ÜRÜN doğrulanmadı → iddia yok | izle | 2026-12-02 |
+| lumanari tort pepco/carrefour/kaufland/dm/linella/chisinau/md | emmar | — | rakip mağaza / Moldova → YOK SAY | yok say | 2026-12-02 |
+| baloane bucuresti / magazin baloane bucuresti / aranjamente baloane bucuresti | emmar | yerel | Baloane ana kategori (yan kelime; FİZİKSEL MAĞAZA / aranjman hizmeti iddiası YOK) | eşlendi | 2026-12-02 |
+| baloane personalizate cu nume/logo/poza + şehirler | emmar | özel | ÜRÜN YOK (16 yeni öneri 02.12 → rakip boşluğu #17'ye eklendi) | ürün fırsatı | 2026-12-02 |
+| fiting alama | ferroshop | genel | "Fiting alamă" kategori (URL teyit) | eşlendi | 2026-12-02 |

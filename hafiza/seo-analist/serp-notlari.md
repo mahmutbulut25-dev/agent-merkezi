@@ -2,6 +2,13 @@
 Not: WebSearch sonuçları Google'ın birebir sıralaması DEĞİL; "arama sonuçlarında görülen" olarak okunmalı.
 Not (30.11): arama aracı ABD'den arıyor → yabancı siteler (walmart, droppe, takeaware) şişiyor; Romanya'daki gerçek SERP farklı olabilir. Karar için GSC şart.
 
+## 2026-12-02 — "lumanari tort pret pachet en gros" (emmar)
+Görülen: eMAG ürün sayfaları (12'li spiral set ≈20,39 lei; tek rakam mumu Amscan ≈7–9 lei), Okazii (5'li set ≈12,67 lei), Action (4,59 RON/buc), Hornbach, Dedeman ve Altex genel "lumânări și candele" kategorileri, price.ro. Hepsi PERAKENDE / tekli; "la pachet / en-gros" konumlu yerli sayfa GÖRÜLMEDİ (Baloane, Pungi cadou ile aynı desen).
+Kazanmak için: "Lumânări și decor pentru tort" kategori sayfası title'ında "la pachet" + "prețul e pe pachet" + "24 × aceeași cifră" netliği + SSS (onay emmar-lumanari-tort-kategori-metni 02.12). Ürün başlıkları zaten iyi (boy + paket adedi + "24 × cifra") → dokunma. Fiyat karşılaştırması müşteri metnine YAZILMAZ.
+## 2026-12-02 — "boluri supa unica folosinta cu capac ieftine" (ambalajshop)
+Görülen: financiarul.ro'da Snick Ambalaje tanıtım/advertorial yazısı ("boluri supă plastic"), Shein "Disposable bowls", eMAG boluri kategorileri (çoğu SERAMİK/ev tipi, kapaklı seramik çorba kâsesi), Altex boluri. Tek kullanımlık çorba kâsesine ayrılmış yerli kategori sayfası görülmedi.
+Kazanmak için: "Boluri" kategori sayfası (title "Boluri pentru supă și salată, de unică folosință") + kapak dahil mi / set adedi tablosu + SSS (onay ambalajshop-boluri-kategori-metni 02.12). Snick üçüncü taraf yazıyla görünüyor → bizim de link-firsatlari'nda "gerçek veriyle basın/rehber yazısı" fırsatı (sponsorlu yazı = para → önerilmez).
+
 ## 2026-12-01 — "baloane en gros ieftine pachet" (emmar)
 Görülen: Sezamo/Partycenter (20'li set ≈17,59 RON), Shein (62'li ≈21,84 lei), eMAG satıcı vitrinleri (100'lü lateks ≈128,94 lei), Trendyol (50'li ≈39,90 lei), Action (25'li lateks 4,95 RON), Okazii. Sayfa tipi: pazar yeri vitrini + perakende ürün sayfası; "en gros / la pachet / pentru revânzare" diye konumlanan yerli toptan sayfası GÖRÜLMEDİ.
 Kazanmak için: Baloane kategori sayfası title'ında "la pachet, en-gros" + "preț pe pachet" netliği + alt tiplere (cifre, latex, jumbo, arcade) link + SSS → onay emmar-baloane-kategori-metni (01.12). Action'la ucuz lateks fiyatında yarışma; çeşit (cifre 100 cm, seturi arcade) ve paket öne.

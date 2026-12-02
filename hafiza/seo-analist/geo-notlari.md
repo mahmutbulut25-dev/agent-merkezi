@@ -47,4 +47,8 @@ GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5-10 ☐. Sıradaki: madde 5
 - Onaya sunuldu: Emmar Crăciun ana kategori (SSS: en-gros/paket, exterior IP44, geam, masă) ve AmbalajShop Tacâmuri (SSS: AB plastik yasağı 2019/904, set adetleri, livrare seti, pungi). Öncekiler: AmbalajShop cutii tort ☑ onaylandı, personalizate ☑ onaylandı.
 - Alıntılanabilirlik ilkesi: her SSS cevabı ilk cümlede net + sayı/birim (buc, cm, IP44); fiyat yok (değişken).
 - Kalan madde 5 işleri: Ferroshop "Sisteme fixare" (dübel duvar tipi verisi bekleniyor), AmbalajShop "Pahare" (oz↔ml tablosu), Emmar "Lumânări cu cifre".
+## 2026-12-02 — Madde 5 devam: 2 yeni kategori SSS onayda
+- Emmar "Lumânări și decor pentru tort" (eğitimdeki "Lumânări cu cifre" bekleyen işi kapandı; SSS: preț pe pachet, aynı cifră/paket, boylar 4,8–19 cm, suport) ve AmbalajShop "Boluri" (SSS: çorba için hangi kâse, kapak dahil mi, set adedi, salata).
+- GEO testinde Emmar #4 "unde găsesc lumânări cu cifre pentru tort" 30.11'de 0 (shein, sezamo) → 07.12 pazartesi testinde ilk karşılaştırma (sayfa uygulanmış olursa).
+- Kalan madde 5: Ferroshop "Sisteme fixare", AmbalajShop "Pahare" (oz↔ml).
 GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5 ◐ · 6-10 ☐. Sıradaki: madde 6 (SSS sayfası) — onaylanan kategori SSS'lerini tek sayfada toplamak. (kategori rehber + SSS; tort ve personalizate onayları buna da sayılır; sırada Ferroshop "Sisteme fixare").
