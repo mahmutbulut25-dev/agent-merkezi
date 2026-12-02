@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-12-02 11:19",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 190,
+  "rapor": "FerroShop için 2 yazıyı onaya sundum, ikisi de hazır.\n\n- **WordPress (baiesibucatarie):** \"Çamaşır makinesi su giriş hortumu: 2, 3, 4 veya 5 m nasıl seçilir?\"\n  - Gerçek mesafe nasıl ölçülür, 3/4\" FI-FI bağlantı ne demek, giriş ile tahliye hortumu farkı, 50°C sınırı, montaj adımları, sık hatalar ve 4 soruluk SSS var.\n  - Yaklaşık 1250 kelime.\n- **Tumblr (sfatul-instalatorului):** \"Tahliye hortumu: genişleyen 1–3 m mi, sabit 2 m mi?\"\n  - Karşılaştırma tablosu, ne zaman hangisi, 3 kontrol ve basit bir örnek var.\n  - Yaklaşık 450 kelime.\n\n- **Kelime sayıları:** Bash izni reddedildiği için kelime sayılarını sayamadım, tahmin ettim. Sistemin alt sınırları Blogger/WordPress için 900, Tumblr için 300. İkisi de bunun üzerinde görünüyor.\n- **Veriler:** Boy ve çap bilgileri katalogdan (giriş hortumu 2/3/4/5 m, 3/4\", PVC; tahliye 18/22 ve 19/22 mm). Katalogdaki basınç değerleri birbiriyle çelişiyordu, yazmadım.\n- **Kurallar:** İki yazıda da fiyat ve mağaza linki yok. FerroShop.ro sadece \"Unde găsești\" paragrafında ve imza satırında düz metin olarak geçiyor.\n- **Sıra:** Dünkü yazı Blogger'dandı, bugün WordPress sırasıydı. Üçü de bağlı ve günlük sınırın altında.\n- **Kayıt:** `yazilanlar.jsonl` güncellendi, taslaklar `taslaklar/` altında. Bekleyen SEO brief'lerinden bugünkü blog konularına uyan yoktu, konuyu katalogdaki ürünlerden seçtim.\n\nKarar: İki yazıyı onaylıyor musun, yoksa düzeltme notun var mı?",
+  "onaylar": [
+    "FerroShop · Tumblr · Makine tahliye hortumu: genişleyen 1-3 m mi, sabit 2 m mi [1dfc978c]",
+    "FerroShop · WordPress · Çamaşır makinesi giriş hortumu: 2/3/4/5 m nasıl seçilir [365a4864]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
