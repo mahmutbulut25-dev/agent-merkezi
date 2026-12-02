@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-02 10:04",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 225,
+  "rapor": "✅ AmbalajShop Tumblr yumurta kutusu yazısını düzelttim; yeniden onayınıza hazır.\n\n- Hata: \"Ce verifici la comandă\" listesinde haftalık paketi 100'e bölmek haftada kaç set gittiğini verir, toplam seti vermez. Şimdi haftalık paketi 4 ile çarpıp aylık toplamı buluyor, 100'e bölüyor ve yukarı yuvarlıyor. SSS'deki cevap zaten aylık paket sayısını 100'e bölüp yukarı yuvarlamayı söylüyordu, ona dokunmadım.\n- Hesap örneği: \"40 pachete pe săptămână × 4 săptămâni = 160 de caserole, deci două seturi (200 de bucăți)\" olarak açıkça yazıldı. Aylık hesap 4 hafta üzerinden yapıldığı da belirtildi.\n- Türkçe özet de buna göre güncellendi: \"haftada 40 paket × 4 hafta = 160 kutu → 2 set\".\n- Güncellenen dosyalar: onay JSON'u ve `.html` taslağı. Başka dosyaya dokunmadım.\n- Fiyat ve mağaza linki yok, site adı düz metin. Metin ilk haline göre biraz uzadı, ama Tumblr'ın 300-600 kelime sınırının içinde.\n- Doğrulamayı Bash olmadan yaptım. İzin reddedildiği için düzenlemeleri tek tek Edit ile uyguladım ve JSON'u ayrıca çalıştırıp denemedim.",
+  "onaylar": [
+    "AmbalajShop · Blogger · TUK kraft yemek tepsisi: 500/750/1200/2100 cc nasıl seçilir [a6f49597]",
+    "AmbalajShop · Tumblr · Yumurta kutusu: 10, 12 veya 15'lik hangisi, kaç set gerekir [2e96f2d4]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
