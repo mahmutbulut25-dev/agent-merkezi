@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-02 08:31",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "brifing",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 23,
+  "rapor": "⚠️ 2 konu dikkat istiyor\n\n⚠️ Sorunlar\n• Ferroshop yavaşladı: ana sayfa 4676 ms açıldı, eşik 4000 ms. Önceki kontrollerde 1200–2000 ms'ydi, yani ani bir sıçrama. Site açılıyor. Site Sağlığı 19:30'da tekrar bakacak. Yavaşlık sürerse sunucudaki Claude'a CPU, bellek ve yavaş sorgu kontrolü yaptırmanızı öneririm.\n• Search Console hâlâ bağlı değil. Sıralama ve tıklama ölçülemiyor, pizza deneyi başlayamadı.\n\n⏳ Onay bekleyenler: 2 (en eskisi yaklaşık 1,5 saattir bekliyor)\n• AmbalajShop: Boluri (çorba/salata kâsesi) kategori metni\n• Emmar: doğum günü mumu kategori metni\n\n📋 Dün yapılanlar\n• SEO: 77 yeni arama çıkardı, 2 sayfa metnini onaya sundu.\n• Sosyal Medya: 3 paylaşım taslağı hazırladı (AmbalajShop, Emmar, Ferroshop).\n• Blog Yazarı: Ferroshop için 2 yazıyı düzeltti, onay için sundu.\n• Rakip Takip: Snick, Evopack, BraziPremium, Romstal, Evamar ve La Habibi için 0 sayfa okundu. Bu sitelerdeki değişiklikler doğrulanamadı.\n• Site Sağlığı: akşam kontrolü temizdi.\n\n📅 Bugünün planı\n• 08:45 Sosyal Medya taslakları\n• 10:00 / 10:30 / 11:15 Blog Yazarı (AmbalajShop, Emmar, Ferroshop)\n• 19:30 Site Sağlığı kontrolü\n• Rakip Takip bugün çalışmıyor (salı ve cuma çalışır).\n\n❓ Blog Yazarı'nın onaylı ilk haftası bugün bitiyor. Tam otomatiğe geçirelim mi, yoksa onaylı devam mı? Rakip Takip'i de şimdi yeniden taratmamı ister misiniz?",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
