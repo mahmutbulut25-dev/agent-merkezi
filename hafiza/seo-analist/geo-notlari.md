@@ -51,4 +51,7 @@ GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5-10 ☐. Sıradaki: madde 5
 - Emmar "Lumânări și decor pentru tort" (eğitimdeki "Lumânări cu cifre" bekleyen işi kapandı; SSS: preț pe pachet, aynı cifră/paket, boylar 4,8–19 cm, suport) ve AmbalajShop "Boluri" (SSS: çorba için hangi kâse, kapak dahil mi, set adedi, salata).
 - GEO testinde Emmar #4 "unde găsesc lumânări cu cifre pentru tort" 30.11'de 0 (shein, sezamo) → 07.12 pazartesi testinde ilk karşılaştırma (sayfa uygulanmış olursa).
 - Kalan madde 5: Ferroshop "Sisteme fixare", AmbalajShop "Pahare" (oz↔ml).
-GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5 ◐ · 6-10 ☐. Sıradaki: madde 6 (SSS sayfası) — onaylanan kategori SSS'lerini tek sayfada toplamak. (kategori rehber + SSS; tort ve personalizate onayları buna da sayılır; sırada Ferroshop "Sisteme fixare").
+## 2026-12-03 — Madde 5: Emmar "Decor și masă de petrecere" SSS onayda (9. kategori SSS); madde 6 hazırlık
+- Madde 6 planı (SSS sayfası, marka başına "Întrebări frecvente"): sadece CANLIYA ALINMIŞ kategori SSS'leri toplanır (sayfada görünmeyen soruya FAQPage şeması yasak). Kaynak onaylar: AmbalajShop → cutii tort, personalizate, caserole, tacâmuri, cutii pizza, boluri; Emmar → Crăciun, globuri, pungi cadou, baloane, lumânări tort, decor petrecere. Engel: hiçbirinin canlıya alındığı teyit edilmedi (katalog başlıkları değişmemiş). Uygulama teyidi gelince taslak onaya.
+GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5 ◐ · 6 ◐ (hazırlık) · 7-10 ☐.
+(eski) Sıradaki: madde 6 (SSS sayfası) — onaylanan kategori SSS'lerini tek sayfada toplamak. (kategori rehber + SSS; tort ve personalizate onayları buna da sayılır; sırada Ferroshop "Sisteme fixare").

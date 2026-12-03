@@ -82,6 +82,15 @@ Kazanmak için: Romence, net bir logolu kutu sayfası: ölçü (32×32 natur/alb
 Görülen: Action (tekli poşet 2,99–4,95 lei, çok sayıda ürün URL'si), Hornbach (tekli L 32×26×13), eMAG (24'lük set ~187 lei, 12'lik KUKARTKA ~78 lei) — hepsi perakende/tekli; "la pachet/en gros" konumlu sayfa yok.
 Kazanmak için: globuri ile aynı formül — "la pachet, preț pe pachet" + ölçü aralığı + şişe poşeti + Moș Nicolae (6.12) zamanlaması. Alt kategori metni onayda. Fiyat karşılaştırması YAZMA.
 
+## 2026-12-03 — "cutii pizza 40x40 cm pret 50 buc" (ambalajshop, pizza kümesi)
+Görülen: eMAG satıcı vitrinleri (arama özetinde "Cutie de pizza alb 40 cm 50 buc" ≈247 lei — liste sayfası, fiyat değişebilir, ürün sayfası DOĞRULANMADI), yabancı toptancılar (Droppe/Noipack, Telecajas ES, CSJ FR, Skroutz), Shein, Glovo. Yerli niş ambalajcı yine YOK.
+Bizde (katalog 03.12): Urban 40 cm albă 40×40×3,5, 50 buc = 78,06 RON (TVA inclus) ≈1,56 RON/buc; 45 cm 95,58; 50 cm 118,16; 60×40 132,05 (hepsi 50 buc).
+Kazanmak için: sayfanın bu fiyatı/adeti Google'a ve yapay zekâya NET göstermesi — ürün başlığı hâlâ "Cutie Pizza Urban Albă / Natur — 25 CM Alba…" (30.11 onayı uygulanmamış) → 40 cm araması 25 cm'lik başlığa düşüyor. Merkez sayfadaki ölçü tablosuna "buc/set" zaten var; Merchant feed'de 40 cm varyantının ayrı başlıkla gitmesi (ör. "Cutii pizza albe 40×40 cm – 50 buc") en hızlı kazanç. Rakibi kötüleyen fiyat karşılaştırması YAZILMAZ.
+
+## 2026-12-03 — "decoratiuni petrecere ieftine la multi ani ghirlanda pachet" (emmar)
+Görülen: Action (ghirlande ürün sayfaları + "Baloane & ghirlande" kategori), çok sayıda eMAG satıcı vitrini, Okazii "decoratiuni-petreceri" kategorisi, Shein. Hepsi tekli/perakende; "la pachet / en-gros" konumlu yerli sayfa görülmedi.
+Kazanmak için: Emmar "Decor și masă de petrecere" kategorisine "la pachet, preț pe pachet" + ürün tipleri (ghirlande 3 m, perdele 100×200, coifuri 15–34 cm) + SSS (Revelion, majorat 18, 40/50 ani → cifre) — onay 03.12. Okazii/Action'ın gücü kategori sayfası; biz de kategori sayfasıyla yarışırız.
+
 ## 2026-11-28 — "globuri craciun en gros set ieftine" (emmar)
 Görülen: Action (100 plastik top 89,95 lei, 60 cam 49,95 lei, 30'lu 25,95 lei), eMAG (36'lı set ~130 lei), Altex (30'lu ~44 lei). Hepsi perakende; "en gros/la pachet" konumlu satıcı görülmedi.
 Kazanmak için: fiyatla değil konumla — "la pachet, preț pe pachet, pentru magazine/birouri" + çeşit (253 ürün). Alt kategori title/giriş onayda. Fiyat karşılaştırması YAZMA (Action seti daha ucuz görünebilir).

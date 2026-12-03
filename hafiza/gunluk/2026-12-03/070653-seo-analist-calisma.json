@@ -1,0 +1,18 @@
+{
+  "zaman": "2026-12-03 07:06",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 177,
+  "rapor": "⚠️ Onaylanan pizza düzeltmeleri hâlâ sitede görünmüyor. Bugünkü ürün verisinde 40 cm pizza kutusunun başlığı hâlâ eski haliyle duruyor: \"Cutie Pizza Urban Albă / Natur — 25 CM Alba…\". 30.11'de onaylanan başlık düzeltmesi uygulanmamış. 29.11'de onaylanan \"Cutii pizza\" sayfasının uygulandığı da teyit edilmedi.\n\nÖzet: Pizza kutusu kelimeleri bugün ilk kez toplu geldi, Emmar'a 1 onay hazırladım, Ferroshop'ta yeni kelime yok.\n\n🍕 AmbalajShop (pizza, öncelik 1): 14 pizza kutusu araması geldi (40x40, 40 cm, 60x40, ieftine = ucuz, personalizate = logolu). Google'da yerli ambalajcı çıkmıyor; eMAG satıcıları ve yabancı siteler var. eMAG'de 50'lik 40 cm kutu yaklaşık 247 lei görünüyor (ürün sayfasından doğrulamadım). Bizde aynı paket 78,06 RON (TVA dahil). Bu avantajı müşteri ancak başlık düzelince görür. 33x33 pizza kutumuz yok, o kelimeyi hedeflemiyoruz.\n\n🎉 Emmar: Yeni aramalar \"decoratiuni petrecere\" yani parti süsü (ieftine = ucuz, 40 ve 50 yaş). Google'da Action, eMAG ve Okazii çıkıyor, hepsi tek tek satıyor. Biz paketle satıyoruz ama kategori sayfamızda tanıtım metni yok. Kategori sayfası için başlık, tanıtım metni ve 5 soru-cevap hazırladım, onayda. Yılbaşı da kapsanıyor, 20.12'den önce sitede olmalı. \"Kişiye özel mum\" araması da geldi. Böylece kişiye özel baskı talebi 3 üründe görüldü (poşet, balon, mum); bu ürünü satmıyoruz.\n\n🔧 Ferroshop: 5. gün üst üste yeni kelime 0. Kelime araştırmasının başlangıç listesi tükendi ve değişmeden iş durur. Önerilen yeni kelimeler: robinet (musluk), teava ppr (PPR boru), dibluri (dübel), suruburi (vida), sifon.\n\n📉 Emmar'ın ürün sayısı 2649'dan 2181'e düştü. Neden düştüğünü bilmiyorum. Silinen sayfalar hata veriyorsa en yakın kategoriye yönlendirilmeli; yazılımcı baksın.\n\nBugünün 3 işi:\n1) Yazılımcı: onaylı pizza sayfası ve pizza başlıklarını siteye koysun.\n2) Patron: Emmar parti süsü onayına baksın.\n3) Yazılımcı: Ferroshop'un başlangıç kelimelerini değiştirsin.\n\nSearch Console bağlı olmadığı için sıra ve tıklama ölçülemedi.\n\nKarar: Onay",
+  "onaylar": [
+    "Emmar: 'Decor și masă de petrecere' (parti süsleri) kategorisine title + giriş metni + SSS (doğum günü + Revelion) [70ae9023]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}

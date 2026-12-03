@@ -114,3 +114,12 @@ NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-ço
 | baloane bucuresti / magazin baloane bucuresti / aranjamente baloane bucuresti | emmar | yerel | Baloane ana kategori (yan kelime; FİZİKSEL MAĞAZA / aranjman hizmeti iddiası YOK) | eşlendi | 2026-12-02 |
 | baloane personalizate cu nume/logo/poza + şehirler | emmar | özel | ÜRÜN YOK (16 yeni öneri 02.12 → rakip boşluğu #17'ye eklendi) | ürün fırsatı | 2026-12-02 |
 | fiting alama | ferroshop | genel | "Fiting alamă" kategori (URL teyit) | eşlendi | 2026-12-02 |
+| cutii pizza 40 cm / 40x40 (03.12) | ambalajshop | genel (satın alma) | "Cutii pizza" merkez sayfa (yan kelime; ayrı ölçü sayfası YOK — yamyamlaşma) + Urban 40 cm albă 50 buc https://ambalajshop.ro/urun/cutie-pizza-urban-25-cm-alba-pentru-servire-profesionala-6v7si | eşlendi | 2026-12-03 |
+| cutii pizza 60x40 / cutii pizza ieftine / cutii pentru pizza / cutii de carton pentru pizza (03.12) | ambalajshop | satın alma | "Cutii pizza" merkez sayfa (onaylı 29.11, uygulanma teyidi yok) | eşlendi | 2026-12-03 |
+| cutii pizza 33x33 | ambalajshop | genel | matcher "tam" dedi ama 33×33 PİZZA kutusu YOK (33×33 tort kutusu) → hedefleme | yok say | 2026-12-03 |
+| cutii pizza metro / selgros / chisinau | ambalajshop | — | mağaza adı / Moldova → YOK SAY (pizza-kume kuralı) | yok say | 2026-12-03 |
+| decoratiuni petrecere / pentru petrecere / ieftine (03.12) | emmar | satın alma | "Decor și masă de petrecere" ana kategori (URL teyit) — ANA kelime "decorațiuni de petrecere la pachet" | title+giriş+SSS onayda 03.12 | 2026-12-03 |
+| decoratiuni petrecere 1 an / 40 ani / 50 ani / adulti | emmar | genel | aynı kategori (yan kelime) + Baloane cu cifre; "40/50 ani" baskılı ürün YOK (matcher "tam" yanlış) → SSS'de rakamlı balon önerisi | eşlendi | 2026-12-03 |
+| decoratiuni petrecere copii / stitch / spiderman / minecraft / jumbo | emmar | genel | lisanslı karakter ürünü doğrulanmadı → hedefleme; "copii" → unicorn/dinozor/mașini coifuri (yan) | izle | 2026-12-03 |
+| lumanari tort bucuresti / personalizate (03.12) | emmar | yerel/özel | bucuresti → "Lumânări și decor pentru tort" (yan; fiziksel mağaza iddiası YOK); personalizate → ÜRÜN YOK (#17 sinyali, 3. kez) | eşlendi / ürün fırsatı | 2026-12-03 |
+| boluri personalizate / caini / pisici / bebelusi / diversificare | ambalajshop | — | ev tipi / evcil / bebek → YOK SAY | yok say | 2026-12-03 |
