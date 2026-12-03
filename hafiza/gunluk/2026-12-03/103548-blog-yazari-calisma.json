@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-03 10:35",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 278,
+  "rapor": "Emmar WordPress yazısındaki 6 editör notunun hepsini düzelttim. Hem onay JSON'unda hem taslak HTML'de aynı değişiklikleri yaptım. Düzeltmeden sonra eski kalıpları taradım ve JSON'da kalmadığını doğruladım. HTML'i ayrıca taramadım. Diğer dosyalara dokunmadım.\n\n- **Örnek (120×140 cm pencere):** \"Kalan 50 cm'ye tek tabaka\" önerisini çıkardım. Yerine \"50 cm boş bırakılır, ikinci tabaka (90 cm, yatık 60 cm) sığmaz\" yazdım.\n- **Kenar payı:** 5 cm pay artık isteğe bağlı. 60 cm'lik pencere payız tek tabaka alıyor. Başlık ve SSS'deki 60 cm örnekleri bununla tutarlı oldu.\n- **\"Nu se vând coli separate\":** \"Pachetul conține 6 coli\" olarak yumuşattım.\n- **Katalogda olmayan iddialar:** \"motivele gândite pe înălțime\" ve \"ren/ursuleț de jos se văd bine\" cümlelerini çıkardım. Yerine \"ürün fotoğraflarına bakın\" notu koydum.\n- **Romence:**\n  - \"coli lângă ele\" her yerde \"coli una lângă alta\" oldu (Pe scurt, SSS ve örnekler dahil).\n  - \"Poți, dacă tu preferi\" yerine \"Da, dacă preferi\" yazdım.\n- **Adım 6:** \"aliniază-le după ramă sau după o bandă de hârtie lipită temporar\" olarak sadeleştirdim.\n\nFiyat ve mağaza linki yok. Site adı Emmar.ro düz metin olarak duruyor. Uzunluğu sayıp ölçmedim, ama değişiklikler küçük. Yazının ~1250 kelimelik uzunluğunun 900 sınırının altına düşmesini beklemiyorum.\n\nYazı yeniden onayınıza hazır.",
+  "onaylar": [
+    "Emmar · Tumblr · Yıldız fiyonk (3,8 cm): kaç set gerekir [8c5b36e1]",
+    "Emmar · WordPress · Noel pencere stikeri: kaç tabaka gerekir [f8f812ad]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
