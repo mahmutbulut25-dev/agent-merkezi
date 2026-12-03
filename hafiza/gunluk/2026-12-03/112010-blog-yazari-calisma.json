@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-03 11:20",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 246,
+  "rapor": "Her iki FerroShop taslağında editörün işaret ettiği hataları düzelttim.\n\nBlogger yazısı (supapa de siguranță / supapa de sens):\n- Karşılaştırma tablosundaki \"Unde apare în ofertă\" satırı artık \"Dimensiuni în catalog\".\n- 2\" satırının kod sütununa katalogdaki kod olan RB-STT22 yazıldı.\n- Son satırdaki \"(NOVAPAK AMBALAJE SRL)\" silindi, satır \"Echipa FerroShop.ro · Actualizat: 3 decembrie 2026\" oldu. Editör bunu sadece Tumblr yazısı için söylemişti, ama kural aynı olduğu için Blogger yazısında da yaptım.\n\nTumblr yazısı (daldırma termostatı):\n- Son satırdaki şirket adı silindi, satır \"Echipa FerroShop.ro · Actualizat: 3 decembrie 2026\" oldu.\n- Malzeme satırının açıklaması \"Metal și plastic (conform fișei)\" yapıldı. Hangi parçanın hangi malzemeden olduğu katalogdan doğrulanamıyordu.\n- Cümle \"Termostatul de imersie îl găsești pe FerroShop.ro\" olarak düzeltildi.\n\nAynı değişiklikleri `hafiza/blog-yazari/taslaklar/` altındaki iki HTML taslağına da uyguladım. Onay JSON'ları ile taslaklar artık aynı metni taşıyor. Başka dosyaya dokunmadım.\n\nDüzeltilmiş iki yazı onay bekliyor. Onaylar mı, yoksa değiştirmemi istediğiniz bir yer var mı?",
+  "onaylar": [
+    "FerroShop · Blogger · Emniyet valfi mi, çek valf mi? Farkı ve montajı [c4b44715]",
+    "FerroShop · Tumblr · Daldırma termostatı: 10 cm kılıf, IP40, 0–90°C ne demek? [bb061d00]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
