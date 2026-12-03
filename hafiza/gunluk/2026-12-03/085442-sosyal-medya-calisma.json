@@ -1,0 +1,26 @@
+{
+  "zaman": "2026-12-03 08:54",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 147,
+  "rapor": "Ferroshop taslağını düzelttim, ama bekçiyi yeniden çalıştırıp doğrulayamadım. Bash iznim yok, bu yüzden yalnızca `ferroshop.json`'a baktım.\n\n⚠️ Bekçi `metin` içindeki \"12\" sayısını reddetmişti. Bu sayı \"RB-DF12MF\" ürün kodundan geliyordu. Katalogda kod yalnızca `ozellikler` içinde var, ürün başlığında ve açıklamada geçmiyor. Bu yüzden \"✅ Cod produs: RB-DF12MF\" satırını sildim.\n\n- Satırı Romence `eylem.metin` alanından, `icerik` içindeki Romence paylaşım bölümünden ve Türkçe çeviriden çıkardım.\n- Ürün, fiyat (17,99 RON, TVA inclus) ve görsel yazıları değişmedi.\n- `icerik` içindeki \"📋 ÜRÜN BİLGİSİ (TR)\" bölümünde ürün kodu duruyor. O bölüm paylaşıma girmiyor, yalnızca patron için.\n\nDüzeltme turunda başka marka için taslak hazırlamadım.",
+  "onaylar": [
+    "AmbalajShop · Cutie Pizza 32x32 cm imprimată Brașov, natur / albă, 100 buc/set [0d9f92f1]",
+    "Emmar · Set 8 fundițe stea pentru cadouri, mate, 3,8 cm, pachet 12 seturi [8b8e8066]",
+    "Ferroshop · Robinet mini 1/2 (RB-DF12MF) [f61637bb]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: ferroshop.json: metin: '12' sayısı ürün verisinde yok (uydurma ölçü/adet/fiyat olabilir)"
+  ],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=155sn deneme=2 gecti=False atlandi=None sorunlar=[\"Ürünün üzerindeki baskı gerçek fotoğraftan harf harf farklı: 'Gustul care te poartă mai departe' sloganında 'poartă' görselde 'poarta' (ă eksik) görünüyor.\", \"Üründeki Brașov damgasında 'TRADIȚIE ȘI EXPLORARE' yazısı küçük ve bozuk/okunaksız; ț/ș aksanları doğrulanamadı.\", \"Üründeki 'BRAȘOV' yazılarında (damga, tabela, tepedeki yazı) Ș harfinin doğru olduğu doğrulanamadı.\", \"Tabeladaki 'UN ORAȘ CU POVESTE' yazısında Ș aksanı yok veya okunmuyor (gerçekte 'ORAȘ').\", 'Ürün baskısı yeniden çizilmiş gibi: şehir sahnesi, k",
+    "görsel [emmar]: süre=69sn deneme=1 gecti=True atlandi=None sorunlar=[]",
+    "görsel [ferroshop]: süre=147sn deneme=2 gecti=False atlandi=None sorunlar=[\"Ürünün gövdesindeki baskı gerçek fotoğraftaki gibi değil. 'CE' işareti 'GE' gibi okunuyor, kutu içindeki rakamlar ('600') bozuk ve okunaksız. Uydurma ya da bozuk baskı sayılır.\", \"'Livrare rapidă în toată România' satırında 'România' yazısı beklenen 'România' ile birebir aynı mı doğrulanamadı. Görselde 'Românîa' gibi fazladan bir â/î okunuyor.\", 'Ürünün gövde oranı ve ağız yapısı gerçek fotoğrafa benziyor, ama baskı ayrıntıları aynı olmadığı için birebir aynı ürün olduğu doğrulanamadı.']"
+  ]
+}
