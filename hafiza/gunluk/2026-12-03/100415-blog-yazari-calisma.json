@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-12-03 10:04",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 198,
+  "rapor": "AmbalajShop için 2 taslak onaya sunuldu; yayın yok, onayını bekliyorlar.\n\n⚠️ Bash izni yarıda reddedildi. Kelime sayıları elle tahmin, Bekçi farklı sayarsa bölüm eklerim.\n\n1. WordPress, burger kutusu ölçü rehberi (~1150 kelime)\n- Başlık: \"Ce mărime de cutie de burger alegi: mică, medie, mare sau mare h11?\"\n- Katalogdaki gerçek ölçülerle tablo var: küçük 95×95×75, orta 117×106×89, büyük 130×130×95, büyük h11 130×130×110 ve menü kutusu 180×117×90 mm.\n- Burger ölçme adımları, örnek hesap, h11 farkı (15 mm), natur/Urban/siyah farkı ve aylık adet hesabı da yazıda.\n- Logolu kutuda yükseklik uyarısı var: 5 cm, standart büyükte 9,5 cm.\n- Bir de Regulamentul (CE) 1935/2004 atfı ve 5 soruluk SSS.\n- Fiyat ve link yok. AmbalajShop.ro sonda \"Unde găsești\" paragrafında ve imzada geçiyor.\n- 25 Kasım yazısında sadece logolu kutular vardı, bu yazı standart kutulara odaklanıyor.\n\n2. Tumblr, düz saplı kraft kâğıt çanta (~420 kelime)\n- 4 ölçü: natur 22×10×28, 28×17×29 ve 32×16×35 cm; Urban siyah saplı 26×17×29 cm. Set 250 adet.\n- Ölçü tablosu, nasıl seçilir, aylık adet hesabı ve kısa SSS var.\n- Katalog üç sayının sırasını (en/derinlik/yükseklik) yazmıyor. Yazıda \"ürün sayfasından kontrol et\" dedim.\n- Fiyat ve link yok.\n\nKayıtlar güncellendi. Yarın sıra Blogger'da. AmbalajShop için icerik-plani.md'de yeni brief kalmadı, SEO Uzmanı'ndan yeni brief lazım.\n\nİki taslağı da onaylıyor musun?",
+  "onaylar": [
+    "AmbalajShop · Tumblr · Kraft kâğıt çanta (düz saplı) hangi ölçü [0b941a38]",
+    "AmbalajShop · WordPress · Burger kutusu: hangi ölçüyü seçmeli [22d6d28a]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
