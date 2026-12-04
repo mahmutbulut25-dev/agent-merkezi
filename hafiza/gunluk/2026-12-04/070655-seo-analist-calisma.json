@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-12-04 07:06",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 179,
+  "rapor": "⚠️ 1) Onaylanan pizza düzeltmeleri sitede hâlâ yok: 4 Aralık katalogunda pizza kutusu başlığı eskisi gibi duruyor. Bu yüzden pizza kutusu deneyi başlayamıyor. 2) Ferroshop'ta 6 gündür yeni arama kelimesi gelmiyor; arama listesi değişmeden orada kelime araştırması duruyor. Search Console bağlı değil, sıralama ve tıklama ölçülemiyor.\n\nÖzet: Bugün iki yeni talep kümesi geldi (burger kutusu ve Noel ışıkları), ikisinin sayfa metnini onaya sundum.\n\nAmbalajShop:\n- Burger kutusu aramaları ilk kez geldi: cutii burger (burger kutusu), cutii meniu burger (menü kutusu), negre (siyah). Ürünlerin hepsi bizde var ama kategori sayfasında metin yok, ürün adları da çift yazılıyor.\n- Aramada yerli ambalajcı çıkmadı. eMAG'da 95×95×75 mm'lik 100 adetlik kutu yaklaşık 213 lei görünüyor (doğrulanmadı); bizde aynı ölçü 42,88 RON, KDV dahil.\n- Logolu pizza kutusu aramaları kalıcılaştı, bugün iki yeni öneri geldi.\n\nEmmar:\n- 21 yeni Noel ışığı araması geldi: instalatie craciun (Noel ışığı), exterior (dış mekân), solara (güneş enerjili), pentru brad (ağaç için).\n- Noel'e 3 hafta var, metin bu hafta yayına girmeli. \"100 m / 200 m\" diye arayanlar da var ama bizim en uzun ürünümüz 15 m; bunu sayfada açıkça söyledim ki yanlış ziyaretçi gelmesin.\n\nFerroshop:\n- 0 yeni kelime. Yazılımcı arama listesine şunları eklemeli: robinet (musluk), dibluri (dübel), suruburi (vida), sifon.\n\nBugünün 3 işi:\n1. Patron: iki onayı değerlendir (burger kutusu kategorisi; Noel ışıkları kategorisi, acil).\n2. Yazılımcı: onaylanmış pizza metinlerini ve başlıklarını uygulasın, uygulandığı tarihi bildirsin. Ferroshop arama listesini de güncellesin.\n3. Yazılımcı/patron: logolu burger kutusu ölçüsü katalogda \"9×9×4 cm\" yazıyor, standart kutu 95×95×75 mm. Doğrusu cm mi mm?\n\nLogolu pizza kutusu sayfası 5 gündür bekliyor: teslim süresi, baskı renk sayısı ve en az sipariş adedi (500/1000) bilgisini gönderebilir misiniz?",
+  "onaylar": [
+    "AmbalajShop: 'Cutii burger' kategorisine title + giriş metni + SSS + ürün adı düzeltmesi [8669d271]",
+    "Emmar: 'Instalații luminoase' (Noel ışıkları) alt kategorisine title + giriş metni + SSS [b9d5f7ab]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}

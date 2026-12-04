@@ -123,3 +123,14 @@ NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-ço
 | decoratiuni petrecere copii / stitch / spiderman / minecraft / jumbo | emmar | genel | lisanslı karakter ürünü doğrulanmadı → hedefleme; "copii" → unicorn/dinozor/mașini coifuri (yan) | izle | 2026-12-03 |
 | lumanari tort bucuresti / personalizate (03.12) | emmar | yerel/özel | bucuresti → "Lumânări și decor pentru tort" (yan; fiziksel mağaza iddiası YOK); personalizate → ÜRÜN YOK (#17 sinyali, 3. kez) | eşlendi / ürün fırsatı | 2026-12-03 |
 | boluri personalizate / caini / pisici / bebelusi / diversificare | ambalajshop | — | ev tipi / evcil / bebek → YOK SAY | yok say | 2026-12-03 |
+| cutii burger / cutii pentru burger / cutii burger carton / negre (04.12) | ambalajshop | satın alma | "Cutii burger" kategori (URL teyit) — ANA kelime "cutii burger din carton" | title+giriş+SSS onayda 04.12 | 2026-12-04 |
+| cutii meniu burger | ambalajshop | genel | https://ambalajshop.ro/urun/cutie-meniu-burger-natural-1-bucata-Ny1BE (ürün şu an "Cutii" kategorisinde → "Cutii burger"e de eklensin) | eşlendi | 2026-12-04 |
+| cutii burger personalizate | ambalajshop | özel | https://ambalajshop.ro/urun/cutii-burger-personalizate-Te9RT (title onaylı 26.11) | eşlendi | 2026-12-04 |
+| cutii burger metro / selgros | ambalajshop | — | mağaza adı → YOK SAY | yok say | 2026-12-04 |
+| cutii (de) pizza personalizate cu logo / 32x32 personalizate (04.12) | ambalajshop | özel | https://ambalajshop.ro/urun/cutii-pizza-personalizate-FhsfO (onaylı 26.11; ürün sayfası metni patron bilgisi bekliyor) | eşlendi | 2026-12-04 |
+| instalatie craciun / pret instalatie craciun / pentru craciun (04.12) | emmar | satın alma | Crăciun > Instalații luminoase (URL teyit) — ANA kelime "instalații luminoase de Crăciun pe baterii" | title+giriş+SSS onayda 04.12 | 2026-12-04 |
+| instalatie craciun exterior / interior / pentru brad / perdea / turturi | emmar | genel | aynı alt kategori (yan; exterior = IP44/IP65 modeller; țurțuri = perdea 15 m ve 1,8×1 m — matcher "kısmi" dedi, ürün VAR) | eşlendi | 2026-12-04 |
+| instalatie craciun solara / exterior solara | emmar | genel | solar 10 m IP65 ör. https://emmar.ro/produs/instalatie-luminoasa-solara-100-led-uri-alb-cald-10-m-fir-verde-cu-panou-solar-ip65-pachet-5-bucati | eşlendi | 2026-12-04 |
+| instalatie craciun exterior 50 m / 100m / 200 m / fir gros | emmar | — | matcher "tam" YANLIŞ: en uzun ürün 15 m, prizli model yok → hedefleme (SSS'de dürüst cevap) | yok say | 2026-12-04 |
+| instalatie craciun pentru masina / copaci / balcon / vintage anii 90 | emmar | — | ürün doğrulanmadı → hedefleme | izle | 2026-12-04 |
+| decoratiuni petrecere bucuresti / magazin decoratiuni petrecere bucuresti | emmar | yerel | "Decor și masă de petrecere" (yan; fiziksel mağaza iddiası YOK) | eşlendi | 2026-12-04 |

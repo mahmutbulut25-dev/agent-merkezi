@@ -103,5 +103,13 @@ Kazanmak için: bizde 25–32 cm 100 buc/set (Urban 80,66–104,71 RON), 40–50
 Görülen: Altex (çok sayıda filtre URL'si — kategori sayfası gücü), eMAG, Okazii, Action. Pazar yeri ilanlarında kapasite/kapak bilgisi tutarsız (eMAG 1150/1500 ml çelişkisi, Altex "8 set" fiyatı). Niş rakipler (La Habibi, Batiatus, ProfiPacking) site içi aramada güçlü PET kategori sayfalarıyla.
 Kazanmak için: aluminiu için net tablo (model — ml — ölçü — kapak dahil mi — set adedi) bizi ayırır. PET transparan kapaklı kap katalogda yok → hedefleme, ürün fırsatı.
 
+## 2026-12-04 — "cutii burger carton 100 buc pret" (ambalajshop)
+Görülen: eMAG satıcı vitrinleri (Megacart 95×95×75 mm 100 buc ≈213 lei, 115×115×95 ≈257 lei — anlık görüntü, doğrulanmadı), eMAG siyah kapaklı gıda kutusu, Action tekli kutu, yabancı toptancılar (csj-emballages, Vegware, Papstar). Yerli niş ambalajcı görülmedi. Sayfa tipi: pazar yeri ürün/vitrin sayfaları; ölçü tablosu/SSS yok.
+Kazanmak için: bizde 95×95×75 natur 100 buc 42,88 RON (katalog) → fiyat avantajı gerçek ama kategori sayfası metinsiz, ürün adları çift. "Cutii burger" kategori title + ölçü/kullanım SSS + menü kutusu kategoriye + ürün adı düzeltmesi (onay 04.12). Fiyat karşılaştırması sitede YAZILMAZ.
+
+## 2026-12-04 — "instalatie craciun pe baterii exterior pret pachet" (emmar)
+Görülen: Action ürün sayfaları (48 LED 3,5 m ≈9 lei), eMAG vitrinleri (pilli 10 m 80 LED ≈229 lei, solar 11 m ≈199 lei), Altex ve Hornbach "Iluminat Crăciun" kategori + filtre sayfaları (exterior filtresi ayrı URL). Hepsi perakende; "la pachet / pentru magazine" konumlu satıcı görülmedi.
+Kazanmak için: konumla ayrış ("la pachet, preț pe pachet") + IP44/IP65 dış mekân netliği + pil tipi + "50–100 m yok" dürüst SSS (yanlış trafik/hemen çıkma önler). Altex/Hornbach gibi interior/exterior filtre önerildi. Onay 04.12.
+
 ## 2026-11-24 — "lumanari cifre tort pret pachet" (emmar, ek kontrol)
 Görülenler: Action (tekli XL ~4,59 lei), eMAG tekli rakam mumları (~2,90 lei), Shein, Sezamo. Hepsi TEKLİ satış. Emmar 12'li paket satıyor (ör. cifra 0, 12 buc 23,99 RON, katalog) → ayrışma: "pachet 12 bucăți / pentru cofetării și evenimente / en-gros". Kategori sayfasında bu fark ilk cümlede söylenmeli.
