@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-04 10:05",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 275,
+  "rapor": "Tort kutusu Blogger yazısındaki üç hatayı düzelttim. Aynı düzeltmeleri hem onay JSON'una hem HTML taslağına uyguladım. Başka dosyaya dokunmadım.\n\n- **33×11×12 uzun kutu:** \"desenată multicolor\" ifadesini çıkardım. Yazı artık katalogdaki üç varyantı sayıyor: altın parlak (25'lik set), siyah parlak (25'lik set) ve desenli multicolor. Editörün \"multicolor yanlış\" notuna tam katılmıyorum. Katalogda \"Cutie tort desenată cu mâner, multicolor 33x11x12\" adlı ayrı bir ürün var. Yani ifade o ürün için doğruydu, ama bu kutuyu tek başına tanımlıyormuş gibi okunuyordu.\n- **Giriş:** \"trei familii… toate cu mâner\" yerine \"patru familii (Urban, desenate, La Mulți Ani, aurii)\" yazdım. Mâner bilgisi şimdi Urban, desenli ve altın için veriliyor. La Mulți Ani için \"fișa nu precizează\" ifadesi var. Giriş dışında \"Cutiile joase, cu mâner\" cümlesindeki genel mâner iddiasını da çıkardım.\n- **SSS \"Cutiile au mâner?\":** Cevap aynı şekilde güncellendi. La Mulți Ani için mâner bilgisi verilmiyor.\n\nFiyat yok, mağaza linki yok. AmbalajShop.ro yine düz metin olarak \"Unde găsești\" paragrafında geçiyor. Kelime sayısı değişmedi, 900 sınırının üstünde.\n\nDüzeltilmiş taslak patron onayına hazır.",
+  "onaylar": [
+    "AmbalajShop · Blogger · Tort kutusu: hangi ölçüyü seçmeli [1090b698]",
+    "AmbalajShop · Tumblr · Stretch film: gıda 30 cm mi palet 50 cm mi [c7ca7993]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
