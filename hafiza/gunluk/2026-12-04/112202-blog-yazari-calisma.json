@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-04 11:22",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 368,
+  "rapor": "✅ Editörün işaretlediği iki FerroShop taslağını düzelttim. İkisi de onay bekliyor.\n\n**Tumblr, sifon (ferroshop-tumblr-sifon-chiuveta)**\n- 32 mm / 40 mm (1 1/4\" / 1 1/2\") artık sifonun gider borusuna bağlanan çıkış ölçüsü olarak anlatılıyor. Evye deliği çapıyla karıştırma uyarısı eklendi.\n- Başlıktaki \"în două minute\" vaadi ve \"Cum măsori\" adımı yeniden yazıldı. \"Cum verifici\" adımı artık eski sifonun çıkışını ölçmeyi, ürün başlığıyla kıyaslamayı ve ventil/dop uyumunu ürün sayfasından kontrol etmeyi söylüyor.\n- Katalogda olmayan iddialar çıkarıldı: ventil üzerindeki yazı, diş ölçüsü, \"32 mm ventil 40 mm deliğe uymaz\".\n- Tabloda ventil+esnek sifon artık iki ayrı satır: 32 mm × 1 1/4\" ve 40 mm × 1 1/2\". Dolgu paragrafı atıldı.\n\n**WordPress, duş rigolü (ferroshop-wordpress-rigola-dus)**\n- Katalogdaki ürün başlıklarına göre ölçüler düzeltildi:\n  - Clasic: 400–900 mm (Negru ve Gray varyantları belirtildi)\n  - Modern: 400–800 mm\n  - Placabil: 500, 700 ve 800 mm\n- Adaptör Ø40/Ø50 ve membran ifadeleri modele göre değişiyor diye yeniden yazıldı. Clasic 800/900 mm'de var, Clasic 400 mm'de membran yok.\n- \"Seçim sadece estetiktir\" cümlesi kaldırıldı. Yerine, katalog tanımlarının modeller arasında aynı olmadığı ve ürün sayfasına bakılması gerektiği yazıldı.\n\nHer iki yazıda fiyat ve mağaza linki yok, site adı düz metin, imza satırı yerinde. Taslak HTML'leri de aynı şekilde güncelledim.\n\nBash izni reddedildiği için kelime sayısını sayamadım, elle tahminle bıraktım. Rigola yazısı yaklaşık 1250 kelime, önceki haliyle neredeyse aynı. Sifon yazısı Tumblr için yeterli.\n\nÖnceki \"ogrenilenler.md\" notuna dokunmadım. Yeni ders: ürün ölçüsünü katalog başlığından doğrula, tek varyanta bakıp tüm modeli genelleme.",
+  "onaylar": [
+    "FerroShop · Tumblr · Evye/lavabo sifonu: 1 1/4\" mü 1 1/2\" mi, nasıl seçilir [6f650f61]",
+    "FerroShop · WordPress · Duş rigolü (kanal) hangi uzunlukta seçilir: 400–900 mm, klasik/Stylish/karo döşenebilir [e04093e3]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
