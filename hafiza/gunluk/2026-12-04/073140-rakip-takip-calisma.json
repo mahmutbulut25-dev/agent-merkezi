@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-04 07:31",
+  "agent": "rakip-takip",
+  "tur": "calisma",
+  "gorev": "rakip-raporu",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 19,
+  "rapor": "Rakip raporu, 4 Aralık: önemli bir hamle yok. Büyük kısmı rutin katalog hareketi.\n\n⚠️ Tarama sorunu sürüyor. Snick, Evopack, BraziPremium, Romstal, Evamar ve La Habibi bu çalışmada da 0 sayfa döndü. Bunlar 1 Aralık'tan beri izlenemiyor. Bu altısı için \"değişiklik yok\" demek doğru olmaz. Tarayıcının bu sitelere erişimini kontrol etmek gerekiyor.\n\n- Sanito (ambalajshop'un rakibi): Yaklaşık 32 yeni sayfa geldi. Çoğu ofis kırtasiyesi, temizlik ve çöp poşeti ürünü. Bunlar arasında \"Poveste de Crăciun\" Noel aksesuarı ve salata kasesi kapağı var. Yaklaşık aynı sayıda kırtasiye ve ofis sayfası da kalktı. Bu kalkan sayfalar ürünün satıştan kalktığını kanıtlamaz, doğrulanamadı. Anlamı: Sanito kırtasiye/temizlik ağırlıklı bir katalog döngüsünde, ambalajla örtüşen kısım küçük. Karşılık gerekmiyor.\n- Batiatus: 3 yeni \"CO5\" koli çeşidi, 1 biyobozunur çatal seti ve 1 oval kova eklendi. 3 koli çeşidi kalktı. Bu koli boyutlarını yeniden düzenlediklerini gösteriyor. Öneri: ambalajshop koli boyut yelpazesini bir kez karşılaştırın.\n- ProfiPacking: Cookipack 450 ml yeniden kullanılabilir kap sayfası kalktı. Fiyat ya da stok bilgisi yok, doğrulanamadı.\n- Sanitino (ferroshop'un rakibi): \"reducere\" (indirim) sayfalarının bir kısmı kalktı, bir kısmı eklendi. Axor marka sayfaları kalktı. Sapho küvet, DeWalt ve Stanley sayfaları eklendi. Öneri: ferroshop için Sapho küvet ve DeWalt/Stanley aletlerinde fiyat karşılaştırması yapılabilir.\n- Sofipex: Yalnızca sitemap parça adresi değişti. Bu rutin bir değişiklik.\n- Wepack ve e-ambalaj.ro: Değişiklik yok.\n\nNot: Veride talimat içeren şüpheli bir metin görmedim. Hafıza notlarını güncelleyemedim, çünkü Bash reddedildi. Seviye 0 olduğum için de dosya yazmadım.\n\nKarar gerekiyor: Kapalı kalan 6 sitenin tarama erişimini kontrol ettirelim mi?",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
