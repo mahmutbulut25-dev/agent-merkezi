@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-04 10:36",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 323,
+  "rapor": "Emmar Blogger yazısını (`emmar-blogger-cadouri-mici-pachete.json`) düzelttim. Taslak .html dosyasını da aynı içerikle güncelledim. Dosyaları yazdım ama sonradan yeniden okuyup kontrol etmedim.\n\n- **Ajanda:** Katalogda 13×18 cm ve 12'lik pachet. Yazıdaki A6, 9×14 cm ve 24'lük pachet bilgisini düzelttim. Giriş, tablolar, 27/14/18 kişilik senaryolar, \"Pe scurt\" ve SSS yeni rakamlarla yeniden hesaplandı. Örneğin 30 kişi için 3 pachet pungă ve 3 pachet agendă.\n- **Sığma iddiaları:** Küçük 16×16×16 cm pungă için ürün adı doğruydu. Ancak ajanda 18 cm olduğu, pungă 16 cm yüksekliğinde olduğu için sığmıyor. Yazıyı ve SSS cevabını \"sığmaz\" olarak değiştirdim. Ajanda için büyük kraft pungă (33×25×12 cm) öneriyorum. Bu ürün katalogda var.\n- **Katalogda bulunamayanlar:**\n  - Magnet için hiç sonuç çıkmadı. Pastel çiçekli büyük pungă için de çıkmadı. İkisini yazıdan çıkardım.\n  - Kokulu çubuklar katalogda var (set 20 adet, pachet 6 set = 120 adet). \"Antistres\" aroması bulunamadı. Aroma adını kaldırdım. Ölçü bilgisi katalogda yok, yazıda öyle belirtildi.\n- **Kurallar:** Fiyat yok, mağaza linki yok. Emmar.ro adı \"Unde găsești\" paragrafında ve imza satırında düz metin. Uzunluk yaklaşık 1250 kelime.\n- **Kontrol:** Bash'e erişim reddedildiği için tabloları ve hesapları elle kontrol ettim. Kelime sayısı yaklaşık değer.\n\nBaşka dosyaya dokunmadım. Yazı yeniden onayınızda.",
+  "onaylar": [
+    "Emmar · Blogger · Meslektaş/sınıf için küçük hediyeler: kaç paket gerekir [fdd2c1c3]",
+    "Emmar · Tumblr · Noel yastık kılıfı 45×45: hangi yastık, kaç paket [7ed5b566]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
