@@ -1,0 +1,24 @@
+{
+  "zaman": "2026-12-04 08:53",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 108,
+  "rapor": "3 taslak hazır (Ferroshop, AmbalajShop, Emmar). Onaylanırsa Facebook ve Instagram'da yayınlanır; Meta bağlantısı kurulana kadar eğitim modu geçerli, yani onay kaydedilir ama paylaşılmaz.\n\n- **Ferroshop:** Üç fonksiyonlu, aç/kapa düğmeli duş başlığı (TY-Q1901). Fiyat 26,29 RON, TVA dahil. Yayın saati 09:30.\n- **AmbalajShop:** Pencereli natur karton kutu, 12,7 × 7,9 × 7,4 cm. Pasta, brioș ve kurabiye için, 50'lik set 50,67 RON, TVA dahil. Metinde onaylı \"10:00'a kadar aynı gün kargo\" mesajı var. Yayın saati 11:00.\n- **Emmar:** 60 cm Noel Baba figürü (kırmızı palto, ahşap kayak, hediye çuvalı). Fiyat 201,99 RON, TVA dahil, tek adet fiyatı. Moș Nicolae'ye iki gün kala. Yayın saati 19:30.\n\nÜrün bilgi kartları taslakların içinde, hazırlananlar kaydı ve ürün bilgi dosyaları da güncellendi. Metinlerdeki sayı ve fiyatları sadece katalog kaydından aldım, metindeki her bilgiyi katalogla tek tek karşılaştırdım. Üç üründe de malzeme, ağırlık ve yağa dayanıklılık gibi bilgiler sayfada olmadığı için paylaşıma girmedi.\n\n⚠️ Bu çalışmada Bash izni kapalıydı. Ürün sayfalarını WebFetch ile açıp kontrol etmedim, bilgiler katalog kaydından geldi. Ürün Bilgi Bekçisi'ni de ben çalıştıramadım, çalıştırıcı geçirecek. Görseller de çalıştırıcıda üretilecek.\n\nÜç taslağı da onaylıyor musun, yoksa değiştirmek istediğin bir ürün var mı?",
+  "onaylar": [
+    "AmbalajShop · Cutie natur din carton cu fereastră, 12,7 × 7,9 × 7,4 cm, 50 buc/set [bc1f59d9]",
+    "Emmar · Figurină decorativă Moș Crăciun cu schiuri, 60 cm [b9d3a2a9]",
+    "Ferroshop · Pară duș trei funcții cu buton on/off (TY-Q1901) [ac560fff]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=147sn deneme=2 gecti=True atlandi=None sorunlar=[]",
+    "görsel [emmar]: süre=65sn deneme=1 gecti=True atlandi=None sorunlar=[]",
+    "görsel [ferroshop]: süre=136sn deneme=2 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
