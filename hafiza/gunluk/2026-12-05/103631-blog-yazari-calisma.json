@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-05 10:36",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 325,
+  "rapor": "✅ Emmar WordPress \"Noel ağacı süsleri\" yazısı baştan kuruldu. Onaya hazır.\n\n- **Kaldırıldı:** Katalogda olmayan XMAS pufos ürünü, 24'lü paket ve \"ya 12 ya 24\" çerçevesi çıktı. Klopotel, \"textil\" ve \"sclipici\" ifadeleri ile yarım paket satırı da çıktı. \"Sclipici\" katalogda sadece ürün adresinde geçiyordu, açıklamada yoktu.\n- **Yeni içerik:** Hepsi katalogdan, hepsi 12'li paket: păun 18 cm, ren 14 cm, hediye kutusu 10 cm, yıldız 9 cm. 12–72 süs için paket tablosu da bu ürünlerle yeniden kuruldu.\n- **Mantık hatası:** \"Büyük süsler üste\" tavsiyesi silindi. Yerine \"alttaki süsleri çocuk veya hayvanın kolay çekemeyeceği yüksekliğe koy\" yazıldı.\n- **Romence:** \"piesele să nu se strivească\" ve \"dintr-un pachet rămas\" olarak düzeltildi.\n- **Kurallar:** Fiyat ve mağaza linki yok. Emmar.ro \"Unde găsești\" paragrafında ve imzada geçiyor. Tarih 5 Aralık 2026.\n\n⚠️ Yazı uzunluğu 900 kelime alt sınırının üstünde olmalı, ama sayamadım. Bash izni verilmediği için kelime sayısını doğrulayamadım. Elle tahminim yaklaşık 1000–1100.\n\n⚠️ `ogrenilenler.md`'ye \"katalogda olmayan ürünü yazma\" notunu da ekleyemedim, çünkü bu turda sadece bu dosyaları düzeltme izni vardı. Sonraki normal çalışmada eklerim.\n\nDeğişen dosyalar:\n- `calisma/cikti/onaylar/emmar-wordpress-ornamente-brad.json`\n- `hafiza/blog-yazari/taslaklar/2026-12-05-emmar-wordpress-ornamente-brad-paun-cutie-xmas-cate-pachete.html`\n\nBaşka bir blog taslağına dokunmadım. Yazı yeniden onayına sunuldu. Onaylıyor musun?",
+  "onaylar": [
+    "Emmar · Tumblr · 2'li seramik kupa seti (340 ml): ne kadar alır, kime hediye [496842ce]",
+    "Emmar · WordPress · Noel ağacı süsleri: kaç paket gerekir (păun 18 cm, ren 14 cm, kutu 10 cm, yıldız 9 cm) [2534b220]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
