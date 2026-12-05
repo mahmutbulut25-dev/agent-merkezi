@@ -54,4 +54,7 @@ GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5-10 ☐. Sıradaki: madde 5
 ## 2026-12-03 — Madde 5: Emmar "Decor și masă de petrecere" SSS onayda (9. kategori SSS); madde 6 hazırlık
 - Madde 6 planı (SSS sayfası, marka başına "Întrebări frecvente"): sadece CANLIYA ALINMIŞ kategori SSS'leri toplanır (sayfada görünmeyen soruya FAQPage şeması yasak). Kaynak onaylar: AmbalajShop → cutii tort, personalizate, caserole, tacâmuri, cutii pizza, boluri; Emmar → Crăciun, globuri, pungi cadou, baloane, lumânări tort, decor petrecere. Engel: hiçbirinin canlıya alındığı teyit edilmedi (katalog başlıkları değişmemiş). Uygulama teyidi gelince taslak onaya.
 GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5 ◐ · 6 ◐ (hazırlık) · 7-10 ☐.
+## 2026-12-05 — Madde 5: AmbalajShop "Cutii pentru prăjituri" SSS onayda (13. kategori SSS)
+- 4 soru (H45/H80 seçimi, kapak dahil mi, set adedi, tek pastalık kutu); her cevap ilk cümlede net + mm/buc. Fiyat yok.
+- Engel aynı: önceki 12 kategori SSS'nin hiçbiri canlıda teyitli değil → madde 6 (SSS sayfası) ve 07.12 GEO testi karşılaştırması uygulama teyidine bağlı. Yeni SSS üretimini yavaşlat, uygulamayı takip et.
 (eski) Sıradaki: madde 6 (SSS sayfası) — onaylanan kategori SSS'lerini tek sayfada toplamak. (kategori rehber + SSS; tort ve personalizate onayları buna da sayılır; sırada Ferroshop "Sisteme fixare").

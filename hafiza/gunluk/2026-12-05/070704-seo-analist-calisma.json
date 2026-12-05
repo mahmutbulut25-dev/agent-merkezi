@@ -1,0 +1,18 @@
+{
+  "zaman": "2026-12-05 07:07",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 170,
+  "rapor": "⚠️ Patronun onayladığı ~17 SEO metni hâlâ sitede değil. Bugün yeni pizza kelimesi çıkmadı, 1 yeni onay hazırladım.\n\n⚠️ Siteye konmamış onaylar:\n- 30.11'de onaylanan ürün başlığı düzeltmesi 6 gündür sitede yok. Başlıklar hâlâ ikişer kez yazılı.\n- Pizza sayfası metni (29.11) ve pizza başlıkları (30.11) da sitede yok.\n- Hediye poşeti (pungi cadou) metni de yok. Moș Nicolae (Aziz Nikola günü) yarın, bu metin onun içindi.\nBunlar sitede olmadan Google'da ilerleme olmaz. Yazılımcıdan \"sitede olanların listesi\" istenmeli.\n\n📦 AmbalajShop: Google'da \"caserole pentru prăjituri\" (pasta kabı) araması yeni çıktı. Bu ürün bizde tam var: kapaklı kap, 120×120 mm, 50'lik set. Aramada sadece Altex, eMAG ve Okazii'nin genel liste sayfaları çıkıyor, bu işe ayrılmış bir sayfa görünmüyor. Bu yüzden kategori sayfası metnini (title, giriş, 4 sık sorulan soru) onaya koydum.\n⚠️ Baklava kutusu katalogdan çıkmış. Sayfası hata veriyorsa en yakın sayfaya yönlendirilmeli (yazılımcı).\n\n🎄 Emmar: \"șervețele Crăciun\" (Noel peçetesi) için 11 yeni arama önerisi var, ama katalogda Noel peçetesi yok. Rakiplerden yerli toptan satan sadece Leidashop (50'lik paket). Bu bir ürün fırsatı, karar sizin.\n\n🔧 Ferroshop: sadece 1 yeni kelime var (\"elemente asamblare lemn\"). Ferroshop'ta 7 gündür neredeyse yeni kelime yok, çünkü tarama hep aynı kelimelerle başlıyor. Yazılımcıya yeni kelime listesi önerdim.\n\n🍕 Pizza (öncelik 1): Logolu kutu bilgisi 6 gündür bekleniyor: teslim süresi, baskı renk sayısı, en az kaç adet.\n\nBugünün 3 işi:\n1. Yazılımcı: onaylı metinleri siteye koysun ve sitede olanların listesini versin.\n2. Patron: pasta kabı sayfası onayı.\n3. Patron: logolu pizza kutusu bilgileri.\n\nNot: Search Console hâlâ bağlı değil, bu yüzden Google sıralaması ölçülemiyor.\n\nKarar: Emmar'a Noel ve yılbaşı peçetesi eklensin mi?",
+  "onaylar": [
+    "AmbalajShop: 'Cutii pentru prăjituri' (pasta/tatlı kabı) kategorisine title + giriş metni + SSS [2fd71f75]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}

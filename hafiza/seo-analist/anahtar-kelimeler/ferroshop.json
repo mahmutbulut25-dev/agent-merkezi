@@ -3184,8 +3184,19 @@
 "fiting alama": {
 "kelime": "fiting alama",
 "ilk": "2026-12-02",
-"son": "2026-12-04",
-"gorulme": 3,
+"son": "2026-12-05",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"elemente asamblare lemn": {
+"kelime": "elemente asamblare lemn",
+"ilk": "2026-12-05",
+"son": "2026-12-05",
+"gorulme": 1,
 "niyet": [
 "genel"
 ],

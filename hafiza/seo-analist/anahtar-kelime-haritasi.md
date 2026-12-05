@@ -134,3 +134,11 @@ NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-ço
 | instalatie craciun exterior 50 m / 100m / 200 m / fir gros | emmar | — | matcher "tam" YANLIŞ: en uzun ürün 15 m, prizli model yok → hedefleme (SSS'de dürüst cevap) | yok say | 2026-12-04 |
 | instalatie craciun pentru masina / copaci / balcon / vintage anii 90 | emmar | — | ürün doğrulanmadı → hedefleme | izle | 2026-12-04 |
 | decoratiuni petrecere bucuresti / magazin decoratiuni petrecere bucuresti | emmar | yerel | "Decor și masă de petrecere" (yan; fiziksel mağaza iddiası YOK) | eşlendi | 2026-12-04 |
+| caserole (unica folosinta) pentru prajituri / caserole prajituri cu capac (05.12) | ambalajshop | satın alma | "Cutii pentru prăjituri" kategori — ANA kelime "caserole și cutii pentru prăjituri" (120×120 H45/H80 + capac, 50 buc) | title+giriş+SSS onayda 05.12 | 2026-12-05 |
+| caserole unica folosinta pentru ciorba (05.12) | ambalajshop | genel | "Boluri" kategori (yan; ana kelime orada) — Caserole sayfası ciorbă'yı HEDEFLEMEZ (yamyamlaşma) | eşlendi | 2026-12-05 |
+| caserole unica folosinta cu capac / pret (05.12) | ambalajshop | satın alma | "Caserole" kategori (yan; onaylı 28.11) | eşlendi | 2026-12-05 |
+| caserole unica folosinta kaufland/jumbo/carrefour/auchan/dedeman/metro/selgros | ambalajshop | — | mağaza adı → YOK SAY | yok say | 2026-12-05 |
+| ⚠️ cutii prajituri ieftine / bucuresti (satır 35, 48) | ambalajshop | — | baklava ürünü (cutie-carton-baklava-05-kg…) 05.12 katalogda YOK → yeni hedef "Cutii pentru prăjituri" kategori | yeniden eşlendi | 2026-12-05 |
+| servetele craciun / masa / pentru craciun / decorative / modele (05.12, 11 öneri) | emmar | genel (sezon) | ÜRÜN YOK: katalogda Crăciun desenli peçete yok (sadece doğum günü/desenli 33×33 setler + Crăciun napron 33×44 6'lı) → ürün fırsatı | ürün fırsatı | 2026-12-05 |
+| impaturire servetele / decoupage / inele / suport servetele craciun / pepco / jumbo | emmar | bilgi/— | ürün yok / mağaza adı → YOK SAY | yok say | 2026-12-05 |
+| elemente asamblare lemn (05.12) | ferroshop | genel | "Elemente asamblare lemn" kategori (matcher tam; URL teyit) | eşlendi | 2026-12-05 |

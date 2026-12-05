@@ -111,5 +111,13 @@ Kazanmak için: bizde 95×95×75 natur 100 buc 42,88 RON (katalog) → fiyat ava
 Görülen: Action ürün sayfaları (48 LED 3,5 m ≈9 lei), eMAG vitrinleri (pilli 10 m 80 LED ≈229 lei, solar 11 m ≈199 lei), Altex ve Hornbach "Iluminat Crăciun" kategori + filtre sayfaları (exterior filtresi ayrı URL). Hepsi perakende; "la pachet / pentru magazine" konumlu satıcı görülmedi.
 Kazanmak için: konumla ayrış ("la pachet, preț pe pachet") + IP44/IP65 dış mekân netliği + pil tipi + "50–100 m yok" dürüst SSS (yanlış trafik/hemen çıkma önler). Altex/Hornbach gibi interior/exterior filtre önerildi. Onay 04.12.
 
+## 2026-12-05 — "caserole prajituri cu capac 50 buc pret" (ambalajshop)
+Görülen: Altex "caserole" filtre sayfaları (fiyat/plastik/pătrat/transparent filtreleri ayrı URL; 500 cc 100 buc ≈177 lei promosyon — anlık), eMAG tek kullanımlık sofra filtresi (PET 1000 ml 100 buc ≈60 lei), Okazii. Niş ambalajcı ve "prăjituri" için ayrı kategori sayfası ilk sonuçlarda görülmedi; arama motoru bile "tam eşleşen 50'lik kapaklı pasta kabı bulunamadı" özetledi. Sayfa tipi: pazar yeri filtre sayfaları, metin/SSS yok.
+Kazanmak için: bizde tam karşılık var (120×120 H45/H80 + kapak, 50 buc; 600 cc taban/kapak ayrı) → "Cutii pentru prăjituri" kategorisine title + giriş + SSS (onay 05.12) + ürün başlıklarında çift ad düzeltmesi (30.11 şablon onayı). Altex gibi "înălțime" filtresi faydalı olur.
+
+## 2026-12-05 — "servetele craciun la pachet en gros" (emmar)
+Görülen: leidashop.ro (Duni Christmas 33×33, 50 buc, en-gros indirimi), Action ürün sayfaları (20'li paket), Hornbach tekli, eMAG vitrin (joannbxd), Faire (yabancı toptan). "La pachet/en-gros" konumlu tek yerli: Leidashop (HoReCa). Sayfa tipi: ürün sayfaları.
+Kazanmak için: Emmar'da Crăciun peçetesi YOK → içerik değil ÜRÜN kararı (patron). Ürün gelirse: Decor și masă de petrecere + Crăciun alt kategorisi, "pachet 12 seturi" konumu. Sezon 24.12'de biter → bu yıl için geç olabilir; Revelion/Paște peçeteleri için not.
+
 ## 2026-11-24 — "lumanari cifre tort pret pachet" (emmar, ek kontrol)
 Görülenler: Action (tekli XL ~4,59 lei), eMAG tekli rakam mumları (~2,90 lei), Shein, Sezamo. Hepsi TEKLİ satış. Emmar 12'li paket satıyor (ör. cifra 0, 12 buc 23,99 RON, katalog) → ayrışma: "pachet 12 bucăți / pentru cofetării și evenimente / en-gros". Kategori sayfasında bu fark ilk cümlede söylenmeli.
