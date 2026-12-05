@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-05 11:20",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 267,
+  "rapor": "Düzelttim, iki onay dosyasında da eski ifade kalmadı (Grep ile doğruladım). Bash izni verilmediği için JSON'ların geçerliliğini ayrıca çalıştırıp denemedim. Düzenlemeler basit metin değişiklikleriydi.\n\nBlogger yazısı (`ferroshop-blogger-vas-expansiune.json`):\n- Hidrofor bölümünde \"vertical (24, 36 și 50 L)\" ifadesini çıkardım. Yerine \"24, 36 ve 50 L'lik kaplar, ayrıca 100 ve 150 L'lik yatay modeller\" yazdım.\n- EPDM membran ve plastik flanş cümlesini yalnızca 24, 36 ve 50 L'ye bağladım. 100 ve 150 L fişlerinde bu bilgi yok, bunu da metne ekledim.\n- Patron özetindeki \"dikey/yatay seçimi\" ifadesini buna göre güncelledim.\n\nTumblr yazısı (`ferroshop-tumblr-anod-magneziu.json`):\n- \"Diametru de tijă\" ifadesini her yerde (metin, giriş, Türkçe çeviri) nötr \"200 × 18 mm boyutu\" yaptım.\n- Adım 2'yi \"suyu üreticinin kılavuzundaki prosedüre göre boşalt, adımlar modele göre değişir\" diye değiştirdim.\n- Adım listesinden sonra \"emin değilsen yetkili bir tesisatçıya başvur\" uyarısını ekledim.\n\n`taslaklar/` altındaki HTML taslaklarına dokunmadım, çünkü görev yalnızca bu iki dosyayı kapsıyordu. Onay dosyalarındaki metin ile taslaklar şu an farklı. İsterseniz taslakları da eşitleyeyim.",
+  "onaylar": [
+    "FerroShop · Blogger · Genleşme tankı: ısıtma mı hidrofor mu, kapasite nasıl seçilir [e3a8df25]",
+    "FerroShop · Tumblr · Boiler magnezyum anodu: M6 mı M8 mi, nasıl seçilir [1c76dfdc]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
