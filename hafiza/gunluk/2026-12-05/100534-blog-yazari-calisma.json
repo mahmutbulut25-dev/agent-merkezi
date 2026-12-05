@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-05 10:05",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 274,
+  "rapor": "✅ Editörün işaretlediği iki AmbalajShop taslağı düzeltildi. JSON'ları veya metinleri çalıştırıp doğrulamadım.\n\nEditörün ikinci taslak için verdiği not yarıda kesilmişti. Yalnızca SSS'deki macarons formül çelişkisini düzelttim. Başka bir bulgu varsa gönderirseniz bakarım.\n\n**Tumblr, çatal-bıçak poşeti**\n- Kraft 5 kg'lık natur poşet, \"Ce variante există\" listesinden çıkarıldı. Katalogda ölçüsü yok, \"ecologice\" ve \"kraft\" kelimeleri de açıklamada geçmiyor.\n- Listenin altına ayrı bir paragraf eklendi. Natur poşetlerin 2000'lik set ve 5 kg'lık (yaklaşık 2000 adet) paket olarak ayrı satıldığını söylüyor. Ölçülerinin belli olmadığını, 8×24 cm varsaymamak gerektiğini yazıyor. Böylece \"altı varyant\" ifadesi 8×24 ürünü için tutarlı kaldı.\n- \"Alb și natur (maro)\" maddesinden \"maro\" çıkarıldı.\n\n**WordPress, brioşe ve macarons kutuları**\n- SSS'deki macarons cevabı makaledeki örnekle uyumlu hale getirildi. \"Scade o bucată\" kalktı, yerine \"rotunjește în jos la număr întreg\" geldi.\n- Örnek cevabın içinde: 15 : 4 = 3,75, yani 3 macarons; 28 : 4 = 7.\n\nDüzelttiğim dosyalar, her iki yazı için de aynı:\n- onaylar altındaki JSON\n- taslaklar altındaki .html\n\nFiyat ve mağaza linki yok. Site adı düz metin olarak duruyor.\n\nPatrondan karar: Düzeltilmiş iki yazıyı onaylıyor musunuz?",
+  "onaylar": [
+    "AmbalajShop · Tumblr · Çatal-bıçak poşeti 8×24 cm: hangi varyant, kaç poşet gerekir [31aaa6b3]",
+    "AmbalajShop · WordPress · Brioşe, macarons ve küçük pasta kutuları: hangi kutu seçilir [cd8a3f43]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
