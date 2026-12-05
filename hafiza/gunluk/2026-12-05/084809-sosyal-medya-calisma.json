@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-05 08:48",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 54,
+  "rapor": "Emmar için 1 taslak hazır. Onay bekliyor, henüz yayınlanmadı. Yayın saati 19:30.\n\n📦 Emmar: Pungă cadou de Crăciun mică, kırmızı Noel hanımı desenli, 12'li paket. Açı: hediye fikri ve Moș Nicolae'ye bir gün kalması.\n- Fiyat: 38,99 RON, TVA dahil. Bu 12'li paket fiyatı, tek poşet fiyatı değil.\n- Teknik bilgi: 24 × 18 × 8,5 cm, 4 karışık model. Hepsi katalogdan alındı.\n- Metin: Romence, \"Mâine e Moș Nicolae. Ai ambalat cadourile?\" kancasıyla açılıyor ve 5 hashtag içeriyor. Türkçe çevirisi ve görseldeki yazıların listesi `icerik` içinde.\n- Görsel, çerçeveli reklam şablonuyla ChatGPT'de üretilecek. Şablonun fiyat rozeti, 3 fayda ikonu ve \"Comandă Acum\" butonu da var.\n\n⚠️ Doğrulanamadı, paylaşıma girmedi: poşet malzemesi, kulp tipi, kâğıt kalınlığı.\n\nℹ️ Bugün cumartesi, takvimde sadece Emmar günü var. Ferroshop ve AmbalajShop için bugün taslak hazırlamadım.\n\nℹ️ Bu çalışmada Bash izni reddedildi. Taslağı ve hafıza kayıtlarını dosya araçlarıyla yazdım.\n\nTaslağı onaylıyor musun, yoksa düzeltme ister misin?",
+  "onaylar": [
+    "Emmar · Pungă cadou de Crăciun mică, pachet 12 [de86733c]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [emmar]: süre=73sn deneme=1 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
