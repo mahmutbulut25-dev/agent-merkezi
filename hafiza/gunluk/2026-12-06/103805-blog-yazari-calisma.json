@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-06 10:38",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 429,
+  "rapor": "✅ Emmar Tumblr beteală yazısı (`emmar-tumblr-coronita-craciun.json`) düzeltildi ve yeniden onaya hazır.\n\n- Yanlış \"Culorile sunt cele din titlu\" cümlesini sildim. Yerine, tablodaki iki modelin sadece örnek olduğunu söyleyen bir paragraf koydum. Aynı ölçüler Emmar.ro'da kırmızı, altın, gümüş, yeşil, beyaz, mavi ve pembe gibi birçok renkte var. Bunu katalogdan doğruladım.\n- \"Tek paket seç\" tavsiyesini ve renk-paket eşleşmesini kaldırdım. Metrajın renge bağlı olmadığını ve hesabın her modele uygulanabileceğini yazdım.\n- Tablo başlığını \"Două modele ca exemplu: ce scrie în fișă\" yaptım. Özet notunu da \"iki örnek model, renk eşleşmesi iddiası yok\" diye güncelledim.\n- Hafızamdaki taslak HTML'ye (`hafiza/blog-yazari/taslaklar/2026-12-06-emmar-tumblr-betea-brad-10-sau-20-bucati.html`) aynı düzeltmeyi uyguladım.\n- Fiyat ve mağaza linki yok. Emmar.ro düz metin olarak duruyor, imza satırı yerinde.\n\n⚠️ Bash izni verilmedi, bu yüzden değişiklikleri Edit ile yaptım. JSON'u çalıştırıp doğrulayamadım. Sadece metin içindeki tek bir paragrafı ve iki başlığı değiştirdim, yapıya dokunmadım.\n\nDosya adı \"coronita\" diyor ama içerik beteală. Adı değiştirmedim, çünkü talimat aynı dosya adını istiyordu.",
+  "onaylar": [
+    "Emmar · Blogger · Mücevher hediye kutusu 9×9×3 cm: ne sığar, kaç paket [3f29ae02]",
+    "Emmar · Tumblr · Noel tinsel (beteală): 10'lu mu 20'li paket mi, kaç metre gerekir [c181bb5c]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: emmar-blogger-ciorapi-craciun.json: aynı konu bu markada zaten yayında (https://ideidecadouri-ro.blogspot.com/2026/11/ce-marime-de-punga-cadou-alegi-ghid-de.html); tekrar yazı SEO'ya zarar verir; emmar-tumblr-coronita-craciun.json: aynı konu bu markada zaten yayında (https://ideidecadouri-ro.blogspot.com/2026/12/lumini-de-craciun-pe-baterii-perdea-sau.html); tekrar yazı SEO'ya zarar verir",
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
