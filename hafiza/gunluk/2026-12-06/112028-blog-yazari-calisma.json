@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-06 11:20",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 273,
+  "rapor": "Editörün işaret ettiği iki FerroShop taslağını düzelttim. Dosya adları aynı, başka dosyaya dokunmadım. JSON'u çalıştırıp doğrulamadım, çünkü Bash izni yoktu. Düzenlemeleri tek tek kontrol ettim.\n\n**Tumblr, mıknatıslı filtreli vana**\n- Başlık ve H1/H2'den \"pe unde se montează\" çıkarıldı. Yeni başlık: \"ce face și cum îl cureți\". Yazıda montaj yeri anlatılmıyordu, uydurma bilgi eklemedim.\n- Temizlik adımlarının altına \"emin değilsen yetkili tesisatçıya başvur\" cümlesi eklendi. Montaj hataları listesine de yetkili tesisatçı notu girdi.\n- \"respect-o\" düzeltilip \"respectă-o\" yapıldı.\n\n**WordPress, duş perdesi 180x200**\n- \"Treci fiecare inel\" dilbilgisi hatası düzeltildi.\n- Küvet ve köşe duş uygunluğu, halka ve capsa bilgisi artık sadece 15 modele (11 PEVA, 4 poliester) bağlanıyor. Giriş, \"Ce înseamnă 180 x 200\", montaj, Kısaca ve SSS bölümlerinde bu böyle. Triangle, Light, Cat Shower, Galaxy ve Wind için \"açıklamada bu bilgi yok, ürün sayfasına bak\" yazıyor.\n- Yıkama ifadesi katalogla uyumlu hale geldi. PEVA için \"30 derece maksimum\", poliester için \"sıcak suyla 30 derece\" yazıyor. Bakım listesi, Kısaca, SSS ve hatalar bölümü düzeltildi. Türkçe özet de aynı şekilde güncellendi.\n\nFiyat yok, mağaza linki yok, FerroShop.ro düz metin olarak duruyor. Uzunluk sınırları da bozulmadı.\n\nTaslaklar onay bekliyor. İki yazıyı yeniden onaya sunuyorum.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [
+    "ferroshop-tumblr-robinet-filtru-magnetic.json: Expecting ',' delimiter: line 4 column 363 (char 1090)",
+    "ferroshop-wordpress-perdea-dus.json: Expecting ',' delimiter: line 3 column 420 (char 521)"
+  ],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
