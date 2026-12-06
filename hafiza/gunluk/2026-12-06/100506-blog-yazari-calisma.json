@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-06 10:05",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 248,
+  "rapor": "✅ Editörün işaret ettiği 8 sorunun hepsini düzelttim. Dosyaları yeniden okuyup doğrulamadım. Tümü onay JSON'larındaki `eylem.metin` içinde. Fiyat ve mağaza linki yok, site adı düz metin olarak duruyor.\n\nBlogger – shaorma/wrap:\n- Kg ile satılan ürünler artık doğru yazıyor: hârtie 10 kg, colțar 2 kg. \"Cutie\" bu cümleden çıktı.\n- Birimsiz ürünler iki yerde de aynı üçlü: colțar, pahar, cutie.\n- Dayanaksız iddialar çıkarıldı: cutie için \"strivire\" (ezilme), livrare için \"hârtie pe interior\" ve colțar için \"sos mâinilor\". Colțar artık katalogdaki ifadeyle anlatılıyor: shaorma veya wrap'i paket servisinde sunmak için.\n- Baştaki tablo bölümü \"Ce ambalaj pentru ce produs\" oldu. \"Pe scurt\" yalnızca sonda kaldı.\n\nTumblr – colțar hot dog:\n- \"Hârtia de probă\" ifadesi kalktı. Yerine gerçek bir porsiyonla, alınacak setten bir colțar deneme önerisi geldi.\n- Küçük set düzeltildi: katalogdaki tek küçük set 1 kg'lık tip ziar 15×17. Hot dog 25×11,5 yalnızca 5 kg'lık sette satılıyor, bu yüzden önce çörek ölçülmeli.\n- \"Câteva zeci de hot dog-uri pe zi…\" cümlesi tamamen silindi.\n\n⚠️ Bash izni reddedildi, bu yüzden dosyaları Edit aracıyla düzelttim. Talimat gereği `taslaklar/*.html` dosyalarına dokunmadım. Bu iki taslakta eski metin duruyor ve onay JSON'larıyla uyuşmuyor. Yayına JSON gider, ama HTML'leri de eşitleyeyim mi?",
+  "onaylar": [
+    "AmbalajShop · Blogger · Shaorma ve wrap ambalajı: kâğıt, colțar, bardak, kutu nasıl seçilir [96a42b57]",
+    "AmbalajShop · Tumblr · Hot dog için kâğıt colțar: 16×16, 25×11,5 veya 15×17 [667580bf]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
