@@ -2942,8 +2942,8 @@
 "accesorii instalatii termice": {
 "kelime": "accesorii instalatii termice",
 "ilk": "2026-11-28",
-"son": "2026-12-01",
-"gorulme": 4,
+"son": "2026-12-06",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3195,7 +3195,73 @@
 "elemente asamblare lemn": {
 "kelime": "elemente asamblare lemn",
 "ilk": "2026-12-05",
-"son": "2026-12-05",
+"son": "2026-12-06",
+"gorulme": 2,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"accesorii instalatii sanitare": {
+"kelime": "accesorii instalatii sanitare",
+"ilk": "2026-12-06",
+"son": "2026-12-06",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"accesorii instalatii electrice": {
+"kelime": "accesorii instalatii electrice",
+"ilk": "2026-12-06",
+"son": "2026-12-06",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"accesorii instalatii apa": {
+"kelime": "accesorii instalatii apa",
+"ilk": "2026-12-06",
+"son": "2026-12-06",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"accesorii instalatii": {
+"kelime": "accesorii instalatii",
+"ilk": "2026-12-06",
+"son": "2026-12-06",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"accesorii instalatii craciun": {
+"kelime": "accesorii instalatii craciun",
+"ilk": "2026-12-06",
+"son": "2026-12-06",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"accesorii instalatii gaz": {
+"kelime": "accesorii instalatii gaz",
+"ilk": "2026-12-06",
+"son": "2026-12-06",
 "gorulme": 1,
 "niyet": [
 "genel"

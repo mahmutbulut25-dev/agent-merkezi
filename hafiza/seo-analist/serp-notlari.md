@@ -119,5 +119,14 @@ Kazanmak için: bizde tam karşılık var (120×120 H45/H80 + kapak, 50 buc; 600
 Görülen: leidashop.ro (Duni Christmas 33×33, 50 buc, en-gros indirimi), Action ürün sayfaları (20'li paket), Hornbach tekli, eMAG vitrin (joannbxd), Faire (yabancı toptan). "La pachet/en-gros" konumlu tek yerli: Leidashop (HoReCa). Sayfa tipi: ürün sayfaları.
 Kazanmak için: Emmar'da Crăciun peçetesi YOK → içerik değil ÜRÜN kararı (patron). Ürün gelirse: Decor și masă de petrecere + Crăciun alt kategorisi, "pachet 12 seturi" konumu. Sezon 24.12'de biter → bu yıl için geç olabilir; Revelion/Paște peçeteleri için not.
 
+## 2026-12-06 — "pahare carton cafea cu capac 8 oz pret 50 buc" (ambalajshop)
+Görülen: La Fantana (lafantana.ro, 170 ml 50'li, kapak ayrı), Action (200 ml 50'li ≈4,97 RON, kapaksız), eMAG (240 ml 50'li ≈7,59 lei vitrini + "veselă unică folosință" kategori), geri kalanı yabancı (Walmart, Target, eBay, Zoro). Yerli niş ambalajcı ilk sonuçlarda YOK; arama özeti bile "8 oz + kapak + 50 buc tam eşleşen Romen sayfası bulunamadı" dedi.
+Sayfa tipi: perakende ürün sayfaları, ml ile anlatım (oz değil). Bizim avantaj: 8 oz alb 50 buc 7,19 RON (katalog) ≈ eMAG fiyatı + 4–16 oz tam seri + kapak/manşon/tabla aynı yerde.
+Kazanmak için: sayfada "pentru cafea", "cu capac", ml karşılığı geçmeli → Pahare kategori title/giriş/oz→ml tablosu/SSS (onay 06.12) + ürün başlıklarına "(≈240 ml)" (site-duzeltmeleri satır 78, 30.11 şablon onayı). "Kapak dahil mi" sorusuna net cevap = hemen çıkmayı önler.
+
+## 2026-12-06 — "cadouri simbolice de craciun ieftine la pachet pentru copii grupa" (emmar)
+Görülen: haber/advertorial listeleri (stirileprotv, antena3, observatornews, bzi, newsweek), Action "cadouri sub 25 de lei" moment sayfası, C&A. Hiçbiri "la pachet / grupă" konumlu değil; ilk sıralar haber siteleri + Action.
+Kazanmak için: bu yıl için geç (blog indekslenmesi 2–4 hafta). Ders: "cadouri simbolice / pentru grupă / educatoare" = Emmar'ın paket modeline uyan niş → 1 Iunie ve Paște 2027 için 6–8 hafta önce rehber + "pachet pentru grupă" iniş sayfası. Haber siteleri ilk sırada → basın bülteni/editoryal fırsat (link-firsatlari).
+
 ## 2026-11-24 — "lumanari cifre tort pret pachet" (emmar, ek kontrol)
 Görülenler: Action (tekli XL ~4,59 lei), eMAG tekli rakam mumları (~2,90 lei), Shein, Sezamo. Hepsi TEKLİ satış. Emmar 12'li paket satıyor (ör. cifra 0, 12 buc 23,99 RON, katalog) → ayrışma: "pachet 12 bucăți / pentru cofetării și evenimente / en-gros". Kategori sayfasında bu fark ilk cümlede söylenmeli.

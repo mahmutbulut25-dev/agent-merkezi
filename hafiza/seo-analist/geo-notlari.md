@@ -57,4 +57,7 @@ GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5 ◐ · 6 ◐ (hazırlık) · 
 ## 2026-12-05 — Madde 5: AmbalajShop "Cutii pentru prăjituri" SSS onayda (13. kategori SSS)
 - 4 soru (H45/H80 seçimi, kapak dahil mi, set adedi, tek pastalık kutu); her cevap ilk cümlede net + mm/buc. Fiyat yok.
 - Engel aynı: önceki 12 kategori SSS'nin hiçbiri canlıda teyitli değil → madde 6 (SSS sayfası) ve 07.12 GEO testi karşılaştırması uygulama teyidine bağlı. Yeni SSS üretimini yavaşlat, uygulamayı takip et.
+## 2026-12-06 — Madde 5: AmbalajShop "Pahare" oz→ml tablosu + 5 SSS onayda (14. kategori SSS; 24.11'den beri bekleyen iş kapandı)
+- Alıntılanabilir öğe: oz→ml tablosu (4/6–7/8/12/16 oz, "aprox.", 1 oz ≈ 29,6 ml) + "kapak dahil mi" net cevabı. GEO soru #6 (pahare carton 8/12 oz en gros) 30.11'de 0 → sayfa canlıya alınınca karşılaştır.
+- Kalan madde 5: Ferroshop "Sisteme fixare". Engel aynı: önceki 13 SSS canlıda teyitsiz.
 (eski) Sıradaki: madde 6 (SSS sayfası) — onaylanan kategori SSS'lerini tek sayfada toplamak. (kategori rehber + SSS; tort ve personalizate onayları buna da sayılır; sırada Ferroshop "Sisteme fixare").

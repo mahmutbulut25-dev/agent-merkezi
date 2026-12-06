@@ -142,3 +142,12 @@ NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-ço
 | servetele craciun / masa / pentru craciun / decorative / modele (05.12, 11 öneri) | emmar | genel (sezon) | ÜRÜN YOK: katalogda Crăciun desenli peçete yok (sadece doğum günü/desenli 33×33 setler + Crăciun napron 33×44 6'lı) → ürün fırsatı | ürün fırsatı | 2026-12-05 |
 | impaturire servetele / decoupage / inele / suport servetele craciun / pepco / jumbo | emmar | bilgi/— | ürün yok / mağaza adı → YOK SAY | yok say | 2026-12-05 |
 | elemente asamblare lemn (05.12) | ferroshop | genel | "Elemente asamblare lemn" kategori (matcher tam; URL teyit) | eşlendi | 2026-12-05 |
+| pahare carton / pret / ieftine / cafea / pentru cafea / cu capac / cafea cu capac / 7 oz / 8 oz (06.12, 19 öneri) | ambalajshop | satın alma | "Pahare" kategori — ANA kelime "pahare carton pentru cafea" (satır 8 ile aynı sayfa); 7/8 oz ürün sayfaları yan | title+giriş+oz→ml tablo+SSS onayda 06.12 | 2026-12-06 |
+| pahare carton cu capac (06.12) | ambalajshop | satın alma | Pahare kategori (SSS #2: kapak ayrı, 100 buc) + Capace pahare kategori iç link | eşlendi | 2026-12-06 |
+| pahare carton pentru inghetata (06.12) | ambalajshop | genel | bol înghețată 4–8 oz ürünü (https://ambalajshop.ro/urun/... "Boluri pentru Înghețată și Patiserie", URL teyit) — bardak değil kâse | eşlendi (yan) | 2026-12-06 |
+| pahare carton jumbo (06.12) | ambalajshop | — | "jumbo" büyük ihtimalle mağaza adı (Jumbo) → YOK SAY | yok say | 2026-12-06 |
+| pahare carton personalizate / craciun (06.12) | ambalajshop | özel/sezon | ÜRÜN YOK (satır 12, 32 ile aynı sinyal; 3. kez) | ürün fırsatı | 2026-12-06 |
+| pahare carton metro / linie productie / utilaj confectionat pahare carton / dispenser | ambalajshop | — | mağaza adı / makine → YOK SAY | yok say | 2026-12-06 |
+| cadouri craciun (+ ieftine/online/simbolice/corporate/educatoare/pentru copii; 06.12, 29 öneri) | emmar | genel/satın alma (sezon) | kişiye hediye niyeti; Emmar paket satıyor → doğrudan eşleşme ZAYIF. Uygun yan: "cadouri simbolice ieftine / educatoare / corporate" → Crăciun + Pungi cadou sayfaları. Yeni blog YOK (Crăciun'a 18 gün, yol haritası: geç) | izle; Ocak'ta Paște/1 Iunie için ders | 2026-12-06 |
+| accesorii instalatii sanitare / apa / gaz (06.12) | ferroshop | genel | Instalații sanitare / Accesorii instalații kategori (URL teyit); "gaz" ürünü katalogda elle teyit edilmedi | eşlendi | 2026-12-06 |
+| accesorii instalatii electrice / craciun | ferroshop | — | ürün yok / gürültü → YOK SAY | yok say | 2026-12-06 |

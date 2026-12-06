@@ -1,0 +1,18 @@
+{
+  "zaman": "2026-12-06 07:06",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 152,
+  "rapor": "Bugün AmbalajShop'ta en güçlü talep karton bardak oldu. \"Pahare\" (bardak) kategori sayfası için hazır metni onaya sundum. Pizza tarafında yeni kelime çıkmadı; asıl sorun onaylanan metinlerin sitede uygulanıp uygulanmadığının bilinmemesi.\n\n⚠️ 25 Kasım'dan beri onaylanan yaklaşık 18 sayfa metninin (pizza merkez sayfası ve ürün başlıkları dahil) sitede uygulanıp uygulanmadığını bilmiyoruz. Katalogda ürün başlıkları hâlâ eski haliyle duruyor. Search Console (Google arama verisi) da bağlı değil, o yüzden sıralama ve tıklama ölçülemiyor.\n\n🍕 Pizza: \"cutii pizza\" (pizza kutusu) aramasından bu hafta yeni kelime gelmedi. Bu yüzden önce onaylanmış metinlerin uygulanması lazım. Logolu kutu bilgisi 7 gündür bekliyor: teslim süresi, kaç renk baskı yapıldığı, en az kaç adet sipariş alındığı.\n\nAmbalajShop: 19 yeni kelime geldi, örneğin \"pahare carton cafea cu capac\" (kapaklı karton kahve bardağı), \"8 oz\", \"pret\" (fiyat). Arama sonuçlarında yerli bir ambalajcı yok; La Fantana, Action ve eMAG çıkıyor. Bizim 8 oz 50'li beyaz bardağımız 7,19 RON, eMAG'de görülen fiyat yaklaşık 7,59 lei. Onaya sunduğum metinde şunlar var: sayfa başlığı ve açıklaması, ons'tan ml'ye çeviri tablosu (8 oz ≈ 240 ml) ve 5 sık sorulan soru (\"Kapak dahil mi?\" gibi).\n\nEmmar: 29 yeni kelime geldi, hepsi \"cadouri craciun\" (Noel hediyesi) aramalarından. Ama bu aramalar kişiye hediye almak için; bizim paket ürünlerimize pek uymuyor. Noel'e 18 gün kaldığı için yeni blog yazısına geç. Bu dersi 1 Haziran (Çocuk Bayramı) ve Paskalya için kullanacağız: \"grup için toplu hediye paketi\" sayfası.\n\nFerroshop: sadece 6 yeni kelime geldi (\"accesorii instalatii sanitare\", yani sıhhi tesisat aksesuarları). Kelime taraması 9 gündür neredeyse durmuş durumda.\n\nBugünün 3 işi:\n1. Patron: bardak kategori metnini onayla.\n2. Yazılımcı: canlıya alınan onaylı metinlerin listesini çıkarsın; yarın pazartesi yapay zekâ görünürlük ölçümü buna bağlı.\n3. Yazılımcı: tarama kelimelerini değiştirsin. Ferroshop için robinet, teava ppr, dibluri, suru",
+  "onaylar": [
+    "AmbalajShop: 'Pahare' (karton/plastik bardak) kategorisine title + giriş metni + oz→ml tablosu + SSS [7035ed63]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
