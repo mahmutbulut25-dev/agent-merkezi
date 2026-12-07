@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-07 09:01",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "haftalik-karne",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 35,
+  "rapor": "⚠️ Haftalık karne (1–7 Aralık): 53 çalışmanın 53'ü başarılı, hata yok. Ama SEO'da ölçüm ve doğrulama sorunu var.\n\n• Yönetici: 7 çalışma, 7 başarılı.\n• Site Sağlığı (seviye 0): 12 çalışma, 12 başarılı. Siteler sağlıklı.\n• Rakip Takip (seviye 0): 2 çalışma, 2 başarılı. Snick, Evopack, BraziPremium, Romstal, Evamar ve La Habibi 1 Aralık'tan beri 0 sayfa döndürüyor. Bu altı rakip fiilen izlenemiyor.\n• Sosyal Medya (seviye 1): 7 çalışma, 7 başarılı. 12 taslak onaylandı, 0 ret, düzeltme kaydı yok. 3 taslak şu an onayınızı bekliyor.\n• Blog Yazarı (seviye 1): 18 çalışma, 18 başarılı. 12 yazı onaylandı, 0 ret, düzeltme kaydı yok.\n• SEO Uzmanı (seviye 2): 7 çalışma, 7 başarılı. 7 onay kaydı var, hepsi onaylandı. Bu ay onaylanan 18 site metninden hiçbirinin sitede yayında olduğu teyit edilmedi. Yapay zekâ görünürlük testi 2 haftadır 0/30. Search Console bağlı olmadığı için sıra ve tıklama ölçülemiyor.\n• Dağıtım: kapalı. Onaylı paylaşım ve yazılar Telegram kanalı, Bluesky ve Threads'e yayılmıyor.\n\n📥 Onay bekleyen 6 iş var, en eskisi yaklaşık 2 saattir bekliyor:\n• SEO: 3 iş (AmbalajShop kategori metni, Emmar Noel kategorisi, SEO eğitim güncellemesi)\n• Sosyal Medya: 3 iş (AmbalajShop, Emmar, Ferroshop)\n\nÖnerilerim:\n1. SEO'nun işi sitede görünmüyor. Yeni metin üretmek yerine yazılımcıdan canlıdaki metinlerin listesini isteyin. Search Console'u da bağlayın, bunu yalnızca siz yapabilirsiniz.\n2. Blog Yazarı'nın ilk hafta onay süreci 2 Aralık'ta bitti ve 12 yazı da düzeltmesiz onaylandı. Tam otomatiğe (seviye 2) geçirmeyi düşünebilirsiniz.\n3. Sosyal Medya'nın 12 taslağı da onaylandı, ama bunlar henüz Ürün Bilgi Bekçisi kontrolünden geçen fiyatlı paylaşımlar. Seviye değişikliğini birkaç hafta daha izleyip karar vermenizi öneririm.\n\nKarar sizde: Blog Yazarı'nı seviye 2'ye alayım mı, ve Dağıtım agent'ını açayım mı?",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
