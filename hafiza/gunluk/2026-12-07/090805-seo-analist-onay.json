@@ -1,0 +1,9 @@
+{
+  "zaman": "2026-12-07",
+  "agent": "seo-analist",
+  "tur": "onay",
+  "onay_id": "c539759f",
+  "baslik": "SEO Uzmanı eğitim güncellemesi (Aralık 2026)",
+  "icerik": "1) UYGULAMA ÖNCE: 24.11–06.12 arasında 18 site metni onaylandı ama sitede uygulandığı hiç teyit edilmedi (katalogda pizza başlıkları hâlâ eski). Kural önerisi: onaylı ama uygulanmamış metin sayısı 10'u geçerse agent yeni site metni onayı yazmaz (sadece Noel gibi sezon acilleri ve pizza); onun yerine 'uygulama listesi' çıkarır. Yazılımcı uyguladığı onayları bir dosyaya tarihle yazsın (ör. calisma/veri/uygulanan-onaylar.json) ki agent ölçüme başlayabilsin.\n2) TOHUM KELİMELERİ AGENT'TAN: arama önerisi betiği her gün aynı tohumları kullanıyor; Ferroshop'ta 9 gün neredeyse 0 yeni kelime geldi, öneriler 2 haftadır not olarak bekledi. Kural önerisi: agent hafiza/seo-analist/tohumlar.json dosyasına yarının tohumlarını yazsın, betik oradan okusun.\n3) GEO ÖLÇÜMÜ: haftalık 30 soru testi 2 haftadır 0/",
+  "karar": "onaylandi"
+}
