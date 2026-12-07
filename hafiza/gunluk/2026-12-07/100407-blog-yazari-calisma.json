@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-12-07 10:04",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 190,
+  "rapor": "Bugün AmbalajShop için 2 yazıyı onayınıza sundum. JSON doğrulaması ve kelime sayımı yapılamadı, çünkü Bash reddedildi. Kelime sayıları elle tahmin.\n\n📝 WordPress (HoReCa la Zi), tahmini ~1130 kelime: \"Etkinlikte kaç şampanya/şarap bardağı ve tabak gerekir (30/60/100 davetli)\"\n- Kişi başı 1 şampanya bardağı (120 ml), 2 şarap bardağı (160 ml) ve 2 tabak (17/19/21 cm) hesabı; setler 50'lik, yukarı yuvarlanıyor.\n- Davetli sayısına göre hesap tablosu, şişeden kaç bardak çıktığı, bufe düzeni ve SSS var.\n- AmbalajShop.ro düz metin ve imza satırıyla geçiyor; fiyat ve mağaza linki yok.\n\n📝 Tumblr, tahmini ~380 kelime: \"PP Burger & Chips kasesi mi, karton menü kutusu mu\"\n- İki bölmeli, şeffaf kapaklı PP kase ile 180×117×90 karton menü kutusunun karşılaştırma tablosu.\n- Patates kutusu ölçüleri ve hafta sonu adet hesabı var.\n- Katalogda olmayan bilgiler (kase ölçüsü, kutu bölmesi) \"belirtilmemiş\" diye yazıldı.\n\n⚠️ Dikkat edilecekler:\n- Katalogda tutarsızlık var: şarap bardağı fişi \"cam\" diyor, şampanya bardağı \"plastik\". Yazıda \"malzemeyi fişten kontrol et\" denildi, kesin bir şey yazılmadı.\n- Kişi başı adetler ve \"bufe düzeni\" kuralları genel pratik olarak etiketli.\n- SEO Uzmanı'nın icerik-plani.md dosyasında yeni AmbalajShop brief'i yok.\n\nKarar: İki yazıyı onaylıyor musunuz? Düzeltme isterseniz yazın.",
+  "onaylar": [
+    "AmbalajShop · Tumblr · Burger & Chips PP kase mi, karton menü kutusu mu [ecdaaa7a]",
+    "AmbalajShop · WordPress · Etkinlik için şampanya/şarap bardağı ve tabak: kaç set gerekir [be6f3196]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
