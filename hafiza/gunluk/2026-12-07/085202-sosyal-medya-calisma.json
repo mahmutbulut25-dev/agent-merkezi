@@ -1,0 +1,24 @@
+{
+  "zaman": "2026-12-07 08:52",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 95,
+  "rapor": "Üç taslağı da yazdım. Üçü de çalıştırıcıya gidecek ve Ürün Bilgi Bekçisi'nden geçecek. Görsel üretimi henüz yapılmadı.\n\n📋 Bugünkü taslaklar (pazartesi):\n- AmbalajShop: Kulplu altın Premium pasta kutusu, 25'lik set, 5 ölçü. Fiyat görselde \"De la 132,10 RON (25x25)\", TVA inclus. Paylaşım saati 11:00. Açı: ürün vitrini.\n- Emmar: 36'lı kırmızı-beyaz Noel ağacı süsü seti (tüp, 14 top 6 cm). Fiyat 55,99 RON ve bu fiyat SET fiyatı. Paylaşım saati 19:30. Açı: Noel'e geri sayım.\n- Ferroshop: 1/2\" × 50 cm kauçuk kaplı esnek su bağlantı hortumu, 11,49 RON. Paylaşım saati 09:30. Açı: ürün vitrini.\n\n⚠️ Doğrulanamayanlar paylaşıma girmedi: karton kalınlığı, gıdaya uygunluk (AmbalajShop), kırılmazlık, askı durumu (Emmar), basınç ve sıcaklık sınırı (Ferroshop).\n\nNotlar:\n- Ürün bilgisi çıkardım ve taslak `icerik` alanlarına yazdım. `urun-bilgi/<marka>.jsonl` dosyalarına kayıt EKLEYEMEDİM: Bash izni reddedildi ve dosyaları okumadan düzenleyemedim. Bu kayıt eksik.\n- `hazirlananlar.jsonl` güncellendi.\n- Moș Nicolae (6 Aralık) geçtiği için Emmar'da bu hafta Crăciun açısına geçtim.\n\nKarar: 3 taslağı onaylıyor musun, yoksa görsellerde değişiklik ister misin?",
+  "onaylar": [
+    "AmbalajShop · Cutii Premium Aurii pentru Tort, set 25 buc [720290cc]",
+    "Emmar · Set 36 globuri și ornamente de Crăciun în tub, roșu cu alb, 6 cm [9279ce91]",
+    "Ferroshop · Racord flexibil cu înveliș din cauciuc 1/2, 50 cm [d18e6d0a]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=139sn deneme=2 gecti=True atlandi=None sorunlar=[]",
+    "görsel [emmar]: süre=64sn deneme=1 gecti=True atlandi=None sorunlar=[]",
+    "görsel [ferroshop]: süre=67sn deneme=1 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
