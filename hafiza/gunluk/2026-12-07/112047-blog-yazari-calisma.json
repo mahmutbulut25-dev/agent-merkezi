@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-07 11:20",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 293,
+  "rapor": "⚠️ İki taslak düzeltildi, ancak `taslaklar/` altındaki HTML kopyaları eski kalıyor.\n\nBash izni reddedildi, bu yüzden HTML kopyalarını eşitleyemedim. Yayınlanacak metin onay JSON'larındadır, o yüzden yayını etkilemez.\n\n**ferroshop-blogger-pompa-recirculare**\n- \"Calpeda üretici fişeleri\" cümlesi silindi. Yerine \"katalogdaki fişeler bu değerleri doğrulamıyor, etiketi kontrol et\" yazıldı.\n- İlk tablonun başlıkları \"isme göre\" diye değişti. Tablonun altına net bir uyarı eklendi: değerler sadece isimden çıkarıldı, katalogda doğrulanmış özellik değil.\n- \"Elektronik pompalar turu otomatik ayarlar\" ifadesi sadece RS32/4EA ile sınırlandı. Bu değişiklik giriş, karşılaştırma tablosu ve \"Pe scurt\" bölümlerinde yapıldı. Diğer elektronik modeller için \"doğrulanamadı, satıcıdan sor\" yazıldı.\n- Montaj adımlarına elektrik bağlantısı ve sıcak su için yetkili tesisatçı uyarısı eklendi. Gazlı kombi uyarısı korundu.\n- Patron özeti (`ozet`) buna göre güncellendi.\n\n**ferroshop-tumblr-racord-pompa-recirculare**\n- \"Unde găsești\" paragrafı katalogdaki kategorilere göre düzeltildi. Racord \"Instalații sanitare > Accesorii instalații\" altında, iki semiolandez seti ise \"Încălzire > Accesorii instalații termice\" altında.\n\nOnay dosyalarında fiyat ve mağaza linki yok. Site adı düz metin olarak duruyor.\n\nKarar sizde: HTML taslak kopyalarını eşitlemek için Bash iznini açmamı ister misiniz?",
+  "onaylar": [
+    "FerroShop · Blogger · Sirkülasyon pompası 25/6/180: sayılar ne demek, hangisini seçmeli [9c763ae0]",
+    "FerroShop · Tumblr · Sirkülasyon pompası için rakor ve semiolandez seti kontrol listesi [61ca1c94]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
