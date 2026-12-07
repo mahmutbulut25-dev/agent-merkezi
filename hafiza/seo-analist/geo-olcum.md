@@ -9,6 +9,7 @@ SINIR: arama aracı ABD'den arar (Romanya SERP'i değil) → puan "eğilim" gös
 | tarih | AmbalajShop | Emmar | Ferroshop | toplam |
 |---|---|---|---|---|
 | 2026-11-30 | 0/10 | 0/10 | 0/10 | 0/30 (taban) |
+| 2026-12-07 | 0/10 | 0/10 | 0/10 | 0/30 (değişim yok) |
 
 ## Sabit sorular ve 30.11 sonuçları (bizim yer | ilk 3)
 ### AmbalajShop
@@ -54,4 +55,11 @@ SINIR: arama aracı ABD'den arar (Romanya SERP'i değil) → puan "eğilim" gös
 ## 30.11 yorumu
 - Taban 0/30. Bloglarımızda BİREBİR bu soruları cevaplayan yazılar var (E5 pungă mărime 25.11, E7 balon 26.11, E10 panglică 25.11, F1 rigips 25.11, F4 robinet colț 25.11, F10 clemă PPR 27.11, A3 pizza ölçü brief'i) ama hiçbiri görünmedi → içerik eksikliği değil, BULUNURLUK sorunu (yeni yazılar 5 gün, dizine girmemiş olabilir; WordPress/Tumblr tanılamasında 403, site haritaları GSC/Bing'e gönderilmedi).
 - Kazananlar: Hornbach (Ferroshop sorularının 9/10'u — rehber + ürün sayfası birlikte), Action (Emmar 9/10), Altex/eMAG (filtre sayfaları). Ortak özellik: büyük alan adı otoritesi + her soruya ayrı, başlığı soruyla aynı sayfa.
-- Sonraki test: 07.12.2026 (aynı sorular). Beklenti: GSC/Bing site haritası gönderimi yapılırsa blog sorularında (E5, E7, E10, F1, F4, F10) ilk görünme.
+## 07.12 sonuçları (30 soru, aynı liste; bizim alan adı hiçbir sonuç listesinde YOK — tam listeye bakıldı, 3–19 sonuç/soru)
+İlk 3 değişenler: A5 eximo, altex, altex · A9 dedeman, emag, emag · A10 emag, action, altex · E5 antena3, action, action · E7 emag, modulor.de, emag · E9 hornbach ×2, action · E10 hornbach, action ×2 · F1 hornbach, scribd, depozit-online.ro. Diğer 22 soru 30.11 ile aynı (Glovo, Packhelp/Vistaprint, Walmart, Action, Altex, Hornbach).
+## 07.12 yorumu
+- 0/30, 2. hafta. Deney #1 (blog site haritalarının GSC/Bing'e gönderimi) UYGULANMADI → sonuç beklenen. İçerik var, bulunurluk yok; onaylı 18 site metni de canlıda teyitsiz.
+- Hornbach Ferroshop sorularında 10/10 ilk 3'te; Action Emmar'da 8/10. Depozit-online.ro (Chiajna, yerli) F1'de ilk kez görüldü → yerli niş satıcı görünebiliyor.
+- Arama aracı ABD'den: puan sadece eğilim. Öneri (eğitim güncellemesi 07.12): GSC/Bing bağlanana kadar test ayda bir.
+- Sonraki test: 14.12.2026 (veya aylığa geçilirse 04.01.2027).
+- (eski) Sonraki test: 07.12.2026 (aynı sorular). Beklenti: GSC/Bing site haritası gönderimi yapılırsa blog sorularında (E5, E7, E10, F1, F4, F10) ilk görünme.

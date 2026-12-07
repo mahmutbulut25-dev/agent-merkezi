@@ -2,6 +2,14 @@
 Not: WebSearch sonuçları Google'ın birebir sıralaması DEĞİL; "arama sonuçlarında görülen" olarak okunmalı.
 Not (30.11): arama aracı ABD'den arıyor → yabancı siteler (walmart, droppe, takeaware) şişiyor; Romanya'daki gerçek SERP farklı olabilir. Karar için GSC şart.
 
+## 2026-12-07 — "pungi hartie cu maner en gros pret" (ambalajshop)
+Görülen: eMAG ürün/vitrin sayfaları (1000'lik gıda kâğıt poşeti 16×8,5×23 ≈362 lei; 100'lük kraft ≈206 lei — doğrulanmadı), compari.ro (Paper Craft firma sayfası, fiyatsız), Altex/Trendyol/Okazii hediye poşetleri, Hornbach 8'li hediye poşeti, OLX. Toptan HoReCa kâğıt poşet kategori sayfası GÖRÜLMEDİ; Evamar yalnız logolu çanta ürünüyle (#9).
+Kazanmak için: "Sacoșe și pungi" kategorisinde title'da "pungi hârtie cu mâner" + set adedi (250/1000/5 kg) + kullanım (pâine, patiserie, livrare) + SSS (onay 07.12). Ürün başlıklarındaki "— varyant" çift adı (30.11 şablon onayı) aynı sorunu burada da çözer. eMAG fiyatları müşteri metnine YAZILMAZ.
+## 2026-12-07 — "racorduri flexibile apa inox 1/2 pret" (ferroshop)
+Görülen: 20 sonucun 20'si Hornbach (kategori "Racorduri flexibile apă" + ürün sayfaları; görülen fiyatlar ≈16–28 lei, doğrulanmadı). Başlık kalıbı: "Racord flexibil apă din inox cu garnitură 1/2\"FI x 1/2\"FE 50 cm" — tür + apă + malzeme + bağlantı tipi + boy.
+Bizde: 84 ürün, inox 1/2 FI 30 cm 13,99 / 50 cm 17,59 / 100 cm 27,19 RON (TVA inclus), EPDM+metal örgü 30–200 cm (200 cm 25,69 RON). Başlıklarımızda "apă" YOK, "1/2100cm" gibi bozuk yazım, ă/ș eksik ("invelis", "monocomanda").
+Kazanmak için: başlık şablonu "Racord flexibil apă inox 1/2\" FI × 1/2\" FI, 50 cm" + kategori title/giriş/SSS (FI/FE farkı, boy seçimi, sıcak su) → onay 08.12. Fiyat avantajı küçük/denk → fark netlik ve stok (Voluntari) mesajıyla.
+
 ## 2026-12-02 — "lumanari tort pret pachet en gros" (emmar)
 Görülen: eMAG ürün sayfaları (12'li spiral set ≈20,39 lei; tek rakam mumu Amscan ≈7–9 lei), Okazii (5'li set ≈12,67 lei), Action (4,59 RON/buc), Hornbach, Dedeman ve Altex genel "lumânări și candele" kategorileri, price.ro. Hepsi PERAKENDE / tekli; "la pachet / en-gros" konumlu yerli sayfa GÖRÜLMEDİ (Baloane, Pungi cadou ile aynı desen).
 Kazanmak için: "Lumânări și decor pentru tort" kategori sayfası title'ında "la pachet" + "prețul e pe pachet" + "24 × aceeași cifră" netliği + SSS (onay emmar-lumanari-tort-kategori-metni 02.12). Ürün başlıkları zaten iyi (boy + paket adedi + "24 × cifra") → dokunma. Fiyat karşılaştırması müşteri metnine YAZILMAZ.

@@ -1,7 +1,14 @@
 # SEO yol haritası — durum (SEO Uzmanı her pazartesi günceller)
 Ayrıntılı belge: patrona verilen "SEO ve Yapay Zekâ Görünürlüğü Yol Haritası" (24.11.2026).
 Durum: ☐ başlamadı · ◐ sürüyor · ☑ bitti
-Son güncelleme: 2026-11-30 (Pazartesi, hafta 1 sonu)
+Son güncelleme: 2026-12-07 (Pazartesi, hafta 2 sonu + aylık özet)
+## AYLIK ÖZET (24.11–06.12.2026, ilk ay) ve Aralık planı
+- Yapılan: 18 site metni onaylandı (AmbalajShop 9: tort, personalizate, tacâmuri, caserole, cutii pizza + başlıklar, burger, prăjituri, pahare; Emmar 6: Crăciun, globuri, pungi cadou, baloane, decor petrecere, instalații; (Emmar lumânări tort + AmbalajShop boluri 02.12 onayları için karar kaydı yok); Ferroshop 3: Organization, GTIN şeması, baterii). Kelime veritabanı: AmbalajShop 402, Emmar 311, Ferroshop 304. Rakip boşluğu 31 satır. ~10 blog brief'i.
+- Değişmeyen: GEO 0/30 → 0/30; GSC yok (sıra/tıklama ölçülemedi); PageSpeed 2 pazartesi 429; onaylı metinlerin hiçbiri canlıda teyitli değil.
+- Aralık planı (sıra): 1) yazılımcı onaylı metinleri uygulasın + tarih listesi 2) GSC erişimi + blog site haritaları GSC/Bing (deney #1) 3) pizza logolu kutu bilgisi (patron) 4) Revelion + Dragobete/Mărțișor brief'leri 15.12'ye kadar 5) PageSpeed API anahtarı.
+## Hafta 2 özeti (01–07.12)
+- Onaya giden: Ferroshop baterii, Emmar baloane/decor/instalații, AmbalajShop burger/prăjituri/pahare (onaylandı); Emmar lumânări + AmbalajShop boluri (02.12, karar kaydı yok); 07.12: pungi hârtie + Emmar masă de Crăciun + eğitim güncellemesi.
+- ⚠️ Uygulama teyidi YOK (pizza başlıkları katalogda eski, 8. gün). GEO 07.12 = 0/30.
 ## Hafta 1 özeti (24–30.11)
 - Onaya giden/onaylanan: 10 onay ONAYLANDI (kategori metinleri: tort, personalizate, tacâmuri, caserole, cutii pizza; Emmar Crăciun, globuri, pungi cadou; Ferroshop Organization + GTIN şeması). Uygulama durumu sitede DOĞRULANMADI → yazılımcı "uygulandı" tarihlerini bildirsin (deney ölçümü için şart).
 - Ölçüm: GSC hâlâ bağlı değil; PageSpeed 30.11'de API 429 hatası; GEO taban puanı 0/30 (geo-olcum.md).
@@ -9,7 +16,7 @@ Son güncelleme: 2026-11-30 (Pazartesi, hafta 1 sonu)
 ## Faz 0 ek (30.11)
 ◐ GEO ölçümü kuruldu (30 sabit soru, her pazartesi) — taban 0/30
 ☐ Dış blogların site haritaları GSC + Bing'e (patron/yönetim) — deney #1
-☐ PageSpeed API anahtarı (yazılımcı, ücretsiz) — 30.11 ölçüm alınamadı
+☐ PageSpeed API anahtarı (yazılımcı, ücretsiz) — 30.11 ve 07.12 ölçüm alınamadı (429)
 
 ## Faz 0 — Ölçüm altyapısı (1. hafta)
 ◐ Google Search Console: AmbalajShop'un GSC hesabı ZATEN VAR (patron bilgisi); Emmar/Ferroshop kontrol edilecek. Agent'ın okuması için hizmet hesabı erişimi (GSC_HESAP_JSON) — patron + yönetim sohbeti

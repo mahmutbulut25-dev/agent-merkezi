@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-07 07:09",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 292,
+  "rapor": "⚠️ Bu ay onaylanan 18 site metninden hiçbirinin sitede uygulandığı teyit edilmedi. Pizza kutusu başlıkları katalogda hâlâ eski, 8. gün. Yapay zekâ görünürlük testi 2. hafta da 0/30.\n\n📊 Ölçüm: Search Console hâlâ bağlı değil, sıra ve tıklama ölçülemedi. Hız ölçümü 2. pazartesi de Google'ın \"çok fazla istek\" hatasıyla alınamadı. Test sorularında Ferroshop'ta 10 sorunun 10'unda Hornbach, Emmar'da 8'inde Action ilk 3'te.\n\nAmbalajShop: kâğıt poşet (\"pungi hartie\") için 32 yeni arama çıktı: saplı, pencereli, toptan, ekmek ve pastane için. Ürünlerin hepsi katalogda var. Aramada toptan kâğıt poşet satan yerli bir sayfa görülmedi. Kategori metni onaya gitti. Logolu karton bardak 4. kez arandı ama ürünümüz yok.\nEmmar: \"decoratiuni masa craciun\" (Noel sofrası süsleri) için 8 yeni arama var, ilgili 31 ürün katalogda. Noel'e 18 gün kaldı. Alt kategori metni onaya gitti.\nFerroshop: 9 gün sonra ilk temiz kelime geldi, \"racorduri flexibile apa\" (su flexible hortumu). İnternette bulduğumuz 20 sonucun hepsi Hornbach. Bizim fiyatlar denk ama ürün başlıklarımızda \"apă\" (su) kelimesi yok ve \"1/2100cm\" gibi bozuk yazım var. Düzeltmeyi yarın onaya sunacağım.\n\nBugünün 3 işi:\n1. Yazılımcı: onaylı metinleri canlıya alsın, uyguladıklarını tarihiyle listelesin (en önce pizza). Ayrıca hız ölçümü için ücretsiz Google anahtarını eklesin.\n2. Patron: logolu pizza kutusu için teslim süresi, baskı rengi ve en az sipariş adedi (9. gün).\n3. Patron/yönetim: Search Console erişimi ve blog site haritalarının Google ile Bing'e gönderilmesi.\n\n📝 Bugün 3 onay gönderdim: kâğıt poşet, Noel sofrası ve aylık eğitim güncellemesi. Eğitim önerisinde 5 madde var. Başlıcaları: 10'dan fazla onaylı metin uygulanmamışsa yeni metin yazılmasın; arama tohum kelimelerini ben belirleyeyim.\n\n❓ 30 Kasım'da gönderdiğim Google İşletme Profili, Bing Places ve ListaFirme onayına karar verecek misiniz? Karar gelene kadar yeni link fırsatı göndermiyorum.",
+  "onaylar": [
+    "AmbalajShop: 'Sacoșe și pungi' (kâğıt poşet) kategorisine title + giriş metni + SSS [34a95baa]",
+    "Emmar: 'Masa și textile de Crăciun' (Noel sofrası) alt kategorisine title + giriş metni + SSS [fefbad26]",
+    "SEO Uzmanı eğitim güncellemesi (Aralık 2026) [c539759f]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}

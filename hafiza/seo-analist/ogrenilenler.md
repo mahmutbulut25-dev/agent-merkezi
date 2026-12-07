@@ -5,3 +5,9 @@
 - Kazanan kalıp (Hornbach/Action/Altex): başlığı sorunun kendisi olan tek sayfa + ürün sayfasıyla bağlantı. → Brief kuralı: H1 = aranan sorunun doğal hali; ilk 2 cümle net cevap; ölçü/adet tablosu.
 - Ürün başlıklarında rakip ilanlar ölçü + adet + renk'i ilk 50 karaktere koyuyor; bizim şablon "ürün adı — varyant adı" ile çift başlık üretiyor → şablon düzeltmesi tek seferde yüzlerce sayfayı iyileştirir.
 - Arama aracı ABD'den arıyor: yabancı siteler şişer; karar SERP notuna değil, GSC verisine dayanmalı.
+## 2026-12-07 (hafta 2)
+- GSC hâlâ yok → kazanan/kaybeden analizi 2. hafta da ölçülemedi.
+- Darboğaz içerik değil UYGULAMA: 18 onaylı site metni, 0 teyitli uygulama; GEO 0/30 → 0/30. Yeni metin yazmak tek başına sonuç getirmiyor → önce uygulama listesi ve tarih.
+- Hornbach deseni (racord flexibil): ürün başlığı "Racord flexibil apă din inox cu garnitură 1/2\"FI × 1/2\"FE, 50 cm" → tür + "apă" + malzeme + bağlantı + boy. Bizim başlıklarda "apă" yok, biçim bozuk ("1/2100cm"). Brief/başlık kuralı: kullanım kelimesi (apă/gaz) + ölçü birimi boşluklu yazılır.
+- Matcher "kismi" dediği kelimelerin bir kısmı aslında ürünümüz var (pungi hartie pentru paine/patiserie/tacamuri, albe; racorduri lungi 150–200 cm) → katalog her seferinde elle doğrulanmalı.
+- Geçen haftanın dersi (brief'e): ilk 2 cümle net cevap + ölçü/adet tablosu; başlık = sorunun doğal hali; ürün sayfasına en fazla 3 link.
