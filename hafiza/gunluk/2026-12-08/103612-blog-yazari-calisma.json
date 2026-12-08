@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-08 10:36",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 312,
+  "rapor": "✅ Emmar Blogger suvenir yazısındaki 4 editör notunu düzelttim. Dosya aynı adla duruyor (`emmar-blogger-suveniruri-romania.json`) ve yeniden onaya hazır.\n\n- **Katalog kontrolü:** Katalog 12'li, 24'lü ve 25'lik magnet paketlerinin hepsini \"magneți identici\" diye tanımlıyor. Yazı bunun tersini söylüyordu.\n- **Yanlış paragraf:** \"Fişler identici mi diferit mi demiyor\" paragrafını, paketlerin hepsinin aynı modelden oluştuğunu söyleyen bir cümleyle değiştirdim. Farklı modeller isteyen okura farklı model paketleri almasını öneriyor.\n- **\"Fişte olmayanlar\" listesi:** \"Paket içindeki magnetler aynı mı farklı mı\" maddesini sildim.\n- **\"Pe scurt\" son maddesi:** \"modele din pachet\" ifadesini çıkardım. Yerine \"paketlerdeki magnetler aynı modeldir; bardak malzemesi ve magnet kalınlığı fişte yok\" bilgisini koydum.\n- **Dosyalar:** Aynı düzeltmeler hafızadaki taslak HTML'ye de işlendi. Onay JSON'undaki Türkçe özetten \"paket içi modeller\" ifadesini de kaldırdım.\n\nFiyat ve link yok. Emmar.ro düz metin olarak duruyor. Diğer dosyalara dokunmadım.",
+  "onaylar": [
+    "Emmar · Blogger · Yabancı misafirlere Romanya hatıra eşyaları: ne seçilir, kaç tane gerekir [c9dd4ad1]",
+    "Emmar · Tumblr · 13×18 cm kapaklı ajanda: 12'li pakette ne var, hangi koleksiyon [0bc8d877]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
