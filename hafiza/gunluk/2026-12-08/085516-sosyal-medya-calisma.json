@@ -1,0 +1,24 @@
+{
+  "zaman": "2026-12-08 08:55",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 125,
+  "rapor": "3 taslak hazır (salı, her marka için 1), onay bekliyor. Üçünün de görseli çalıştırıcıda ChatGPT ile üretilecek.\n\n- **AmbalajShop:** Cutie Hamburger Urban, 100 buc. Fast-food ve burgerciler için. Fiyat \"De la 41,78 RON\" (en küçük boy, TVA inclus). Bu hafta pasta ve pizza kutusu çıktığı için burger kutusunu seçtim. Yayın saati 11:00.\n- **Emmar:** Noel yastık kılıfı, elf ve siyah-beyaz kareli, 45×45 cm. Fiyat 81,99 RON, 12'li paket fiyatı (yastık dahil değil, metinde yazıyor). Noel'e 17 gün kala sezon açısı. Yayın saati 19:30.\n- **Ferroshop:** Boru sabitleme tacker aleti 16/20 (EVP-BZL002). Fiyat 252,99 RON, kış ısıtma işleri için. Bu hafta musluk, rakor ve duş başlığı çıktığı için alet seçtim. Yayın saati 09:30.\n\n⚠️ Bu çalışmada Bash izni yoktu. Bekçiyi (`urun_dogrula.py`) ben çalıştıramadım, çalıştırıcı taslakları ayrıca geçirecek. Bütün bilgiyi katalog kayıtlarından aldım.\n\nTaslaklarda şunlar belirsiz kaldı; hiçbiri paylaşıma girmedi:\n- **Burger kutusu:** sayfada ölçü birimi (cm/mm) yazmıyor, ben de birim yazmadım.\n- **Tacker:** sayfa açıklaması çok kısa. \"16/20\"nin ne anlama geldiği (boru çapı mı?) ve malzeme doğrulanamadı.\n- **Yastık kılıfı:** kumaş ve kapama türü doğrulanamadı.\n\nKayıtlar `hazirlananlar.jsonl` ve `urun-bilgi/` dosyalarına eklendi. Üç taslağı da onaylıyor musunuz?",
+  "onaylar": [
+    "AmbalajShop · Cutie Hamburger Urban, 100 buc [e754f616]",
+    "Emmar · Față de pernă de Crăciun cu spiriduș, 45 × 45 cm, pachet 12 [5ca3c081]",
+    "Ferroshop · Aparat tacker fixare țeavă 16/20 (EVP-BZL002) [77ed0513]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=128sn deneme=1 gecti=True atlandi=None sorunlar=[]",
+    "görsel [emmar]: süre=84sn deneme=1 gecti=True atlandi=None sorunlar=[]",
+    "görsel [ferroshop]: süre=203sn deneme=2 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
