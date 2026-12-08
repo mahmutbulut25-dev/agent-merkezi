@@ -136,5 +136,16 @@ Kazanmak için: sayfada "pentru cafea", "cu capac", ml karşılığı geçmeli �
 Görülen: haber/advertorial listeleri (stirileprotv, antena3, observatornews, bzi, newsweek), Action "cadouri sub 25 de lei" moment sayfası, C&A. Hiçbiri "la pachet / grupă" konumlu değil; ilk sıralar haber siteleri + Action.
 Kazanmak için: bu yıl için geç (blog indekslenmesi 2–4 hafta). Ders: "cadouri simbolice / pentru grupă / educatoare" = Emmar'ın paket modeline uyan niş → 1 Iunie ve Paște 2027 için 6–8 hafta önce rehber + "pachet pentru grupă" iniş sayfası. Haber siteleri ilk sırada → basın bülteni/editoryal fırsat (link-firsatlari).
 
+## 2026-12-08 — "robineti apa 1/2 pret robinet coltar" (ferroshop)
+Görülen: 18/18 sonuç Hornbach ürün sayfası (robinet colțar 1/2×3/8 crom ≈15,50 lei, Roca 1/2×1/2 cu filtru ≈39,70 lei — anlık, doğrulanmadı; Veporit, Differnz, Alca). Kategori/rehber sayfası, Altex/Dedeman görülmedi (öneri listesinde "dedeman", "leroy merlin" var → marka-mağaza aramaları, hedeflenmez). Sayfa tipi: tekil ürün sayfası, giriş/çıkış ölçüsü başlıkta "1/2x3/8".
+Bizde: "Baterii și robineți > Robineti apa" 82 ürün; colțar 1/2×3/8 alamă cromat 23,69 RON, inox modeller (Classic/Square/Modern/Matte/Black), sferic 1/2–2", dublu serviciu. Başlıklar aksansız ("coltar", "sfera", "pana"), ölçü bitişik ("ceramic1/2*3/8").
+Kazanmak için: başlık "Robinet colțar 1/2\" × 3/8\", alamă cromată, cu rozetă" (Hornbach'taki gibi ölçü başlıkta, ama Romence harfli) + kategori adı "Robineți apă" + giriş/SSS: "1/2 × 3/8 sau 1/2 × 1/2?" (3/8 = racord flexibil baterie/rezervor), "colțar vs sferic vs dublu serviciu". Dış blog yazımız (robinet de colț, 25.11) kategoriye bağlanmalı. Onay: uygulama kuralı nedeniyle bekletildi (uygulama-listesi.md).
+Taslak (onaya hazır): Title (≈55 kr.) "Robineți apă: colțar, sferici și dublu serviciu | Ferroshop" · Meta (≈150 kr.) "Robineți de colț 1/2\" și 1/2\" × 3/8\", robineți sferici 1/2\"–2\", robineți dublu serviciu și cartușe ceramice. Stoc în Voluntari, livrare în toată România." · H1 "Robineți pentru apă". TR: Su vanaları: köşe, küresel ve bahçe tipi; stok Voluntari, tüm Romanya'ya teslim.
+
+## 2026-12-08 — "pungi hartie personalizate cu logo pret 1000 buc" (ambalajshop)
+Görülen: economica.net advertorial (Pungescu — "min. 5000 buc" diyor, doğrulanmadı), eMAG baskısız gıda poşeti 1000'lik ≈362 lei, Shein/Okazii hediye poşetleri, compari Paper Craft, Hornbach. Fiyatı açık yazan logolu poşet sayfası GÖRÜLMEDİ.
+Bizde: kraft mâner plat personalizate 27×17×29 720 RON / 32×17×35 790 RON, 1000 buc/set (TVA inclus varsayımı katalog fiyatı; açıklama tek cümle).
+Kazanmak için: ürün sayfası metni — fiyat açık + "de la 1000 buc" + baskı adımları + teslim süresi + renk sayısı + logo formatı (PATRON bilgisi; pizza logolu kutuyla aynı 3 soru, 10. gün). Şehir sayfası açma (ince içerik); "livrare în toată România" yeter.
+
 ## 2026-11-24 — "lumanari cifre tort pret pachet" (emmar, ek kontrol)
 Görülenler: Action (tekli XL ~4,59 lei), eMAG tekli rakam mumları (~2,90 lei), Shein, Sezamo. Hepsi TEKLİ satış. Emmar 12'li paket satıyor (ör. cifra 0, 12 buc 23,99 RON, katalog) → ayrışma: "pachet 12 bucăți / pentru cofetării și evenimente / en-gros". Kategori sayfasında bu fark ilk cümlede söylenmeli.

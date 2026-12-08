@@ -6,6 +6,8 @@ Son güncelleme: 2026-12-07 (Pazartesi, hafta 2 sonu + aylık özet)
 - Yapılan: 18 site metni onaylandı (AmbalajShop 9: tort, personalizate, tacâmuri, caserole, cutii pizza + başlıklar, burger, prăjituri, pahare; Emmar 6: Crăciun, globuri, pungi cadou, baloane, decor petrecere, instalații; (Emmar lumânări tort + AmbalajShop boluri 02.12 onayları için karar kaydı yok); Ferroshop 3: Organization, GTIN şeması, baterii). Kelime veritabanı: AmbalajShop 402, Emmar 311, Ferroshop 304. Rakip boşluğu 31 satır. ~10 blog brief'i.
 - Değişmeyen: GEO 0/30 → 0/30; GSC yok (sıra/tıklama ölçülemedi); PageSpeed 2 pazartesi 429; onaylı metinlerin hiçbiri canlıda teyitli değil.
 - Aralık planı (sıra): 1) yazılımcı onaylı metinleri uygulasın + tarih listesi 2) GSC erişimi + blog site haritaları GSC/Bing (deney #1) 3) pizza logolu kutu bilgisi (patron) 4) Revelion + Dragobete/Mărțișor brief'leri 15.12'ye kadar 5) PageSpeed API anahtarı.
+## Hafta 3 notları (08–14.12)
+- 08.12: Eğitim kuralı devrede (20 onaylı / 0 teyitli) → yeni site metni onayı yok; uygulama-listesi.md + yazılımcıya bilgi onayı. tohumlar.json ilk kez yazıldı. Bekletilen: Ferroshop racorduri + robineți apă, AmbalajShop logolu poşet.
 ## Hafta 2 özeti (01–07.12)
 - Onaya giden: Ferroshop baterii, Emmar baloane/decor/instalații, AmbalajShop burger/prăjituri/pahare (onaylandı); Emmar lumânări + AmbalajShop boluri (02.12, karar kaydı yok); 07.12: pungi hârtie + Emmar masă de Crăciun + eğitim güncellemesi.
 - ⚠️ Uygulama teyidi YOK (pizza başlıkları katalogda eski, 8. gün). GEO 07.12 = 0/30.

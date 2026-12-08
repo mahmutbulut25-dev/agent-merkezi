@@ -1,0 +1,18 @@
+{
+  "zaman": "2026-12-08 07:07",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 204,
+  "rapor": "⚠️ Onayladığınız 20 SEO metninin hiçbiri sitede görünmüyor. Pizza başlık onayı 9 gündür bekliyor. Bu yüzden onaylı kurala uydum ve bugün yeni site metni onaya koymadım.\n\n📌 Bugün onaya tek bir iş koydum. 20 metnin hangi sırayla uygulanacağını gösteren bir liste. Sadece yazılımcıya iletmeniz yeterli, sitede bir şey değişmiyor.\n• Sıra: önce pizza (2 iş), sonra Emmar'ın Noel sayfaları (5 iş, 25 Aralık'tan sonra değeri düşer), sonra bardak, poşet ve Ferroshop'un teknik kodu (şema).\n• Yazılımcı uyguladığı her işi tarihiyle dosyaya yazsın. Ölçümü o günden başlatabilirim.\n\n🔎 Bugünün kelimeleri:\n• Ferroshop: \"robineti apa\" (su vanası) aramasından 13 yeni kelime geldi, en değerlisi \"pret robineti apa\". Aramada çıkan 18 sonucun hepsi Hornbach. Bizde bu kategoride 82 ürün var (örneğin köşe vanası 1/2×3/8 23,69 RON). Sayfa metni hazır, liste ilerleyince onaya sunacağım.\n• AmbalajShop: logolu kâğıt poşet aranıyor (\"pungi hartie personalizate\", Cluj, Brașov ve Timișoara ile birlikte). Bu ürün bizde var: 1000 adet 720 / 790 RON. Aramada fiyatını açıkça yazan yerli bir sayfa görmedim, bu bizim için fırsat.\n• Emmar: Noel kelimeleri tükendi, sadece 2 yeni kelime geldi. Yarından itibaren Yılbaşı (Revelion) kelimelerini arayacağım.\n\n✅ Öteki işler:\n• Yarın aranacak tohum kelimeleri ilk kez ben yazdım (pizza kâğıdı, Revelion, köşe vanası, PPR boru).\n• Blog yazısı planlarından 3'ünün zaten yayında olduğunu gördüm, listeden düştüm.\n• llms.txt'te (yapay zekâlar için site tanıtım dosyası) AmbalajShop'un ürün sayısı yanlış: 503 yazıyor, şu an 494 ürün var. Düzeltme yazılımcı listesinde.\n\nKarar sorusu: Logolu pizza kutusu ve logolu poşet sayfalarını yazmak için 3 bilgi lazım: teslim süresi kaç gün, baskı kaç renk olabiliyor, logo hangi dosya biçiminde gönderilmeli? Bu bilgiyi 10 gündür bekliyorum, gönderebilir misiniz?",
+  "onaylar": [
+    "Yazılımcıya: 20 onaylı SEO metni sitede bekliyor — uygulama sırası [388a1ba4]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}

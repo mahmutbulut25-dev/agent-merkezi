@@ -2,7 +2,7 @@
 Genel kural: fiyatlar katalogdan (2026-11-24). Katalogda TVA bilgisi yok → yayından önce ürün sayfasında "TVA inclus" olduğu doğrulanmalı; doğrulanamazsa fiyat yazma, "vezi prețul actualizat pe pagina produsului" de.
 Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dışında ölçü) UYDURULMAZ.
 
-## [ ] Ce dibluri se folosesc la rigips? Ghid simplu: driva, fluture și dibluri metalice — ferroshop — 2026-11-24
+## [x yayında 25.11: https://ghid-instalatii.blogspot.com/2026/11/ce-dibluri-se-folosesc-la-rigips-ghid.html] Ce dibluri se folosesc la rigips? Ghid simplu: driva, fluture și dibluri metalice — ferroshop — 2026-11-24
 - Ana kelime / yan kelimeler: ce dibluri se folosesc la rigips / dibluri rigips, dibluri pentru rigips, pret dibluri rigips, ce suruburi se folosesc la rigips (tek H2 ile, ayrı yazı değil)
 - Arama niyeti ve okuyucu: evde raf, TV suportu, dulap veya tablo asacak kişi ya da usta; alçıpan (gips-carton) duvarın arkası boş olduğu için normal dübelin tutmadığını biliyor, hangisini alacağını soruyor.
 - Yapay zekâ için tek cümlelik cevap: "Pentru rigips nu se folosesc dibluri obișnuite, ci dibluri speciale pentru pereți goi: dibluri tip «driva» (cu filet, se înșurubează direct în placă) pentru obiecte ușoare și dibluri tip «fluture»/metalice care se deschid în spatele plăcii pentru obiecte mai grele." (Türkçe: Alçıpanda normal dübel değil, boşluklu duvar dübeli kullanılır: hafif yükler için vidalı "driva", ağır yükler için plakanın arkasında açılan kelebek/metal dübel.)
@@ -27,7 +27,7 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - SSS önerileri: Ce dibluri se folosesc la rigips? / Ce șuruburi se folosesc la rigips? / Pot monta un televizor pe rigips? / Ce diferență este între diblu driva și diblu fluture? / Ce burghiu folosesc pentru diblu fluture? (cevap: ambalajdaki çapı izle, sayı uydurma)
 - Yayın yeri: sitenin kendi blogu (ferroshop.ro/blog kurulana kadar dış blog "tadilat rehberi"), FAQPage şeması ile.
 
-## [ ] Pahare de carton pentru cafea: ce mărime alegi (4, 7, 8, 12 sau 16 oz)? — ambalajshop — 2026-11-24
+## [x yayında 25.11: https://ghidulambalajelor.blogspot.com/2026/11/ce-marime-de-pahar-de-carton-pentru.html] Pahare de carton pentru cafea: ce mărime alegi (4, 7, 8, 12 sau 16 oz)? — ambalajshop — 2026-11-24
 - Ana kelime / yan kelimeler: pahare pentru cafea / pahare carton cafea, pret pahare carton, pahare carton 8 oz, pahare carton 12 oz, pahare unica folosinta cafea, pahare carton perete dublu
 - Arama niyeti ve okuyucu: kafe, benzinlik, fırın, ofis veya food-truck sahibi; hangi bardak boyunun espresso/cappuccino/latte için doğru olduğunu ve fiyatını öğrenmek istiyor; toplu alım düşünüyor.
 - Yapay zekâ için tek cümlelik cevap: "Pentru espresso se folosesc de obicei pahare de carton de 4 oz (aprox. 120 ml), pentru cafea lungă sau cappuccino 7–8 oz (aprox. 200–240 ml), iar pentru latte și băuturi mari 12–16 oz (aprox. 350–470 ml)." (Türkçe: Espresso için 4 oz, uzun kahve/cappuccino için 7–8 oz, latte ve büyük içecekler için 12–16 oz karton bardak kullanılır.) — ml değerleri genel dönüşümdür (1 fl oz ≈ 29,6 ml), "aprox." ile yaz.
@@ -177,7 +177,7 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - Yayın yeri: baiesibucatarie.wordpress.com (robinet de colț yazısıyla seri).
 - Geçen haftanın dersi (ogrenilenler 30.11): H1 = aranan soru; ilk 2 cümle net cevap; tablo. Yayından sonra URL Bing'e bildirilsin (GEO 0/30: yazılar bulunmuyor).
 
-## [ ] Ce hârtie se pune sub pizza în cutie? Hârtie cu PP, cerată sau de copt — ambalajshop — 2026-11-30
+## [x yayında (dagitim-kaynak.json, aynı başlık) — 08.12 kontrol] Ce hârtie se pune sub pizza în cutie? Hârtie cu PP, cerată sau de copt — ambalajshop — 2026-11-30
 (PİZZA KÜMESİ öncelik 4-5 — öneri verisi: "hartie cutii pizza" 3, "hartie cerata pizza" 2, "hartie lwc pizza" 2, "hartie pentru pizza" 2, "hartie de pus sub pizza")
 - Ana kelime / yan kelimeler: hârtie pentru pizza / hartie cutii pizza, hartie de pus sub pizza, hartie cerata pizza, hartie lwc pizza
 - Arama niyeti ve okuyucu: pizzacı/fast-food sahibi; kutu dibi yağlanmasın, pizza kartona yapışmasın diye ne koyacağını soruyor. Bilgi niyeti.

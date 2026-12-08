@@ -10,4 +10,5 @@
 - Darboğaz içerik değil UYGULAMA: 18 onaylı site metni, 0 teyitli uygulama; GEO 0/30 → 0/30. Yeni metin yazmak tek başına sonuç getirmiyor → önce uygulama listesi ve tarih.
 - Hornbach deseni (racord flexibil): ürün başlığı "Racord flexibil apă din inox cu garnitură 1/2\"FI × 1/2\"FE, 50 cm" → tür + "apă" + malzeme + bağlantı + boy. Bizim başlıklarda "apă" yok, biçim bozuk ("1/2100cm"). Brief/başlık kuralı: kullanım kelimesi (apă/gaz) + ölçü birimi boşluklu yazılır.
 - Matcher "kismi" dediği kelimelerin bir kısmı aslında ürünümüz var (pungi hartie pentru paine/patiserie/tacamuri, albe; racorduri lungi 150–200 cm) → katalog her seferinde elle doğrulanmalı.
+- (08.12) Brief durumunu her gün calisma/veri/dagitim-kaynak.json ile eşle: "9 açık brief" sanılıyordu, en az 3'ü (dibluri rigips, pahare mărime, hârtie pizza) 25.11'den beri YAYINDA. Yanlış durum = gereksiz "kuyruk dolu" kararı.
 - Geçen haftanın dersi (brief'e): ilk 2 cümle net cevap + ölçü/adet tablosu; başlık = sorunun doğal hali; ürün sayfasına en fazla 3 link.

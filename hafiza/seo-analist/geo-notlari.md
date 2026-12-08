@@ -60,4 +60,8 @@ GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5 ◐ · 6 ◐ (hazırlık) · 
 ## 2026-12-06 — Madde 5: AmbalajShop "Pahare" oz→ml tablosu + 5 SSS onayda (14. kategori SSS; 24.11'den beri bekleyen iş kapandı)
 - Alıntılanabilir öğe: oz→ml tablosu (4/6–7/8/12/16 oz, "aprox.", 1 oz ≈ 29,6 ml) + "kapak dahil mi" net cevabı. GEO soru #6 (pahare carton 8/12 oz en gros) 30.11'de 0 → sayfa canlıya alınınca karşılaştır.
 - Kalan madde 5: Ferroshop "Sisteme fixare". Engel aynı: önceki 13 SSS canlıda teyitsiz.
+## 2026-12-08 — Madde 2: llms.txt sayı tutarlılığı ◐
+- Denetim 08.12 ürün sayıları: AmbalajShop 494 (llms.txt "503 produse", ana sayfa meta "1.000 variante"), Emmar 2181 (Kasım 2649), Ferroshop 2543 (Kasım 2566). Katalog sürekli değişiyor → llms.txt ve meta'da SABİT sayı eskiyor; yapay zekâ çelişkili sayıyı "güvenilmez" sayar.
+- Öneri (yazılımcı, site-duzeltmeleri 08.12): llms.txt'teki sayıyı ya feed'den günlük otomatik üret ya da yuvarlak/kalıcı ifade kullan ("peste 450 de produse" / "sute de produse"). Yeni site metni onayı DEĞİL (uygulama kuralı) → not olarak.
+- Yeni SSS üretimi durduruldu (14 kategori SSS onaylı, 0 canlıda teyitli) → madde 6 uygulama teyidini bekliyor.
 (eski) Sıradaki: madde 6 (SSS sayfası) — onaylanan kategori SSS'lerini tek sayfada toplamak. (kategori rehber + SSS; tort ve personalizate onayları buna da sayılır; sırada Ferroshop "Sisteme fixare").

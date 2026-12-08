@@ -2942,8 +2942,8 @@
 "accesorii instalatii termice": {
 "kelime": "accesorii instalatii termice",
 "ilk": "2026-11-28",
-"son": "2026-12-07",
-"gorulme": 6,
+"son": "2026-12-08",
+"gorulme": 7,
 "niyet": [
 "genel"
 ],
@@ -3195,8 +3195,8 @@
 "elemente asamblare lemn": {
 "kelime": "elemente asamblare lemn",
 "ilk": "2026-12-05",
-"son": "2026-12-07",
-"gorulme": 3,
+"son": "2026-12-08",
+"gorulme": 4,
 "niyet": [
 "genel"
 ],
@@ -3206,8 +3206,8 @@
 "accesorii instalatii sanitare": {
 "kelime": "accesorii instalatii sanitare",
 "ilk": "2026-12-06",
-"son": "2026-12-07",
-"gorulme": 2,
+"son": "2026-12-08",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -3217,8 +3217,8 @@
 "accesorii instalatii electrice": {
 "kelime": "accesorii instalatii electrice",
 "ilk": "2026-12-06",
-"son": "2026-12-07",
-"gorulme": 2,
+"son": "2026-12-08",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -3228,8 +3228,8 @@
 "accesorii instalatii apa": {
 "kelime": "accesorii instalatii apa",
 "ilk": "2026-12-06",
-"son": "2026-12-07",
-"gorulme": 2,
+"son": "2026-12-08",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -3239,8 +3239,8 @@
 "accesorii instalatii": {
 "kelime": "accesorii instalatii",
 "ilk": "2026-12-06",
-"son": "2026-12-07",
-"gorulme": 2,
+"son": "2026-12-08",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -3250,8 +3250,8 @@
 "accesorii instalatii craciun": {
 "kelime": "accesorii instalatii craciun",
 "ilk": "2026-12-06",
-"son": "2026-12-07",
-"gorulme": 2,
+"son": "2026-12-08",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -3261,8 +3261,8 @@
 "accesorii instalatii gaz": {
 "kelime": "accesorii instalatii gaz",
 "ilk": "2026-12-06",
-"son": "2026-12-07",
-"gorulme": 2,
+"son": "2026-12-08",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -3272,8 +3272,8 @@
 "racorduri flexibile inox pentru apa": {
 "kelime": "racorduri flexibile inox pentru apa",
 "ilk": "2026-12-07",
-"son": "2026-12-07",
-"gorulme": 1,
+"son": "2026-12-08",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -3283,8 +3283,8 @@
 "racorduri flexibile apa": {
 "kelime": "racorduri flexibile apa",
 "ilk": "2026-12-07",
-"son": "2026-12-07",
-"gorulme": 1,
+"son": "2026-12-08",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -3294,8 +3294,8 @@
 "racorduri flexibile apa 1 2": {
 "kelime": "racorduri flexibile apa 1 2",
 "ilk": "2026-12-07",
-"son": "2026-12-07",
-"gorulme": 1,
+"son": "2026-12-08",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -3305,8 +3305,8 @@
 "racorduri flexibile apa dedeman": {
 "kelime": "racorduri flexibile apa dedeman",
 "ilk": "2026-12-07",
-"son": "2026-12-07",
-"gorulme": 1,
+"son": "2026-12-08",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -3316,8 +3316,8 @@
 "racorduri flexibile apa leroy merlin": {
 "kelime": "racorduri flexibile apa leroy merlin",
 "ilk": "2026-12-07",
-"son": "2026-12-07",
-"gorulme": 1,
+"son": "2026-12-08",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -3327,8 +3327,8 @@
 "racorduri flexibile apa 3 4": {
 "kelime": "racorduri flexibile apa 3 4",
 "ilk": "2026-12-07",
-"son": "2026-12-07",
-"gorulme": 1,
+"son": "2026-12-08",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -3338,8 +3338,8 @@
 "racorduri flexibile apa calda": {
 "kelime": "racorduri flexibile apa calda",
 "ilk": "2026-12-07",
-"son": "2026-12-07",
-"gorulme": 1,
+"son": "2026-12-08",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -3349,7 +3349,150 @@
 "racorduri flexibile apa lungi": {
 "kelime": "racorduri flexibile apa lungi",
 "ilk": "2026-12-07",
-"son": "2026-12-07",
+"son": "2026-12-08",
+"gorulme": 2,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robineti apa": {
+"kelime": "robineti apa",
+"ilk": "2026-12-08",
+"son": "2026-12-08",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robineti apa dedeman": {
+"kelime": "robineti apa dedeman",
+"ilk": "2026-12-08",
+"son": "2026-12-08",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robineti apa de calitate": {
+"kelime": "robineti apa de calitate",
+"ilk": "2026-12-08",
+"son": "2026-12-08",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robineti apa calda si rece": {
+"kelime": "robineti apa calda si rece",
+"ilk": "2026-12-08",
+"son": "2026-12-08",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robineti apa 1/2": {
+"kelime": "robineti apa 1/2",
+"ilk": "2026-12-08",
+"son": "2026-12-08",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robineti aparat apa": {
+"kelime": "robineti aparat apa",
+"ilk": "2026-12-08",
+"son": "2026-12-08",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robineti apa 1 2": {
+"kelime": "robineti apa 1 2",
+"ilk": "2026-12-08",
+"son": "2026-12-08",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robineti apa leroy merlin": {
+"kelime": "robineti apa leroy merlin",
+"ilk": "2026-12-08",
+"son": "2026-12-08",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robineti apa rece": {
+"kelime": "robineti apa rece",
+"ilk": "2026-12-08",
+"son": "2026-12-08",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robineti apa giacomini": {
+"kelime": "robineti apa giacomini",
+"ilk": "2026-12-08",
+"son": "2026-12-08",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pret robineti apa": {
+"kelime": "pret robineti apa",
+"ilk": "2026-12-08",
+"son": "2026-12-08",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robineti pentru apa": {
+"kelime": "robineti pentru apa",
+"ilk": "2026-12-08",
+"son": "2026-12-08",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robineti electrici pentru apa calda": {
+"kelime": "robineti electrici pentru apa calda",
+"ilk": "2026-12-08",
+"son": "2026-12-08",
 "gorulme": 1,
 "niyet": [
 "genel"
