@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-08 11:20",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 293,
+  "rapor": "✅ FerroShop WordPress WC rakoru yazısını (`ferroshop-wordpress-racord-wc.json`) editörün 4 notuna göre düzelttim. Dosyayı tekrar okuyup kontrol etmedim.\n\n- **İmza satırı:** \"NOVAPAK AMBALAJE SRL\" silindi. Satır artık \"Echipa FerroShop · Actualizat: 8 decembrie 2026\".\n- **Uzunluk tablosu:** 250-530 modeli \"mesafe küçük 25-30 cm\" satırından çıkarıldı, çünkü katalogda birimi yazmıyor. Yerine \"birim yazılmamış, ürün sayfasına bak\" diyen ayrı bir satır kondu. Giriş paragrafı da yeniden yazıldı. Artık sadece 320-540 mm modelinin tam aralığı (min-maks) var. 58 ve 60 cm modellerinde yalnızca üst sınır belli.\n- **CR-1225 (cotlu model):** \"boru dik gelirse bu model\" senaryosu hem maddeden hem tablodan kaldırıldı. Yerine \"fiş sadece cotlu esnek-uzayan rakor diyor, kullanım detayı yok, ürün sayfasına bak\" yazıldı.\n- **Orta nokta kuralı:** Sadece min-maks bilinen modele (320-540 mm) uygulanacak şekilde sınırlandı. 58 ve 60 cm modellerinde minimum bilinmediği için kuralın uygulanamayacağı metinde açıkça yazıyor. Aynı ayrım adım listesinde, \"Pe scurt\" kutusunda ve SSS cevabında da yapıldı.\n\nTürkçe özet de aynı yönde güncellendi.\n\n⚠️ Bash izni reddedildiği için `taslaklar/2026-12-08-ferroshop-wordpress-racord-wc-flexibil-extensibil-sau-rigid.html` dosyasını güncelleyemedim. Bu dosya eski sürümde kaldı. Yayına giden metin onay JSON'undaki `eylem.metin`, o yüzden yayını etkilemez. İstersen taslak dosyasını da aynı düzeltmelerle eşitlerim.",
+  "onaylar": [
+    "FerroShop · Tumblr · Çamaşır makinesi polifosfat filtresi (3/4\") [a91ff202]",
+    "FerroShop · WordPress · WC bağlantı rakoru: esnek/uzayan mı sert mi, nasıl seçilir [2f42fde1]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
