@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-12-08 10:04",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 223,
+  "rapor": "AmbalajShop için 2 yazı hazırladım ve ikisini de onaya sundum.\n\n⚠️ Bash reddedildi (don't ask mode). Kelime sayımı ve JSON doğrulaması yapılamadı; kelime sayıları elle tahmin. Bekçi 900 ya da 300 kelime altında sayarsa yazıya bölüm eklerim.\n\n1) Blogger: karton pasta tepsileri T2–T12 nasıl seçilir (tahmini ~1300 kelime)\n- 7 ölçünün tek tablosu (11×14,6'dan 25×35 cm'ye) var. Yüzey alanını (cm²) kendim hesapladım. Beyaz 6 ölçü, altın ve çizgili 7 ölçü; sette 100 adet.\n- Ölçü seçme kuralı, kaç set gerekir örnek hesabı, kutuya sığıyor mu örnekleri ve 5 soruluk SSS de var.\n- Kenar yüksekliği, karton kalınlığı ve yağ dayanımı katalogda yok; yazıda \"belirtilmemiş\" denildi.\n- Gıda teması için Regulamentul (CE) 1935/2004 adı geçiyor. Fiyat ve mağaza linki yok; AmbalajShop.ro düz metin olarak \"Unde găsești\" paragrafında, imza satırı da var.\n\n2) Tumblr: baget/hot-dog karton tepsisi, 179×42×40, 230×70×50 veya 250×80×50 (tahmini ~430 kelime)\n- 3 ölçünün tablosu, \"ürünü ölç, sığan en küçüğü al\" yöntemi ve haftada 300 sandviç için örnek set hesabı var.\n- Ölçü birimi, karton kalınlığı ve kapak katalogda yok; yazıda belirtildi. Fiyat ve link yok, site adı ve imza var.\n\nBrief ve sıra:\n- icerik-plani.md'de yeni AmbalajShop brief'i yok; konuyu katalogdan seçtim. SEO Uzmanı'ndan yeni brief istenmeli.\n- T2–T11 tepsileri 27 Kasım pastane yazısında tek paragraf olarak geçmişti. Bekçi \"aynı konu\" derse Blogger yazısını geri çekerim. Bu yazı o paragrafın derin ölçü rehberi.\n- Sıra: yarın (9 Aralık) WordPress.\n\nOnaylıyor musun, yoksa Blogger yazısı yerine başka bir konu mu istersin?\n\nDosyalar:\n- calisma/cikti/onaylar/ambalajshop-blogger-tavite-carton-prajituri.json\n- calisma/cikti/onaylar/ambalajshop-tumblr-tavita-bagheta.json\n- hafiza/blog-yazari/taslaklar/2026-12-08-ambalajshop-blogger-tavite-carton-prajituri-t2-t12-ce-marime.html\n- hafiza/blog-yazari/taslaklar/2026-12-08-ambalajshop-tumblr-tavita-carton-bagheta-179-230-250.html",
+  "onaylar": [
+    "AmbalajShop · Blogger · Karton pasta tepsileri T2–T12: hangi boy seçilir [342c92bb]",
+    "AmbalajShop · Tumblr · Baget/hot-dog karton tepsi: 3 ölçüden hangisi [3c240819]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
