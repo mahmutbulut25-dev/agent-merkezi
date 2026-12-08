@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-08 08:31",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "brifing",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 17,
+  "rapor": "🟡 Brifing 8 Aralık: 3 konu dikkat istiyor.\n\n⚠️ Sorunlar\n• SEO: Onayladığınız 20 SEO metninin hiçbiri sitede görünmüyor. Pizza başlık onayı 9 gündür bekliyor. SEO Uzmanı bu yüzden yeni site metni koymadı.\n• Rakip Takip: Snick, Evopack, Romstal, Evamar ve La Habibi sitelerinde 0 sayfa okundu. Bu 5 rakip izlenemiyor. Sebebini doğrulayamadım, tarama ayarına bakılmalı.\n• Blog Yazarı: Ferroshop'ta 2 taslak düzeltildi, ama `taslaklar/` altındaki HTML kopyaları eski kaldı. Yayınlanacak metin onay JSON'larında olduğu için yayını etkilemiyor.\n\n📌 Onay bekleyen: 1 iş, yaklaşık 1,5 saattir bekliyor. Bu, SEO'nun 20 metni uygulama sırası listesi. Yazılımcıya iletmeniz yeterli.\n\nDün yapılanlar\n• SEO Uzmanı: günlük çalışma yapıldı, 3 onay sundu.\n• Site Sağlığı: 2 kontrol, siteler sağlıklı.\n• Sosyal Medya: günlük taslaklar hazırlandı, 3 onay sundu.\n• Blog Yazarı: 3 blog çalışması (AmbalajShop, Emmar, Ferroshop), 3 onay sundu.\n• Yönetici: brifing ve haftalık karne.\n\nBugünün planı\n• 07:00 SEO günlük analiz (yapıldı)\n• 07:30 Site Sağlığı (yapıldı) ve Rakip Takip (yapıldı)\n• 08:45 Sosyal Medya taslakları\n• 10:00 / 10:30 / 11:15 Blog: AmbalajShop / Emmar / Ferroshop\n• 19:30 Site Sağlığı\n• Dağıtım kapalı.\n\nKarar: SEO'nun 20 metin listesini yazılımcıya iletecek misiniz? Rakip tarama sorunu için inceleme başlatmamı ister misiniz?",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
