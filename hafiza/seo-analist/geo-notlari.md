@@ -64,4 +64,6 @@ GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5 ◐ · 6 ◐ (hazırlık) · 
 - Denetim 08.12 ürün sayıları: AmbalajShop 494 (llms.txt "503 produse", ana sayfa meta "1.000 variante"), Emmar 2181 (Kasım 2649), Ferroshop 2543 (Kasım 2566). Katalog sürekli değişiyor → llms.txt ve meta'da SABİT sayı eskiyor; yapay zekâ çelişkili sayıyı "güvenilmez" sayar.
 - Öneri (yazılımcı, site-duzeltmeleri 08.12): llms.txt'teki sayıyı ya feed'den günlük otomatik üret ya da yuvarlak/kalıcı ifade kullan ("peste 450 de produse" / "sute de produse"). Yeni site metni onayı DEĞİL (uygulama kuralı) → not olarak.
 - Yeni SSS üretimi durduruldu (14 kategori SSS onaylı, 0 canlıda teyitli) → madde 6 uygulama teyidini bekliyor.
+## 2026-12-09 — Madde 5 (kategori SSS): "ce robinet trebuie la masina de spalat"
+- Bu soruda rehber yok; cevap kaynağı Hornbach ürün sayfaları. "Robineți apă" metni (bekletilen) SSS'ine bu soru + net cevap ("1/2" × 3/4"; chiuvetă + mașină → combinat 1/2 × 3/8 × 3/4") eklenecek; Blogger rehberi (brief 09.12) alıntılanabilir ilk 2 cümleyle.
 (eski) Sıradaki: madde 6 (SSS sayfası) — onaylanan kategori SSS'lerini tek sayfada toplamak. (kategori rehber + SSS; tort ve personalizate onayları buna da sayılır; sırada Ferroshop "Sisteme fixare").

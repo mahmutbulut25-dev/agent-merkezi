@@ -172,3 +172,12 @@ NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-ço
 | pungi personalizate hartie nunta / cadou personalizate / papette (08.12) | ambalajshop→emmar | özel | düğün/hediye niyeti, ürün yok → #17 ürün fırsatı; "papette" = rakip marka → YOK SAY | ürün fırsatı | 2026-12-08 |
 | caserole unica folosinta pepco / ambalaje unica folosinta doraly / constanta / timisoara | ambalajshop | — | mağaza/marka adı veya ince şehir niyeti → YOK SAY | yok say | 2026-12-08 |
 | cadouri craciun pentru barbati / familie (08.12) | emmar | genel | kişiye hediye, ürün uyumu yok → YOK SAY | yok say | 2026-12-08 |
+| ce robinet trebuie la masina de spalat (rufe/vase) / robinet pentru masina de spalat (09.12) [puan 8] | ferroshop | bilgi + satın alma | bilgi: Blogger rehberi (brief 09.12); satın alma: /urun/robinet-coltar-cu-cartus-ceramic-1234-2682 + /urun/robinet-coltar-combinat-cu-doua-iesiri-12x38x34-6561 | brief | 2026-12-09 |
+| pret robinet trecere 1/2 · 3/4 / pret robinet coltar 1/2 / robinet 1/2 · 3/4 (09.12) [puan 7] | ferroshop | satın alma | "Robineți apă" alt kategori (metin bekletiliyor, uygulama kuralı) | eşlendi | 2026-12-09 |
+| pret robinet gaz 3/4 (09.12) [puan 6] | ferroshop | satın alma | Robinet gaz MF 3/4" / fluture gaz FI 3/4" (gaz alt kategorisi teyit edilsin) | eşlendi | 2026-12-09 |
+| robinet calorifer / termostatat / electric / instant apa calda (09.12) | ferroshop | genel | katalogda calorifer robineti YOK (matcher "tam" yanlış) → ürün fırsatı notu | ürün yok | 2026-12-09 |
+| rovinieta online … / robinet gros debit (moto, FR) / ce inseamna robinet nr 1 (09.12) | ferroshop | — | tohum gürültüsü → YOK SAY | yok say | 2026-12-09 |
+| ornamente brad ieftine / ornamente pentru brad / mari / rosii / albe / roz (09.12) [puan 7] | emmar | satın alma/genel | Globuri și ornamente pentru brad (onay 28.11) | eşlendi, uygulama bekliyor | 2026-12-09 |
+| ornamente brad sticla / burgundy / bordo / jumbo / crosetate / facute de copii (09.12) | emmar | genel | ürün/niyet uyumsuz (jumbo = mağaza adı) → YOK SAY | yok say | 2026-12-09 |
+| ambalaje de unica folosinta bucuresti (09.12) [puan 6] | ambalajshop | yerel | ana sayfa (Voluntari/Ilfov, București yakını) | izle | 2026-12-09 |
+| boluri supa unica folosinta (09.12) [puan 6] | ambalajshop | genel | boluri kategori (metin 02.12, karar kaydı yok) + çorba brief'i (28.11, açık) | eşlendi | 2026-12-09 |

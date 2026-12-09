@@ -72,4 +72,6 @@ Not: listedeki 1–3 numaralar geçen haftadan devam ediyor çünkü onaylı met
 5. baterii sanitare ieftine (#12) — Altex tek başına; fiyat avantajımız gerçek → kategori düzeltmesi + rehber brief (30.11).
 
 - 29.11 güncelleme #2: "Cutii pizza" kategori metni (ölçü/set tablosu + 5 SSS, fiyatsız) onaya sunuldu → durum ◐.
+- 09.12 yeni #34: ce robinet trebuie la masina de spalat / robinet pentru masina de spalat (ferroshop) | Hornbach (hornbach.ro/c/…/robinet-masina-de-spalat/S35595) | sonuçların çoğu, 09.12 | ürün var (colțar 1/2×3/4, combinat, filtru) ama başlıkta "mașină de spălat" yok; GSC yok | başlık kullanım kelimesi + Blogger rehberi (brief 09.12) | ◐
+- 09.12 yeni #35: ornamente brad ieftine / ornamente pentru brad (emmar) | Action, Altex, eMAG | ilk sonuçlar, 09.12 | "Globuri și ornamente pentru brad" onaylı (28.11), canlıda değil | uygulama (liste #5), paket/adet farkı | ◐
 - 28.11 güncelleme #6: bugün "caserole en gros", "caserole cu capac ieftine", "caserole compartimentate", "pret caserole plastic" yeni geldi → #6 artık tüm "Caserole" kategorisi metniyle kapsanıyor (onay: ambalajshop-caserole-kategori-metni.json). Durum ◐.

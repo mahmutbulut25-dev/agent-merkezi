@@ -147,5 +147,14 @@ Görülen: economica.net advertorial (Pungescu — "min. 5000 buc" diyor, doğru
 Bizde: kraft mâner plat personalizate 27×17×29 720 RON / 32×17×35 790 RON, 1000 buc/set (TVA inclus varsayımı katalog fiyatı; açıklama tek cümle).
 Kazanmak için: ürün sayfası metni — fiyat açık + "de la 1000 buc" + baskı adımları + teslim süresi + renk sayısı + logo formatı (PATRON bilgisi; pizza logolu kutuyla aynı 3 soru, 10. gün). Şehir sayfası açma (ince içerik); "livrare în toată România" yeter.
 
+## 2026-12-09 — "ce robinet trebuie la masina de spalat rufe 1/2 3/4" (ferroshop)
+Görülen: neredeyse tamamı Hornbach (ayrı kategori "Robinet mașină de spălat" + ürün başlıkları "Robinet mașină de spălat colțar … 1/2×3/4", combi 1/2×3/8×3/4, 3 căi), 1-2 eMAG vendor listesi. Rehber/bilgi sayfası YOK, yerli niş mağaza YOK.
+Bizde: colțar ceramic 1/2×3/4 (32,29 RON), FE 1/2×3/4 varyant (25,49), combinat 1/2×3/8×3/4 (65,49 — açıklamada "mașina de spălat" var, başlıkta yok), filtru polifosfat 3/4 (27,59). Hiçbir başlıkta "mașină de spălat" yok.
+Kazanmak için: (1) başlıklara kullanım kelimesi (site-duzeltmeleri 09.12, bekletildi); (2) bilgi niyeti boş → Blogger rehberi (brief 09.12); (3) "Robineți apă" metni SSS'ine bu soru.
+
+## 2026-12-09 — "ornamente brad ieftine set globuri craciun pret" (emmar)
+Görülen: Action (100 glob plastic 44,95 lei; 60 sticlă 49,95), Altex filtre sayfaları (vidaXL, Magic Home), eMAG (Boltze 4 buc). Büyük perakende; adet başı fiyat belirleyici.
+Kazanmak için: "Globuri și ornamente pentru brad" metni (onay 28.11) "preț pe pachet / bucăți în pachet" farkını söylüyor ama 11. gün canlıda değil. Yeni metin değil UYGULAMA; Crăciun'a 16 gün → bu sezonun son penceresi.
+
 ## 2026-11-24 — "lumanari cifre tort pret pachet" (emmar, ek kontrol)
 Görülenler: Action (tekli XL ~4,59 lei), eMAG tekli rakam mumları (~2,90 lei), Shein, Sezamo. Hepsi TEKLİ satış. Emmar 12'li paket satıyor (ör. cifra 0, 12 buc 23,99 RON, katalog) → ayrışma: "pachet 12 bucăți / pentru cofetării și evenimente / en-gros". Kategori sayfasında bu fark ilk cümlede söylenmeli.

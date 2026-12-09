@@ -3,6 +3,9 @@ Başlangıç listesi: 24.11.2026 ön denetimi (Claude, Chrome ile canlı). SEO U
 Durum: [ ] bekliyor · [o] onaya sunuldu (tarih) · [x] uygulandı
 
 ## P1
+- [ ] (09.12) TOHUM: betik hafiza/seo-analist/tohumlar.json'u OKUMUYOR (09.12 için yazılan "hartie pizza, cutie aluat pizza…" kullanılmadı; AmbalajShop 2 yeni kelime). Yazılımcı bağlasın (onay c539759f).
+- [ ] (09.12) Matcher: "robinet calorifer" → "tam" diyor ama calorifer robineti yok; Ferroshop'ta "en gros"/"online" genişletmesi "gros débit" (FR moto) ve "rovinieta" gürültüsü getiriyor → kapatılsın.
+- [ ] (09.12) P2 Ferroshop başlık (BEKLETİLİYOR — uygulama kuralı): "Robinet coltar cu cartus ceramic 1/2*3/4" → "Robinet colțar 1/2" × 3/4" pentru mașina de spălat, cartuș ceramic"; "Robinet coltar cu cartus ceramic1/2*3/8" → "Robinet colțar cu cartuș ceramic 1/2" × 3/8""; "Robinet coltar combinat cu doua iesiri 1/2x3/8x3/4" → "Robinet colțar combinat 1/2" × 3/8" × 3/4" pentru chiuvetă și mașina de spălat". (TR: Romence harf, boşluklu ölçü, "çamaşır makinesi için".)
 - [o 2026-11-24] Emmar ana sayfa title/meta/H1 → onay: calisma/cikti/onaylar/emmar-ana-sayfa-title-meta-h1.json
     Title (57 kr.): Decorațiuni Crăciun, articole party și cadouri | Emmar.ro
     Meta (≈148 kr.): Decorațiuni de Crăciun, baloane, lumânări pentru tort, pungi cadou și articole de petrecere, en-gros și en-detail. Livrare rapidă în toată România.
