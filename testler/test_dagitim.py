@@ -173,3 +173,39 @@ def test_ayni_konu_ikinci_kez_yayinlanmaz(tmp_path, monkeypatch):
     assert dagitim.benzer_yayin("ferroshop", "Robinet sferic cu mâner fluture: cum funcționează") == "https://x/1"
     assert dagitim.benzer_yayin("ferroshop", "Robinet de colț: cum alegi și montezi corect") == ""
     assert dagitim.benzer_yayin("emmar", "Robinet sferic cu mâner fluture") == ""
+
+
+def test_telegram_kanali_configden_baglanir(monkeypatch):
+    monkeypatch.setattr(dagitim.o, "markalar_yukle", lambda: {"emmar": {"site": "https://emmar.ro", "telegram_kanal": "@emmar_ro"}})
+    assert "telegram_kanal" in dagitim.bagli_kanallar("emmar")
+    assert dagitim.hesap_getir("emmar", "telegram_kanal") == {"kanal": "@emmar_ro"}
+
+
+def test_blog_yayinlaninca_telegrama_duyurulur(monkeypatch):
+    gonderilen = {}
+    monkeypatch.setattr(yayincilar, "blogger", lambda h, x: "https://ghidulambalajelor.blogspot.com/2026/12/x.html")
+    monkeypatch.setitem(yayincilar.YAYINCILAR, "blogger", yayincilar.blogger)
+    monkeypatch.setattr(yayincilar, "telegram_kanal", lambda h, x: gonderilen.update(x) or "https://t.me/ambalajshop_ro/5")
+    r = dagitim.uygula(e(kanal="blogger", baslik="Ghid cutii pizza", metin=UZUN))
+    assert "Telegram'a duyuruldu" in r
+    assert "ghidulambalajelor.blogspot.com/2026/12/x.html" in gonderilen["metin"]
+    assert gonderilen["metin"].startswith("📘 Ghid cutii pizza")
+    assert dagitim.bugun_sayisi("ambalajshop", "telegram_kanal") == 1
+
+
+def test_telegram_duyuru_hatasi_blogu_bozmaz(monkeypatch):
+    monkeypatch.setattr(yayincilar, "blogger", lambda h, x: "https://ghidulambalajelor.blogspot.com/2026/12/y.html")
+    monkeypatch.setitem(yayincilar.YAYINCILAR, "blogger", yayincilar.blogger)
+
+    def bozuk(h, x):
+        raise yayincilar.YayinHatasi("HTTP 403")
+    monkeypatch.setattr(yayincilar, "telegram_kanal", bozuk)
+    r = dagitim.uygula(e(kanal="blogger", baslik="Ghid cutii pizza", metin=UZUN))
+    assert "yayınlandı" in r and "gitmedi" in r
+
+
+def test_sosyalde_kendi_blog_linki_serbest():
+    h = dagitim.dogrula(e(kanal="telegram_kanal", metin="Ghid nou: https://ghidulambalajelor.blogspot.com/2026/12/x.html"))
+    assert not any("link" in x for x in h)
+    h = dagitim.dogrula(e(kanal="telegram_kanal", metin="vezi https://rakip.ro/x"))
+    assert any("link" in x for x in h)

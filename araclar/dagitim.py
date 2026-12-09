@@ -81,10 +81,18 @@ def kapi_bagli() -> dict:
     return _kapi_liste
 
 
+def config_telegram(marka: str) -> str:
+    """Markanın herkese açık Telegram kanalı (config/markalar.json → telegram_kanal, ör. "@ambalajshop_ro").
+    Sır değildir; yayın anahtarı TELEGRAM_BOT_TOKEN'dır (bot kanalda yönetici olmalı)."""
+    v = str((o.markalar_yukle().get(marka) or {}).get("telegram_kanal") or "").strip()
+    return v if re.fullmatch(r"@[A-Za-z0-9_]{5,32}", v) else ""
+
+
 def bagli_kanallar(marka: str) -> list[str]:
     h = hesaplar().get(marka) or {}
     kapida = set(kapi_bagli().get(marka) or []) & KAPI_KANALLARI
-    return [k for k in KANALLAR if (isinstance(h.get(k), dict) and h[k]) or k in kapida]
+    return [k for k in KANALLAR if (isinstance(h.get(k), dict) and h[k]) or k in kapida
+            or (k == "telegram_kanal" and config_telegram(marka))]
 
 
 def hesap_getir(marka: str, kanal: str) -> dict:
@@ -92,6 +100,8 @@ def hesap_getir(marka: str, kanal: str) -> dict:
     h = (hesaplar().get(marka) or {}).get(kanal)
     if isinstance(h, dict) and h:
         return h
+    if kanal == "telegram_kanal" and config_telegram(marka):
+        return {"kanal": config_telegram(marka)}
     if kanal not in KAPI_KANALLARI:
         raise RuntimeError(f"{kanal} hesabı yok")
     v = o.Kapi().kanal_jeton(marka, kanal)
@@ -205,9 +215,12 @@ def dogrula(e: dict) -> list[str]:
         if m:
             h.append(f"blog yazısında fiyat olmaz (patron kararı): '{m.group(0).strip()}'")
     else:
-        yabanci = [u for u in linkler if _host(u) and not _host(u).endswith(site)]
+        bloglari = {_host(b.get("adres", "")) for b in ((o.json_oku(o.KOK / "config" / "blog-agi.json", {}) or {})
+                                                     .get(marka) or {}).values() if isinstance(b, dict)} - {""}
+        yabanci = [u for u in linkler if _host(u) and not _host(u).endswith(site) and _host(u) not in bloglari]
         if yabanci:
-            h.append("sosyal paylaşımda sadece markanın kendi sitesine link olabilir: " + ", ".join(yabanci[:3]))
+            h.append("sosyal paylaşımda sadece markanın kendi sitesine veya kendi bloglarına link olabilir: "
+                     + ", ".join(yabanci[:3]))
 
     foto = e.get("foto_url")
     if foto and not str(foto).startswith("https://"):
@@ -230,17 +243,85 @@ def dogrula(e: dict) -> list[str]:
     return h
 
 
-def uygula(e: dict) -> str:
-    import yayincilar
-    hesap = hesap_getir(e["marka"], e["kanal"])
-    url = yayincilar.YAYINCILAR[e["kanal"]](hesap, e)
+def _kaydet(e: dict, url: str) -> None:
     say(e["marka"], e["kanal"])
     YAYINLAR.parent.mkdir(parents=True, exist_ok=True)
     with YAYINLAR.open("a", encoding="utf-8") as f:
         f.write(json.dumps({"zaman": o.simdi().isoformat(timespec="minutes"), "marka": e["marka"], "kanal": e["kanal"],
                             "baslik": e.get("baslik", ""), "url": url, "urun_link": e.get("urun_link", ""),
                             "ozet": yayincilar_ozet(e["metin"])}, ensure_ascii=False) + "\n")
-    return f"{KANALLAR[e['kanal']]['ad']} ({e['marka']}): yayınlandı {url}".strip()
+
+
+def uygula(e: dict) -> str:
+    import yayincilar
+    hesap = hesap_getir(e["marka"], e["kanal"])
+    url = yayincilar.YAYINCILAR[e["kanal"]](hesap, e)
+    _kaydet(e, url)
+    sonuc = f"{KANALLAR[e['kanal']]['ad']} ({e['marka']}): yayınlandı {url}".strip()
+    if KANALLAR[e["kanal"]]["tip"] == "blog":
+        not_ = blog_duyur(e, url)
+        if not_:
+            sonuc += " · " + not_
+    return sonuc
+
+
+def duyuru_metni(e: dict, url: str) -> str:
+    """Yayınlanan blog yazısından Telegram duyurusu: başlık + yazının ilk cümleleri + bağlantı.
+    İçerik yazının kendisinden gelir (yeni bilgi eklenmez); blogda fiyat olmadığı için duyuruda da olmaz."""
+    import yayincilar
+    govde = yayincilar.duz_metin(e.get("metin") or "")
+    satirlar = [x.strip() for x in govde.splitlines() if len(x.strip()) > 60]
+    giris = " ".join(satirlar)[:420]
+    if len(giris) == 420:
+        giris = giris.rsplit(" ", 1)[0] + "…"
+    return f"📘 {e.get('baslik', '').strip()}\n\n{giris}\n\n👉 Citește ghidul complet: {url}"
+
+
+def blog_duyur(e: dict, url: str) -> str:
+    """Blog yazısı yayınlanınca markanın Telegram kanalına otomatik duyuru (onay gerekmez: içerik zaten yayında).
+    Hata blog yayınını bozmaz; sadece not döner."""
+    marka = e["marka"]
+    if not str(url).startswith("https://") or "telegram_kanal" not in bagli_kanallar(marka):
+        return ""
+    if bugun_sayisi(marka, "telegram_kanal") >= KANALLAR["telegram_kanal"]["gunluk"]:
+        return "Telegram duyurusu atlandı (günlük sınır)"
+    import yayincilar
+    d = {"marka": marka, "kanal": "telegram_kanal", "baslik": e.get("baslik", ""), "metin": duyuru_metni(e, url)}
+    if e.get("foto_url"):
+        d["foto_url"] = e["foto_url"]
+    try:
+        t = yayincilar.telegram_kanal(hesap_getir(marka, "telegram_kanal"), d)
+    except Exception as x:  # noqa: BLE001
+        return f"Telegram duyurusu gitmedi: {x}"
+    _kaydet(d, t)
+    return f"Telegram'a duyuruldu {t}"
+
+
+def telegram_kontrol() -> list[str]:
+    """Her markanın Telegram kanalı var mı ve bot orada mesaj atabilen yönetici mi? (mesaj göndermez)"""
+    import requests
+    jeton = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+    if not jeton:
+        return ["⚠️ TELEGRAM_BOT_TOKEN yok"]
+    taban = f"https://api.telegram.org/bot{jeton}"
+    ben = requests.get(f"{taban}/getMe", timeout=30).json().get("result") or {}
+    sonuc = []
+    for marka in o.markalar_yukle():
+        kanal = config_telegram(marka)
+        if not kanal:
+            sonuc.append(f"– {marka}: kanal ayarlı değil")
+            continue
+        c = requests.get(f"{taban}/getChat", params={"chat_id": kanal}, timeout=30).json()
+        if not c.get("ok"):
+            sonuc.append(f"⚠️ {marka} {kanal}: kanal bulunamadı ({c.get('description', '')})")
+            continue
+        u = requests.get(f"{taban}/getChatMember", params={"chat_id": kanal, "user_id": ben.get("id")},
+                         timeout=30).json().get("result") or {}
+        if u.get("status") == "administrator" and u.get("can_post_messages"):
+            sonuc.append(f"✅ {marka} {kanal}: bot yönetici, paylaşabilir")
+        else:
+            sonuc.append(f"⚠️ {marka} {kanal}: bot yönetici değil veya mesaj izni yok (durum: {u.get('status')})")
+    return sonuc
 
 
 def yayincilar_ozet(metin: str) -> str:
@@ -277,6 +358,9 @@ def durum() -> dict:
 
 
 if __name__ == "__main__":
+    if "--telegram-kontrol" in sys.argv:
+        print("\n".join(telegram_kontrol()))
+        sys.exit(0)
     if "--kaynak" in sys.argv:
         o.json_yaz(o.VERI / "dagitim-kaynak.json", kaynak())
     if "--durum" in sys.argv or "--kaynak" in sys.argv:
