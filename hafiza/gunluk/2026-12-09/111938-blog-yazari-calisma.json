@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-12-09 11:19",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 206,
+  "rapor": "FerroShop için 2 yazı onayınıza hazır: 1 Blogger, 1 Tumblr. Blogger tarafı bugün sıradaydı (WordPress dün çıktı). Yazılar bağlı kanallara, günlük sınır dolmadan gidecek şekilde hazırlandı.\n\n⚠️ Bash bu çalışmada reddedildi. Kelime sayısı ve JSON geçerliliği kontrol edilemedi: Blogger yaklaşık 1200, Tumblr yaklaşık 400 kelime (elle tahmin). Bekçi 900/300 altında sayarsa bölüm eklerim.\n\n1) Blogger — pirinç redüksiyon nipeli (niplu redus), \"3/4\" × 1/2\" ne demek, hangisi seçilir\"\n- Kime faydalı: farklı çaplı iki parçayı bağlamak isteyen ev sahibi veya usta.\n- İçerik: inç → gerçek diş çapı tablosu (ISO 228-1), katalogdaki 5 ölçü ve ürün kodu, \"elinde ne var / ne bağlayacaksın\" örnek tablosu, montaj adımları, sık hatalar, 5 soru-cevap.\n- Katalogda basınç, sıcaklık ve boy bilgisi yok; \"fişe bak\" denildi.\n\n2) Tumblr — bakır redüksiyonlu T (teu redus cupru), \"22 × 15 × 22 üç sayı ne demek\"\n- İçerik: katalogdaki 7 modelin ölçü ve kod tablosu, kontrol listesi, kısa özet.\n- Sayı sırası ve birleştirme yöntemi katalogda yok; metinde \"genelde şöyle\" ve \"fişe bak\" diye yazıldı.\n\nİkisinde de FerroShop.ro adı sonda düz metin ve imza satırı olarak var. Link ve fiyat yok.\n\nDosyalar `calisma/cikti/onaylar/` altında: `ferroshop-blogger-niplu-redus-alama.json` ve `ferroshop-tumblr-teu-redus-cupru.json`. Taslaklar ve `yazilanlar.jsonl` kaydı hazır.\n\nSEO Uzmanı'nda yeni FerroShop brief'i yok; konuları katalogdan seçtim. Yeni brief istemek ister misiniz?",
+  "onaylar": [
+    "FerroShop · Blogger · Pirinç redüksiyon nipeli: 3/4\" × 1/2\" ne demek, hangisi seçilir [38dc8a36]",
+    "FerroShop · Tumblr · Bakır redüksiyonlu T (teu redus) 22 × 15 × 22: üç sayı ne demek [22f58fab]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
