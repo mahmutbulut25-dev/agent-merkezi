@@ -243,13 +243,16 @@ def dogrula(e: dict) -> list[str]:
     return h
 
 
-def _kaydet(e: dict, url: str) -> None:
+def _kaydet(e: dict, url: str, kaynak: str = "") -> None:
     say(e["marka"], e["kanal"])
     YAYINLAR.parent.mkdir(parents=True, exist_ok=True)
+    kayit = {"zaman": o.simdi().isoformat(timespec="minutes"), "marka": e["marka"], "kanal": e["kanal"],
+             "baslik": e.get("baslik", ""), "url": url, "urun_link": e.get("urun_link", ""),
+             "ozet": yayincilar_ozet(e["metin"])}
+    if kaynak:
+        kayit["kaynak"] = kaynak  # duyurunun bağlantı verdiği blog yazısı
     with YAYINLAR.open("a", encoding="utf-8") as f:
-        f.write(json.dumps({"zaman": o.simdi().isoformat(timespec="minutes"), "marka": e["marka"], "kanal": e["kanal"],
-                            "baslik": e.get("baslik", ""), "url": url, "urun_link": e.get("urun_link", ""),
-                            "ozet": yayincilar_ozet(e["metin"])}, ensure_ascii=False) + "\n")
+        f.write(json.dumps(kayit, ensure_ascii=False) + "\n")
 
 
 def uygula(e: dict) -> str:
@@ -293,8 +296,59 @@ def blog_duyur(e: dict, url: str) -> str:
         t = yayincilar.telegram_kanal(hesap_getir(marka, "telegram_kanal"), d)
     except Exception as x:  # noqa: BLE001
         return f"Telegram duyurusu gitmedi: {x}"
-    _kaydet(d, t)
+    _kaydet(d, t, kaynak=url)
     return f"Telegram'a duyuruldu {t}"
+
+
+def _yayinlar() -> list[dict]:
+    if not YAYINLAR.exists():
+        return []
+    sonuc = []
+    for x in YAYINLAR.read_text(encoding="utf-8").splitlines():
+        try:
+            sonuc.append(json.loads(x))
+        except json.JSONDecodeError:
+            continue
+    return sonuc
+
+
+def telegram_gecmis(adet: int = 1) -> list[str]:
+    """Kanallar açılmadan önce yayınlanmış blog yazılarını, en eskiden başlayarak marka başına `adet` kadar duyurur.
+    Günlük sınır yeni yazılarla ortaktır; duyurulmuş yazı tekrar duyurulmaz. Hepsi bitince hiçbir şey yapmaz."""
+    import yayincilar
+    kayitlar = _yayinlar()
+    duyurulan = {r.get("kaynak") or "" for r in kayitlar if r.get("kanal") == "telegram_kanal"}
+    duyurulan |= {u for r in kayitlar if r.get("kanal") == "telegram_kanal" for u in LINK.findall(r.get("ozet", ""))}
+    sonuc = []
+    for marka in o.markalar_yukle():
+        if "telegram_kanal" not in bagli_kanallar(marka):
+            continue
+        bekleyen = [r for r in kayitlar if r.get("marka") == marka and KANALLAR.get(r.get("kanal"), {}).get("tip") == "blog"
+                    and str(r.get("url", "")).startswith("https://") and r["url"] not in duyurulan]
+        gonderilen = 0
+        for r in bekleyen:
+            if gonderilen >= adet or bugun_sayisi(marka, "telegram_kanal") >= KANALLAR["telegram_kanal"]["gunluk"]:
+                break
+            baslik = (r.get("baslik") or "").strip()
+            ozet = (r.get("ozet") or "").strip()
+            if baslik and ozet.startswith(baslik):
+                ozet = ozet[len(baslik):].strip()
+            if len(ozet) >= 150:
+                ozet = ozet.rsplit(" ", 1)[0] + "…"
+            d = {"marka": marka, "kanal": "telegram_kanal", "baslik": baslik,
+                 "metin": f"📘 {baslik}\n\n{ozet}\n\n👉 Citește ghidul complet: {r['url']}"}
+            try:
+                t = yayincilar.telegram_kanal(hesap_getir(marka, "telegram_kanal"), d)
+            except Exception as x:  # noqa: BLE001
+                sonuc.append(f"⚠️ {marka}: {x}")
+                break
+            _kaydet(d, t, kaynak=r["url"])
+            duyurulan.add(r["url"])
+            gonderilen += 1
+            sonuc.append(f"✅ {marka}: {baslik} → {t}")
+        kalan = len(bekleyen) - gonderilen
+        sonuc.append(f"– {marka}: kalan {kalan}")
+    return sonuc
 
 
 def telegram_kontrol() -> list[str]:
@@ -358,6 +412,11 @@ def durum() -> dict:
 
 
 if __name__ == "__main__":
+    if "--telegram-gecmis" in sys.argv:
+        print("\n".join(telegram_gecmis(1)))
+        o.kaydet_ve_gonder("Telegram: eski blog yazılarının kanal duyurusu",
+                           [str(YAYINLAR.relative_to(o.KOK)), str(SAYAC.relative_to(o.KOK))])
+        sys.exit(0)
     if "--telegram-kontrol" in sys.argv:
         print("\n".join(telegram_kontrol()))
         sys.exit(0)

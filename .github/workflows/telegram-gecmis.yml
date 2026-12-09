@@ -1,0 +1,32 @@
+name: Telegram Geçmiş Duyuru
+
+# Kanallar açılmadan önce yayınlanan blog yazılarını marka başına her çalışmada 1 tane kanala duyurur
+# (günde 2 çalışma: 10:15 ve 15:15 Bükreş). Hepsi duyurulunca hiçbir şey yapmaz.
+
+on:
+  schedule:
+    - cron: "15 8,13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telegram-gecmis
+  cancel-in-progress: false
+
+jobs:
+  duyur:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Duyur
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python3 araclar/dagitim.py --telegram-gecmis

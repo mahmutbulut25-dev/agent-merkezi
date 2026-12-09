@@ -209,3 +209,21 @@ def test_sosyalde_kendi_blog_linki_serbest():
     assert not any("link" in x for x in h)
     h = dagitim.dogrula(e(kanal="telegram_kanal", metin="vezi https://rakip.ro/x"))
     assert any("link" in x for x in h)
+
+
+def test_telegram_gecmis_eskiden_baslar_tekrar_etmez(monkeypatch):
+    gonderilen = []
+    monkeypatch.setattr(dagitim.o, "markalar_yukle", lambda: {"ambalajshop": {"site": "https://ambalajshop.ro"}})
+    monkeypatch.setattr(yayincilar, "telegram_kanal", lambda h, x: gonderilen.append(x["metin"]) or "https://t.me/a/1")
+    satirlar = [{"marka": "ambalajshop", "kanal": "blogger", "baslik": f"Ghid {i}", "url": f"https://b.blogspot.com/{i}.html",
+                 "ozet": f"Ghid {i} Text despre ambalaje {i}"} for i in range(3)]
+    dagitim.YAYINLAR.write_text("\n".join(json.dumps(r) for r in satirlar) + "\n", encoding="utf-8")
+    r1 = dagitim.telegram_gecmis(1)
+    assert "b.blogspot.com/0.html" in gonderilen[0] and gonderilen[0].startswith("📘 Ghid 0\n\nText despre")
+    assert any("kalan 2" in x for x in r1)
+    dagitim.telegram_gecmis(1)
+    assert "b.blogspot.com/1.html" in gonderilen[1]
+    dagitim.telegram_gecmis(5)  # günlük sınır 3 → üçüncüsü de gider, sonra durur
+    assert len(gonderilen) == 3
+    dagitim.telegram_gecmis(5)
+    assert len(gonderilen) == 3
