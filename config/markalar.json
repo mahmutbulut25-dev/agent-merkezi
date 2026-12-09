@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Markalar ve siteleri. Gizli bilgi (jeton, şifre) bu dosyaya ASLA yazılmaz. urun_feed: Google Merchant XML feed adresi. haric_kelimeler: sosyal medyada paylaşılmayacak ürünler (başlık/kategoride geçerse). oncelikli_kelimeler: öne çıkarılacak ürünler. gsc_mulk: Search Console mülkü, ör. 'sc-domain:ambalajshop.ro'. onayli_sayilar: patronun onayladığı mesajlardaki sayılar (Ürün Bilgi Bekçisi bunların dışındaki her sayıyı ürün verisinde arar). onayli_gorsel_metinler: markanın kendi sitesinde yazan mesajlar (görselde fayda ikonu olarak kullanılabilir). paylasim_saati: onaylanan paylaşımın yayınlanacağı en etkili saat (Bükreş). paylasim_gunleri: taslak hazırlanacak günler. seo_tohumlar: SEO Uzmanı'nın günlük anahtar kelime araştırmasında kullandığı başlangıç kelimeleri (Romence, aksansız).",
+  "_aciklama": "Markalar ve siteleri. Gizli bilgi (jeton, şifre) bu dosyaya ASLA yazılmaz. urun_feed: Google Merchant XML feed adresi. haric_kelimeler: sosyal medyada paylaşılmayacak ürünler (başlık/kategoride geçerse). oncelikli_kelimeler: öne çıkarılacak ürünler. gsc_mulk: Search Console mülkü, ör. 'sc-domain:ambalajshop.ro'. onayli_sayilar: patronun onayladığı mesajlardaki sayılar (Ürün Bilgi Bekçisi bunların dışındaki her sayıyı ürün verisinde arar). onayli_gorsel_metinler: markanın kendi sitesinde yazan mesajlar (görselde fayda ikonu olarak kullanılabilir). paylasim_saati: onaylanan paylaşımın yayınlanacağı en etkili saat (Bükreş). paylasim_gunleri: taslak hazırlanacak günler. seo_tohumlar: SEO Uzmanı'nın günlük anahtar kelime araştırmasında kullandığı başlangıç kelimeleri (Romence, aksansız). telegram_kanal: markanın herkese açık Telegram kanalı (bot yalnız 'mesaj gönder' yetkili yönetici; blog yazıları buraya otomatik duyurulur).",
   "markalar": {
     "ambalajshop": {
       "ad": "AmbalajShop.ro",
@@ -57,7 +57,8 @@
         "cutii cartofi prajiti",
         "ambalaje horeca",
         "folie stretch"
-      ]
+      ],
+      "telegram_kanal": "@ambalajshop_ro"
     },
     "emmar": {
       "ad": "Emmar.ro",
@@ -126,7 +127,8 @@
         "decoratiuni masa craciun",
         "decoratiuni craciun en gros",
         "ornamente brad"
-      ]
+      ],
+      "telegram_kanal": "@emmar_ro"
     },
     "ferroshop": {
       "ad": "Ferroshop.ro",
@@ -168,7 +170,8 @@
         "lacat",
         "scule",
         "materiale instalatii sanitare"
-      ]
+      ],
+      "telegram_kanal": "@ferroshop_ro"
     }
   }
 }
