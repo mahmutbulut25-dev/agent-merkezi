@@ -1,0 +1,24 @@
+{
+  "zaman": "2026-12-09 08:53",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 129,
+  "rapor": "Üç marka için taslak hazır (3 onay dosyası). Görseller henüz üretilmedi ve bekçi henüz çalışmadı; ikisini de çalıştırıcı yapacak.\n\n- **AmbalajShop (yayın 11:00):** Altın renkli plastik kaplı karton tepsiler, 100'lük set. Fiyat \"De la 22,39 RON\" (T2 boyu, KDV dahil). Açı ürün vitrini. Metinde \"10:00'a kadar verilen sipariş aynı gün çıkar\" mesajı var.\n- **Emmar (yayın 19:30):** Altın dekoratif Noel tabağı, Ø 33 cm. 188,99 RON, KDV dahil, 24'lük paket fiyatı. Metinde ve görselde \"pachet 24 bucăți\" yazıyor, tek tabak fiyatı sanılmaz. Noel'e 16 gün kala masa hazırlığı açısı.\n- **Ferroshop (yayın 09:30):** 12 devreli inox yerden ısıtma kollektörü. 330,99 RON, KDV dahil. Açı ürün vitrini; dünkü tacker de ısıtma ürünüydü ama bu farklı bir ürün.\n\nÜç taslakta da metin ve görsel yazıları katalog kaydından ve markanın onaylı mesajlarından geliyor. Katalogda olmayanlar (malzeme, kalınlık, basınç sınırı vb.) \"doğrulanamadı\" olarak yazıldı, paylaşıma girmedi. Hafıza dosyaları da güncellendi: hazırlananlar ve her marka için ürün bilgi kartı.\n\n⚠️ Bu çalışmada Bash izni reddedildi. Dosyaları okuma ve yazma araçlarıyla hazırladım. Ferroshop'ta kollektörün ürün açıklaması kesilmiş görünüyordu; sadece okunan kısmı kullandım.\n\nÜç taslağı onaylıyor musunuz, yoksa değiştirmek istediğiniz var mı?",
+  "onaylar": [
+    "AmbalajShop · Tăvițe din carton plastifiate aurii, set 100 buc [815a89dd]",
+    "Emmar · Farfurie decorativă de Crăciun aurie, Ø 33 cm, pachet 24 [40eeb317]",
+    "Ferroshop · Distribuitor inox 12 căi cu robineți albastru 1x 3/4 [d58cbe2c]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=83sn deneme=1 gecti=True atlandi=None sorunlar=[]",
+    "görsel [emmar]: süre=76sn deneme=1 gecti=True atlandi=None sorunlar=[]",
+    "görsel [ferroshop]: süre=168sn deneme=2 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
