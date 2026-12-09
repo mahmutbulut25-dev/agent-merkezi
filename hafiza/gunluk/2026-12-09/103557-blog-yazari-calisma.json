@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-09 10:35",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 289,
+  "rapor": "Düzeltme turu bitti. Bekçi'nin onaylayıp onaylamayacağını bilmiyorum, çünkü JSON'u ve kelime sayısını kontrol edemedim.\n\n⚠️ Bash reddedildi. Kelime sayısı elle tahmin, yaklaşık 1150; hedef 900.\n\n- Sorun: Emmar WordPress paspas yazısı reddedilmişti, çünkü aynı konu Tumblr'da yayında.\n- Çözüm: Konuyu değiştirdim. Yeni yazı \"Peluş geyik boynuzlu Noel bandanası (21 cm, 24'lü paket, 2 model): kaç paket gerekir\".\n- İçerik: Etkinliğe göre paket tablosu (8 ile 100 kişi arası), %10 marjlı hesap adımları, artan bandanalar tablosu, \"ürün fişinde olmayanlar\" listesi ve SSS.\n- Kurallar: Fiyat yok, mağaza linki yok. Emmar.ro \"Unde găsești\" paragrafında ve imza satırında geçiyor.\n- Doğruluk: Katalogda olmayan bilgiler (21 cm neyi ölçüyor, yaş, malzeme, yıkama) \"fişte yok\" diye yazıldı. Hesaplar kendi hesabım olarak etiketli.\n- Dosyalar: Aynı onay dosyasının üzerine yazdım: `calisma/cikti/onaylar/emmar-wordpress-covorase-intrare-craciun.json`. Taslak `hafiza/blog-yazari/taslaklar/` altında. `yazilanlar.jsonl` ve `ogrenilenler.md` güncellendi.\n- Temizlik: Eski paspas taslağı (`2026-12-09-emmar-wordpress-covorase-intrare-craciun-...html`) silinemedi. Çalıştırıcı temizlesin.\n\nYeni konuyu onaylıyor musunuz?",
+  "onaylar": [
+    "Emmar · Tumblr · Taç şeklinde pasta topper'ı: 10 cm mi, 13×9,5 cm mi, kaç paket [a5ad681a]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [
+    "emmar-wordpress-covorase-intrare-craciun.json: aynı konu bu markada zaten yayında (https://mici-idei-de-decor.tumblr.com/post/835059638741434368); tekrar yazı SEO'ya zarar verir"
+  ],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: emmar-wordpress-covorase-intrare-craciun.json: aynı konu bu markada zaten yayında (https://mici-idei-de-decor.tumblr.com/post/835059638741434368); tekrar yazı SEO'ya zarar verir"
+  ],
+  "gorsel": []
+}
