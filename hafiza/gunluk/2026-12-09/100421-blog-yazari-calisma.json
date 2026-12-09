@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-12-09 10:04",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 185,
+  "rapor": "AmbalajShop için 2 yazı hazırlandı ve onayına sunuldu (seviye 1: onay verirsen sistem metni değiştirmeden yayınlar). Fiyat ve mağaza linki yok.\n\n1) WordPress: \"Etkinlikte kaç peçete gerekir? 33×33 masa mı, 24×24 kokteyl mi?\"\n- 30, 60 ve 100 davetli için hesap tablosu var. Masa servisinde kişi başı 3 peçete, kokteylde 2 peçete hesabı kullandım. Setler 250'lik ve 50'lik.\n- Katalogdaki seçenekler anlatılıyor: 8 renkli 2 katlı masa peçetesi, 1 katlı 1/4 ve 1/8 katlı setler (500 ve 800 adet), 2 ve 3 kg'lık dökme paketler, 4 renkli kokteyl peçetesi.\n- Kafe için günlük tüketim örneği, renk seçimi, sipariş öncesi kontrol listesi, \"Pe scurt\" özeti ve 4 soruluk SSS var. Gıda teması için sadece AB Tüzüğü 1935/2004 anıldı.\n- AmbalajShop.ro adı \"Unde găsești\" paragrafında ve imza satırında geçiyor. Yaklaşık 1200 kelime (elle tahmin).\n\n2) Tumblr: \"2 veya 4 bardaklık karton taşıyıcı: hangisi, kaç adet?\"\n- Katalogdaki taşıyıcı tablosu var: 2'li ve 4'lü kraft 100'lük, Urban/Natur 100'lük, kolilik 240 ve 260 adetlik tipi.\n- Günlük 25 siparişle 100'lük setin 4 gün yettiği örnek hesap ve bardak taşıma ipuçları var. Yaklaşık 430 kelime (elle tahmin).\n\n⚠️ Bash reddedildi, bu yüzden kelime sayımı ve JSON doğrulaması yapılamadı. Sayıları elle tahmin ettim ve metinlerde ASCII çift tırnak kullanmadım. Sistem 900/300'ün altında sayarsa bölüm ekleyip yeniden sunarım.\n\n⚠️ Kişi başı adet, katlı ebat ve günlük tüketim hesapları benim örneklerim; metinde \"örnek\" diye etiketlendi. Peçete gramajı, dökme paketteki adet ve taşıyıcının hangi bardağa uyduğu katalogda yok, \"fişe bak\" denildi. WordPress yazısının \"kaç set\" açısı 7 Aralık bardak/tabak yazısına benziyor. Bekçi \"aynı konu\" derse geri çekerim.\n\n⚠️ SEO Uzmanı'nın icerik-plani.md'sinde AmbalajShop için yeni brief yok. Konuları katalogdan seçtim.\n\nKarar: Yazıları onaylıyor musun? Peçete yazısı tekrar sayılırsa yerine dantel/rondele ya da ahşap karıştırıcı (paletine) yazarım.",
+  "onaylar": [
+    "AmbalajShop · Tumblr · 2'li veya 4'lü karton bardak taşıyıcı: hangisi, kaç adet [b2857528]",
+    "AmbalajShop · WordPress · Etkinlik için kaç peçete gerekir (33×33 ve kokteyl 24×24) [b9ce8756]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
