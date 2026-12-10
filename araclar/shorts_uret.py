@@ -273,7 +273,9 @@ def temiz_ad(baslik: str, n: int = 70) -> str:
 def kisa_ad(baslik: str) -> str:
     """Seslendirme için kısa ürün adı: ilk ayraçtan önceki kısım, en fazla 7 kelime."""
     b = re.split(r"\s[—–-]\s|\(|,", baslik)[0].strip()
-    return " ".join(b.split()[:7]).rstrip(" ,/-–—;:")
+    kisa = " ".join(b.split()[:7])
+    kisa = re.sub(r"(\s*/\s*[\w.]*){1,3}$", "", kisa) if "/" in kisa and len(b.split()) > 7 else kisa
+    return kisa.rstrip(" ,/-–—;:")
 
 
 def hikaye_sahneleri(u: dict, fotolar: list, soru: str, son_yazi: str, gecici: Path,

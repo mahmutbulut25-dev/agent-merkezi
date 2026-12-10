@@ -364,6 +364,8 @@ KURALLAR (firmayı korur, video kontrol ajanı bunları denetler):
 - Görsel istemleri İNGİLİZCE, sahnede ürün açıkça ve doğru ölçekte görünsün; yazı/logo/marka istemeyin.
 - Romence ekran yazıları kısa (en fazla 6 kelime). Seslendirme her sahnede 1 kısa cümle.
 - Fiyat, ürün adında olmayan sayı, "cel mai bun", garanti, sağlık/gıda güvenliği iddiası, rakip, "producător" YOK.
+- Sonuç vaadi YOK: "fără arsuri", "nu se varsă", "rămâne caldă/crocantă", "rezistă" gibi kesin etki iddiaları yazma;
+  ürünün NE İÇİN kullanıldığını söyle (ör. "Pentru paharele de cafea la pachet."), ne sağladığını garanti etme.
 - Ürün adını ekranda {{urun}}, seslendirmede {{urun_kisa}} ile göster (2. sahnede).
 SADECE şu JSON:
 {{"soru": "...", "sahneler": [
