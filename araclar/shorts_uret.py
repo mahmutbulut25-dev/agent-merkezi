@@ -213,7 +213,7 @@ def hikaye_sahneleri(u: dict, fotolar: list, soru: str, son_yazi: str, gecici: P
     soru = sh.SORU[tur]
     bilgi_blog = blog_uyumlu_mu(tur, BLOG_ARG[0]) if BLOG_ARG else True
     ham = sh.sahneleri_uret(tur, fotolar[0], gecici)
-    alanlar = {"soru": soru, "urun": kisalt(re.split(r"\s[—–]\s", u["baslik"])[0], 70),
+    alanlar = {"soru": soru, "urun": kisalt(re.split(r"\s[—–-]\s", u["baslik"])[0], 60),
                "urun_kisa": kisa_ad(u["baslik"])}
     sahneler, ses_var, yazilar, sesler = [], True, [], []
     for i, (gorsel, ust, alt, ses_metni, kaynak) in enumerate(ham):

@@ -227,11 +227,11 @@ def sahne_hazirla(s: Sahne) -> Sahne:
         if s.vurgu or s.baslik.endswith("?"):  # kanca: üstte dev, kelime kelime
             s.yazilar = _satirlar_kelime_kelime(s.baslik, 92, W - 140, 330, 0.02, 0.09, s.vurgu)
         elif s.baslik:
-            s.yazilar = _blok(s.baslik, 70, 230, 0.10)
+            s.yazilar = _blok(s.baslik, 68, 230, 0.10, kutu=(16, 28, 48, 190))   # koyu şerit: her zemin üstünde okunur
         if s.alt:
-            kutu = SARI + (255,) if "." in s.alt and " " not in s.alt else None
-            s.yazilar += _blok(s.alt, 54 if kutu else 50, 1400, 0.35, renk=LACIVERT if kutu else BEYAZ,
-                               kutu=kutu, genislik=30)
+            kutu = SARI + (255,) if "." in s.alt and " " not in s.alt else (16, 28, 48, 200)
+            s.yazilar += _blok(s.alt, 52, 1420, 0.35, renk=LACIVERT if kutu[:3] == SARI else BEYAZ,
+                               kutu=kutu, genislik=28)
         s.yazilar.append(Yazi(yazi_resmi("AmbalajShop.ro", 34, renk=SARI, golge=True), (W // 2, 120), 0.0))
         return s
     if s.tur in ("kanca", "cagri"):
