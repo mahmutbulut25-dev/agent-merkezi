@@ -37,6 +37,7 @@ UA = "Mozilla/5.0 (compatible; AgentMerkezi/1.0; +https://github.com)"
 # (aranacak kelimeler, kanca sorusu, merak cümlesi) — ilk eşleşen kullanılır.
 # Hepsi SORU veya davet: sayı, fiyat, "en iyi", "kanıtlanmış" gibi doğrulanamayan iddia YOK.
 SORULAR = [
+    (("inaltator", "tripod"), "Ți s-a lipit pizza de capacul cutiei?", "Uite un mic ajutor pentru livrare"),
     (("hartie", "hârtie"), "Ce pui sub pizza în cutie?", "Detaliul pe care clientul îl observă"),
     (("pizza",), "Ce cutie folosești pentru livrarea pizzei?", "Uite o variantă pentru pizzeria ta"),
     (("caserol",), "În ce trimiți mâncarea la pachet?", "Uite o variantă pentru take-away"),
