@@ -128,6 +128,84 @@ def paylas(marka: str, platformlar: list[str], metin: str, foto_url: str) -> lis
     return sonuclar + [f"{h_} ✗" for h_ in hatalar]
 
 
+RUPLOAD = "https://rupload.facebook.com"
+
+
+def _video_yukle(adres: str, token: str, video: str) -> None:
+    """Meta'nın 'resumable' yükleme sunucusuna videonun baytlarını tek seferde gönderir."""
+    boyut = os.path.getsize(video)
+    with open(video, "rb") as f:
+        r = requests.post(adres, data=f, timeout=300, headers={
+            "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(boyut),
+            "Content-Type": "application/octet-stream"})
+    veri = _cevap(r)
+    if veri.get("success") is False:
+        raise MetaHatasi(f"video yüklenemedi: {veri}")
+
+
+def fb_reel_paylas(sayfa_id: str, token: str, video: str, metin: str, bekleme_sn: int = 300) -> str:
+    """Facebook sayfasına Reel (dikey video) paylaşır; video kimliğini döner."""
+    bas = _cevap(requests.post(f"{GRAPH}/{sayfa_id}/video_reels",
+                               data={"upload_phase": "start", "access_token": token}, timeout=60))
+    vid = bas["video_id"]
+    _video_yukle(bas.get("upload_url") or f"{RUPLOAD}/video-upload/{SURUM}/{vid}", token, video)
+    _cevap(requests.post(f"{GRAPH}/{sayfa_id}/video_reels", data={
+        "upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
+        "description": metin, "access_token": token}, timeout=120))
+    bitis = time.time() + bekleme_sn
+    while time.time() < bitis:  # yayın durumunu kontrol et (hata varsa yakala)
+        d = _cevap(requests.get(f"{GRAPH}/{vid}", params={"fields": "status", "access_token": token},
+                                timeout=30)).get("status") or {}
+        if d.get("video_status") == "ready" or (d.get("publishing_phase") or {}).get("status") == "complete":
+            return vid
+        if d.get("video_status") == "error" or (d.get("processing_phase") or {}).get("status") == "error":
+            raise MetaHatasi("Facebook videoyu işleyemedi")
+        time.sleep(10)
+    return vid  # işleniyor; Facebook kendisi yayınlayacak
+
+
+def ig_reel_paylas(ig_id: str, token: str, video: str, metin: str, bekleme_sn: int = 600) -> str:
+    """Instagram'a Reel paylaşır (akışta da görünür); gönderi kimliğini döner."""
+    kap = _cevap(requests.post(f"{GRAPH}/{ig_id}/media", data={
+        "media_type": "REELS", "upload_type": "resumable", "caption": metin,
+        "share_to_feed": "true", "access_token": token}, timeout=60))
+    _video_yukle(kap.get("uri") or f"{RUPLOAD}/ig-api-upload/{SURUM}/{kap['id']}", token, video)
+    bitis = time.time() + bekleme_sn
+    while time.time() < bitis:
+        durum = _cevap(requests.get(f"{GRAPH}/{kap['id']}", params={
+            "fields": "status_code,status", "access_token": token}, timeout=30))
+        if durum.get("status_code") == "FINISHED":
+            break
+        if durum.get("status_code") == "ERROR":
+            raise MetaHatasi(f"Instagram videoyu işleyemedi: {durum.get('status', '')}")
+        time.sleep(10)
+    else:
+        raise MetaHatasi("Instagram videosu zamanında hazırlanmadı")
+    return _cevap(requests.post(f"{GRAPH}/{ig_id}/media_publish",
+                                data={"creation_id": kap["id"], "access_token": token}, timeout=120))["id"]
+
+
+def video_paylas(marka: str, video: str, metin: str, platformlar=("facebook", "instagram")) -> dict:
+    """Aynı videoyu Facebook ve Instagram'a Reel olarak koyar → {platform: "✓ kimlik" | "✗ hata"}."""
+    h = hesaplar().get(marka)
+    if not h:
+        raise MetaHatasi(f"'{marka}' için Meta hesabı bulunamadı")
+    sonuc = {}
+    for p in platformlar:
+        try:
+            if p == "facebook":
+                if not h.get("fb_sayfa_id"):
+                    raise MetaHatasi("Facebook sayfası yok")
+                sonuc[p] = "✓ " + fb_reel_paylas(h["fb_sayfa_id"], h["token"], video, metin)
+            elif p == "instagram":
+                if not h.get("ig_hesap_id"):
+                    raise MetaHatasi("Instagram hesabı sayfaya bağlı değil")
+                sonuc[p] = "✓ " + ig_reel_paylas(h["ig_hesap_id"], h["token"], video, metin)
+        except (MetaHatasi, requests.RequestException, KeyError) as e:
+            sonuc[p] = f"✗ {e}"[:200]
+    return sonuc
+
+
 def kontrol_raporu() -> str:
     """Paylaşım yapmadan bağlantıyı dener: hangi markanın sayfası/Instagram'ı bulundu, izinler tamam mı."""
     import ortak
