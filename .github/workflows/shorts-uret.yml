@@ -17,7 +17,7 @@ on:
         default: ""
 
 permissions:
-  contents: read
+  contents: write  # sadece 'shorts-video' dalına son videoyu koymak için
 
 jobs:
   uret:
@@ -46,3 +46,10 @@ jobs:
           name: short
           path: calisma/cikti/shorts/
           retention-days: 7
+      - name: Son videoyu 'shorts-video' dalına koy (tek commit, her seferinde üzerine yazılır)
+        run: |
+          cd calisma/cikti/shorts
+          git init -q -b shorts-video
+          git config user.name "agent-merkezi"; git config user.email "agent-merkezi@users.noreply.github.com"
+          git add . && git commit -qm "Son Short videosu"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" shorts-video
