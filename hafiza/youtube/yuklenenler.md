@@ -9,3 +9,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-10 | Ți s-a lipit pizza de capacul cutiei? #Shorts | https://ambalajshop.ro/urun/inaltator-cutii-pizza-triplu-pentru-depozitare-eficienta-kkhEI |  | https://youtube.com/shorts/b5RPHDvAJK0 |
 | 2026-12-10 | În ce servești cafeaua la pachet? \| Pahar din Carton Coffe 8 OZ #Shorts | https://ambalajshop.ro/urun/pahar-din-carton-coffe-8-oz-50-buc-SgQom |  | https://youtube.com/shorts/9IUdcKpC61g |
 | 2026-12-11 | Ce vede clientul când deschide cutia? \| Cutie Pizza 32x32 cm #Shorts | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-bucuresti-alba-kraft-xZuQI |  | https://youtube.com/shorts/X7ntwlb6Www |
+| 2026-12-11 | Vinzi ouă la pachet și ai nevoie de cutii? #Shorts | https://ambalajshop.ro/urun/caserola-din-polipropilena-pentru-10-oua-i1vhX |  | https://youtube.com/shorts/WkAnIscUQTI |
