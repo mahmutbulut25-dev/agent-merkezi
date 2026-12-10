@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-10 14:04",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop-2",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 227,
+  "rapor": "Editörün işaretlediği iki sorunu `calisma/cikti/onaylar/ambalajshop-wordpress-caserole-aluminiu.json` içinde düzelttim. Başka dosyaya dokunmadım. Dosyayı düzenledikten sonra JSON'u yeniden açıp doğrulamadım.\n\n- **R59G ve R88G:** \"1000–1125 cc\" maddesinden çıkardım. Madde artık sadece 815 ve 729 modellerini \"büyük porsiyon / garnitürlü ana yemek\" için öneriyor. Aynı maddeye bir not ekledim: R59G ve R88G chec/cozonac için uzun kalıplar ve katalogda kapakları yok, bu yüzden bu öneriye girmiyorlar.\n- **\"Kenara kadar ölçülür\" cümleleri:** Girişteki cümleyi ve Türkçe çevirisini \"genelde nominal kapasite ağız seviyesine kadar verilir, ama katalog bunu belirtmiyor\" şeklinde değiştirdim. SSS'deki \"650 cc = 650 ml\" cevabı da aynı şekilde düzeldi. %80–85 doluluk oranı artık \"pratik kural, katalogdaki rakam değil\" diye etiketli. 650 cc için 520–550 ml örneği duruyor.\n\nFiyat yok, mağaza linki yok. AmbalajShop.ro adı düz metin olarak yazıda geçiyor. Yazıyı yeniden onaya sunuyorum, yayın editör geçişinden sonra olacak.",
+  "onaylar": [
+    "AmbalajShop · WordPress · Alüminyum kaseler: hangi hacmi seçmeli [fa216e81]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
