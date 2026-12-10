@@ -181,3 +181,12 @@ NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-ço
 | ornamente brad sticla / burgundy / bordo / jumbo / crosetate / facute de copii (09.12) | emmar | genel | ürün/niyet uyumsuz (jumbo = mağaza adı) → YOK SAY | yok say | 2026-12-09 |
 | ambalaje de unica folosinta bucuresti (09.12) [puan 6] | ambalajshop | yerel | ana sayfa (Voluntari/Ilfov, București yakını) | izle | 2026-12-09 |
 | boluri supa unica folosinta (09.12) [puan 6] | ambalajshop | genel | boluri kategori (metin 02.12, karar kaydı yok) + çorba brief'i (28.11, açık) | eşlendi | 2026-12-09 |
+| baterie sanitara cu senzor (10.12) [puan 8] | ferroshop | satın alma | /urun/baterie-lavoar-cu-senzor-swan-7253 (307,99 RON) | eşlendi, title bekletiliyor | 2026-12-10 |
+| baterie sanitara electrica (10.12) [puan 7] | ferroshop | satın alma | Baterii instant (ör. /urun/baterie-instant-cu-afisaj-temperatura-6252, 215,99 RON) | eşlendi (matcher "kısmi" yanlış) | 2026-12-10 |
+| baterie sanitara baie / bucatarie / dus / chiuveta (10.12) [puan 6] | ferroshop | genel | Baterii sanitare ana sayfa (onay 01.12, uygulanmadı) | eşlendi | 2026-12-10 |
+| robinet coltar 1/2 (10.12) [puan 6] | ferroshop | genel | Robineți apă alt kategori (bekletiliyor) + WP rehberi "robinetul de colț" | eşlendi | 2026-12-10 |
+| tacamuri unica folosinta ambalate individual / lemn / de unica folosinta pret (10.12) [puan 7] | ambalajshop | satın alma | Tacâmuri kategori (onay 27.11, uygulanmadı); setler /urun/set-tacamuri-lemn-pentru-servire-profesionala-vEufY | eşlendi | 2026-12-10 |
+| tacamuri unica folosinta carrefour/selgros/auchan/lidl/metro/jumbo (10.12) | ambalajshop | — | mağaza adı → YOK SAY | yok say | 2026-12-10 |
+| baloane cifre si litere (10.12) [puan 6] | emmar | genel | Baloane kategori (onay 01.12) + Tumblr "balon cu cifră 35/70/100 cm" | eşlendi | 2026-12-10 |
+| ornamente brad personalizate (10.12) | emmar | özel | kişiye özel süs yok → ürün yok | ürün yok | 2026-12-10 |
+| apa robinet bucuresti / calitate / reddit / detergent la robinet (10.12) | ferroshop | — | musluk suyu kalitesi → YOK SAY | yok say | 2026-12-10 |

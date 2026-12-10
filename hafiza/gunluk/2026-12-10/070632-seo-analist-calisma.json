@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-10 07:06",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 160,
+  "rapor": "⚠️ 20 onaylı SEO metni hâlâ sitede değil (pizza başlıkları 11. gündür eski). Yarının arama kelimeleri dosyası da 2. gün üst üste kullanılmadı, yeni kelime girişi zayıf.\n\nÖzet: Bugün 25 yeni kelime var. En değerli bulgu Ferroshop'ta: sensörlü lavabo bataryamız aramada görülen rakiplerden belirgin şekilde ucuz.\n\n🔧 Ferroshop (12 yeni kelime)\n- \"baterie sanitara cu senzor\" (sensörlü batarya): bizim SWAN modeli 307,99 RON. Aramada Altex ve Hornbach görünüyor; oradaki fiyatlar yaklaşık 538 lei'den başlıyor (tarihi belirsiz, doğrulanmadı). Ürün başlığı ve kategori filtresi önerisini hazırladım; kural gereği bekletiyorum.\n- \"baterie sanitara electrica\" (elektrikli batarya): bunun için ani ısıtmalı bataryalarımız var, 215,99 RON'dan başlıyor.\n\n📦 AmbalajShop (11 yeni kelime, 6'sı market adı, gürültü)\n- \"tacamuri ambalate individual\" (tek tek paketli çatal-bıçak): aramada HoReCa'ya satan yerli mağaza görünmüyor. Peçeteli 100'lük setlerimiz var ama 27.11'de onaylanan kategori metni sitede değil.\n\n🎈 Emmar (2 yeni kelime)\n- \"baloane cifre si litere\" (rakam/harf balonu) için ürünümüz var. Yılbaşı (Revelion) kelimeleri hâlâ gelmedi, çünkü yazdığım tohum listesi kullanılmıyor.\n\n📣 Telegram kanallarına onaysız 3 paylaşım hazırladım; çalıştırıcı uygulayınca yayınlanacak. Konular: pizzacı ambalaj rehberi, köşe musluğu rehberi ve rakam balonu boyu rehberi. Hepsi kendi bloglarımıza link veriyor, fiyat yok.\n\nBugünün 3 işi:\n1. Yazılımcı: önce pizza sayfası ve ürün başlığı şablonunu canlıya alsın.\n2. Yazılımcı: kelime betiği hafiza/seo-analist/tohumlar.json dosyasını okusun. Yılbaşına 21 gün kaldı.\n3. Patron: logolu kutu için teslim süresi, baskı renk sayısı ve logo dosya formatı bilgisi lazım (12. gün).\n\nPatron: 20 metnin uygulanması için yazılımcıya bu hafta içinde bir tarih verebilir misiniz?",
+  "onaylar": [],
+  "eylemler": [
+    "SEO: pizza kümesi (patron önceliği 1) — yayındaki WordPress rehberini AmbalajShop Telegram kanalında duyur. Fiyat yok, link sadece kendi blogumuza. → Telegram kanalı (ambalajshop): yayınlandı https://t.me/ambalajshop_ro/4",
+    "SEO: bugünkü 'baloane cifre si litere' talebi + Revelion — yayındaki Tumblr ipucunu Emmar Telegram kanalında duyur. Fiyat yok, link sadece kendi blogumuza. → Telegram kanalı (emmar): yayınlandı https://t.me/emmar_ro/4",
+    "SEO: bugünkü 'robinet coltar 1/2' talebi — yayındaki WordPress rehberini Ferroshop Telegram kanalında duyur. Fiyat yok, link sadece kendi blogumuza. → Telegram kanalı (ferroshop): yayınlandı https://t.me/ferroshop_ro/4"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}

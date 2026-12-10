@@ -26,4 +26,5 @@ Karar kaydı olmayanlar: Emmar ana sayfa + Ferroshop ana sayfa title/meta/H1 (24
 - 08.12 Ferroshop "Racorduri flexibile pentru apă" (site-duzeltmeleri 07.12 metni hazır)
 - 08.12 Ferroshop "Robineți apă" alt kategori (82 ürün) — metin taslağı serp-notlari 08.12
 - AmbalajShop logolu poşet ürün sayfası (pungi hârtie personalizate) — serp-notlari 08.12
+- 10.12 Ferroshop "Baterie lavoar cu senzor SWAN" title + Baterii sanitare "cu senzor / instant" filtresi (site-duzeltmeleri 10.12)
 - 09.12 Ferroshop robinet colțar başlıkları + "pentru mașina de spălat" (site-duzeltmeleri 09.12)

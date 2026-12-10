@@ -1,13 +1,18 @@
 {
-  "aciklama": "SEO Uzmanı'nın yarın için önerdiği arama önerisi tohumları (eğitim güncellemesi 07.12, onay c539759f). 09.12: betik bu dosyayı OKUMADI (dünkü tohumlar kullanılmadı) → yazılımcı bağlasın.",
-  "tarih_icin": "2026-12-10",
-  "yazildi": "2026-12-09",
+  "aciklama": "SEO Uzmanı'nın yarın için önerdiği arama önerisi tohumları (eğitim güncellemesi 07.12, onay c539759f). 09.12 ve 10.12: betik bu dosyayı OKUMADI → yazılımcı bağlasın.",
+  "tarih_icin": "2026-12-11",
+  "yazildi": "2026-12-10",
   "ambalajshop": ["hartie pizza", "cutie aluat pizza", "cutii pizza personalizate", "caserole aluminiu cu capac"],
   "emmar": ["articole revelion", "pahare sampanie plastic", "decoratiuni revelion", "baloane revelion"],
   "ferroshop": ["robinet masina de spalat", "teava ppr", "dibluri", "sifon"],
+  "kullanma": {
+    "ambalajshop": ["pungi hartie", "tacamuri unica folosinta", "ambalaje unica folosinta", "boluri supa unica folosinta"],
+    "emmar": ["decoratiuni masa craciun", "ornamente brad", "decoratiuni craciun en gros"],
+    "ferroshop": ["robinet", "Robineti apa", "baterie sanitara"]
+  },
   "neden": {
-    "ambalajshop": "pizza kümesi (patron önceliği 1); 'pahare carton' ve 'pungi hartie' 09.12'de doydu (2 yeni)",
-    "emmar": "Revelion'a 22 gün; Crăciun tohumları doyuyor",
-    "ferroshop": "'robinet' 09.12'de 69 yeni getirdi ama yarısı gürültü (rovinieta, gros débit); çamaşır makinesi alt kümesi + PPR/dübel/sifon 2 haftadır bekliyor"
+    "ambalajshop": "pizza kümesi (patron önceliği 1); pungi/tacamuri doydu, mağaza adı gürültüsü",
+    "emmar": "Revelion'a 21 gün; Crăciun tohumları doydu (10.12: 2 yeni)",
+    "ferroshop": "'robinet' tek başına musluk suyu kalitesi gürültüsü getiriyor; PPR/dübel/sifon 2 haftadır bekliyor"
   }
 }

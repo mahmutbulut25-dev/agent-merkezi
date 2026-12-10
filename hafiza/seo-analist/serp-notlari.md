@@ -147,6 +147,14 @@ Görülen: economica.net advertorial (Pungescu — "min. 5000 buc" diyor, doğru
 Bizde: kraft mâner plat personalizate 27×17×29 720 RON / 32×17×35 790 RON, 1000 buc/set (TVA inclus varsayımı katalog fiyatı; açıklama tek cümle).
 Kazanmak için: ürün sayfası metni — fiyat açık + "de la 1000 buc" + baskı adımları + teslim süresi + renk sayısı + logo formatı (PATRON bilgisi; pizza logolu kutuyla aynı 3 soru, 10. gün). Şehir sayfası açma (ince içerik); "livrare în toată România" yeter.
 
+## 2026-12-10 — "baterie sanitara cu senzor lavoar pret" (ferroshop)
+Görülen: Altex filtre sayfaları (çoğu), Hornbach "Baterii lavoar cu senzor" alt kategorisi. Aramada görülen fiyatlar (tarih belirsiz, doğrulanmadı): Trendys ≈538 lei, Grohe Bau Cosmopolitan E ≈759–889 lei, Roca L20/L30 ≈950–1829 lei. Rehber/bilgi sayfası yok, yerli niş tesisat mağazası yok.
+Bizde: Baterie lavoar cu senzor SWAN 307,99 RON (TVA inclus), alamă/crom, 220V veya 4×AA, IP67, 15-20 cm algılama, 1-6 bar, flexibil ½ + amestec robineti dahil — açıklama zengin. Kazanmak için: (1) ürün title'ı ürün tipiyle (site-duzeltmeleri 10.12, bekletildi); (2) Baterii sanitare sayfasında "cu senzor" filtresi/alt başlığı; (3) ilerde Tumblr kısa ipucu "pilli mi 220V mu" (Blog Yazarı kuyruğu erirse). Fiyat avantajı gerçek ama sadece 1 ürün.
+
+## 2026-12-10 — "tacamuri unica folosinta ambalate individual set servetel pret" (ambalajshop)
+Görülen: Action (ev tipi setler), Shein, eMAG vendor (plastik altın set). HoReCa'ya yönelik tek tek ambalajlı set + peçete satan yerli mağaza görülmedi.
+Bizde: bis/tris setler (lemn, bio, fibră lemnoasă) + şervețel, sare/piper'li set, hepsi 100 buc/set. Tacâmuri kategori metni (onay 27.11) bu setleri anlatıyor ama uygulanmadı (liste #14). Kazanmak için: uygulama + ürün başlıklarındaki çift başlık (şablon onayı 30.11) düzelsin; başlıkta "ambalate individual" ifadesi.
+
 ## 2026-12-09 — "ce robinet trebuie la masina de spalat rufe 1/2 3/4" (ferroshop)
 Görülen: neredeyse tamamı Hornbach (ayrı kategori "Robinet mașină de spălat" + ürün başlıkları "Robinet mașină de spălat colțar … 1/2×3/4", combi 1/2×3/8×3/4, 3 căi), 1-2 eMAG vendor listesi. Rehber/bilgi sayfası YOK, yerli niş mağaza YOK.
 Bizde: colțar ceramic 1/2×3/4 (32,29 RON), FE 1/2×3/4 varyant (25,49), combinat 1/2×3/8×3/4 (65,49 — açıklamada "mașina de spălat" var, başlıkta yok), filtru polifosfat 3/4 (27,59). Hiçbir başlıkta "mașină de spălat" yok.
