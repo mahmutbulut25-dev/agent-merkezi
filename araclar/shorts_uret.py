@@ -76,6 +76,32 @@ def yapilanlar() -> set[str]:
     return {ul.ana_link(u) for u in re.findall(r"https://[^\s|)]+", KAYIT.read_text(encoding="utf-8"))}
 
 
+# Günde 10 video: saat başı görev hep aynı (pizza) öncelik listesini gönderir. Çeşitlilik için gün içinde
+# yayınlanan video sayısına göre gruplar sırayla döner: pizza → kafe/take-away → diğer ürünler.
+DONGU_GRUPLARI = [
+    ["cutie pizza", "pizza", "inaltator", "hartie"],
+    ["pahar", "caserola", "capac", "cutie burger", "salata"],
+    ["tort", "prajitura", "punga", "sacose", "oua", "folie", "tavita"],
+]
+
+
+def bugun_yuklenen() -> int:
+    from datetime import date
+    if not KAYIT.exists():
+        return 0
+    bugun = date.today().isoformat()
+    return sum(1 for satir in KAYIT.read_text(encoding="utf-8").splitlines()
+               if satir.startswith(f"| {bugun} |") and "REDDEDİLDİ" not in satir and "youtube.com/shorts/" in satir)
+
+
+def oncelik_dondur(oncelik: list[str]) -> list[str]:
+    if not oncelik or oncelik[0] != DONGU_GRUPLARI[0][0]:
+        return oncelik  # özel öncelik verilmişse dokunma
+    grup = DONGU_GRUPLARI[bugun_yuklenen() % len(DONGU_GRUPLARI)]
+    print(f"öncelik grubu (gün içi sıra): {', '.join(grup)}")
+    return grup + [k for k in oncelik if k not in grup]
+
+
 def urun_sec(urunler: list[dict], marka_ayar: dict, oncelik: list[str], haric: set[str]) -> dict | None:
     haric_k = [sade(k) for k in marka_ayar.get("haric_kelimeler", [])]
     adaylar, gorulen = [], set()
@@ -263,7 +289,7 @@ def main() -> int:
 
     ayar = json.loads((o.KOK / "config" / "markalar.json").read_text(encoding="utf-8"))["markalar"][a.marka]
     urunler = ul.feed_indir(ayar["urun_feed"])
-    u = urun_sec(urunler, ayar, a.oncelik or ["pizza"], yapilanlar())
+    u = urun_sec(urunler, ayar, oncelik_dondur(a.oncelik) or ["pizza"], yapilanlar())
     if not u:
         print("Uygun ürün bulunamadı.")
         return 1
