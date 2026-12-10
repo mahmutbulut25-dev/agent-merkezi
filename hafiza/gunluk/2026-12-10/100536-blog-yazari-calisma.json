@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-10 10:05",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 275,
+  "rapor": "Dantele taslağındaki üç editör notunu düzelttim. Sadece `ambalajshop-blogger-dantele-hartie.json` dosyasına dokundum. JSON'u çalıştırıp doğrulayamadım, çünkü Bash izni reddedildi. Düzenlemeler küçük metin değişiklikleriydi.\n\n- **Hesap hatası:** \"Câte seturi\" tablosundaki ilk satır artık \"puțin peste 2 săptămâni\" diyor. 40 × 6 = 240 dantelă haftada gider, 500'lük set bununla 2 haftadan biraz uzun yeter.\n- **Katalogda olmayan nitelemeler:** \"subțire\" kaldırıldı, cümle \"Dantela este decorativă, cu margine perforată\" oldu. Özet kutusundaki \"alternativa mai rigidă\" de \"alternativa din carton\" oldu. Yazının \"kalınlık katalogda yok\" cümlesiyle artık çelişki kalmadı.\n- **Ø 30 cm plato SSS cevabı:** Editörün mesajı bu maddenin ortasında kesilmişti. Önerinin sonunu tahmin ederek yazdım. Cevap artık plato kadar, yani Ø 30 cm dantela öneriyor. Platodan büyük dantelanın bükülüp kirleneceğini söylüyor, bu da \"Greșeli\" bölümüyle uyumlu. Ø 32 cm sadece Ø 29–30 cm bir tort ve en az 32 cm bir plato için öneriliyor.\n\n⚠️ `hafiza/blog-yazari/taslaklar/` altındaki .html taslağını güncellemedim, çünkü sadece JSON'u düzeltmem istendi. Taslakta eski ifadeler duruyor olabilir.\n\nOnay bekleyen yazı aynı dosyada duruyor. Düzeltilmiş hâliyle onaya hazır.",
+  "onaylar": [
+    "AmbalajShop · Blogger · Tort ve pasta için kağıt dantel: hangi ölçü? [2c5eb374]",
+    "AmbalajShop · Tumblr · Ahşap karıştırıcı çubuk 11 cm: kaç adet gerekir? [bea53004]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: ambalajshop-tumblr-manson-pahar.json: aynı konu bu markada zaten yayında (https://ghidulambalajelor.blogspot.com/2026/11/ce-marime-de-pahar-de-carton-pentru.html); tekrar yazı SEO'ya zarar verir",
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
