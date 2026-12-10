@@ -162,7 +162,8 @@ def hikaye_sahneleri(u: dict, fotolar: list, soru: str, son_yazi: str, gecici: P
     import seslendirme as ss
     tur = sh.tur_bul(sade(u["baslik"]))
     ham = sh.sahneleri_uret(tur, fotolar[0], gecici)
-    alanlar = {"soru": soru, "urun": kisalt(u["baslik"], 90), "urun_kisa": kisa_ad(u["baslik"])}
+    alanlar = {"soru": soru, "urun": kisalt(re.split(r"\s[—–]\s", u["baslik"])[0], 70),
+               "urun_kisa": kisa_ad(u["baslik"])}
     sahneler, ses_var = [], True
     for i, (gorsel, ust, alt, ses_metni, kaynak) in enumerate(ham):
         ust, alt, ses_metni = ust.format(**alanlar), alt.format(**alanlar), ses_metni.format(**alanlar)
