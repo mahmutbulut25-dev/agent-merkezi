@@ -202,7 +202,7 @@ def _zemin_tam(foto: Image.Image) -> np.ndarray:
 
 def _blok(metin: str, boyut: int, y: int, t0: float, renk=BEYAZ, kutu=None, genislik: int = 26) -> list[Yazi]:
     return [Yazi(yazi_resmi(sat, boyut, renk=renk, kutu=kutu), (W // 2, y + i * int(boyut * 1.3)), t0 + i * 0.08)
-            for i, sat in enumerate(textwrap.wrap(metin, genislik)[:3])]
+            for i, sat in enumerate(textwrap.wrap(metin, genislik, break_on_hyphens=False)[:3])]
 
 
 def _logo_rozeti(logo: Image.Image, en: int = 560) -> np.ndarray:

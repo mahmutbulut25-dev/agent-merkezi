@@ -367,7 +367,7 @@ KURALLAR (firmayı korur, video kontrol ajanı bunları denetler):
 - Sonuç vaadi YOK: "fără arsuri", "nu se varsă", "rămâne caldă/crocantă", "rezistă" gibi kesin etki iddiaları yazma;
   ürünün NE İÇİN kullanıldığını söyle (ör. "Pentru paharele de cafea la pachet."), ne sağladığını garanti etme.
 - Ürün adını ekranda {{urun}}, seslendirmede {{urun_kisa}} ile göster (2. sahnede).
-SADECE şu JSON:
+SADECE geçerli JSON yaz (metinlerin içinde çift tırnak " kullanma; gerekirse tek tırnak kullan):
 {{"soru": "...", "sahneler": [
   {{"istem": "...", "ust": "{{soru}}", "alt": "", "ses": "{{soru}}"}},
   {{"istem": "...", "ust": "Uite produsul", "alt": "{{urun}}", "ses": "... {{urun_kisa}}."}},
@@ -385,16 +385,25 @@ def senaryo_yaz(urun: dict, marka_ad: str, kitle: str, tur: str) -> tuple[str, l
     komut = ["claude", "-p", "--output-format", "json", "--permission-mode", "dontAsk", "--no-session-persistence",
              "--model", "sonnet"]
     try:
-        r = subprocess.run(komut, input=istem, cwd=o.KOK, capture_output=True, text=True, timeout=300,
-                           env=o.claude_ortami())
-        sonuc = ""
-        for satir in reversed((r.stdout or "").strip().splitlines()):
+        d = None
+        for deneme in (1, 2):  # geçersiz JSON gelirse bir kez daha iste
+            r = subprocess.run(komut, input=istem, cwd=o.KOK, capture_output=True, text=True, timeout=300,
+                               env=o.claude_ortami())
+            sonuc = ""
+            for satir in reversed((r.stdout or "").strip().splitlines()):
+                try:
+                    sonuc = json.loads(satir).get("result", "")
+                    break
+                except json.JSONDecodeError:
+                    continue
+            ham = sonuc[sonuc.find("{"):sonuc.rfind("}") + 1].replace("“", "'").replace("”", "'")
             try:
-                sonuc = json.loads(satir).get("result", "")
+                d = json.loads(ham)
                 break
-            except json.JSONDecodeError:
-                continue
-        d = json.loads(sonuc[sonuc.find("{"):sonuc.rfind("}") + 1])
+            except json.JSONDecodeError as e:
+                print(f"senaryo JSON geçersiz (deneme {deneme}): {e}")
+        if d is None:
+            return None
         soru = str(d["soru"]).strip()
         sahneler = []
         for sh in d["sahneler"][:3]:
