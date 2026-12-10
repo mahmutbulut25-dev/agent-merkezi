@@ -25,6 +25,8 @@ import ortak as o
 STIL = ("Style: colorful, friendly 3D cartoon illustration like a modern animated short film, soft cinematic lighting, "
         "rich warm colors, expressive but simple shapes, vertical 2:3 composition, the important action in the middle "
         "of the frame. Characters must be ORIGINAL and must not resemble any existing film, brand mascot or real person. "
+        "Keep the TOP QUARTER of the image as simple background (wall, sky, shelves) with NO faces there, because "
+        "captions are placed there. Do not imitate any real chain's look (e.g. no green coffee-shop aprons). "
         "ABSOLUTELY NO text, letters, numbers, logos, brand names, watermarks, signs or labels anywhere in the image "
         "(except the print that is already on the real product itself, copied exactly, never invented).")
 
@@ -37,7 +39,8 @@ KARAKTERLER = {
     # Not: bıyıklı/kırmızı kıyafetli şef bilinen bir oyun karakterine benzetildi (kontrol ajanı, 10 Aralık) → değiştirildi.
     "luca": ("Luca, a friendly original cartoon pizza chef: slim young man, clean-shaven, short brown hair, round "
              "glasses, green apron over a white T-shirt, small white baker's cap"),
-    "ana": "Ana, a friendly original cartoon barista: short brown bob hair, green apron, warm smile",
+    "ana": ("Ana, a friendly original cartoon barista: short brown bob hair, mustard-yellow apron (NOT green), "
+            "warm smile"),
     "radu": "Radu, a friendly original cartoon cook: small beard, black bandana, grey apron",
     "ioana": "Ioana, a friendly original cartoon pastry chef: blond ponytail, pink apron",
     "mihai": "Mihai, a friendly original cartoon shopkeeper: glasses, navy sweater",
@@ -306,8 +309,9 @@ def denetle(sahne: Path, urun: Path) -> dict:
         return {"gecti": False, "sorunlar": [f"denetim yapılamadı: {e}"], "duzeltme": ""}
 
 
-def sahneleri_uret(tur: str, urun_foto: Image.Image, klasor: Path, uret=None, denetci=denetle) -> list[tuple]:
-    """Döner: [(Image|None, ust, alt, seslendirme, kaynak)] — kaynak 'chatgpt' veya 'gercek-foto'."""
+def sahneleri_uret(tur, urun_foto: Image.Image, klasor: Path, uret=None, denetci=denetle) -> list[tuple]:
+    """tur: HIKAYELER anahtarı ya da hazır sahne listesi [(istem, ust, alt, ses), ...].
+    Döner: [(Image|None, ust, alt, seslendirme, kaynak)] — kaynak 'chatgpt' veya 'gercek-foto'."""
     if uret is None:
         import codex_hesap
         kapi = o.Kapi()
@@ -318,7 +322,8 @@ def sahneleri_uret(tur: str, urun_foto: Image.Image, klasor: Path, uret=None, de
     urun_yol = klasor / "urun.png"
     urun_yol.write_bytes(urun_png)
     sonuc = []
-    for i, (istem, ust, alt, ses) in enumerate(HIKAYELER[tur], 1):
+    plan = HIKAYELER[tur] if isinstance(tur, str) else tur
+    for i, (istem, ust, alt, ses) in enumerate(plan, 1):
         if istem is None:
             sonuc.append((None, ust, alt, ses, "final"))
             continue
@@ -339,3 +344,64 @@ def sahneleri_uret(tur: str, urun_foto: Image.Image, klasor: Path, uret=None, de
             ek = " IMPORTANT CORRECTIONS: " + (d["duzeltme"] or "; ".join(d["sorunlar"]))
         sonuc.append((gorsel, ust, alt, ses, "chatgpt" if gorsel is not None else "gercek-foto"))
     return sonuc
+
+
+SENARYO_ISTEMI = """Sen {marka_ad} için çizgi film tarzı 12-16 saniyelik bir YouTube Short senaryosu yazıyorsun.
+Hedef kitle: {kitle}. Ürün (sitedeki gerçek bilgi):
+- Ad: {baslik}
+- Kategori: {kategori}
+- Açıklama: {aciklama}
+
+Örnek yapı (başka bir ürün için): {ornek}
+
+KURALLAR (firmayı korur, video kontrol ajanı bunları denetler):
+- Ürünü GERÇEK kullanımıyla göster: türü, boyutu ve amacı açıklamaya uysun (ör. şarap kadehine kahve dökme, soğuk içecek
+  kapağını sıcak kahvede gösterme, bardak kılıfını bardak gibi sunma). Ürünün ne olduğundan emin değilsen en genel,
+  kesin doğru kullanımı seç.
+- 3 sahne: (1) kanca: hedef kitlenin yaşadığı gerçek bir durumu soran kısa Romence SORU (en fazla 8 kelime),
+  (2) ürün kullanımda, (3) mutlu sonuç. Sahneler mantıklı sırayla ürüne bağlansın.
+- Karakter yalnız şu listeden: {karakterler}. Karakter adını {{luca}} gibi süslü parantezle yaz (ör. "{{elena}} holds ...").
+- Görsel istemleri İNGİLİZCE, sahnede ürün açıkça ve doğru ölçekte görünsün; yazı/logo/marka istemeyin.
+- Romence ekran yazıları kısa (en fazla 6 kelime). Seslendirme her sahnede 1 kısa cümle.
+- Fiyat, ürün adında olmayan sayı, "cel mai bun", garanti, sağlık/gıda güvenliği iddiası, rakip, "producător" YOK.
+- Ürün adını ekranda {{urun}}, seslendirmede {{urun_kisa}} ile göster (2. sahnede).
+SADECE şu JSON:
+{{"soru": "...", "sahneler": [
+  {{"istem": "...", "ust": "{{soru}}", "alt": "", "ses": "{{soru}}"}},
+  {{"istem": "...", "ust": "Uite produsul", "alt": "{{urun}}", "ses": "... {{urun_kisa}}."}},
+  {{"istem": "...", "ust": "...", "alt": "", "ses": "..."}}
+]}}"""
+
+
+def senaryo_yaz(urun: dict, marka_ad: str, kitle: str, tur: str) -> tuple[str, list] | None:
+    """Ürüne özel 3 sahne yazdırır (Claude). Döner: (soru, [(istem, ust, alt, ses)] + kapanış) ya da None."""
+    ornek = json.dumps([x[1:] for x in HIKAYELER.get(tur, HIKAYELER["implicit"])[:3]], ensure_ascii=False)
+    istem = SENARYO_ISTEMI.format(marka_ad=marka_ad, kitle=kitle, baslik=urun.get("baslik", ""),
+                                  kategori=urun.get("kategori", ""),
+                                  aciklama=(urun.get("aciklama_tam") or urun.get("aciklama") or "")[:900],
+                                  ornek=ornek, karakterler=", ".join(KARAKTERLER))
+    komut = ["claude", "-p", "--output-format", "json", "--permission-mode", "dontAsk", "--no-session-persistence",
+             "--model", "sonnet"]
+    try:
+        r = subprocess.run(komut, input=istem, cwd=o.KOK, capture_output=True, text=True, timeout=300,
+                           env=o.claude_ortami())
+        sonuc = ""
+        for satir in reversed((r.stdout or "").strip().splitlines()):
+            try:
+                sonuc = json.loads(satir).get("result", "")
+                break
+            except json.JSONDecodeError:
+                continue
+        d = json.loads(sonuc[sonuc.find("{"):sonuc.rfind("}") + 1])
+        soru = str(d["soru"]).strip()
+        sahneler = []
+        for sh in d["sahneler"][:3]:
+            ist = str(sh["istem"])
+            ist.format(**KARAKTERLER)  # geçersiz karakter adı varsa hata → şablona dön
+            sahneler.append((ist, str(sh.get("ust", "")), str(sh.get("alt", "")), str(sh.get("ses", ""))))
+        if len(sahneler) != 3 or not soru or len(soru.split()) > 12:
+            return None
+        return soru, sahneler + [_KAPANIS]
+    except Exception as e:  # noqa: BLE001
+        print(f"senaryo yazılamadı, şablon kullanılacak: {e}")
+        return None

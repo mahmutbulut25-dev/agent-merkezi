@@ -262,10 +262,18 @@ def blog_uyumlu_mu(tur: str, blog: str) -> bool:
     return bool(blog) and any(x in blog.lower() for x in k)
 
 
+def temiz_ad(baslik: str, n: int = 70) -> str:
+    """Ekran için ürün adı: ilk ayraçtan önce, kelime sınırında kısaltılmış, sonda / , - kalmaz."""
+    b = re.split(r"\s[—–-]\s", baslik)[0].strip()
+    if len(b) > n:
+        b = b[:n].rsplit(" ", 1)[0]
+    return b.rstrip(" ,/-–—;:")
+
+
 def kisa_ad(baslik: str) -> str:
     """Seslendirme için kısa ürün adı: ilk ayraçtan önceki kısım, en fazla 7 kelime."""
     b = re.split(r"\s[—–-]\s|\(|,", baslik)[0].strip()
-    return " ".join(b.split()[:7])
+    return " ".join(b.split()[:7]).rstrip(" ,/-–—;:")
 
 
 def hikaye_sahneleri(u: dict, fotolar: list, soru: str, son_yazi: str, gecici: Path,
@@ -276,8 +284,13 @@ def hikaye_sahneleri(u: dict, fotolar: list, soru: str, son_yazi: str, gecici: P
     tur = sh.tur_bul(sade(u["baslik"]), MB["kod"])
     soru = sh.SORU[tur]
     bilgi_blog = blog_uyumlu_mu(tur, BLOG_ARG[0]) if BLOG_ARG else True
-    ham = sh.sahneleri_uret(tur, fotolar[0], gecici)
-    alanlar = {"soru": soru, "urun": kisalt(re.split(r"\s[—–-]\s", u["baslik"])[0], 60),
+    plan = tur
+    senaryo = sh.senaryo_yaz(u, MB["ad"], MB["kitle"], tur)  # ürüne özel (şablon ürünle çelişmesin)
+    if senaryo:
+        soru, plan = senaryo
+        print(f"senaryo: ürüne özel — {soru}")
+    ham = sh.sahneleri_uret(plan, fotolar[0], gecici)
+    alanlar = {"soru": soru, "urun": temiz_ad(u["baslik"]),
                "urun_kisa": kisa_ad(u["baslik"]), "site": MB["site"], "site_okunus": MB["okunus"]}
     sahneler, ses_var, yazilar, sesler = [], True, [], []
     for i, (gorsel, ust, alt, ses_metni, kaynak) in enumerate(ham):

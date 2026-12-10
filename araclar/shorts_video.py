@@ -110,6 +110,17 @@ def _zemin_foto(foto: Image.Image) -> np.ndarray:
     return (z * 0.28 + ortu * 0.72).astype(np.uint8)
 
 
+def beyaz_kirp(foto: Image.Image, esik: int = 242, pay: float = 0.04) -> Image.Image:
+    """Ürün fotoğrafındaki boş beyaz kenarları kırpar (küçük ürünler kartta minik görünmesin)."""
+    g = np.array(foto.convert("L"))
+    ys, xs = np.where(g < esik)
+    if len(xs) < 50:
+        return foto
+    x0, x1, y0, y1 = xs.min(), xs.max(), ys.min(), ys.max()
+    px, py = int((x1 - x0) * pay) + 2, int((y1 - y0) * pay) + 2
+    return foto.crop((max(0, x0 - px), max(0, y0 - py), min(foto.width, x1 + px), min(foto.height, y1 + py)))
+
+
 def _kart(foto: Image.Image, en: int = 900, boy: int = 900) -> np.ndarray:
     """Beyaz yuvarlak köşeli kart + yumuşak gölge, içinde ürün fotoğrafı."""
     pad, golge = 36, 40
@@ -119,7 +130,7 @@ def _kart(foto: Image.Image, en: int = 900, boy: int = 900) -> np.ndarray:
     ImageDraw.Draw(g).rounded_rectangle([golge, golge + 18, golge + en, golge + boy + 18], 48, fill=(0, 0, 0, 120))
     im = Image.alpha_composite(im, g.filter(ImageFilter.GaussianBlur(22)))
     ImageDraw.Draw(im).rounded_rectangle([golge, golge, golge + en, golge + boy], 48, fill=(255, 255, 255, 255))
-    f = ImageOps.contain(foto.convert("RGB"), (en - 2 * pad, boy - 2 * pad))
+    f = ImageOps.contain(beyaz_kirp(foto.convert("RGB")), (en - 2 * pad, boy - 2 * pad))
     im.paste(f, (golge + (en - f.width) // 2, golge + (boy - f.height) // 2))
     return np.array(im)
 
