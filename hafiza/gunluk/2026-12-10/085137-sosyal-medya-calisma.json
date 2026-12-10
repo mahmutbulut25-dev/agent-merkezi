@@ -1,0 +1,24 @@
+{
+  "zaman": "2026-12-10 08:51",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 124,
+  "rapor": "3 taslak hazır: AmbalajShop, Emmar ve Ferroshop için birer tane. Üçü de onayınızı bekliyor.\n\n- **AmbalajShop (yayın 11:00):** Macarons için altın renkli, pencereli karton kutu, 50'lik set. 15×5×5 cm boyu 51,79 RON, 28×5×5 cm boyu 71,22 RON; fiyatlar TVA dahil. Pastane ve yılbaşı hediye sezonu için seçtim. Metinde \"10:00'a kadar verilen sipariş aynı gün çıkar\" mesajı var.\n- **Emmar (yayın 19:30):** 200 LED'li, 2×2 m çok renkli perde tipi ışık, 6'lı paket. Fiyat 191,99 RON, TVA dahil ve 6'lı paketin fiyatı. Ürün öncelikli listede; Noel yaklaşıyor. Pillerin dahil olmadığı metinde yazıyor.\n- **Ferroshop (yayın 09:30):** 1/2 yuvarlak manyetik filtre, 59,79 RON, TVA dahil. Isıtma sezonu için seçtim. Kombi, boyler ve çamaşır makinesini koruma amacını ve teknik değerleri (8 bar, 500 l/h, 0-50 °C) ürün sayfasından aldım.\n\nNot: Ferroshop için 09:30 yayın saati, 09:00 civarı gelecek onay mesajına çok az pay bırakıyor. Geç kalırsa o günkü yayın kaçabilir.\n\nBekçiyi çalıştırmadım, çalıştırıcı çalıştıracak. Her üründe doğrulanamayan bilgiler (malzeme, gıdaya uygunluk, bağlantı tipi vb.) paylaşıma girmedi, taslaktaki ürün bilgisi bölümünde listeli. Hepsi görselli reklam şablonuyla ve `gorsel_yazilari` listesiyle hazır.\n\nKarar: hangisini onaylıyorsunuz, değiştirmemi istediğiniz var mı?",
+  "onaylar": [
+    "AmbalajShop · Cutii Aurii din Carton pentru Macarons, 50 buc/set [cf06c70b]",
+    "Emmar · Instalație luminoasă tip perdea, 200 LED multicolor, pachet 6 [f3bf479d]",
+    "Ferroshop · Filtru magnetic rotund 1/2 [2ae6c427]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=72sn deneme=1 gecti=True atlandi=None sorunlar=[]",
+    "görsel [emmar]: süre=68sn deneme=1 gecti=True atlandi=None sorunlar=[]",
+    "görsel [ferroshop]: süre=69sn deneme=1 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
