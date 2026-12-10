@@ -83,6 +83,9 @@ class Sahne:
     yazilar: list[Yazi] = field(default_factory=list)
     zemin: np.ndarray | None = None
     kart: np.ndarray | None = None  # RGBA
+    klip: Path | None = None        # lisanslı stok video (arka plan)
+    _cap: object | None = None
+    _son_kare: np.ndarray | None = None
 
 
 def _zemin_marka() -> np.ndarray:
@@ -148,6 +151,31 @@ def _satirlar_kelime_kelime(metin: str, boyut: int, genislik: int, y_merkez: int
     return yazilar
 
 
+def _kapla(kare: np.ndarray) -> np.ndarray:
+    """Yatay/dikey her videoyu 1080x1920 dikey kadraja ortadan kırparak oturtur."""
+    h, w = kare.shape[:2]
+    olcek = max(W / w, H / h)
+    kare = cv2.resize(kare, (int(w * olcek + 1), int(h * olcek + 1)), interpolation=cv2.INTER_LINEAR)
+    h, w = kare.shape[:2]
+    x0, y0 = (w - W) // 2, (h - H) // 2
+    return kare[y0:y0 + H, x0:x0 + W]
+
+
+def _klip_karesi(s: Sahne) -> np.ndarray | None:
+    if s.klip is None:
+        return None
+    if s._cap is None:
+        s._cap = cv2.VideoCapture(str(s.klip))
+    ok, kare = s._cap.read()
+    if not ok:  # klip bittiyse son kareyi tut
+        return s._son_kare
+    kare = cv2.cvtColor(_kapla(kare), cv2.COLOR_BGR2RGB)
+    karart = 0.42 if s.tur in ("kanca", "cagri") else 0.30
+    ortu = np.full_like(kare, LACIVERT)
+    s._son_kare = cv2.addWeighted(kare, karart, ortu, 1 - karart, 0)
+    return s._son_kare
+
+
 def sahne_hazirla(s: Sahne) -> Sahne:
     if s.tur in ("kanca", "cagri"):
         s.zemin = _zemin_foto(s.foto) if s.foto is not None else _zemin_marka()
@@ -191,8 +219,12 @@ def _yapistir(kare: np.ndarray, rgba: np.ndarray, cx: float, cy: float, olcek: f
 
 
 def kare_ciz(s: Sahne, t: float, t_toplam: float, toplam: float) -> np.ndarray:
-    kaydir = int(120 + 120 * math.sin(t_toplam * 0.6))
-    kare = s.zemin[kaydir:kaydir + H].copy()
+    klip = _klip_karesi(s)
+    if klip is not None:
+        kare = klip.copy()
+    else:
+        kaydir = int(120 + 120 * math.sin(t_toplam * 0.6))
+        kare = s.zemin[kaydir:kaydir + H].copy()
     if s.kart is not None:
         giris = _ease_back(t / 0.42)
         olcek = (0.78 + 0.22 * giris) * (1 + 0.025 * t)
@@ -209,7 +241,7 @@ def kare_ciz(s: Sahne, t: float, t_toplam: float, toplam: float) -> np.ndarray:
         if k > 1:
             kare = cv2.blur(kare, (k, 1))
         kare = np.roll(kare, int(W * 0.18 * (1 - p) ** 2), axis=1)
-    cv2.rectangle(kare, (0, H - 16), (int(W * t_toplam / toplam), H), SARI[::-1][::-1], -1)
+    cv2.rectangle(kare, (0, H - 16), (int(W * t_toplam / toplam), H), SARI, -1)
     return kare
 
 

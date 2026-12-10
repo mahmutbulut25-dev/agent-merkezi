@@ -1,0 +1,53 @@
+{
+  "_aciklama": "Shorts arka plan videoları — Mixkit (mixkit.co) 'Stock Video Free License': ticari kullanım ve YouTube serbest, kaynak gösterme zorunlu değil. Her klip kullanılmadan önce sayfasında lisans tekrar kontrol edilir; 'Restricted' ise atlanır. KURAL: Bu görüntüler genel konu görüntüsüdür; üzerine 'bizim fabrikamız/depomuz' veya 'producător' yazılmaz. Dosya: https://assets.mixkit.co/videos/<id>/<id>-720.mp4",
+  "kategoriler": {
+    "pizza": [
+      {"id": 42482, "sayfa": "/free-stock-video/worker-of-a-pizzeria-cutting-a-pizza-42482/"},
+      {"id": 42483, "sayfa": "/free-stock-video/pizza-chef-cutting-a-pizza-42483/"},
+      {"id": 20913, "sayfa": "/free-stock-video/cutting-through-a-fresh-pizza-20913/"},
+      {"id": 1666, "sayfa": "/free-stock-video/cutting-a-pizza-with-a-pizza-cutter-1666/"},
+      {"id": 42480, "sayfa": "/free-stock-video/chef-puts-the-pizza-in-the-oven-42480/"},
+      {"id": 42481, "sayfa": "/free-stock-video/hot-oven-baking-pizzas-42481/"},
+      {"id": 42484, "sayfa": "/free-stock-video/close-up-shot-of-a-freshly-made-hot-pizza-42484/"},
+      {"id": 44001, "sayfa": "/free-stock-video/close-up-shot-of-a-pepperoni-pizza-44001/"},
+      {"id": 32415, "sayfa": "/free-stock-video/cooking-pizza-in-a-traditional-oven-32415/"},
+      {"id": 42487, "sayfa": "/free-stock-video/pizza-while-someone-takes-a-slice-42487/"}
+    ],
+    "livrare": [
+      {"id": 42130, "sayfa": "/free-stock-video/delivering-a-package-to-a-woman-at-home-42130/"},
+      {"id": 31155, "sayfa": "/free-stock-video/delivering-a-package-to-the-door-of-a-house-31155/"},
+      {"id": 42164, "sayfa": "/free-stock-video/postman-delivering-a-package-to-a-girl-42164/"},
+      {"id": 31227, "sayfa": "/free-stock-video/young-postman-delivers-a-box-to-a-woman-at-the-entrance-of-her-house-31227/"},
+      {"id": 31346, "sayfa": "/free-stock-video/courier-worker-preparing-boxes-on-a-loading-truck-31346/"},
+      {"id": 31998, "sayfa": "/free-stock-video/man-loading-packages-on-dolly-31998/"}
+    ],
+    "ambalare": [
+      {"id": 42137, "sayfa": "/free-stock-video/hands-of-two-people-sealing-a-package-with-tape-42137/"},
+      {"id": 42131, "sayfa": "/free-stock-video/closing-a-box-with-duct-tape-42131/"},
+      {"id": 42135, "sayfa": "/free-stock-video/young-woman-pouring-packing-filler-into-a-box-42135/"},
+      {"id": 42132, "sayfa": "/free-stock-video/young-man-filling-a-stuffing-box-for-packing-42132/"},
+      {"id": 42126, "sayfa": "/free-stock-video/smiling-girl-putting-packing-filler-in-a-box-42126/"},
+      {"id": 31218, "sayfa": "/free-stock-video/man-in-his-living-room-finishes-packing-a-box-to-31218/"}
+    ],
+    "depozit": [
+      {"id": 4705, "sayfa": "/free-stock-video/young-worker-doing-inventory-4705/"},
+      {"id": 45848, "sayfa": "/free-stock-video/view-of-a-forklift-driver-operating-in-a-warehouse-45848/"},
+      {"id": 24127, "sayfa": "/free-stock-video/a-worker-driving-through-the-warehouse-24127/"},
+      {"id": 23011, "sayfa": "/free-stock-video/freight-truck-arriving-at-the-warehouse-23011/"},
+      {"id": 21946, "sayfa": "/free-stock-video/industrial-warehouse-facility-21946/"},
+      {"id": 23124, "sayfa": "/free-stock-video/worker-man-walking-in-a-warehouse-23124/"}
+    ],
+    "cafea": [
+      {"id": 796, "sayfa": "/free-stock-video/a-barista-preparing-coffee-with-milk-and-ice-796/"},
+      {"id": 3572, "sayfa": "/free-stock-video/tamping-coffee-for-a-coffee-maker-3572/"},
+      {"id": 41859, "sayfa": "/free-stock-video/serving-a-sparkling-cappuccino-in-a-cup-41859/"},
+      {"id": 41858, "sayfa": "/free-stock-video/close-up-view-serving-a-sparkling-cappuccino-41858/"}
+    ]
+  },
+  "urun_kategorisi": [
+    {"kelimeler": ["pizza"], "sahneler": ["pizza", "pizza", "livrare", "depozit", "livrare"]},
+    {"kelimeler": ["pahar", "cafea", "capac"], "sahneler": ["cafea", "cafea", "livrare", "depozit", "livrare"]},
+    {"kelimeler": ["caserol", "burger", "meniu", "salata", "supa"], "sahneler": ["livrare", "ambalare", "depozit", "livrare", "ambalare"]}
+  ],
+  "varsayilan_sahneler": ["ambalare", "livrare", "depozit", "ambalare", "livrare"]
+}

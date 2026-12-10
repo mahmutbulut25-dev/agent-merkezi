@@ -100,6 +100,55 @@ def detay(foto: Image.Image, oran: float = 0.6) -> Image.Image:
     return foto.crop(((w - cw) // 2, (h - ch) // 2, (w + cw) // 2, (h + ch) // 2))
 
 
+STOK = o.KOK / "config" / "stok-video.json"
+MIXKIT = "https://mixkit.co"
+
+
+def lisans_serbest_mi(sayfa: str) -> bool:
+    """Klibin Mixkit sayfasında 'Free License' yazıyor ve 'Restricted' yazmıyorsa True."""
+    try:
+        r = requests.get(MIXKIT + sayfa, timeout=30, headers={"User-Agent": UA})
+        if r.status_code != 200:
+            return False
+        metin = r.text.lower()
+        return "restricted license" not in metin and "free license" in metin
+    except requests.RequestException:
+        return False
+
+
+def klipler_hazirla(baslik: str, rnd, hedef: Path) -> list[Path | None]:
+    """Ürüne uygun kategorilerden sahne başına bir lisanslı stok klip indirir (bulunamazsa None)."""
+    if not STOK.exists():
+        return [None] * 5
+    st = json.loads(STOK.read_text(encoding="utf-8"))
+    s = sade(baslik)
+    plan = next((k["sahneler"] for k in st["urun_kategorisi"] if any(w in s for w in k["kelimeler"])),
+                st["varsayilan_sahneler"])
+    kullanilan, sonuc = set(), []
+    for kat in plan:
+        adaylar = [c for c in st["kategoriler"].get(kat, []) if c["id"] not in kullanilan]
+        rnd.shuffle(adaylar)
+        yol = None
+        for c in adaylar[:4]:
+            if not lisans_serbest_mi(c["sayfa"]):
+                print(f"klip atlandı (lisans doğrulanamadı): {c['id']}")
+                continue
+            try:
+                r = requests.get(f"https://assets.mixkit.co/videos/{c['id']}/{c['id']}-720.mp4",
+                                 timeout=90, headers={"User-Agent": UA})
+                r.raise_for_status()
+            except requests.RequestException as e:
+                print(f"klip indirilemedi: {c['id']} ({e})")
+                continue
+            yol = hedef / f"klip-{c['id']}.mp4"
+            yol.write_bytes(r.content)
+            kullanilan.add(c["id"])
+            print(f"klip: {kat} → {c['id']} (Mixkit Free License)")
+            break
+        sonuc.append(yol)
+    return sonuc
+
+
 def kisalt(t: str, n: int) -> str:
     return t if len(t) <= n else t[: n - 1].rsplit(" ", 1)[0] + "…"
 
@@ -138,13 +187,20 @@ def main() -> int:
     vurgu = next((k for k in ("pizza", "pizzei", "cafeaua", "prăjiturile", "burgerii", "comanda", "mâncarea")
                   if k in soru.split() or k + "?" in soru.split()), "")
     mp4 = klasor / f"{ad}.mp4"
+    import random
+    gecici = klasor / "_klipler"
+    gecici.mkdir(exist_ok=True)
+    k = klipler_hazirla(u["baslik"], random.Random(u["link"]), gecici)
     sv.video_uret([
-        sv.Sahne("kanca", fotolar[0], soru, vurgu=vurgu),                                  # 1 kanca
-        sv.Sahne("urun", detay(fotolar[0]), merak),                                       # 2 merak + yakın plan
-        sv.Sahne("urun", fotolar[1], "Uite produsul", kisalt(u["baslik"], 90)),           # 3 ürün
-        sv.Sahne("urun", detay(fotolar[2], 0.7), "Vezi detaliile"),                        # 4 detay
-        sv.Sahne("cagri", fotolar[0], son_yazi, alt="ambalajshop.ro"),                    # 5 çağrı
+        sv.Sahne("kanca", fotolar[0], soru, vurgu=vurgu, klip=k[0]),                       # 1 kanca
+        sv.Sahne("urun", detay(fotolar[0]), merak, klip=k[1]),                            # 2 merak + yakın plan
+        sv.Sahne("urun", fotolar[1], "Uite produsul", kisalt(u["baslik"], 90), klip=k[2]),  # 3 ürün
+        sv.Sahne("urun", detay(fotolar[2], 0.7), "Vezi detaliile", klip=k[3]),             # 4 detay
+        sv.Sahne("cagri", fotolar[0], son_yazi, alt="ambalajshop.ro", klip=k[4]),         # 5 çağrı
     ], mp4, tohum=u["link"])
+    for f in gecici.glob("*"):
+        f.unlink()
+    gecici.rmdir()
 
     link = ul.ana_link(u["link"])
     aciklama = [kisalt(u["baslik"], 200), "", f"Detalii produs: {link}"]
