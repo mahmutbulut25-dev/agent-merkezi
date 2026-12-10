@@ -34,8 +34,9 @@ URUN_SADAKAT = ("The attached image is the REAL product photo. Draw THIS exact p
                 "show a different product type. The product must be clearly visible and well lit.")
 
 KARAKTERLER = {
-    "luca": ("Luca, a cheerful original cartoon pizza chef: round friendly face, short curly black mustache, tall white "
-             "chef hat, red apron over a white shirt"),
+    # Not: bıyıklı/kırmızı kıyafetli şef bilinen bir oyun karakterine benzetildi (kontrol ajanı, 10 Aralık) → değiştirildi.
+    "luca": ("Luca, a friendly original cartoon pizza chef: slim young man, clean-shaven, short brown hair, round "
+             "glasses, green apron over a white T-shirt, small white baker's cap"),
     "ana": "Ana, a friendly original cartoon barista: short brown bob hair, green apron, warm smile",
     "radu": "Radu, a friendly original cartoon cook: small beard, black bandana, grey apron",
     "ioana": "Ioana, a friendly original cartoon pastry chef: blond ponytail, pink apron",
@@ -54,9 +55,9 @@ _KAPANIS = (None,
 
 HIKAYELER = {
     "cutie_pizza": [
-        ("Cozy cartoon pizzeria kitchen at evening. {luca} holds a steaming, freshly baked pizza on a wooden peel next to "
-         "the OPEN product box on the counter and looks at the camera with a curious raised eyebrow. Wood-fired oven "
-         "glowing orange behind him.", "{soru}", "", "{soru}"),
+        ("Cozy cartoon apartment in the evening: a happy cartoon customer at a table lifts the lid of the product box "
+         "(with a delicious pizza inside) and looks at the camera with a curious, delighted face.", "{soru}", "",
+         "{soru}"),
         ("{luca} proudly presents the closed product box with both hands toward the camera, big smile, a neat tall "
          "stack of the same product boxes behind him.", "Uite produsul", "{urun}",
          "Uite o variantă pentru pizzeria ta: {urun_kisa}."),
