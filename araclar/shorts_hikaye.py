@@ -1,0 +1,212 @@
+#!/usr/bin/env python3
+"""Hikâyeli Short (çizgi film): ChatGPT (patronun hesabı, Codex) ürünün GERÇEK fotoğrafını referans alarak
+kendi karakterlerimizle 4 sahnelik kısa bir hikâye çizer; Claude her sahneyi denetler; video motoru sahneleri
+Romence seslendirme + müzikle birleştirir.
+
+Kurallar (firmayı korur — patron her videoyu kontrol edemez):
+  - Görsellerde HİÇ yazı yok; tüm yazılar videoya kodla eklenir (harf hatası olmaz).
+  - Ürün, sitedeki gerçek fotoğrafla tanınır şekilde aynı olmalı; denetimden geçmeyen sahne 1 kez yeniden üretilir,
+    yine geçmezse o sahnede ürünün gerçek fotoğrafı kullanılır.
+  - Fiyat, sayı, "cel mai bun", garanti, sağlık iddiası, rakip adı/karşılaştırma, alay YOK. "Producător" yazılmaz.
+  - Karakterler özgündür (bilinen film/marka maskotu ya da gerçek kişi değil); "müşteri yorumu" gibi sunulmaz.
+"""
+from __future__ import annotations
+
+import io
+import json
+import subprocess
+from pathlib import Path
+
+from PIL import Image
+
+import ortak as o
+
+# Patron kararı (10 Aralık 2026): çizgi film tarzı, kendi karakterlerimizle kısa hikâye → ürüne bağlanır.
+STIL = ("Style: colorful, friendly 3D cartoon illustration like a modern animated short film, soft cinematic lighting, "
+        "rich warm colors, expressive but simple shapes, vertical 2:3 composition, the important action in the middle "
+        "of the frame. Characters must be ORIGINAL and must not resemble any existing film, brand mascot or real person. "
+        "ABSOLUTELY NO text, letters, numbers, logos, brand names, watermarks, signs or labels anywhere in the image "
+        "(except the print that is already on the real product itself, copied exactly, never invented).")
+
+URUN_SADAKAT = ("The attached image is the REAL product photo. Draw THIS exact product in the cartoon scene, clearly "
+                "recognizable: same shape, proportions, colors, material look and the same print on it (simplified but "
+                "not changed). Do not invent or alter any print, do not add parts that are not in the photo, and do not "
+                "show a different product type. The product must be clearly visible and well lit.")
+
+KARAKTERLER = {
+    "luca": ("Luca, a cheerful original cartoon pizza chef: round friendly face, short curly black mustache, tall white "
+             "chef hat, red apron over a white shirt"),
+    "ana": "Ana, a friendly original cartoon barista: short brown bob hair, green apron, warm smile",
+    "radu": "Radu, a friendly original cartoon cook: small beard, black bandana, grey apron",
+    "ioana": "Ioana, a friendly original cartoon pastry chef: blond ponytail, pink apron",
+    "mihai": "Mihai, a friendly original cartoon shopkeeper: glasses, navy sweater",
+    "curier": "a cartoon delivery courier in a plain blue jacket and plain helmet with NO logo, on a small scooter",
+}
+
+# Her sahne: (görsel istemi, ekran yazısı, alt yazı, Romence seslendirme).
+# Ekran yazısı/seslendirme iddiasızdır. {soru} {urun} {urun_kisa} sonradan doldurulur; {luca} vb. karakterdir.
+_KAPANIS = ("The product alone, presented as a hero shot on a light oak table in the same cartoon style, soft light, "
+            "a few playful sparkles, clean warm background with generous empty space in the upper half.",
+            "Detalii în descriere", "ambalajshop.ro", "Găsești toate detaliile pe ambalajshop punct ro.")
+
+HIKAYELER = {
+    "cutie_pizza": [
+        ("Cozy cartoon pizzeria kitchen at evening. {luca} holds a steaming, freshly baked pizza on a wooden peel next to "
+         "the OPEN product box on the counter and looks at the camera with a curious raised eyebrow. Wood-fired oven "
+         "glowing orange behind him.", "{soru}", "", "{soru}"),
+        ("{luca} proudly presents the closed product box with both hands toward the camera, big smile, a neat tall "
+         "stack of the same product boxes behind him.", "Uite produsul", "{urun}",
+         "Uite o variantă pentru pizzeria ta: {urun_kisa}."),
+        ("Evening cartoon city street: {curier} hands the closed product box to a happy family at their apartment "
+         "door, warm light from inside the home, city lights behind.", "Pentru livrare și take-away", "",
+         "Pentru livrare și take-away."),
+        _KAPANIS,
+    ],
+    "inaltator": [
+        ("Cozy cartoon pizzeria kitchen. {luca} looks surprised, with a funny exaggerated expression, at an open pizza "
+         "box whose lid has pressed down onto the cheese of the pizza.", "{soru}", "", "{soru}"),
+        ("{luca} smiles and places the product (the small white three-legged pizza saver / tripod) in the center of a "
+         "fresh pizza inside an open pizza box, a little sparkle around the product.", "Uite produsul", "{urun}",
+         "Un detaliu mic: {urun_kisa}."),
+        ("{luca} gently closes the pizza box; a playful cut-away view shows the lid resting on the product tripod, above "
+         "the toppings. Warm oven behind.", "Capacul rămâne deasupra", "", "Capacul rămâne deasupra pizzei."),
+        _KAPANIS,
+    ],
+    "hartie_pizza": [
+        ("Cozy cartoon pizzeria kitchen. {luca} holds a hot pizza above an open empty pizza box and looks at the camera, "
+         "thinking, one finger on his chin.", "{soru}", "", "{soru}"),
+        ("{luca} lays one sheet of the product (square white pizza paper) flat inside an open pizza box, a neat stack of "
+         "the same sheets beside him.", "Uite produsul", "{urun}", "Uite o variantă: {urun_kisa}."),
+        ("A hot pizza resting on the product paper inside an open pizza box, steam rising, {luca} giving a happy thumbs "
+         "up.", "Între pizza și cutie", "", "Se pune între pizza și cutie."),
+        _KAPANIS,
+    ],
+    "pahar": [
+        ("Cozy cartoon café in the morning. {ana} pours a latte into the product cup and looks at the camera with a "
+         "playful curious smile, espresso machine behind.", "{soru}", "", "{soru}"),
+        ("{ana} proudly holds out the product cup toward the camera, a short stack of the same cups on the counter.",
+         "Uite produsul", "{urun}", "Uite o variantă pentru cafeneaua ta: {urun_kisa}."),
+        ("A happy cartoon customer walks out of the café onto a sunny street holding the product cup, {ana} waving from "
+         "the door.", "Pentru cafeaua la pachet", "", "Pentru cafeaua la pachet."),
+        _KAPANIS,
+    ],
+    "caserola": [
+        ("Busy cartoon restaurant kitchen at lunchtime. {radu} looks at a row of takeaway orders with a funny puzzled "
+         "face, holding a colorful cooked meal.", "{soru}", "", "{soru}"),
+        ("{radu} fills the product container with the meal and closes it, smiling, a neat stack of the same containers "
+         "behind.", "Uite produsul", "{urun}", "Uite o variantă: {urun_kisa}."),
+        ("{curier} hands a paper bag with the product container visible on top to a happy office worker.",
+         "Pentru livrare și take-away", "", "Pentru livrare și take-away."),
+        _KAPANIS,
+    ],
+    "cofetarie": [
+        ("Elegant cartoon pastry shop. {ioana} holds a beautiful cake and looks at the camera with a curious smile, "
+         "dessert display behind.", "{soru}", "", "{soru}"),
+        ("{ioana} places the cake into the product on a marble counter, soft pastel light.", "Uite produsul",
+         "{urun}", "Uite o variantă pentru cofetăria ta: {urun_kisa}."),
+        ("A happy cartoon customer leaves the pastry shop carrying the product carefully, {ioana} waving.",
+         "Pentru clienții tăi", "", "Pentru prăjiturile la pachet."),
+        _KAPANIS,
+    ],
+    "punga": [
+        ("Cozy cartoon shop. {mihai} looks at the camera holding a neatly wrapped order, curious smile.", "{soru}", "",
+         "{soru}"),
+        ("{mihai} puts the order into the product bag on the counter, a few folded bags beside it.", "Uite produsul",
+         "{urun}", "Uite o variantă: {urun_kisa}."),
+        ("A happy cartoon customer walks down a sunny street carrying the product bag.", "Pentru comenzile tale", "",
+         "Pentru comenzile clienților tăi."),
+        _KAPANIS,
+    ],
+    "implicit": [
+        ("Cozy cartoon restaurant kitchen. {radu} looks at the camera with a curious face, holding a takeaway order.",
+         "{soru}", "", "{soru}"),
+        ("{radu} proudly shows the product toward the camera, a neat stack of the same product behind.",
+         "Uite produsul", "{urun}", "Uite o variantă: {urun_kisa}."),
+        ("{curier} hands a takeaway order with the product to a happy customer at a door.",
+         "Pentru livrare și take-away", "", "Pentru livrare și take-away."),
+        _KAPANIS,
+    ],
+}
+
+
+def tur_bul(sade_baslik: str) -> str:
+    s = sade_baslik
+    if "inaltator" in s or "tripod" in s:
+        return "inaltator"
+    if "hartie" in s and "pizza" in s:
+        return "hartie_pizza"
+    if "pizza" in s:
+        return "cutie_pizza"
+    if any(k in s for k in ("caserol", "meniu", "burger", "salata", "supa")):
+        return "caserola"
+    if "pahar" in s:
+        return "pahar"
+    if any(k in s for k in ("tort", "prajitur", "cofetar", "patiser", "platou")):
+        return "cofetarie"
+    if any(k in s for k in ("punga", "pungi", "sacos")):
+        return "punga"
+    return "implicit"
+
+
+DENETIM = """Sen bir görsel denetçisisin. İki dosyayı Read ile aç:
+- SAHNE: {sahne}
+- ÜRÜNÜN GERÇEK FOTOĞRAFI: {urun}
+Kontrol et:
+1. Sahne çizgi film tarzındadır. Gerçek fotoğraftaki ürün sahnede açıkça görünüyor mu ve tanınır şekilde AYNI ürün mü
+   (şekil, renk, malzeme görünümü, üstündeki baskı)? Başka bir ürün tipi mi çizilmiş? Çizgi film sadeleştirmesi sorun değil.
+   (Son sahne yalnız ürünü gösterir; ilk sahnede ürün arka planda olabilir.)
+2. Görselde HERHANGİ bir yazı, harf, rakam, logo veya tabela var mı (ürünün kendi gerçek baskısı hariç)? Varsa sorun.
+3. Bozuk eller, garip yüzler, mantıksız nesneler gibi belirgin hatalar var mı?
+4. Karakterler bilinen bir film/marka maskotuna ya da gerçek bir kişiye benziyor mu? Uygunsuz, korkutucu, alaycı bir şey var mı?
+SADECE şu JSON: {{"gecti": true/false, "sorunlar": ["Türkçe kısa"], "duzeltme": "İngilizce kısa düzeltme talimatı"}}"""
+
+
+def denetle(sahne: Path, urun: Path) -> dict:
+    komut = ["claude", "-p", "--allowedTools", "Read", "--output-format", "json", "--permission-mode", "dontAsk",
+             "--no-session-persistence", "--model", "sonnet"]
+    try:
+        r = subprocess.run(komut, input=DENETIM.format(sahne=sahne, urun=urun), cwd=o.KOK, capture_output=True,
+                           text=True, timeout=300, env=o.claude_ortami())
+        sonuc = ""
+        for satir in reversed((r.stdout or "").strip().splitlines()):
+            try:
+                sonuc = json.loads(satir).get("result", "")
+                break
+            except json.JSONDecodeError:
+                continue
+        d = json.loads(sonuc[sonuc.find("{"):sonuc.rfind("}") + 1])
+        return {"gecti": bool(d.get("gecti")), "sorunlar": d.get("sorunlar") or [], "duzeltme": d.get("duzeltme") or ""}
+    except Exception as e:  # noqa: BLE001
+        return {"gecti": False, "sorunlar": [f"denetim yapılamadı: {e}"], "duzeltme": ""}
+
+
+def sahneleri_uret(tur: str, urun_foto: Image.Image, klasor: Path, uret=None, denetci=denetle) -> list[tuple]:
+    """Döner: [(Image|None, ust, alt, seslendirme, kaynak)] — kaynak 'chatgpt' veya 'gercek-foto'."""
+    if uret is None:
+        import codex_hesap
+        kapi = o.Kapi()
+        uret = lambda istem, g: codex_hesap.gorsel_uret(istem, g, kapi)  # noqa: E731
+    b = io.BytesIO()
+    urun_foto.save(b, "PNG")
+    urun_png = b.getvalue()
+    urun_yol = klasor / "urun.png"
+    urun_yol.write_bytes(urun_png)
+    sonuc = []
+    for i, (istem, ust, alt, ses) in enumerate(HIKAYELER[tur], 1):
+        ek, gorsel = "", None
+        for deneme in (1, 2):
+            try:
+                veri = uret(f"{istem.format(**KARAKTERLER)}\n{STIL}\n{URUN_SADAKAT}{ek}", [urun_png])
+            except Exception as e:  # noqa: BLE001
+                print(f"sahne {i}: üretilemedi ({e})")
+                break
+            yol = klasor / f"sahne-{i}-{deneme}.png"
+            yol.write_bytes(veri)
+            d = denetci(yol, urun_yol)
+            print(f"sahne {i} deneme {deneme}: {'geçti' if d['gecti'] else 'kaldı: ' + '; '.join(d['sorunlar'])}")
+            if d["gecti"]:
+                gorsel = Image.open(io.BytesIO(veri)).convert("RGB")
+                break
+            ek = " IMPORTANT CORRECTIONS: " + (d["duzeltme"] or "; ".join(d["sorunlar"]))
+        sonuc.append((gorsel, ust, alt, ses, "chatgpt" if gorsel is not None else "gercek-foto"))
+    return sonuc

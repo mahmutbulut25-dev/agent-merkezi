@@ -84,6 +84,8 @@ class Sahne:
     zemin: np.ndarray | None = None
     kart: np.ndarray | None = None  # RGBA
     klip: Path | None = None        # lisanslı stok video (arka plan)
+    sure: float = SAHNE_SN          # sahne süresi (seslendirmeye göre uzar)
+    ses: np.ndarray | None = None   # bu sahnenin Romence seslendirmesi (44.1 kHz mono)
     _cap: object | None = None
     _son_kare: np.ndarray | None = None
 
@@ -176,7 +178,33 @@ def _klip_karesi(s: Sahne) -> np.ndarray | None:
     return s._son_kare
 
 
+def _zemin_tam(foto: Image.Image) -> np.ndarray:
+    """Çizgi film sahnesi: tam ekran (Ken Burns için %10 büyük), yazılar okunsun diye üst/alt hafif karartma."""
+    W2, H2 = int(W * 1.1), int(H * 1.1)
+    z = np.array(ImageOps.fit(foto.convert("RGB"), (W2, H2))).astype(np.float32)
+    y = np.linspace(0, 1, H2)[:, None, None]
+    karart = 1 - 0.55 * np.clip((0.30 - y) / 0.30, 0, 1) - 0.60 * np.clip((y - 0.62) / 0.38, 0, 1)
+    return (z * karart).astype(np.uint8)
+
+
+def _blok(metin: str, boyut: int, y: int, t0: float, renk=BEYAZ, kutu=None, genislik: int = 26) -> list[Yazi]:
+    return [Yazi(yazi_resmi(sat, boyut, renk=renk, kutu=kutu), (W // 2, y + i * int(boyut * 1.3)), t0 + i * 0.08)
+            for i, sat in enumerate(textwrap.wrap(metin, genislik)[:3])]
+
+
 def sahne_hazirla(s: Sahne) -> Sahne:
+    if s.tur == "tam":
+        s.zemin = _zemin_tam(s.foto)
+        if s.vurgu or s.baslik.endswith("?"):  # kanca: üstte dev, kelime kelime
+            s.yazilar = _satirlar_kelime_kelime(s.baslik, 92, W - 140, 330, 0.02, 0.09, s.vurgu)
+        elif s.baslik:
+            s.yazilar = _blok(s.baslik, 70, 230, 0.10)
+        if s.alt:
+            kutu = SARI + (255,) if "." in s.alt and " " not in s.alt else None
+            s.yazilar += _blok(s.alt, 54 if kutu else 50, 1400, 0.35, renk=LACIVERT if kutu else BEYAZ,
+                               kutu=kutu, genislik=30)
+        s.yazilar.append(Yazi(yazi_resmi("AmbalajShop.ro", 34, renk=SARI, golge=True), (W // 2, 120), 0.0))
+        return s
     if s.tur in ("kanca", "cagri"):
         s.zemin = _zemin_foto(s.foto) if s.foto is not None else _zemin_marka()
         s.yazilar = _satirlar_kelime_kelime(s.baslik, 96, W - 150, H // 2 - 140, 0.08, 0.11, s.vurgu)
@@ -220,7 +248,13 @@ def _yapistir(kare: np.ndarray, rgba: np.ndarray, cx: float, cy: float, olcek: f
 
 def kare_ciz(s: Sahne, t: float, t_toplam: float, toplam: float) -> np.ndarray:
     klip = _klip_karesi(s)
-    if klip is not None:
+    if s.tur == "tam":
+        H2, W2 = s.zemin.shape[:2]
+        z = 1.0 + 0.10 * min(t / max(s.sure, 0.1), 1.0)          # yavaş yakınlaşma
+        cw, ch = int(W2 / z), int(H2 / z)
+        x0, y0 = (W2 - cw) // 2, int((H2 - ch) * 0.45)
+        kare = cv2.resize(s.zemin[y0:y0 + ch, x0:x0 + cw], (W, H), interpolation=cv2.INTER_LINEAR)
+    elif klip is not None:
         kare = klip.copy()
     else:
         kaydir = int(120 + 120 * math.sin(t_toplam * 0.6))
@@ -380,15 +414,30 @@ def _wav_yaz(yol: Path, x: np.ndarray) -> None:
 def video_uret(sahneler: list[Sahne], cikti: Path, tohum: str = "") -> None:
     rnd = random.Random(tohum)
     sahneler = [sahne_hazirla(s) for s in sahneler]
-    toplam = SAHNE_SN * len(sahneler)
+    baslar, t = [], 0.0
+    for s in sahneler:
+        baslar.append(t)
+        t += s.sure
+    toplam = t
     kare_sayisi = int(round(toplam * FPS))
 
-    gecisler = [i * SAHNE_SN for i in range(1, len(sahneler))]
-    poplar = sorted({round(i * SAHNE_SN + y.baslangic, 2) for i, s in enumerate(sahneler)
+    gecisler = baslar[1:]
+    poplar = sorted({round(b + y.baslangic, 2) for b, s in zip(baslar, sahneler)
                      for y in s.yazilar if y.baslangic > 0})
-    ses = muzik(toplam, rnd) * 0.8 + efektler(toplam, gecisler, poplar)
+    n = int(toplam * SR)
+    ses = np.zeros(n)
+    for b, s in zip(baslar, sahneler):
+        if s.ses is not None and len(s.ses):
+            i0 = int((b + (0.05 if b == 0 else 0.18)) * SR)
+            parca = s.ses[: max(0, n - i0)]
+            ses[i0:i0 + len(parca)] += parca
+    # müzik, ses varken kısılır (ducking)
+    zarf = np.convolve(np.abs(ses), np.ones(2205) / 2205, mode="same")
+    zarf = np.clip(zarf / (zarf.max() + 1e-9) * 3, 0, 1)
+    muzik_kazanc = (0.75 if not np.any(ses) else 0.42) - 0.22 * zarf
+    toplam_ses = muzik(toplam, rnd) * muzik_kazanc + efektler(toplam, gecisler, poplar) * 0.8 + ses * 1.15
     wav = cikti.with_suffix(".wav")
-    _wav_yaz(wav, ses)
+    _wav_yaz(wav, toplam_ses)
 
     komut = ["ffmpeg", "-y", "-loglevel", "error",
              "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
@@ -396,10 +445,12 @@ def video_uret(sahneler: list[Sahne], cikti: Path, tohum: str = "") -> None:
              "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
              "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(cikti)]
     p = subprocess.Popen(komut, stdin=subprocess.PIPE)
+    i = 0
     for k in range(kare_sayisi):
         tt = k / FPS
-        i = min(int(tt / SAHNE_SN), len(sahneler) - 1)
-        p.stdin.write(kare_ciz(sahneler[i], tt - i * SAHNE_SN, tt, toplam).tobytes())
+        while i + 1 < len(sahneler) and tt >= baslar[i + 1]:
+            i += 1
+        p.stdin.write(kare_ciz(sahneler[i], tt - baslar[i], tt, toplam).tobytes())
     p.stdin.close()
     if p.wait() != 0:
         raise RuntimeError("ffmpeg video üretemedi")

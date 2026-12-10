@@ -15,6 +15,9 @@ on:
       blog:
         description: "İlgili blog yazısı adresi (isteğe bağlı)"
         default: ""
+      mod:
+        description: "hikaye (ChatGPT çizgi film + Romence ses) veya stok"
+        default: "hikaye"
 
 permissions:
   contents: write  # sadece 'shorts-video' dalına son videoyu koymak için
@@ -22,14 +25,21 @@ permissions:
 jobs:
   uret:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
-      - run: pip install -r requirements.txt pillow numpy scipy opencv-python-headless
+      - run: pip install -r requirements.txt pillow numpy scipy opencv-python-headless piper-tts
+      - name: Romence ses modeli (önbellek)
+        uses: actions/cache@v4
+        with:
+          path: ~/.piper
+          key: piper-ro_RO-mihai-medium-v1
+      - name: Claude Code ve Codex (ChatGPT hesabıyla görsel)
+        run: npm install -g @anthropic-ai/claude-code @openai/codex
       - name: ffmpeg ve yazı tipi (yalnız eksikse kur)
         run: |
           if ! command -v ffmpeg >/dev/null || [ ! -f /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf ]; then
@@ -41,11 +51,15 @@ jobs:
           MARKA: ${{ inputs.marka }}
           ONCELIK: ${{ inputs.oncelik }}
           BLOG: ${{ inputs.blog }}
+          MOD: ${{ inputs.mod }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          KAPI_URL: ${{ secrets.KAPI_URL }}
+          KAPI_SECRET: ${{ secrets.KAPI_SECRET }}
         run: |
           args=()
           IFS=',' read -ra T <<< "$ONCELIK"
           for t in "${T[@]}"; do args+=(--oncelik "$(echo "$t" | xargs)"); done
-          python3 araclar/shorts_uret.py --marka "$MARKA" --blog "$BLOG" "${args[@]}"
+          python3 araclar/shorts_uret.py --marka "$MARKA" --blog "$BLOG" --mod "${MOD:-hikaye}" "${args[@]}"
       - uses: actions/upload-artifact@v4
         with:
           name: short

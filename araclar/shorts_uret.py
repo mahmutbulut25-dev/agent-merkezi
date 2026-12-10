@@ -39,7 +39,7 @@ UA = "Mozilla/5.0 (compatible; AgentMerkezi/1.0; +https://github.com)"
 SORULAR = [
     (("inaltator", "tripod"), "Ți s-a lipit pizza de capacul cutiei?", "Uite un mic ajutor pentru livrare"),
     (("hartie", "hârtie"), "Ce pui sub pizza în cutie?", "Detaliul pe care clientul îl observă"),
-    (("pizza",), "Ce cutie folosești pentru livrarea pizzei?", "Uite o variantă pentru pizzeria ta"),
+    (("pizza",), "Ce vede clientul când deschide cutia?", "Uite o variantă pentru pizzeria ta"),
     (("caserol",), "În ce trimiți mâncarea la pachet?", "Uite o variantă pentru take-away"),
     (("pahar",), "În ce servești cafeaua la pachet?", "Uite o variantă pentru cafenea"),
     (("tort", "prajitur", "prăjitur", "cofetar", "cofetăr", "patiser"),
@@ -150,6 +150,45 @@ def klipler_hazirla(baslik: str, rnd, hedef: Path) -> list[Path | None]:
     return sonuc
 
 
+def kisa_ad(baslik: str) -> str:
+    """Seslendirme için kısa ürün adı: ilk ayraçtan önceki kısım, en fazla 7 kelime."""
+    b = re.split(r"\s[—–-]\s|\(|,", baslik)[0].strip()
+    return " ".join(b.split()[:7])
+
+
+def hikaye_sahneleri(u: dict, fotolar: list, soru: str, son_yazi: str, gecici: Path) -> tuple[list, dict]:
+    """ChatGPT çizgi film sahneleri + Romence seslendirme. Döner: (sv.Sahne listesi, bilgi)."""
+    import shorts_hikaye as sh
+    import seslendirme as ss
+    tur = sh.tur_bul(sade(u["baslik"]))
+    ham = sh.sahneleri_uret(tur, fotolar[0], gecici)
+    alanlar = {"soru": soru, "urun": kisalt(u["baslik"], 90), "urun_kisa": kisa_ad(u["baslik"])}
+    sahneler, ses_var = [], True
+    for i, (gorsel, ust, alt, ses_metni, kaynak) in enumerate(ham):
+        ust, alt, ses_metni = ust.format(**alanlar), alt.format(**alanlar), ses_metni.format(**alanlar)
+        if i == len(ham) - 1 and son_yazi:
+            ust = son_yazi
+        ses = None
+        try:
+            ses = ss.seslendir(ses_metni, gecici)
+        except Exception as e:  # noqa: BLE001
+            ses_var = False
+            print(f"seslendirme yapılamadı (sahne {i + 1}): {e}")
+        sure = max(2.4, (len(ses) / sv.SR if ses is not None else 0) + (0.55 if i == 0 else 0.75))
+        vurgu = ""
+        if i == 0:
+            vurgu = next((k for k in ("pizza", "pizzei", "cutia", "cafeaua", "prăjiturile", "comanda", "mâncarea",
+                                      "capacul")
+                          if k in [w.strip("?!.,").lower() for w in ust.split()]), "")
+        if gorsel is not None:  # kontrol için sahne görselini de bırak
+            gorsel.save(gecici.parent / f"sahne-{i + 1}.jpg", quality=85)
+        sahneler.append(sv.Sahne("tam", gorsel if gorsel is not None else fotolar[0], ust, alt=alt, vurgu=vurgu,
+                                 sure=sure, ses=ses))
+    bilgi = {"tur": tur, "kaynaklar": [h[4] for h in ham], "seslendirme": ses_var,
+             "yapay_zeka": any(h[4] == "chatgpt" for h in ham)}
+    return sahneler, bilgi
+
+
 def kisalt(t: str, n: int) -> str:
     return t if len(t) <= n else t[: n - 1].rsplit(" ", 1)[0] + "…"
 
@@ -159,6 +198,8 @@ def main() -> int:
     p.add_argument("--marka", default="ambalajshop")
     p.add_argument("--oncelik", action="append", default=[])
     p.add_argument("--blog", default="", help="İlgili blog yazısının adresi (açıklamaya eklenir)")
+    p.add_argument("--mod", default="hikaye", choices=["hikaye", "stok"],
+                   help="hikaye: ChatGPT çizgi film sahneleri + Romence ses; stok: stok video arka planları")
     a = p.parse_args()
 
     ayar = json.loads((o.KOK / "config" / "markalar.json").read_text(encoding="utf-8"))["markalar"][a.marka]
@@ -191,14 +232,24 @@ def main() -> int:
     import random
     gecici = klasor / "_klipler"
     gecici.mkdir(exist_ok=True)
-    k = klipler_hazirla(u["baslik"], random.Random(u["link"]), gecici)
-    sv.video_uret([
-        sv.Sahne("kanca", fotolar[0], soru, vurgu=vurgu, klip=k[0]),                       # 1 kanca
-        sv.Sahne("urun", detay(fotolar[0]), merak, klip=k[1]),                            # 2 merak + yakın plan
-        sv.Sahne("urun", fotolar[1], "Uite produsul", kisalt(u["baslik"], 90), klip=k[2]),  # 3 ürün
-        sv.Sahne("urun", detay(fotolar[2], 0.7), "Vezi detaliile", klip=k[3]),             # 4 detay
-        sv.Sahne("cagri", fotolar[0], son_yazi, alt="ambalajshop.ro", klip=k[4]),         # 5 çağrı
-    ], mp4, tohum=u["link"])
+    bilgi = {"tur": "stok", "yapay_zeka": False}
+    hikaye = None
+    if a.mod == "hikaye":
+        hikaye, bilgi = hikaye_sahneleri(u, fotolar, soru, son_yazi, gecici)
+        if not bilgi["yapay_zeka"]:
+            print("⚠️ ChatGPT sahnesi üretilemedi; stok video moduna geçiliyor.")
+            hikaye = None
+    if hikaye:
+        sv.video_uret(hikaye, mp4, tohum=u["link"])
+    k = [] if hikaye else klipler_hazirla(u["baslik"], random.Random(u["link"]), gecici)
+    if not hikaye:
+        sv.video_uret([
+            sv.Sahne("kanca", fotolar[0], soru, vurgu=vurgu, klip=k[0]),                       # 1 kanca
+            sv.Sahne("urun", detay(fotolar[0]), merak, klip=k[1]),                            # 2 merak + yakın plan
+            sv.Sahne("urun", fotolar[1], "Uite produsul", kisalt(u["baslik"], 90), klip=k[2]),  # 3 ürün
+            sv.Sahne("urun", detay(fotolar[2], 0.7), "Vezi detaliile", klip=k[3]),             # 4 detay
+            sv.Sahne("cagri", fotolar[0], son_yazi, alt="ambalajshop.ro", klip=k[4]),         # 5 çağrı
+        ], mp4, tohum=u["link"])
     for f in gecici.glob("*"):
         f.unlink()
     gecici.rmdir()
@@ -214,6 +265,8 @@ def main() -> int:
         "urun_link": link,
         "blog": a.blog,
         "dosya": mp4.name,
+        "yapay_zeka": bilgi.get("yapay_zeka", False),   # YouTube: "Altered or synthetic content" işaretlenmeli mi
+        "bilgi": bilgi,
     }
     (klasor / f"{ad}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps(meta, ensure_ascii=False, indent=1))
