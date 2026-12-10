@@ -86,6 +86,7 @@ class Sahne:
     klip: Path | None = None        # lisanslı stok video (arka plan)
     sure: float = SAHNE_SN          # sahne süresi (seslendirmeye göre uzar)
     logo: Image.Image | None = None # final sahnesinde marka logosu
+    marka_ad: str = "AmbalajShop.ro"  # üst köşedeki küçük marka etiketi
     ses: np.ndarray | None = None   # bu sahnenin Romence seslendirmesi (44.1 kHz mono)
     _cap: object | None = None
     _son_kare: np.ndarray | None = None
@@ -216,7 +217,7 @@ def sahne_hazirla(s: Sahne) -> Sahne:
         if s.logo is not None:
             s.yazilar.append(Yazi(_logo_rozeti(s.logo), (W // 2, 250), 0.05))
         else:
-            s.yazilar.append(Yazi(yazi_resmi("AmbalajShop.ro", 76, renk=SARI), (W // 2, 250), 0.05))
+            s.yazilar.append(Yazi(yazi_resmi(s.marka_ad, 76, renk=SARI), (W // 2, 250), 0.05))
         ad = _blok(s.baslik, 58, 1470, 0.45)
         s.yazilar += ad
         s.yazilar.append(Yazi(yazi_resmi(s.alt or "ambalajshop.ro", 60, renk=LACIVERT, kutu=SARI + (255,)),
@@ -232,7 +233,7 @@ def sahne_hazirla(s: Sahne) -> Sahne:
             kutu = SARI + (255,) if "." in s.alt and " " not in s.alt else (16, 28, 48, 200)
             s.yazilar += _blok(s.alt, 52, 1420, 0.35, renk=LACIVERT if kutu[:3] == SARI else BEYAZ,
                                kutu=kutu, genislik=28)
-        s.yazilar.append(Yazi(yazi_resmi("AmbalajShop.ro", 34, renk=SARI, golge=True), (W // 2, 120), 0.0))
+        s.yazilar.append(Yazi(yazi_resmi(s.marka_ad, 34, renk=SARI, golge=True), (W // 2, 120), 0.0))
         return s
     if s.tur in ("kanca", "cagri"):
         s.zemin = _zemin_foto(s.foto) if s.foto is not None else _zemin_marka()
@@ -247,7 +248,7 @@ def sahne_hazirla(s: Sahne) -> Sahne:
         if s.alt:
             for i, satir in enumerate(textwrap.wrap(s.alt, 30)[:3]):
                 s.yazilar.append(Yazi(yazi_resmi(satir, 50), (W // 2, 1480 + i * 66), 0.55 + i * 0.06))
-    s.yazilar.append(Yazi(yazi_resmi("AmbalajShop.ro", 34, renk=SARI, golge=False), (W // 2, 120), 0.0))
+    s.yazilar.append(Yazi(yazi_resmi(s.marka_ad, 34, renk=SARI, golge=False), (W // 2, 120), 0.0))
     return s  # noqa
 
 

@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Markalar ve siteleri. Gizli bilgi (jeton, şifre) bu dosyaya ASLA yazılmaz. urun_feed: Google Merchant XML feed adresi. haric_kelimeler: sosyal medyada paylaşılmayacak ürünler (başlık/kategoride geçerse). oncelikli_kelimeler: öne çıkarılacak ürünler. gsc_mulk: Search Console mülkü, ör. 'sc-domain:ambalajshop.ro'. onayli_sayilar: patronun onayladığı mesajlardaki sayılar (Ürün Bilgi Bekçisi bunların dışındaki her sayıyı ürün verisinde arar). onayli_gorsel_metinler: markanın kendi sitesinde yazan mesajlar (görselde fayda ikonu olarak kullanılabilir). paylasim_saati: onaylanan paylaşımın yayınlanacağı en etkili saat (Bükreş). paylasim_gunleri: taslak hazırlanacak günler. seo_tohumlar: SEO Uzmanı'nın günlük anahtar kelime araştırmasında kullandığı başlangıç kelimeleri (Romence, aksansız). telegram_kanal: markanın herkese açık Telegram kanalı (bot yalnız 'mesaj gönder' yetkili yönetici; blog yazıları buraya otomatik duyurulur).",
+  "_aciklama": "Markalar ve siteleri. Gizli bilgi (jeton, şifre) bu dosyaya ASLA yazılmaz. urun_feed: Google Merchant XML feed adresi. haric_kelimeler: sosyal medyada paylaşılmayacak ürünler (başlık/kategoride geçerse). oncelikli_kelimeler: öne çıkarılacak ürünler. gsc_mulk: Search Console mülkü, ör. 'sc-domain:ambalajshop.ro'. onayli_sayilar: patronun onayladığı mesajlardaki sayılar (Ürün Bilgi Bekçisi bunların dışındaki her sayıyı ürün verisinde arar). onayli_gorsel_metinler: markanın kendi sitesinde yazan mesajlar (görselde fayda ikonu olarak kullanılabilir). paylasim_saati: onaylanan paylaşımın yayınlanacağı en etkili saat (Bükreş). paylasim_gunleri: taslak hazırlanacak günler. seo_tohumlar: SEO Uzmanı'nın günlük anahtar kelime araştırmasında kullandığı başlangıç kelimeleri (Romence, aksansız). telegram_kanal: markanın herkese açık Telegram kanalı (bot yalnız 'mesaj gönder' yetkili yönetici; blog yazıları buraya otomatik duyurulur). youtube: Shorts kanalı (kanal_id boşsa o marka için video ÜRETİLMEZ — ChatGPT hakkı boşa gitmesin), hesap: kanalın Google hesabı, gunluk: günlük video sayısı.",
   "markalar": {
     "ambalajshop": {
       "ad": "AmbalajShop.ro",
@@ -58,7 +58,12 @@
         "ambalaje horeca",
         "folie stretch"
       ],
-      "telegram_kanal": "@ambalajshop_ro"
+      "telegram_kanal": "@ambalajshop_ro",
+      "youtube": {
+        "kanal_id": "UCxw_eFTnJ_n-PLd3N89EGeQ",
+        "hesap": "office@ambalajshop.ro",
+        "gunluk": 10
+      }
     },
     "emmar": {
       "ad": "Emmar.ro",
@@ -128,7 +133,12 @@
         "decoratiuni craciun en gros",
         "ornamente brad"
       ],
-      "telegram_kanal": "@emmar_ro"
+      "telegram_kanal": "@emmar_ro",
+      "youtube": {
+        "kanal_id": "",
+        "hesap": "emmar-gmail",
+        "gunluk": 1
+      }
     },
     "ferroshop": {
       "ad": "Ferroshop.ro",
@@ -171,7 +181,12 @@
         "scule",
         "materiale instalatii sanitare"
       ],
-      "telegram_kanal": "@ferroshop_ro"
+      "telegram_kanal": "@ferroshop_ro",
+      "youtube": {
+        "kanal_id": "",
+        "hesap": "",
+        "gunluk": 1
+      }
     }
   }
 }

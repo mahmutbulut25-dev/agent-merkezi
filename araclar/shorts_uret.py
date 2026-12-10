@@ -102,6 +102,17 @@ def oncelik_dondur(oncelik: list[str]) -> list[str]:
     return grup + [k for k in oncelik if k not in grup]
 
 
+def populer_linkler(marka: str) -> list[str]:
+    """Talep sinyali: reklam/sepet/sipariş verisinden çıkarılmış, en çok tercih edilen ürünler (sırayla).
+    Dosya: hafiza/talep/populer-<marka>.json → {"kaynak": "...", "tarih": "...", "urunler": ["<ürün linki>", ...]}
+    Patron talimatı (10 Aralık 2026): videolar en çok tercih edilen ürünlerden yapılsın. Dosya yoksa eski sıra."""
+    p = o.HAFIZA / "talep" / f"populer-{marka}.json"
+    try:
+        return [ul.ana_link(x) for x in json.loads(p.read_text(encoding="utf-8")).get("urunler", [])]
+    except Exception:  # noqa: BLE001
+        return []
+
+
 def urun_sec(urunler: list[dict], marka_ayar: dict, oncelik: list[str], haric: set[str]) -> dict | None:
     haric_k = [sade(k) for k in marka_ayar.get("haric_kelimeler", [])]
     adaylar, gorulen = [], set()
@@ -112,6 +123,16 @@ def urun_sec(urunler: list[dict], marka_ayar: dict, oncelik: list[str], haric: s
             continue
         gorulen.add(link)
         adaylar.append(u)
+    populer = populer_linkler(MB.get("kod", "ambalajshop"))
+    if populer:  # en çok tercih edilen ürünler önce (sıra korunur), grup çeşitliliği için öncelik kelimesiyle eşleşen
+        sira = {link: i for i, link in enumerate(populer)}
+        tercih = sorted((u for u in adaylar if ul.ana_link(u["link"]) in sira), key=lambda u: sira[ul.ana_link(u["link"])])
+        for kelime in oncelik:
+            for u in tercih:
+                if sade(kelime) in sade(u["baslik"]):
+                    return u
+        if tercih:
+            return tercih[0]
     for kelime in oncelik:
         for u in adaylar:
             if sade(kelime) in sade(u["baslik"]):
@@ -186,8 +207,24 @@ def klipler_hazirla(baslik: str, rnd, hedef: Path) -> list[Path | None]:
 
 LOGO_YEDEK = o.KOK / "agents" / "sosyal-medya" / "referans" / "logo-ambalajshop-yedek.png"
 
+# Markaya göre sabit bilgiler (patron kararı: AmbalajShop günde 10, Emmar ve FerroShop günde 1 video).
+MARKA_BILGI = {
+    "ambalajshop": {"ad": "AmbalajShop.ro", "site": "ambalajshop.ro", "okunus": "ambalajshop punct ro",
+                    "slogan": "AmbalajShop.ro – ambalaje pentru HoReCa în România.", "etiket": "#ambalaje #horeca",
+                    "kayit": "yuklenenler.md", "kitle": "HoReCa ambalaj satıcısı"},
+    "emmar": {"ad": "Emmar.ro", "site": "emmar.ro", "okunus": "emmar punct ro",
+              "slogan": "Emmar.ro – decorațiuni, cadouri și articole pentru casă în România.",
+              "etiket": "#emmar #decor #cadouri", "kayit": "yuklenenler-emmar.md",
+              "kitle": "B2C: Crăciun, cadouri, petrecere ve ev ürünleri satıcısı"},
+    "ferroshop": {"ad": "FerroShop.ro", "site": "ferroshop.ro", "okunus": "ferroshop punct ro",
+                  "slogan": "FerroShop.ro – instalații sanitare, feronerie și unelte în România.",
+                  "etiket": "#ferroshop #instalatii #bricolaj", "kayit": "yuklenenler-ferroshop.md",
+                  "kitle": "tesisat, hırdavat ve el aletleri satıcısı"},
+}
+MB = dict(MARKA_BILGI["ambalajshop"], kod="ambalajshop")
 
-def logo_al(site: str) -> Image.Image | None:
+
+def logo_al(site: str, marka: str = "ambalajshop") -> Image.Image | None:
     """Sitenin kendi logosunu indirir (img src/alt içinde 'logo'); olmazsa depodaki yedek logo."""
     try:
         r = requests.get(site, timeout=30, headers={"User-Agent": UA})
@@ -206,8 +243,9 @@ def logo_al(site: str) -> Image.Image | None:
                 return Image.alpha_composite(bg, im.convert("RGBA")).convert("RGB")
     except Exception as e:  # noqa: BLE001
         print(f"site logosu alınamadı: {e}")
-    print("logo: yedek (depodaki)")
-    return Image.open(LOGO_YEDEK).convert("RGB") if LOGO_YEDEK.exists() else None
+    yedek = LOGO_YEDEK.parent / f"logo-{marka}-yedek.png"
+    print(f"logo: yedek ({yedek.name})")
+    return Image.open(yedek).convert("RGB") if yedek.exists() else None
 
 
 BLOG_ARG: list[str] = []
@@ -235,12 +273,12 @@ def hikaye_sahneleri(u: dict, fotolar: list, soru: str, son_yazi: str, gecici: P
     """ChatGPT çizgi film sahneleri + Romence seslendirme. Döner: (sv.Sahne listesi, bilgi)."""
     import shorts_hikaye as sh
     import seslendirme as ss
-    tur = sh.tur_bul(sade(u["baslik"]))
+    tur = sh.tur_bul(sade(u["baslik"]), MB["kod"])
     soru = sh.SORU[tur]
     bilgi_blog = blog_uyumlu_mu(tur, BLOG_ARG[0]) if BLOG_ARG else True
     ham = sh.sahneleri_uret(tur, fotolar[0], gecici)
     alanlar = {"soru": soru, "urun": kisalt(re.split(r"\s[—–-]\s", u["baslik"])[0], 60),
-               "urun_kisa": kisa_ad(u["baslik"])}
+               "urun_kisa": kisa_ad(u["baslik"]), "site": MB["site"], "site_okunus": MB["okunus"]}
     sahneler, ses_var, yazilar, sesler = [], True, [], []
     for i, (gorsel, ust, alt, ses_metni, kaynak) in enumerate(ham):
         ust, alt, ses_metni = ust.format(**alanlar), alt.format(**alanlar), ses_metni.format(**alanlar)
@@ -263,10 +301,11 @@ def hikaye_sahneleri(u: dict, fotolar: list, soru: str, son_yazi: str, gecici: P
         if gorsel is not None:  # kontrol için sahne görselini de bırak
             gorsel.save(gecici.parent / f"sahne-{i + 1}.jpg", quality=85)
         if kaynak == "final":  # ürünün GERÇEK fotoğrafı, tamamı görünür + logo
-            sahneler.append(sv.Sahne("final", fotolar[0], ust, alt=alt, sure=max(sure, 3.2), ses=ses, logo=logo))
+            sahneler.append(sv.Sahne("final", fotolar[0], ust, alt=alt, sure=max(sure, 3.2), ses=ses, logo=logo,
+                                     marka_ad=MB["ad"]))
             continue
         sahneler.append(sv.Sahne("tam", gorsel if gorsel is not None else fotolar[0], ust, alt=alt, vurgu=vurgu,
-                                 sure=sure, ses=ses))
+                                 sure=sure, ses=ses, marka_ad=MB["ad"]))
     bilgi = {"tur": tur, "kaynaklar": [h[4] for h in ham], "seslendirme": ses_var, "blog_uyumlu": bilgi_blog,
              "yazilar": yazilar, "sesler": sesler, "soru": soru,
              "yapay_zeka": any(h[4] == "chatgpt" for h in ham)}
@@ -289,6 +328,9 @@ def main() -> int:
                    help="hikaye: ChatGPT çizgi film sahneleri + Romence ses; stok: stok video arka planları")
     a = p.parse_args()
     BLOG_ARG[:] = [a.blog] if a.blog else []
+    global KAYIT, MB
+    MB = dict(MARKA_BILGI.get(a.marka, MARKA_BILGI["ambalajshop"]), kod=a.marka)
+    KAYIT = o.HAFIZA / "youtube" / MB["kayit"]
 
     ayar = json.loads((o.KOK / "config" / "markalar.json").read_text(encoding="utf-8"))["markalar"][a.marka]
     urunler = ul.feed_indir(ayar["urun_feed"])
@@ -331,7 +373,7 @@ def main() -> int:
     bilgi = {"tur": "stok", "yapay_zeka": False}
     hikaye = None
     if a.mod == "hikaye":
-        hikaye, bilgi = hikaye_sahneleri(u, fotolar, soru, son_yazi, gecici, logo=logo_al(ayar["site"]))
+        hikaye, bilgi = hikaye_sahneleri(u, fotolar, soru, son_yazi, gecici, logo=logo_al(ayar["site"], a.marka))
         if not bilgi["yapay_zeka"]:
             print("⚠️ ChatGPT sahnesi üretilemedi; stok video moduna geçiliyor.")
             hikaye = None
@@ -361,7 +403,7 @@ def main() -> int:
     etiket = {"cutie_pizza": " #pizzerie #cutiipizza", "inaltator": " #pizzerie", "hartie_pizza": " #pizzerie",
               "pahar": " #cafenea", "caserola": " #takeaway", "cofetarie": " #cofetarie",
               "punga": " #sacose"}.get(bilgi.get("tur"), "")
-    aciklama += ["", "AmbalajShop.ro – ambalaje pentru HoReCa în România.", "", "#Shorts #ambalaje #horeca" + etiket]
+    aciklama += ["", MB["slogan"], "", "#Shorts " + MB["etiket"] + etiket]
     soru_son = bilgi.get("soru") or soru
     baslik = f"{soru_son} | {kisa_ad(u['baslik'])}"
     baslik = (baslik if len(baslik) <= 90 else kisalt(soru_son, 90)) + " #Shorts"
@@ -371,13 +413,15 @@ def main() -> int:
         "urun_link": link,
         "blog": a.blog,
         "dosya": mp4.name,
+        "marka": MB["kod"],
         "yapay_zeka": bilgi.get("yapay_zeka", False),   # YouTube: "Altered or synthetic content" işaretlenmeli mi
         "bilgi": bilgi,
     }
     # VIDEO KONTROL AJANI: geçmeyen video yayınlanmaz
     import video_kontrol as vk
     k_sonuc = vk.kontrol(mp4, fotolar[0], u["baslik"], bilgi.get("tur", "stok"), bilgi.get("yazilar", []),
-                         bilgi.get("sesler", []), meta["baslik"], meta["aciklama"])
+                         bilgi.get("sesler", []), meta["baslik"], meta["aciklama"], marka_ad=MB["ad"],
+                         kitle=MB["kitle"])
     meta["kontrol"] = k_sonuc
     meta["yayinla"] = bool(k_sonuc.get("gecti"))
     print(("✅ VİDEO KONTROLÜ GEÇTİ" if meta["yayinla"] else "⛔ VİDEO KONTROLÜ KALDI — YAYINLANMAYACAK")

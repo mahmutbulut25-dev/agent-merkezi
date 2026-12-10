@@ -20,7 +20,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 import ortak as o
 
-ISTEM = """Sen AmbalajShop.ro'nun (Romanya, HoReCa ambalaj satıcısı) YouTube Shorts KALİTE ve RİSK denetçisisin.
+ISTEM = """Sen {marka_ad} markasının (Romanya; {kitle}) YouTube Shorts KALİTE ve RİSK denetçisisin.
 Patron videoları tek tek izleyemiyor; sen geçirirsen video otomatik yayınlanır. Şüphede KALDIR.
 
 Dosyaları Read ile aç:
@@ -37,7 +37,7 @@ YouTube açıklaması:
 
 KONTROL LİSTESİ — her maddeyi tek tek değerlendir:
 1. ÜRÜN: Videodaki ürün her sahnede gerçek fotoğraftaki ürünle aynı tür ve tanınır mı? Başka bir ürün tipi gösteriliyor mu?
-   Son sahnede ürünün tamamı ve AmbalajShop logosu/ambalajshop.ro görünüyor mu?
+   Son sahnede ürünün tamamı ve {marka_ad} logosu/site adı görünüyor mu?
 2. KONU BÜTÜNLÜĞÜ: Kanca sorusu, seslendirme ve sahneler bu ürünle ilgili ve birbiriyle tutarlı mı? (Ör. çanta ürününde
    pizza sorusu = KALDI.) Hikâye mantıklı bir sırayla ürüne bağlanıyor mu?
 3. SAÇMALIK / KONU DIŞI: Ürünle ilgisiz yorum, şaka, nesne, sahne var mı? Mantıksız bir şey (ör. kapağı kapanmayan kutu,
@@ -88,14 +88,15 @@ def kareler(mp4: Path, klasor: Path, aralik: float = 1.5) -> list[Path]:
 
 
 def kontrol(mp4: Path, urun_foto: Image.Image, urun_adi: str, tur: str, yazilar: list[str], sesler: list[str],
-            baslik: str, aciklama: str) -> dict:
+            baslik: str, aciklama: str, marka_ad: str = "AmbalajShop.ro",
+            kitle: str = "HoReCa ambalaj satıcısı") -> dict:
     klasor = Path(tempfile.mkdtemp(prefix="vk-", dir=o.CALISMA))
     urun = klasor / "urun.jpg"
     urun_foto.convert("RGB").save(urun, quality=90)
     sayfalar = kareler(mp4, klasor)
     istem = ISTEM.format(sayfalar=", ".join(str(p) for p in sayfalar), urun=urun, urun_adi=urun_adi, tur=tur,
                          yazilar=json.dumps(yazilar, ensure_ascii=False), sesler=json.dumps(sesler, ensure_ascii=False),
-                         baslik=baslik, aciklama=aciklama)
+                         baslik=baslik, aciklama=aciklama, marka_ad=marka_ad, kitle=kitle)
     komut = ["claude", "-p", "--allowedTools", "Read", "--output-format", "json", "--permission-mode", "dontAsk",
              "--no-session-persistence", "--model", "sonnet"]
     try:

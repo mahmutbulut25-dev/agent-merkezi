@@ -19,10 +19,12 @@ from datetime import date
 from pathlib import Path
 
 KOK = Path(__file__).resolve().parent.parent
+MARKALAR = json.loads((KOK / "config" / "markalar.json").read_text(encoding="utf-8"))["markalar"]
 
 
 def main() -> int:
     p = argparse.ArgumentParser()
+    p.add_argument("--marka", default="ambalajshop")
     p.add_argument("--adet", type=int, default=10)
     p.add_argument("--cikti", default=str(KOK / "calisma" / "cikti" / "kuyruk"))
     p.add_argument("--baslangic-sira", type=int, default=0)
@@ -37,8 +39,14 @@ def main() -> int:
         sira = a.baslangic_sira + len(videolar)
         klasor = cikti / f"{len(videolar) + 1:02d}"
         shutil.rmtree(klasor, ignore_errors=True)
-        r = subprocess.run([sys.executable, str(KOK / "araclar" / "shorts_uret.py"), "--marka", "ambalajshop",
-                            "--oncelik", "cutie pizza", "--mod", "hikaye", "--sira", str(sira),
+        oncelik = []
+        if a.marka == "ambalajshop":
+            oncelik = ["--oncelik", "cutie pizza"]  # grup sırası shorts_uret içinde döner
+        else:
+            for k in MARKALAR.get(a.marka, {}).get("oncelikli_kelimeler", [])[:8]:
+                oncelik += ["--oncelik", k]
+        r = subprocess.run([sys.executable, str(KOK / "araclar" / "shorts_uret.py"), "--marka", a.marka, *oncelik,
+                            "--mod", "hikaye", "--sira", str(sira),
                             "--klasor", str(klasor), "--haric", ",".join(secilen)], cwd=KOK)
         jsonlar = list(klasor.glob("*.json")) if klasor.exists() else []
         if r.returncode != 0 or not jsonlar:
@@ -60,7 +68,9 @@ def main() -> int:
                          "aciklama": meta["aciklama"], "urun_link": meta["urun_link"], "blog": meta.get("blog", ""),
                          "puan": meta.get("kontrol", {}).get("puan")})
         print(f"✅ {len(videolar)}/{a.adet}: {meta['baslik']}")
-    (cikti / "kuyruk.json").write_text(json.dumps({"tarih": date.today().isoformat(), "videolar": videolar,
+    (cikti / "kuyruk.json").write_text(json.dumps({"tarih": date.today().isoformat(), "marka": a.marka,
+                                                   "kanal": MARKALAR.get(a.marka, {}).get("youtube", {}),
+                                                   "videolar": videolar,
                                                    "reddedilen": reddedilen}, ensure_ascii=False, indent=1),
                                        encoding="utf-8")
     print(f"Kuyruk: {len(videolar)} video hazır, {len(reddedilen)} reddedildi.")

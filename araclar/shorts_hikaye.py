@@ -41,13 +41,16 @@ KARAKTERLER = {
     "ioana": "Ioana, a friendly original cartoon pastry chef: blond ponytail, pink apron",
     "mihai": "Mihai, a friendly original cartoon shopkeeper: glasses, navy sweater",
     "curier": "a cartoon delivery courier in a plain blue jacket and plain helmet with NO logo, on a small scooter",
+    "elena": "Elena, a cheerful original cartoon woman in her thirties: wavy chestnut hair, cozy red sweater",
+    "vasile": ("Vasile, a friendly original cartoon handyman / plumber: short grey beard, blue work overalls, "
+               "plain cap with NO logo, toolbox"),
 }
 
 # Her sahne: (görsel istemi, ekran yazısı, alt yazı, Romence seslendirme).
 # Ekran yazısı/seslendirme iddiasızdır. {soru} {urun} {urun_kisa} sonradan doldurulur; {luca} vb. karakterdir.
 # Kapanış sahnesi ÇİZDİRİLMEZ: ürünün sitedeki gerçek fotoğrafı tam hâliyle + AmbalajShop logosu (patron kararı).
 _KAPANIS = (None,
-            "Detalii în descriere", "ambalajshop.ro", "Găsești toate detaliile pe ambalajshop punct ro.")
+            "Detalii în descriere", "{site}", "Găsești toate detaliile pe {site_okunus}.")
 
 HIKAYELER = {
     "cutie_pizza": [
@@ -126,6 +129,79 @@ HIKAYELER = {
          "Ouăle ajung acasă", "", "Pentru ouăle vândute la pachet."),
         _KAPANIS,
     ],
+    # ── EMMAR (B2C: Crăciun, cadouri, petrecere, casă) ──
+    "e_craciun": [
+        ("Cozy cartoon living room on a snowy evening, warm fairy lights. {elena} holds the product and looks at the "
+         "camera with an excited, curious smile next to a half-decorated Christmas tree.", "{soru}", "", "{soru}"),
+        ("{elena} happily places / uses the product to decorate the room, the product clearly visible and well lit, "
+         "soft warm glow.", "Uite produsul", "{urun}", "Uite o idee pentru casa ta: {urun_kisa}."),
+        ("The cozy decorated living room at night, the product shining as part of the festive decor, a family smiling "
+         "in the background.", "Atmosferă de sărbători", "", "Pentru o atmosferă de sărbători acasă."),
+        _KAPANIS,
+    ],
+    "e_cadou": [
+        ("Cozy cartoon home. {elena} looks at the camera thinking, holding a small wrapped present, with a question "
+         "in her eyes.", "{soru}", "", "{soru}"),
+        ("{elena} proudly shows the product toward the camera, a bow and wrapping paper beside it.", "Uite produsul",
+         "{urun}", "Uite o idee de cadou: {urun_kisa}."),
+        ("A happy cartoon friend opens the gift and finds the product, both smiling, warm light.", "Un cadou cu zâmbet",
+         "", "Un cadou care aduce zâmbete."),
+        _KAPANIS,
+    ],
+    "e_petrecere": [
+        ("Bright cartoon party room with balloons. {elena} looks at the camera with a playful curious face, holding "
+         "the product.", "{soru}", "", "{soru}"),
+        ("{elena} sets up the product on the party table, colorful decorations around.", "Uite produsul", "{urun}",
+         "Uite o idee pentru petrecere: {urun_kisa}."),
+        ("Cartoon friends celebrating happily around the table, the product visible as part of the party decor.",
+         "Petrecerea e gata", "", "Și petrecerea e gata."),
+        _KAPANIS,
+    ],
+    "e_casa": [
+        ("Cozy cartoon home. {elena} looks at the camera with a curious smile, holding the product.", "{soru}", "",
+         "{soru}"),
+        ("{elena} uses the product at home, the product clearly visible and well lit.", "Uite produsul", "{urun}",
+         "Uite o idee pentru casa ta: {urun_kisa}."),
+        ("The tidy, cozy home with the product in place, {elena} relaxing happily.", "Pentru casa ta", "",
+         "Pentru casa ta, simplu."),
+        _KAPANIS,
+    ],
+    # ── FERROSHOP (instalații sanitare, hardware, unelte) ──
+    "f_baterie": [
+        ("Cartoon bathroom/kitchen. {vasile} looks at an old dripping faucet with a funny worried face, then at the "
+         "camera.", "{soru}", "", "{soru}"),
+        ("{vasile} installs the product (the new faucet) on the sink with a wrench, the product clearly visible and "
+         "shiny.", "Uite produsul", "{urun}", "Uite o variantă: {urun_kisa}."),
+        ("Water flowing nicely from the newly installed product, {vasile} giving a happy thumbs up.", "Montat și gata",
+         "", "Montat, și gata de folosit."),
+        _KAPANIS,
+    ],
+    "f_teava": [
+        ("Cartoon renovation site. {vasile} looks at a pipe installation plan and at the camera, thinking, holding the "
+         "product.", "{soru}", "", "{soru}"),
+        ("{vasile} fits the product into a pipe installation on the wall, the product clearly visible.",
+         "Uite produsul", "{urun}", "Uite o variantă pentru instalația ta: {urun_kisa}."),
+        ("The finished neat pipe installation with the product in place, {vasile} satisfied, toolbox beside him.",
+         "Pentru instalația ta", "", "Pentru instalația ta."),
+        _KAPANIS,
+    ],
+    "f_fixare": [
+        ("Cartoon home wall. {vasile} holds a shelf against the wall and looks at the camera, wondering how to fix it.",
+         "{soru}", "", "{soru}"),
+        ("{vasile} inserts the product into the wall with a drill nearby, the product clearly visible.",
+         "Uite produsul", "{urun}", "Uite o variantă: {urun_kisa}."),
+        ("The shelf firmly mounted on the wall, {vasile} smiling.", "Prins de perete", "", "Și raftul e prins."),
+        _KAPANIS,
+    ],
+    "f_implicit": [
+        ("Cartoon workshop. {vasile} looks at the camera with a curious face, holding the product.", "{soru}", "",
+         "{soru}"),
+        ("{vasile} uses the product on a small repair job, the product clearly visible and well lit.",
+         "Uite produsul", "{urun}", "Uite o variantă: {urun_kisa}."),
+        ("The finished job, {vasile} wiping his hands and smiling, toolbox beside him.", "Lucrare gata", "",
+         "Și lucrarea e gata."),
+        _KAPANIS,
+    ],
     "implicit": [
         ("Cozy cartoon restaurant kitchen. {radu} looks at the camera with a curious face, holding a takeaway order.",
          "{soru}", "", "{soru}"),
@@ -149,11 +225,35 @@ SORU = {
     "punga": "Cum pleacă clientul cu comanda?",
     "oua": "În ce vinzi ouăle clienților?",
     "implicit": "Ce ambalaj folosești în localul tău?",
+    "e_craciun": "Cum faci casa magică de sărbători?",
+    "e_cadou": "Nu știi ce cadou să alegi?",
+    "e_petrecere": "Pregătești o petrecere?",
+    "e_casa": "Ce lipsește din casa ta?",
+    "f_baterie": "Te enervează robinetul care picură?",
+    "f_teava": "Faci o instalație nouă?",
+    "f_fixare": "Cum prinzi raftul de perete?",
+    "f_implicit": "Ai o reparație de făcut?",
 }
 
 
-def tur_bul(sade_baslik: str) -> str:
+def tur_bul(sade_baslik: str, marka: str = "ambalajshop") -> str:
     s = sade_baslik
+    if marka == "emmar":
+        if any(k in s for k in ("craciun", "brad", "glob", "ornament", "mos", "instalati", "lumini", "ghirland")):
+            return "e_craciun"
+        if any(k in s for k in ("cadou", "set ")):
+            return "e_cadou"
+        if any(k in s for k in ("petrecere", "balon", "party", "aniversar")):
+            return "e_petrecere"
+        return "e_casa"
+    if marka == "ferroshop":
+        if any(k in s for k in ("baterie", "robinet")):
+            return "f_baterie"
+        if any(k in s for k in ("teava", "ppr", "fiting", "cot ", "racord", "clema", "freza", "mufa")):
+            return "f_teava"
+        if any(k in s for k in ("diblu", "surub", "dibluri", "holsurub", "ancora")):
+            return "f_fixare"
+        return "f_implicit"
     if "oua" in s.replace(",", " ").split():
         return "oua"
     if "inaltator" in s or "tripod" in s:

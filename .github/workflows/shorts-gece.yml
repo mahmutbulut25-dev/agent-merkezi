@@ -53,7 +53,13 @@ jobs:
           KAPI_SECRET: ${{ secrets.KAPI_SECRET }}
           ADET: ${{ inputs.adet || '10' }}
           SIRA: ${{ inputs.baslangic_sira || '0' }}
-        run: python3 araclar/shorts_parti.py --adet "$ADET" --baslangic-sira "$SIRA" --cikti calisma/cikti/kuyruk
+        run: |
+          # AmbalajShop (kök klasör) önce; sonra YouTube kanalı tanımlı diğer markalar alt klasöre (günde 1).
+          python3 araclar/shorts_parti.py --marka ambalajshop --adet "$ADET" --baslangic-sira "$SIRA" --cikti calisma/cikti/kuyruk || true
+          for m in $(python3 -c "import json;d=json.load(open('config/markalar.json'))['markalar'];print(' '.join(k for k,v in d.items() if k!='ambalajshop' and v.get('youtube',{}).get('kanal_id')))"); do
+            n=$(python3 -c "import json;print(json.load(open('config/markalar.json'))['markalar']['$m']['youtube'].get('gunluk',1))")
+            python3 araclar/shorts_parti.py --marka "$m" --adet "$n" --cikti "calisma/cikti/kuyruk/$m" || true
+          done
       - name: Kuyruğu 'shorts-kuyruk' dalına koy (tek commit, üzerine yazılır)
         if: always()
         run: |
