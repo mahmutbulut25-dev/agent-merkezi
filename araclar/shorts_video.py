@@ -311,7 +311,7 @@ def kare_ciz(s: Sahne, t: float, t_toplam: float, toplam: float) -> np.ndarray:
             continue
         _yapistir(kare, y.dizi, y.merkez[0], y.merkez[1] + (1 - min(dt / 0.22, 1)) * 24,
                   0.55 + 0.45 * _ease_back(dt / 0.26), min(1.0, dt / 0.1))
-    if t < 0.18:  # whip: hızlı yatay kaydırma + hareket bulanıklığı
+    if t < 0.18 and t_toplam - t > 0.05:  # whip (ilk sahnede yok: ilk kare = net kapak görseli)
         p = t / 0.18
         k = int(70 * (1 - p)) * 2 + 1
         if k > 1:
