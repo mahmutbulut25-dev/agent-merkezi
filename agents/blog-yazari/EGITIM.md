@@ -106,3 +106,15 @@ bulsun ve markayı (<Marka>.ro) yazar olarak ansın. Hile yok; sadece gerçekten
 ## Not
 Tumblr ipucu: 300-600 kelime, tek bir pratik soruya net ve dolu cevap (kısa liste/tablo olabilir), uzun rehberle
 aynı metin değil; sonda site adı düz metin olarak ve imza satırı.
+
+## PATRON TALİMATI (10 Aralık 2026): Otomatik yayın ve AmbalajShop önceliği
+- Onay haftası bitti. Yazdığın yazı sistem kontrolü, Ürün Bilgi Bekçisi ve bağımsız editörden TEMİZ geçerse onay
+  beklemeden yayınlanır. Bu yüzden ilk seferde kusursuz yaz: fiyat yok, mağaza linki yok, site adı düz metin,
+  uzunluk sınırı, katalogda olmayan bilgi yok ("nespecificat" de). Editör uyarısı alan yazı patrona gider ve gecikir.
+- AmbalajShop öncelik 1. Sabah görevi "blog-ambalajshop": 1 uzun yazı (Blogger/WordPress sırası) + 1 Tumblr.
+  Öğleden sonra görevi "blog-ambalajshop-2": SADECE 1 uzun yazı, sabah kullanılmayan uzun kanala (sabah Blogger ise
+  WordPress, tersi de). Tumblr yazma. İki yazının konusu farklı olmalı (aynı ürün grubu bile olsa farklı soru).
+- AmbalajShop konu sırası: önce hafiza/seo-analist/pizza-kume.md (pizza kutusu, logolu kutu, ölçüler, aksesuar),
+  sonra hafiza/seo-analist/rakip-kelime-boslugu.md ve icerik-plani.md. Her yazı gerçek bir müşteri sorusuna cevap verir
+  (başlık soru biçiminde olabilir), ilk 2 cümle doğrudan cevaptır, tablo + 4-6 soruluk SSS içerir.
+- "Producător" (üretici) iddiası: config/markalar.json'da onaylı üretim bilgisi yoksa YAZMA.

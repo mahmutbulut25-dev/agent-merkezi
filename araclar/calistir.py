@@ -124,18 +124,22 @@ def blog_bugun_yazildi(gorev: str) -> bool:
     if not str(gorev).startswith("blog-"):
         return False
     marka = str(gorev)[5:]
+    ikinci = marka.endswith("-2")  # ör. blog-ambalajshop-2: aynı markaya günün ikinci uzun yazısı
+    marka = marka[:-2] if ikinci else marka
     bugun = o.zaman_bilgisi()["tarih"]
     dosya = o.KOK / "hafiza" / "blog-yazari" / "yazilanlar.jsonl"
     if not dosya.exists():
         return False
+    uzun = toplam = 0
     for satir in dosya.read_text(encoding="utf-8").splitlines():
         try:
             k = json.loads(satir)
         except ValueError:
             continue
         if k.get("marka") == marka and str(k.get("tarih", "")).startswith(bugun):
-            return True
-    return False
+            toplam += 1
+            uzun += k.get("yayin_yeri") in ("blogger", "wordpress")
+    return uzun >= 2 if ikinci else toplam > 0
 
 
 def agent_calistir(ad, gorev, kaynak, kapi, durum, mesaj=None, duzeltme=None) -> int:
@@ -388,6 +392,9 @@ def editor_duzeltme_istemi(sorunlar: dict[str, list[str]]) -> str:
     return "\n".join(satirlar)
 
 
+EDITOR_TEMIZ: set[str] = set()  # bu çalışmada editörden sorunsuz geçen blog taslakları (otomatik yayına aday)
+
+
 def editor_notu_yaz(sorunlar: dict[str, list[str]]) -> None:
     """Editörün kararını onay mesajının başına yazar; patron her yazıyı okumadan karar verebilsin."""
     for dosya, g, e in _blog_onaylari():
@@ -397,6 +404,7 @@ def editor_notu_yaz(sorunlar: dict[str, list[str]]) -> None:
         if h:
             not_ = "⚠️ EDİTÖR UYARISI — onaylamadan önce bak:\n• " + "\n• ".join(h)
         else:
+            EDITOR_TEMIZ.add(dosya.name)
             not_ = ("✅ Bütün kontrollerden geçti: sistem (fiyat yok, mağaza linki yok, site adı var, uzunluk tamam) "
                     "+ bağımsız editör (bilgi doğruluğu, Romence, tutarlılık).")
         g["ozet"] = not_ + "\n\n" + str(g.get("ozet", ""))
@@ -595,6 +603,15 @@ def ciktilari_isle(ad: str, a: dict, kapi, durum) -> dict:
             if h:
                 bekci_red_kaydet(ad, g, h)
                 raise ValueError("⛔ Ürün Bilgi Bekçisi durdurdu: " + "; ".join(h[:6]))
+            if (ad == "blog-yazari" and a.get("otomatik_blog_yayini") and dosya.name in EDITOR_TEMIZ
+                    and (eylem or {}).get("tur") == "kanal_paylas" and not durum.get("durduruldu")):
+                # Patron kararı (10.12.2026): sistem + bekçi + bağımsız editörden temiz geçen blog yazısı onay
+                # beklemeden yayınlanır. Sorunlu olan (editör uyarısı, bekçi, günlük sınır) onaya gider.
+                try:
+                    s["eylemler"].append(f"{g.get('baslik') or dosya.stem} → {uygula.uygula(eylem)}")
+                    continue
+                except Exception as x:  # noqa: BLE001
+                    s["notlar"].append(f"otomatik yayın olmadı, onaya sunuluyor: {str(x)[:200]}")
             ozet = g.get("ozet", "")
             if (eylem or {}).get("tur") == "meta_paylas" and gorsel_uret.etkin():
                 _t = time.time()
@@ -672,6 +689,12 @@ KISA_RAPORLU = {"blog-yazari", "sosyal-medya"}  # işleri zaten onay kartıyla g
 
 
 def rapor_hazirla(ad, a, rapor, c, notlar, basarili) -> str:
+    if ad == "blog-yazari" and basarili and c["eylemler"] and not c["hatalar"]:
+        p = [f"📗 {a['ad']}: {len(c['eylemler'])} yazı otomatik yayınlandı (editör kontrolünden geçti)."]
+        p += [f"• {x}" for x in c["eylemler"]]
+        if c["onaylar"]:
+            p.append(f"📥 {len(c['onaylar'])} yazı editör uyarısıyla onayınıza geldi.")
+        return "\n".join(p + notlar)
     if ad in KISA_RAPORLU and basarili and not c["hatalar"] and not c["eylemler"]:
         if c["onaylar"]:
             return "\n".join([f"📥 {a['ad']}: {len(c['onaylar'])} iş onaya geldi; Onayınıza sunuldu, kartlar aşağıda."] + notlar)

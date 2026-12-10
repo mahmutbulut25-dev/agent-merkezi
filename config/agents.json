@@ -131,7 +131,7 @@
     },
     "blog-yazari": {
       "ad": "Blog Yazarı",
-      "gorev": "Dış blog ağına (Blogger, WordPress.com, Tumblr; her markaya 3 blog) her gün bilgilendirici Romence yazı yazar. İlk hafta (25 Kasım–2 Aralık 2026) her yazı patron onayıyla yayınlanır; sonra patron kararıyla tam otomatiğe geçer.",
+      "gorev": "Dış blog ağına (Blogger, WordPress.com, Tumblr; her markaya 3 blog) her gün bilgilendirici Romence yazı yazar. 10 Aralık 2026'dan itibaren (patron kararı) sistem + Ürün Bilgi Bekçisi + bağımsız editörden temiz geçen yazı onay beklemeden yayınlanır; sorun bulunan yazı onaya gider. Öncelik AmbalajShop: günde 2 uzun yazı (Blogger + WordPress) + 1 Tumblr.",
       "aktif": true,
       "seviye": 1,
       "egitim": "agents/blog-yazari/EGITIM.md",
@@ -153,6 +153,11 @@
           "gorev": "blog-ambalajshop"
         },
         {
+          "saat": "14:00",
+          "gunler": "her-gun",
+          "gorev": "blog-ambalajshop-2"
+        },
+        {
           "saat": "10:30",
           "gunler": "her-gun",
           "gorev": "blog-emmar"
@@ -162,7 +167,8 @@
           "gunler": "her-gun",
           "gorev": "blog-ferroshop"
         }
-      ]
+      ],
+      "otomatik_blog_yayini": true
     },
     "dagitim": {
       "ad": "Dağıtım",

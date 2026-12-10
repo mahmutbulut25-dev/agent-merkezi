@@ -86,3 +86,10 @@ def test_cloudflare_dogrulama_sayfasi_ariza_sayilmaz():
     assert not sk.cloudflare_korumasi_mi(200, {"server": "cloudflare"}, "Just a moment...")
     assert not sk.cloudflare_korumasi_mi(503, {"server": "nginx"}, "Service Unavailable")
     assert not sk.cloudflare_korumasi_mi(500, {"server": "cloudflare"}, "Internal error")
+
+
+def test_otomatik_blog_yayini_yetki_yukseltmesidir():
+    eski = {"agents": {"blog-yazari": {"seviye": 1, "aktif": True}}}
+    yeni = {"agents": {"blog-yazari": {"seviye": 1, "aktif": True, "otomatik_blog_yayini": True}}}
+    satirlar, yukseltme = o.agents_farki(eski, yeni)
+    assert yukseltme and any("otomatik blog yayını açıldı" in s for s in satirlar)

@@ -163,6 +163,10 @@ def agents_farki(eski: dict, yeni: dict) -> tuple[list[str], bool]:
             satirlar.append(f"{ad}: {'aktif edildi' if y.get('aktif') else 'pasif yapıldı'}")
             if y.get("aktif"):
                 yukseltme = True
+        if bool(e.get("otomatik_blog_yayini")) != bool(y.get("otomatik_blog_yayini")):
+            satirlar.append(f"{ad}: otomatik blog yayını {'açıldı' if y.get('otomatik_blog_yayini') else 'kapatıldı'}")
+            if y.get("otomatik_blog_yayini"):
+                yukseltme = True
         if e.get("takvim") != y.get("takvim"):
             satirlar.append(f"{ad}: takvim → " + ", ".join(f"{t.get('saat')} {t.get('gunler')}" for t in y.get("takvim", [])))
         if e.get("ek_araclar") != y.get("ek_araclar") or e.get("hazirlik") != y.get("hazirlik"):
