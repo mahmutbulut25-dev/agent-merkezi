@@ -215,11 +215,13 @@ def hikaye_sahneleri(u: dict, fotolar: list, soru: str, son_yazi: str, gecici: P
     ham = sh.sahneleri_uret(tur, fotolar[0], gecici)
     alanlar = {"soru": soru, "urun": kisalt(re.split(r"\s[—–]\s", u["baslik"])[0], 70),
                "urun_kisa": kisa_ad(u["baslik"])}
-    sahneler, ses_var = [], True
+    sahneler, ses_var, yazilar, sesler = [], True, [], []
     for i, (gorsel, ust, alt, ses_metni, kaynak) in enumerate(ham):
         ust, alt, ses_metni = ust.format(**alanlar), alt.format(**alanlar), ses_metni.format(**alanlar)
         if kaynak == "final":
             ust = alanlar["urun_kisa"]
+        yazilar.append(" / ".join(x for x in (ust, alt) if x))
+        sesler.append(ses_metni)
         ses = None
         try:
             ses = ss.seslendir(ses_metni, gecici)
@@ -240,6 +242,7 @@ def hikaye_sahneleri(u: dict, fotolar: list, soru: str, son_yazi: str, gecici: P
         sahneler.append(sv.Sahne("tam", gorsel if gorsel is not None else fotolar[0], ust, alt=alt, vurgu=vurgu,
                                  sure=sure, ses=ses))
     bilgi = {"tur": tur, "kaynaklar": [h[4] for h in ham], "seslendirme": ses_var, "blog_uyumlu": bilgi_blog,
+             "yazilar": yazilar, "sesler": sesler, "soru": soru,
              "yapay_zeka": any(h[4] == "chatgpt" for h in ham)}
     return sahneler, bilgi
 
@@ -313,16 +316,20 @@ def main() -> int:
     if a.blog and bilgi.get("blog_uyumlu") is False:
         print(f"blog linki ürünle aynı konuda değil, açıklamaya konmadı: {a.blog}")
         a.blog = ""
-    if a.blog and bilgi.get("blog_uyumlu") is False:
-        print(f"blog linki ürünle aynı konuda değil, açıklamaya konmadı: {a.blog}")
-        a.blog = ""
     link = ul.ana_link(u["link"])
-    aciklama = [kisalt(u["baslik"], 200), "", f"Detalii produs: {link}"]
+    temiz_ad = re.split(r"\s—\s", u["baslik"])[0].strip()
+    aciklama = [kisalt(temiz_ad, 200), "", f"Detalii produs: {link}"]
     if a.blog:
         aciklama += [f"Ghid complet: {a.blog}"]
-    aciklama += ["", "AmbalajShop.ro – ambalaje pentru HoReCa în România.", "", "#Shorts #ambalaje #horeca"]
+    etiket = {"cutie_pizza": " #pizzerie #cutiipizza", "inaltator": " #pizzerie", "hartie_pizza": " #pizzerie",
+              "pahar": " #cafenea", "caserola": " #takeaway", "cofetarie": " #cofetarie",
+              "punga": " #sacose"}.get(bilgi.get("tur"), "")
+    aciklama += ["", "AmbalajShop.ro – ambalaje pentru HoReCa în România.", "", "#Shorts #ambalaje #horeca" + etiket]
+    soru_son = bilgi.get("soru") or soru
+    baslik = f"{soru_son} | {kisa_ad(u['baslik'])}"
+    baslik = (baslik if len(baslik) <= 90 else kisalt(soru_son, 90)) + " #Shorts"
     meta = {
-        "baslik": kisalt(soru, 90) + " #Shorts",
+        "baslik": baslik,
         "aciklama": "\n".join(aciklama),
         "urun_link": link,
         "blog": a.blog,
@@ -330,6 +337,14 @@ def main() -> int:
         "yapay_zeka": bilgi.get("yapay_zeka", False),   # YouTube: "Altered or synthetic content" işaretlenmeli mi
         "bilgi": bilgi,
     }
+    # VIDEO KONTROL AJANI: geçmeyen video yayınlanmaz
+    import video_kontrol as vk
+    k_sonuc = vk.kontrol(mp4, fotolar[0], u["baslik"], bilgi.get("tur", "stok"), bilgi.get("yazilar", []),
+                         bilgi.get("sesler", []), meta["baslik"], meta["aciklama"])
+    meta["kontrol"] = k_sonuc
+    meta["yayinla"] = bool(k_sonuc.get("gecti"))
+    print(("✅ VİDEO KONTROLÜ GEÇTİ" if meta["yayinla"] else "⛔ VİDEO KONTROLÜ KALDI — YAYINLANMAYACAK")
+          + f" (puan {k_sonuc.get('puan')}): " + "; ".join(k_sonuc.get("sorunlar", [])))
     (klasor / f"{ad}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps(meta, ensure_ascii=False, indent=1))
     return 0

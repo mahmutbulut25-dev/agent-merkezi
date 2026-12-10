@@ -472,8 +472,9 @@ def video_uret(sahneler: list[Sahne], cikti: Path, tohum: str = "") -> None:
     komut = ["ffmpeg", "-y", "-loglevel", "error",
              "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
              "-i", str(wav),
-             "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
-             "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(cikti)]
+             "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "1500k", "-bufsize", "3000k",
+             "-pix_fmt", "yuv420p",  # dosya < 3,8 MB kalsın (tarayıcıdan yükleme sınırı)
+             "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", str(cikti)]
     p = subprocess.Popen(komut, stdin=subprocess.PIPE)
     i = 0
     for k in range(kare_sayisi):
