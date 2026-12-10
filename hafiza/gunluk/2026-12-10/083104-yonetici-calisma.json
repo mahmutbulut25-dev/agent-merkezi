@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-10 08:31",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "brifing",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 18,
+  "rapor": "🟡 Brifing 10 Aralık: 2 konu dikkat istiyor.\n\n⚠️ Sorunlar\n• SEO: Onaylı 20 SEO metni hâlâ sitede değil. Pizza başlıkları 11. gündür eski, Noel'e 15 gün, yılbaşına 21 gün var. Kelime betiği `tohumlar.json` dosyasını 2. gündür okumuyor, bu yüzden Revelion kelimeleri gelmiyor. Öneri: yazılımcıya bu hafta için tarih verin.\n• Rakip Takip: Snick, Evopack, Romstal, Evamar ve La Habibi sitelerinde 0 sayfa okunuyor. Son rapor 8 Aralık'tı, nedenini doğrulayamadım. Tarama ayarına bakılmalı. Bir sonraki rapor yarın (cuma).\n\nOnay bekleyenler\n• Kapı kaydında bekleyen onay yok. Ancak dünkü Sosyal Medya (3) ve Blog Yazarı (FerroShop 2) taslaklarının sonucunu bu kayıttan göremiyorum. Bir şey takılı kaldıysa haber verin.\n\nDün yapılanlar\n• Sosyal Medya: AmbalajShop, Emmar ve Ferroshop için 3 taslak hazırladı, görseller geçti.\n• Blog Yazarı: FerroShop için 2 yazı hazırladı (Blogger ve Tumblr). Dünkü Bash reddi yüzünden kelime sayısı doğrulanamadı.\n• Site Sağlığı: Bütün siteler sağlıklı. Bu sabahki kontrol de temiz.\n\nBu sabah\n• SEO: 25 yeni kelime çıktı. Ferroshop'ta sensörlü batarya (SWAN) 307,99 RON. Aramada görünen rakipler yaklaşık 538 lei'den başlıyor, ama bu fiyat doğrulanmadı.\n• SEO: 3 Telegram duyurusu yayınlandı (AmbalajShop, Emmar, Ferroshop).\n\nBugünün planı\n• 08:45 Sosyal Medya: günlük taslaklar\n• 10:00, 10:30, 11:15 Blog Yazarı: AmbalajShop, Emmar, FerroShop\n• 19:30 Site Sağlığı: akşam kontrolü\n\nKarar gerekenler:\n1. 20 SEO metni için yazılımcıya hangi tarihi verelim?\n2. Logolu kutu için teslim süresi, baskı renk sayısı ve logo dosya formatı bilgisi lazım. Bunu siz verebilir misiniz?",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
