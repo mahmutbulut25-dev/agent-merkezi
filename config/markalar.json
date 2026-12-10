@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Markalar ve siteleri. Gizli bilgi (jeton, şifre) bu dosyaya ASLA yazılmaz. urun_feed: Google Merchant XML feed adresi. haric_kelimeler: sosyal medyada paylaşılmayacak ürünler (başlık/kategoride geçerse). oncelikli_kelimeler: öne çıkarılacak ürünler. gsc_mulk: Search Console mülkü, ör. 'sc-domain:ambalajshop.ro'. onayli_sayilar: patronun onayladığı mesajlardaki sayılar (Ürün Bilgi Bekçisi bunların dışındaki her sayıyı ürün verisinde arar). onayli_gorsel_metinler: markanın kendi sitesinde yazan mesajlar (görselde fayda ikonu olarak kullanılabilir). paylasim_saati: onaylanan paylaşımın yayınlanacağı en etkili saat (Bükreş). paylasim_gunleri: taslak hazırlanacak günler. seo_tohumlar: SEO Uzmanı'nın günlük anahtar kelime araştırmasında kullandığı başlangıç kelimeleri (Romence, aksansız). telegram_kanal: markanın herkese açık Telegram kanalı (bot yalnız 'mesaj gönder' yetkili yönetici; blog yazıları buraya otomatik duyurulur). youtube: Shorts kanalı (kanal_id boşsa o marka için video ÜRETİLMEZ — ChatGPT hakkı boşa gitmesin), hesap: kanalın Google hesabı, gunluk: günlük video sayısı.",
+  "_aciklama": "Markalar ve siteleri. Gizli bilgi (jeton, şifre) bu dosyaya ASLA yazılmaz. urun_feed: Google Merchant XML feed adresi. haric_kelimeler: sosyal medyada paylaşılmayacak ürünler (başlık/kategoride geçerse). oncelikli_kelimeler: öne çıkarılacak ürünler. gsc_mulk: Search Console mülkü, ör. 'sc-domain:ambalajshop.ro'. onayli_sayilar: patronun onayladığı mesajlardaki sayılar (Ürün Bilgi Bekçisi bunların dışındaki her sayıyı ürün verisinde arar). onayli_gorsel_metinler: markanın kendi sitesinde yazan mesajlar (görselde fayda ikonu olarak kullanılabilir). paylasim_saati: onaylanan paylaşımın yayınlanacağı en etkili saat (Bükreş). paylasim_gunleri: taslak hazırlanacak günler. seo_tohumlar: SEO Uzmanı'nın günlük anahtar kelime araştırmasında kullandığı başlangıç kelimeleri (Romence, aksansız). telegram_kanal: markanın herkese açık Telegram kanalı (bot yalnız 'mesaj gönder' yetkili yönetici; blog yazıları buraya otomatik duyurulur). youtube: Shorts kanalı (kanal_id boşsa o marka için video ÜRETİLMEZ — ChatGPT hakkı boşa gitmesin), hesap: kanalın Google hesabı, gunluk: günlük video sayısı. merchant_id: Google Merchant Center hesap numarası (Talep Analisti salt okunur tıklama verisini buradan alır).",
   "markalar": {
     "ambalajshop": {
       "ad": "AmbalajShop.ro",
@@ -63,7 +63,8 @@
         "kanal_id": "UCxw_eFTnJ_n-PLd3N89EGeQ",
         "hesap": "office@ambalajshop.ro",
         "gunluk": 10
-      }
+      },
+      "merchant_id": ""
     },
     "emmar": {
       "ad": "Emmar.ro",
@@ -138,7 +139,8 @@
         "kanal_id": "",
         "hesap": "emmar-gmail",
         "gunluk": 1
-      }
+      },
+      "merchant_id": ""
     },
     "ferroshop": {
       "ad": "Ferroshop.ro",
@@ -186,7 +188,8 @@
         "kanal_id": "",
         "hesap": "",
         "gunluk": 1
-      }
+      },
+      "merchant_id": ""
     }
   }
 }
