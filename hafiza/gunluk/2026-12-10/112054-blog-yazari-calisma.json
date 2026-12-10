@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-10 11:20",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 301,
+  "rapor": "Düzeltme turu bitti: iki FerroShop yazısı da onay dosyasında ve `.html` taslağında düzeltildi. JSON'ları ve kelime sayısını doğrulayamadım, çünkü Bash bu oturumda reddedildi.\n\nEditörün Tumblr için yazdığı sorun gerçekti. Blogger için editör cevabı okunamamıştı. Aynı yanlış genellemeyi orada da buldum ve onu düzelttim.\n\nSorun şuydu: yazılar \"1/2\"×3/4\" köşe musluğu çamaşır makinesi içindir\" diyordu. Katalogda basit 1/2\"×3/4\" ve 1/2\"×3/8\" köşe muslukları lavabo, WC rezervuarı ve bataryalar için tanımlı. Makine (çamaşır veya bulaşık) yalnızca 1/2\"×3/8\"×3/4\" kombine musluğun 3/4\" çıkışında geçiyor.\n\n⚠️ Tumblr (`ferroshop-tumblr-robinet-colt-3-8.json`):\n- \"Pe scurt\" cümlesi düzeltildi. Artık makine için kombine modelin 3/4\" çıkışını gösteriyor.\n- Tablodaki 3/4\" satırı ve açılış cümlesi aynı şekilde düzeltildi. Türkçe özet de buna göre güncellendi.\n\n⚠️ Blogger (`ferroshop-blogger-robinet-masina-de-spalat.json`):\n- Başlık \"Ce robinet pentru mașina de spălat? Robinet combinat 3/4\" sau cu filtru\" oldu. Eski başlık 1/2\"×3/4\" odaklıydı.\n- Açılış cümleleri, \"Pe scurt\" kutusu ve SSS'deki bulaşık makinesi cevabı kombine modele göre yeniden yazıldı. Karşılaştırma tablosunda basit musluğun kullanımı lavabo, WC ve batarya oldu.\n- Katalogda olmayan \"çoğu makinede 3/4\"\" cümlesini kaldırdım. Meta başlık ve açıklama da güncellendi.\n\nHer yazıda site adı düz metin duruyor, fiyat ve mağaza linki yok. Ders `ogrenilenler.md`'ye yazıldı.\n\nYazılar yeniden onaya hazır. Onay verir misin?",
+  "onaylar": [],
+  "eylemler": [
+    "FerroShop · Blogger · Çamaşır/bulaşık makinesi için hangi musluk? 1/2×3/4, kombine veya filtreli → Blogger (ferroshop): yayınlandı https://ghid-instalatii.blogspot.com/2026/12/ce-robinet-pentru-masina-de-spalat.html · Telegram'a duyuruldu https://t.me/ferroshop_ro/5"
+  ],
+  "tetiklenen": [],
+  "hatalar": [
+    "ferroshop-tumblr-robinet-colt-3-8.json: aynı konu bu markada zaten yayında (https://ghid-instalatii.blogspot.com/2026/12/ce-robinet-pentru-masina-de-spalat.html); tekrar yazı SEO'ya zarar verir"
+  ],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
