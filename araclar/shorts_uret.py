@@ -148,7 +148,7 @@ def sahne(foto: Image.Image | None, ust: str, alt: str = "", alt_kucuk: str = ""
     im.paste(kutu, ((W - kutu.width) // 2, 500 + (900 - kutu.height) // 2))
     y = 1440
     if alt:
-        y = yazi_blok(d, alt, y, 54, LACIVERT, 32)
+        y = yazi_blok(d, alt, y, 52, LACIVERT, 28)
     if alt_kucuk:
         yazi_blok(d, alt_kucuk, y + 20, 44, (90, 90, 90), 38, kalin=False)
     # alt kısım Shorts arayüzünün altında kalır; marka adı üst bandın altında, güvenli alanda
