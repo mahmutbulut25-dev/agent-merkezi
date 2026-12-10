@@ -117,6 +117,15 @@ HIKAYELER = {
          "Pentru comenzile clienților tăi."),
         _KAPANIS,
     ],
+    "oua": [
+        ("Cozy cartoon farm market stand in the morning. {mihai} holds a few fresh eggs in his hands and looks at the "
+         "camera with a curious smile, baskets of eggs and vegetables behind him.", "{soru}", "", "{soru}"),
+        ("{mihai} places fresh eggs one by one into the product (the egg container) on the market counter, a neat stack "
+         "of the same containers beside him.", "Uite produsul", "{urun}", "Uite o variantă: {urun_kisa}."),
+        ("A happy cartoon customer walks home from the market carrying the closed product with eggs inside.",
+         "Ouăle ajung acasă", "", "Pentru ouăle vândute la pachet."),
+        _KAPANIS,
+    ],
     "implicit": [
         ("Cozy cartoon restaurant kitchen. {radu} looks at the camera with a curious face, holding a takeaway order.",
          "{soru}", "", "{soru}"),
@@ -138,12 +147,15 @@ SORU = {
     "caserola": "În ce trimiți mâncarea la pachet?",
     "cofetarie": "Cum ambalezi prăjiturile pentru client?",
     "punga": "Cum pleacă clientul cu comanda?",
+    "oua": "În ce vinzi ouăle clienților?",
     "implicit": "Ce ambalaj folosești în localul tău?",
 }
 
 
 def tur_bul(sade_baslik: str) -> str:
     s = sade_baslik
+    if "oua" in s.replace(",", " ").split():
+        return "oua"
     if "inaltator" in s or "tripod" in s:
         return "inaltator"
     if "hartie" in s and "pizza" in s:

@@ -188,7 +188,7 @@ BLOG_ARG: list[str] = []
 BLOG_KELIMELERI = {
     "cutie_pizza": ("pizza", "cutii", "cutie"), "inaltator": ("pizza",), "hartie_pizza": ("hartie", "pizza"),
     "pahar": ("pahar", "cafea"), "caserola": ("caserol", "take-away", "livrare"),
-    "cofetarie": ("cofetar", "prajitur", "tort"), "punga": ("pung", "sacos"), "implicit": (),
+    "cofetarie": ("cofetar", "prajitur", "tort"), "punga": ("pung", "sacos"), "oua": ("oua",), "implicit": (),
 }
 
 
