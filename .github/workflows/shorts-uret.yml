@@ -1,0 +1,48 @@
+name: YouTube Shorts Üret
+
+# Gerçek ürün fotoğraflarından dikey (1080x1920) Short video üretir; sonucu "short" artifact'ı olarak bırakır.
+# Yükleme YouTube Studio'dan yapılır (API onayı gelene kadar). Anahtar kullanmaz.
+
+on:
+  workflow_dispatch:
+    inputs:
+      marka:
+        description: "Marka"
+        default: "ambalajshop"
+      oncelik:
+        description: "Virgülle ayrılmış öncelik kelimeleri (ör. pizza,hartie,caserola)"
+        default: "pizza"
+      blog:
+        description: "İlgili blog yazısı adresi (isteğe bağlı)"
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt pillow
+      - run: sudo apt-get install -y -qq fonts-dejavu-core ffmpeg >/dev/null
+      - name: Üret
+        env:
+          MARKA: ${{ inputs.marka }}
+          ONCELIK: ${{ inputs.oncelik }}
+          BLOG: ${{ inputs.blog }}
+        run: |
+          args=()
+          IFS=',' read -ra T <<< "$ONCELIK"
+          for t in "${T[@]}"; do args+=(--oncelik "$(echo "$t" | xargs)"); done
+          python3 araclar/shorts_uret.py --marka "$MARKA" --blog "$BLOG" "${args[@]}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: short
+          path: calisma/cikti/shorts/
+          retention-days: 7
