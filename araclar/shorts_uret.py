@@ -282,6 +282,9 @@ def main() -> int:
     p.add_argument("--marka", default="ambalajshop")
     p.add_argument("--oncelik", action="append", default=[])
     p.add_argument("--blog", default="", help="İlgili blog yazısının adresi (açıklamaya eklenir)")
+    p.add_argument("--klasor", default="", help="Çıktı klasörü (gece toplu üretimde her video kendi klasörüne)")
+    p.add_argument("--haric", default="", help="Virgülle ayrılmış, bu partide zaten seçilmiş ürün linkleri")
+    p.add_argument("--sira", type=int, default=-1, help="Toplu üretimde videonun sırası (öncelik grubu döndürmek için)")
     p.add_argument("--mod", default="hikaye", choices=["hikaye", "stok"],
                    help="hikaye: ChatGPT çizgi film sahneleri + Romence ses; stok: stok video arka planları")
     a = p.parse_args()
@@ -289,7 +292,15 @@ def main() -> int:
 
     ayar = json.loads((o.KOK / "config" / "markalar.json").read_text(encoding="utf-8"))["markalar"][a.marka]
     urunler = ul.feed_indir(ayar["urun_feed"])
-    u = urun_sec(urunler, ayar, oncelik_dondur(a.oncelik) or ["pizza"], yapilanlar())
+    haric = yapilanlar() | {ul.ana_link(x.strip()) for x in a.haric.split(",") if x.strip()}
+    oncelik = a.oncelik
+    if a.sira >= 0 and oncelik and oncelik[0] == DONGU_GRUPLARI[0][0]:
+        grup = DONGU_GRUPLARI[a.sira % len(DONGU_GRUPLARI)]
+        oncelik = grup + [k for k in oncelik if k not in grup]
+        print(f"öncelik grubu (parti sırası {a.sira}): {', '.join(grup)}")
+    else:
+        oncelik = oncelik_dondur(oncelik)
+    u = urun_sec(urunler, ayar, oncelik or ["pizza"], haric)
     if not u:
         print("Uygun ürün bulunamadı.")
         return 1
@@ -308,7 +319,7 @@ def main() -> int:
 
     soru, merak = soru_bul(u["baslik"])
     ad = re.sub(r"[^a-z0-9]+", "-", sade(u["baslik"]))[:50].strip("-")
-    klasor = CIKTI
+    klasor = Path(a.klasor) if a.klasor else CIKTI
     klasor.mkdir(parents=True, exist_ok=True)
     son_yazi = "Ghidul complet e în descriere" if a.blog else "Detalii în descriere"
     vurgu = next((k for k in ("pizza", "pizzei", "cafeaua", "prăjiturile", "burgerii", "comanda", "mâncarea")

@@ -1,0 +1,66 @@
+name: YouTube Shorts Gece Partisi
+
+# Her gece (Mac kapalıyken) günün videolarını üretir ve 'shorts-kuyruk' dalına koyar.
+# Mac açılınca saat başı çalışan görev kuyruğu bulur ve hepsini YouTube'a yükler.
+# Patron kararı (10 Aralık 2026): günde 10 video, bilgisayar ilk açıldığında hepsi yayınlansın.
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # 05:00 Bükreş (kış)
+  workflow_dispatch:
+    inputs:
+      adet:
+        description: "Kaç video üretilsin"
+        default: "10"
+      baslangic_sira:
+        description: "Öncelik grubu sırası (0 pizza, 1 kafe, 2 diğer)"
+        default: "0"
+
+permissions:
+  contents: write  # sadece 'shorts-kuyruk' dalına yazmak için
+
+concurrency:
+  group: shorts-gece
+  cancel-in-progress: false
+
+jobs:
+  parti:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt pillow numpy scipy opencv-python-headless piper-tts
+      - name: Romence ses modeli (önbellek)
+        uses: actions/cache@v4
+        with:
+          path: ~/.piper
+          key: piper-ro_RO-mihai-medium-v1
+      - name: Claude Code ve Codex (ChatGPT hesabıyla görsel)
+        run: npm install -g @anthropic-ai/claude-code @openai/codex
+      - name: ffmpeg ve yazı tipi (yalnız eksikse kur)
+        run: |
+          if ! command -v ffmpeg >/dev/null || [ ! -f /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf ]; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq fonts-dejavu-core ffmpeg >/dev/null
+          fi
+      - name: Videoları üret (kontrolden geçenler kuyruğa)
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          KAPI_URL: ${{ secrets.KAPI_URL }}
+          KAPI_SECRET: ${{ secrets.KAPI_SECRET }}
+          ADET: ${{ inputs.adet || '10' }}
+          SIRA: ${{ inputs.baslangic_sira || '0' }}
+        run: python3 araclar/shorts_parti.py --adet "$ADET" --baslangic-sira "$SIRA" --cikti calisma/cikti/kuyruk
+      - name: Kuyruğu 'shorts-kuyruk' dalına koy (tek commit, üzerine yazılır)
+        if: always()
+        run: |
+          cd calisma/cikti/kuyruk || exit 0
+          [ -f kuyruk.json ] || exit 0
+          find . -name "_klipler" -type d -prune -exec rm -rf {} + 
+          git init -q -b shorts-kuyruk
+          git config user.name "agent-merkezi"; git config user.email "agent-merkezi@users.noreply.github.com"
+          git add . && git commit -qm "Shorts kuyruğu $(date -u +%F)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" shorts-kuyruk
