@@ -85,6 +85,7 @@ class Sahne:
     kart: np.ndarray | None = None  # RGBA
     klip: Path | None = None        # lisanslı stok video (arka plan)
     sure: float = SAHNE_SN          # sahne süresi (seslendirmeye göre uzar)
+    logo: Image.Image | None = None # final sahnesinde marka logosu
     ses: np.ndarray | None = None   # bu sahnenin Romence seslendirmesi (44.1 kHz mono)
     _cap: object | None = None
     _son_kare: np.ndarray | None = None
@@ -192,7 +193,35 @@ def _blok(metin: str, boyut: int, y: int, t0: float, renk=BEYAZ, kutu=None, geni
             for i, sat in enumerate(textwrap.wrap(metin, genislik)[:3])]
 
 
+def _logo_rozeti(logo: Image.Image, en: int = 560) -> np.ndarray:
+    """Logoyu beyaz, yuvarlak köşeli, gölgeli bir rozet içine koyar (logo beyaz zemine göre tasarlanmış)."""
+    lg = logo.convert("RGBA")
+    lg = lg.resize((en - 80, int(lg.height * (en - 80) / lg.width)), Image.LANCZOS)
+    boy = lg.height + 60
+    g = 24
+    im = Image.new("RGBA", (en + 2 * g, boy + 2 * g), (0, 0, 0, 0))
+    gol = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(gol).rounded_rectangle([g, g + 10, g + en, g + boy + 10], 36, fill=(0, 0, 0, 110))
+    im = Image.alpha_composite(im, gol.filter(ImageFilter.GaussianBlur(14)))
+    ImageDraw.Draw(im).rounded_rectangle([g, g, g + en, g + boy], 36, fill=(255, 255, 255, 255))
+    im.alpha_composite(lg, (g + 40, g + 30))
+    return np.array(im)
+
+
 def sahne_hazirla(s: Sahne) -> Sahne:
+    if s.tur == "final":
+        s.zemin = _zemin_marka()
+        s.kart = _kart(s.foto, 900, 900)
+        s.yazilar = []
+        if s.logo is not None:
+            s.yazilar.append(Yazi(_logo_rozeti(s.logo), (W // 2, 250), 0.05))
+        else:
+            s.yazilar.append(Yazi(yazi_resmi("AmbalajShop.ro", 76, renk=SARI), (W // 2, 250), 0.05))
+        ad = _blok(s.baslik, 58, 1470, 0.45)
+        s.yazilar += ad
+        s.yazilar.append(Yazi(yazi_resmi(s.alt or "ambalajshop.ro", 60, renk=LACIVERT, kutu=SARI + (255,)),
+                              (W // 2, 1470 + len(ad) * 75 + 85), 0.7))
+        return s
     if s.tur == "tam":
         s.zemin = _zemin_tam(s.foto)
         if s.vurgu or s.baslik.endswith("?"):  # kanca: üstte dev, kelime kelime
@@ -219,7 +248,7 @@ def sahne_hazirla(s: Sahne) -> Sahne:
             for i, satir in enumerate(textwrap.wrap(s.alt, 30)[:3]):
                 s.yazilar.append(Yazi(yazi_resmi(satir, 50), (W // 2, 1480 + i * 66), 0.55 + i * 0.06))
     s.yazilar.append(Yazi(yazi_resmi("AmbalajShop.ro", 34, renk=SARI, golge=False), (W // 2, 120), 0.0))
-    return s
+    return s  # noqa
 
 
 # ───────────────────────── kare çizimi ─────────────────────────
@@ -262,7 +291,8 @@ def kare_ciz(s: Sahne, t: float, t_toplam: float, toplam: float) -> np.ndarray:
     if s.kart is not None:
         giris = _ease_back(t / 0.42)
         olcek = (0.78 + 0.22 * giris) * (1 + 0.025 * t)
-        _yapistir(kare, s.kart, W / 2, 960 + (1 - min(t / 0.42, 1)) * 120, olcek, min(1.0, t / 0.15))
+        kart_y = 930 if s.tur == "final" else 960
+        _yapistir(kare, s.kart, W / 2, kart_y + (1 - min(t / 0.42, 1)) * 120, olcek, min(1.0, t / 0.15))
     for y in s.yazilar:
         dt = t - y.baslangic
         if dt <= 0:

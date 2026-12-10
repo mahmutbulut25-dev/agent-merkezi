@@ -150,13 +150,40 @@ def klipler_hazirla(baslik: str, rnd, hedef: Path) -> list[Path | None]:
     return sonuc
 
 
+LOGO_YEDEK = o.KOK / "agents" / "sosyal-medya" / "referans" / "logo-ambalajshop-yedek.png"
+
+
+def logo_al(site: str) -> Image.Image | None:
+    """Sitenin kendi logosunu indirir (img src/alt içinde 'logo'); olmazsa depodaki yedek logo."""
+    try:
+        r = requests.get(site, timeout=30, headers={"User-Agent": UA})
+        for m in re.finditer(r"<img[^>]+>", r.text, flags=re.I):
+            etiket = m.group(0)
+            if "logo" not in etiket.lower():
+                continue
+            src = re.search(r'src=["\']([^"\']+)', etiket)
+            if not src or src.group(1).lower().endswith(".svg"):
+                continue
+            url = requests.compat.urljoin(site, src.group(1))
+            im = Image.open(io.BytesIO(requests.get(url, timeout=30, headers={"User-Agent": UA}).content))
+            if im.width >= 150:
+                print(f"logo: {url}")
+                bg = Image.new("RGBA", im.size, (255, 255, 255, 255))
+                return Image.alpha_composite(bg, im.convert("RGBA")).convert("RGB")
+    except Exception as e:  # noqa: BLE001
+        print(f"site logosu alınamadı: {e}")
+    print("logo: yedek (depodaki)")
+    return Image.open(LOGO_YEDEK).convert("RGB") if LOGO_YEDEK.exists() else None
+
+
 def kisa_ad(baslik: str) -> str:
     """Seslendirme için kısa ürün adı: ilk ayraçtan önceki kısım, en fazla 7 kelime."""
     b = re.split(r"\s[—–-]\s|\(|,", baslik)[0].strip()
     return " ".join(b.split()[:7])
 
 
-def hikaye_sahneleri(u: dict, fotolar: list, soru: str, son_yazi: str, gecici: Path) -> tuple[list, dict]:
+def hikaye_sahneleri(u: dict, fotolar: list, soru: str, son_yazi: str, gecici: Path,
+                     logo: Image.Image | None = None) -> tuple[list, dict]:
     """ChatGPT çizgi film sahneleri + Romence seslendirme. Döner: (sv.Sahne listesi, bilgi)."""
     import shorts_hikaye as sh
     import seslendirme as ss
@@ -167,8 +194,8 @@ def hikaye_sahneleri(u: dict, fotolar: list, soru: str, son_yazi: str, gecici: P
     sahneler, ses_var = [], True
     for i, (gorsel, ust, alt, ses_metni, kaynak) in enumerate(ham):
         ust, alt, ses_metni = ust.format(**alanlar), alt.format(**alanlar), ses_metni.format(**alanlar)
-        if i == len(ham) - 1 and son_yazi:
-            ust = son_yazi
+        if kaynak == "final":
+            ust = alanlar["urun_kisa"]
         ses = None
         try:
             ses = ss.seslendir(ses_metni, gecici)
@@ -183,6 +210,9 @@ def hikaye_sahneleri(u: dict, fotolar: list, soru: str, son_yazi: str, gecici: P
                           if k in [w.strip("?!.,").lower() for w in ust.split()]), "")
         if gorsel is not None:  # kontrol için sahne görselini de bırak
             gorsel.save(gecici.parent / f"sahne-{i + 1}.jpg", quality=85)
+        if kaynak == "final":  # ürünün GERÇEK fotoğrafı, tamamı görünür + logo
+            sahneler.append(sv.Sahne("final", fotolar[0], ust, alt=alt, sure=max(sure, 3.2), ses=ses, logo=logo))
+            continue
         sahneler.append(sv.Sahne("tam", gorsel if gorsel is not None else fotolar[0], ust, alt=alt, vurgu=vurgu,
                                  sure=sure, ses=ses))
     bilgi = {"tur": tur, "kaynaklar": [h[4] for h in ham], "seslendirme": ses_var,
@@ -236,7 +266,7 @@ def main() -> int:
     bilgi = {"tur": "stok", "yapay_zeka": False}
     hikaye = None
     if a.mod == "hikaye":
-        hikaye, bilgi = hikaye_sahneleri(u, fotolar, soru, son_yazi, gecici)
+        hikaye, bilgi = hikaye_sahneleri(u, fotolar, soru, son_yazi, gecici, logo=logo_al(ayar["site"]))
         if not bilgi["yapay_zeka"]:
             print("⚠️ ChatGPT sahnesi üretilemedi; stok video moduna geçiliyor.")
             hikaye = None

@@ -45,8 +45,8 @@ KARAKTERLER = {
 
 # Her sahne: (görsel istemi, ekran yazısı, alt yazı, Romence seslendirme).
 # Ekran yazısı/seslendirme iddiasızdır. {soru} {urun} {urun_kisa} sonradan doldurulur; {luca} vb. karakterdir.
-_KAPANIS = ("The product alone, presented as a hero shot on a light oak table in the same cartoon style, soft light, "
-            "a few playful sparkles, clean warm background with generous empty space in the upper half.",
+# Kapanış sahnesi ÇİZDİRİLMEZ: ürünün sitedeki gerçek fotoğrafı tam hâliyle + AmbalajShop logosu (patron kararı).
+_KAPANIS = (None,
             "Detalii în descriere", "ambalajshop.ro", "Găsești toate detaliile pe ambalajshop punct ro.")
 
 HIKAYELER = {
@@ -193,6 +193,9 @@ def sahneleri_uret(tur: str, urun_foto: Image.Image, klasor: Path, uret=None, de
     urun_yol.write_bytes(urun_png)
     sonuc = []
     for i, (istem, ust, alt, ses) in enumerate(HIKAYELER[tur], 1):
+        if istem is None:
+            sonuc.append((None, ust, alt, ses, "final"))
+            continue
         ek, gorsel = "", None
         for deneme in (1, 2):
             try:
