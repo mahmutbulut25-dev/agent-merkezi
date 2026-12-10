@@ -129,6 +129,19 @@ HIKAYELER = {
 }
 
 
+# Kanca soruları hikâye türüne bağlıdır (ürün ile soru asla çelişmez).
+SORU = {
+    "cutie_pizza": "Ce vede clientul când deschide cutia?",
+    "inaltator": "Ți s-a lipit pizza de capacul cutiei?",
+    "hartie_pizza": "Ce pui sub pizza în cutie?",
+    "pahar": "În ce servești cafeaua la pachet?",
+    "caserola": "În ce trimiți mâncarea la pachet?",
+    "cofetarie": "Cum ambalezi prăjiturile pentru client?",
+    "punga": "Cum pleacă clientul cu comanda?",
+    "implicit": "Ce ambalaj folosești în localul tău?",
+}
+
+
 def tur_bul(sade_baslik: str) -> str:
     s = sade_baslik
     if "inaltator" in s or "tripod" in s:

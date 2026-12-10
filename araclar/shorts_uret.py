@@ -56,6 +56,14 @@ def sade(t: str) -> str:
 
 def soru_bul(baslik: str) -> tuple[str, str]:
     s = sade(baslik)
+    try:  # hikâye türleriyle aynı mantık (ürün ile soru çelişmesin)
+        import shorts_hikaye as sh
+        tur = sh.tur_bul(s)
+        merak = {"cutie_pizza": "Uite o variantă pentru pizzeria ta", "inaltator": "Uite un mic ajutor pentru livrare",
+                 "hartie_pizza": "Detaliul pe care clientul îl observă"}.get(tur, "Uite o variantă pentru afacerea ta")
+        return sh.SORU[tur], merak
+    except Exception:  # noqa: BLE001
+        pass
     for kelimeler, soru, merak in SORULAR:
         if any(sade(k) in s for k in kelimeler):
             return soru, merak
@@ -176,6 +184,20 @@ def logo_al(site: str) -> Image.Image | None:
     return Image.open(LOGO_YEDEK).convert("RGB") if LOGO_YEDEK.exists() else None
 
 
+BLOG_ARG: list[str] = []
+BLOG_KELIMELERI = {
+    "cutie_pizza": ("pizza", "cutii", "cutie"), "inaltator": ("pizza",), "hartie_pizza": ("hartie", "pizza"),
+    "pahar": ("pahar", "cafea"), "caserola": ("caserol", "take-away", "livrare"),
+    "cofetarie": ("cofetar", "prajitur", "tort"), "punga": ("pung", "sacos"), "implicit": (),
+}
+
+
+def blog_uyumlu_mu(tur: str, blog: str) -> bool:
+    """Açıklamadaki blog linki ürünle aynı konuda mı? Değilse link konmaz (izleyiciyi yanıltmasın)."""
+    k = BLOG_KELIMELERI.get(tur, ())
+    return bool(blog) and any(x in blog.lower() for x in k)
+
+
 def kisa_ad(baslik: str) -> str:
     """Seslendirme için kısa ürün adı: ilk ayraçtan önceki kısım, en fazla 7 kelime."""
     b = re.split(r"\s[—–-]\s|\(|,", baslik)[0].strip()
@@ -188,6 +210,8 @@ def hikaye_sahneleri(u: dict, fotolar: list, soru: str, son_yazi: str, gecici: P
     import shorts_hikaye as sh
     import seslendirme as ss
     tur = sh.tur_bul(sade(u["baslik"]))
+    soru = sh.SORU[tur]
+    bilgi_blog = blog_uyumlu_mu(tur, BLOG_ARG[0]) if BLOG_ARG else True
     ham = sh.sahneleri_uret(tur, fotolar[0], gecici)
     alanlar = {"soru": soru, "urun": kisalt(re.split(r"\s[—–]\s", u["baslik"])[0], 70),
                "urun_kisa": kisa_ad(u["baslik"])}
@@ -215,7 +239,7 @@ def hikaye_sahneleri(u: dict, fotolar: list, soru: str, son_yazi: str, gecici: P
             continue
         sahneler.append(sv.Sahne("tam", gorsel if gorsel is not None else fotolar[0], ust, alt=alt, vurgu=vurgu,
                                  sure=sure, ses=ses))
-    bilgi = {"tur": tur, "kaynaklar": [h[4] for h in ham], "seslendirme": ses_var,
+    bilgi = {"tur": tur, "kaynaklar": [h[4] for h in ham], "seslendirme": ses_var, "blog_uyumlu": bilgi_blog,
              "yapay_zeka": any(h[4] == "chatgpt" for h in ham)}
     return sahneler, bilgi
 
@@ -232,6 +256,7 @@ def main() -> int:
     p.add_argument("--mod", default="hikaye", choices=["hikaye", "stok"],
                    help="hikaye: ChatGPT çizgi film sahneleri + Romence ses; stok: stok video arka planları")
     a = p.parse_args()
+    BLOG_ARG[:] = [a.blog] if a.blog else []
 
     ayar = json.loads((o.KOK / "config" / "markalar.json").read_text(encoding="utf-8"))["markalar"][a.marka]
     urunler = ul.feed_indir(ayar["urun_feed"])
@@ -285,6 +310,12 @@ def main() -> int:
         f.unlink()
     gecici.rmdir()
 
+    if a.blog and bilgi.get("blog_uyumlu") is False:
+        print(f"blog linki ürünle aynı konuda değil, açıklamaya konmadı: {a.blog}")
+        a.blog = ""
+    if a.blog and bilgi.get("blog_uyumlu") is False:
+        print(f"blog linki ürünle aynı konuda değil, açıklamaya konmadı: {a.blog}")
+        a.blog = ""
     link = ul.ana_link(u["link"])
     aciklama = [kisalt(u["baslik"], 200), "", f"Detalii produs: {link}"]
     if a.blog:
