@@ -5,3 +5,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 
 | Tarih | YouTube başlığı | Ürün bağlantısı | Blog bağlantısı | Video adresi |
 |---|---|---|---|---|
+| 2026-12-10 | Ce cutie folosești pentru livrarea pizzei? #Shorts | https://ambalajshop.ro/urun/cutie-pizza-urban-25-cm-alba-pentru-servire-profesionala-6v7si | https://horecalazi.wordpress.com/2026/11/25/ce-cutii-iti-trebuie-pentru-livrare-la-o-pizzerie-sau-un-fast-food-ghid-pe-produs-si-marime/ | https://youtube.com/shorts/KcjjQnj-GaA |
