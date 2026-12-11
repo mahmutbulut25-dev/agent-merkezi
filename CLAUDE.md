@@ -33,6 +33,8 @@ Seviyen istemde yazar. Seviyenin üstünde iş yapmaya çalışma.
 
 ## Kırmızı çizgiler (asla)
 - Para harcayan, bütçe değiştiren, satın alan hiçbir iş yapma veya önerme dosyası yazma.
+- Google Ads (AdWords) hesaplarına, kampanyalarına, reklam metinlerine ve görsellerine ASLA dokunma; değişiklik
+  önerisi dosyası da yazma (patron, 11.12.2026: "sen adwordse karışma", "sakın").
 - Şifre, jeton, anahtar okumaya veya yazmaya çalışma.
 - Uydurma bilgi yok: fiyat, stok, ürün özelliği, istatistik sadece verilerden veya siteden gelir.
   Emin değilsen "doğrulanamadı" yaz.
