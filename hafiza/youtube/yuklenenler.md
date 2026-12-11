@@ -15,3 +15,13 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-11 | Cafeaua la pachet pentru doi, cum o duci? \| Suport din Carton pentru 2 Pahare #Shorts | https://ambalajshop.ro/urun/suport-carton-2-cupe-pentru-livrare-rapida-xjRHn |  | https://youtube.com/shorts/cTnq27ssRik |
 | 2026-12-11 | Prăjiturile tale stau pe o bază prea mică? \| Planșe Tort din Carton Aurii/Negre #Shorts | https://ambalajshop.ro/urun/plansele-auriinegre-17x35-cm-3-mm-18jqK |  | https://youtube.com/shorts/YFV8GlS_KMU |
 | 2026-12-11 | Cum împachetezi pizza pentru livrare? \| Cutie Pizza 32x32 cm #Shorts | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-brasov-alba-kraft-fFt7g |  | https://youtube.com/shorts/N2FBZ5OPxtY |
+| 2026-12-11 | REDDEDİLDİ: 3. sahne seslendirmesinde 'tortuarile' Romence'de bir kelime değil;… | https://ambalajshop.ro/urun/cutii-tort-aurii-25-buc-x-25-cm-t64FZ | | |
+| 2026-12-11 | REDDEDİLDİ: Kanca 'în cutie?' (kutuda) diyor ama ürün kutu değil, düz… | https://ambalajshop.ro/urun/tava-rotunda-din-carton-pentru-tort-22-cm-PFTK6 | | |
+| 2026-12-11 | REDDEDİLDİ: Ürün adı her yerde yarım kesilmiş: 'Tăvițe rotunde din carton… | https://ambalajshop.ro/urun/tavite-rotunde-pentru-tort-05-l-carton-auriu-plastifiat-H4e4d | | |
+| 2026-12-11 | REDDEDİLDİ: Konu bütünlüğü zayıf: Kanca 'Prăjiturile tale ajung strivite?'… | https://ambalajshop.ro/urun/tavite-rotunde-pentru-tort-1-plastifiate-cu-dungi-DtSE6 | | |
+| 2026-12-11 | REDDEDİLDİ: Kanca ('prăjituri care alunecă pe platou?') ürünün kaymayı önlediğini… | https://ambalajshop.ro/urun/dantela-decorativa-9-cm-pentru-ambalaje-gB0sG | | |
+| 2026-12-11 | REDDEDİLDİ: Sahne 1: AmbalajShop.ro logosu kanca başlığının üstüne biniyor… | https://ambalajshop.ro/urun/suport-carton-4-cupe-100-buc-ambalaj-alimentar-f7Fwg | | |
+| 2026-12-11 | REDDEDİLDİ: Ürün adı yarım kesilmiş: 'Dantele Dreptunghiulare din Hârtie pentru… | https://ambalajshop.ro/urun/dantela-1521-cm-pentru-ambalaje-Ubqlv | | |
+| 2026-12-11 | REDDEDİLDİ: Açıklamadaki bağlantı başka bir ürüne gidiyor: URL… | https://ambalajshop.ro/urun/pahar-transparent-pentru-vin-210-ml-set-100-buc-PaJ8G | | |
+| 2026-12-11 | REDDEDİLDİ: Açıklamadaki bağlantı 250 ml ürün sayfasına benziyor… | https://ambalajshop.ro/urun/pahar-transparent-pentru-sampanie-250-ml-yg0B8 | | |
+| 2026-12-11 | REDDEDİLDİ: 12.4 sn civarında bulanık, boş mavi geçiş karesi var. Bu kare yayında… | https://ambalajshop.ro/urun/cutie-tort-desenata-cu-maner-piesa-uRutw | | |
