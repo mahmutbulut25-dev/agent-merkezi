@@ -1,8 +1,10 @@
 # Yapay zekâ görünürlük testi (GEO ölçümü) — her pazartesi
 Kural: soru listesi 30.11.2026'da kuruldu, DEĞİŞTİRİLMEZ (karşılaştırılabilirlik). Her soru WebSearch ("standard") ile aranır.
 "Bizim" alan adları: AmbalajShop = ambalajshop.ro, ghidulambalajelor.blogspot.com, horecalazi.wordpress.com, sfaturideambalare.tumblr.com ·
-Emmar = emmar.ro, ideidecadouri-ro.blogspot.com, petreceresidecor.wordpress.com, mici-idei-de-decor.tumblr.com ·
-Ferroshop = ferroshop.ro, ghid-instalatii.blogspot.com, baiesibucatarie.wordpress.com, sfatul-instalatorului.tumblr.com.
+Emmar = emmar.ro, ghid-instalatii.blogspot.com, baiesibucatarie.wordpress.com, sfatul-instalatorului.tumblr.com ·
+Ferroshop = ferroshop.ro, ideidecadouri-ro.blogspot.com, petreceresidecor.wordpress.com, mici-idei-de-decor.tumblr.com.
+(11.12.2026: Emmar ile FerroShop'un ürünleri ve blogları yer değiştirdi. Emmar sorularının sonuçları artık tesisat, Ferroshop'unkiler
+Noel/hediye ürünlerini temsil eder: o tarihten önceki ölçümlerle marka bazında değil KONU bazında karşılaştır.)
 SINIR: arama aracı ABD'den arar (Romanya SERP'i değil) → puan "eğilim" göstergesidir, Google sırası değil. Puan = bizim alan adının sonuçlarda göründüğü soru sayısı.
 
 ## Puan tablosu
