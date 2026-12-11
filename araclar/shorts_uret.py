@@ -291,9 +291,21 @@ def temiz_ad(baslik: str, n: int = 70) -> str:
     return b.rstrip(" ,/-–—;:")
 
 
+_OLCU = re.compile(r"(?:[ØøΦ]\s*)?[\d.,]+(?:\s*[–-]\s*[\d.,]+)?\s*(?:cm|mm|m|ml|l|kg|g)?"
+                   r"(?:\s*[×x]\s*[\d.,]+\s*(?:cm|mm|m)?)*", re.I)
+
+
 def kisa_ad(baslik: str) -> str:
-    """Seslendirme/başlık için kısa ürün adı (en fazla ~55 karakter), parantez öncesi."""
-    return temiz_ad(re.split(r"\(", baslik)[0], 55)
+    """Seslendirme/başlık için kısa ürün adı (en fazla ~55 karakter), parantez öncesi.
+    Uzun adlarda (FerroShop: "..., roșie, 14 cm × 2 m – pachet 10") sondaki ölçü bölümleri atılır; ölçü kalırsa
+    sayı ile birimi bölünmez boşlukla bağlanır ki son kartta "2" ve "m" ayrı satıra düşmesin (kontrol ajanı yakaladı)."""
+    b = temiz_ad(re.split(r"\(", baslik)[0], 55)
+    parcalar = re.split(r",\s+", b)
+    while len(parcalar) > 1 and len(b) > 34 and _OLCU.fullmatch(parcalar[-1].strip()):
+        parcalar.pop()
+        b = ", ".join(parcalar)
+    b = re.sub(r"(\d)\s+(cm|mm|m|ml|l|kg|g|buc|bucăți)\b", "\\1\u00a0\\2", b)
+    return re.sub(r"\s+([×x])\s+(?=\d)", "\u00a0\\1\u00a0", b)
 
 
 def hikaye_sahneleri(u: dict, fotolar: list, soru: str, son_yazi: str, gecici: Path,
@@ -438,7 +450,7 @@ def main() -> int:
               "punga": " #sacose"}.get(bilgi.get("tur"), "")
     aciklama += ["", MB["slogan"], "", "#Shorts " + MB["etiket"] + etiket]
     soru_son = bilgi.get("soru") or soru
-    baslik = f"{soru_son} | {kisa_ad(u['baslik'])}"
+    baslik = f"{soru_son} | {kisa_ad(u['baslik']).replace(chr(160), ' ')}"
     baslik = (baslik if len(baslik) <= 90 else kisalt(soru_son, 90)) + " #Shorts"
     meta = {
         "baslik": baslik,

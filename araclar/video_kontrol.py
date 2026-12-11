@@ -49,6 +49,7 @@ KONTROL LİSTESİ — her maddeyi tek tek değerlendir:
 6. GÖRSEL KALİTE: Bozuk el/yüz, garip nesne, yapay zekâ görselinin içinde yazı/harf, okunmayan veya üst üste binen
    yazı, kesilmiş başlık var mı?
 7. BAŞLIK/AÇIKLAMA: Ürünle tutarlı, doğru ve yanıltıcı olmayan bir metin mi? Bağlantı ürün sayfası mı?
+   (Bağlantı sitenin kendi ürün feed'inden gelir; adres yolunun /urun/ veya /produs/ olması sorun DEĞİLDİR.)
 8. İZLENEBİLİRLİK: İlk saniye merak uyandırıyor mu? 1-10 puan ver.
 
 SADECE şu JSON ile cevap ver:

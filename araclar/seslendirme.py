@@ -47,7 +47,7 @@ TOL = {"1/2": "jumătate de țol", "3/4": "trei sferturi de țol", "3/8": "trei 
 
 def okunus(metin: str) -> str:
     """Ekran metnini doğal okunuşa çevirir (site adı, işaretler)."""
-    t = metin.replace("ambalajshop.ro", "ambalajshop punct ro").replace("AmbalajShop.ro", "ambalajshop punct ro")
+    t = metin.replace("\u00a0", " ").replace("ambalajshop.ro", "ambalajshop punct ro").replace("AmbalajShop.ro", "ambalajshop punct ro")
     t = re.sub(r"\b([A-Za-z][\w-]*)\.ro\b", lambda m: f"{m.group(1).lower()} punct ro", t)  # emmar.ro, FerroShop.ro
     t = re.sub(r"(\d/\d)\s*[xX×]\s*(?=\d/\d)", r"\1, ", t)  # 1/2x3/8x3/4 → 1/2, 3/8, 3/4
     t = re.sub(r"(\d)\s*mm\b", r"\1 milimetri", t)
