@@ -4,6 +4,9 @@ name: YouTube Shorts Gece Partisi
 # Mac açılınca saat başı çalışan görev kuyruğu bulur ve hepsini YouTube'a yükler.
 # Patron kararı (10 Aralık 2026): günde 10 video, bilgisayar ilk açıldığında hepsi yayınlansın.
 # 11 Aralık 2026: YouTube günlük yükleme sınırı yüzünden günde 6 video (config/markalar.json → youtube.gunluk).
+# 11 Aralık 2026 (patron: "3 firma için günlük 6'şardan 18 video hazırla, kendi hesaplarından paylaş, bana sormadan
+# yayınla"): Emmar ve FerroShop da günde 6. YouTube kanalı olmayan markaların kontrolden geçen videoları bu iş akışının
+# sonunda doğrudan kendi Facebook sayfası + Instagram hesabına Reel olarak gider (Mac gerekmez).
 
 on:
   schedule:
@@ -19,6 +22,9 @@ on:
       baslangic_sira:
         description: "Öncelik grubu sırası (0 pizza, 1 kafe, 2 diğer)"
         default: "0"
+      markalar:
+        description: "Hangi markalar (boşlukla): ambalajshop emmar ferroshop"
+        default: "ambalajshop emmar ferroshop"
 
 permissions:
   contents: write  # sadece 'shorts-kuyruk' dalına yazmak için
@@ -76,10 +82,15 @@ jobs:
           ADET: ${{ inputs.adet || '6' }}
           SIRA: ${{ inputs.baslangic_sira || '0' }}
         run: |
-          # AmbalajShop (kök klasör) önce; sonra YouTube kanalı tanımlı diğer markalar alt klasöre (günde 1).
-          python3 araclar/shorts_parti.py --marka ambalajshop --adet "$ADET" --baslangic-sira "$SIRA" --cikti calisma/cikti/kuyruk || true
-          for m in $(python3 -c "import json;d=json.load(open('config/markalar.json'))['markalar'];print(' '.join(k for k,v in d.items() if k!='ambalajshop' and v.get('youtube',{}).get('kanal_id')))"); do
-            n=$(python3 -c "import json;print(json.load(open('config/markalar.json'))['markalar']['$m']['youtube'].get('gunluk',1))")
+          MARKALAR="${{ inputs.markalar || 'ambalajshop emmar ferroshop' }}"
+          # AmbalajShop kök klasöre (Mac görevi YouTube/TikTok/Pinterest'e yükler); diğerleri alt klasöre.
+          if [[ " $MARKALAR " == *" ambalajshop "* ]]; then
+            python3 araclar/shorts_parti.py --marka ambalajshop --adet "$ADET" --baslangic-sira "$SIRA" --cikti calisma/cikti/kuyruk || true
+          fi
+          for m in $MARKALAR; do
+            [ "$m" = ambalajshop ] && continue
+            n=$(python3 -c "import json;print(json.load(open('config/markalar.json'))['markalar']['$m'].get('youtube',{}).get('gunluk',0))")
+            [ "$n" -gt 0 ] || continue
             python3 araclar/shorts_parti.py --marka "$m" --adet "$n" --cikti "calisma/cikti/kuyruk/$m" || true
           done
       - name: Kuyruğu 'shorts-kuyruk' dalına koy (tek commit, üzerine yazılır)
@@ -92,3 +103,16 @@ jobs:
           git config user.name "agent-merkezi"; git config user.email "agent-merkezi@users.noreply.github.com"
           git add . && git commit -qm "Shorts kuyruğu $(date -u +%F)"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" shorts-kuyruk
+      - name: YouTube kanalı olmayan markalar → kendi Facebook + Instagram hesabı (Reels)
+        if: always()
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          META_HESAPLAR: ${{ secrets.META_HESAPLAR }}
+        run: |
+          [ -d calisma/cikti/kuyruk ] || exit 0
+          python3 araclar/sosyal_video.py --kanalsiz-kuyruk calisma/cikti/kuyruk || true
+          git config user.name "agent-merkezi"; git config user.email "agent-merkezi@users.noreply.github.com"
+          git add hafiza/sosyal-medya/video-paylasilan.md hafiza/youtube/yuklenenler-*.md 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -qm "Shorts: Emmar/FerroShop videoları Facebook + Instagram'da paylaşıldı"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

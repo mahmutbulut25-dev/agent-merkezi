@@ -10,6 +10,9 @@ on:
       gun:
         description: "Kaç gün geriye bakılsın"
         default: "1"
+      kanalsiz_dal:
+        description: "(İsteğe bağlı) YouTube kanalı olmayan markaların hazır videolarının bulunduğu dal (doğrudan FB+IG)"
+        default: ""
 
 permissions:
   contents: write  # sadece paylaşım kaydını (hafiza/sosyal-medya/video-paylasilan.md) yazmak için
@@ -38,11 +41,17 @@ jobs:
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           META_HESAPLAR: ${{ secrets.META_HESAPLAR }}
-        run: python3 araclar/sosyal_video.py --video /tmp/shorts-kuyruk --video /tmp/shorts-video --gun "${{ inputs.gun || '1' }}"
+        run: |
+          if [ -n "${{ inputs.kanalsiz_dal }}" ]; then
+            git clone -q --depth 1 -b "${{ inputs.kanalsiz_dal }}" "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" /tmp/kanalsiz
+            python3 araclar/sosyal_video.py --kanalsiz-kuyruk /tmp/kanalsiz
+          else
+            python3 araclar/sosyal_video.py --video /tmp/shorts-kuyruk --video /tmp/shorts-video --gun "${{ inputs.gun || '1' }}"
+          fi
       - name: Kaydı işle
         run: |
           git config user.name "agent-merkezi"; git config user.email "agent-merkezi@users.noreply.github.com"
-          git add hafiza/sosyal-medya/video-paylasilan.md 2>/dev/null || exit 0
+          git add hafiza/sosyal-medya/video-paylasilan.md hafiza/youtube/yuklenenler-*.md 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -qm "Reels paylaşım kaydı"
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

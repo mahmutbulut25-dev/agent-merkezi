@@ -17,6 +17,8 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
+import ortak as o  # noqa: E402
+
 KAYIT_BASLIK = "| Tarih | Marka | YouTube | Facebook | Instagram |\n|---|---|---|---|---|\n"
 
 
@@ -67,8 +69,63 @@ def metin_yap(m: dict, baslik: str) -> str:
     return f"{b}\n\n{a}" if a else b
 
 
+def kanalsiz(kuyruk_kok: str, kayit: str, deneme: bool) -> int:
+    """YouTube kanalı OLMAYAN markalar (11.12.2026: Emmar, FerroShop): gece üretilip kontrol ajanından geçen videoları
+    doğrudan kendi Facebook sayfası + Instagram hesabına Reel olarak koyar (patron: "bana sormadan yayınla",
+    "kendi hesaplarından paylaş"). Kayıt: video-paylasilan.md + hafiza/youtube/yuklenenler-<marka>.md (aynı ürün
+    tekrar seçilmesin diye)."""
+    import meta
+    markalar = o.markalar_yukle()
+    yapilan = open(kayit, encoding="utf-8").read() if os.path.exists(kayit) else ""
+    bugun = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=2)).date().isoformat()
+    satirlar, marka_satir = [], {}
+    for kj in sorted(glob.glob(os.path.join(kuyruk_kok, "**", "kuyruk.json"), recursive=True)):
+        k = json.load(open(kj, encoding="utf-8"))
+        marka = k.get("marka", "")
+        if not marka or (markalar.get(marka, {}).get("youtube") or {}).get("kanal_id"):
+            continue  # kanalı olanlar YouTube yüklemesinden sonra paylaşılır (Mac görevi)
+        for v in k.get("videolar", []):
+            mp4 = os.path.join(os.path.dirname(kj), v["klasor"], v["mp4"]) if v.get("klasor") else \
+                os.path.join(os.path.dirname(kj), v["mp4"])
+            anahtar = f"{marka}:{v['urun_link']}:{bugun}"
+            if anahtar in yapilan or not os.path.exists(mp4):
+                print(f"- atlandı ({'zaten paylaşıldı' if anahtar in yapilan else 'dosya yok'}): {v['urun_link']}")
+                continue
+            metin = metin_yap(v, v.get("baslik", ""))
+            if deneme:
+                print(f"- [deneme] {marka} {mp4}\n{metin}\n")
+                continue
+            if not meta.bagli_mi():
+                print("META_TOKEN yok; paylaşım atlandı.")
+                return 0
+            s = meta.video_paylas(marka, mp4, metin)
+            print(f"- {marka} {v['urun_link']}: {s}")
+            if any(x.startswith("✓") for x in s.values()):
+                satirlar.append(f"| {bugun} | {marka} | {anahtar} | {s.get('facebook', '-')} | {s.get('instagram', '-')} |\n")
+                b = v.get("baslik", "").replace("|", "\\|")
+                marka_satir.setdefault(marka, []).append(
+                    f"| {bugun} | {b} | {v['urun_link']} | {v.get('blog') or ''} | FB+IG: {s.get('facebook', '-')} |\n")
+    if satirlar:
+        ilk = not os.path.exists(kayit)
+        os.makedirs(os.path.dirname(kayit), exist_ok=True)
+        with open(kayit, "a", encoding="utf-8") as f:
+            if ilk:
+                f.write("# Facebook + Instagram Reels (YouTube Shorts ile aynı videolar)\n\n" + KAYIT_BASLIK)
+            f.writelines(satirlar)
+    for marka, sat in marka_satir.items():
+        yol = os.path.join("hafiza", "youtube", markalar[marka]["youtube"].get("kayit") or f"yuklenenler-{marka}.md")
+        ilk = not os.path.exists(yol)
+        with open(yol, "a", encoding="utf-8") as f:
+            if ilk:
+                f.write(f"# {markalar[marka]['ad']} — Shorts videoları (YouTube kanalı yok; Facebook + Instagram Reels)\n\n"
+                        "| Tarih | Başlık | Ürün | Blog | Paylaşım |\n|---|---|---|---|---|\n")
+            f.writelines(sat)
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
+    ap.add_argument("--kanalsiz-kuyruk", help="YouTube kanalı olmayan markaların kuyruk klasörü (doğrudan FB+IG)")
     ap.add_argument("--kayit-dizini", default="hafiza/youtube")
     ap.add_argument("--video", action="append", default=[])
     ap.add_argument("--kayit", default="hafiza/sosyal-medya/video-paylasilan.md")
@@ -76,6 +133,8 @@ def main() -> int:
     ap.add_argument("--en-fazla", type=int, default=12)
     ap.add_argument("--deneme", action="store_true", help="paylaşmadan ne yapılacağını yazar")
     a = ap.parse_args()
+    if a.kanalsiz_kuyruk:
+        return kanalsiz(a.kanalsiz_kuyruk, a.kayit, a.deneme)
 
     yapilan = paylasilanlar(a.kayit)
     bekleyen = [v for v in yuklenenler(a.kayit_dizini, a.gun) if v["youtube"] not in yapilan]
