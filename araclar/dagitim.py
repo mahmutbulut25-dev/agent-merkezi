@@ -88,9 +88,17 @@ def config_telegram(marka: str) -> str:
     return v if re.fullmatch(r"@[A-Za-z0-9_]{5,32}", v) else ""
 
 
+def kapi_anahtari(marka: str, kanal: str) -> str:
+    """Blog anahtarının kapıda hangi ad altında durduğu. Normalde markanın kendisi; ama 11.12.2026'da Emmar ile
+    FerroShop'un ürünleri yer değiştirdi: bloglar konularına göre yeni markaya geçti, anahtarlar ise blogun sahibi
+    hesapta (eski marka adıyla) kaldı → config/blog-agi.json'daki "kapi_anahtari" bunu söyler."""
+    blog = (o.json_oku(o.KOK / "config" / "blog-agi.json", {}) or {}).get(marka, {}).get(kanal) or {}
+    return str(blog.get("kapi_anahtari") or marka) if isinstance(blog, dict) else marka
+
+
 def bagli_kanallar(marka: str) -> list[str]:
     h = hesaplar().get(marka) or {}
-    kapida = set(kapi_bagli().get(marka) or []) & KAPI_KANALLARI
+    kapida = {k for k in KAPI_KANALLARI if k in (kapi_bagli().get(kapi_anahtari(marka, k)) or [])}
     return [k for k in KANALLAR if (isinstance(h.get(k), dict) and h[k]) or k in kapida
             or (k == "telegram_kanal" and config_telegram(marka))]
 
@@ -104,7 +112,7 @@ def hesap_getir(marka: str, kanal: str) -> dict:
         return {"kanal": config_telegram(marka)}
     if kanal not in KAPI_KANALLARI:
         raise RuntimeError(f"{kanal} hesabı yok")
-    v = o.Kapi().kanal_jeton(marka, kanal)
+    v = o.Kapi().kanal_jeton(kapi_anahtari(marka, kanal), kanal)
     # Hedef blog HER ZAMAN config/blog-agi.json'dan gelir (anahtarın kendi bilgisinden değil): anahtar yanlış siteye
     # aitse yayın başka bir markanın bloguna gitmez, platform reddeder.
     blog = (o.json_oku(o.KOK / "config" / "blog-agi.json", {}) or {}).get(marka, {}).get(kanal) or {}

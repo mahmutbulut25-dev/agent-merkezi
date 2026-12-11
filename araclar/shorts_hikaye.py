@@ -133,7 +133,7 @@ HIKAYELER = {
          "Ouăle ajung acasă", "", "Pentru ouăle vândute la pachet."),
         _KAPANIS,
     ],
-    # ── EMMAR (B2C: Crăciun, cadouri, petrecere, casă) ──
+    # ── NOEL/HEDİYE (11.12.2026'dan beri FerroShop; önce Emmar) — B2C: Crăciun, cadouri, petrecere, casă ──
     "e_craciun": [
         ("Cozy cartoon living room on a snowy evening, warm fairy lights. {elena} holds the product and looks at the "
          "camera with an excited, curious smile next to a half-decorated Christmas tree.", "{soru}", "", "{soru}"),
@@ -170,7 +170,7 @@ HIKAYELER = {
          "Pentru casa ta, simplu."),
         _KAPANIS,
     ],
-    # ── FERROSHOP (instalații sanitare, hardware, unelte) ──
+    # ── TESİSAT (11.12.2026'dan beri Emmar; önce FerroShop) — instalații sanitare, hardware, unelte ──
     "f_baterie": [
         ("Cartoon bathroom/kitchen. {vasile} looks at an old dripping faucet with a funny worried face, then at the "
          "camera.", "{soru}", "", "{soru}"),
@@ -242,7 +242,8 @@ SORU = {
 
 def tur_bul(sade_baslik: str, marka: str = "ambalajshop") -> str:
     s = sade_baslik
-    if marka == "emmar":
+    # 11.12.2026: ürünler yer değiştirdi → Noel/hediye hikâyeleri (e_*) artık ferroshop, tesisat hikâyeleri (f_*) emmar.
+    if marka == "ferroshop":
         if any(k in s for k in ("craciun", "brad", "glob", "ornament", "mos", "instalati", "lumini", "ghirland")):
             return "e_craciun"
         if any(k in s for k in ("cadou", "set ")):
@@ -250,7 +251,7 @@ def tur_bul(sade_baslik: str, marka: str = "ambalajshop") -> str:
         if any(k in s for k in ("petrecere", "balon", "party", "aniversar")):
             return "e_petrecere"
         return "e_casa"
-    if marka == "ferroshop":
+    if marka == "emmar":
         if any(k in s for k in ("baterie", "robinet")):
             return "f_baterie"
         if any(k in s for k in ("teava", "ppr", "fiting", "cot ", "racord", "clema", "freza", "mufa")):

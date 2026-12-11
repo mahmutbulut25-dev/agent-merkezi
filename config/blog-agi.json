@@ -1,22 +1,77 @@
 {
   "_aciklama": "Dış blog ağı (25 Kasım 2026'da açıldı). Sadece herkese açık adresler ve hangi hesapta oldukları; şifre/anahtar YOK. Yayın anahtarları GitHub Secrets'taki KANAL_HESAPLAR'da tutulur.",
   "ambalajshop": {
-    "blogger":   {"adres": "https://ghidulambalajelor.blogspot.com", "baslik": "Ghidul Ambalajelor", "konu": "Ambalaj rehberi: boyut, malzeme, seçim", "blog_id": "3636516430825993213", "hesap": "novapakro@gmail.com"},
-    "wordpress": {"adres": "https://horecalazi.wordpress.com", "baslik": "HoReCa la Zi", "konu": "HoReCa işletme ipuçları", "hesap": "novapakro@gmail.com"},
-    "tumblr":    {"adres": "https://sfaturideambalare.tumblr.com", "baslik": "Sfaturi de Ambalare", "konu": "Kısa ambalaj ipuçları", "hesap": "cloudflare-gmail"}
+    "blogger": {
+      "adres": "https://ghidulambalajelor.blogspot.com",
+      "baslik": "Ghidul Ambalajelor",
+      "konu": "Ambalaj rehberi: boyut, malzeme, seçim",
+      "blog_id": "3636516430825993213",
+      "hesap": "novapakro@gmail.com"
+    },
+    "wordpress": {
+      "adres": "https://horecalazi.wordpress.com",
+      "baslik": "HoReCa la Zi",
+      "konu": "HoReCa işletme ipuçları",
+      "hesap": "novapakro@gmail.com"
+    },
+    "tumblr": {
+      "adres": "https://sfaturideambalare.tumblr.com",
+      "baslik": "Sfaturi de Ambalare",
+      "konu": "Kısa ambalaj ipuçları",
+      "hesap": "cloudflare-gmail"
+    }
   },
   "emmar": {
-    "blogger":   {"adres": "https://ideidecadouri-ro.blogspot.com", "baslik": "Idei de Cadouri", "konu": "Hediye fikirleri ve özel günler", "blog_id": "9035316160419372835", "hesap": "emmar-gmail"},
-    "wordpress": {"adres": "https://petreceresidecor.wordpress.com", "baslik": "Petrecere și Decor", "konu": "Parti ve süsleme", "hesap": "emmar-gmail"},
-    "tumblr":    {"adres": "https://mici-idei-de-decor.tumblr.com", "baslik": "Mici Idei de Decor", "konu": "Kısa dekor/hediye fikirleri", "hesap": "emmar-gmail"}
+    "blogger": {
+      "adres": "https://ghid-instalatii.blogspot.com",
+      "baslik": "Ghid Instalații",
+      "konu": "Tesisat rehberi: arıza, montaj, parça seçimi",
+      "blog_id": "7893298619836593842",
+      "hesap": "kisisel-gmail",
+      "kapi_anahtari": "ferroshop"
+    },
+    "wordpress": {
+      "adres": "https://baiesibucatarie.wordpress.com",
+      "baslik": "Baie și Bucătărie",
+      "konu": "Banyo-mutfak yenileme",
+      "hesap": "kisisel-gmail",
+      "kapi_anahtari": "ferroshop"
+    },
+    "tumblr": {
+      "adres": "https://sfatul-instalatorului.tumblr.com",
+      "baslik": "Sfatul Instalatorului",
+      "konu": "Kısa tesisat ipuçları",
+      "hesap": "kisisel-gmail (ikincil blog)",
+      "kapi_anahtari": "ferroshop"
+    }
   },
   "ferroshop": {
-    "blogger":   {"adres": "https://ghid-instalatii.blogspot.com", "baslik": "Ghid Instalații", "konu": "Tesisat rehberi: arıza, montaj, parça seçimi", "blog_id": "7893298619836593842", "hesap": "kisisel-gmail"},
-    "wordpress": {"adres": "https://baiesibucatarie.wordpress.com", "baslik": "Baie și Bucătărie", "konu": "Banyo-mutfak yenileme", "hesap": "kisisel-gmail"},
-    "tumblr":    {"adres": "https://sfatul-instalatorului.tumblr.com", "baslik": "Sfatul Instalatorului", "konu": "Kısa tesisat ipuçları", "hesap": "kisisel-gmail (ikincil blog)"}
+    "blogger": {
+      "adres": "https://ideidecadouri-ro.blogspot.com",
+      "baslik": "Idei de Cadouri",
+      "konu": "Hediye fikirleri ve özel günler",
+      "blog_id": "9035316160419372835",
+      "hesap": "emmar-gmail",
+      "kapi_anahtari": "emmar"
+    },
+    "wordpress": {
+      "adres": "https://petreceresidecor.wordpress.com",
+      "baslik": "Petrecere și Decor",
+      "konu": "Parti ve süsleme",
+      "hesap": "emmar-gmail",
+      "kapi_anahtari": "emmar"
+    },
+    "tumblr": {
+      "adres": "https://mici-idei-de-decor.tumblr.com",
+      "baslik": "Mici Idei de Decor",
+      "konu": "Kısa dekor/hediye fikirleri",
+      "hesap": "emmar-gmail",
+      "kapi_anahtari": "emmar"
+    }
   },
   "notlar": [
     "novapakro@gmail.com hesabında eski 'Ambalaje in Romania' (novapakro.blogspot.com, 262 yazı) ve novapakro.wordpress.com var; bunlara DOKUNULMAZ, ağın parçası değil.",
-    "Cloudflare bilgi siteleri (her marka için bir *.pages.dev) henüz kurulmadı."
+    "Cloudflare bilgi siteleri (her marka için bir *.pages.dev) henüz kurulmadı.",
+    "11.12.2026: Emmar ile FerroShop'un ürünleri yer değiştirdi (emmar.ro artık tesisat/hırdavat, ferroshop.ro Noel/hediye/parti/ev). Bloglar KONULARINA göre yeni markaya taşındı: tesisat blogları → emmar, hediye/parti blogları → ferroshop. Yayın anahtarları blogun sahibi hesapta kaldığı için 'kapi_anahtari' alanı anahtarın kapıdaki eski adını gösterir."
   ]
 }

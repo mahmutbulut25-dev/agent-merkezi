@@ -1,1976 +1,250 @@
 {
-"feronerie": {
-"kelime": "feronerie",
+"lumanari cu cifre": {
+"kelime": "lumanari cu cifre",
 "ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
+"son": "2026-11-25",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
 "urunumuz_var": true,
 "urun_eslesmesi": "tam"
 },
-"feronerie termopan": {
-"kelime": "feronerie termopan",
+"lumanari tort cu cifre": {
+"kelime": "lumanari tort cu cifre",
 "ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"feronerie mobila": {
-"kelime": "feronerie mobila",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
+"son": "2026-11-25",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
 "urunumuz_var": true,
 "urun_eslesmesi": "tam"
 },
-"feronerie roto": {
-"kelime": "feronerie roto",
+"lumanari cifre": {
+"kelime": "lumanari cifre",
 "ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"feronerie termopan leroy merlin": {
-"kelime": "feronerie termopan leroy merlin",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"feronerie blum": {
-"kelime": "feronerie blum",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"feronerie geam termopan": {
-"kelime": "feronerie geam termopan",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"feronerie baia mare": {
-"kelime": "feronerie baia mare",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 2,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"feronerie usa termopan": {
-"kelime": "feronerie usa termopan",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"feronerie termopan dedeman": {
-"kelime": "feronerie termopan dedeman",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"pret feronerie geam termopan": {
-"kelime": "pret feronerie geam termopan",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"pret feronerie usa termopan": {
-"kelime": "pret feronerie usa termopan",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"pret feronerie roto": {
-"kelime": "pret feronerie roto",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"feronerie blum pret": {
-"kelime": "feronerie blum pret",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"feronerie maco pret": {
-"kelime": "feronerie maco pret",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"feronerie gu pret": {
-"kelime": "feronerie gu pret",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"feronerie winkhaus pret": {
-"kelime": "feronerie winkhaus pret",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"feronerie hettich preturi": {
-"kelime": "feronerie hettich preturi",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"feronerie osciloculisanta pret": {
-"kelime": "feronerie osciloculisanta pret",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"feronerie siegenia pret": {
-"kelime": "feronerie siegenia pret",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"feronerie en gros": {
-"kelime": "feronerie en gros",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"feronerie online": {
-"kelime": "feronerie online",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"magazin feronerie online": {
-"kelime": "magazin feronerie online",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"feronerie pentru genti": {
-"kelime": "feronerie pentru genti",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"feronerie pentru usi glisante": {
-"kelime": "feronerie pentru usi glisante",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"feronerie pentru obloane din lemn": {
-"kelime": "feronerie pentru obloane din lemn",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"feronerie pentru usi": {
-"kelime": "feronerie pentru usi",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
+"son": "2026-11-25",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
 "urunumuz_var": true,
 "urun_eslesmesi": "tam"
 },
-"feronerie pentru mobila": {
-"kelime": "feronerie pentru mobila",
+"lumanari cifre tort": {
+"kelime": "lumanari cifre tort",
 "ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
+"son": "2026-11-25",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
 "urunumuz_var": true,
 "urun_eslesmesi": "tam"
 },
-"feronerie pentru paturi": {
-"kelime": "feronerie pentru paturi",
+"lumanari cifre pepco": {
+"kelime": "lumanari cifre pepco",
 "ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
+"son": "2026-11-25",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
 "urunumuz_var": false,
 "urun_eslesmesi": "kismi"
 },
-"feronerie pentru masa extensibila": {
-"kelime": "feronerie pentru masa extensibila",
+"lumanari cifre jumbo": {
+"kelime": "lumanari cifre jumbo",
 "ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
+"son": "2026-11-25",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
 "urunumuz_var": false,
 "urun_eslesmesi": "kismi"
 },
-"feronerie pentru termopane": {
-"kelime": "feronerie pentru termopane",
+"lumanari cifre kaufland": {
+"kelime": "lumanari cifre kaufland",
 "ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
+"son": "2026-11-25",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
 "urunumuz_var": false,
 "urun_eslesmesi": "kismi"
 },
-"feronerie pentru pat": {
-"kelime": "feronerie pentru pat",
+"lumanari cifre aurii": {
+"kelime": "lumanari cifre aurii",
 "ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"feronerie pentru lemn": {
-"kelime": "feronerie pentru lemn",
-"ilk": "2026-11-24",
-"son": "2026-11-24",
-"gorulme": 2,
+"son": "2026-11-25",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
 "urunumuz_var": true,
 "urun_eslesmesi": "tam"
 },
-"feronerie ce inseamna": {
-"kelime": "feronerie ce inseamna",
+"lumanari cifre lidl": {
+"kelime": "lumanari cifre lidl",
 "ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
+"son": "2026-11-25",
+"gorulme": 3,
 "niyet": [
-"bilgi"
+"genel"
 ],
 "urunumuz_var": false,
 "urun_eslesmesi": "kismi"
 },
-"ce e aia feronerie": {
-"kelime": "ce e aia feronerie",
+"lumanari cifre auchan": {
+"kelime": "lumanari cifre auchan",
 "ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 7,
+"son": "2026-11-25",
+"gorulme": 3,
 "niyet": [
-"bilgi"
+"genel"
 ],
 "urunumuz_var": false,
 "urun_eslesmesi": "kismi"
 },
-"feronerie bucuresti": {
-"kelime": "feronerie bucuresti",
+"lumanari cifre pret": {
+"kelime": "lumanari cifre pret",
 "ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 5,
+"son": "2026-11-25",
+"gorulme": 3,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
+},
+"lumanari cifre pentru tort": {
+"kelime": "lumanari cifre pentru tort",
+"ilk": "2026-11-24",
+"son": "2026-11-25",
+"gorulme": 3,
+"niyet": [
+"genel"
+],
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
+},
+"suveniruri din romania": {
+"kelime": "suveniruri din romania",
+"ilk": "2026-11-24",
+"son": "2026-11-26",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
+},
+"suveniruri romania ieftine": {
+"kelime": "suveniruri romania ieftine",
+"ilk": "2026-11-24",
+"son": "2026-11-26",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
+},
+"suveniruri romania en gros": {
+"kelime": "suveniruri romania en gros",
+"ilk": "2026-11-24",
+"son": "2026-11-26",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
+},
+"suveniruri romania carturesti": {
+"kelime": "suveniruri romania carturesti",
+"ilk": "2026-11-24",
+"son": "2026-11-26",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
+},
+"suveniruri romania dracula": {
+"kelime": "suveniruri romania dracula",
+"ilk": "2026-11-24",
+"son": "2026-11-26",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
+},
+"suveniruri romania emag": {
+"kelime": "suveniruri romania emag",
+"ilk": "2026-11-24",
+"son": "2026-11-26",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
+},
+"suveniruri romania online": {
+"kelime": "suveniruri romania online",
+"ilk": "2026-11-24",
+"son": "2026-11-26",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
+},
+"suveniruri romania bucuresti": {
+"kelime": "suveniruri romania bucuresti",
+"ilk": "2026-11-24",
+"son": "2026-11-26",
+"gorulme": 4,
 "niyet": [
 "yerel"
 ],
 "urunumuz_var": true,
 "urun_eslesmesi": "tam"
 },
-"feronerie bucuresti carte": {
-"kelime": "feronerie bucuresti carte",
+"suveniruri romania auchan": {
+"kelime": "suveniruri romania auchan",
 "ilk": "2026-11-24",
+"son": "2026-11-26",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urunumuz_var": false,
+"urun_eslesmesi": "kismi"
+},
+"suveniruri romania magazin": {
+"kelime": "suveniruri romania magazin",
+"ilk": "2026-11-24",
+"son": "2026-11-26",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urunumuz_var": true,
+"urun_eslesmesi": "tam"
+},
+"decoratiuni craciun": {
+"kelime": "decoratiuni craciun",
+"ilk": "2026-11-27",
 "son": "2026-11-30",
-"gorulme": 5,
-"niyet": [
-"yerel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"magazin feronerie bucuresti": {
-"kelime": "magazin feronerie bucuresti",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 5,
-"niyet": [
-"satin_alma",
-"yerel"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"feronerie gu bucuresti": {
-"kelime": "feronerie gu bucuresti",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 5,
-"niyet": [
-"yerel"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"feronerie roto bucuresti": {
-"kelime": "feronerie roto bucuresti",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 5,
-"niyet": [
-"yerel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"feronerie mobila bucuresti": {
-"kelime": "feronerie mobila bucuresti",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 5,
-"niyet": [
-"yerel"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"feronerie agb bucuresti": {
-"kelime": "feronerie agb bucuresti",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 5,
-"niyet": [
-"yerel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"feronerie maco bucuresti": {
-"kelime": "feronerie maco bucuresti",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 5,
-"niyet": [
-"yerel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"feronerie winkhaus bucuresti": {
-"kelime": "feronerie winkhaus bucuresti",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 5,
-"niyet": [
-"yerel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"feronerie termopane bucuresti": {
-"kelime": "feronerie termopane bucuresti",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 5,
-"niyet": [
-"yerel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"suruburi holsuruburi": {
-"kelime": "suruburi holsuruburi",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"suruburi lemn": {
-"kelime": "suruburi lemn",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"suruburi": {
-"kelime": "suruburi",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"suruburi autoforante": {
-"kelime": "suruburi autoforante",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"suruburi tabla": {
-"kelime": "suruburi tabla",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"suruburi autoforante metal dedeman": {
-"kelime": "suruburi autoforante metal dedeman",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"suruburi lemn 300 mm dedeman": {
-"kelime": "suruburi lemn 300 mm dedeman",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"suruburi panouri sandwich": {
-"kelime": "suruburi panouri sandwich",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"suruburi dulgherie": {
-"kelime": "suruburi dulgherie",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"suruburi beton": {
-"kelime": "suruburi beton",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"suruburi pretensionate": {
-"kelime": "suruburi pretensionate",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"suruburi pret": {
-"kelime": "suruburi pret",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"suruburi pret kg": {
-"kelime": "suruburi pret kg",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"suruburi pret md": {
-"kelime": "suruburi pret md",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"pret suruburi autofiletante tabla": {
-"kelime": "pret suruburi autofiletante tabla",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"pret suruburi fundatie": {
-"kelime": "pret suruburi fundatie",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"pret suruburi pt lemn": {
-"kelime": "pret suruburi pt lemn",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"pret suruburi tabla": {
-"kelime": "pret suruburi tabla",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"pret suruburi autofiletante rigips": {
-"kelime": "pret suruburi autofiletante rigips",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"pret suruburi rigips": {
-"kelime": "pret suruburi rigips",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"suruburi en-gros": {
-"kelime": "suruburi en-gros",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"suruburi online": {
-"kelime": "suruburi online",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"joc cu suruburi online": {
-"kelime": "joc cu suruburi online",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"magazin online suruburi": {
-"kelime": "magazin online suruburi",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"suruburi ieftine": {
-"kelime": "suruburi ieftine",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"suruburi ieftine ro": {
-"kelime": "suruburi ieftine ro",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"suruburi lemn ieftine": {
-"kelime": "suruburi lemn ieftine",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"suruburi dulgherie ieftine": {
-"kelime": "suruburi dulgherie ieftine",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"cel mai bun degripant suruburi": {
-"kelime": "cel mai bun degripant suruburi",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"suruburi pentru lemn": {
-"kelime": "suruburi pentru lemn",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"suruburi pentru beton": {
-"kelime": "suruburi pentru beton",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"suruburi pentru panouri sandwich": {
-"kelime": "suruburi pentru panouri sandwich",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"suruburi pentru tabla": {
-"kelime": "suruburi pentru tabla",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"suruburi pentru rigips": {
-"kelime": "suruburi pentru rigips",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"suruburi pentru termopane": {
-"kelime": "suruburi pentru termopane",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"suruburi pentru fundatie": {
-"kelime": "suruburi pentru fundatie",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"suruburi pentru mobila": {
-"kelime": "suruburi pentru mobila",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"suruburi pentru lemn cu cap hexagonal": {
-"kelime": "suruburi pentru lemn cu cap hexagonal",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"suruburi pentru cofrat": {
-"kelime": "suruburi pentru cofrat",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"ce suruburi se folosesc la rigips": {
-"kelime": "ce suruburi se folosesc la rigips",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"ce suruburi trebuie scoase de la masina de spalat": {
-"kelime": "ce suruburi trebuie scoase de la masina de spalat",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"ce suruburi se folosesc la lemn": {
-"kelime": "ce suruburi se folosesc la lemn",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"ce suruburi se folosesc la pal": {
-"kelime": "ce suruburi se folosesc la pal",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"ce suruburi se folosesc la acoperis": {
-"kelime": "ce suruburi se folosesc la acoperis",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"ce suruburi se folosesc la osb": {
-"kelime": "ce suruburi se folosesc la osb",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"ce suruburi se folosesc la mobila": {
-"kelime": "ce suruburi se folosesc la mobila",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"ce sunt suruburile": {
-"kelime": "ce sunt suruburile",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "yok"
-},
-"cu ce suruburi se prinde policarbonatul": {
-"kelime": "cu ce suruburi se prinde policarbonatul",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"unde gasesc suruburi auto": {
-"kelime": "unde gasesc suruburi auto",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"suruburi bucuresti": {
-"kelime": "suruburi bucuresti",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"yerel"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"magazin suruburi bucuresti": {
-"kelime": "magazin suruburi bucuresti",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"satin_alma",
-"yerel"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"sea suruburi bucuresti": {
-"kelime": "sea suruburi bucuresti",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"yerel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"depozit suruburi bucuresti": {
-"kelime": "depozit suruburi bucuresti",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"yerel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"suruburi inox bucuresti": {
-"kelime": "suruburi inox bucuresti",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"yerel"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"dibluri polistiren": {
-"kelime": "dibluri polistiren",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"dibluri rigips": {
-"kelime": "dibluri rigips",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"dibluri": {
-"kelime": "dibluri",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"dibluri beton": {
-"kelime": "dibluri beton",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"dibluri bca": {
-"kelime": "dibluri bca",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"dibluri caramida": {
-"kelime": "dibluri caramida",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"dibluri pentru rigips": {
-"kelime": "dibluri pentru rigips",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"dibluri lemn": {
-"kelime": "dibluri lemn",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 2,
-"niyet": [
-"genel"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"dibluri beton dedeman": {
-"kelime": "dibluri beton dedeman",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"dibluri rigips dedeman": {
-"kelime": "dibluri rigips dedeman",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"dibluri pret": {
-"kelime": "dibluri pret",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"pret dibluri polistiren": {
-"kelime": "pret dibluri polistiren",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"pret dibluri beton": {
-"kelime": "pret dibluri beton",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"pret dibluri 6x40": {
-"kelime": "pret dibluri 6x40",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"pret dibluri polistiren dedeman": {
-"kelime": "pret dibluri polistiren dedeman",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"dibluri fier pret": {
-"kelime": "dibluri fier pret",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"dibluri ieftine": {
-"kelime": "dibluri ieftine",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"satin_alma"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"dibluri pentru bca": {
-"kelime": "dibluri pentru bca",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"dibluri pentru polistiren": {
-"kelime": "dibluri pentru polistiren",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"dibluri pentru polistiren de 5 cm": {
-"kelime": "dibluri pentru polistiren de 5 cm",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"dibluri pentru caramida": {
-"kelime": "dibluri pentru caramida",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"dibluri pentru beton": {
-"kelime": "dibluri pentru beton",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"dibluri pentru vata bazaltica": {
-"kelime": "dibluri pentru vata bazaltica",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"dibluri pentru lemn": {
-"kelime": "dibluri pentru lemn",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"dibluri pentru caramida porotherm": {
-"kelime": "dibluri pentru caramida porotherm",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"dibluri pentru polistiren de 10": {
-"kelime": "dibluri pentru polistiren de 10",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"ce dibluri se folosesc la polistiren de 10 cm": {
-"kelime": "ce dibluri se folosesc la polistiren de 10 cm",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"ce dibluri se folosesc la polistiren de 5 cm": {
-"kelime": "ce dibluri se folosesc la polistiren de 5 cm",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"ce dibluri se folosesc la rigips": {
-"kelime": "ce dibluri se folosesc la rigips",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"ce dibluri se folosesc la bca": {
-"kelime": "ce dibluri se folosesc la bca",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"ce dibluri se folosesc la caramida porotherm": {
-"kelime": "ce dibluri se folosesc la caramida porotherm",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"ce dibluri se folosesc la polistiren de 15 cm": {
-"kelime": "ce dibluri se folosesc la polistiren de 15 cm",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"ce dibluri se folosesc la vata bazaltica": {
-"kelime": "ce dibluri se folosesc la vata bazaltica",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"ce dibluri se folosesc la caramida": {
-"kelime": "ce dibluri se folosesc la caramida",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"ce dibluri se folosesc la plinta parchet": {
-"kelime": "ce dibluri se folosesc la plinta parchet",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"dibluri ce sunt": {
-"kelime": "dibluri ce sunt",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"lacatus": {
-"kelime": "lacatus",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "yok"
-},
-"lacat": {
-"kelime": "lacat",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"genel"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"lacat dedeman": {
-"kelime": "lacat dedeman",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"lacatus mecanic": {
-"kelime": "lacatus mecanic",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"genel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"lacat cu cifru": {
-"kelime": "lacat cu cifru",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"lacate": {
-"kelime": "lacate",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"genel"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"lacat leroy merlin": {
-"kelime": "lacat leroy merlin",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"lacat bicicleta": {
-"kelime": "lacat bicicleta",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 4,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"lacatus bucuresti": {
-"kelime": "lacatus bucuresti",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 3,
-"niyet": [
-"yerel"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "yok"
-},
-"lacat rosu la masina de spalat samsung": {
-"kelime": "lacat rosu la masina de spalat samsung",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"lacat pret": {
-"kelime": "lacat pret",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"satin_alma",
-"bilgi"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"lacat dedeman pret": {
-"kelime": "lacat dedeman pret",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"satin_alma",
-"bilgi"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"lacat mic pret": {
-"kelime": "lacat mic pret",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"satin_alma",
-"bilgi"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"lacat abloy pret": {
-"kelime": "lacat abloy pret",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"satin_alma",
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"lacat mare pret": {
-"kelime": "lacat mare pret",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"satin_alma",
-"bilgi"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"lacat cu cifru pret": {
-"kelime": "lacat cu cifru pret",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"satin_alma",
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"copie cheie lacat pret": {
-"kelime": "copie cheie lacat pret",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"satin_alma",
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"cel mai bun lacat": {
-"kelime": "cel mai bun lacat",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"genel"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"lacat pentru troler": {
-"kelime": "lacat pentru troler",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"lacat pentru bicicleta": {
-"kelime": "lacat pentru bicicleta",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"lacat pentru frigider": {
-"kelime": "lacat pentru frigider",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"lacat pentru exterior": {
-"kelime": "lacat pentru exterior",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"lacat pentru valiza": {
-"kelime": "lacat pentru valiza",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"lacat pentru trotineta": {
-"kelime": "lacat pentru trotineta",
-"ilk": "2026-11-24",
-"son": "2026-11-25",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"lacat pentru poarta": {
-"kelime": "lacat pentru poarta",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": true,
-"urun_eslesmesi": "tam"
-},
-"lacat pentru dulap": {
-"kelime": "lacat pentru dulap",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"lacat pentru usa": {
-"kelime": "lacat pentru usa",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"lacat pentru remorca": {
-"kelime": "lacat pentru remorca",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"lacatus ce inseamna": {
-"kelime": "lacatus ce inseamna",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "yok"
-},
-"lacatus ce face": {
-"kelime": "lacatus ce face",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "yok"
-},
-"lacatuserie ce inseamna": {
-"kelime": "lacatuserie ce inseamna",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "yok"
-},
-"ce inseamna lacatus mecanic": {
-"kelime": "ce inseamna lacatus mecanic",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"ce inseamna lacatul la masina de spalat": {
-"kelime": "ce inseamna lacatul la masina de spalat",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"ce este lacatuseria": {
-"kelime": "ce este lacatuseria",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "yok"
-},
-"ce face lacatusul mecanic": {
-"kelime": "ce face lacatusul mecanic",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"ce inseamna lacat la mesaje": {
-"kelime": "ce inseamna lacat la mesaje",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"ce inseamna lacat in vis": {
-"kelime": "ce inseamna lacat in vis",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "kismi"
-},
-"ce inseamna lacatus naval": {
-"kelime": "ce inseamna lacatus naval",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 6,
-"niyet": [
-"bilgi"
-],
-"urunumuz_var": false,
-"urun_eslesmesi": "yok"
-},
-"feronerie maco": {
-"kelime": "feronerie maco",
-"ilk": "2026-11-24",
-"son": "2026-11-30",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"dibluri fischer": {
-"kelime": "dibluri fischer",
-"ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 2,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"lacat in engleza": {
-"kelime": "lacat in engleza",
-"ilk": "2026-11-24",
-"son": "2026-11-27",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"lacat bucuresti": {
-"kelime": "lacat bucuresti",
-"ilk": "2026-11-25",
-"son": "2026-11-27",
-"gorulme": 4,
-"niyet": [
-"bilgi",
-"yerel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"scule 365.ro": {
-"kelime": "scule 365.ro",
-"ilk": "2026-11-25",
-"son": "2026-11-27",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"scule": {
-"kelime": "scule",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
 "gorulme": 5,
 "niyet": [
 "genel"
@@ -1978,10 +252,10 @@
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
 },
-"scule parkside": {
-"kelime": "scule parkside",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
+"decoratiuni craciun exterior": {
+"kelime": "decoratiuni craciun exterior",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
 "gorulme": 5,
 "niyet": [
 "genel"
@@ -1989,10 +263,10 @@
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"scule prime": {
-"kelime": "scule prime",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
+"decoratiuni craciun jumbo": {
+"kelime": "decoratiuni craciun jumbo",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
 "gorulme": 5,
 "niyet": [
 "genel"
@@ -2000,187 +274,10 @@
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"scule milwaukee": {
-"kelime": "scule milwaukee",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule parkside lidl": {
-"kelime": "scule parkside lidl",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule pescuit": {
-"kelime": "scule pescuit",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule365": {
-"kelime": "scule365",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"scule dewalt": {
-"kelime": "scule dewalt",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule yato": {
-"kelime": "scule yato",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule dewalt pret": {
-"kelime": "scule dewalt pret",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"pret scule electrice ieri si astazi olx": {
-"kelime": "pret scule electrice ieri si astazi olx",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma",
-"bilgi"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule wurth preturi": {
-"kelime": "scule wurth preturi",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule hilti pret": {
-"kelime": "scule hilti pret",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"container scule pret": {
-"kelime": "container scule pret",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"trusa scule pret": {
-"kelime": "trusa scule pret",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule milwaukee pret": {
-"kelime": "scule milwaukee pret",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"dulap scule pret": {
-"kelime": "dulap scule pret",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"cutie scule pret": {
-"kelime": "cutie scule pret",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule bosch pret": {
-"kelime": "scule bosch pret",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule en gros": {
-"kelime": "scule en gros",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
+"decoratiuni craciun ieftine": {
+"kelime": "decoratiuni craciun ieftine",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
 "gorulme": 5,
 "niyet": [
 "satin_alma"
@@ -2188,10 +285,10 @@
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
 },
-"scule gross": {
-"kelime": "scule gross",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
+"decoratiuni craciun interior": {
+"kelime": "decoratiuni craciun interior",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
 "gorulme": 5,
 "niyet": [
 "genel"
@@ -2199,232 +296,10 @@
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"scule online": {
-"kelime": "scule online",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"scule online. ro": {
-"kelime": "scule online. ro",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"online scule parkside lidl": {
-"kelime": "online scule parkside lidl",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule parkside online": {
-"kelime": "scule parkside online",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule profi online": {
-"kelime": "scule profi online",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"magazin scule online": {
-"kelime": "magazin scule online",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"scule electrice online": {
-"kelime": "scule electrice online",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma",
-"bilgi"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"scule electrice online ro": {
-"kelime": "scule electrice online ro",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma",
-"bilgi"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"magazin online scule si unelte": {
-"kelime": "magazin online scule si unelte",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"magazin online scule electrice": {
-"kelime": "magazin online scule electrice",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"scule ieftine": {
-"kelime": "scule ieftine",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"scule ieftine.ro": {
-"kelime": "scule ieftine.ro",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"scule ieftine second hand": {
-"kelime": "scule ieftine second hand",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule ieftine si bune": {
-"kelime": "scule ieftine si bune",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"scule ieftine angro": {
-"kelime": "scule ieftine angro",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule ieftine uk": {
-"kelime": "scule ieftine uk",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"scule ieftine olx": {
-"kelime": "scule ieftine olx",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule ieftine dewalt": {
-"kelime": "scule ieftine dewalt",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule ieftine de pescuit": {
-"kelime": "scule ieftine de pescuit",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule ieftine romania": {
-"kelime": "scule ieftine romania",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"cel mai bun brand de scule": {
-"kelime": "cel mai bun brand de scule",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
+"decoratiuni craciun exterior jumbo": {
+"kelime": "decoratiuni craciun exterior jumbo",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
 "gorulme": 5,
 "niyet": [
 "genel"
@@ -2432,493 +307,19 @@
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"scule pentru parchet": {
-"kelime": "scule pentru parchet",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule pentru lemn": {
-"kelime": "scule pentru lemn",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"scule pentru electricieni": {
-"kelime": "scule pentru electricieni",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule pentru tine": {
-"kelime": "scule pentru tine",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule pentru pescuit": {
-"kelime": "scule pentru pescuit",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule pentru montat parchet": {
-"kelime": "scule pentru montat parchet",
-"ilk": "2026-11-25",
-"son": "2026-11-27",
-"gorulme": 2,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule pentru rigips": {
-"kelime": "scule pentru rigips",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule pentru potcovit cai": {
-"kelime": "scule pentru potcovit cai",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule pentru copii": {
-"kelime": "scule pentru copii",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule pentru tencuit": {
-"kelime": "scule pentru tencuit",
-"ilk": "2026-11-25",
-"son": "2026-11-25",
-"gorulme": 1,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"ce scule se pot inchiria de la dedeman": {
-"kelime": "ce scule se pot inchiria de la dedeman",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"ce scule trebuie sa ai in masina": {
-"kelime": "ce scule trebuie sa ai in masina",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"ce scule trebuie sa ai in casa": {
-"kelime": "ce scule trebuie sa ai in casa",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"ce scule sunt la lidl": {
-"kelime": "ce scule sunt la lidl",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"ce scule ro": {
-"kelime": "ce scule ro",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"ce scule": {
-"kelime": "ce scule",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"ce scule iti trebuie pentru detailing auto": {
-"kelime": "ce scule iti trebuie pentru detailing auto",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"ce scule trebuie sa aiba un electrician": {
-"kelime": "ce scule trebuie sa aiba un electrician",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule ce inseamna": {
-"kelime": "scule ce inseamna",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"sculeanca ce sector": {
-"kelime": "sculeanca ce sector",
-"ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "yok",
-"urunumuz_var": false
-},
-"lacat cu cifru exterior": {
-"kelime": "lacat cu cifru exterior",
-"ilk": "2026-11-26",
-"son": "2026-11-27",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"lacat mic": {
-"kelime": "lacat mic",
-"ilk": "2026-11-26",
-"son": "2026-11-27",
-"gorulme": 2,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"lacat pentru container maritim": {
-"kelime": "lacat pentru container maritim",
-"ilk": "2026-11-26",
-"son": "2026-11-27",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule pentru tabla faltuita": {
-"kelime": "scule pentru tabla faltuita",
-"ilk": "2026-11-26",
-"son": "2026-11-28",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule pentru vulcanizare": {
-"kelime": "scule pentru vulcanizare",
-"ilk": "2026-11-26",
-"son": "2026-11-28",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule personalizate": {
-"kelime": "scule personalizate",
-"ilk": "2026-11-26",
-"son": "2026-11-28",
-"gorulme": 4,
-"niyet": [
-"ozel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"trusa scule personalizate": {
-"kelime": "trusa scule personalizate",
-"ilk": "2026-11-26",
-"son": "2026-11-28",
-"gorulme": 4,
-"niyet": [
-"ozel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"set scule personalizate": {
-"kelime": "set scule personalizate",
-"ilk": "2026-11-26",
-"son": "2026-11-28",
-"gorulme": 4,
-"niyet": [
-"ozel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule bucuresti": {
-"kelime": "scule bucuresti",
-"ilk": "2026-11-26",
-"son": "2026-11-28",
-"gorulme": 4,
-"niyet": [
-"yerel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"scule bucuresti ilfov": {
-"kelime": "scule bucuresti ilfov",
-"ilk": "2026-11-26",
-"son": "2026-11-28",
-"gorulme": 4,
-"niyet": [
-"yerel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"amanet scule bucuresti": {
-"kelime": "amanet scule bucuresti",
-"ilk": "2026-11-26",
-"son": "2026-11-28",
-"gorulme": 4,
-"niyet": [
-"yerel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"magazin scule bucuresti": {
-"kelime": "magazin scule bucuresti",
-"ilk": "2026-11-26",
-"son": "2026-11-28",
-"gorulme": 4,
-"niyet": [
-"satin_alma",
-"yerel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"inchiriez scule bucuresti ilfov": {
-"kelime": "inchiriez scule bucuresti ilfov",
-"ilk": "2026-11-26",
-"son": "2026-11-28",
-"gorulme": 4,
-"niyet": [
-"yerel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"inchirieri scule bucuresti": {
-"kelime": "inchirieri scule bucuresti",
-"ilk": "2026-11-26",
-"son": "2026-11-28",
-"gorulme": 4,
-"niyet": [
-"yerel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule bgs bucuresti": {
-"kelime": "scule bgs bucuresti",
-"ilk": "2026-11-26",
-"son": "2026-11-28",
-"gorulme": 4,
-"niyet": [
-"yerel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule auto bucuresti": {
-"kelime": "scule auto bucuresti",
-"ilk": "2026-11-26",
-"son": "2026-11-28",
-"gorulme": 4,
-"niyet": [
-"yerel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"inchiriez scule bucuresti ilfov ro": {
-"kelime": "inchiriez scule bucuresti ilfov ro",
-"ilk": "2026-11-26",
-"son": "2026-11-28",
-"gorulme": 4,
-"niyet": [
-"yerel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"scule yato bucuresti": {
-"kelime": "scule yato bucuresti",
-"ilk": "2026-11-26",
-"son": "2026-11-28",
-"gorulme": 4,
-"niyet": [
-"yerel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"materiale instalatii sanitare": {
-"kelime": "materiale instalatii sanitare",
-"ilk": "2026-11-26",
-"son": "2026-11-29",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"materiale instalatii sanitare dedeman": {
-"kelime": "materiale instalatii sanitare dedeman",
-"ilk": "2026-11-26",
-"son": "2026-11-29",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"depozit materiale instalatii sanitare": {
-"kelime": "depozit materiale instalatii sanitare",
-"ilk": "2026-11-26",
-"son": "2026-11-29",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"cod cpv materiale instalatii sanitare": {
-"kelime": "cod cpv materiale instalatii sanitare",
-"ilk": "2026-11-26",
-"son": "2026-11-29",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"materiale pentru instalatii sanitare": {
-"kelime": "materiale pentru instalatii sanitare",
-"ilk": "2026-11-26",
-"son": "2026-11-29",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"sculeni": {
-"kelime": "sculeni",
+"decoratiuni craciun sinsay": {
+"kelime": "decoratiuni craciun sinsay",
 "ilk": "2026-11-27",
 "son": "2026-11-27",
 "gorulme": 1,
 "niyet": [
 "genel"
 ],
-"urun_eslesmesi": "yok",
+"urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"feronerie pentru ferestre din lemn": {
-"kelime": "feronerie pentru ferestre din lemn",
+"decoratiuni craciun pepco": {
+"kelime": "decoratiuni craciun pepco",
 "ilk": "2026-11-27",
 "son": "2026-11-30",
 "gorulme": 5,
@@ -2928,87 +329,319 @@
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"scule auto": {
-"kelime": "scule auto",
+"decoratiuni craciun jysk": {
+"kelime": "decoratiuni craciun jysk",
 "ilk": "2026-11-27",
-"son": "2026-11-28",
-"gorulme": 2,
+"son": "2026-11-30",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"accesorii instalatii termice": {
-"kelime": "accesorii instalatii termice",
+"decoratiuni craciun dedeman": {
+"kelime": "decoratiuni craciun dedeman",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni craciun pret": {
+"kelime": "decoratiuni craciun pret",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
+"gorulme": 5,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni craciun en gros": {
+"kelime": "decoratiuni craciun en gros",
+"ilk": "2026-11-27",
+"son": "2026-12-11",
+"gorulme": 9,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni craciun online": {
+"kelime": "decoratiuni craciun online",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
+"gorulme": 5,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni craciun ieftine online": {
+"kelime": "decoratiuni craciun ieftine online",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
+"gorulme": 5,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni craciun bazar online": {
+"kelime": "decoratiuni craciun bazar online",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
+"gorulme": 5,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun jumbo online": {
+"kelime": "decoratiuni craciun jumbo online",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
+"gorulme": 5,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun ieftine jumbo": {
+"kelime": "decoratiuni craciun ieftine jumbo",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
+"gorulme": 5,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun ieftine pepco": {
+"kelime": "decoratiuni craciun ieftine pepco",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
+"gorulme": 5,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun exterior ieftine": {
+"kelime": "decoratiuni craciun exterior ieftine",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
+"gorulme": 5,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni brad craciun ieftine": {
+"kelime": "decoratiuni brad craciun ieftine",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
+"gorulme": 5,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni craciun pentru exterior": {
+"kelime": "decoratiuni craciun pentru exterior",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun pentru geam": {
+"kelime": "decoratiuni craciun pentru geam",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni craciun pentru brad": {
+"kelime": "decoratiuni craciun pentru brad",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni craciun pentru masa": {
+"kelime": "decoratiuni craciun pentru masa",
+"ilk": "2026-11-27",
+"son": "2026-12-10",
+"gorulme": 9,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun pentru gradina": {
+"kelime": "decoratiuni craciun pentru gradina",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun pentru curte": {
+"kelime": "decoratiuni craciun pentru curte",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun pentru usa": {
+"kelime": "decoratiuni craciun pentru usa",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun pentru casa": {
+"kelime": "decoratiuni craciun pentru casa",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun pentru copii": {
+"kelime": "decoratiuni craciun pentru copii",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun pentru geamuri": {
+"kelime": "decoratiuni craciun pentru geamuri",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni craciun exterior dedeman": {
+"kelime": "decoratiuni craciun exterior dedeman",
+"ilk": "2026-11-27",
+"son": "2026-11-30",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni craciun personalizate": {
+"kelime": "decoratiuni craciun personalizate",
 "ilk": "2026-11-28",
-"son": "2026-12-09",
-"gorulme": 8,
+"son": "2026-11-30",
+"gorulme": 3,
 "niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"baterii sanitare": {
-"kelime": "baterii sanitare",
-"ilk": "2026-11-30",
-"son": "2026-12-11",
-"gorulme": 6,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"baterii sanitare lux": {
-"kelime": "baterii sanitare lux",
-"ilk": "2026-11-30",
-"son": "2026-12-11",
-"gorulme": 6,
-"niyet": [
-"genel"
+"ozel"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"baterii sanitare grohe": {
-"kelime": "baterii sanitare grohe",
-"ilk": "2026-11-30",
-"son": "2026-12-11",
-"gorulme": 6,
+"decoratiuni craciun bucuresti": {
+"kelime": "decoratiuni craciun bucuresti",
+"ilk": "2026-11-28",
+"son": "2026-11-30",
+"gorulme": 3,
 "niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"baterii sanitare dedeman": {
-"kelime": "baterii sanitare dedeman",
-"ilk": "2026-11-30",
-"son": "2026-12-11",
-"gorulme": 6,
-"niyet": [
-"genel"
+"yerel"
 ],
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
 },
-"baterii sanitare aurii": {
-"kelime": "baterii sanitare aurii",
-"ilk": "2026-11-30",
-"son": "2026-12-03",
-"gorulme": 4,
+"decoratiuni craciun bucuresti 2025": {
+"kelime": "decoratiuni craciun bucuresti 2025",
+"ilk": "2026-11-28",
+"son": "2026-11-30",
+"gorulme": 3,
 "niyet": [
-"genel"
+"yerel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"magazin decoratiuni craciun bucuresti": {
+"kelime": "magazin decoratiuni craciun bucuresti",
+"ilk": "2026-11-28",
+"son": "2026-11-30",
+"gorulme": 3,
+"niyet": [
+"satin_alma",
+"yerel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"top decoratiuni craciun bucuresti": {
+"kelime": "top decoratiuni craciun bucuresti",
+"ilk": "2026-11-28",
+"son": "2026-11-30",
+"gorulme": 3,
+"niyet": [
+"yerel"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"baterii sanitare de calitate": {
-"kelime": "baterii sanitare de calitate",
-"ilk": "2026-11-30",
-"son": "2026-12-03",
+"globuri craciun": {
+"kelime": "globuri craciun",
+"ilk": "2026-11-28",
+"son": "2026-12-01",
 "gorulme": 4,
 "niyet": [
 "genel"
@@ -3016,21 +649,10 @@
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
 },
-"baterii sanitare baie": {
-"kelime": "baterii sanitare baie",
-"ilk": "2026-11-30",
-"son": "2026-12-03",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"baterii sanitare ferro": {
-"kelime": "baterii sanitare ferro",
-"ilk": "2026-11-30",
-"son": "2026-12-03",
+"globuri craciun jumbo": {
+"kelime": "globuri craciun jumbo",
+"ilk": "2026-11-28",
+"son": "2026-12-01",
 "gorulme": 4,
 "niyet": [
 "genel"
@@ -3038,21 +660,10 @@
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"baterii sanitare lux ro": {
-"kelime": "baterii sanitare lux ro",
-"ilk": "2026-11-30",
-"son": "2026-12-03",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"baterii sanitare bucatarie": {
-"kelime": "baterii sanitare bucatarie",
-"ilk": "2026-11-30",
-"son": "2026-12-03",
+"globuri craciun mari": {
+"kelime": "globuri craciun mari",
+"ilk": "2026-11-28",
+"son": "2026-12-01",
 "gorulme": 4,
 "niyet": [
 "genel"
@@ -3060,10 +671,87 @@
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
 },
-"baterii sanitare ieftine": {
-"kelime": "baterii sanitare ieftine",
-"ilk": "2026-11-30",
-"son": "2026-12-03",
+"globuri craciun personalizate": {
+"kelime": "globuri craciun personalizate",
+"ilk": "2026-11-28",
+"son": "2026-12-01",
+"gorulme": 4,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"globuri craciun mobexpert": {
+"kelime": "globuri craciun mobexpert",
+"ilk": "2026-11-28",
+"son": "2026-12-01",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"globuri craciun sticla": {
+"kelime": "globuri craciun sticla",
+"ilk": "2026-11-28",
+"son": "2026-12-01",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"globuri craciun vintage": {
+"kelime": "globuri craciun vintage",
+"ilk": "2026-11-28",
+"son": "2026-12-01",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"globuri craciun pepco": {
+"kelime": "globuri craciun pepco",
+"ilk": "2026-11-28",
+"son": "2026-11-30",
+"gorulme": 3,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"globuri craciun auchan": {
+"kelime": "globuri craciun auchan",
+"ilk": "2026-11-28",
+"son": "2026-11-30",
+"gorulme": 3,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"globuri craciun bordo": {
+"kelime": "globuri craciun bordo",
+"ilk": "2026-11-28",
+"son": "2026-12-01",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"globuri de craciun en gros": {
+"kelime": "globuri de craciun en gros",
+"ilk": "2026-11-28",
+"son": "2026-12-01",
 "gorulme": 4,
 "niyet": [
 "satin_alma"
@@ -3071,10 +759,43 @@
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
 },
-"sisteme fixare panouri fotovoltaice": {
-"kelime": "sisteme fixare panouri fotovoltaice",
-"ilk": "2026-12-01",
-"son": "2026-12-04",
+"globuri craciun ieftine": {
+"kelime": "globuri craciun ieftine",
+"ilk": "2026-11-28",
+"son": "2026-12-01",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"set globuri craciun ieftine": {
+"kelime": "set globuri craciun ieftine",
+"ilk": "2026-11-28",
+"son": "2026-12-01",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"globuri pentru craciun": {
+"kelime": "globuri pentru crăciun",
+"ilk": "2026-11-28",
+"son": "2026-12-01",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"globuri de craciun pentru copii": {
+"kelime": "globuri de craciun pentru copii",
+"ilk": "2026-11-28",
+"son": "2026-12-01",
 "gorulme": 4,
 "niyet": [
 "genel"
@@ -3082,8 +803,526 @@
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"sisteme fixare": {
-"kelime": "sisteme fixare",
+"globuri de craciun pentru exterior": {
+"kelime": "globuri de craciun pentru exterior",
+"ilk": "2026-11-28",
+"son": "2026-12-01",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"globuri de craciun pentru pictat": {
+"kelime": "globuri de craciun pentru pictat",
+"ilk": "2026-11-28",
+"son": "2026-12-01",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"globuri de craciun personalizate cu nume": {
+"kelime": "globuri de craciun personalizate cu nume",
+"ilk": "2026-11-29",
+"son": "2026-12-01",
+"gorulme": 3,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"globuri de craciun personalizate cu poza": {
+"kelime": "globuri de craciun personalizate cu poza",
+"ilk": "2026-11-29",
+"son": "2026-12-01",
+"gorulme": 3,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou": {
+"kelime": "pungi cadou",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pungi cadou jumbo": {
+"kelime": "pungi cadou jumbo",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou mici": {
+"kelime": "pungi cadou mici",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pungi cadou pepco": {
+"kelime": "pungi cadou pepco",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou craciun": {
+"kelime": "pungi cadou craciun",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pungi cadou ieftine": {
+"kelime": "pungi cadou ieftine",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pungi cadou plastic": {
+"kelime": "pungi cadou plastic",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou personalizate": {
+"kelime": "pungi cadou personalizate",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou copii": {
+"kelime": "pungi cadou copii",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou mos nicolae": {
+"kelime": "pungi cadou mos nicolae",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou pret": {
+"kelime": "pungi cadou pret",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pungi cadou pepco pret": {
+"kelime": "pungi cadou pepco pret",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou en gros": {
+"kelime": "pungi cadou en gros",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pungi cadou bazarul online": {
+"kelime": "pungi cadou bazarul online",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou mici ieftine": {
+"kelime": "pungi cadou mici ieftine",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pungi cadou vin ieftine": {
+"kelime": "pungi cadou vin ieftine",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pungi cadou nunta ieftine": {
+"kelime": "pungi cadou nunta ieftine",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou craciun ieftine": {
+"kelime": "pungi cadou craciun ieftine",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pungi cadou pentru flori": {
+"kelime": "pungi cadou pentru flori",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pungi cadou pentru sticle": {
+"kelime": "pungi cadou pentru sticle",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pungi cadou pentru copii": {
+"kelime": "pungi cadou pentru copii",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou pentru nunta": {
+"kelime": "pungi cadou pentru nunta",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou pentru vin": {
+"kelime": "pungi cadou pentru vin",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pungi cadou pentru botez": {
+"kelime": "pungi cadou pentru botez",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi pentru cadou": {
+"kelime": "pungi pentru cadou",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pungi mici pentru cadou": {
+"kelime": "pungi mici pentru cadou",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pungi transparente pentru cadou": {
+"kelime": "pungi transparente pentru cadou",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pungi de hartie pentru cadou": {
+"kelime": "pungi de hartie pentru cadou",
+"ilk": "2026-11-29",
+"son": "2026-12-11",
+"gorulme": 5,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pungi cadou personalizate cu nume": {
+"kelime": "pungi cadou personalizate cu nume",
+"ilk": "2026-11-30",
+"son": "2026-12-02",
+"gorulme": 3,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou personalizate cluj": {
+"kelime": "pungi cadou personalizate cluj",
+"ilk": "2026-11-30",
+"son": "2026-12-02",
+"gorulme": 3,
+"niyet": [
+"yerel",
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou nunta personalizate": {
+"kelime": "pungi cadou nunta personalizate",
+"ilk": "2026-11-30",
+"son": "2026-12-02",
+"gorulme": 3,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi hartie cadou personalizate": {
+"kelime": "pungi hartie cadou personalizate",
+"ilk": "2026-11-30",
+"son": "2026-12-02",
+"gorulme": 3,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou bucuresti": {
+"kelime": "pungi cadou bucuresti",
+"ilk": "2026-11-30",
+"son": "2026-12-02",
+"gorulme": 3,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ambalaje cadouri": {
+"kelime": "ambalaje cadouri",
+"ilk": "2026-11-30",
+"son": "2026-12-03",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ambalaje cadouri craciun": {
+"kelime": "ambalaje cadouri craciun",
+"ilk": "2026-11-30",
+"son": "2026-12-03",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ambalaje cadouri transparente": {
+"kelime": "ambalaje cadouri transparente",
+"ilk": "2026-11-30",
+"son": "2026-12-03",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ambalaje cadou pepco": {
+"kelime": "ambalaje cadou pepco",
+"ilk": "2026-11-30",
+"son": "2026-12-03",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cadou ambalaje gerovital": {
+"kelime": "cadou ambalaje gerovital",
+"ilk": "2026-11-30",
+"son": "2026-12-03",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cadou ambalaje farmec": {
+"kelime": "cadou ambalaje farmec",
+"ilk": "2026-11-30",
+"son": "2026-12-03",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ambalaje cutii cadou": {
+"kelime": "ambalaje cutii cadou",
+"ilk": "2026-11-30",
+"son": "2026-12-03",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ambalaje pentru cadou": {
+"kelime": "ambalaje pentru cadou",
+"ilk": "2026-11-30",
+"son": "2026-12-03",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"globuri craciun burgundy": {
+"kelime": "globuri craciun burgundy",
+"ilk": "2026-12-01",
+"son": "2026-12-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"globuri craciun rosii": {
+"kelime": "globuri craciun rosii",
+"ilk": "2026-12-01",
+"son": "2026-12-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane": {
+"kelime": "baloane",
 "ilk": "2026-12-01",
 "son": "2026-12-04",
 "gorulme": 4,
@@ -3093,8 +1332,52 @@
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
 },
-"sisteme fixare lemn": {
-"kelime": "sisteme fixare lemn",
+"baloane cu heliu": {
+"kelime": "baloane cu heliu",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane personalizate": {
+"kelime": "baloane personalizate",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane wow": {
+"kelime": "baloane wow",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane aniversare": {
+"kelime": "baloane aniversare",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane jumbo": {
+"kelime": "baloane jumbo",
 "ilk": "2026-12-01",
 "son": "2026-12-04",
 "gorulme": 4,
@@ -3104,52 +1387,19 @@
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
 },
-"sisteme fixare tevi": {
-"kelime": "sisteme fixare tevi",
+"baloane de poveste": {
+"kelime": "baloane de poveste",
 "ilk": "2026-12-01",
-"son": "2026-12-04",
-"gorulme": 4,
+"son": "2026-12-03",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"sisteme fixare panouri solare": {
-"kelime": "sisteme fixare panouri solare",
-"ilk": "2026-12-01",
-"son": "2026-12-04",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"sisteme fixare rigips": {
-"kelime": "sisteme fixare rigips",
-"ilk": "2026-12-01",
-"son": "2026-12-04",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"sisteme fixare cabluri": {
-"kelime": "sisteme fixare cabluri",
-"ilk": "2026-12-01",
-"son": "2026-12-04",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"sisteme fixare mobila": {
-"kelime": "sisteme fixare mobila",
+"baloane pentru arcada": {
+"kelime": "baloane pentru arcada",
 "ilk": "2026-12-01",
 "son": "2026-12-04",
 "gorulme": 4,
@@ -3159,8 +1409,19 @@
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
 },
-"sisteme fixare sticla": {
-"kelime": "sisteme fixare sticla",
+"baloane petrecere": {
+"kelime": "baloane petrecere",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane de sapun": {
+"kelime": "baloane de sapun",
 "ilk": "2026-12-01",
 "son": "2026-12-04",
 "gorulme": 4,
@@ -3170,8 +1431,339 @@
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"sisteme fixare folie solar": {
-"kelime": "sisteme fixare folie solar",
+"baloane pret": {
+"kelime": "baloane pret",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane pret md": {
+"kelime": "baloane pret md",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pret baloane cu heliu": {
+"kelime": "pret baloane cu heliu",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pret baloane heliu": {
+"kelime": "pret baloane heliu",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pret baloane cu fum": {
+"kelime": "pret baloane cu fum",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pret baloane explozive": {
+"kelime": "pret baloane explozive",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pret baloane pentru petrecere": {
+"kelime": "pret baloane pentru petrecere",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"arcada baloane pret": {
+"kelime": "arcada baloane pret",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane jumbo pret": {
+"kelime": "baloane jumbo pret",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ghirlanda baloane pret": {
+"kelime": "ghirlanda baloane pret",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane en-gros": {
+"kelime": "baloane en-gros",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane folie en gros": {
+"kelime": "baloane folie en gros",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane vesele online": {
+"kelime": "baloane vesele online",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"curs baloane online": {
+"kelime": "curs baloane online",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane vesele online recenzii": {
+"kelime": "baloane vesele online recenzii",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane ieftine online": {
+"kelime": "baloane ieftine online",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"comanda baloane online": {
+"kelime": "comanda baloane online",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane bazarul online": {
+"kelime": "baloane bazarul online",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"jumbo online baloane": {
+"kelime": "jumbo online baloane",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"jocuri online baloane": {
+"kelime": "jocuri online baloane",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu online": {
+"kelime": "baloane cu heliu online",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane ieftine": {
+"kelime": "baloane ieftine",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane ieftine de vanzare": {
+"kelime": "baloane ieftine de vanzare",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane ieftine chisinau": {
+"kelime": "baloane ieftine chisinau",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane ieftine bucuresti": {
+"kelime": "baloane ieftine bucuresti",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma",
+"yerel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane latex ieftine": {
+"kelime": "baloane latex ieftine",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane heliu ieftine": {
+"kelime": "baloane heliu ieftine",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"set baloane ieftine": {
+"kelime": "set baloane ieftine",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"arcada baloane ieftine": {
+"kelime": "arcada baloane ieftine",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane aniversare ieftine": {
+"kelime": "baloane aniversare ieftine",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane pentru heliu": {
+"kelime": "baloane pentru heliu",
 "ilk": "2026-12-01",
 "son": "2026-12-04",
 "gorulme": 4,
@@ -3181,8 +1773,421 @@
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"fiting alama": {
-"kelime": "fiting alama",
+"baloane pentru copii": {
+"kelime": "baloane pentru copii",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane pentru botez": {
+"kelime": "baloane pentru botez",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane pentru majorat": {
+"kelime": "baloane pentru majorat",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane pentru gender reveal": {
+"kelime": "baloane pentru gender reveal",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane pentru nou nascuti": {
+"kelime": "baloane pentru nou nascuti",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane pentru petrecere": {
+"kelime": "baloane pentru petrecere",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane pentru brad": {
+"kelime": "baloane pentru brad",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane pentru petrecere copii": {
+"kelime": "baloane pentru petrecere copii",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ce baloane se pot umfla cu heliu": {
+"kelime": "ce baloane se pot umfla cu heliu",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ce sunt baloanele": {
+"kelime": "ce sunt baloanele",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ce sunt baloanele drog": {
+"kelime": "ce sunt baloanele drog",
+"ilk": "2026-12-01",
+"son": "2026-12-01",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ce contin baloanele din club": {
+"kelime": "ce contin baloanele din club",
+"ilk": "2026-12-01",
+"son": "2026-12-04",
+"gorulme": 4,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou transparente": {
+"kelime": "pungi cadou transparente",
+"ilk": "2026-12-02",
+"son": "2026-12-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"unde gasesc baloane cu heliu": {
+"kelime": "unde gasesc baloane cu heliu",
+"ilk": "2026-12-02",
+"son": "2026-12-04",
+"gorulme": 3,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"unde gasesc baloane": {
+"kelime": "unde gasesc baloane",
+"ilk": "2026-12-02",
+"son": "2026-12-04",
+"gorulme": 3,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"unde gasesc baloane cu heliu in bucuresti": {
+"kelime": "unde gasesc baloane cu heliu in bucuresti",
+"ilk": "2026-12-02",
+"son": "2026-12-04",
+"gorulme": 3,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"unde se gasesc baloane cu heliu": {
+"kelime": "unde se găsesc baloane cu heliu",
+"ilk": "2026-12-02",
+"son": "2026-12-04",
+"gorulme": 3,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"unde gasesc heliu pentru baloane": {
+"kelime": "unde gasesc heliu pentru baloane",
+"ilk": "2026-12-02",
+"son": "2026-12-04",
+"gorulme": 3,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane personalizate cu nume": {
+"kelime": "baloane personalizate cu nume",
+"ilk": "2026-12-02",
+"son": "2026-12-04",
+"gorulme": 3,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane personalizate cu logo": {
+"kelime": "baloane personalizate cu logo",
+"ilk": "2026-12-02",
+"son": "2026-12-04",
+"gorulme": 3,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane personalizate cu heliu": {
+"kelime": "baloane personalizate cu heliu",
+"ilk": "2026-12-02",
+"son": "2026-12-04",
+"gorulme": 3,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane personalizate constanta": {
+"kelime": "baloane personalizate constanta",
+"ilk": "2026-12-02",
+"son": "2026-12-03",
+"gorulme": 2,
+"niyet": [
+"yerel",
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane personalizate cluj": {
+"kelime": "baloane personalizate cluj",
+"ilk": "2026-12-02",
+"son": "2026-12-04",
+"gorulme": 3,
+"niyet": [
+"yerel",
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane personalizate ploiesti": {
+"kelime": "baloane personalizate ploiesti",
+"ilk": "2026-12-02",
+"son": "2026-12-03",
+"gorulme": 2,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane personalizate brasov": {
+"kelime": "baloane personalizate brasov",
+"ilk": "2026-12-02",
+"son": "2026-12-04",
+"gorulme": 3,
+"niyet": [
+"yerel",
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane personalizate iasi": {
+"kelime": "baloane personalizate iasi",
+"ilk": "2026-12-02",
+"son": "2026-12-04",
+"gorulme": 3,
+"niyet": [
+"yerel",
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane personalizate cu poza": {
+"kelime": "baloane personalizate cu poza",
+"ilk": "2026-12-02",
+"son": "2026-12-04",
+"gorulme": 3,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane bucuresti": {
+"kelime": "baloane bucuresti",
+"ilk": "2026-12-02",
+"son": "2026-12-04",
+"gorulme": 3,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane bucuresti chisinau": {
+"kelime": "baloane bucuresti chisinau",
+"ilk": "2026-12-02",
+"son": "2026-12-04",
+"gorulme": 3,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane bucurestii noi": {
+"kelime": "baloane bucurestii noi",
+"ilk": "2026-12-02",
+"son": "2026-12-04",
+"gorulme": 3,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane bucuresti ro": {
+"kelime": "baloane bucuresti ro",
+"ilk": "2026-12-02",
+"son": "2026-12-04",
+"gorulme": 3,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane bucuresti strada": {
+"kelime": "baloane bucuresti strada",
+"ilk": "2026-12-02",
+"son": "2026-12-04",
+"gorulme": 3,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"bucuresti baloane heliu": {
+"kelime": "bucuresti baloane heliu",
+"ilk": "2026-12-02",
+"son": "2026-12-04",
+"gorulme": 3,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"magazin baloane bucuresti": {
+"kelime": "magazin baloane bucuresti",
+"ilk": "2026-12-02",
+"son": "2026-12-04",
+"gorulme": 3,
+"niyet": [
+"satin_alma",
+"yerel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane str bucuresti": {
+"kelime": "baloane str bucuresti",
+"ilk": "2026-12-02",
+"son": "2026-12-04",
+"gorulme": 3,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane personalizate bucuresti": {
+"kelime": "baloane personalizate bucuresti",
+"ilk": "2026-12-02",
+"son": "2026-12-04",
+"gorulme": 3,
+"niyet": [
+"yerel",
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"aranjamente baloane bucuresti": {
+"kelime": "aranjamente baloane bucuresti",
+"ilk": "2026-12-02",
+"son": "2026-12-04",
+"gorulme": 3,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"lumanari tort": {
+"kelime": "lumanari tort",
 "ilk": "2026-12-02",
 "son": "2026-12-05",
 "gorulme": 4,
@@ -3192,19 +2197,812 @@
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
 },
-"elemente asamblare lemn": {
-"kelime": "elemente asamblare lemn",
+"lumanari tort spirala": {
+"kelime": "lumanari tort spirala",
+"ilk": "2026-12-02",
+"son": "2026-12-05",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari tort jumbo": {
+"kelime": "lumanari tort jumbo",
+"ilk": "2026-12-02",
+"son": "2026-12-05",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari tort cifre": {
+"kelime": "lumanari tort cifre",
+"ilk": "2026-12-02",
+"son": "2026-12-05",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"lumanari tort pepco": {
+"kelime": "lumanari tort pepco",
+"ilk": "2026-12-02",
+"son": "2026-12-05",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari tort carrefour": {
+"kelime": "lumanari tort carrefour",
+"ilk": "2026-12-02",
+"son": "2026-12-05",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari tort kaufland": {
+"kelime": "lumanari tort kaufland",
+"ilk": "2026-12-02",
+"son": "2026-12-05",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari tort ondulate": {
+"kelime": "lumanari tort ondulate",
+"ilk": "2026-12-02",
+"son": "2026-12-05",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari tort aurii": {
+"kelime": "lumanari tort aurii",
+"ilk": "2026-12-02",
+"son": "2026-12-05",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"lumanari tort dm": {
+"kelime": "lumanari tort dm",
+"ilk": "2026-12-02",
+"son": "2026-12-05",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"lumanari tort pret": {
+"kelime": "lumanari tort pret",
+"ilk": "2026-12-02",
+"son": "2026-12-05",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"lumanari pentru tort": {
+"kelime": "lumanari pentru tort",
+"ilk": "2026-12-02",
+"son": "2026-12-05",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"lumanari pentru tort chisinau": {
+"kelime": "lumanari pentru tort chisinau",
+"ilk": "2026-12-02",
+"son": "2026-12-05",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari pentru tort care nu se sting": {
+"kelime": "lumanari pentru tort care nu se sting",
+"ilk": "2026-12-02",
+"son": "2026-12-05",
+"gorulme": 4,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari pentru tort md": {
+"kelime": "lumanari pentru tort md",
+"ilk": "2026-12-02",
+"son": "2026-12-05",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"lumanari pentru tort cifre": {
+"kelime": "lumanari pentru tort cifre",
+"ilk": "2026-12-02",
+"son": "2026-12-05",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"lumanari pentru tort spiralate": {
+"kelime": "lumanari pentru tort spiralate",
+"ilk": "2026-12-02",
+"son": "2026-12-05",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"lumanari pentru tort linella": {
+"kelime": "lumanari pentru tort linella",
+"ilk": "2026-12-02",
+"son": "2026-12-05",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari pentru tort pepco": {
+"kelime": "lumanari pentru tort pepco",
+"ilk": "2026-12-02",
+"son": "2026-12-05",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari pentru tort ondulate": {
+"kelime": "lumanari pentru tort ondulate",
+"ilk": "2026-12-02",
+"son": "2026-12-05",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari pentru tort nunta": {
+"kelime": "lumanari pentru tort nunta",
+"ilk": "2026-12-02",
+"son": "2026-12-05",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari tort personalizate": {
+"kelime": "lumanari tort personalizate",
+"ilk": "2026-12-03",
+"son": "2026-12-05",
+"gorulme": 3,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari tort bucuresti": {
+"kelime": "lumanari tort bucuresti",
+"ilk": "2026-12-03",
+"son": "2026-12-05",
+"gorulme": 3,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni petrecere": {
+"kelime": "decoratiuni petrecere",
+"ilk": "2026-12-03",
+"son": "2026-12-06",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni petrecere copii": {
+"kelime": "decoratiuni petrecere copii",
+"ilk": "2026-12-03",
+"son": "2026-12-06",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni petrecere 1 an": {
+"kelime": "decoratiuni petrecere 1 an",
+"ilk": "2026-12-03",
+"son": "2026-12-06",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni petrecere stitch": {
+"kelime": "decoratiuni petrecere stitch",
+"ilk": "2026-12-03",
+"son": "2026-12-06",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni petrecere adulti": {
+"kelime": "decoratiuni petrecere adulti",
+"ilk": "2026-12-03",
+"son": "2026-12-06",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni petrecere 50 ani": {
+"kelime": "decoratiuni petrecere 50 ani",
+"ilk": "2026-12-03",
+"son": "2026-12-06",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni petrecere 40 ani": {
+"kelime": "decoratiuni petrecere 40 ani",
+"ilk": "2026-12-03",
+"son": "2026-12-06",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni petrecere spiderman": {
+"kelime": "decoratiuni petrecere spiderman",
+"ilk": "2026-12-03",
+"son": "2026-12-06",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni petrecere minecraft": {
+"kelime": "decoratiuni petrecere minecraft",
+"ilk": "2026-12-03",
+"son": "2026-12-06",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni petrecere jumbo": {
+"kelime": "decoratiuni petrecere jumbo",
+"ilk": "2026-12-03",
+"son": "2026-12-06",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni petrecere ieftine": {
+"kelime": "decoratiuni petrecere ieftine",
+"ilk": "2026-12-03",
+"son": "2026-12-06",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni pentru petrecere": {
+"kelime": "decoratiuni pentru petrecere",
+"ilk": "2026-12-03",
+"son": "2026-12-06",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane patrula catelusilor": {
+"kelime": "baloane patrula catelusilor",
+"ilk": "2026-12-04",
+"son": "2026-12-04",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane kalisan": {
+"kelime": "baloane kalisan",
+"ilk": "2026-12-04",
+"son": "2026-12-04",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane personalizate 18 ani": {
+"kelime": "baloane personalizate 18 ani",
+"ilk": "2026-12-04",
+"son": "2026-12-04",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni petrecere personalizate": {
+"kelime": "decoratiuni petrecere personalizate",
+"ilk": "2026-12-04",
+"son": "2026-12-06",
+"gorulme": 3,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni.petrecere bucuresti": {
+"kelime": "decoratiuni.petrecere bucuresti",
+"ilk": "2026-12-04",
+"son": "2026-12-06",
+"gorulme": 3,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"magazin decoratiuni petrecere bucuresti": {
+"kelime": "magazin decoratiuni petrecere bucuresti",
+"ilk": "2026-12-04",
+"son": "2026-12-06",
+"gorulme": 3,
+"niyet": [
+"satin_alma",
+"yerel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"instalatie craciun exterior": {
+"kelime": "instalatie craciun exterior",
+"ilk": "2026-12-04",
+"son": "2026-12-07",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"instalatie craciun": {
+"kelime": "instalatie craciun",
+"ilk": "2026-12-04",
+"son": "2026-12-07",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"instalatie craciun exterior franjuri": {
+"kelime": "instalatie craciun exterior franjuri",
+"ilk": "2026-12-04",
+"son": "2026-12-07",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"instalatie craciun exterior 200 m": {
+"kelime": "instalatie craciun exterior 200 m",
+"ilk": "2026-12-04",
+"son": "2026-12-07",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"instalatie craciun exterior 100m": {
+"kelime": "instalatie craciun exterior 100m",
+"ilk": "2026-12-04",
+"son": "2026-12-07",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"instalatie craciun interior": {
+"kelime": "instalatie craciun interior",
+"ilk": "2026-12-04",
+"son": "2026-12-07",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"instalatie craciun exterior turturi": {
+"kelime": "instalatie craciun exterior turturi",
+"ilk": "2026-12-04",
+"son": "2026-12-07",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"instalatie craciun exterior 50 m": {
+"kelime": "instalatie craciun exterior 50 m",
+"ilk": "2026-12-04",
+"son": "2026-12-07",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"instalatie craciun solara": {
+"kelime": "instalatie craciun solara",
+"ilk": "2026-12-04",
+"son": "2026-12-07",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"instalatie craciun exterior solara": {
+"kelime": "instalatie craciun exterior solara",
+"ilk": "2026-12-04",
+"son": "2026-12-07",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pret instalatie craciun": {
+"kelime": "pret instalatie craciun",
+"ilk": "2026-12-04",
+"son": "2026-12-07",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"instalatie craciun fir gros": {
+"kelime": "instalatie craciun fir gros",
+"ilk": "2026-12-04",
+"son": "2026-12-07",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"instalatie craciun pentru geam": {
+"kelime": "instalatie craciun pentru geam",
+"ilk": "2026-12-04",
+"son": "2026-12-07",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"instalatie craciun pentru masina": {
+"kelime": "instalatie craciun pentru masina",
+"ilk": "2026-12-04",
+"son": "2026-12-07",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"instalatie craciun pentru perdea": {
+"kelime": "instalatie craciun pentru perdea",
+"ilk": "2026-12-04",
+"son": "2026-12-07",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"instalatie craciun pentru copaci": {
+"kelime": "instalatie craciun pentru copaci",
+"ilk": "2026-12-04",
+"son": "2026-12-07",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"instalatie craciun pentru casa": {
+"kelime": "instalatie craciun pentru casa",
+"ilk": "2026-12-04",
+"son": "2026-12-07",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"instalatie craciun pentru exterior": {
+"kelime": "instalatie craciun pentru exterior",
+"ilk": "2026-12-04",
+"son": "2026-12-07",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"instalatie craciun pentru brad": {
+"kelime": "instalatie craciun pentru brad",
+"ilk": "2026-12-04",
+"son": "2026-12-07",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"instalatie pentru craciun": {
+"kelime": "instalatie pentru craciun",
+"ilk": "2026-12-04",
+"son": "2026-12-07",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"instalatie de craciun pentru balcon": {
+"kelime": "instalatie de craciun pentru balcon",
+"ilk": "2026-12-04",
+"son": "2026-12-07",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"instalatie de brad pentru craciun multicolora tip anii 90 vintage": {
+"kelime": "instalatie de brad pentru craciun multicolora tip anii 90 vintage",
+"ilk": "2026-12-04",
+"son": "2026-12-07",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"servetele craciun": {
+"kelime": "servetele craciun",
 "ilk": "2026-12-05",
 "son": "2026-12-08",
 "gorulme": 4,
 "niyet": [
 "genel"
 ],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
 },
-"accesorii instalatii sanitare": {
-"kelime": "accesorii instalatii sanitare",
+"servetele craciun jumbo": {
+"kelime": "servetele craciun jumbo",
+"ilk": "2026-12-05",
+"son": "2026-12-08",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"servetele craciun pepco": {
+"kelime": "servetele craciun pepco",
+"ilk": "2026-12-05",
+"son": "2026-12-08",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"impaturire servetele craciun": {
+"kelime": "impaturire servetele craciun",
+"ilk": "2026-12-05",
+"son": "2026-12-08",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"servetele decoupage craciun": {
+"kelime": "servetele decoupage craciun",
+"ilk": "2026-12-05",
+"son": "2026-12-08",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"servetele masa craciun": {
+"kelime": "servetele masa craciun",
+"ilk": "2026-12-05",
+"son": "2026-12-08",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"inele servetele craciun": {
+"kelime": "inele servetele craciun",
+"ilk": "2026-12-05",
+"son": "2026-12-08",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"modele servetele craciun": {
+"kelime": "modele servetele craciun",
+"ilk": "2026-12-05",
+"son": "2026-12-08",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"servetele decorative craciun": {
+"kelime": "servetele decorative craciun",
+"ilk": "2026-12-05",
+"son": "2026-12-08",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"suport servetele craciun": {
+"kelime": "suport servetele craciun",
+"ilk": "2026-12-05",
+"son": "2026-12-08",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"servetele pentru craciun": {
+"kelime": "servetele pentru craciun",
+"ilk": "2026-12-05",
+"son": "2026-12-08",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cadouri craciun": {
+"kelime": "cadouri craciun",
 "ilk": "2026-12-06",
 "son": "2026-12-09",
 "gorulme": 4,
@@ -3214,8 +3012,19 @@
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
 },
-"accesorii instalatii electrice": {
-"kelime": "accesorii instalatii electrice",
+"cadouri craciun familie": {
+"kelime": "cadouri craciun familie",
+"ilk": "2026-12-06",
+"son": "2026-12-09",
+"gorulme": 3,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cadouri craciun barbati": {
+"kelime": "cadouri craciun barbati",
 "ilk": "2026-12-06",
 "son": "2026-12-09",
 "gorulme": 4,
@@ -3225,30 +3034,8 @@
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"accesorii instalatii apa": {
-"kelime": "accesorii instalatii apa",
-"ilk": "2026-12-06",
-"son": "2026-12-09",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"accesorii instalatii": {
-"kelime": "accesorii instalatii",
-"ilk": "2026-12-06",
-"son": "2026-12-09",
-"gorulme": 4,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"accesorii instalatii craciun": {
-"kelime": "accesorii instalatii craciun",
+"cadouri craciun femei": {
+"kelime": "cadouri craciun femei",
 "ilk": "2026-12-06",
 "son": "2026-12-09",
 "gorulme": 4,
@@ -3258,505 +3045,54 @@
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"accesorii instalatii gaz": {
-"kelime": "accesorii instalatii gaz",
+"cadouri craciun copii": {
+"kelime": "cadouri craciun copii",
 "ilk": "2026-12-06",
 "son": "2026-12-09",
 "gorulme": 4,
 "niyet": [
 "genel"
 ],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"racorduri flexibile inox pentru apa": {
-"kelime": "racorduri flexibile inox pentru apa",
-"ilk": "2026-12-07",
-"son": "2026-12-11",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"racorduri flexibile apa": {
-"kelime": "racorduri flexibile apa",
-"ilk": "2026-12-07",
-"son": "2026-12-11",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"racorduri flexibile apa 1 2": {
-"kelime": "racorduri flexibile apa 1 2",
-"ilk": "2026-12-07",
-"son": "2026-12-11",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"racorduri flexibile apa dedeman": {
-"kelime": "racorduri flexibile apa dedeman",
-"ilk": "2026-12-07",
-"son": "2026-12-11",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"racorduri flexibile apa leroy merlin": {
-"kelime": "racorduri flexibile apa leroy merlin",
-"ilk": "2026-12-07",
-"son": "2026-12-11",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"racorduri flexibile apa 3 4": {
-"kelime": "racorduri flexibile apa 3 4",
-"ilk": "2026-12-07",
-"son": "2026-12-11",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"racorduri flexibile apa calda": {
-"kelime": "racorduri flexibile apa calda",
-"ilk": "2026-12-07",
-"son": "2026-12-11",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"racorduri flexibile apa lungi": {
-"kelime": "racorduri flexibile apa lungi",
-"ilk": "2026-12-07",
-"son": "2026-12-11",
-"gorulme": 5,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"robineti apa": {
-"kelime": "robineti apa",
-"ilk": "2026-12-08",
-"son": "2026-12-10",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"robineti apa dedeman": {
-"kelime": "robineti apa dedeman",
-"ilk": "2026-12-08",
-"son": "2026-12-10",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"robineti apa de calitate": {
-"kelime": "robineti apa de calitate",
-"ilk": "2026-12-08",
-"son": "2026-12-10",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"robineti apa calda si rece": {
-"kelime": "robineti apa calda si rece",
-"ilk": "2026-12-08",
-"son": "2026-12-10",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"robineti apa 1/2": {
-"kelime": "robineti apa 1/2",
-"ilk": "2026-12-08",
-"son": "2026-12-10",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"robineti aparat apa": {
-"kelime": "robineti aparat apa",
-"ilk": "2026-12-08",
-"son": "2026-12-10",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"robineti apa 1 2": {
-"kelime": "robineti apa 1 2",
-"ilk": "2026-12-08",
-"son": "2026-12-10",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"robineti apa leroy merlin": {
-"kelime": "robineti apa leroy merlin",
-"ilk": "2026-12-08",
-"son": "2026-12-10",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"robineti apa rece": {
-"kelime": "robineti apa rece",
-"ilk": "2026-12-08",
-"son": "2026-12-10",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"robineti apa giacomini": {
-"kelime": "robineti apa giacomini",
-"ilk": "2026-12-08",
-"son": "2026-12-10",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"pret robineti apa": {
-"kelime": "pret robineti apa",
-"ilk": "2026-12-08",
-"son": "2026-12-10",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"robineti pentru apa": {
-"kelime": "robineti pentru apa",
-"ilk": "2026-12-08",
-"son": "2026-12-10",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"robineti electrici pentru apa calda": {
-"kelime": "robineti electrici pentru apa calda",
-"ilk": "2026-12-08",
-"son": "2026-12-10",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"robinet calorifer": {
-"kelime": "robinet calorifer",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"robinet electric": {
-"kelime": "robinet electric",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"robinet termostatat": {
-"kelime": "robinet termostatat",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"robinet 1/2": {
-"kelime": "robinet 1/2",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"robinet calorifer cu termostat": {
-"kelime": "robinet calorifer cu termostat",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"robinet": {
-"kelime": "robinet",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"robinet delimano": {
-"kelime": "robinet delimano",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"robinet instant apa calda": {
-"kelime": "robinet instant apa calda",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"robinet 3/4": {
-"kelime": "robinet 3/4",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"robinet bucatarie": {
-"kelime": "robinet bucatarie",
-"ilk": "2026-12-09",
+"cadouri craciun educatoare": {
+"kelime": "cadouri craciun educatoare",
+"ilk": "2026-12-06",
 "son": "2026-12-09",
-"gorulme": 1,
+"gorulme": 4,
 "niyet": [
 "genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"robinet pret": {
-"kelime": "robinet pret",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"robinet pret md": {
-"kelime": "robinet pret md",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"pret robinet calorifer": {
-"kelime": "pret robinet calorifer",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"pret robinet termostatat calorifer": {
-"kelime": "pret robinet termostatat calorifer",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"pret robinet trecere 1 2": {
-"kelime": "pret robinet trecere 1 2",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"pret robinet trecere 3 4": {
-"kelime": "pret robinet trecere 3 4",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"pret robinet gaz 3 4": {
-"kelime": "pret robinet gaz 3 4",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"pret robinet 1 2": {
-"kelime": "pret robinet 1 2",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"pret robinet 3 4": {
-"kelime": "pret robinet 3 4",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"pret robinet coltar 1 2": {
-"kelime": "pret robinet coltar 1 2",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"robinet en gros": {
-"kelime": "robinet en gros",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"robinet gros debit 50cc": {
-"kelime": "robinet gros débit 50cc",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
+"cadouri craciun copii 4 ani": {
+"kelime": "cadouri craciun copii 4 ani",
+"ilk": "2026-12-06",
+"son": "2026-12-09",
+"gorulme": 4,
 "niyet": [
 "genel"
 ],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
 },
-"robinet gros debit": {
-"kelime": "robinet gros debit",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
+"cadouri craciun iubit": {
+"kelime": "cadouri craciun iubit",
+"ilk": "2026-12-06",
+"son": "2026-12-09",
+"gorulme": 4,
 "niyet": [
 "genel"
 ],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
 },
-"robinet gros debit malossi": {
-"kelime": "robinet gros debit malossi",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
+"cadouri craciun corporate": {
+"kelime": "cadouri craciun corporate",
+"ilk": "2026-12-06",
+"son": "2026-12-08",
 "gorulme": 3,
 "niyet": [
 "genel"
@@ -3764,628 +3100,341 @@
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"robinet gros debit derbi": {
-"kelime": "robinet gros debit derbi",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
+"cadouri craciun nasi": {
+"kelime": "cadouri craciun nasi",
+"ilk": "2026-12-06",
+"son": "2026-12-09",
+"gorulme": 4,
 "niyet": [
 "genel"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"robinet gros debit stage 6": {
-"kelime": "robinet gros debit stage 6",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
+"cadouri craciun online": {
+"kelime": "cadouri craciun online",
+"ilk": "2026-12-06",
+"son": "2026-12-09",
+"gorulme": 4,
 "niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"robinet gros debit beta": {
-"kelime": "robinet gros debit beta",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"robinet gros debit 26 34": {
-"kelime": "robinet gros débit 26 34",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
+"satin_alma"
 ],
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
 },
-"robinet gros diametre": {
-"kelime": "robinet gros diametre",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
+"cadouri craciun ieftine": {
+"kelime": "cadouri craciun ieftine",
+"ilk": "2026-12-06",
+"son": "2026-12-09",
+"gorulme": 4,
 "niyet": [
-"genel"
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cadouri craciun femei ieftine": {
+"kelime": "cadouri craciun femei ieftine",
+"ilk": "2026-12-06",
+"son": "2026-12-09",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"rovinieta online": {
-"kelime": "rovinieta online",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
+"idei cadouri craciun ieftine": {
+"kelime": "idei cadouri craciun ieftine",
+"ilk": "2026-12-06",
+"son": "2026-12-09",
+"gorulme": 4,
 "niyet": [
 "satin_alma"
 ],
-"urun_eslesmesi": "yok",
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cadouri craciun barbati ieftine": {
+"kelime": "cadouri craciun barbati ieftine",
+"ilk": "2026-12-06",
+"son": "2026-12-09",
+"gorulme": 4,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"rovinieta online verificare": {
-"kelime": "rovinieta online verificare",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
+"cadouri simbolice de craciun ieftine": {
+"kelime": "cadouri simbolice de craciun ieftine",
+"ilk": "2026-12-06",
+"son": "2026-12-09",
+"gorulme": 4,
 "niyet": [
 "satin_alma",
 "bilgi"
 ],
-"urun_eslesmesi": "yok",
+"urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"rovinieta online romania": {
-"kelime": "rovinieta online romania",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "yok",
-"urunumuz_var": false
-},
-"rovinieta online pret": {
-"kelime": "rovinieta online pret",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "yok",
-"urunumuz_var": false
-},
-"rovinieta online cnair": {
-"kelime": "rovinieta online cnair",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "yok",
-"urunumuz_var": false
-},
-"rovinieta online sms": {
-"kelime": "rovinieta online sms",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "yok",
-"urunumuz_var": false
-},
-"rovinieta online ieftina": {
-"kelime": "rovinieta online ieftina",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "yok",
-"urunumuz_var": false
-},
-"rovinieta online verificare valabilitate": {
-"kelime": "rovinieta online verificare valabilitate",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"satin_alma",
-"bilgi"
-],
-"urun_eslesmesi": "yok",
-"urunumuz_var": false
-},
-"rovinieta online site oficial": {
-"kelime": "rovinieta online site oficial",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "yok",
-"urunumuz_var": false
-},
-"vinieta online ungaria": {
-"kelime": "vinieta online ungaria",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "yok",
-"urunumuz_var": false
-},
-"cel mai bun robinet instant apa calda": {
-"kelime": "cel mai bun robinet instant apa calda",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
+"cadouri craciun pentru nasi": {
+"kelime": "cadouri craciun pentru nasi",
+"ilk": "2026-12-06",
+"son": "2026-12-09",
+"gorulme": 4,
 "niyet": [
 "genel"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"cel mai bun robinet electric": {
-"kelime": "cel mai bun robinet electric",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
+"cadouri craciun pentru copii": {
+"kelime": "cadouri craciun pentru copii",
+"ilk": "2026-12-06",
+"son": "2026-12-09",
+"gorulme": 4,
 "niyet": [
 "genel"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"cel mai bun robinet de trecere": {
-"kelime": "cel mai bun robinet de trecere",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
+"cadouri craciun pentru fini": {
+"kelime": "cadouri craciun pentru fini",
+"ilk": "2026-12-06",
+"son": "2026-12-09",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cadouri craciun pentru iubita": {
+"kelime": "cadouri craciun pentru iubita",
+"ilk": "2026-12-06",
+"son": "2026-12-09",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cadouri craciun pentru sefa": {
+"kelime": "cadouri craciun pentru sefa",
+"ilk": "2026-12-06",
+"son": "2026-12-09",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cadouri craciun pentru parinti": {
+"kelime": "cadouri craciun pentru parinti",
+"ilk": "2026-12-06",
+"son": "2026-12-09",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cadouri craciun pentru ea": {
+"kelime": "cadouri craciun pentru ea",
+"ilk": "2026-12-06",
+"son": "2026-12-09",
+"gorulme": 4,
 "niyet": [
 "genel"
 ],
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
 },
-"cel mai bun robinet termostatat": {
-"kelime": "cel mai bun robinet termostatat",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"cel mai bun robinet instant": {
-"kelime": "cel mai bun robinet instant",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"cel mai bun robinet electric instant": {
-"kelime": "cel mai bun robinet electric instant",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"cel mai bun robinet electric cu dus": {
-"kelime": "cel mai bun robinet electric cu dus",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"cel mai bun robinet apa": {
-"kelime": "cel mai bun robinet apa",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"cel mai bun robinet coltar": {
-"kelime": "cel mai bun robinet coltar",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"cel mai bun robinet de bucatarie": {
-"kelime": "cel mai bun robinet de bucatarie",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"robinet pentru butoi plastic": {
-"kelime": "robinet pentru butoi plastic",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"robinet pentru butoi": {
-"kelime": "robinet pentru butoi",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"robinet pentru calorifer": {
-"kelime": "robinet pentru calorifer",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"robinet pentru masina de spalat rufe": {
-"kelime": "robinet pentru masina de spalat rufe",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"robinet pentru bidon plastic": {
-"kelime": "robinet pentru bidon plastic",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"robinet pentru dus": {
-"kelime": "robinet pentru dus",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"robinet pentru masina de spalat": {
-"kelime": "robinet pentru mașina de spălat",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"robinet pentru baie": {
-"kelime": "robinet pentru baie",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"robinet pentru bucatarie": {
-"kelime": "robinet pentru bucătărie",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"robinet pentru bazin de 1000l": {
-"kelime": "robinet pentru bazin de 1000l",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"ce robinet trebuie la masina de spalat": {
-"kelime": "ce robinet trebuie la masina de spalat",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"ce robineti sunt mai buni": {
-"kelime": "ce robineti sunt mai buni",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"ce robinet": {
-"kelime": "ce robinet",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"ce robinet trebuie la masina de spalat vase": {
-"kelime": "ce robinet trebuie la masina de spalat vase",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"ce robinet fuit": {
-"kelime": "ce robinet fuit",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"robinet ce incalzeste apa": {
-"kelime": "robinet ce incalzeste apa",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"robinet ce nu ingheata": {
-"kelime": "robinet ce nu ingheata",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"ce inseamna robinetul din bord": {
-"kelime": "ce inseamna robinetul din bord",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"ce inseamna robinet nr 1": {
-"kelime": "ce inseamna robinet nr 1",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"ce inseamna robinet nr 2": {
-"kelime": "ce inseamna robinet nr 2",
-"ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
-"niyet": [
-"bilgi"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"robinet coltar 1/2": {
-"kelime": "robinet coltar 1/2",
-"ilk": "2026-12-10",
-"son": "2026-12-11",
+"cadouri craciun pentru mama": {
+"kelime": "cadouri craciun pentru mama",
+"ilk": "2026-12-06",
+"son": "2026-12-07",
 "gorulme": 2,
 "niyet": [
 "genel"
 ],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cadouri craciun pentru sot": {
+"kelime": "cadouri craciun pentru sot",
+"ilk": "2026-12-06",
+"son": "2026-12-07",
+"gorulme": 2,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cadouri craciun pentru femei": {
+"kelime": "cadouri craciun pentru femei",
+"ilk": "2026-12-06",
+"son": "2026-12-09",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ce cadouri de craciun": {
+"kelime": "ce cadouri de craciun",
+"ilk": "2026-12-06",
+"son": "2026-12-09",
+"gorulme": 4,
+"niyet": [
+"bilgi"
+],
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
 },
-"apa robinet bucuresti": {
-"kelime": "apa robinet bucuresti",
-"ilk": "2026-12-10",
-"son": "2026-12-11",
-"gorulme": 2,
+"ce cadouri aduce mos craciun": {
+"kelime": "ce cadouri aduce mos craciun",
+"ilk": "2026-12-06",
+"son": "2026-12-09",
+"gorulme": 4,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ce cadouri facem de craciun": {
+"kelime": "ce cadouri facem de craciun",
+"ilk": "2026-12-06",
+"son": "2026-12-09",
+"gorulme": 4,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cadouri craciun copii dulciuri": {
+"kelime": "cadouri craciun copii dulciuri",
+"ilk": "2026-12-07",
+"son": "2026-12-07",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cadouri craciun bucuresti": {
+"kelime": "cadouri craciun bucuresti",
+"ilk": "2026-12-07",
+"son": "2026-12-09",
+"gorulme": 3,
 "niyet": [
 "yerel"
 ],
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
 },
-"apa robinet bucuresti potabila": {
-"kelime": "apa robinet bucuresti potabila",
-"ilk": "2026-12-10",
-"son": "2026-12-11",
-"gorulme": 2,
+"targ cadouri craciun bucuresti": {
+"kelime": "targ cadouri craciun bucuresti",
+"ilk": "2026-12-07",
+"son": "2026-12-09",
+"gorulme": 3,
 "niyet": [
 "yerel"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"detergent la robinet bucuresti": {
-"kelime": "detergent la robinet bucuresti",
-"ilk": "2026-12-10",
-"son": "2026-12-11",
-"gorulme": 2,
-"niyet": [
-"yerel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"calitate apa robinet bucuresti": {
-"kelime": "calitate apa robinet bucuresti",
-"ilk": "2026-12-10",
-"son": "2026-12-11",
-"gorulme": 2,
-"niyet": [
-"yerel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"apa robinet bucuresti reddit": {
-"kelime": "apa robinet bucuresti reddit",
-"ilk": "2026-12-10",
-"son": "2026-12-11",
-"gorulme": 2,
-"niyet": [
-"yerel"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"baterie sanitara baie": {
-"kelime": "baterie sanitara baie",
-"ilk": "2026-12-10",
-"son": "2026-12-11",
-"gorulme": 2,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"baterie sanitara bucatarie": {
-"kelime": "baterie sanitara bucatarie",
-"ilk": "2026-12-10",
-"son": "2026-12-11",
-"gorulme": 2,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"baterie sanitara dus": {
-"kelime": "baterie sanitara dus",
-"ilk": "2026-12-10",
-"son": "2026-12-11",
-"gorulme": 2,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"baterie sanitara cu senzor": {
-"kelime": "baterie sanitara cu senzor",
-"ilk": "2026-12-10",
-"son": "2026-12-11",
-"gorulme": 2,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"baterie sanitara electrica": {
-"kelime": "baterie sanitara electrica",
-"ilk": "2026-12-10",
-"son": "2026-12-11",
-"gorulme": 2,
+"decoratiuni masa craciun": {
+"kelime": "decoratiuni masa craciun",
+"ilk": "2026-12-07",
+"son": "2026-12-10",
+"gorulme": 4,
 "niyet": [
 "genel"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"baterie sanitara chiuveta": {
-"kelime": "baterie sanitara chiuveta",
-"ilk": "2026-12-10",
-"son": "2026-12-11",
+"decoratiuni masa craciun jumbo": {
+"kelime": "decoratiuni masa craciun jumbo",
+"ilk": "2026-12-07",
+"son": "2026-12-10",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni pentru masa craciun": {
+"kelime": "decoratiuni pentru masa craciun",
+"ilk": "2026-12-07",
+"son": "2026-12-10",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni pt masa de craciun": {
+"kelime": "decoratiuni pt masa de craciun",
+"ilk": "2026-12-07",
+"son": "2026-12-10",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni pe masa de craciun": {
+"kelime": "decoratiuni pe masa de craciun",
+"ilk": "2026-12-07",
+"son": "2026-12-10",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"idei decoratiuni masa de craciun": {
+"kelime": "idei decoratiuni masa de craciun",
+"ilk": "2026-12-07",
+"son": "2026-12-10",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni pentru masa de craciun facute manual": {
+"kelime": "decoratiuni pentru masa de craciun facute manual",
+"ilk": "2026-12-07",
+"son": "2026-12-10",
+"gorulme": 4,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cadouri craciun pentru barbati": {
+"kelime": "cadouri craciun pentru barbati",
+"ilk": "2026-12-08",
+"son": "2026-12-09",
 "gorulme": 2,
 "niyet": [
 "genel"
@@ -4393,65 +3442,21 @@
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"fitinguri ppr": {
-"kelime": "fitinguri ppr",
-"ilk": "2026-12-11",
-"son": "2026-12-11",
-"gorulme": 1,
+"cadouri craciun pentru familie": {
+"kelime": "cadouri craciun pentru familie",
+"ilk": "2026-12-08",
+"son": "2026-12-09",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
 },
-"fitinguri": {
-"kelime": "fitinguri",
-"ilk": "2026-12-11",
-"son": "2026-12-11",
-"gorulme": 1,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"fitinguri ppr dedeman": {
-"kelime": "fitinguri ppr dedeman",
-"ilk": "2026-12-11",
-"son": "2026-12-11",
-"gorulme": 1,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"fitinguri cupru": {
-"kelime": "fitinguri cupru",
-"ilk": "2026-12-11",
-"son": "2026-12-11",
-"gorulme": 1,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"fitinguri cupru dedeman": {
-"kelime": "fitinguri cupru dedeman",
-"ilk": "2026-12-11",
-"son": "2026-12-11",
-"gorulme": 1,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"fitinguri instalatii apa dedeman": {
-"kelime": "fitinguri instalatii apa dedeman",
-"ilk": "2026-12-11",
-"son": "2026-12-11",
+"cadouri craciun fete": {
+"kelime": "cadouri craciun fete",
+"ilk": "2026-12-09",
+"son": "2026-12-09",
 "gorulme": 1,
 "niyet": [
 "genel"
@@ -4459,235 +3464,257 @@
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"fitinguri cupru leroy merlin": {
-"kelime": "fitinguri cupru leroy merlin",
-"ilk": "2026-12-11",
+"ornamente brad craciun": {
+"kelime": "ornamente brad craciun",
+"ilk": "2026-12-09",
 "son": "2026-12-11",
-"gorulme": 1,
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
 },
-"fitinguri pexal dedeman": {
-"kelime": "fitinguri pexal dedeman",
-"ilk": "2026-12-11",
+"ornamente brad": {
+"kelime": "ornamente brad",
+"ilk": "2026-12-09",
 "son": "2026-12-11",
-"gorulme": 1,
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
 },
-"fitinguri pehd dedeman": {
-"kelime": "fitinguri pehd dedeman",
-"ilk": "2026-12-11",
+"ornamente brad burgundy": {
+"kelime": "ornamente brad burgundy",
+"ilk": "2026-12-09",
 "son": "2026-12-11",
-"gorulme": 1,
+"gorulme": 3,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ornamente brad craciun jumbo": {
+"kelime": "ornamente brad craciun jumbo",
+"ilk": "2026-12-09",
+"son": "2026-12-11",
+"gorulme": 3,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ornamente brad roz": {
+"kelime": "ornamente brad roz",
+"ilk": "2026-12-09",
+"son": "2026-12-11",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
 },
-"fitinguri pexal leroy merlin": {
-"kelime": "fitinguri pexal leroy merlin",
-"ilk": "2026-12-11",
+"ornamente brad jumbo": {
+"kelime": "ornamente brad jumbo",
+"ilk": "2026-12-09",
 "son": "2026-12-11",
-"gorulme": 1,
+"gorulme": 3,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ornamente brad sticla": {
+"kelime": "ornamente brad sticla",
+"ilk": "2026-12-09",
+"son": "2026-12-11",
+"gorulme": 3,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ornamente brad bordo": {
+"kelime": "ornamente brad bordo",
+"ilk": "2026-12-09",
+"son": "2026-12-11",
+"gorulme": 3,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ornamente brad albe": {
+"kelime": "ornamente brad albe",
+"ilk": "2026-12-09",
+"son": "2026-12-11",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
 },
-"fitinguri pret": {
-"kelime": "fitinguri pret",
-"ilk": "2026-12-11",
+"ornamente brad rosii": {
+"kelime": "ornamente brad rosii",
+"ilk": "2026-12-09",
 "son": "2026-12-11",
-"gorulme": 1,
+"gorulme": 3,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ornamente brad ieftine": {
+"kelime": "ornamente brad ieftine",
+"ilk": "2026-12-09",
+"son": "2026-12-11",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
 },
-"pret fitinguri ppr": {
-"kelime": "pret fitinguri ppr",
-"ilk": "2026-12-11",
+"ornamente pentru brad": {
+"kelime": "ornamente pentru brad",
+"ilk": "2026-12-09",
 "son": "2026-12-11",
-"gorulme": 1,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"pret fitinguri cupru": {
-"kelime": "pret fitinguri cupru",
-"ilk": "2026-12-11",
-"son": "2026-12-11",
-"gorulme": 1,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"fitinguri ppr dedeman pret": {
-"kelime": "fitinguri ppr dedeman pret",
-"ilk": "2026-12-11",
-"son": "2026-12-11",
-"gorulme": 1,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"fitinguri pehd electrofuziune preturi": {
-"kelime": "fitinguri pehd electrofuziune preturi",
-"ilk": "2026-12-11",
-"son": "2026-12-11",
-"gorulme": 1,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "kismi",
-"urunumuz_var": false
-},
-"fitinguri ieftine": {
-"kelime": "fitinguri ieftine",
-"ilk": "2026-12-11",
-"son": "2026-12-11",
-"gorulme": 1,
-"niyet": [
-"satin_alma"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"fitinguri pentru pexal": {
-"kelime": "fitinguri pentru pexal",
-"ilk": "2026-12-11",
-"son": "2026-12-11",
-"gorulme": 1,
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
 },
-"fitinguri pentru teava de cupru": {
-"kelime": "fitinguri pentru teava de cupru",
-"ilk": "2026-12-11",
+"ornamente pentru brad facute de copii": {
+"kelime": "ornamente pentru brad facute de copii",
+"ilk": "2026-12-09",
 "son": "2026-12-11",
-"gorulme": 1,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"fitinguri pentru canalizare": {
-"kelime": "fitinguri pentru canalizare",
-"ilk": "2026-12-11",
-"son": "2026-12-11",
-"gorulme": 1,
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"fitinguri pentru gaz": {
-"kelime": "fitinguri pentru gaz",
-"ilk": "2026-12-11",
+"ornamente pentru brad crosetate": {
+"kelime": "ornamente pentru brad crosetate",
+"ilk": "2026-12-09",
 "son": "2026-12-11",
-"gorulme": 1,
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"fitinguri pentru ppr": {
-"kelime": "fitinguri pentru ppr",
-"ilk": "2026-12-11",
+"ornamente pentru brad albe": {
+"kelime": "ornamente pentru brad albe",
+"ilk": "2026-12-09",
 "son": "2026-12-11",
-"gorulme": 1,
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
 },
-"fitinguri pentru instalatii de apa": {
-"kelime": "fitinguri pentru instalatii de apa",
-"ilk": "2026-12-11",
+"ornamente pentru brad facute manual": {
+"kelime": "ornamente pentru brad facute manual",
+"ilk": "2026-12-09",
 "son": "2026-12-11",
-"gorulme": 1,
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
 },
-"fitinguri pentru teava pex": {
-"kelime": "fitinguri pentru teava pex",
-"ilk": "2026-12-11",
+"ornamente pentru brad de colorat": {
+"kelime": "ornamente pentru brad de colorat",
+"ilk": "2026-12-09",
 "son": "2026-12-11",
-"gorulme": 1,
+"gorulme": 3,
 "niyet": [
 "genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"fitinguri pentru tevi": {
-"kelime": "fitinguri pentru tevi",
-"ilk": "2026-12-11",
-"son": "2026-12-11",
-"gorulme": 1,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"fitinguri pentru teava pehd": {
-"kelime": "fitinguri pentru teava pehd",
-"ilk": "2026-12-11",
-"son": "2026-12-11",
-"gorulme": 1,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"fitinguri pentru pex": {
-"kelime": "fitinguri pentru pex",
-"ilk": "2026-12-11",
-"son": "2026-12-11",
-"gorulme": 1,
-"niyet": [
-"genel"
-],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
-},
-"fitinguri ce inseamna": {
-"kelime": "fitinguri ce inseamna",
-"ilk": "2026-12-11",
-"son": "2026-12-11",
-"gorulme": 1,
-"niyet": [
-"bilgi"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
+},
+"ornamente pentru brad roz": {
+"kelime": "ornamente pentru brad roz",
+"ilk": "2026-12-09",
+"son": "2026-12-11",
+"gorulme": 3,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ornamente pentru brad din materiale reciclabile": {
+"kelime": "ornamente pentru brad din materiale reciclabile",
+"ilk": "2026-12-09",
+"son": "2026-12-11",
+"gorulme": 3,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ornamente pentru brad de craciun": {
+"kelime": "ornamente pentru brad de crăciun",
+"ilk": "2026-12-09",
+"son": "2026-12-11",
+"gorulme": 3,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ornamente mari pentru brad": {
+"kelime": "ornamente mari pentru brad",
+"ilk": "2026-12-09",
+"son": "2026-12-11",
+"gorulme": 3,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ornamente brad personalizate": {
+"kelime": "ornamente brad personalizate",
+"ilk": "2026-12-10",
+"son": "2026-12-11",
+"gorulme": 2,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cifre si litere": {
+"kelime": "baloane cifre si litere",
+"ilk": "2026-12-10",
+"son": "2026-12-11",
+"gorulme": 2,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
 }
 }

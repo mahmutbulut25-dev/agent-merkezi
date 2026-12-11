@@ -4,10 +4,10 @@
 Kaynak: config/markalar.json → "urun_feed" (Google Merchant XML feed'i; sitenin gerçek verisi).
 Seçim kuralları (agent'a binlerce ürün değil, iyi bir kısa liste gider):
   - stokta olmayanlar çıkar
-  - markanın "haric_kelimeler" listesindeki ürünler çıkar (ör. emmar'da deterjan)
+  - markanın "haric_kelimeler" listesindeki ürünler çıkar (ör. ferroshop'ta deterjan)
   - varyantlar tek ürün sayılır (aynı ürün sayfası / aynı fotoğraf)
   - son 30 günde taslağı hazırlanmış ürünler çıkar (hafiza/sosyal-medya/hazirlananlar.jsonl)
-  - "oncelikli_kelimeler" geçen ürünler öne alınır (ör. emmar'da Noel ve hediye)
+  - "oncelikli_kelimeler" geçen ürünler öne alınır (ör. ferroshop'ta Noel ve hediye)
 Ayrıca her markanın TAM kataloğunu (ürün sayfası başına bütün varyantlar ve fiyatlar) yazar →
 calisma/veri/katalog-<marka>.json. Ürün Bilgi Bekçisi (urun_dogrula.py) taslakları bununla karşılaştırır.
 Feed okunamazsa (ör. Cloudflare doğrulaması) bu açıkça hata olarak raporlanır.

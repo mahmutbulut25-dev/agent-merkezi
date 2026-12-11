@@ -115,7 +115,8 @@ def test_tumblr_npf_basliklar_ve_listeler():
 
 
 def test_kapida_bagli_blog_kisa_omurlu_anahtarla_yayinlanir(monkeypatch):
-    """Blogger/WordPress/Tumblr anahtarları kapıda; yayın anında kısa ömürlü anahtar istenir."""
+    """Blogger/WordPress/Tumblr anahtarları kapıda; yayın anında kısa ömürlü anahtar istenir.
+    11.12.2026 takası: hediye/parti blogları artık FerroShop'un; anahtarları kapıda eski adla ("emmar") duruyor."""
     istenen = []
 
     class SahteKapi:
@@ -128,11 +129,12 @@ def test_kapida_bagli_blog_kisa_omurlu_anahtarla_yayinlanir(monkeypatch):
     monkeypatch.setenv("KAPI_URL", "https://k.dev")
     monkeypatch.setenv("KAPI_SECRET", "sir")
     monkeypatch.setattr(dagitim.o, "Kapi", SahteKapi)
-    assert "wordpress" in dagitim.bagli_kanallar("emmar")
+    assert "wordpress" in dagitim.bagli_kanallar("ferroshop")
+    assert "wordpress" not in dagitim.bagli_kanallar("emmar")  # emmar'ın yeni (tesisat) blogunun anahtarı "ferroshop" adıyla
     gelen = {}
     monkeypatch.setitem(yayincilar.YAYINCILAR, "wordpress", lambda h, x: gelen.update(h) or "https://p.wordpress.com/x")
-    metin = "<h2>Decor</h2><p>" + " ".join(["idee"] * 920) + "</p><p>Idei găsești pe Emmar.ro.</p>"
-    sonuc = uygula.uygula({"tur": "kanal_paylas", "marka": "emmar", "kanal": "wordpress", "baslik": "Idei de decor pentru masa", "metin": metin})
+    metin = "<h2>Decor</h2><p>" + " ".join(["idee"] * 920) + "</p><p>Idei găsești pe Ferroshop.ro.</p>"
+    sonuc = uygula.uygula({"tur": "kanal_paylas", "marka": "ferroshop", "kanal": "wordpress", "baslik": "Idei de decor pentru masa", "metin": metin})
     assert "yayınlandı" in sonuc
     assert gelen == {"site": "petreceresidecor.wordpress.com", "token": "KISA"}
     assert istenen == [("emmar", "wordpress")]

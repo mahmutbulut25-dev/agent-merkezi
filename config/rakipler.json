@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Takip edilecek rakipler (24.11.2026 ilk liste: Google sonuçları ve Meta Reklam Kütüphanesi incelemesi). SEO Uzmanı yeni rakip bulursa raporunda önerir; listeye patronun onayıyla eklenir. Büyük pazar yerleri (eMAG, Altex, Dedeman) sitemap ile taranmaz, sadece aramalarda gözlenir. 27.11.2026: patron pizza kutusu, PET caserolă ve pastane aramalarında çıkan ana rakipleri ekledi (e-ambalaj.ro, Evamar, ProfiPacking, La Habibi, Batiatus; Snick zaten listede).",
+  "_aciklama": "Takip edilecek rakipler (24.11.2026 ilk liste: Google sonuçları ve Meta Reklam Kütüphanesi incelemesi). SEO Uzmanı yeni rakip bulursa raporunda önerir; listeye patronun onayıyla eklenir. Büyük pazar yerleri (eMAG, Altex, Dedeman) sitemap ile taranmaz, sadece aramalarda gözlenir. 27.11.2026: patron pizza kutusu, PET caserolă ve pastane aramalarında çıkan ana rakipleri ekledi (e-ambalaj.ro, Evamar, ProfiPacking, La Habibi, Batiatus; Snick zaten listede). 11.12.2026: Emmar ile FerroShop'un ürünleri yer değiştirdi; rakipler ürün türüne göre yeni markaya taşındı (tesisat rakipleri → emmar, Noel/hediye rakipleri → ferroshop).",
   "rakipler": [
     {
       "marka": "ambalajshop",
@@ -32,19 +32,19 @@
       "izlenecek_sayfalar": []
     },
     {
-      "marka": "emmar",
+      "marka": "ferroshop",
       "ad": "BraziPremium",
       "site": "https://brazipremium.ro",
       "izlenecek_sayfalar": []
     },
     {
-      "marka": "ferroshop",
+      "marka": "emmar",
       "ad": "Romstal",
       "site": "https://www.romstal.ro",
       "izlenecek_sayfalar": []
     },
     {
-      "marka": "ferroshop",
+      "marka": "emmar",
       "ad": "Sanitino",
       "site": "https://www.sanitino.ro",
       "izlenecek_sayfalar": []

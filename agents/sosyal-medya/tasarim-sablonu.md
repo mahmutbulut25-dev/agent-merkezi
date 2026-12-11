@@ -35,11 +35,13 @@ Görseldeki toplam yazı ≈ 25-30 kelime. Her yazı `gorsel_yazilari` listesind
 Marka renkleri ve stil referansları (çalıştırıcı bunları modele "first image" olarak verir):
 - AmbalajShop → `referans/stil-ambalajshop.jpg` (patronun tiramisu reklamı): kırmızı kurdele, altın rozet,
   koyu yeşil yazı, mermer zemin. Çerçeve: ince altın/kırmızı.
-- Ferroshop → `referans/stil-ferroshop.jpg` (sitenin kendi banner'ı): lacivert + turuncu, kalın italik lacivert
-  başlık, turuncu kavis ve turuncu buton, bulanık atölye/şantiye arka planı. Çerçeve: ince turuncu.
-- Emmar → `referans/stil-emmar.jpg` (logo + sitenin banner'ı): logo turuncu→pembe→mavi geçişli; lacivert yazı,
-  turuncu/pembe vurgular, mevsime uygun sıcak bulanık arka plan (Kasım–Aralık: Noel ışıkları).
-  Çerçeve: ince turuncu-pembe geçişli.
+- Ferroshop → `referans/stil-ferroshop.jpg` (11.12.2026 sitenin yeni ana sayfası): logo lacivert "Ferro" + turuncu "Shop.ro"
+  (kalın italik), mavi butonlar, beyaz/açık gri zemin; ürünler artık Noel, hediye, balon, parti ve ev → mevsime uygun
+  sıcak bulanık arka plan (Kasım–Aralık: Noel ışıkları, kar, hediye paketleri). Çerçeve: ince turuncu.
+- Emmar → `referans/stil-emmar.jpg` (11.12.2026 sitenin yeni ana sayfası): logo turuncu→pembe→mavi geçişli; sitenin
+  temiz beyaz/açık mavi tasarımı, mavi butonlar; ürünler artık tesisat, hırdavat ve alet → bulanık atölye/banyo
+  tadilatı/şantiye arka planı. Çerçeve: ince mavi.
+  (11.12.2026'dan önce Emmar Noel/hediye, FerroShop tesisat satıyordu; ürünler yer değiştirdi, logolar değişmedi.)
 
 İstem kalıbı (İngilizce, tek paragraf): "Create a vertical 4:5 promotional social media ad for <site>. Use the
 FIRST image only as the brand style reference (logo exactly as shown, colors, typography, ad style). The SECOND

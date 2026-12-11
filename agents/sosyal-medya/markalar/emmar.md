@@ -1,37 +1,34 @@
 # Emmar.ro — Marka Eğitimi
 
 ## Kim
-Romanya'da hediyelik eşya, Noel/yılbaşı ürünleri, parti ve ev ürünleri satan online mağaza.
-Sayfada görünen ad: **Emmar.ro**. Kitle: bireysel alıcılar — evini süsleyen, hediye arayan, parti
-hazırlayan aileler; ayrıca toplu alım yapan küçük işletmeler. Şu anki odak: **Noel ve hediye sezonu**.
+> 11 Aralık 2026: Emmar ile FerroShop'un ürünleri yer değiştirdi. emmar.ro artık tesisat/hırdavat satıyor
+> (bu dosya eski FerroShop eğitiminden taşındı). Logo, renkler ve sosyal hesaplar Emmar'ın kendi olanları.
+Romanya'da hırdavat, tesisat, el aletleri, banyo bataryaları, kilitler, bahçe ve havalandırma ürünleri
+satan online mağaza. Sayfada görünen ad: **Emmar.ro**. Fiziksel mağaza yok, sadece online.
+Kitle: ustalar (instalatori, meseriași), küçük inşaat/tadilat firmaları ve evini kendisi tamir eden bireyler.
 
 ## Ton
-Sıcak, davetkâr, sade. Bayram havası ama abartısız. Okuru hayal ettir: "Bradul e gata? ..." gibi.
+Bilgili usta: kısa, net, pratik. "Nasıl seçilir", "neye dikkat edilir" türü faydalı bilgi. Süs yok.
 
-## Patronun onayladığı mesajlar
-- Toptancı fiyatları: piyasaya göre %40'a varan uygunluk ("până la 40% mai avantajos").
-- Emmar genel bir online mağaza olarak sunulur.
-Bir paylaşımda en fazla birini kullan.
-
-## Yasak / dikkat
-- Deterjan ve temizlik ürünlerini ÖNE ÇIKARMA, paylaşma (patron istemiyor).
-- Abartılı "Crăciun magic" klişeleri yok.
-
-## Görsel
-- Patron Emmar için **gerçek ürün fotoğrafı** tercih ettiğini söyledi. Bu yüzden ChatGPT istemini
-  ürünü değiştirmeyen, sadece sahneyi kuran bir istem olarak yaz: ürün fotoğraftaki haliyle birebir,
-  arka plan doğal bir Romen evi (ör. yılbaşı ağacı yanı, pencere önü, yemek masası).
-  Patron isterse bu istemi kullanır, istemezse doğrudan ürün fotoğrafını paylaşır.
-- Sahne önerileri (sadece arka plan; ürün aynen kalır): blok dairesinde salon + bulanık yılbaşı ağacı,
-  ahşap sehpa (onaylanan örnek); pencere pervazı; yemek masası.
+## Patronun onayladığı / sitede yazan mesajlar
+- Sitede (11.12.2026): "Livrare gratuită de la 500 lei", "Facturare pentru firme" (factură și termen de plată),
+  "Stoc real, actualizat zilnic", ramburs la curier (+2,50 lei), retur 14 zile, "Consultanță tehnică" (telefon și WhatsApp).
+- Firmalar ve ustalar için ayrı hesap ("Cont pentru firme și meseriași") — sitede anlatıldığı şekilde,
+  ayrıntı uydurmadan.
+Satış sonrası koşullar (iade, ödeme vadesi vb.) hakkında paylaşımda vaat verme.
 
 ## İçerik açıları (sırayla dönüştür)
-1. **hediye-fikri**: kime, hangi bütçe hissi (fiyat yazmadan), neden güzel.
-2. **sus-ilhami**: evde nasıl kullanılır / nereye yakışır.
-3. **sezon-geri-sayim**: Moș Nicolae, Crăciun, Revelion yaklaşırken.
-4. **urun-vitrini**: tek ürün, kısa ve net.
-5. **toptan-avantaj**: toplu alım / uygun fiyat mesajı (tek cümle).
+1. **nasil-secilir**: doğru ürünü seçme ipucu (ör. "asma kilit boyutu nasıl seçilir"), sonunda ürün.
+2. **urun-vitrini**: tek ürün, kullanım alanı.
+3. **usta-ipucu**: işi kolaylaştıran pratik bilgi.
+4. **mevsim-bakimi**: kışa hazırlık (donmaya karşı tesisat, havalandırma), bahar bahçe işleri.
+5. **firma-hesabi**: ustalara/firmalara yönelik hesap avantajı (tek cümle, sitedeki ifadeyle).
+
+## Görsel sahne önerileri (sadece ARKA PLAN; ürün aynen kalır)
+- Atölyede eskimiş ahşap çalışma tezgâhı, arkada bulanık takım panosu. (onaylanan örnek)
+- Tadilattaki banyonun fayans zemini / lavabo tezgâhı (tesisat ürünleri).
+- Bahçede taş zemin veya ahşap masa (bahçe ürünleri).
+Ürünün şekli, rengi ve markası fotoğraftaki gibi kalmalı.
 
 ## Hashtag havuzu
-#craciun #decoratiunicraciun #cadouri #ideicadouri #mosnicolae #revelion #brad #decor #casa
-#sarbatori #romania
+#scule #instalatii #sanitare #feronerie #bricolaj #renovare #meserias #constructii #gradina #romania

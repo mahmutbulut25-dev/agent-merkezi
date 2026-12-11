@@ -24,8 +24,15 @@ aynı yazı iki yerde çıkmaz:
 | Marka | Blogger (uzun rehber) | WordPress.com (uzun rehber) | Tumblr (kısa ipucu) |
 |---|---|---|---|
 | ambalajshop | Ambalaj rehberi: boyut, malzeme, seçim | HoReCa işletme ipuçları (pizzacı, pastane, kafe, catering) | Pratik ambalaj ipuçları |
-| emmar | Hediye fikirleri ve özel günler | Parti ve süsleme (doğum günü, yılbaşı, masa) | Kısa hediye/dekor fikirleri |
-| ferroshop | Tesisat rehberi: arıza, montaj, parça seçimi | Banyo-mutfak yenileme fikirleri | Kısa tesisat ipuçları |
+| emmar | Tesisat rehberi: arıza, montaj, parça seçimi | Banyo-mutfak yenileme fikirleri | Kısa tesisat ipuçları |
+| ferroshop | Hediye fikirleri ve özel günler | Parti ve süsleme (doğum günü, yılbaşı, masa) | Kısa hediye/dekor fikirleri |
+
+11 Aralık 2026: Emmar ile FerroShop'un ÜRÜNLERİ yer değiştirdi (emmar.ro artık tesisat/hırdavat, ferroshop.ro Noel/hediye/
+parti/ev). Bloglar konularıyla birlikte yeni markaya geçti: "Ghid Instalații", "Baie și Bucătărie", "Sfatul Instalatorului"
+artık Emmar'ın (yazıda site adı Emmar.ro); "Idei de Cadouri", "Petrecere și Decor", "Mici Idei de Decor" artık FerroShop'un
+(yazıda site adı FerroShop.ro). Eski yazılardaki site adı eskisi gibi kalır, yeni yazılar yeni adı kullanır.
+`hafiza/blog-yazari/ogrenilenler.md`'deki 11 Aralık öncesi "Emmar" notları Noel/hediye konularına, "FerroShop" notları
+tesisat konularına aittir: dersleri KONUYA göre uygula.
 
 Kurallar:
 - Bloglar SADECE BİLGİLENDİRİCİ. Satış dili, "hemen al", indirim çağrısı yok.

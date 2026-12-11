@@ -212,14 +212,15 @@ MARKA_BILGI = {
     "ambalajshop": {"ad": "AmbalajShop.ro", "site": "ambalajshop.ro", "okunus": "ambalajshop punct ro",
                     "slogan": "AmbalajShop.ro – ambalaje pentru HoReCa în România.", "etiket": "#ambalaje #horeca",
                     "kayit": "yuklenenler.md", "kitle": "HoReCa ambalaj satıcısı"},
+    # 11.12.2026: Emmar ile FerroShop'un ürünleri yer değiştirdi (emmar.ro tesisat/hırdavat, ferroshop.ro Noel/hediye/parti).
     "emmar": {"ad": "Emmar.ro", "site": "emmar.ro", "okunus": "emmar punct ro",
-              "slogan": "Emmar.ro – decorațiuni, cadouri și articole pentru casă în România.",
-              "etiket": "#emmar #decor #cadouri", "kayit": "yuklenenler-emmar.md",
-              "kitle": "B2C: Crăciun, cadouri, petrecere ve ev ürünleri satıcısı"},
+              "slogan": "Emmar.ro – scule, feronerie și instalații sanitare în România.",
+              "etiket": "#emmar #instalatii #bricolaj", "kayit": "yuklenenler-emmar.md",
+              "kitle": "tesisat, hırdavat ve el aletleri satıcısı"},
     "ferroshop": {"ad": "FerroShop.ro", "site": "ferroshop.ro", "okunus": "ferroshop punct ro",
-                  "slogan": "FerroShop.ro – instalații sanitare, feronerie și unelte în România.",
-                  "etiket": "#ferroshop #instalatii #bricolaj", "kayit": "yuklenenler-ferroshop.md",
-                  "kitle": "tesisat, hırdavat ve el aletleri satıcısı"},
+                  "slogan": "FerroShop.ro – Crăciun, cadouri, baloane și petreceri în România.",
+                  "etiket": "#ferroshop #craciun #cadouri", "kayit": "yuklenenler-ferroshop.md",
+                  "kitle": "B2C: Crăciun, cadouri, petrecere ve ev ürünleri satıcısı"},
 }
 MB = dict(MARKA_BILGI["ambalajshop"], kod="ambalajshop")
 

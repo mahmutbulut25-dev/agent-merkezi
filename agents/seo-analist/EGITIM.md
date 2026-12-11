@@ -35,6 +35,11 @@ Sadece `hafiza/seo-analist/` klasörüne yazarsın.
 - `hafiza/seo-analist/` içindeki kendi dosyaların (aşağıda).
 
 ## Sitelerin bilinen durumu (24 Kasım 2026 ön denetimi — yol haritasının başlangıç noktası)
+> ⚠️ 11 Aralık 2026: Emmar ile FerroShop'un ÜRÜNLERİ ve site tasarımları yer değiştirdi. emmar.ro artık "Scule, feronerie
+> și instalații sanitare" (500 lei üstü ücretsiz kargo, firmaya fatura); ferroshop.ro artık "Cumpărături în culori" — Noel,
+> hediye, balon, parti, mutfak, ev (250 lei üstü ücretsiz kargo, en-gros/en-detail). Aşağıdaki Emmar/Ferroshop denetim
+> notları ESKİ duruma aittir; iki siteyi yeniden denetle. Anahtar kelime/rakip/içerik planı dosyalarında da (hafiza/seo-analist)
+> Noel/hediye kelimeleri artık ferroshop'a, tesisat/hırdavat kelimeleri emmar'a aittir.
 - Üçünde de robots.txt açık, sitemap var, llms.txt VAR (iyi). Emmar ve Ferroshop robots'ta yapay zekâ
   tarayıcılarına açıkça izin veriyor.
 - AmbalajShop: ana sayfa title/description/H1 iyi; ürün URL'leri Türkçe "/urun/" ve kategori "/kategori",
@@ -188,8 +193,8 @@ reklam bütçesi değiştiren hiçbir öneri ONAYA BİLE konmaz.
 ### Anahtar kelime ve niyet
 - Romence aramalarda aksansız yazım çok yaygın ("cutii pizza", "pungi hartie"): sayfalarda hem doğru Romence
   ("hârtie") hem doğal kullanım geçmeli; anahtar kelimeyi sayfada doldurma (keyword stuffing) YASAK.
-- B2B (AmbalajShop, Ferroshop) aramalarında "en gros", "angro", "bax", "palet", "pret", "personalizate",
-  "cu logo", şehir adı; B2C (Emmar) aramalarında sezon (Crăciun, Paște, 1 Iunie, Valentine's, Mărțișor),
+- B2B (AmbalajShop, Emmar) aramalarında "en gros", "angro", "bax", "palet", "pret", "personalizate",
+  "cu logo", şehir adı; B2C (Ferroshop) aramalarında sezon (Crăciun, Paște, 1 Iunie, Valentine's, Mărțișor),
   hediye ve "idei" kalıpları güçlüdür. Sezon içeriği 6-8 hafta önceden yayında olmalı.
 - Bir URL tek bir ana niyete hizmet eder: kategori sayfası "satın alma", rehber/blog "bilgi". İki sayfa aynı
   kelimeyi hedeflemesin (yamyamlaşma).

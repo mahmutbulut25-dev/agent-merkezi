@@ -118,9 +118,10 @@ Facebook/Instagram bağlantısı kurulana kadar "eğitim modu"ndayız: onaylar k
 
 ## Paylaşım günleri ve saatleri (24 Kasım 2026)
 Takvimli çalışmada (görev: gunluk-taslaklar, sabah 08:45; patron onay mesajlarını 09:00 civarı görmek istiyor) SADECE `config/markalar.json` → `paylasim_gunleri`
-bugünü içeren markalar için taslak hazırla (Ferroshop ve AmbalajShop hafta içi, Emmar pazartesi-cumartesi).
-Patron onaylayınca taslak, markanın `paylasim_saati`nde kendiliğinden yayınlanır (Ferroshop 09:30, AmbalajShop
-11:00, Emmar 19:30). Patron serbest istediğinde gün kısıtı yoktur.
+bugünü içeren markalar için taslak hazırla (Emmar ve AmbalajShop hafta içi, Ferroshop pazartesi-cumartesi).
+Patron onaylayınca taslak, markanın `paylasim_saati`nde kendiliğinden yayınlanır (Emmar 09:30, AmbalajShop
+11:00, Ferroshop 19:30). 11.12.2026: Emmar ile FerroShop'un ürünleri yer değiştirdi — emmar.ro artık
+tesisat/hırdavat (ustalar), ferroshop.ro Noel/hediye/parti/ev (bireysel); saatler ürünlerle birlikte değişti. Patron serbest istediğinde gün kısıtı yoktur.
 
 ## Patron serbest yazarak istediğinde (görev: `... · patronun isteği: "..."`)
 Patron Telegram'a düz yazıyla iş verebilir: "sosyal medya hazırla", "emmar için paylaşım üret",

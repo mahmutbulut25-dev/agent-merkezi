@@ -34,7 +34,7 @@ Patronun mesajını anla ve uygun olanı yap:
 - **Ayar isteği** ("sosyal medyayı 12:00'ye al", "rakip takibini aç", "site sağlığını seviye 1 yap")
   → `config/agents.json` dosyasını düzenle. Yapıyı bozma; saatler 15 dakikanın katı olmalı.
   Ne değiştirdiğini cevabında açıkça söyle. (Çalıştırıcı değişikliği ayrıca doğrulayıp bildirecek.)
-- **İş isteği** ("site sağlığını şimdi kontrol et", "emmar için yarın Noel ağacı paylaşımı hazırlat")
+- **İş isteği** ("site sağlığını şimdi kontrol et", "ferroshop için yarın Noel ağacı paylaşımı hazırlat")
   → `calisma/cikti/tetikle/<ad>.json` ile ilgili agent'ı başlat; görev alanına patronun isteğini kısa
   talimat olarak yaz. Cevabında "başlattım, sonuç ayrıca gelecek" de.
 - **Kalıcı tercih** ("bundan sonra raporlar daha kısa olsun") → `hafiza/yonetici/ogrenilenler.md`'ye ekle

@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Markalar ve siteleri. Gizli bilgi (jeton, şifre) bu dosyaya ASLA yazılmaz. urun_feed: Google Merchant XML feed adresi. haric_kelimeler: sosyal medyada paylaşılmayacak ürünler (başlık/kategoride geçerse). oncelikli_kelimeler: öne çıkarılacak ürünler. gsc_mulk: Search Console mülkü, ör. 'sc-domain:ambalajshop.ro'. onayli_sayilar: patronun onayladığı mesajlardaki sayılar (Ürün Bilgi Bekçisi bunların dışındaki her sayıyı ürün verisinde arar). onayli_gorsel_metinler: markanın kendi sitesinde yazan mesajlar (görselde fayda ikonu olarak kullanılabilir). paylasim_saati: onaylanan paylaşımın yayınlanacağı en etkili saat (Bükreş). paylasim_gunleri: taslak hazırlanacak günler. seo_tohumlar: SEO Uzmanı'nın günlük anahtar kelime araştırmasında kullandığı başlangıç kelimeleri (Romence, aksansız). telegram_kanal: markanın herkese açık Telegram kanalı (bot yalnız 'mesaj gönder' yetkili yönetici; blog yazıları buraya otomatik duyurulur). youtube: Shorts kanalı (kanal_id boşsa o marka için video ÜRETİLMEZ — ChatGPT hakkı boşa gitmesin), hesap: kanalın Google hesabı, gunluk: günlük video sayısı. merchant_id: Google Merchant Center hesap numarası (Talep Analisti salt okunur tıklama verisini buradan alır).",
+  "_aciklama": "Markalar ve siteleri. Gizli bilgi (jeton, şifre) bu dosyaya ASLA yazılmaz. urun_feed: Google Merchant XML feed adresi. haric_kelimeler: sosyal medyada paylaşılmayacak ürünler (başlık/kategoride geçerse). oncelikli_kelimeler: öne çıkarılacak ürünler. gsc_mulk: Search Console mülkü, ör. 'sc-domain:ambalajshop.ro'. onayli_sayilar: patronun onayladığı mesajlardaki sayılar (Ürün Bilgi Bekçisi bunların dışındaki her sayıyı ürün verisinde arar). onayli_gorsel_metinler: markanın kendi sitesinde yazan mesajlar (görselde fayda ikonu olarak kullanılabilir). paylasim_saati: onaylanan paylaşımın yayınlanacağı en etkili saat (Bükreş). paylasim_gunleri: taslak hazırlanacak günler. seo_tohumlar: SEO Uzmanı'nın günlük anahtar kelime araştırmasında kullandığı başlangıç kelimeleri (Romence, aksansız). telegram_kanal: markanın herkese açık Telegram kanalı (bot yalnız 'mesaj gönder' yetkili yönetici; blog yazıları buraya otomatik duyurulur). youtube: Shorts kanalı (kanal_id boşsa o marka için video ÜRETİLMEZ — ChatGPT hakkı boşa gitmesin), hesap: kanalın Google hesabı, gunluk: günlük video sayısı. merchant_id: Google Merchant Center hesap numarası (Talep Analisti salt okunur tıklama verisini buradan alır). | 11.12.2026: emmar ile ferroshop'un ÜRÜNLERİ yer değiştirdi (patron): emmar.ro artık tesisat/hırdavat/alet/bahçe, ferroshop.ro Noel/hediye/balon/parti/mutfak/ev-temizlik. Kategoriye bağlı alanlar (kitle, kelimeler, saatler, SEO, onaylı metinler) buna göre değiştirildi; ad/site/feed/kanal/YouTube/Merchant alanları sitede kaldı.",
   "markalar": {
     "ambalajshop": {
       "ad": "AmbalajShop.ro",
@@ -69,9 +69,58 @@
     "emmar": {
       "ad": "Emmar.ro",
       "site": "https://emmar.ro",
-      "kitle": "B2C: Noel, hediye, parti ve ev ürünleri",
+      "kitle": "Ustalar, firmalar ve bireysel: tesisat, hırdavat, el aletleri, bahçe",
       "dil": "ro",
       "urun_feed": "https://emmar.ro/google-feed.xml",
+      "gsc_mulk": "",
+      "aktif": true,
+      "haric_kelimeler": [],
+      "oncelikli_kelimeler": [],
+      "onayli_sayilar": [
+        "500",
+        "14"
+      ],
+      "onayli_gorsel_metinler": [
+        "Livrare gratuită de la 500 lei",
+        "Facturare pentru firme",
+        "Stoc real, actualizat zilnic",
+        "Plătiți la primirea coletului",
+        "Consultanță tehnică",
+        "Scule și materiale, livrate în toată România"
+      ],
+      "paylasim_saati": "09:30",
+      "paylasim_gunleri": "pzt,sal,car,per,cum",
+      "seo_tohumlar": [
+        "robinet",
+        "baterie sanitara",
+        "fitinguri",
+        "teava ppr",
+        "silicon",
+        "spuma poliuretanica",
+        "pompa apa",
+        "filtru apa",
+        "racorduri",
+        "feronerie",
+        "suruburi",
+        "dibluri",
+        "lacat",
+        "scule",
+        "materiale instalatii sanitare"
+      ],
+      "telegram_kanal": "@emmar_ro",
+      "youtube": {
+        "kanal_id": "",
+        "hesap": "emmar-gmail",
+        "gunluk": 1
+      },
+      "merchant_id": ""
+    },
+    "ferroshop": {
+      "ad": "Ferroshop.ro",
+      "site": "https://ferroshop.ro",
+      "kitle": "B2C: Noel, hediye, parti ve ev ürünleri (en-gros ve en-detail)",
+      "dil": "ro",
+      "urun_feed": "https://ferroshop.ro/google-feed.xml",
       "gsc_mulk": "",
       "aktif": true,
       "haric_kelimeler": [
@@ -109,13 +158,15 @@
       ],
       "onayli_sayilar": [
         "250",
-        "40%"
+        "40%",
+        "14"
       ],
       "onayli_gorsel_metinler": [
-        "Livrare rapidă în toată România",
-        "Plata ramburs la curier",
         "Livrare gratuită de la 250 lei",
-        "en-gros și en-detail"
+        "Plata ramburs la curier",
+        "Livrare rapidă în toată România",
+        "en-gros și en-detail",
+        "Retur în 14 zile"
       ],
       "paylasim_saati": "19:30",
       "paylasim_gunleri": "pzt,sal,car,per,cum,cmt",
@@ -133,55 +184,6 @@
         "decoratiuni masa craciun",
         "decoratiuni craciun en gros",
         "ornamente brad"
-      ],
-      "telegram_kanal": "@emmar_ro",
-      "youtube": {
-        "kanal_id": "",
-        "hesap": "emmar-gmail",
-        "gunluk": 1
-      },
-      "merchant_id": ""
-    },
-    "ferroshop": {
-      "ad": "Ferroshop.ro",
-      "site": "https://ferroshop.ro",
-      "kitle": "Ustalar, firmalar ve bireysel: tesisat, hırdavat, el aletleri, bahçe",
-      "dil": "ro",
-      "urun_feed": "https://ferroshop.ro/google-feed.xml",
-      "gsc_mulk": "",
-      "aktif": true,
-      "haric_kelimeler": [],
-      "oncelikli_kelimeler": [],
-      "onayli_sayilar": [
-        "500"
-      ],
-      "onayli_gorsel_metinler": [
-        "Livrare rapidă în toată România",
-        "Produse de calitate",
-        "Plată securizată",
-        "Retur simplu",
-        "Facturare pentru firme",
-        "Stoc real, actualizat zilnic",
-        "Livrare gratuită de la 500 lei"
-      ],
-      "paylasim_saati": "09:30",
-      "paylasim_gunleri": "pzt,sal,car,per,cum",
-      "seo_tohumlar": [
-        "robinet",
-        "baterie sanitara",
-        "fitinguri",
-        "teava ppr",
-        "silicon",
-        "spuma poliuretanica",
-        "pompa apa",
-        "filtru apa",
-        "racorduri",
-        "feronerie",
-        "suruburi",
-        "dibluri",
-        "lacat",
-        "scule",
-        "materiale instalatii sanitare"
       ],
       "telegram_kanal": "@ferroshop_ro",
       "youtube": {
