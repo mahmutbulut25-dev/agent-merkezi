@@ -147,6 +147,14 @@ Görülen: economica.net advertorial (Pungescu — "min. 5000 buc" diyor, doğru
 Bizde: kraft mâner plat personalizate 27×17×29 720 RON / 32×17×35 790 RON, 1000 buc/set (TVA inclus varsayımı katalog fiyatı; açıklama tek cümle).
 Kazanmak için: ürün sayfası metni — fiyat açık + "de la 1000 buc" + baskı adımları + teslim süresi + renk sayısı + logo formatı (PATRON bilgisi; pizza logolu kutuyla aynı 3 soru, 10. gün). Şehir sayfası açma (ince içerik); "livrare în toată România" yeter.
 
+## 2026-12-11 — "fitinguri ppr pret cot teu mufa 20 mm" (ferroshop)
+Görülen: Hornbach (kategori "Fitinguri din plastic" + 10+ ürün sayfası) ve Dedeman ürün sayfaları; 1 eMAG. Yerli niş tesisat mağazası, rehber, ölçü tablosu YOK. Aramada görülen fiyatlar (doğrulanmadı): Dedeman cot PPR 20×20 ≈0,51 lei, mufă 20 ≈0,36; Hornbach cot 20 ≈0,79, teu 20 ≈1,30.
+Bizde: Cot PPR 20 0,39 RON, Cot PPR 32 1,09, Cot 20×1/2 FI 4,79 / FE 6,09 (TVA inclus, katalog) → fiyat rekabetçi. Zayıf yan: başlıklarda "mm" ve açı yok, 3 farklı biçim ("Cot PPR 20" / "Teu PPR 32 mm" / "Teu PPR 25x1/2 FI" / "Teu PPR FI 20 mm × 1/2\""), açıklamalar kalıp. Rakip başlıkları "Cot PPR alb 90° 20 mm" gibi tam. Kazanmak için: tek başlık şablonu (site-duzeltmeleri 11.12) + "Teava si fiting PPR" kategori adı Romence ("Țeavă și fitinguri PPR") + kategori metni (uygulama kuralı kalkınca).
+
+## 2026-12-11 — "fitinguri cupru pret cot 15 mm lipire" (ferroshop)
+Görülen: sonuçların tamamı Hornbach (kategori "Fitinguri lipire" + 10'lu paket ürünleri ≈18,50–37,50 lei/10 buc, presare Sanha, push-fit). Dedeman bile görülmedi.
+Bizde: "Fiting cupru" ~45 ürün (ör. Cot cupru 18/90° FF 4,69 RON/buc), açıklama tek cümle; ölçü "18/90°" biçimi aramadaki "cot cupru 18 mm 90" ile uyuşmuyor; paket mi adet mi doğrulanamadı. Kazanmak için: başlıkta "mm" + "pentru lipire" + adet bilgisi; Hornbach tek başına → Racorduri/Robineți ile aynı tablo.
+
 ## 2026-12-10 — "baterie sanitara cu senzor lavoar pret" (ferroshop)
 Görülen: Altex filtre sayfaları (çoğu), Hornbach "Baterii lavoar cu senzor" alt kategorisi. Aramada görülen fiyatlar (tarih belirsiz, doğrulanmadı): Trendys ≈538 lei, Grohe Bau Cosmopolitan E ≈759–889 lei, Roca L20/L30 ≈950–1829 lei. Rehber/bilgi sayfası yok, yerli niş tesisat mağazası yok.
 Bizde: Baterie lavoar cu senzor SWAN 307,99 RON (TVA inclus), alamă/crom, 220V veya 4×AA, IP67, 15-20 cm algılama, 1-6 bar, flexibil ½ + amestec robineti dahil — açıklama zengin. Kazanmak için: (1) ürün title'ı ürün tipiyle (site-duzeltmeleri 10.12, bekletildi); (2) Baterii sanitare sayfasında "cu senzor" filtresi/alt başlığı; (3) ilerde Tumblr kısa ipucu "pilli mi 220V mu" (Blog Yazarı kuyruğu erirse). Fiyat avantajı gerçek ama sadece 1 ürün.

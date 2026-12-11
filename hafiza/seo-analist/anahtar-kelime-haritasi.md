@@ -190,3 +190,11 @@ NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-ço
 | baloane cifre si litere (10.12) [puan 6] | emmar | genel | Baloane kategori (onay 01.12) + Tumblr "balon cu cifră 35/70/100 cm" | eşlendi | 2026-12-10 |
 | ornamente brad personalizate (10.12) | emmar | özel | kişiye özel süs yok → ürün yok | ürün yok | 2026-12-10 |
 | apa robinet bucuresti / calitate / reddit / detergent la robinet (10.12) | ferroshop | — | musluk suyu kalitesi → YOK SAY | yok say | 2026-12-10 |
+| fitinguri ppr / pret fitinguri ppr / fitinguri pentru ppr (11.12) [puan 9] | ferroshop | satın alma | "Țevi și fitinguri > Teava si fiting PPR" (~99 ürün; ör. /urun/cot-ppr-20-3789 0,39 RON) | eşlendi, başlık şablonu önerildi | 2026-12-11 |
+| fitinguri cupru / pret fitinguri cupru / fitinguri pentru teava de cupru (11.12) [puan 8] | ferroshop | satın alma | "Fiting cupru" (~45 ürün; ör. /urun/cot-cupru-1890-ff-7390 4,69 RON) + "Fiting alama pentru teava cupru" | eşlendi | 2026-12-11 |
+| fitinguri pexal / pentru pex / pentru teava pex (11.12) [puan 7] | ferroshop | genel | "Fiting pex al pex fix" + "Teava pex al pex si fitinguri detasabile" | eşlendi | 2026-12-11 |
+| fitinguri pentru teava pehd / pehd (11.12) [puan 7] | ferroshop | genel | "Fiting pentru teava PEHD" (~37) + "Mufe rapide teava PEHD" | eşlendi | 2026-12-11 |
+| fitinguri / fitinguri ieftine / fitinguri pret / fitinguri pentru tevi (11.12) [puan 7] | ferroshop | satın alma | "Țevi și fitinguri" ana kategori | eşlendi | 2026-12-11 |
+| fitinguri ce inseamna / pentru instalatii de apa (11.12) [puan 5] | ferroshop | bilgi | ileride rehber "PPR, cupru, PEX sau PEHD: ce fitinguri alegi" (kuyruk eriyince) | not | 2026-12-11 |
+| fitinguri pentru gaz / canalizare / pehd electrofuziune (11.12) | ferroshop | genel | gaz robinetleri var ama gaz fitingi ve canalizare/electrofuziune doğrulanmadı → hedefleme | doğrulanamadı | 2026-12-11 |
+| fitinguri … dedeman / leroy merlin (11.12) | ferroshop | — | mağaza adı → YOK SAY | yok say | 2026-12-11 |
