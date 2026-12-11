@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-11 11:22",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 366,
+  "rapor": "⚠️ Sifon yazısı düzeltildi. Kelime sayısını sayamadım: Bash reddedildi, elle tahminim ~1050 (alt sınır 900).\n\nDosya: `calisma/cikti/onaylar/ferroshop-wordpress-sifon-pardoseala.json`\n\n- **Doğruluk:** Editör sifonların katalogda olmadığını söylemişti, kontrol ettim ve doğru çıktı. ROP-SL/SV ürün kodları, \"4 sifon\" iddiası, \"fișele spun…\" ifadeleri ve kategori yolu çıkarıldı. Yazı artık ürüne bağlanmayan genel bilgi rehberi: yanal/dikey çıkış durum tablosu, çap ölçme adımları, grătar ve gövde yüksekliği, koku nedeni, sık hatalar.\n- **Güvenlik:** Montaj bölümüne ve SSS'ye \"instalator autorizat\" uyarısı eklendi. Blok içi ortak kanalizasyonda site yönetiminden izin gerekebileceği de yazıldı.\n- **EN 1253:** Sadece standardın var olduğu belirtiliyor, ürüne bağlanmıyor. Çap birimi \"genelde mm, ürün verisinden doğrula\" diye hedge'lendi.\n- **Tutarsızlık:** \"Trei lucruri\" ile 5 adım uyuşmuyordu, giderildi. \"Ce măsori\" artık sadece 5 adımlı liste.\n- **Kurallar:** Fiyat ve mağaza linki yok. FerroShop.ro düz metin olarak geçiyor, imza ve \"Actualizat: 11 decembrie 2026\" satırı var.\n- **Sınırlama:** Katalogda sifon olmadığı için \"Unde găsești\" paragrafı ürün vaat etmiyor, sadece \"ghiduri FerroShop.ro'da\" diyor.\n\nKarar: FerroShop için sifon gibi tesisat ürünleri katalogda görünmüyor, eski notlarda geçen CR-5014 duş sifonu da yok. SEO Uzmanı'ndan katalogla uyumlu yeni FerroShop brief'i isteyelim mi?",
+  "onaylar": [
+    "FerroShop · WordPress · Yer sifonu, yanal mı dikey mi çıkış (düzeltildi) [b39c02c2]"
+  ],
+  "eylemler": [
+    "FerroShop · Tumblr · Teflon bant: 19 mm × 15 m ne demek, su mu gaz mı → Tumblr (ferroshop): yayınlandı https://sfatul-instalatorului.tumblr.com/post/835695068932423680 · Telegram'a duyuruldu https://t.me/ferroshop_ro/7"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}

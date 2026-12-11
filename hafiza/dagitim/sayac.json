@@ -9,7 +9,8 @@
       "telegram_kanal": 1
     },
     "ferroshop": {
-      "telegram_kanal": 1
+      "telegram_kanal": 2,
+      "tumblr": 1
     }
   }
 }
