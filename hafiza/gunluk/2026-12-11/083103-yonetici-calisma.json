@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-11 08:31",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "brifing",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 15,
+  "rapor": "🟡 Brifing 11 Aralık: 3 konu dikkat istiyor.\n\n⚠️ Sorunlar\n• SEO: Onaylı 20 site metni 12. gündür sitede yok (pizza sayfası ve ürün başlıkları). `tohumlar.json` dosyası 3 gündür okunmuyor. AmbalajShop ve Emmar'da yeni kelime çıkmadı, Revelion (yılbaşı) kelimeleri hiç taranmadı. Öneri: bu ikisini yazılımcıya iletin.\n• Rakip Takip: Snick, Evopack, Romstal, Evamar, La Habibi ve BraziPremium 0 sayfa döndürdü, bu altısı izlenemiyor. Bu hafta yalnızca 5 rakip net izlendi.\n• SEO'nun Ferroshop Telegram duyurusu kural ihlali yüzünden reddedildi (ürün verisinde olmayan sayılar, metne yazılmış link). Yayınlanmadı.\n\n📋 Onay bekleyen: 0\n\n📊 Dün ve bu sabah\n• Sosyal Medya: 3 taslak (AmbalajShop, Emmar, Ferroshop) hazırlandı. Emmar perde LED paylaşımı onaylandı.\n• Blog Yazarı: AmbalajShop alüminyum kase yazısı onaylandı. Editörün işaretlediği 2 sorun düzeltildi.\n• Site Sağlığı: bütün siteler sağlıklı.\n• Rakip Takip: Batiatus koli gamını yeniden düzenliyor. Wepack termosudabil kaselerin adını değiştirdi. e-ambalaj.ro'ya karton çanta ve kraft kase eklendi. Sanitino'ya yaklaşık 55 yeni marka sayfası geldi. Fiyat değişikliği tespit edilmedi.\n\n🗓 Bugünün planı\n• 08:45 Sosyal Medya: günlük taslaklar\n• 10:00 / 14:00 Blog: AmbalajShop. 10:30 Emmar. 11:15 Ferroshop.\n• 19:30 Site Sağlığı kontrolü\n• Dağıtım agent'ı kapalı.\n\n❓ Karar 1: Rakip tarama sorununu teknik tarafa ileteyim mi?\n❓ Karar 2: Logolu kutu bilgisi (teslim süresi, baskı renk sayısı, en az adet) 13 gündür sizden bekleniyor. Bu hafta verebilir misiniz?",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
