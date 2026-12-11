@@ -20,6 +20,8 @@ Bir paylaşımda en fazla birini kullan.
 
 ## Yasak / dikkat
 - Deterjan ve temizlik ürünlerini ÖNE ÇIKARMA, paylaşma (patron istemiyor).
+  11.12.2026'dan beri aynı gruptaki ev sarf ürünleri de (kişisel/intim hijyen, kâğıt ürünleri, oda kokusu spreyi,
+  bulaşık/çamaşır) paylaşılmaz; bunlar config'deki hariç kelimelerle (kategori adlarıyla) otomatik çıkarılır.
 - Abartılı "Crăciun magic" klişeleri yok.
 
 ## Görsel

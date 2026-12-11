@@ -246,10 +246,11 @@ def tur_bul(sade_baslik: str, marka: str = "ambalajshop") -> str:
     if marka == "ferroshop":
         if any(k in s for k in ("craciun", "brad", "glob", "ornament", "mos", "instalati", "lumini", "ghirland")):
             return "e_craciun"
-        if any(k in s for k in ("cadou", "set ")):
-            return "e_cadou"
-        if any(k in s for k in ("petrecere", "balon", "party", "aniversar")):
+        if any(k in s for k in ("petrecere", "balon", "baloan", "party", "aniversar", "tort", "brios", "cifra",
+                                "majorat", "botez", "ghirland", "confetti", "pahare de unica")):
             return "e_petrecere"
+        if any(k in s for k in ("cadou", "set ", "agenda", "cana ", "cani ", "suvenir", "carnet", "lumanare parfum")):
+            return "e_cadou"
         return "e_casa"
     if marka == "emmar":
         if any(k in s for k in ("baterie", "robinet")):

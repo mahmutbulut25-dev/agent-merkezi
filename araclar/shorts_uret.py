@@ -263,17 +263,36 @@ def blog_uyumlu_mu(tur: str, blog: str) -> bool:
     return bool(blog) and any(x in blog.lower() for x in k)
 
 
+_SARKAN = {"de", "cu", "si", "și", "şi", "pentru", "ptr", "din", "la", "in", "în", "pe", "x", "×", "sau", "și/sau"}
+
+
+def _sarkani_at(b: str) -> str:
+    """Sonda yarım kalan ölçü/bağlaç bırakma: "..., 21 ×", "... Color 10", "... cu" gibi."""
+    k = b.split()
+    while len(k) > 1 and (k[-1].lower() in _SARKAN or re.fullmatch(r"[\d.,×x*/+-]+", k[-1])):
+        k.pop()
+    return " ".join(k)
+
+
 def temiz_ad(baslik: str, n: int = 70) -> str:
-    """Ekran için ürün adı: ilk ayraçtan önce, kelime sınırında kısaltılmış, sonda / , - kalmaz."""
+    """Ekran için ürün adı: ilk ayraçtan önce; uzunsa önce virgül bölümlerinde (", " + harf) keser, yetmezse
+    kelime sınırında keser; sonda / , - veya yarım ölçü/bağlaç kalmaz. Kısaysa olduğu gibi kalır
+    (ör. "pentru 10, 12 sau 15 Ouă" bölünmez — kontrol ajanı yakalamıştı)."""
     b = re.split(r"\s[—–-]\s", baslik)[0].strip()
     if len(b) > n:
-        b = b[:n].rsplit(" ", 1)[0]
+        parcalar = re.split(r",\s+(?=[^\d\s])", b)
+        sec = parcalar[0]
+        for p in parcalar[1:]:
+            if len(sec) + 2 + len(p) > n:
+                break
+            sec += ", " + p
+        b = sec if len(sec) <= n else sec[:n].rsplit(" ", 1)[0]
+        b = _sarkani_at(b.rstrip(" ,/-–—;:"))  # sadece KESİLEN adda sarkan ölçü/bağlaç atılır
     return b.rstrip(" ,/-–—;:")
 
 
 def kisa_ad(baslik: str) -> str:
-    """Seslendirme/başlık için kısa ürün adı: ilk ayraçtan önceki kısım, kelime sınırında en fazla ~55 karakter.
-    Virgülde KESİLMEZ (ör. "pentru 10, 12 sau 15 Ouă" yarım kalmasın — kontrol ajanı yakaladı)."""
+    """Seslendirme/başlık için kısa ürün adı (en fazla ~55 karakter), parantez öncesi."""
     return temiz_ad(re.split(r"\(", baslik)[0], 55)
 
 

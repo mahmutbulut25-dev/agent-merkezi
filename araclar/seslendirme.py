@@ -41,9 +41,21 @@ def _yukle():
     return _ses
 
 
+TOL = {"1/2": "jumătate de țol", "3/4": "trei sferturi de țol", "3/8": "trei optimi de țol",
+       "1/4": "un sfert de țol", "5/4": "cinci pe patru țoli"}
+
+
 def okunus(metin: str) -> str:
     """Ekran metnini doğal okunuşa çevirir (site adı, işaretler)."""
     t = metin.replace("ambalajshop.ro", "ambalajshop punct ro").replace("AmbalajShop.ro", "ambalajshop punct ro")
+    t = re.sub(r"\b([A-Za-z][\w-]*)\.ro\b", lambda m: f"{m.group(1).lower()} punct ro", t)  # emmar.ro, FerroShop.ro
+    t = re.sub(r"(\d/\d)\s*[xX×]\s*(?=\d/\d)", r"\1, ", t)  # 1/2x3/8x3/4 → 1/2, 3/8, 3/4
+    t = re.sub(r"(\d)\s*mm\b", r"\1 milimetri", t)
+    # Tesisat ölçüleri (Emmar, 11.12.2026): 1/2, 3/4 ... inç (țol) olarak okunur; "1 sau 2" denmez.
+    t = re.sub(r"(?<![\d/])(\d)/(\d)(?![\d/])(?!\s*(?:kg|g|l|ml|m|cm|mm)\b)",
+               lambda m: TOL.get(f"{m.group(1)}/{m.group(2)}", f"{m.group(1)} pe {m.group(2)}") + " ", t)
+    t = re.sub(r"(\d+)/(\d+)", r"\1 pe \2", t)
+    t = re.sub(r"\bptr\.?\b", "pentru", t, flags=re.I)
     t = t.replace("/", " sau ").replace("—", ",").replace("–", ",")
     t = re.sub(r"(\d+)\s*[xX×]\s*(\d+)", r"\1 pe \2", t)
     t = re.sub(r"\bcm\b", "centimetri", t, flags=re.I)
