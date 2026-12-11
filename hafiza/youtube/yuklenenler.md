@@ -12,3 +12,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-11 | Vinzi ouă la pachet și ai nevoie de cutii? #Shorts | https://ambalajshop.ro/urun/caserola-din-polipropilena-pentru-10-oua-i1vhX |  | https://youtube.com/shorts/WkAnIscUQTI |
 | 2026-12-11 | Faci torturi mari pentru comenzi? \| Discuri aurii/negre pentru tort, Ø 22–40 cm, 3 mm #Shorts | https://ambalajshop.ro/urun/discuri-auriinegre-o-22-mm-3-mm-meTjl |  | https://youtube.com/shorts/H929uAVV2Fk |
 | 2026-12-11 | Faci pizza la livrare în fiecare seară? \| Cutie Pizza 32x32 cm #Shorts | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-costanta-alba-kraft-pctA8 |  | https://youtube.com/shorts/1QIgNxo9mUo |
+| 2026-12-11 | Cafeaua la pachet pentru doi, cum o duci? \| Suport din Carton pentru 2 Pahare #Shorts | https://ambalajshop.ro/urun/suport-carton-2-cupe-pentru-livrare-rapida-xjRHn |  | https://youtube.com/shorts/cTnq27ssRik |
