@@ -1,0 +1,25 @@
+name: Site incelemesi (salt okunur)
+
+# Markaların gerçek feed'lerini okuyup sistemin sitelerle uyumunu raporlar. Hiçbir şey yazmaz/yayınlamaz.
+on:
+  workflow_dispatch:
+    inputs:
+      markalar:
+        description: "Boşlukla ayrılmış marka kodları"
+        default: "emmar ferroshop"
+
+permissions:
+  contents: read
+
+jobs:
+  incele:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt pillow numpy opencv-python-headless
+      - run: python3 araclar/site_inceleme.py ${{ inputs.markalar }}
