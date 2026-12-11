@@ -96,18 +96,42 @@ def wordpress(marka: str, h: dict, uygula: bool) -> list[str]:
 
 
 # --- Tumblr (NPF) ------------------------------------------------------------
+def _metin_ve_harita(marka: str, metin: str) -> tuple[str, int, list]:
+    """Değiştirilmiş metin, değişiklik sayısı ve [(eski_bitis, fark)] listesi (biçim aralıklarını kaydırmak için)."""
+    desen, yeni = DEGISIM[marka]
+    parcalar, kaymalar, son, fark = [], [], 0, 0
+    for m in desen.finditer(metin):
+        yerine = yeni + (".ro" if m.group(1) else "")
+        parcalar += [metin[son:m.start()], yerine]
+        fark += len(yerine) - (m.end() - m.start())
+        kaymalar.append((m.end(), fark, m.start()))
+        son = m.end()
+    parcalar.append(metin[son:])
+    return "".join(parcalar), len(kaymalar), kaymalar
+
+
+def _kaydir(i: int, kaymalar: list) -> int:
+    d = 0
+    for bitis, fark, bas in kaymalar:
+        if i >= bitis:
+            d = fark
+        elif i > bas:  # değişen kelimenin içine düşen sınır → kelimenin sonuna çek
+            return bitis + fark
+    return i + d
+
+
 def _npf_degistir(marka: str, bloklar: list) -> tuple[list, int]:
-    """Metin bloklarında adı değiştirir; biçim aralıkları (formatting) kayarsa diye uzunluk değişen blokta
-    biçimi atar (sadece o blok düz metin olur)."""
+    """Metin bloklarında adı değiştirir; kalın/italik/link gibi biçim aralıklarını yeni konumlara kaydırır."""
     toplam, yeni = 0, []
     for b in bloklar:
         b = dict(b)
         if b.get("type") == "text":
-            t, n = degistir(marka, b.get("text", ""))
+            t, n, kaymalar = _metin_ve_harita(marka, b.get("text", ""))
             if n:
                 toplam += n
-                if len(t) != len(b.get("text", "")):
-                    b.pop("formatting", None)
+                if b.get("formatting"):
+                    b["formatting"] = [dict(f, start=_kaydir(f["start"], kaymalar), end=_kaydir(f["end"], kaymalar))
+                                       for f in b["formatting"]]
                 b["text"] = t
         yeni.append(b)
     return yeni, toplam
