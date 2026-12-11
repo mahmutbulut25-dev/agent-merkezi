@@ -22,6 +22,13 @@ KOK = Path(__file__).resolve().parent.parent
 MARKALAR = json.loads((KOK / "config" / "markalar.json").read_text(encoding="utf-8"))["markalar"]
 
 
+def _bugun() -> str:
+    """Bükreş saatine göre bugünün tarihi (yükleyici görev de bunu karşılaştırır)."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    return datetime.now(ZoneInfo("Europe/Bucharest")).date().isoformat()
+
+
 def main() -> int:
     p = argparse.ArgumentParser()
     p.add_argument("--marka", default="ambalajshop")
@@ -68,7 +75,7 @@ def main() -> int:
                          "aciklama": meta["aciklama"], "urun_link": meta["urun_link"], "blog": meta.get("blog", ""),
                          "puan": meta.get("kontrol", {}).get("puan")})
         print(f"✅ {len(videolar)}/{a.adet}: {meta['baslik']}")
-    (cikti / "kuyruk.json").write_text(json.dumps({"tarih": date.today().isoformat(), "marka": a.marka,
+    (cikti / "kuyruk.json").write_text(json.dumps({"tarih": _bugun(), "marka": a.marka,
                                                    "kanal": MARKALAR.get(a.marka, {}).get("youtube", {}),
                                                    "videolar": videolar,
                                                    "reddedilen": reddedilen}, ensure_ascii=False, indent=1),

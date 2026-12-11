@@ -6,7 +6,10 @@ name: YouTube Shorts Gece Partisi
 
 on:
   schedule:
-    - cron: "0 3 * * *"   # 05:00 Bükreş (kış)
+    # GitHub zamanlayıcısı bazen atlıyor (11 Aralık'ta 05:00 çalışmadı) → iki deneme;
+    # bugünün kuyruğu zaten varsa ikincisi hiçbir şey yapmadan biter.
+    - cron: "17 1 * * *"  # 03:17 Bükreş (kış)
+    - cron: "17 3 * * *"  # 05:17 Bükreş (kış)
   workflow_dispatch:
     inputs:
       adet:
@@ -24,7 +27,25 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    outputs:
+      atla: ${{ steps.kontrol.outputs.atla }}
+    steps:
+      - name: Bugünün kuyruğu zaten var mı? (sadece zamanlanmış çalışmada)
+        id: kontrol
+        run: |
+          bugun=$(TZ=Europe/Bucharest date +%F)
+          t=$(curl -fsS -H "Authorization: Bearer ${{ github.token }}" \
+              "https://raw.githubusercontent.com/${{ github.repository }}/shorts-kuyruk/kuyruk.json" 2>/dev/null \
+              | python3 -c "import json,sys;print(json.load(sys.stdin).get('tarih',''))" 2>/dev/null || true)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$t" = "$bugun" ]; then
+            echo "Bugünün ($bugun) kuyruğu zaten hazır; atlanıyor."; echo "atla=1" >> "$GITHUB_OUTPUT"
+          fi
+
   parti:
+    needs: kontrol
+    if: needs.kontrol.outputs.atla != '1'
     runs-on: ubuntu-latest
     timeout-minutes: 330
     steps:
