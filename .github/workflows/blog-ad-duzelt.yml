@@ -1,0 +1,32 @@
+name: Blog site adı düzeltmesi (Emmar ↔ FerroShop takası)
+
+# Tek seferlik bakım (11.12.2026): yer değiştiren ürünler yüzünden eski blog yazılarındaki site adını günceller.
+# Önce "deneme" (hiçbir şey değiştirmez, listeler), sonra "uygula".
+on:
+  workflow_dispatch:
+    inputs:
+      mod:
+        description: "deneme veya uygula"
+        default: "deneme"
+
+permissions:
+  contents: read
+
+jobs:
+  duzelt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Çalıştır
+        env:
+          KAPI_URL: ${{ secrets.KAPI_URL }}
+          KAPI_SECRET: ${{ secrets.KAPI_SECRET }}
+          KANAL_HESAPLAR: ${{ secrets.KANAL_HESAPLAR }}
+        run: |
+          if [ "${{ inputs.mod }}" = "uygula" ]; then python3 araclar/blog_ad_duzelt.py --uygula; else python3 araclar/blog_ad_duzelt.py --deneme; fi

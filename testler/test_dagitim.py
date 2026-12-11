@@ -229,3 +229,11 @@ def test_telegram_gecmis_eskiden_baslar_tekrar_etmez(monkeypatch):
     assert len(gonderilen) == 3
     dagitim.telegram_gecmis(5)
     assert len(gonderilen) == 3
+
+
+def test_blog_ad_duzelt_sadece_gorunen_site_adini_degistirir():
+    import blog_ad_duzelt as b
+    t, n = b.degistir("emmar", '<img src="https://ferroshop.ro/a.jpg"> Pe FerroShop.ro. www.ferroshop.ro ferroshop.ro/x')
+    assert n == 1 and "Pe Emmar.ro." in t and "https://ferroshop.ro/a.jpg" in t and "ferroshop.ro/x" in t
+    t, n = b.degistir("ferroshop", "Emmar.ro, emmar-gmail")
+    assert n == 1 and t.startswith("FerroShop.ro") and "emmar-gmail" in t
