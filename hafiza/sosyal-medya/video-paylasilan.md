@@ -8,3 +8,5 @@
 | 2026-12-11 | ambalajshop | https://youtube.com/shorts/cTnq27ssRik | ✓ 1505517628214959 | ✓ 18021273929956114 |
 | 2026-12-11 | ambalajshop | https://youtube.com/shorts/YFV8GlS_KMU | ✓ 1710739984090131 | ✓ 18118331596890570 |
 | 2026-12-11 | ambalajshop | https://youtube.com/shorts/N2FBZ5OPxtY | ✓ 2168892770406257 | ✓ 17877603648602009 |
+| 2026-12-11 | emmar | emmar:https://emmar.ro/produs/robinet-mini-12-2639:2026-12-11 | ✓ 2678965962568333 | ✓ 18002740041050587 |
+| 2026-12-11 | ferroshop | ferroshop:https://ferroshop.ro/urun/balon-folie-in-forma-de-brad-de-craciun-3d-verde-cu-imprimeu-de-craciun-129-179-cm-pachet-8-bucati:2026-12-11 | ✓ 1169159272690053 | ✓ 18192027757422490 |
