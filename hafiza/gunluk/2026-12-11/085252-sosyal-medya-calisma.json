@@ -1,0 +1,24 @@
+{
+  "zaman": "2026-12-11 08:52",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 103,
+  "rapor": "Günün üç taslağını hazırladım ve onaya sundum. Bekçiyi çalıştırmadım, bu iş çalıştırıcıda.\n\n- **AmbalajShop:** Altın kare pasta kutusu (Cutii tort aurii square), 25'lik set. Fiyat 42,70 RON'dan başlıyor, 4 boyu var. Açı: ürün vitrini.\n- **Emmar:** Işıklı ahşap Advent takvimi, 30 cm. Fiyat 70,99 RON, tanesi. Açı: sezon, Noel geri sayımı.\n- **Ferroshop:** Sensörlü lavabo bataryası SWAN. Fiyat 307,99 RON. Açı: ürün vitrini.\n\nHer taslakta Romence metin, Türkçe çeviri, ürün bilgi kartı ve çerçeveli reklam görseli için İngilizce istem var. Görsel yazılarının listesi de ekli. Üç taslak da 11 Aralık için `hazirlananlar.jsonl`'a işlendi. Taslaklar `calisma/cikti/onaylar/` altında.\n\n⚠️ Bash izni verilmedi. Bu yüzden iki şeyi yapamadım:\n- `urun-bilgi/<marka>.jsonl` dosyalarına ürün bilgisi satırı eklenmedi. Kartlar yalnızca taslakların `icerik` kısmında duruyor.\n- Ürün sayfalarını (WebFetch) açmadım. Bilgiler sadece katalog kayıtlarından geldi.\n\n⚠️ AmbalajShop ürün linkinin sonu \"32x32 cm\" diyor. Sayfadaki ölçüler ise 19–28 cm. Paylaşımda sadece katalogdaki ölçüleri kullandım. Sitedeki link adını kontrol etmeniz iyi olur.\n\nDoğrulanamayan bilgiler paylaşıma girmedi: kutu kalınlığı ve gıdaya uygunluk belgesi, takvimin çekmece sayısı, batarya garantisi.\n\nOnay bekliyor. Onaylarsanız yayın saatleri şöyle: Ferroshop 09:30, AmbalajShop 11:00, Emmar 19:30. Hangisini düzelteyim?",
+  "onaylar": [
+    "AmbalajShop · Cutii tort aurii square, 25 buc/set [256b48bc]",
+    "Emmar · Calendar de Advent din lemn cu sertărașe și lumină, 30 cm [dc517f82]",
+    "Ferroshop · Baterie lavoar cu senzor SWAN [7fce7be1]"
+  ],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=71sn deneme=1 gecti=True atlandi=None sorunlar=[]",
+    "görsel [emmar]: süre=162sn deneme=2 gecti=False atlandi=None sorunlar=[\"Ürünün üstündeki çekmece numaraları bozuk: sol sütunda 11 yerine ikinci bir '19' görünüyor ve 19 iki kez geçiyor. Gerçek üründe 11 yazıyor.\", 'Birinci çekmecede numara yok, sadece kalp var. Gerçek üründe 1 numarası olmalı.', 'Çekmece numaraları ve işlemeleri genel olarak gerçek fotoğraftakiyle birebir eşleşmiyor (ör. 13 ve 14 numaralı çekmecelerin yerleşimi ve baskıları). Bu uydurma veya bozuk baskı sayılır.', 'Ürünün açısı ve oranı gerçek fotoğraftan farklı: daha geniş ve daha az derin görünüyor, çerçeve kalınlığı değişmi",
+    "görsel [ferroshop]: süre=68sn deneme=1 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
