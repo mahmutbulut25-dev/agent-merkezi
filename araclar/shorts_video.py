@@ -14,6 +14,7 @@ from __future__ import annotations
 import math
 import random
 import subprocess
+import re
 import textwrap
 import wave
 from dataclasses import dataclass, field
@@ -200,7 +201,15 @@ def _zemin_tam(foto: Image.Image) -> np.ndarray:
     return (z * karart).astype(np.uint8)
 
 
+def _bolunmez(metin: str) -> str:
+    """Ölçüler satır sonunda bölünmesin: "129 × 179 cm", "2 m", "Ø 22" tek parça kalır."""
+    metin = re.sub(r"(\d)\s+([×x])\s+(?=\d)", "\\1\u00a0\\2\u00a0", metin)
+    metin = re.sub(r"(\d)\s+(cm|mm|m|ml|l|kg|g|buc|bucăți|OZ)\b", "\\1\u00a0\\2", metin)
+    return re.sub(r"([ØøΦ])\s+(?=\d)", "\\1\u00a0", metin)
+
+
 def _blok(metin: str, boyut: int, y: int, t0: float, renk=BEYAZ, kutu=None, genislik: int = 26) -> list[Yazi]:
+    metin = _bolunmez(metin)
     return [Yazi(yazi_resmi(sat, boyut, renk=renk, kutu=kutu), (W // 2, y + i * int(boyut * 1.3)), t0 + i * 0.08)
             for i, sat in enumerate(textwrap.wrap(metin, genislik, break_on_hyphens=False)[:3])]
 
