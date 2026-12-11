@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-11 10:05",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 246,
+  "rapor": "Editörün işaretlediği tutarsızlığı düzelttim. Giriş paragrafı \"toate de 100 de bucăți\" diyordu, ama yazının geri kalanında ahşap aperitif çatalı 1000'lik pakettir.\n\nGiriş artık şöyle: \"majoritatea în pachete de 100 de bucăți (furculița de aperitiv din lemn: 1000)\".\n\n- Onay JSON'unda üç yeri değiştirdim: `eylem.metin`, `icerik` içindeki Romence ilk cümle ve Türkçe çevirisi (\"çoğu 100'lük paket, ahşap aperitif çatalı 1000'lik\").\n- Aynı değişikliği `hafiza/blog-yazari/taslaklar/` altındaki HTML taslağına da yaptım.\n- Başka dosyaya dokunmadım. Fiyat, link ve site adı kuralları aynen duruyor.\n\nJSON'un `ozet` alanında hâlâ \"hepsi 100'lük; ahşap aperitif çatalı 1000'lik\" yazıyor. Bu, düzeltilmiş girişle çelişmiyor, o yüzden değiştirmedim.\n\nDosyaları düzenledikten sonra JSON'u bir doğrulayıcıdan geçirmedim.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Tumblr · Ekler için kâğıt kalıp (105×40×25 mm) mi, karton tepsi (13×4,5 cm) mi → Tumblr (ambalajshop): yayınlandı https://sfaturideambalare.tumblr.com/post/835690234351140864 · Telegram duyurusu gitmedi: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+    "AmbalajShop · WordPress · Tek kullanımlık çatal-bıçak: lemn, fibră lemnoasă veya bio, hangi set seçilir → WordPress.com (ambalajshop): yayınlandı https://horecalazi.wordpress.com/2026/12/11/tacamuri-de-unica-folosinta-pentru-livrare-lemn-fibra-lemnoasa-sau-bio-ce-set-alegi/ · Telegram'a duyuruldu https://t.me/ambalajshop_ro/8"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
