@@ -3,6 +3,7 @@ name: YouTube Shorts Gece Partisi
 # Her gece (Mac kapalıyken) günün videolarını üretir ve 'shorts-kuyruk' dalına koyar.
 # Mac açılınca saat başı çalışan görev kuyruğu bulur ve hepsini YouTube'a yükler.
 # Patron kararı (10 Aralık 2026): günde 10 video, bilgisayar ilk açıldığında hepsi yayınlansın.
+# 11 Aralık 2026: YouTube günlük yükleme sınırı yüzünden günde 6 video (config/markalar.json → youtube.gunluk).
 
 on:
   schedule:
@@ -14,7 +15,7 @@ on:
     inputs:
       adet:
         description: "Kaç video üretilsin"
-        default: "10"
+        default: "6"
       baslangic_sira:
         description: "Öncelik grubu sırası (0 pizza, 1 kafe, 2 diğer)"
         default: "0"
@@ -72,7 +73,7 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           KAPI_URL: ${{ secrets.KAPI_URL }}
           KAPI_SECRET: ${{ secrets.KAPI_SECRET }}
-          ADET: ${{ inputs.adet || '10' }}
+          ADET: ${{ inputs.adet || '6' }}
           SIRA: ${{ inputs.baslangic_sira || '0' }}
         run: |
           # AmbalajShop (kök klasör) önce; sonra YouTube kanalı tanımlı diğer markalar alt klasöre (günde 1).

@@ -93,3 +93,10 @@ def test_otomatik_blog_yayini_yetki_yukseltmesidir():
     yeni = {"agents": {"blog-yazari": {"seviye": 1, "aktif": True, "otomatik_blog_yayini": True}}}
     satirlar, yukseltme = o.agents_farki(eski, yeni)
     assert yukseltme and any("otomatik blog yayını açıldı" in s for s in satirlar)
+
+
+def test_otomatik_sosyal_yayin_yetki_yukseltmesidir():
+    eski = {"agents": {"sosyal-medya": {"seviye": 1, "aktif": True}}}
+    yeni = {"agents": {"sosyal-medya": {"seviye": 1, "aktif": True, "otomatik_sosyal_yayin": True}}}
+    fark, yukseltme = o.agents_farki(eski, yeni)
+    assert yukseltme and any("otomatik sosyal" in f for f in fark)

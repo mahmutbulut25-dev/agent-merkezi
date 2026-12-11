@@ -6,7 +6,7 @@ Videolar gece GitHub'da üretilir (Mac kapalıyken); Mac açılınca saat başı
 Kontrolden geçmeyen video kuyruğa girmez; yerine başka ürün denenir (en fazla 2N deneme).
 ChatGPT görsel üretemezse (sınır/bağlantı) parti orada durur: kalitesiz video üretilmez.
 
-Kullanım: python3 araclar/shorts_parti.py --adet 10 --cikti calisma/cikti/kuyruk
+Kullanım: python3 araclar/shorts_parti.py --adet 6 --cikti calisma/cikti/kuyruk
 """
 from __future__ import annotations
 
@@ -31,7 +31,7 @@ def _bugun() -> str:
 def main() -> int:
     p = argparse.ArgumentParser()
     p.add_argument("--marka", default="ambalajshop")
-    p.add_argument("--adet", type=int, default=10)
+    p.add_argument("--adet", type=int, default=6)
     p.add_argument("--cikti", default=str(KOK / "calisma" / "cikti" / "kuyruk"))
     p.add_argument("--baslangic-sira", type=int, default=0)
     a = p.parse_args()
@@ -40,7 +40,7 @@ def main() -> int:
     cikti.mkdir(parents=True)
     secilen, videolar, reddedilen = [], [], []
     deneme = 0
-    while len(videolar) < a.adet and deneme < 2 * a.adet:
+    while len(videolar) < a.adet and deneme < 3 * a.adet:  # kontrol ajanı ~%40 geçiriyor
         deneme += 1
         sira = a.baslangic_sira + len(videolar)
         klasor = cikti / f"{len(videolar) + 1:02d}"

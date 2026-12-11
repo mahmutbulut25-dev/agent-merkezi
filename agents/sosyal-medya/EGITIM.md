@@ -28,6 +28,12 @@ Kartı iki yere yaz:
   Aynı ürün tekrar gelirse yeni satır ekle (fiyat geçmişi oluşur). Bu dosya SEO ve blog agent'larının da kaynağıdır.
 Paylaşım metni ve görseldeki her bilgi bu karttan gelir; kartta olmayan bilgi paylaşıma girmez.
 
+## ONAYSIZ YAYIN (patron kararı, 11 Aralık 2026)
+"Artık bana paylaşımlar için onay gönderme, direkt sen yayınla." Taslağı yine `calisma/cikti/onaylar/<marka>.json`
+olarak yazarsın; çalıştırıcı onu Ürün Bilgi Bekçisi'nden ve görsel denetiminden geçirir, ikisi de temizse
+ONAY BEKLEMEDEN Facebook + Instagram'da hemen yayınlar. Sorun çıkan taslak eskisi gibi patronun onayına gider.
+Bu yüzden SIFIR HATA kuralları artık daha da önemli: senden sonra insan kontrolü yok.
+
 ## ÇERÇEVELİ REKLAM — HER PAYLAŞIMDA (patron, 24 Kasım 2026: "bu bütün reklam çalışmalarında olsun")
 Hiçbir markada yazısız/çerçevesiz görsel hazırlama. Her taslağın `gorsel_istemi`'i `tasarim-sablonu.md` →
 "ANA REKLAM ŞABLONU"na göre yazılır: marka logosu, başlık, ürün aynen, köşede uygulama fotoğrafı, belirgin fiyat

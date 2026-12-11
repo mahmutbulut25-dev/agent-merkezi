@@ -628,6 +628,15 @@ def ciktilari_isle(ad: str, a: dict, kapi, durum) -> dict:
                                      f"Tekrar için Telegram'a '{eylem.get('marka')} sosyal medya yeniden hazırla' yaz.")
                 eylem["urun_foto"] = eylem.get("urun_foto") or eylem.get("foto_url")
                 eylem["foto_url"] = g["foto_url"] = gs["url"]
+                if (a.get("otomatik_sosyal_yayin") and gs.get("gecti") and not durum.get("durduruldu")):
+                    # Patron kararı (11.12.2026): "artık bana paylaşımlar için onay gönderme, direkt yayınla".
+                    # Bekçiden ve görsel denetiminden temiz geçen paylaşım onay beklemeden yayınlanır;
+                    # görsel denetimi geçmezse veya paylaşım hata verirse eskisi gibi onaya gider.
+                    try:
+                        s["eylemler"].append(f"{g.get('baslik') or dosya.stem} → {uygula.uygula(eylem)}")
+                        continue
+                    except Exception as x:  # noqa: BLE001
+                        s["notlar"].append(f"otomatik paylaşım olmadı, onaya sunuluyor: {str(x)[:200]}")
                 if gs.get("gecti"):
                     ozet = f"🖼 Görsel ChatGPT modeliyle üretildi ve otomatik denetimden geçti ({gs['deneme']}. deneme).\n" + ozet
                 else:
@@ -689,6 +698,12 @@ KISA_RAPORLU = {"blog-yazari", "sosyal-medya"}  # işleri zaten onay kartıyla g
 
 
 def rapor_hazirla(ad, a, rapor, c, notlar, basarili) -> str:
+    if ad == "sosyal-medya" and basarili and c["eylemler"] and not c["hatalar"]:
+        p = [f"📣 {a['ad']}: {len(c['eylemler'])} paylaşım otomatik yayınlandı (bekçi + görsel denetiminden geçti)."]
+        p += [f"• {x}" for x in c["eylemler"]]
+        if c["onaylar"]:
+            p.append(f"📥 {len(c['onaylar'])} paylaşım denetim uyarısıyla onayınıza geldi.")
+        return "\n".join(p + notlar)
     if ad == "blog-yazari" and basarili and c["eylemler"] and not c["hatalar"]:
         p = [f"📗 {a['ad']}: {len(c['eylemler'])} yazı otomatik yayınlandı (editör kontrolünden geçti)."]
         p += [f"• {x}" for x in c["eylemler"]]
