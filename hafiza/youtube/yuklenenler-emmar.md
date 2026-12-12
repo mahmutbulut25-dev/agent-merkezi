@@ -18,3 +18,4 @@
 | 2026-12-12 | Unde agăți prosoapele în baie? \| Carlig baie dublu Stylish #Shorts | https://emmar.ro/produs/carlig-baie-dublu-stylish-4637 |  | https://youtube.com/shorts/bjxES7BJObM |
 | 2026-12-12 | Ți s-a stricat bateria de la chiuvetă? \| Baterie tip lebada pentru apa rece #Shorts | https://emmar.ro/produs/baterie-tip-lebada-pentru-apa-rece-6574 |  | https://youtube.com/shorts/zECDSefSat4 |
 | 2026-12-12 | Ai de zugrăvit pereții și nu ai rolele potrivite? #Shorts | https://emmar.ro/produs/set-2-role-trafalet-microfibra-100x10x6-plus-8080 |  | https://youtube.com/shorts/0HmZJ3oe3w0 |
+| 2026-12-12 | Ai multe circuite de încălzire în pardoseală? \| Set distribuitor INOX cu debitmetre #Shorts | https://emmar.ro/produs/set-distribuitor-inox-cu-debitmetre-aerisitor-manual-si-robineti-de-golire-1-14-cai-9042 |  | https://youtube.com/shorts/DuFPctwybX8 |
