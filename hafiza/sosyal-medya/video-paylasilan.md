@@ -39,3 +39,4 @@
 | 2026-12-12 | ambalajshop | https://youtube.com/shorts/hiKpqczDm1A | ✓ 1803272707396384 | ✓ 18113073122219304 |
 | 2026-12-12 | ambalajshop | https://youtube.com/shorts/OZ5Xn0akW9U | ✗ Meta hatası 100: Unsupported get request. Object with ID '2235688644051283' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API | ✓ 18138389377709047 |
 | 2026-12-12 | ambalajshop | https://youtube.com/shorts/Acm4vOO8ehM | ✗ Meta hatası 100: Unsupported get request. Object with ID '1750741423238150' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API | ✓ 18110408585328430 |
+| 2026-12-12 | ambalajshop | https://youtube.com/shorts/L3p0iGDhQG8 | ✓ 3089269474754016 | ✓ 18383901553243936 |
