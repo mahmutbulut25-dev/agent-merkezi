@@ -15,3 +15,4 @@ Panolar: "Cutii pizza și ambalaje pentru pizzerii", "Ambalaje pentru cofetării
 | 2026-12-11 | 🎬 Cafeaua la pachet pentru doi, cum o duci? Suport din carton pentru 2 pahare | https://ambalajshop.ro/urun/suport-carton-2-cupe-pentru-livrare-rapida-xjRHn | Shorts videosu (video pin, AI etiketli) | Take-away |
 | 2026-12-11 | 🎬 Prăjiturile tale stau pe o bază prea mică? Planșe tort din carton aurii/negre | https://ambalajshop.ro/urun/plansele-auriinegre-17x35-cm-3-mm-18jqK | Shorts videosu (video pin, AI etiketli) | Cofetării |
 | 2026-12-11 | 🎬 Cum împachetezi pizza pentru livrare? Cutie pizza 32x32 cm | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-brasov-alba-kraft-fFt7g | Shorts videosu (video pin, AI etiketli) | Cutii pizza |
+| 2026-12-12 | 🎬 Pizza ajunge acasă strivită? Cutie Pizza 32x32 cm | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-timisoara-alba-kraft-WxHdV | Shorts videosu (video pin, AI etiketli) | Cutii pizza |
