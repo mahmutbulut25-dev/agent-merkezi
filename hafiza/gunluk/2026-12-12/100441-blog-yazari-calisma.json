@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-12-12 10:04",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 221,
+  "rapor": "✅ AmbalajShop için 2 yazı hazırladım ve onaya sundum. Bash kapalıydı; kelime sayısını ve JSON'u kontrol edemedim.\n\n📝 WordPress, uzun yazı (~1150 kelime, elle tahmin):\n• Konu: Dikdörtgen kâğıt kek kalıpları. Katalogdaki 4 ölçü arasında nasıl seçim yapılır (160×65×50, 199×73×60, 220×90×45, 236×77×70 mm).\n• İçinde ölçü/set/renk tablosu, 150/300/500 adet için kaç set gerektiği hesabı ve suyla kapasite ölçme adımları var. Kâğıt ve alüminyum kalıp karşılaştırması ile 5 soruluk SSS de var.\n• Katalog kapasite ve sıcaklık vermiyor. Yazıda bunu açıkça \"katalog vermiyor\" diye yazdım.\n\n📝 Tumblr, kısa ipucu (~420 kelime, elle tahmin):\n• Konu: Bambu şiş çubuğu, 150/200/250 mm. Hangi boy hangi kullanıma uygun, davetli sayısına göre kaç 500'lük paket gerekir.\n• Çubuk kalınlığı ve uç şekli katalogda yok. Yazıda bunu belirttim.\n\nHer iki yazıda marka adı AmbalajShop.ro düz metin olarak geçiyor ve \"Unde găsești\" paragrafı ile imza satırı var. Fiyat ve mağaza linki yok.\n\n⚠️ İki risk var:\n• Kalıp yazısı, 10 Aralık alüminyum kaseler yazısıyla \"aynı konu\" sayılıp reddedilebilir. Reddedilirse yerine \"hârtie alimentară 30×40\" veya \"platou oval negru\" yazarım.\n• 27 Kasım cozonac yazısındaki büyük tava ölçüsü (245×115×70) katalogla uyuşmuyor. Katalogda 185×105/H65 yazıyor. O yazının düzeltilmesi gerekebilir.\n\nÖğleden sonraki görev için sıra Blogger'da. Dosyalar `calisma/cikti/onaylar/` altında.\n\nKarar gerekmiyor.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Tumblr · Bambu şiş çubuğu 150/200/250 mm: hangi boy, kaç adet → Tumblr (ambalajshop): yayınlandı https://sfaturideambalare.tumblr.com/post/835780794875363328 · Telegram'a duyuruldu https://t.me/ambalajshop_ro/11",
+    "AmbalajShop · WordPress · Dikdörtgen kâğıt kek kalıpları: hangi ölçü seçilir → WordPress.com (ambalajshop): yayınlandı https://horecalazi.wordpress.com/2026/12/12/forme-de-copt-din-hartie-dreptunghiulare-ce-marime-alegi-160-199-220-sau-236-mm/ · Telegram'a duyuruldu https://t.me/ambalajshop_ro/12"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
