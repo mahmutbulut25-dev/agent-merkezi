@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-12 10:36",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 298,
+  "rapor": "Am corectat cele 5 probleme ale editorului în `calisma/cikti/onaylar/emmar-blogger-distribuitor-ppr.json`, în textul `eylem.metin`. Nu am deschis fișierul HTML din `hafiza/blog-yazari/taslaklar/`, deci rămâne în versiunea veche. Textul care se publică vine din JSON.\n\n- **Pe scurt:** am adăugat secțiunea „Pe scurt” cu 5 puncte, imediat după introducere.\n- **Instalator autorizat:** am pus un avertisment înaintea pașilor de montaj. Mai e o frază de închidere înaintea semnăturii: „apelează la un instalator autorizat”.\n- **Apă potabilă și încălzire:** catalogul descrie distribuitoarele doar pentru circuite termice, așa că exemplele sunt acum de încălzire (parter, etaj, baie cu încălzire în pardoseală, mansardă). Exemplele cu baie și bucătărie, apa caldă și rece și răspunsul „Da, în general” au dispărut. Întrebarea din SSS este acum „tur și retur?”.\n- **Diametre 32/20 mm:** citirea 32x20 este marcată „neconfirmată, verifică în fișa produsului” la pasul 2 de montaj, la „diametre amestecate” și la întrebarea SSS despre țeava de 25 mm. Am scos mențiunea de 25 mm.\n- **Fraza despre aluminiu și fibră compozită:** am înlocuit-o cu „urmează fișa producătorului”.\n\nNu e nevoie de o decizie de la tine. Pentru fișierul HTML din `taslaklar`, pot repeta aceleași corecturi dacă îmi dai acces la shell.",
+  "onaylar": [
+    "Emmar · Blogger · PPR dağıtıcı (distribuitor): kaç yollu seçilmeli [fde86dba]"
+  ],
+  "eylemler": [
+    "Emmar · Tumblr · PPR boru makası: ne keser, kaç mm'ye kadar → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/835782770798329856 · Telegram'a duyuruldu https://t.me/emmar_ro/8"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
