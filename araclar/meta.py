@@ -154,8 +154,12 @@ def fb_reel_paylas(sayfa_id: str, token: str, video: str, metin: str, bekleme_sn
         "description": metin, "access_token": token}, timeout=120))
     bitis = time.time() + bekleme_sn
     while time.time() < bitis:  # yayın durumunu kontrol et (hata varsa yakala)
-        d = _cevap(requests.get(f"{GRAPH}/{vid}", params={"fields": "status", "access_token": token},
-                                timeout=30)).get("status") or {}
+        try:  # yükleme sonrası ilk saniyelerde Facebook "nesne yok" diyebiliyor (12.12.2026) → işleniyor say
+            d = _cevap(requests.get(f"{GRAPH}/{vid}", params={"fields": "status", "access_token": token},
+                                    timeout=30)).get("status") or {}
+        except (MetaHatasi, requests.RequestException):
+            time.sleep(10)
+            continue
         if d.get("video_status") == "ready" or (d.get("publishing_phase") or {}).get("status") == "complete":
             return vid
         if d.get("video_status") == "error" or (d.get("processing_phase") or {}).get("status") == "error":
