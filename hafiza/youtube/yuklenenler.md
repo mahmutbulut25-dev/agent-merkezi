@@ -25,3 +25,5 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-11 | REDDEDİLDİ: Açıklamadaki bağlantı başka bir ürüne gidiyor: URL… | https://ambalajshop.ro/urun/pahar-transparent-pentru-vin-210-ml-set-100-buc-PaJ8G | | |
 | 2026-12-11 | REDDEDİLDİ: Açıklamadaki bağlantı 250 ml ürün sayfasına benziyor… | https://ambalajshop.ro/urun/pahar-transparent-pentru-sampanie-250-ml-yg0B8 | | |
 | 2026-12-11 | REDDEDİLDİ: 12.4 sn civarında bulanık, boş mavi geçiş karesi var. Bu kare yayında… | https://ambalajshop.ro/urun/cutie-tort-desenata-cu-maner-piesa-uRutw | | |
+| 2026-12-12 | REDDEDİLDİ: Kanca cümlesi Romence doğal değil, ilk karede başlık yarım… | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-cluj-alba-kraft-QwGER | | |
+| 2026-12-12 | REDDEDİLDİ: Ürün adı kesilmiş ('La Mulți'), karakter bilinen bir prensese benziyor… | https://ambalajshop.ro/urun/cutii-tort-carton-imprimate-la-multi-ani-ct-6-KZ7SF | | |
