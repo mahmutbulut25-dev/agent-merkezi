@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-12 08:31",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "brifing",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 16,
+  "rapor": "🟡 Brifing 12 Aralık, Cumartesi: 3 konu dikkat istiyor.\n\n⚠️ Sorunlar\n• SEO: Onaylı 20 site metni hâlâ sitede yok. Pizza ürün başlıkları 13 gündür eski, 65 çift başlık var. Yarının arama kelimeleri dosyasını veri betiği 4 gündür okumuyor. Yazılımcıya iş listesi yazıldı. Öneri: bu ikisini yazılımcıya öncelikli iletin.\n• SEO: ferroshop.ro tesisat ürünleri emmar.ro'ya yönleniyor, bu iyi. Kategori adresleri, site haritası, llms.txt ve iki sitenin ana sayfa başlığı henüz kontrol edilmedi.\n• Rakip Takip (son rapor 9 Aralık): Snick, Evopack, Romstal, Evamar, La Habibi ve BraziPremium taramada 0 sayfa döndürdü. Bu 6 rakip izlenemiyor.\n• Blog: AmbalajShop için brief kalmadı. FerroShop'ta katalog ile uyumlu yeni brief lazım, çünkü katalogda sifon yok. SEO Uzmanı'ndan yeni brief istenmeli.\n\n❓ Karar bekleyen\n• PPR boru fiyatı (20 mm, 3,59 RON) metre başına mı, 4 metrelik boru başına mı? Cevabınızla ürün adına \"preț/metru\" eklenebilir. Emmar'da PPR boru aramaları arttı (41 yeni arama).\n\nOnay bekleyen: 0.\n\nDün yapılanlar\n• Site Sağlığı: iki kontrol, bütün siteler sağlıklı.\n• SEO: 12 Aralık günlük analiz tamamlandı, yeni onay yazılmadı.\n• Sosyal Medya: 3 taslak hazırladı (AmbalajShop altın kare pasta kutusu, Emmar Advent takvimi ve bir tane daha). Onay beklemeden yayın kuralı geçerli.\n• Blog Yazarı: FerroShop Tumblr (teflon bant) yayınlandı. Sifon yazısı editör düzeltmesiyle onaya sunuldu. AmbalajShop Blogger (pasta altlığı 2/3 mm) yayınlandı. Telegram duyuruları yapıldı.\n• Rakip Takip: dün çalışmadı, takvimi Salı ve Cuma.\n\nBugünün planı\n• 08:45 Sosyal Medya: günlük taslaklar\n• 10:00 ve 14:00 Blog: AmbalajShop\n• 10:30 Blog: Emmar\n• 11:15 Blog: FerroShop\n• 19:30 Site Sağlığı: günlük kontrol\n• SEO bugün 07:00'de çalıştı.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
