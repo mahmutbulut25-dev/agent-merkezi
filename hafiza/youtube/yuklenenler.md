@@ -31,3 +31,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-12 | Ai wrap-uri la pachet fără ambalaj potrivit? \| Pahar Wrap #Shorts | https://ambalajshop.ro/urun/pahar-din-carton-pentru-wrap-capacitate-360-ml-mFdWB |  | https://youtube.com/shorts/QUJQhp1rYcE |
 | 2026-12-12 | Ai nevoie de cutii pentru torturi înalte? \| Cutie Albă din Carton pentru Tort #Shorts | https://ambalajshop.ro/urun/cutie-tort-alba-inalta-pentru-prajituri-si-deserturi-4WgOv |  | https://youtube.com/shorts/hiKpqczDm1A |
 | 2026-12-12 | Comenzile de pizza se strică pe drum? \| Cutie Pizza 32x32 cm #Shorts | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-iasi-alba-kraft-xm5F2 |  | https://youtube.com/shorts/OZ5Xn0akW9U |
+| 2026-12-12 | Cum prezinți cafeaua la pachet? \| Manson pentru Pahar 8 OZ / 12 OZ / 16 OZ #Shorts | https://ambalajshop.ro/urun/manson-carton-pentru-pahare-8-oz-protectie-termica-S1CUn |  | https://youtube.com/shorts/Acm4vOO8ehM |
