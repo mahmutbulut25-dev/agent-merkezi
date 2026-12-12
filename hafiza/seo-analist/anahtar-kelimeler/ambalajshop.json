@@ -3510,8 +3510,8 @@
 "cutii pizza personalizate": {
 "kelime": "cutii pizza personalizate",
 "ilk": "2026-12-03",
-"son": "2026-12-11",
-"gorulme": 5,
+"son": "2026-12-12",
+"gorulme": 6,
 "niyet": [
 "ozel"
 ],
@@ -3642,8 +3642,8 @@
 "cutii de pizza personalizate cu logo": {
 "kelime": "cutii de pizza personalizate cu logo",
 "ilk": "2026-12-04",
-"son": "2026-12-11",
-"gorulme": 4,
+"son": "2026-12-12",
+"gorulme": 5,
 "niyet": [
 "ozel"
 ],
@@ -3653,8 +3653,8 @@
 "cutii pizza 32x32 personalizate": {
 "kelime": "cutii pizza 32x32 personalizate",
 "ilk": "2026-12-04",
-"son": "2026-12-11",
-"gorulme": 4,
+"son": "2026-12-12",
+"gorulme": 5,
 "niyet": [
 "ozel"
 ],
@@ -4683,8 +4683,8 @@
 "boluri supa unica folosinta": {
 "kelime": "boluri supa unica folosinta",
 "ilk": "2026-12-09",
-"son": "2026-12-11",
-"gorulme": 3,
+"son": "2026-12-12",
+"gorulme": 4,
 "niyet": [
 "genel"
 ],
@@ -4694,8 +4694,8 @@
 "tacamuri unica folosinta": {
 "kelime": "tacamuri unica folosinta",
 "ilk": "2026-12-10",
-"son": "2026-12-11",
-"gorulme": 2,
+"son": "2026-12-12",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -4705,8 +4705,8 @@
 "tacamuri unica folosinta jumbo": {
 "kelime": "tacamuri unica folosinta jumbo",
 "ilk": "2026-12-10",
-"son": "2026-12-11",
-"gorulme": 2,
+"son": "2026-12-12",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -4716,8 +4716,8 @@
 "tacamuri unica folosinta carrefour": {
 "kelime": "tacamuri unica folosinta carrefour",
 "ilk": "2026-12-10",
-"son": "2026-12-11",
-"gorulme": 2,
+"son": "2026-12-12",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -4727,8 +4727,8 @@
 "tacamuri unica folosinta selgros": {
 "kelime": "tacamuri unica folosinta selgros",
 "ilk": "2026-12-10",
-"son": "2026-12-11",
-"gorulme": 2,
+"son": "2026-12-12",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -4738,8 +4738,8 @@
 "tacamuri unica folosinta auchan": {
 "kelime": "tacamuri unica folosinta auchan",
 "ilk": "2026-12-10",
-"son": "2026-12-11",
-"gorulme": 2,
+"son": "2026-12-12",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -4749,8 +4749,8 @@
 "tacamuri unica folosinta lidl": {
 "kelime": "tacamuri unica folosinta lidl",
 "ilk": "2026-12-10",
-"son": "2026-12-11",
-"gorulme": 2,
+"son": "2026-12-12",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -4760,8 +4760,8 @@
 "tacamuri unica folosinta metro": {
 "kelime": "tacamuri unica folosinta metro",
 "ilk": "2026-12-10",
-"son": "2026-12-11",
-"gorulme": 2,
+"son": "2026-12-12",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -4771,8 +4771,8 @@
 "tacamuri unica folosinta plastic": {
 "kelime": "tacamuri unica folosinta plastic",
 "ilk": "2026-12-10",
-"son": "2026-12-11",
-"gorulme": 2,
+"son": "2026-12-12",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -4782,8 +4782,8 @@
 "tacamuri unica folosinta lemn": {
 "kelime": "tacamuri unica folosinta lemn",
 "ilk": "2026-12-10",
-"son": "2026-12-11",
-"gorulme": 2,
+"son": "2026-12-12",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -4793,8 +4793,8 @@
 "tacamuri unica folosinta ambalate individual": {
 "kelime": "tacamuri unica folosinta ambalate individual",
 "ilk": "2026-12-10",
-"son": "2026-12-11",
-"gorulme": 2,
+"son": "2026-12-12",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -4804,10 +4804,54 @@
 "tacamuri de unica folosinta pret": {
 "kelime": "tacamuri de unica folosinta pret",
 "ilk": "2026-12-10",
-"son": "2026-12-11",
-"gorulme": 2,
+"son": "2026-12-12",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cu logo": {
+"kelime": "pungi cu logo",
+"ilk": "2026-12-12",
+"son": "2026-12-12",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi personalizate cu logo": {
+"kelime": "pungi personalizate cu logo",
+"ilk": "2026-12-12",
+"son": "2026-12-12",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi hartie cu logo": {
+"kelime": "pungi hartie cu logo",
+"ilk": "2026-12-12",
+"son": "2026-12-12",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi logo": {
+"kelime": "pungi logo",
+"ilk": "2026-12-12",
+"son": "2026-12-12",
+"gorulme": 1,
+"niyet": [
+"genel"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false

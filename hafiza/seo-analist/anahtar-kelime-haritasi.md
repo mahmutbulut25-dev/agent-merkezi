@@ -198,3 +198,11 @@ NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-ço
 | fitinguri ce inseamna / pentru instalatii de apa (11.12) [puan 5] | ferroshop | bilgi | ileride rehber "PPR, cupru, PEX sau PEHD: ce fitinguri alegi" (kuyruk eriyince) | not | 2026-12-11 |
 | fitinguri pentru gaz / canalizare / pehd electrofuziune (11.12) | ferroshop | genel | gaz robinetleri var ama gaz fitingi ve canalizare/electrofuziune doğrulanmadı → hedefleme | doğrulanamadı | 2026-12-11 |
 | fitinguri … dedeman / leroy merlin (11.12) | ferroshop | — | mağaza adı → YOK SAY | yok say | 2026-12-11 |
+| ⚠️ 12.12 NOT: 11.12 marka değişimi — yukarıdaki "ferroshop" tesisat satırları artık EMMAR (emmar.ro/produs/…, eski /urun/ adresleri 301), "emmar" Noel/hediye/balon satırları artık FERROSHOP. URL'ler yeni alan adıyla okunmalı. | — | — | — | not | 2026-12-12 |
+| teava ppr pret / teava ppr 20 / 25 / 32 pret (12.12) [puan 9] | emmar | satın alma | /produs/teava-ppr-cu-fibra-compozita-20x28mm-9086 (ana) + kategori "Teava si fiting PPR" | eşlendi, birim+başlık düzeltmesi önerildi | 2026-12-12 |
+| teava ppr cu insertie de aluminiu (12.12) [puan 8] | emmar | genel | /produs/teava-ppr-cu-insertie-aluminiu-20x31mm-9072 | eşlendi | 2026-12-12 |
+| ce teava ppr se foloseste la calorifere / este mai buna / pentru apa calda / incalzire centrala / ce inseamna (12.12) [puan 8] | emmar | bilgi | yeni Blogger rehberi (brief 12.12) | brief | 2026-12-12 |
+| teava ppr 40 / 50 / 63 pret, aquatherm (12.12) | emmar | satın alma | katalogda PPR boru 20–32 mm; 40+ mm ve Aquatherm doğrulanamadı → hedefleme | ürün yok | 2026-12-12 |
+| teava ppr pentru gaze / aer comprimat / exterior (12.12) | emmar | genel | ürün/uygunluk doğrulanamadı → hedefleme (güvenlik: gaz için PPR iddiası YOK) | yok say | 2026-12-12 |
+| robinet pentru filtru apa (12.12) [puan 6] | emmar | genel | Robineți apă kategorisi (ürün eşleşmesi "tam" — filtre musluğu ayrıca teyit) | not | 2026-12-12 |
+| pungi cu logo / pungi personalizate cu logo / pungi hartie cu logo (12.12) [puan 6] | ambalajshop | özel | baskı hizmeti doğrulanmadı (logolu bilgi 14. gün yok) → Sacoșe și pungi sayfası, iddiasız | bekliyor | 2026-12-12 |

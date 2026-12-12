@@ -163,6 +163,15 @@ Bizde: Baterie lavoar cu senzor SWAN 307,99 RON (TVA inclus), alamă/crom, 220V 
 Görülen: Action (ev tipi setler), Shein, eMAG vendor (plastik altın set). HoReCa'ya yönelik tek tek ambalajlı set + peçete satan yerli mağaza görülmedi.
 Bizde: bis/tris setler (lemn, bio, fibră lemnoasă) + şervețel, sare/piper'li set, hepsi 100 buc/set. Tacâmuri kategori metni (onay 27.11) bu setleri anlatıyor ama uygulanmadı (liste #14). Kazanmak için: uygulama + ürün başlıklarındaki çift başlık (şablon onayı 30.11) düzelsin; başlıkta "ambalate individual" ifadesi.
 
+## 2026-12-12 — "teava ppr 20 pret" (emmar — tesisat 11.12'den beri emmar.ro'da)
+Görülen: neredeyse tamamı Hornbach ürün sayfaları (simplă PN 20 / fibră compozită PN 20, Ø20–50, L 2 m ve 4 m), Dedeman (Firat PPR 20 fibră PN 25, 4 m: arama sonucunda 18,28 lei/bară = 4,57 lei/m — doğrulanmadı), Valrom kataloğu. Rakip başlıklarında HER ZAMAN: tip (simplă/fibră) + PN + Ø + bara uzunluğu (L 4 m) + fiyat birimi (lei/m veya /buc).
+Bizde: Teava PPR fibră x2.8 20 mm 3,59 RON, x3.4 20 mm 3,89, cu inserție aluminiu 20 mm 5,69 (katalog). Başlıkta PN, uzunluk, birim YOK; fiyatın metre mi bara mı olduğu DOĞRULANAMADI → müşteri karşılaştıramaz, Google da "pret" niyetini eşleştiremez.
+Kazanmak için: (1) satış birimini teyit et ve başlığa/varyanta yaz ("preț/metru" veya "bară 4 m"); (2) başlık şablonu "Țeavă PPR cu fibră compozită Ø20 × 2,8 mm" (+ PN, eğer üretici föyünde varsa); (3) "Teava si fiting PPR" kategori adı Romence harfle + kısa metin. Fiyatımız metre başıysa rakiplerden düşük görünüyor ama teyitsiz → iddia yok.
+
+## 2026-12-12 — "ce teava ppr se foloseste la calorifere" (emmar)
+Görülen: bilgi sayfası YOK — eMAG kalorifer listeleri, Valrom/Termix katalogları (İngilizce), Hornbach "cele mai bune calorifere" projesi, PE-RT boru ürünleri. Kataloglar: fibră compozită → iç tesisat sıcak/soğuk su ve ısıtma; multistrat/aluminiu → kalorifer/kazan.
+Kazanmak için: soru-cevap rehberi (brief 12.12, Blogger) — ilk 2 cümle net cevap + tip tablosu. Yerli rakip rehberi yok → yapay zekâ alıntısı için açık alan.
+
 ## 2026-12-09 — "ce robinet trebuie la masina de spalat rufe 1/2 3/4" (ferroshop)
 Görülen: neredeyse tamamı Hornbach (ayrı kategori "Robinet mașină de spălat" + ürün başlıkları "Robinet mașină de spălat colțar … 1/2×3/4", combi 1/2×3/8×3/4, 3 căi), 1-2 eMAG vendor listesi. Rehber/bilgi sayfası YOK, yerli niş mağaza YOK.
 Bizde: colțar ceramic 1/2×3/4 (32,29 RON), FE 1/2×3/4 varyant (25,49), combinat 1/2×3/8×3/4 (65,49 — açıklamada "mașina de spălat" var, başlıkta yok), filtru polifosfat 3/4 (27,59). Hiçbir başlıkta "mașină de spălat" yok.
