@@ -22,3 +22,15 @@
 | 2026-12-11 | ferroshop | ferroshop:https://ferroshop.ro/urun/beteala-pentru-brad-verde-inchis-cu-varfuri-verde-deschis-14-cm-2-m-pachet-10-bucati:2026-12-11 | ✓ 1491198359624165 | ✓ 18027939584712863 |
 | 2026-12-11 | ferroshop | ferroshop:https://ferroshop.ro/urun/coronita-de-craciun-din-ramuri-cu-conuri-bobite-rosii-si-globuri-o-25-cm:2026-12-11 | ✓ 1913430070001562 | ✓ 18107413586375760 |
 | 2026-12-11 | ferroshop | ferroshop:https://ferroshop.ro/urun/coronita-de-craciun-cu-craciunite-rosii-conuri-si-bobite-o-30-cm:2026-12-11 | ✓ 1022049847009330 | ✓ 17876504874642241 |
+| 2026-12-12 | emmar | emmar:https://emmar.ro/produs/carlig-baie-dublu-stylish-4637:2026-12-12 | ✓ 2196169678443202 | ✓ 18084991103453987 |
+| 2026-12-12 | emmar | emmar:https://emmar.ro/produs/baterie-tip-lebada-pentru-apa-rece-6574:2026-12-12 | ✗ Meta hatası 100: Unsupported get request. Object with ID '1499465748795366' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API | ✓ 18094171940251998 |
+| 2026-12-12 | emmar | emmar:https://emmar.ro/produs/set-2-role-trafalet-microfibra-100x10x6-plus-8080:2026-12-12 | ✓ 2744661359304053 | ✓ 17878977954637758 |
+| 2026-12-12 | emmar | emmar:https://emmar.ro/produs/set-distribuitor-inox-cu-debitmetre-aerisitor-manual-si-robineti-de-golire-1-14-cai-9042:2026-12-12 | ✓ 1014944597838606 | ✓ 18115226543244696 |
+| 2026-12-12 | emmar | emmar:https://emmar.ro/produs/aspersor-rotativ-cu-2-brate-plus-8798:2026-12-12 | ✓ 1140073148795083 | ✓ 18134993743889911 |
+| 2026-12-12 | emmar | emmar:https://emmar.ro/produs/capac-wc-europa-bleu-5223:2026-12-12 | ✓ 1206866125626497 | ✓ 18120665072023341 |
+| 2026-12-12 | ferroshop | ferroshop:https://ferroshop.ro/urun/cana-de-craciun-din-ceramica-cu-capac-420-ml-cu-casute-si-brazi-model-asortat:2026-12-12 | ✓ 1164522066189472 | ✓ 17936346102425175 |
+| 2026-12-12 | ferroshop | ferroshop:https://ferroshop.ro/urun/punga-cadou-de-craciun-rosie-cu-fulgi-de-zapada-si-inscriptia-merry-christmas-18-10-23-cm-pachet-12-bucati-modele-asortate:2026-12-12 | ✓ 1696203701923732 | ✓ 18289619635294075 |
+| 2026-12-12 | ferroshop | ferroshop:https://ferroshop.ro/urun/saculet-cadou-de-craciun-in-forma-de-ren-cu-aspect-plus-si-snur-de-inchidere-16-23-cm-pachet-12-bucati-culori-asortate:2026-12-12 | ✓ 1833900991196323 | ✓ 18363070246219748 |
+| 2026-12-12 | ferroshop | ferroshop:https://ferroshop.ro/urun/beteala-pentru-brad-aurie-14-cm-2-m-pachet-10-bucati:2026-12-12 | ✓ 1144924838347251 | ✓ 17983898811138753 |
+| 2026-12-12 | ferroshop | ferroshop:https://ferroshop.ro/urun/set-aranjament-din-baloane-negru-cu-auriu-34-de-baloane-din-latex-si-decoratiuni-pachet-6-seturi:2026-12-12 | ✓ 2713105032451061 | ✓ 18129499201808270 |
+| 2026-12-12 | ferroshop | ferroshop:https://ferroshop.ro/urun/ulei-parfumat-brad-lamaie-scortisoara:2026-12-12 | ✓ 2430786514333318 | ✓ 18082917551424419 |

@@ -9,3 +9,9 @@
 | 2026-12-11 | Încă nu ai un lacăt la ușa magaziei? \| Lacat 50mm #Shorts | https://emmar.ro/produs/lacat-50mm-4087 |  | FB+IG: ✓ 1449123107304973 |
 | 2026-12-11 | Încuietoarea ta de dulap e ruptă? \| Lacat 63mm #Shorts | https://emmar.ro/produs/lacat-63mm-4088 |  | FB+IG: ✓ 2255388015328989 |
 | 2026-12-11 | Ai nevoie de un lacăt pentru dulap? \| Lacat 30mm #Shorts | https://emmar.ro/produs/lacat-30mm-4100 |  | FB+IG: ✓ 2288784765352119 |
+| 2026-12-12 | Unde agăți prosoapele în baie? \| Carlig baie dublu Stylish #Shorts | https://emmar.ro/produs/carlig-baie-dublu-stylish-4637 |  | FB+IG: ✓ 2196169678443202 |
+| 2026-12-12 | Ți s-a stricat bateria de la chiuvetă? \| Baterie tip lebada pentru apa rece #Shorts | https://emmar.ro/produs/baterie-tip-lebada-pentru-apa-rece-6574 |  | FB+IG: ✗ Meta hatası 100: Unsupported get request. Object with ID '1499465748795366' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API |
+| 2026-12-12 | Ai de zugrăvit pereții și nu ai rolele potrivite? #Shorts | https://emmar.ro/produs/set-2-role-trafalet-microfibra-100x10x6-plus-8080 |  | FB+IG: ✓ 2744661359304053 |
+| 2026-12-12 | Ai multe circuite de încălzire în pardoseală? \| Set distribuitor INOX cu debitmetre #Shorts | https://emmar.ro/produs/set-distribuitor-inox-cu-debitmetre-aerisitor-manual-si-robineti-de-golire-1-14-cai-9042 |  | FB+IG: ✓ 1014944597838606 |
+| 2026-12-12 | Iarba din grădină se usucă iar? \| Aspersor rotativ cu 2 brate PLUS #Shorts | https://emmar.ro/produs/aspersor-rotativ-cu-2-brate-plus-8798 |  | FB+IG: ✓ 1140073148795083 |
+| 2026-12-12 | Capacul de la toaleta s-a crăpat din nou? \| Capac wc Europa bleu #Shorts | https://emmar.ro/produs/capac-wc-europa-bleu-5223 |  | FB+IG: ✓ 1206866125626497 |
