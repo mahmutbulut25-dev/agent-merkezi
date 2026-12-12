@@ -13,3 +13,4 @@
 | 2026-12-12 | Ai nevoie de cutii pentru torturi înalte? \| Cutie Albă din Carton pentru Tort | https://ambalajshop.ro/urun/cutie-tort-alba-inalta-pentru-prajituri-si-deserturi-4WgOv | https://youtube.com/shorts/hiKpqczDm1A |
 | 2026-12-12 | Comenzile de pizza se strică pe drum? \| Cutie Pizza 32x32 cm | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-iasi-alba-kraft-xm5F2 | https://youtube.com/shorts/OZ5Xn0akW9U |
 | 2026-12-12 | Cum prezinți cafeaua la pachet? \| Manson pentru Pahar 8 OZ / 12 OZ / 16 OZ | https://ambalajshop.ro/urun/manson-carton-pentru-pahare-8-oz-protectie-termica-S1CUn | https://youtube.com/shorts/Acm4vOO8ehM |
+| 2026-12-12 | Cum pachetezi tortul pentru client? \| Cutii din Carton pentru Tort Urban | https://ambalajshop.ro/urun/cutii-tort-20x20x125-cm-urban-carton-ondulat-m7jsY | https://youtube.com/shorts/L3p0iGDhQG8 |
