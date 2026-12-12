@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Markalar ve siteleri. Gizli bilgi (jeton, şifre) bu dosyaya ASLA yazılmaz. urun_feed: Google Merchant XML feed adresi. haric_kelimeler: sosyal medyada paylaşılmayacak ürünler (başlık/kategoride geçerse). oncelikli_kelimeler: öne çıkarılacak ürünler. gsc_mulk: Search Console mülkü, ör. 'sc-domain:ambalajshop.ro'. onayli_sayilar: patronun onayladığı mesajlardaki sayılar (Ürün Bilgi Bekçisi bunların dışındaki her sayıyı ürün verisinde arar). onayli_gorsel_metinler: markanın kendi sitesinde yazan mesajlar (görselde fayda ikonu olarak kullanılabilir). paylasim_saati: onaylanan paylaşımın yayınlanacağı en etkili saat (Bükreş). paylasim_gunleri: taslak hazırlanacak günler. seo_tohumlar: SEO Uzmanı'nın günlük anahtar kelime araştırmasında kullandığı başlangıç kelimeleri (Romence, aksansız). telegram_kanal: markanın herkese açık Telegram kanalı (bot yalnız 'mesaj gönder' yetkili yönetici; blog yazıları buraya otomatik duyurulur). youtube: Shorts kanalı (kanal_id boşsa o marka için video ÜRETİLMEZ — ChatGPT hakkı boşa gitmesin), hesap: kanalın Google hesabı, gunluk: günlük video sayısı. merchant_id: Google Merchant Center hesap numarası (Talep Analisti salt okunur tıklama verisini buradan alır). | 11.12.2026: emmar ile ferroshop'un ÜRÜNLERİ yer değiştirdi (patron): emmar.ro artık tesisat/hırdavat/alet/bahçe, ferroshop.ro Noel/hediye/balon/parti/mutfak/ev-temizlik. Kategoriye bağlı alanlar (kitle, kelimeler, saatler, SEO, onaylı metinler) buna göre değiştirildi; ad/site/feed/kanal/YouTube/Merchant alanları sitede kaldı.",
+  "_aciklama": "Markalar ve siteleri. Gizli bilgi (jeton, şifre) bu dosyaya ASLA yazılmaz. urun_feed: Google Merchant XML feed adresi. haric_kelimeler: sosyal medyada paylaşılmayacak ürünler (başlık/kategoride geçerse). oncelikli_kelimeler: öne çıkarılacak ürünler. gsc_mulk: Search Console mülkü, ör. 'sc-domain:ambalajshop.ro'. onayli_sayilar: patronun onayladığı mesajlardaki sayılar (Ürün Bilgi Bekçisi bunların dışındaki her sayıyı ürün verisinde arar). onayli_gorsel_metinler: markanın kendi sitesinde yazan mesajlar (görselde fayda ikonu olarak kullanılabilir). paylasim_saati: onaylanan paylaşımın yayınlanacağı en etkili saat (Bükreş). paylasim_gunleri: taslak hazırlanacak günler. seo_tohumlar: SEO Uzmanı'nın günlük anahtar kelime araştırmasında kullandığı başlangıç kelimeleri (Romence, aksansız). telegram_kanal: markanın herkese açık Telegram kanalı (bot yalnız 'mesaj gönder' yetkili yönetici; blog yazıları buraya otomatik duyurulur). youtube: Shorts kanalı (kanal_id boşsa o marka için video ÜRETİLMEZ — ChatGPT hakkı boşa gitmesin), hesap: kanalın Google hesabı, gunluk: günlük video sayısı. fb_ig_hemen: true ise videolar gece üretilir üretilmez GitHub'dan Facebook + Instagram'a gider; YouTube'a Mac görevi ayrıca yükler (12.12.2026: Emmar ve FerroShop kanalları açıldı). merchant_id: Google Merchant Center hesap numarası (Talep Analisti salt okunur tıklama verisini buradan alır). | 11.12.2026: emmar ile ferroshop'un ÜRÜNLERİ yer değiştirdi (patron): emmar.ro artık tesisat/hırdavat/alet/bahçe, ferroshop.ro Noel/hediye/balon/parti/mutfak/ev-temizlik. Kategoriye bağlı alanlar (kitle, kelimeler, saatler, SEO, onaylı metinler) buna göre değiştirildi; ad/site/feed/kanal/YouTube/Merchant alanları sitede kaldı.",
   "markalar": {
     "ambalajshop": {
       "ad": "AmbalajShop.ro",
@@ -109,9 +109,11 @@
       ],
       "telegram_kanal": "@emmar_ro",
       "youtube": {
-        "kanal_id": "",
+        "kanal_id": "UCFzWeSSrlSuBmUPaygDGhCQ",
+        "kanal_adi": "Emmar România (@emmar.ro.romania)",
         "hesap": "emmar-gmail",
-        "gunluk": 6
+        "gunluk": 6,
+        "fb_ig_hemen": true
       },
       "merchant_id": ""
     },
@@ -202,9 +204,11 @@
       ],
       "telegram_kanal": "@ferroshop_ro",
       "youtube": {
-        "kanal_id": "",
-        "hesap": "",
-        "gunluk": 6
+        "kanal_id": "UC7SS5M5GktY9q-Ix92E57gg",
+        "kanal_adi": "FerroShop România (@ferroshop.ro.romania) — novapakro@gmail.com altında marka kanalı",
+        "hesap": "novapakro@gmail.com",
+        "gunluk": 6,
+        "fb_ig_hemen": true
       },
       "merchant_id": ""
     }

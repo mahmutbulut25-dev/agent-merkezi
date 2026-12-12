@@ -20,8 +20,13 @@ def main() -> int:
         m = k.get("marka", "?")
         hedef = (markalar.get(m, {}).get("youtube") or {}).get("gunluk", 6)
         n, red = len(k.get("videolar", [])), len(k.get("reddedilen", []))
-        nereye = ("kuyrukta: Mac açılınca YouTube + TikTok + Pinterest, sonra Facebook + Instagram"
-                  if (markalar.get(m, {}).get("youtube") or {}).get("kanal_id") else "Facebook + Instagram'da yayınlandı")
+        yt = markalar.get(m, {}).get("youtube") or {}
+        if yt.get("kanal_id") and yt.get("fb_ig_hemen"):
+            nereye = "Facebook + Instagram'da yayınlandı; YouTube'a Mac açılınca"
+        elif yt.get("kanal_id"):
+            nereye = "kuyrukta: Mac açılınca YouTube + TikTok + Pinterest, sonra Facebook + Instagram"
+        else:
+            nereye = "Facebook + Instagram'da yayınlandı"
         satirlar.append(f"{'✅' if n >= hedef else '⚠️'} {markalar.get(m, {}).get('ad', m)}: {n}/{hedef} video ({nereye})"
                         + (f", {red} tanesi kontrol ajanınca reddedildi" if red else ""))
         sorun = sorun or n < hedef

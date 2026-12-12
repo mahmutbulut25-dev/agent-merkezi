@@ -33,10 +33,6 @@ on:
 permissions:
   contents: write  # sadece 'shorts-kuyruk' dalına yazmak için
 
-concurrency:
-  group: shorts-gece
-  cancel-in-progress: false
-
 jobs:
   kontrol:
     runs-on: ubuntu-latest
@@ -60,6 +56,10 @@ jobs:
   parti:
     needs: kontrol
     if: needs.kontrol.outputs.atla != '1'
+    # Kilit sadece gerçek üretimde (başka agent'ların olayları bekleyen gerçek çalışmanın yerine geçmesin).
+    concurrency:
+      group: shorts-gece
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 330
     steps:
@@ -103,7 +103,7 @@ jobs:
           git config user.name "agent-merkezi"; git config user.email "agent-merkezi@users.noreply.github.com"
           git add . && git commit -qm "Shorts kuyruğu $(date -u +%F)"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" shorts-kuyruk
-      - name: Emmar ve FerroShop videoları → kendi Facebook + Instagram hesabı (her marka biter bitmez)
+      - name: Emmar ve FerroShop videoları → kendi Facebook + Instagram hesabı (her marka biter bitmez; YouTube'a Mac yükler)
         if: always()
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -126,6 +126,22 @@ jobs:
               for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
             fi
           done
+      - name: Emmar ve FerroShop videolarını 'shorts-kuyruk' dalına alt klasör olarak ekle (Mac YouTube'a yükler)
+        if: always()
+        run: |
+          ls calisma/cikti/kuyruk/*/kuyruk.json >/dev/null 2>&1 || exit 0
+          rm -rf /tmp/dal
+          git clone -q --depth 1 -b shorts-kuyruk "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" /tmp/dal \
+            || { mkdir -p /tmp/dal && git -C /tmp/dal init -q -b shorts-kuyruk; }
+          for kj in calisma/cikti/kuyruk/*/kuyruk.json; do
+            m=$(basename "$(dirname "$kj")")
+            rm -rf "/tmp/dal/$m" && cp -r "calisma/cikti/kuyruk/$m" "/tmp/dal/$m"
+          done
+          find /tmp/dal -name "_klipler" -type d -prune -exec rm -rf {} +
+          cd /tmp/dal
+          git config user.name "agent-merkezi"; git config user.email "agent-merkezi@users.noreply.github.com"
+          git add -A && git commit -qm "Shorts kuyruğu (Emmar, FerroShop) $(date -u +%F)" || exit 0
+          git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" shorts-kuyruk
       - name: Telegram özeti
         if: always()
         env:

@@ -69,6 +69,13 @@ def metin_yap(m: dict, baslik: str) -> str:
     return f"{b}\n\n{a}" if a else b
 
 
+def hemen_mi(markalar: dict, marka: str) -> bool:
+    """FB/IG paylaşımı gece, üretimden hemen sonra mı yapılır? (Emmar, FerroShop: evet; YouTube'a Mac ayrıca yükler.)
+    Kanalı hiç olmayan marka için de evet."""
+    yt = markalar.get(marka, {}).get("youtube") or {}
+    return bool(yt.get("fb_ig_hemen") or not yt.get("kanal_id"))
+
+
 def kanalsiz(kuyruk_kok: str, kayit: str, deneme: bool) -> int:
     """YouTube kanalı OLMAYAN markalar (11.12.2026: Emmar, FerroShop): gece üretilip kontrol ajanından geçen videoları
     doğrudan kendi Facebook sayfası + Instagram hesabına Reel olarak koyar (patron: "bana sormadan yayınla",
@@ -82,8 +89,8 @@ def kanalsiz(kuyruk_kok: str, kayit: str, deneme: bool) -> int:
     for kj in sorted(glob.glob(os.path.join(kuyruk_kok, "**", "kuyruk.json"), recursive=True)):
         k = json.load(open(kj, encoding="utf-8"))
         marka = k.get("marka", "")
-        if not marka or (markalar.get(marka, {}).get("youtube") or {}).get("kanal_id"):
-            continue  # kanalı olanlar YouTube yüklemesinden sonra paylaşılır (Mac görevi)
+        if not marka or not hemen_mi(markalar, marka):
+            continue  # AmbalajShop: FB/IG, YouTube yüklemesinden sonra (Mac görevi → yuklenenler.md)
         for v in k.get("videolar", []):
             mp4 = os.path.join(os.path.dirname(kj), v["klasor"], v["mp4"]) if v.get("klasor") else \
                 os.path.join(os.path.dirname(kj), v["mp4"])
@@ -137,7 +144,10 @@ def main() -> int:
         return kanalsiz(a.kanalsiz_kuyruk, a.kayit, a.deneme)
 
     yapilan = paylasilanlar(a.kayit)
-    bekleyen = [v for v in yuklenenler(a.kayit_dizini, a.gun) if v["youtube"] not in yapilan]
+    markalar = o.markalar_yukle()
+    # FB/IG'si gece zaten yapılan markalar (Emmar, FerroShop) burada TEKRAR paylaşılmaz.
+    bekleyen = [v for v in yuklenenler(a.kayit_dizini, a.gun)
+                if v["youtube"] not in yapilan and not hemen_mi(markalar, v["marka"])]
     harita = video_dizini(a.video)
     print(f"Bekleyen: {len(bekleyen)} video; bulunan dosya: {len(harita)}")
     if not bekleyen:
