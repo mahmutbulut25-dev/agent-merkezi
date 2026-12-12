@@ -19,3 +19,4 @@
 | 2026-12-12 | Ți s-a stricat bateria de la chiuvetă? \| Baterie tip lebada pentru apa rece #Shorts | https://emmar.ro/produs/baterie-tip-lebada-pentru-apa-rece-6574 |  | https://youtube.com/shorts/zECDSefSat4 |
 | 2026-12-12 | Ai de zugrăvit pereții și nu ai rolele potrivite? #Shorts | https://emmar.ro/produs/set-2-role-trafalet-microfibra-100x10x6-plus-8080 |  | https://youtube.com/shorts/0HmZJ3oe3w0 |
 | 2026-12-12 | Ai multe circuite de încălzire în pardoseală? \| Set distribuitor INOX cu debitmetre #Shorts | https://emmar.ro/produs/set-distribuitor-inox-cu-debitmetre-aerisitor-manual-si-robineti-de-golire-1-14-cai-9042 |  | https://youtube.com/shorts/DuFPctwybX8 |
+| 2026-12-12 | Iarba din grădină se usucă iar? \| Aspersor rotativ cu 2 brate PLUS #Shorts | https://emmar.ro/produs/aspersor-rotativ-cu-2-brate-plus-8798 |  | https://youtube.com/shorts/5hqoErMcpJY |
