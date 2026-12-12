@@ -1,0 +1,18 @@
+{
+  "zaman": "2026-12-12 14:03",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop-2",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 144,
+  "rapor": "Öğleden sonra AmbalajShop yazısı hazır ve onaya sunuldu: Blogger'a gidecek uzun yazı. İşlem tamam, yayın patron onayını bekliyor.\n\n- **Konu:** logolu kutular için boyut ve set ömrü. Başlık: \"Cutii personalizate cu logo pentru pizza, burger și meniu: ce dimensiune alegi și cât ține un set?\"\n- **Kanal:** Blogger. Sabah WordPress'te formă de copt yazısı çıktı. Blogger'da bugün henüz yazı yoktu.\n- **İçerik (~1150 kelime, elle tahmin):**\n  - Pizza kutusu 32/45/50 cm, burger S/M/L/DL ve menü kutusu için boyut, renk ve sette kaç adet olduğu (500, 1000, 400) tablosu.\n  - Pizza çapına göre kutu seçimi.\n  - Günde 20/40/80 siparişte bir setin kaç gün yettiğini gösteren basit bölme hesabı.\n  - Küçük bir deneme adımı listesi ve 5 soruluk SSS.\n- **Kurallar:** Fiyat yok, mağaza linki yok. AmbalajShop.ro \"Unde găsești\" paragrafında ve imzada düz metin olarak geçiyor. \"Producător\" iddiası yok.\n- **Katalogda olmayan bilgiler:** renk sayısı, logo formatı, teslim süresi ve kutu ölçülerinin iç mi dış mı olduğu \"belirtilmemiş\" diye yazıldı.\n- **Kaynak:** Gıda temas kuralı için Regulamentul (CE) nr. 1935/2004 anıldı. WebSearch kullanmadım. Bash reddedildi, bu yüzden kelime sayısı elle tahmin ve JSON'u çalıştırıp doğrulayamadım.\n\n⚠️ Düşük risk: Bekçi, 25 Kasım logolu burger yazısı ile 3 Aralık burger boyutu yazısına bakıp \"aynı konu\" diyebilir. Bu yazının açısı farklı: set adedi ve ömür hesabı.\n\nDosyalar:\n- Onay: `calisma/cikti/onaylar/ambalajshop-blogger-cutii-personalizate-logo.json`\n- Taslak: `hafiza/blog-yazari/taslaklar/2026-12-12-ambalajshop-blogger-cutii-personalizate-logo-pizza-burger-meniu-cat-tine-un-set.html`\n- Kayıt: `yazilanlar.jsonl` güncellendi.\n\n`yazilanlar.jsonl.yeni` içinde silinemeyen bir PLACEHOLDER dosyası duruyor. Çalıştırıcı temizlerse iyi olur.\n\nKarar gerekmiyor.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Blogger · Logolu kutular: boyut ve set ömrü → Blogger (ambalajshop): yayınlandı https://ghidulambalajelor.blogspot.com/2026/12/cutii-personalizate-cu-logo-pentru.html · Telegram duyurusu atlandı (günlük sınır)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
