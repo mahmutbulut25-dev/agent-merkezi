@@ -20,3 +20,4 @@
 | 2026-12-12 | Ai de zugrăvit pereții și nu ai rolele potrivite? #Shorts | https://emmar.ro/produs/set-2-role-trafalet-microfibra-100x10x6-plus-8080 |  | https://youtube.com/shorts/0HmZJ3oe3w0 |
 | 2026-12-12 | Ai multe circuite de încălzire în pardoseală? \| Set distribuitor INOX cu debitmetre #Shorts | https://emmar.ro/produs/set-distribuitor-inox-cu-debitmetre-aerisitor-manual-si-robineti-de-golire-1-14-cai-9042 |  | https://youtube.com/shorts/DuFPctwybX8 |
 | 2026-12-12 | Iarba din grădină se usucă iar? \| Aspersor rotativ cu 2 brate PLUS #Shorts | https://emmar.ro/produs/aspersor-rotativ-cu-2-brate-plus-8798 |  | https://youtube.com/shorts/5hqoErMcpJY |
+| 2026-12-12 | Capacul de la toaleta s-a crăpat din nou? \| Capac wc Europa bleu #Shorts | https://emmar.ro/produs/capac-wc-europa-bleu-5223 |  | https://youtube.com/shorts/oyMnsoEnYtA |
