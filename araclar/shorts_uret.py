@@ -113,16 +113,39 @@ def populer_linkler(marka: str) -> list[str]:
         return []
 
 
-def urun_sec(urunler: list[dict], marka_ayar: dict, oncelik: list[str], haric: set[str]) -> dict | None:
+def aile(baslik: str) -> str:
+    """Ürün ailesi: adın ilk iki anlamlı kelimesi ("Lacat 38mm" → "lacat", "Beteală pentru brad roșie" → "beteala pentru")."""
+    k = [w for w in re.findall(r"[a-z]+", sade(baslik)) if len(w) > 2]
+    return " ".join(k[:2])
+
+
+def urun_sec(urunler: list[dict], marka_ayar: dict, oncelik: list[str], haric: set[str],
+             haric_aile: set[str] | None = None, cesit_sira: int | None = None) -> dict | None:
     haric_k = [sade(k) for k in marka_ayar.get("haric_kelimeler", [])]
+    haric_aile = haric_aile or set()
     adaylar, gorulen = [], set()
     for u in urunler:
         link = ul.ana_link(u["link"])
         metin = sade(f"{u['baslik']} {u.get('kategori', '')}")
         if link in gorulen or link in haric or not ul.stokta_mi(u) or any(k in metin for k in haric_k):
             continue
+        if aile(u["baslik"]) in haric_aile:
+            continue
         gorulen.add(link)
         adaylar.append(u)
+    if cesit_sira is not None and adaylar:
+        # Emmar/FerroShop (11.12.2026: 6 asma kilit, 4 aynı simli süs çıktı): her video farklı ÜST KATEGORİDEN;
+        # kategori sırası günden güne kayar, kategori içinde önce öncelik kelimesi, sonra ilk ürün.
+        kategoriler = [k for k, _ in __import__("collections").Counter(
+            (u.get("kategori") or "").split(">")[0].strip() for u in adaylar).most_common()]
+        from datetime import date
+        kat = kategoriler[(date.today().toordinal() * 5 + cesit_sira) % len(kategoriler)]
+        icinde = [u for u in adaylar if (u.get("kategori") or "").split(">")[0].strip() == kat]
+        for kelime in oncelik:
+            for u in icinde:
+                if sade(kelime) in sade(u["baslik"]):
+                    return u
+        return icinde[(date.today().toordinal() + cesit_sira * 7) % len(icinde)]
     populer = populer_linkler(MB.get("kod", "ambalajshop"))
     if populer:  # en çok tercih edilen ürünler önce (sıra korunur), grup çeşitliliği için öncelik kelimesiyle eşleşen
         sira = {link: i for i, link in enumerate(populer)}
@@ -387,7 +410,13 @@ def main() -> int:
         print(f"öncelik grubu (parti sırası {a.sira}): {', '.join(grup)}")
     else:
         oncelik = oncelik_dondur(oncelik)
-    u = urun_sec(urunler, ayar, oncelik or ["pizza"], haric)
+    parti = {ul.ana_link(x.strip()) for x in a.haric.split(",") if x.strip()}
+    if a.marka == "ambalajshop":
+        u = urun_sec(urunler, ayar, oncelik or ["pizza"], haric)
+    else:  # çeşitlilik: partide seçilmiş ürünlerin aileleri tekrar seçilmez, her video başka kategoriden
+        basliklar = {ul.ana_link(x["link"]): x["baslik"] for x in urunler}
+        u = urun_sec(urunler, ayar, oncelik, haric, {aile(basliklar[l]) for l in parti if l in basliklar},
+                     cesit_sira=max(a.sira, 0))
     if not u:
         print("Uygun ürün bulunamadı.")
         return 1

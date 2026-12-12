@@ -9,6 +9,10 @@ name: YouTube Shorts Gece Partisi
 # sonunda doğrudan kendi Facebook sayfası + Instagram hesabına Reel olarak gider (Mac gerekmez).
 
 on:
+  # Asıl tetik: kapı (Cloudflare) her gece 03:00'te "video-uretici" agent'ını başlatır → bu olay (GitHub zamanlayıcısı
+  # bu depoda saatlerce gecikiyor/atlıyor; aşağıdaki cron'lar sadece yedek).
+  repository_dispatch:
+    types: [agent-calistir]
   schedule:
     # GitHub zamanlayıcısı bazen atlıyor (11 Aralık'ta 05:00 çalışmadı) → iki deneme;
     # bugünün kuyruğu zaten varsa ikincisi hiçbir şey yapmadan biter.
@@ -46,7 +50,10 @@ jobs:
           t=$(curl -fsS -H "Authorization: Bearer ${{ github.token }}" \
               "https://raw.githubusercontent.com/${{ github.repository }}/shorts-kuyruk/kuyruk.json" 2>/dev/null \
               | python3 -c "import json,sys;print(json.load(sys.stdin).get('tarih',''))" 2>/dev/null || true)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$t" = "$bugun" ]; then
+          if [ "${{ github.event_name }}" = "repository_dispatch" ] && [ "${{ github.event.client_payload.agent }}" != "video-uretici" ]; then
+            echo "Başka bir agent'ın olayı; atlanıyor."; echo "atla=1" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          if [ "${{ github.event_name }}" != "workflow_dispatch" ] && [ "$t" = "$bugun" ]; then
             echo "Bugünün ($bugun) kuyruğu zaten hazır; atlanıyor."; echo "atla=1" >> "$GITHUB_OUTPUT"
           fi
 

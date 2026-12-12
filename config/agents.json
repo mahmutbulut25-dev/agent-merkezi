@@ -197,6 +197,25 @@
           "gorev": "aksam-dagitim"
         }
       ]
+    },
+    "video-uretici": {
+      "ad": "Video Üretici (Shorts)",
+      "gorev": "Her gece 3 marka için günde 6'şar Shorts videosu üretir (shorts-gece iş akışı); kontrolden geçenler yayına gider.",
+      "aktif": true,
+      "seviye": 2,
+      "egitim": "agents/video-uretici/EGITIM.md",
+      "model": "sonnet",
+      "zaman_asimi_dk": 5,
+      "bildir": "sorun-varsa",
+      "ek_araclar": [],
+      "hazirlik": [],
+      "takvim": [
+        {
+          "saat": "03:00",
+          "gunler": "her-gun",
+          "gorev": "shorts-gece"
+        }
+      ]
     }
   }
 }

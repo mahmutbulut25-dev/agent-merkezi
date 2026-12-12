@@ -198,6 +198,7 @@ def kontrol(eylem: dict, katalog: dict | None = None) -> list[str]:
     parcalar = [("metin", metin)] + [("görsel", str(g)) for g in gorsel]
 
     sade_kaynak = sade(kaynak)
+    sade_onayli = sade(onayli)  # sitede yazan, patronun onayladığı metinler ("Livrare gratuită de la 250 lei")
     for yer, parca in parcalar:
         s = sade(parca)
         for sayi in sorted(sayilar(parca) - izinli_sayilar):
@@ -206,7 +207,7 @@ def kontrol(eylem: dict, katalog: dict | None = None) -> list[str]:
             if ifade in s:
                 h.append(f"{yer}: '{ifade}' — {neden}")
         for ifade in KAYNAKTA_OLMALI:
-            if ifade in s and ifade not in sade_kaynak:
+            if ifade in s and ifade not in sade_kaynak and ifade not in sade_onayli:
                 h.append(f"{yer}: '{ifade}' ürün verisinde yok (kampanya/indirim uydurulamaz)")
     for yer, parca in (("metin", metin), ("görsel", " ".join(str(g) for g in gorsel))):
         for tutar, de_la in tutarlar(parca):

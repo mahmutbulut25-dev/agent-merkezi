@@ -42,7 +42,8 @@ def main() -> int:
     deneme = 0
     while len(videolar) < a.adet and deneme < 3 * a.adet:  # kontrol ajanı ~%40 geçiriyor
         deneme += 1
-        sira = a.baslangic_sira + len(videolar)
+        # AmbalajShop: öncelik grubu sırası; diğerleri: her denemede başka kategori (reddedilen ürünün kategorisinde takılmasın)
+        sira = a.baslangic_sira + (len(videolar) if a.marka == "ambalajshop" else deneme - 1)
         klasor = cikti / f"{len(videolar) + 1:02d}"
         shutil.rmtree(klasor, ignore_errors=True)
         oncelik = []

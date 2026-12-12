@@ -159,6 +159,16 @@ def agent_calistir(ad, gorev, kaynak, kapi, durum, mesaj=None, duzeltme=None) ->
         o.kaydet_ve_gonder(f"{ad}: atlandı (pasif)", ["hafiza"])
         return 0
 
+    if ad == "video-uretici":
+        # Takvim kancası: asıl iş aynı olayla tetiklenen .github/workflows/shorts-gece.yml'dedir (Claude çalışmaz).
+        o.gunluk_yaz({"agent": ad, "tur": "tetik", "gorev": gorev, "not": "shorts-gece iş akışı başlatıldı"})
+        try:
+            kapi.nabiz(ad, True, gorev, "shorts-gece iş akışı başlatıldı")
+        except Exception as e:  # noqa: BLE001
+            print(f"nabız gönderilemedi: {e}", file=sys.stderr)
+        o.kaydet_ve_gonder(f"{ad}: shorts-gece tetiklendi", ["hafiza"])
+        return 0
+
     if ad == "blog-yazari" and kaynak == "takvim" and blog_bugun_yazildi(gorev):
         o.gunluk_yaz({"agent": ad, "tur": "atlandi", "gorev": gorev, "neden": "bu marka için bugün zaten yazıldı"})
         o.kaydet_ve_gonder(f"{ad}: atlandı ({gorev}: bugün zaten yazıldı)", ["hafiza"])
