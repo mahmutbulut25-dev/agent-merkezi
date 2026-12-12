@@ -34,3 +34,4 @@
 | 2026-12-12 | ferroshop | ferroshop:https://ferroshop.ro/urun/beteala-pentru-brad-aurie-14-cm-2-m-pachet-10-bucati:2026-12-12 | ✓ 1144924838347251 | ✓ 17983898811138753 |
 | 2026-12-12 | ferroshop | ferroshop:https://ferroshop.ro/urun/set-aranjament-din-baloane-negru-cu-auriu-34-de-baloane-din-latex-si-decoratiuni-pachet-6-seturi:2026-12-12 | ✓ 2713105032451061 | ✓ 18129499201808270 |
 | 2026-12-12 | ferroshop | ferroshop:https://ferroshop.ro/urun/ulei-parfumat-brad-lamaie-scortisoara:2026-12-12 | ✓ 2430786514333318 | ✓ 18082917551424419 |
+| 2026-12-12 | ambalajshop | https://youtube.com/shorts/KWC5fmsZtXg | ✓ 1429844679220449 | ✓ 17971797615206160 |
