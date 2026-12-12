@@ -35,3 +35,7 @@
 | 2026-12-12 | ferroshop | ferroshop:https://ferroshop.ro/urun/set-aranjament-din-baloane-negru-cu-auriu-34-de-baloane-din-latex-si-decoratiuni-pachet-6-seturi:2026-12-12 | ✓ 2713105032451061 | ✓ 18129499201808270 |
 | 2026-12-12 | ferroshop | ferroshop:https://ferroshop.ro/urun/ulei-parfumat-brad-lamaie-scortisoara:2026-12-12 | ✓ 2430786514333318 | ✓ 18082917551424419 |
 | 2026-12-12 | ambalajshop | https://youtube.com/shorts/KWC5fmsZtXg | ✓ 1429844679220449 | ✓ 17971797615206160 |
+| 2026-12-12 | ambalajshop | https://youtube.com/shorts/QUJQhp1rYcE | ✓ 1807968720435567 | ✓ 18036466301914468 |
+| 2026-12-12 | ambalajshop | https://youtube.com/shorts/hiKpqczDm1A | ✓ 1803272707396384 | ✓ 18113073122219304 |
+| 2026-12-12 | ambalajshop | https://youtube.com/shorts/OZ5Xn0akW9U | ✗ Meta hatası 100: Unsupported get request. Object with ID '2235688644051283' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API | ✓ 18138389377709047 |
+| 2026-12-12 | ambalajshop | https://youtube.com/shorts/Acm4vOO8ehM | ✗ Meta hatası 100: Unsupported get request. Object with ID '1750741423238150' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API | ✓ 18110408585328430 |
