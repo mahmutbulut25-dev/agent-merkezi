@@ -1,4 +1,8 @@
 # İçerik planı — Blog Yazarı için brief'ler (SEO Uzmanı yazar, Blog Yazarı [x] ile işaretler)
+
+> 11.12.2026 takası: tesisat/hırdavat artık EMMAR (emmar.ro/produs/…), Noel/hediye/parti artık FERROSHOP (ferroshop.ro/urun/…).
+> Açık tesisat brief'leri emmar'a çevrildi. Bloglar: emmar = ghid-instalatii (Blogger), baiesibucatarie (WordPress),
+> sfatul-instalatorului (Tumblr); ferroshop = ideidecadouri-ro (Blogger), petreceresidecor (WordPress), mici-idei-de-decor (Tumblr).
 Genel kural: fiyatlar katalogdan (2026-11-24). Katalogda TVA bilgisi yok → yayından önce ürün sayfasında "TVA inclus" olduğu doğrulanmalı; doğrulanamazsa fiyat yazma, "vezi prețul actualizat pe pagina produsului" de.
 Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dışında ölçü) UYDURULMAZ.
 
@@ -49,7 +53,7 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - SSS önerileri: Câți ml are un pahar de 8 oz? / Ce pahar se folosește pentru espresso? / Pahare de carton cu perete dublu sau simplu? / Ce capac se potrivește la paharele de 8 și 12 oz? / Se pot comanda pahare de carton personalizate? (dürüst cevap: şu an katalogda yok — patron kararı bekleniyor; karar gelene kadar bu soruyu ÇIKAR)
 - Yayın yeri: sitenin kendi blogu (ambalajshop.ro/blog), Article + FAQPage şeması.
 
-## [ ] Ce șuruburi se folosesc la OSB și PAL? Ghid rapid pentru lemn, PAL și plăci OSB — ferroshop — 2026-11-25
+## [ ] Ce șuruburi se folosesc la OSB și PAL? Ghid rapid pentru lemn, PAL și plăci OSB — emmar (tesisat; 11.12 takasından önce ferroshop) — 2026-11-25
 - Ana kelime / yan kelimeler: ce suruburi se folosesc la osb / ce suruburi se folosesc la pal, suruburi pentru lemn, holsuruburi pal, surub autofiletant lemn (veritabanında 2 gün, 3 kez görüldü)
 - Arama niyeti ve okuyucu: dolap/raf monte eden ev kullanıcısı, mobilyacı, çatı/duvar kaplamasında OSB kullanan usta; hangi vida tipinin plakayı çatlatmadan tuttuğunu soruyor.
 - Yapay zekâ için tek cümlelik cevap: "Pentru PAL se folosesc holșuruburi (șuruburi pentru PAL) sau șuruburi autofiletante pentru lemn, iar pentru plăcile OSB fixate pe lemn se folosesc șuruburi autofiletante pentru lemn, alese astfel încât lungimea să treacă prin placă și să intre suficient în suport." (Türkçe: Sunta (PAL) için sunta vidası ya da ahşap için kendinden kılavuzlu vida; ahşaba vidalanan OSB için de plakayı geçip taşıyıcıya yeterince giren boyda ahşap vidası kullanılır.) — "yeterli derinlik" için mm/oran UYDURMA; "verifică recomandarea producătorului plăcii" de.
@@ -61,13 +65,13 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
   H2 Cum alegi lungimea (genel kural, sayı yok)
   H2 Întrebări frecvente
 - Doğrulanmış bilgiler (katalog 25.11):
-  • Holșurub pentru PAL cu cap cruce 5×50 mm, cod 7505E-550 — 11,99 RON — https://ferroshop.ro/urun/holsurub-pentru-pal-cu-cap-cruce-5x50-5012
-  • Șurub autofiletant pentru lemn, cod EVP9800, 3,5×25 / 3,5×35 / 3,5×45 / 3,5×55 mm (+ diğer ölçüler sayfada) — 4,59–9,69 RON — https://ferroshop.ro/urun/surub-autofiletant-pentru-lemn-35x25-4953
+  • Holșurub pentru PAL cu cap cruce 5×50 mm, cod 7505E-550 — 11,99 RON — https://emmar.ro/produs/holsurub-pentru-pal-cu-cap-cruce-5x50-5012
+  • Șurub autofiletant pentru lemn, cod EVP9800, 3,5×25 / 3,5×35 / 3,5×45 / 3,5×55 mm (+ diğer ölçüler sayfada) — 4,59–9,69 RON — https://emmar.ro/produs/surub-autofiletant-pentru-lemn-35x25-4953
   • Șurub autoforant pentru lemn, zincat 4,8×25 mm + renkli RAL çatı vidaları (roșu, maro, verde închis…) katalogda var (Sisteme fixare).
   • PAKET ADEDİ katalogda YOK → adet, "lei/buc" ve "set" YAZMA. Fiyat yazılacaksa "TVA inclus" ürün sayfasında teyit edilmeli, yoksa "vezi prețul pe pagina produsului".
 - Yönlendirilecek sayfalar: holșurub PAL 5×50, autofiletant lemn EVP9800, (3.) Sisteme fixare kategorisi (URL teyit).
 - SSS önerileri: Ce șuruburi se folosesc la PAL? / Ce șuruburi se folosesc la OSB? / Trebuie să dau gaură înainte în PAL? / Ce diferență este între șurub autofiletant și autoforant? / Ce șuruburi se folosesc la acoperiș? (kısa cevap + "ghid separat în februarie")
-- Yayın yeri: sitenin kendi blogu (ferroshop.ro/blog kurulana kadar dış blog "tadilat rehberi"), Article + FAQPage. Rigips brief'i ile iç link (seri: "ce șurub/diblu la ce material").
+- Yayın yeri: sitenin kendi blogu (emmar.ro/blog kurulana kadar dış blog "tadilat rehberi"), Article + FAQPage. Rigips brief'i ile iç link (seri: "ce șurub/diblu la ce material").
 
 ## [ ] Ce ambalaje de unică folosință mai sunt permise în HoReCa în 2026? Ghid pe scurt, cu surse oficiale — ambalajshop — 2026-11-27
 (RAKİP BOŞLUĞU #1 — Evamar bu konuda 6+ yazıyla trafik alıyor; rakip-kelime-boslugu.md)
@@ -92,7 +96,7 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - SSS önerileri: Mai am voie să folosesc tacâmuri de plastic în restaurant? / Caserolele de plastic sunt interzise? / Paharele de carton sunt permise? / Ce înseamnă ambalaj compostabil? / Ce se schimbă pentru restaurante din 2030 (PPWR)?
 - Yayın yeri: ÖNCELİK sitenin kendi blogu (ambalajshop.ro/blog — kurulunca); kurulana kadar dış blog ghidulambalajelor.blogspot.com (mağaza linki yok, resmi kaynak linkleri var). Article + FAQPage, "Actualizat: <tarih>" satırı (mevzuat yazısı → yılda 2 kez güncelle).
 
-## [ ] Țeavă PPR cu inserție de aluminiu sau cu fibră compozită: care alegi pentru apă caldă, rece și încălzire? — ferroshop — 2026-11-27
+## [ ] Țeavă PPR cu inserție de aluminiu sau cu fibră compozită: care alegi pentru apă caldă, rece și încălzire? — emmar (tesisat; 11.12 takasından önce ferroshop) — 2026-11-27
 (RAKİP BOŞLUĞU #11 — Romstal "țevi de cupru sau PPR" rehberi + kategori; biz farklı soruyu cevaplıyoruz, ikisini de stokta tutuyoruz)
 - Ana kelime / yan kelimeler: teava ppr cu insertie aluminiu / teava ppr cu fibra, teava ppr apa calda, teava ppr pentru incalzire, ce teava ppr aleg, freza teava ppr
 - Arama niyeti ve okuyucu: banyo/mutfak/kalorifer tesisatını yenileyen usta veya ev sahibi; iki PPR boru türü arasında kararsız, hangisinin sıcak su/kalorifer için uygun olduğunu ve montaj farkını (alüminyumlu boruda soyma/frezeleme) soruyor.
@@ -105,13 +109,13 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
   H2 Fitinguri, cleme și scule necesare (freză, clemă de prindere)
   H2 Întrebări frecvente
 - Doğrulanmış bilgiler (katalog 27.11):
-  • Teava PPR cu insertie aluminiu x3.1mm — 20 / 25 / 32 mm, cod PPR-IT20B / IT25B / IT32B, 5,69 / 7,69 / 11,59 RON — https://ferroshop.ro/urun/teava-ppr-cu-insertie-aluminiu-20x31mm-9072
-  • Teava PPR cu fibra compozita x2.8mm — 20 mm 3,59 RON, 25 mm 5,39 RON (+ diğer ölçüler sayfada), cod PPR-FT20B… — https://ferroshop.ro/urun/teava-ppr-cu-fibra-compozita-20x28mm-9086
-  • Freza pentru teava PPR 20-25 — https://ferroshop.ro/urun/freza-pentru-teava-ppr-20-25-3905 ; Clema prindere teava PPR 25 — https://ferroshop.ro/urun/clema-prindere-teava-ppr-25-3903
+  • Teava PPR cu insertie aluminiu x3.1mm — 20 / 25 / 32 mm, cod PPR-IT20B / IT25B / IT32B, 5,69 / 7,69 / 11,59 RON — https://emmar.ro/produs/teava-ppr-cu-insertie-aluminiu-20x31mm-9072
+  • Teava PPR cu fibra compozita x2.8mm — 20 mm 3,59 RON, 25 mm 5,39 RON (+ diğer ölçüler sayfada), cod PPR-FT20B… — https://emmar.ro/produs/teava-ppr-cu-fibra-compozita-20x28mm-9086
+  • Freza pentru teava PPR 20-25 — https://emmar.ro/produs/freza-pentru-teava-ppr-20-25-3905 ; Clema prindere teava PPR 25 — https://emmar.ro/produs/clema-prindere-teava-ppr-25-3903
   • FİYAT BİRİMİ (metre mi, 4 m bară mı) DOĞRULANAMADI → yazıda fiyat YAZMA; bu bir dış blog yazısı, zaten mağaza linki/fiyat yok. Ürün adlarında ă/ț eksik ("Teava") → yazıda doğru Romence: "țeavă".
 - Yönlendirilecek sayfalar: (sitenin blogu olursa) iki boru sayfası + freză. Dış blogda mağaza linki YOK.
 - SSS önerileri: Ce țeavă PPR se folosește la apă caldă? / Țeava PPR cu aluminiu trebuie frezată? / Pot folosi țeavă PPR la calorifere? / Ce diferență este între PPR cu fibră și PPR cu aluminiu? / Ce diametru de țeavă PPR folosesc în apartament? (cevap genel: 20 mm dağıtım, 25 mm ana hat — üretici kaynağıyla teyit edilmezse bu soruyu ÇIKAR)
-- Yayın yeri: dış blog ghid-instalatii.blogspot.com (ferroshop.ro/blog kurulana kadar). robinet de colț (baiesibucatarie.wordpress.com) yazısıyla seri.
+- Yayın yeri: dış blog ghid-instalatii.blogspot.com (emmar.ro/blog kurulana kadar). robinet de colț (baiesibucatarie.wordpress.com) yazısıyla seri.
 
 ## [ ] Ambalaje pentru supă și ciorbă la livrare: bol cu capac sau bol termosudabil? — ambalajshop — 2026-11-28
 (RAKİP BOŞLUĞU #13 — genel aramada sadece pazar yerleri; GEO test sorusu "ce caserolă e bună pentru supă la livrare" ile aynı)
@@ -157,7 +161,7 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - Yayın yeri: önce sitenin blogu (varsa); yoksa dış blog horecalazi.wordpress.com — 25.11 "pizzerie/fast-food kutuları" yazısını TEKRAR ETME, bu yazı sadece ölçü seçimi.
 - Geçen haftanın dersi: (GSC yok) — ilk 2 cümle net cevap + ölçü tablosu; sayılar sadece katalogdan.
 
-## [ ] Ce baterie sanitară alegi: pipă scurtă, medie sau lungă, pe lavoar sau pe perete? — ferroshop — 2026-11-30
+## [ ] Ce baterie sanitară alegi: pipă scurtă, medie sau lungă, pe lavoar sau pe perete? — emmar (tesisat; 11.12 takasından önce ferroshop) — 2026-11-30
 (RAKİP BOŞLUĞU #12 — "baterii sanitare ieftine" aramasında sonuçların tamamı Altex filtre sayfaları; GEO sorusu F5; bugün 11 yeni "baterii sanitare" kelimesi)
 - Ana kelime / yan kelimeler: ce baterie sanitară aleg / baterii sanitare baie, baterii sanitare bucătărie, baterie pipă lungă, baterie prindere perete, baterie lavoar, baterie cadă cu duș, baterii sanitare de calitate
 - Arama niyeti ve okuyucu: banyosunu/mutfağını yenileyen ev sahibi veya usta; "hangi tip batarya, tezgâha mı duvara mı" sorusu. Bilgi niyeti.
@@ -170,9 +174,9 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
   H2 Finisaj: crom, alb și crom, negru și crom (sadece görünüm; dayanıklılık iddiası YAZMA)
   H2 Ce mai verifici: racorduri flexibile și robinet de colț (28.11 Tumblr ve 25.11 WordPress yazılarına atıf, tekrar etme)
   H2 Întrebări frecvente
-- Doğrulanmış bilgiler (katalog 30.11, ürün adlarından): baterie lavoar pipă scurtă / medie / lungă, bucătărie tip lebădă, gât flexibil, pipă flexibilă (6 renk), prindere perete pipă lungă, cadă cu duș, cadă pipă fixă / mobilă, duș, bideu, lavoar tip cascadă, baterie pentru filtru apă; finisaj crom / alb și crom / negru și crom. Ex: https://ferroshop.ro/urun/baterie-lavoar-pipa-scurta-3342 , https://ferroshop.ro/urun/baterie-bucatarie-tip-lebada-4553 , https://ferroshop.ro/urun/baterie-prindere-perete-pipa-lunga-3343 , https://ferroshop.ro/urun/baterie-cada-cu-dus-3339
+- Doğrulanmış bilgiler (katalog 30.11, ürün adlarından): baterie lavoar pipă scurtă / medie / lungă, bucătărie tip lebădă, gât flexibil, pipă flexibilă (6 renk), prindere perete pipă lungă, cadă cu duș, cadă pipă fixă / mobilă, duș, bideu, lavoar tip cascadă, baterie pentru filtru apă; finisaj crom / alb și crom / negru și crom. Ex: https://emmar.ro/produs/baterie-lavoar-pipa-scurta-3342 , https://emmar.ro/produs/baterie-bucatarie-tip-lebada-4553 , https://emmar.ro/produs/baterie-prindere-perete-pipa-lunga-3343 , https://emmar.ro/produs/baterie-cada-cu-dus-3339
   • Katalogda kartuş tipi, debi, malzeme (alamă) YOK → yazma. Ürün adlarında ă/ș/ț eksik → yazıda doğru Romence. Dış blog: FİYAT YAZMA.
-- Yönlendirilecek sayfalar: dış blogda mağaza linki YOK (ferroshop.ro/blog olursa yukarıdaki 4 ürün).
+- Yönlendirilecek sayfalar: dış blogda mağaza linki YOK (emmar.ro/blog olursa yukarıdaki 4 ürün).
 - SSS önerileri: Ce baterie se pune la chiuveta de bucătărie? / Ce înseamnă baterie cu prindere pe perete? / Ce lungime de pipă aleg pentru lavoar? / Ce baterie aleg pentru cadă cu duș? / Cum recunosc baterii sanitare de calitate? (sadece genel: garanție, piese de schimb; marka/kalite iddiası YOK)
 - Yayın yeri: baiesibucatarie.wordpress.com (robinet de colț yazısıyla seri).
 - Geçen haftanın dersi (ogrenilenler 30.11): H1 = aranan soru; ilk 2 cümle net cevap; tablo. Yayından sonra URL Bing'e bildirilsin (GEO 0/30: yazılar bulunmuyor).
@@ -189,16 +193,16 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - Yayın yeri: ghidulambalajelor.blogspot.com (ölçü yazısı horecalazi'de → aynı blogda iki pizza yazısı üst üste olmasın). "Producător" YOK.
 - Geçen haftanın dersi: H1 = soru; ilk 2 cümle net cevap; katalogda olmayan ürünü "bizde var" diye yazma.
 
-## [ ] Ce robinet trebuie la mașina de spălat? 1/2" × 3/4", combinat sau cu filtru — ferroshop — 2026-12-09
+## [x yayında 11.12: https://ghid-instalatii.blogspot.com/2026/12/ce-robinet-pentru-masina-de-spalat.html] Ce robinet trebuie la mașina de spălat? 1/2" × 3/4", combinat sau cu filtru — emmar (tesisat; 11.12 takasından önce ferroshop) — 2026-12-09
 - Ana kelime / yan kelimeler: ce robinet trebuie la masina de spalat / robinet pentru masina de spalat rufe, robinet pentru mașina de spălat, ce robinet trebuie la masina de spalat vase, robinet coltar 1/2 3/4 (arama önerileri 09.12, 4 ayrı öneri)
 - Arama niyeti ve okuyucu: çamaşır/bulaşık makinesi bağlayan veya banyo/mutfak yenileyen ev sahibi ya da usta; "hangi musluk, hangi ölçü" sorusuyla geliyor, ardından satın alacak.
 - Yapay zekâ için tek cümlelik cevap (ilk 2 cümle): "Pentru mașina de spălat rufe sau vase se folosește de obicei un robinet de colț 1/2" × 3/4": intrarea de 1/2" se înfiletează în instalația din perete, iar ieșirea de 3/4" primește furtunul de alimentare al mașinii. Dacă din același punct de apă alimentezi și bateria chiuvetei, alegi un robinet combinat 1/2" × 3/8" × 3/4", cu două ieșiri care se închid separat." (TR: Makine için genelde 1/2"×3/4" köşe musluğu; lavabo bataryası da aynı noktadan beslenecekse iki çıkışlı kombine musluk.)
 - Başlık iskeleti: H2 Răspunsul scurt: 1/2" × 3/4" · H2 Cum verifici ce filet are furtunul mașinii (3/4" uzual; unele aparate 3/8" → verifică în manual) · H2 Robinet simplu sau combinat cu două ieșiri? (tablo: tip | intrare | ieșiri | când îl alegi) · H2 Cartuș ceramic sau ventil clasic · H2 Filtru anticalcar cu polifosfat pe alimentare (3/4" la ambele capete) · H2 Montaj pe scurt (închizi apa, etanșare pe filet, strângere fără forțare, verifici scurgeri) · H2 Întrebări frecvente
 - Doğrulanmış bilgiler (katalog 09.12; DIŞ BLOGDA fiyat ve mağaza linki YOK — fiyatlar sadece yazar bilgisi, TVA inclus):
-  • Robinet colțar cu cartuș ceramic 1/2" × 3/4": intrare 1/2", ieșire laterală 3/4", filet exterior-exterior, corp alamă cromată — https://ferroshop.ro/urun/robinet-coltar-cu-cartus-ceramic-1234-2682 (32,29 RON)
-  • Robinet colțar FE 1/2" × 3/4" (ventil clasic, mâner striat, alamă cromată), varyant — https://ferroshop.ro/urun/robinet-coltar-1238-fe-2688 (25,49 RON)
-  • Robinet colțar combinat 1/2" × 3/8" × 3/4": 3/8" pentru baterie, 3/4" pentru mașina de spălat rufe/vase, două mânere independente — https://ferroshop.ro/urun/robinet-coltar-combinat-cu-doua-iesiri-12x38x34-6561 (65,49 RON)
-  • Filtru cu polifosfat anticalcar pentru mașina de spălat, racorduri 3/4" la ambele capete, 13,5 × 6,5 cm, pahar reîncărcabil — https://ferroshop.ro/urun/filtru-cu-polifosfat-pentru-masina-de-spalat-34-3128 (27,59 RON)
+  • Robinet colțar cu cartuș ceramic 1/2" × 3/4": intrare 1/2", ieșire laterală 3/4", filet exterior-exterior, corp alamă cromată — https://emmar.ro/produs/robinet-coltar-cu-cartus-ceramic-1234-2682 (32,29 RON)
+  • Robinet colțar FE 1/2" × 3/4" (ventil clasic, mâner striat, alamă cromată), varyant — https://emmar.ro/produs/robinet-coltar-1238-fe-2688 (25,49 RON)
+  • Robinet colțar combinat 1/2" × 3/8" × 3/4": 3/8" pentru baterie, 3/4" pentru mașina de spălat rufe/vase, două mânere independente — https://emmar.ro/produs/robinet-coltar-combinat-cu-doua-iesiri-12x38x34-6561 (65,49 RON)
+  • Filtru cu polifosfat anticalcar pentru mașina de spălat, racorduri 3/4" la ambele capete, 13,5 × 6,5 cm, pahar reîncărcabil — https://emmar.ro/produs/filtru-cu-polifosfat-pentru-masina-de-spalat-34-3128 (27,59 RON)
   • "3/4" uzual, bazı aparatlar 3/8"" = SERP 09.12 (Hornbach listeleri) genel bilgisi; kesin olmayan iddia yazma.
 - Yönlendirilecek sayfalar: dış blogda mağaza linki YOK. İlgili kendi yazılarımız: "Ce este robinetul de colț și cum îl alegi…" (baiesibucatarie.wordpress.com, 25.11) ve "Furtun de evacuare pentru mașina de spălat…" — tekrar anlatma; bu yazı sadece makinenin SU GİRİŞİ tarafı.
 - SSS önerileri: Ce robinet trebuie la mașina de spălat vase? · Pot folosi același robinet pentru chiuvetă și mașina de spălat? · Ce înseamnă 1/2 și 3/4 la robinet? · Cartuș ceramic sau ventil: care e mai bun? · Am nevoie de filtru anticalcar la mașina de spălat?
@@ -218,5 +222,5 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
   • "Takviyeli = daha az genleşme" genel bilgi (12.12 sonuçlarında Termix/Valrom katalogları); kesin sayı verme.
 - Yönlendirilecek sayfalar: dış blogda mağaza linki YOK. İç bağ: "Cum alegi și montezi clemele pentru țeava PPR?" (sfatul-instalatorului.tumblr.com) — tekrar anlatma.
 - SSS önerileri: Ce țeavă PPR este mai bună pentru centrală? · Se poate folosi țeavă PPR simplă la apă caldă? · Ce înseamnă PPR? · Ce diametru de țeavă PPR se folosește la calorifere? · Țeava PPR se poate monta la exterior? (cevap: UV/îngheț → üretici föyü; sayı yok)
-- Yayın yeri: Blogger (ghid-instalatii.blogspot.com) — tesisat blogunun marka ataması 11.12 değişiminden sonra emmar'a geçti mi yazılımcı teyit etsin.
+- Yayın yeri: Blogger (ghid-instalatii.blogspot.com) — tesisat blogları 11.12'de emmar'a geçti (config/blog-agi.json, teyit edildi).
 - Geçen haftanın dersi: H1 = sorunun doğal hali; ilk 2 cümle net cevap; tablo. Ürün sayfası dolu SERP'te bilgi rehberi boşluğu bizim.
