@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-12 11:21",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 329,
+  "rapor": "Editörün işaretlediği her şeyi düzelttim. Dosya: `ferroshop-tumblr-ornament-manusa.json`.\n\n- Dilbilgisi: \"două brazi mici\" ifadesi iki yerde \"doi brazi mici\" oldu. Biri \"Câte ornamente pui într-un brad?\" bölümündeki cümle, öteki tablo satırı.\n- Üslup: \"vine de la mine, nu din fișă\" ifadesi \"e a noastră, nu din fișă\" oldu. Artık ekip adına konuşuyor.\n- Fiyat yok, mağaza linki yok. Site adı düz metin ve imza satırı yerinde.\n\nJSON'u çalıştırıp doğrulayamadım, çünkü Bash izni yoktu. Düzenlemeler yalnızca metin değişikliği olduğu için yapı bozulmamış olmalı.\n\n`taslaklar/` altındaki `.html` taslağına dokunmadım, çünkü yalnızca onay dosyasını düzeltmem istendi. Taslakta aynı hatalar duruyor.",
+  "onaylar": [],
+  "eylemler": [
+    "FerroShop · Blogger · Yapay çam ağacı: 90, 120, 150 veya 180 cm hangisi (konu değişti) → Blogger (ferroshop): yayınlandı https://ideidecadouri-ro.blogspot.com/2026/12/ce-inaltime-de-brad-artificial-alegi.html · Telegram'a duyuruldu https://t.me/ferroshop_ro/10",
+    "FerroShop · Tumblr · Örgü eldiven Noel süsü 14 cm (24'lü paket) → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/835785622559031296 · Telegram'a duyuruldu https://t.me/ferroshop_ro/11"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: ferroshop-blogger-felicitari-cu-plic.json: aynı konu bu markada zaten yayında (https://mici-idei-de-decor.tumblr.com/post/834514531721068544); tekrar yazı SEO'ya zarar verir",
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
