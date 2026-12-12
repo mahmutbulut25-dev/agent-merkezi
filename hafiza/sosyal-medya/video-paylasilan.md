@@ -23,7 +23,7 @@
 | 2026-12-11 | ferroshop | ferroshop:https://ferroshop.ro/urun/coronita-de-craciun-din-ramuri-cu-conuri-bobite-rosii-si-globuri-o-25-cm:2026-12-11 | ✓ 1913430070001562 | ✓ 18107413586375760 |
 | 2026-12-11 | ferroshop | ferroshop:https://ferroshop.ro/urun/coronita-de-craciun-cu-craciunite-rosii-conuri-si-bobite-o-30-cm:2026-12-11 | ✓ 1022049847009330 | ✓ 17876504874642241 |
 | 2026-12-12 | emmar | emmar:https://emmar.ro/produs/carlig-baie-dublu-stylish-4637:2026-12-12 | ✓ 2196169678443202 | ✓ 18084991103453987 |
-| 2026-12-12 | emmar | emmar:https://emmar.ro/produs/baterie-tip-lebada-pentru-apa-rece-6574:2026-12-12 | ✗ Meta hatası 100: Unsupported get request. Object with ID '1499465748795366' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API | ✓ 18094171940251998 |
+| 2026-12-12 | emmar | emmar:https://emmar.ro/produs/baterie-tip-lebada-pentru-apa-rece-6574:2026-12-12 | ✓ 1499465748795366 (durum sorgusu hata verdi ama Reel yayında) | ✓ 18094171940251998 |
 | 2026-12-12 | emmar | emmar:https://emmar.ro/produs/set-2-role-trafalet-microfibra-100x10x6-plus-8080:2026-12-12 | ✓ 2744661359304053 | ✓ 17878977954637758 |
 | 2026-12-12 | emmar | emmar:https://emmar.ro/produs/set-distribuitor-inox-cu-debitmetre-aerisitor-manual-si-robineti-de-golire-1-14-cai-9042:2026-12-12 | ✓ 1014944597838606 | ✓ 18115226543244696 |
 | 2026-12-12 | emmar | emmar:https://emmar.ro/produs/aspersor-rotativ-cu-2-brate-plus-8798:2026-12-12 | ✓ 1140073148795083 | ✓ 18134993743889911 |
@@ -37,6 +37,6 @@
 | 2026-12-12 | ambalajshop | https://youtube.com/shorts/KWC5fmsZtXg | ✓ 1429844679220449 | ✓ 17971797615206160 |
 | 2026-12-12 | ambalajshop | https://youtube.com/shorts/QUJQhp1rYcE | ✓ 1807968720435567 | ✓ 18036466301914468 |
 | 2026-12-12 | ambalajshop | https://youtube.com/shorts/hiKpqczDm1A | ✓ 1803272707396384 | ✓ 18113073122219304 |
-| 2026-12-12 | ambalajshop | https://youtube.com/shorts/OZ5Xn0akW9U | ✗ Meta hatası 100: Unsupported get request. Object with ID '2235688644051283' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API | ✓ 18138389377709047 |
-| 2026-12-12 | ambalajshop | https://youtube.com/shorts/Acm4vOO8ehM | ✗ Meta hatası 100: Unsupported get request. Object with ID '1750741423238150' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API | ✓ 18110408585328430 |
+| 2026-12-12 | ambalajshop | https://youtube.com/shorts/OZ5Xn0akW9U | ✓ 2235688644051283 (durum sorgusu hata verdi ama Reel yayında) | ✓ 18138389377709047 |
+| 2026-12-12 | ambalajshop | https://youtube.com/shorts/Acm4vOO8ehM | ✓ 1750741423238150 (durum sorgusu hata verdi ama Reel yayında) | ✓ 18110408585328430 |
 | 2026-12-12 | ambalajshop | https://youtube.com/shorts/L3p0iGDhQG8 | ✓ 3089269474754016 | ✓ 18383901553243936 |

@@ -156,8 +156,9 @@ def main() -> int:
     if not a.deneme and not meta.bagli_mi():
         print("META_TOKEN yok; paylaşım atlandı.")
         return 0
-    yeni = []
     for v in bekleyen[: a.en_fazla]:
+        if v["youtube"] in yapilan:  # aynı çalışmada iki satır olursa
+            continue
         bul = harita.get(v["urun_link"].rstrip("/"))
         if not bul:
             print(f"- video dosyası bulunamadı, atlandı: {v['youtube']} ({v['urun_link']})")
@@ -174,15 +175,16 @@ def main() -> int:
             continue
         print(f"- {v['youtube']}: {s}")
         if any(x.startswith("✓") for x in s.values()):
-            yeni.append(f"| {dt.date.today().isoformat()} | {v['marka']} | {v['youtube']} | "
-                        f"{s.get('facebook', '-')} | {s.get('instagram', '-')} |\n")
-    if yeni:
-        os.makedirs(os.path.dirname(a.kayit), exist_ok=True)
-        ilk = not os.path.exists(a.kayit)
-        with open(a.kayit, "a", encoding="utf-8") as f:
-            if ilk:
-                f.write("# Facebook + Instagram Reels (YouTube Shorts ile aynı videolar)\n\n" + KAYIT_BASLIK)
-            f.writelines(x.replace("\n", " ").rstrip() + "\n" for x in yeni)
+            # Kayıt HER paylaşımdan hemen sonra yazılır (iş yarıda kesilse bile video tekrar paylaşılmasın).
+            satir = (f"| {dt.date.today().isoformat()} | {v['marka']} | {v['youtube']} | "
+                     f"{s.get('facebook', '-')} | {s.get('instagram', '-')} |")
+            os.makedirs(os.path.dirname(a.kayit), exist_ok=True)
+            ilk = not os.path.exists(a.kayit)
+            with open(a.kayit, "a", encoding="utf-8") as f:
+                if ilk:
+                    f.write("# Facebook + Instagram Reels (YouTube Shorts ile aynı videolar)\n\n" + KAYIT_BASLIK)
+                f.write(satir.replace("\n", " ").rstrip() + "\n")
+            yapilan.add(v["youtube"])
     return 0
 
 

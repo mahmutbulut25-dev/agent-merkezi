@@ -26,7 +26,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
+      # 12.12.2026 hata: olayın eski commit'i alınınca önceki çalışmanın kaydı görülmüyordu → aynı video 2-3 kez
+      # paylaşıldı. Artık her zaman main'in EN SON hali alınır (çalışmalar sırayla, kilitli).
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -42,6 +46,7 @@ jobs:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           META_HESAPLAR: ${{ secrets.META_HESAPLAR }}
         run: |
+          git pull -q --ff-only origin main || true
           if [ -n "${{ inputs.kanalsiz_dal }}" ]; then
             git clone -q --depth 1 -b "${{ inputs.kanalsiz_dal }}" "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" /tmp/kanalsiz
             python3 araclar/sosyal_video.py --kanalsiz-kuyruk /tmp/kanalsiz
@@ -49,6 +54,7 @@ jobs:
             python3 araclar/sosyal_video.py --video /tmp/shorts-kuyruk --video /tmp/shorts-video --gun "${{ inputs.gun || '1' }}"
           fi
       - name: Kaydı işle
+        if: always()
         run: |
           git config user.name "agent-merkezi"; git config user.email "agent-merkezi@users.noreply.github.com"
           git add hafiza/sosyal-medya/video-paylasilan.md hafiza/youtube/yuklenenler-*.md 2>/dev/null || true
