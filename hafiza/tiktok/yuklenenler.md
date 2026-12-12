@@ -10,3 +10,4 @@
 | 2026-12-11 | Cum împachetezi pizza pentru livrare? \| Cutie Pizza 32x32 cm | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-brasov-alba-kraft-fFt7g | https://youtube.com/shorts/N2FBZ5OPxtY |
 | 2026-12-12 | Pizza ajunge acasă strivită? \| Cutie Pizza 32x32 cm | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-timisoara-alba-kraft-WxHdV | https://youtube.com/shorts/KWC5fmsZtXg |
 | 2026-12-12 | Ai wrap-uri la pachet fără ambalaj potrivit? \| Pahar Wrap | https://ambalajshop.ro/urun/pahar-din-carton-pentru-wrap-capacitate-360-ml-mFdWB | https://youtube.com/shorts/QUJQhp1rYcE |
+| 2026-12-12 | Ai nevoie de cutii pentru torturi înalte? \| Cutie Albă din Carton pentru Tort | https://ambalajshop.ro/urun/cutie-tort-alba-inalta-pentru-prajituri-si-deserturi-4WgOv | https://youtube.com/shorts/hiKpqczDm1A |
