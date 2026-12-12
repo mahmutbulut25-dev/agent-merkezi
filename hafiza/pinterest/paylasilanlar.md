@@ -17,3 +17,4 @@ Panolar: "Cutii pizza și ambalaje pentru pizzerii", "Ambalaje pentru cofetării
 | 2026-12-11 | 🎬 Cum împachetezi pizza pentru livrare? Cutie pizza 32x32 cm | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-brasov-alba-kraft-fFt7g | Shorts videosu (video pin, AI etiketli) | Cutii pizza |
 | 2026-12-12 | 🎬 Pizza ajunge acasă strivită? Cutie Pizza 32x32 cm | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-timisoara-alba-kraft-WxHdV | Shorts videosu (video pin, AI etiketli) | Cutii pizza |
 | 2026-12-12 | 🎬 Ai wrap-uri la pachet fără ambalaj potrivit? Pahar Wrap | https://ambalajshop.ro/urun/pahar-din-carton-pentru-wrap-capacitate-360-ml-mFdWB | Shorts videosu (video pin, AI etiketli) | Take-away |
+| 2026-12-12 | 🎬 Ai nevoie de cutii pentru torturi înalte? Cutie Albă din Carton pentru Tort | https://ambalajshop.ro/urun/cutie-tort-alba-inalta-pentru-prajituri-si-deserturi-4WgOv | Shorts videosu (video pin, AI etiketli) | Cofetării |
