@@ -16,3 +16,4 @@
 | 2026-12-12 | Iarba din grădină se usucă iar? \| Aspersor rotativ cu 2 brate PLUS #Shorts | https://emmar.ro/produs/aspersor-rotativ-cu-2-brate-plus-8798 |  | FB+IG: ✓ 1140073148795083 |
 | 2026-12-12 | Capacul de la toaleta s-a crăpat din nou? \| Capac wc Europa bleu #Shorts | https://emmar.ro/produs/capac-wc-europa-bleu-5223 |  | FB+IG: ✓ 1206866125626497 |
 | 2026-12-12 | Unde agăți prosoapele în baie? \| Carlig baie dublu Stylish #Shorts | https://emmar.ro/produs/carlig-baie-dublu-stylish-4637 |  | https://youtube.com/shorts/bjxES7BJObM |
+| 2026-12-12 | Ți s-a stricat bateria de la chiuvetă? \| Baterie tip lebada pentru apa rece #Shorts | https://emmar.ro/produs/baterie-tip-lebada-pentru-apa-rece-6574 |  | https://youtube.com/shorts/zECDSefSat4 |
