@@ -17,3 +17,4 @@
 | 2026-12-12 | Capacul de la toaleta s-a crăpat din nou? \| Capac wc Europa bleu #Shorts | https://emmar.ro/produs/capac-wc-europa-bleu-5223 |  | FB+IG: ✓ 1206866125626497 |
 | 2026-12-12 | Unde agăți prosoapele în baie? \| Carlig baie dublu Stylish #Shorts | https://emmar.ro/produs/carlig-baie-dublu-stylish-4637 |  | https://youtube.com/shorts/bjxES7BJObM |
 | 2026-12-12 | Ți s-a stricat bateria de la chiuvetă? \| Baterie tip lebada pentru apa rece #Shorts | https://emmar.ro/produs/baterie-tip-lebada-pentru-apa-rece-6574 |  | https://youtube.com/shorts/zECDSefSat4 |
+| 2026-12-12 | Ai de zugrăvit pereții și nu ai rolele potrivite? #Shorts | https://emmar.ro/produs/set-2-role-trafalet-microfibra-100x10x6-plus-8080 |  | https://youtube.com/shorts/0HmZJ3oe3w0 |
