@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-12 08:49",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 65,
+  "rapor": "Ferroshop taslağını (Napron de Crăciun, 6'lı paket) düzelttim. Bekçiyi yeniden çalıştırmadım, çünkü Bash iznim yok. Bu yüzden düzeltmenin bekçiden geçip geçmediğini bilmiyorum.\n\n- **Reddedilen satır:** \"Livrare gratuită de la 250 lei\" cümlesini kaldırdım. Bekçi hem \"gratuit\" kelimesini hem de 250 tutarını ürün verisinde bulamadı.\n- **Yerine konan satır:** \"Livrare rapidă în toată România\". Bu ifade görselde zaten var ve marka dosyasında onaylı.\n- **Değişen yerler:** Paylaşım metni (`eylem.metin`), `icerik` içindeki RO metni ve Türkçe çeviri. Ürün, fiyat (40,99 RON, TVA inclus) ve `gorsel_yazilari` aynı kaldı.\n\nBu çalışmada başka marka için taslak hazırlamadım, çünkü bu tur yalnızca düzeltme turuydu.",
+  "onaylar": [],
+  "eylemler": [
+    "Ferroshop · Napron de Crăciun (6 buc.) → ferroshop: Facebook ✓ (gönderi 1381610295044464_122119085391541729), Instagram ✓ (gönderi 17928854826451019)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: ferroshop.json: metin: 'gratuit' ürün verisinde yok (kampanya/indirim uydurulamaz)"
+  ],
+  "gorsel": [
+    "görsel [ferroshop]: süre=128sn deneme=2 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
