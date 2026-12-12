@@ -15,3 +15,4 @@
 | 2026-12-12 | Ți s-a rupt iar beteala de pe brad? \| Beteală pentru bradul de Crăciun, aurie #Shorts | https://ferroshop.ro/urun/beteala-pentru-brad-aurie-14-cm-2-m-pachet-10-bucati |  | FB+IG: ✓ 1144924838347251 |
 | 2026-12-12 | Ai o petrecere și vrei decor repede? \| Set aranjament din baloane negru cu auriu #Shorts | https://ferroshop.ro/urun/set-aranjament-din-baloane-negru-cu-auriu-34-de-baloane-din-latex-si-decoratiuni-pachet-6-seturi |  | FB+IG: ✓ 2713105032451061 |
 | 2026-12-12 | Vrei miros de brad în casă de Crăciun? \| Ulei parfumat „Brad & Lămâie & Scorțișoară” #Shorts | https://ferroshop.ro/urun/ulei-parfumat-brad-lamaie-scortisoara |  | FB+IG: ✓ 2430786514333318 |
+| 2026-12-12 | Cafeaua ta se răcește repede iarna? \| Cană de Crăciun din ceramică cu capac #Shorts | https://ferroshop.ro/urun/cana-de-craciun-din-ceramica-cu-capac-420-ml-cu-casute-si-brazi-model-asortat |  | https://youtube.com/shorts/VuLMVxaKrFI |
