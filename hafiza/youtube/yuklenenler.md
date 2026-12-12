@@ -28,3 +28,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-12 | REDDEDİLDİ: Kanca cümlesi Romence doğal değil, ilk karede başlık yarım… | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-cluj-alba-kraft-QwGER | | |
 | 2026-12-12 | REDDEDİLDİ: Ürün adı kesilmiş ('La Mulți'), karakter bilinen bir prensese benziyor… | https://ambalajshop.ro/urun/cutii-tort-carton-imprimate-la-multi-ani-ct-6-KZ7SF | | |
 | 2026-12-12 | Pizza ajunge acasă strivită? \| Cutie Pizza 32x32 cm #Shorts | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-timisoara-alba-kraft-WxHdV |  | https://youtube.com/shorts/KWC5fmsZtXg |
+| 2026-12-12 | Ai wrap-uri la pachet fără ambalaj potrivit? \| Pahar Wrap #Shorts | https://ambalajshop.ro/urun/pahar-din-carton-pentru-wrap-capacitate-360-ml-mFdWB |  | https://youtube.com/shorts/QUJQhp1rYcE |
