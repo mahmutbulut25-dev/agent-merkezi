@@ -81,7 +81,7 @@ jobs:
           if ! command -v ffmpeg >/dev/null || [ ! -f /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf ]; then
             sudo apt-get update -qq && sudo apt-get install -y -qq fonts-dejavu-core ffmpeg >/dev/null
           fi
-      - name: Videoları üret (kontrolden geçenler kuyruğa)
+      - name: AmbalajShop videoları (kontrolden geçenler kuyruğa)
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           KAPI_URL: ${{ secrets.KAPI_URL }}
@@ -90,36 +90,46 @@ jobs:
           SIRA: ${{ inputs.baslangic_sira || '0' }}
         run: |
           MARKALAR="${{ inputs.markalar || 'ambalajshop emmar ferroshop' }}"
-          # AmbalajShop kök klasöre (Mac görevi YouTube/TikTok/Pinterest'e yükler); diğerleri alt klasöre.
-          if [[ " $MARKALAR " == *" ambalajshop "* ]]; then
-            python3 araclar/shorts_parti.py --marka ambalajshop --adet "$ADET" --baslangic-sira "$SIRA" --cikti calisma/cikti/kuyruk || true
-          fi
+          [[ " $MARKALAR " == *" ambalajshop "* ]] || exit 0
+          python3 araclar/shorts_parti.py --marka ambalajshop --adet "$ADET" --baslangic-sira "$SIRA" --cikti calisma/cikti/kuyruk || true
+      - name: AmbalajShop kuyruğunu hemen 'shorts-kuyruk' dalına koy (Mac görevi diğer markaları beklemesin)
+        if: always()
+        run: |
+          [ -f calisma/cikti/kuyruk/kuyruk.json ] || exit 0
+          rm -rf /tmp/kuyruk && mkdir -p /tmp/kuyruk
+          find calisma/cikti/kuyruk -maxdepth 1 -mindepth 1 \( -name kuyruk.json -o -regex '.*/[0-9][0-9]' \) -exec cp -r {} /tmp/kuyruk/ \;
+          find /tmp/kuyruk -name "_klipler" -type d -prune -exec rm -rf {} +
+          cd /tmp/kuyruk && git init -q -b shorts-kuyruk
+          git config user.name "agent-merkezi"; git config user.email "agent-merkezi@users.noreply.github.com"
+          git add . && git commit -qm "Shorts kuyruğu $(date -u +%F)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" shorts-kuyruk
+      - name: Emmar ve FerroShop videoları → kendi Facebook + Instagram hesabı (her marka biter bitmez)
+        if: always()
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          KAPI_URL: ${{ secrets.KAPI_URL }}
+          KAPI_SECRET: ${{ secrets.KAPI_SECRET }}
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          META_HESAPLAR: ${{ secrets.META_HESAPLAR }}
+        run: |
+          MARKALAR="${{ inputs.markalar || 'ambalajshop emmar ferroshop' }}"
+          git config user.name "agent-merkezi"; git config user.email "agent-merkezi@users.noreply.github.com"
           for m in $MARKALAR; do
             [ "$m" = ambalajshop ] && continue
             n=$(python3 -c "import json;print(json.load(open('config/markalar.json'))['markalar']['$m'].get('youtube',{}).get('gunluk',0))")
             [ "$n" -gt 0 ] || continue
             python3 araclar/shorts_parti.py --marka "$m" --adet "$n" --cikti "calisma/cikti/kuyruk/$m" || true
+            python3 araclar/sosyal_video.py --kanalsiz-kuyruk "calisma/cikti/kuyruk/$m" || true
+            git add hafiza/sosyal-medya/video-paylasilan.md hafiza/youtube/yuklenenler-*.md 2>/dev/null || true
+            if ! git diff --cached --quiet; then
+              git commit -qm "Shorts: $m videoları Facebook + Instagram'da paylaşıldı"
+              for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+            fi
           done
-      - name: Kuyruğu 'shorts-kuyruk' dalına koy (tek commit, üzerine yazılır)
-        if: always()
-        run: |
-          cd calisma/cikti/kuyruk || exit 0
-          [ -f kuyruk.json ] || exit 0
-          find . -name "_klipler" -type d -prune -exec rm -rf {} + 
-          git init -q -b shorts-kuyruk
-          git config user.name "agent-merkezi"; git config user.email "agent-merkezi@users.noreply.github.com"
-          git add . && git commit -qm "Shorts kuyruğu $(date -u +%F)"
-          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" shorts-kuyruk
-      - name: YouTube kanalı olmayan markalar → kendi Facebook + Instagram hesabı (Reels)
+      - name: Telegram özeti
         if: always()
         env:
-          META_TOKEN: ${{ secrets.META_TOKEN }}
-          META_HESAPLAR: ${{ secrets.META_HESAPLAR }}
-        run: |
-          [ -d calisma/cikti/kuyruk ] || exit 0
-          python3 araclar/sosyal_video.py --kanalsiz-kuyruk calisma/cikti/kuyruk || true
-          git config user.name "agent-merkezi"; git config user.email "agent-merkezi@users.noreply.github.com"
-          git add hafiza/sosyal-medya/video-paylasilan.md hafiza/youtube/yuklenenler-*.md 2>/dev/null || true
-          git diff --cached --quiet && exit 0
-          git commit -qm "Shorts: Emmar/FerroShop videoları Facebook + Instagram'da paylaşıldı"
-          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SONUC: ${{ job.status }}
+        run: python3 araclar/shorts_ozet.py calisma/cikti/kuyruk "$SONUC" || true

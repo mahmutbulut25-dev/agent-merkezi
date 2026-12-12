@@ -120,6 +120,24 @@ def urunumuz_var_mi(kelime: str, basliklar: list[set[str]]) -> bool:
     return eslesme(kelime, basliklar) == "tam"
 
 
+def seo_onerileri(marka: str) -> tuple[list[str], set[str]]:
+    """hafiza/seo-analist/tohumlar.json: SEO Uzmanı'nın ertesi gün için önerdiği tohumlar ve tükenmiş ("kullanma")
+    tohumlar. Öneri en fazla 3 gün geçerli (eski öneri tekrar tekrar taranmasın). 12.12.2026'ya kadar bu dosya
+    hiç okunmuyordu (SEO Uzmanı 4 gün üst üste raporladı)."""
+    yol = o.HAFIZA / "seo-analist" / "tohumlar.json"
+    try:
+        d = json.loads(yol.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return [], set()
+    kullanma = {sade(x) for x in (d.get("kullanma") or {}).get(marka, []) if isinstance(x, str)}
+    oneri = [x for x in d.get(marka, []) if isinstance(x, str) and x.strip()]
+    try:
+        yas = (date.today() - date.fromisoformat(str(d.get("yazildi") or d.get("tarih_icin"))[:10])).days
+    except ValueError:
+        yas = 99
+    return (oneri if yas <= 3 else []), kullanma
+
+
 def main() -> int:
     p = argparse.ArgumentParser()
     p.add_argument("--istek", type=int, default=45, help="marka başına günlük en fazla istek")
@@ -132,12 +150,16 @@ def main() -> int:
     for marka, ayar in o.markalar_yukle().items():
         if not ayar.get("aktif", True):
             continue
-        tohumlar = list(dict.fromkeys((ayar.get("seo_tohumlar") or []) + katalog_kategorileri(marka)))
-        if not tohumlar:
+        oneri, kullanma = seo_onerileri(marka)
+        tohumlar = [t for t in dict.fromkeys((ayar.get("seo_tohumlar") or []) + katalog_kategorileri(marka))
+                    if sade(t) not in kullanma and t not in oneri]
+        if not tohumlar and not oneri:
             continue
-        # rotasyon: her gün farklı tohumlardan başla
-        bas = date.today().toordinal() % len(tohumlar)
-        sira = tohumlar[bas:] + tohumlar[:bas]
+        # rotasyon: her gün farklı tohumlardan başla; SEO Uzmanı'nın bugün için önerdiği tohumlar EN ÖNDE
+        bas = date.today().toordinal() % len(tohumlar) if tohumlar else 0
+        sira = oneri + tohumlar[bas:] + tohumlar[:bas]
+        if oneri:
+            print(f"{marka}: SEO Uzmanı önerisi önce taranıyor: {', '.join(oneri)}")
         sorgular = [k.format(t=sade(t)) for t in sira for k in KALIPLAR][: a.istek]
         db_yol = o.HAFIZA / "seo-analist" / "anahtar-kelimeler" / f"{marka}.json"
         try:
