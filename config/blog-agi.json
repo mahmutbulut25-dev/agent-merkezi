@@ -90,5 +90,20 @@
     "Cloudflare bilgi siteleri (her marka için bir *.pages.dev) henüz kurulmadı.",
     "11.12.2026: Emmar ile FerroShop'un ürünleri yer değiştirdi (emmar.ro artık tesisat/hırdavat, ferroshop.ro Noel/hediye/parti/ev). Bloglar KONULARINA göre yeni markaya taşındı: tesisat blogları → emmar, hediye/parti blogları → ferroshop. Yayın anahtarları blogun sahibi hesapta kaldığı için 'kapi_anahtari' alanı anahtarın kapıdaki eski adını gösterir."
   ],
-  "_aciklama_dogrulama": "dogrulama: Search Console/Bing site doğrulama kodları (herkese açık meta etiketi, gizli değil). WordPress'te blog-dogrulama.yml ile site ayarına yazılır; Tumblr'da temaya elle eklenir; Blogger otomatik doğrulanır (blog sahibi hesap)."
+  "_aciklama_dogrulama": "dogrulama: Search Console/Bing site doğrulama kodları (herkese açık meta etiketi, gizli değil). WordPress'te blog-dogrulama.yml ile site ayarına yazılır; Tumblr'da temaya elle eklenir; Blogger otomatik doğrulanır (blog sahibi hesap).",
+  "_rehber_siteleri": {
+    "aciklama": "Yapay zekâ/arama için rehber siteleri (13.12.2026). Cloudflare Pages, AYRI hesap cloudflare-gmail; canlı sitelere dokunmaz. Her gece rehber-site.yml feed'den üretir → main/rehber/<marka>/ → Cloudflare sadece o klasör değişince yayınlar. Fiyat yok, uydurma yok.",
+    "ambalajshop": {
+      "adres": "https://ghid-ambalaje-horeca.pages.dev",
+      "search_console": "doğrulandı + site haritası (novapakro)"
+    },
+    "emmar": {
+      "adres": "https://ghid-instalatii-scule.pages.dev",
+      "search_console": "doğrulandı + site haritası (mahmutbulut25)"
+    },
+    "ferroshop": {
+      "adres": "https://ghid-cadouri-petreceri.pages.dev",
+      "search_console": "doğrulandı + site haritası (emmarromania)"
+    }
+  }
 }
