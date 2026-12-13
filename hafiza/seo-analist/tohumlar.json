@@ -1,54 +1,54 @@
 {
   "aciklama": "SEO Uzmanı'nın yarın için önerdiği arama önerisi tohumları. 12.12.2026'dan beri araclar/seo_anahtar.py bu dosyayı OKUYOR: marka listesi en önde taranır (yazıldıktan sonra 3 gün geçerli), 'kullanma' listesi taranmaz. Her gün 'yazildi' tarihini güncelle. 11.12'den beri: emmar = tesisat/hırdavat, ferroshop = Noel/hediye/parti.",
-  "tarih_icin": "2026-12-13",
-  "yazildi": "2026-12-12",
+  "tarih_icin": "2026-12-14",
+  "yazildi": "2026-12-13",
   "ambalajshop": [
-    "hartie pizza",
-    "cutie aluat pizza",
-    "caserole aluminiu cu capac",
-    "pahare carton"
+    "pahare sampanie plastic",
+    "cutii pizza 32x32",
+    "farfurii carton",
+    "cutii tort"
   ],
   "emmar": [
-    "sifon",
-    "dibluri",
-    "fiting alama",
-    "robinet coltar"
+    "baterie bucatarie",
+    "suruburi",
+    "teava cupru",
+    "robinet trecere"
   ],
   "ferroshop": [
-    "articole revelion",
-    "pahare sampanie plastic",
-    "decoratiuni revelion",
-    "baloane revelion"
+    "coifuri petrecere",
+    "perdea franjuri",
+    "pungi cadou sticla",
+    "accesorii petrecere revelion"
   ],
   "kullanma": {
     "ambalajshop": [
+      "hartie pizza",
+      "cutie aluat pizza",
       "pungi hartie",
       "pungi cu logo",
       "tacamuri unica folosinta",
-      "ambalaje unica folosinta",
-      "boluri supa unica folosinta",
       "cutii pizza personalizate"
     ],
     "emmar": [
+      "sifon",
+      "robinet coltar",
       "robinet",
-      "Robineti apa",
       "baterie sanitara",
-      "Racorduri flexibile pentru apa",
       "fitinguri",
       "teava ppr"
     ],
     "ferroshop": [
+      "pahare sampanie plastic",
+      "decoratiuni revelion",
+      "baloane revelion",
       "decoratiuni masa craciun",
       "ornamente brad",
-      "decoratiuni craciun en gros",
-      "Pungi cadou",
-      "Baloane cu cifre și litere",
-      "Globuri și ornamente pentru brad"
+      "Pungi cadou"
     ]
   },
   "neden": {
-    "ambalajshop": "pizza kümesi (patron önceliği 1); 12.12 pungi cu logo/tacamuri/boluri tohumları doydu (4 yeni)",
-    "emmar": "'teava ppr' 12.12'de 41 yeni getirdi (tamamlandı); sırada sifon, dübel, pirinç fiting, köşe musluğu",
-    "ferroshop": "Revelion'a 19 gün; 12.12 Noel/pungi/baloane tohumları 0 yeni (doydu)"
+    "ambalajshop": "13.12 hartie pizza/cutie aluat doydu; 'pahare sampanie plastic' talebi ferroshop tohumundan geldi ama ürün AmbalajShop'ta (Revelion); 32x32 pizza ölçü talebi + tort/farfurii sezon",
+    "emmar": "13.12 'sifon' 30+ yeni getirdi (tamam); 'dibluri' ve 'fiting alama' az getirdi; sırada mutfak bataryası, vida, bakır boru, geçiş vanası",
+    "ferroshop": "Revelion'a 18 gün; 13.12 revelion tohumları 19 yeni (mağaza adlı gürültü çok); ürünü olan parti aksesuarlarına geç"
   }
 }

@@ -1,5 +1,8 @@
 # GEO (yapay zekâ görünürlüğü) notları
 
+## 2026-12-13 — Madde 2 (varlık tutarlılığı) — marka değişimi sonrası dış bloglar
+11.12 ürün değişiminden önce yazılan dış blog yazıları yapay zekâya YANLIŞ marka-ürün eşleşmesi öğretiyor: "Ce robinet pentru mașina de spălat?" (ghid-instalatii.blogspot) "catalogul FerroShop" diyor (tesisat artık Emmar); "Baloane din folie… Revelion" (ideidecadouri-ro.blogspot) ve Tumblr "Odorizant…" "Emmar.ro" diyor (artık Ferroshop). Doğru örnekler: WP sifon rehberi "echipa Emmar.ro" (doğru), Blogger brad rehberi "FerroShop.ro" (doğru). Yapılacak: Blog Yazarı bu yazılarda marka adını düzeltsin; o zamana kadar Telegram'da paylaşılmaz. Bir sonraki adım (madde 3): Emmar ve Ferroshop Organization/llms.txt açıklamaları yeni ürün alanıyla güncel mi → yarın tek sayfa kontrol.
+
 ## 2026-12-01 — Madde 5 (kategori rehber + SSS) devam: Emmar Baloane
 - Emmar Baloane ana kategorisine 5 SSS (paket fiyatı, cifre ölçüleri 35/70/100, arcade, Revelion, jumbo) onayda. Soru E7 ("ce mărime de balon cu cifră aleg 70 sau 100 cm") için site tarafında alıntılanabilir cevap → blog E7 yazısı ile birlikte 07.12 testinde izlenecek.
 - Ferroshop Baterii sanitare birleştirme onayda → F5 ("baterii sanitare ieftine pentru baie") için tek güçlü sayfa.

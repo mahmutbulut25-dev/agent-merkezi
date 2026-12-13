@@ -2,6 +2,12 @@
 Not: WebSearch sonuçları Google'ın birebir sıralaması DEĞİL; "arama sonuçlarında görülen" olarak okunmalı.
 Not (30.11): arama aracı ABD'den arıyor → yabancı siteler (walmart, droppe, takeaware) şişiyor; Romanya'daki gerçek SERP farklı olabilir. Karar için GSC şart.
 
+## 2026-12-13 — "pret sifon pardoseala" (emmar)
+Görülen: Hornbach (Valrom sifon pardoseală Ø40/Ø50, H 80, grătar inox ≈52 lei, sayfa tarihi eski, doğrulanmadı) ×2, Altex sifon filtre sayfası (Kessel Ultraflat ≈232 lei). Niş tesisat mağazası/rehber yok. Rakip sayfalarında: marka (Valrom), Ø giriş/çıkış, yükseklik H, ızgara malzemesi başlıkta. Bizde: ~42 sifon ürünü (Sifon pardoseala 32 laterală 11,19 RON; 1-3 intrări H=80 inox modeller) ama başlıklarda Ø ve "ieșire" belirsiz, kategoriler bölünmüş. KAZANMAK İÇİN: tek "Sifoane și rigole" kategorisi + filtre (pardoseală / chiuvetă / lavoar / mașină de spălat / terasă) + başlık şablonu "Sifon de pardoseală Ø40, ieșire laterală, H 80 mm, grătar inox" + kategori altına 3 SSS; WP rehberine iç link (yayında). Fiyat avantajı muhtemel ama ürün eşleniği farklı (marka/ölçü) → kıyas yazma.
+
+## 2026-12-13 — "baloane revelion happy new year pachet" (ferroshop)
+Görülen: eMAG (doğum günü balon setleri), Action (balon setleri), Altex (Baloane + "Revelion" filtresi: 2 balon, 24 parti aksesuarı). Revelion'a özel niş sayfa YOK; sonuçlar çoğunlukla doğum günü. Bizde 5 "Happy New Year" folie balon (12'li paket) + şişe poşeti + perde + külah + trompet var ama Revelion sayfası/filtresi yok, balonlar "cifre și litere" altında. KAZANMAK İÇİN: "Revelion" toplama sayfası (title'da "Revelion" + "la pachet"), ana sayfada sezon bandı, 17-18.12'ye kadar yayın (onay 13.12). Altex'in filtresi gösteriyor ki Google "Revelion" kategori sayfalarını eşliyor.
+
 ## 2026-12-07 — "pungi hartie cu maner en gros pret" (ambalajshop)
 Görülen: eMAG ürün/vitrin sayfaları (1000'lik gıda kâğıt poşeti 16×8,5×23 ≈362 lei; 100'lük kraft ≈206 lei — doğrulanmadı), compari.ro (Paper Craft firma sayfası, fiyatsız), Altex/Trendyol/Okazii hediye poşetleri, Hornbach 8'li hediye poşeti, OLX. Toptan HoReCa kâğıt poşet kategori sayfası GÖRÜLMEDİ; Evamar yalnız logolu çanta ürünüyle (#9).
 Kazanmak için: "Sacoșe și pungi" kategorisinde title'da "pungi hârtie cu mâner" + set adedi (250/1000/5 kg) + kullanım (pâine, patiserie, livrare) + SSS (onay 07.12). Ürün başlıklarındaki "— varyant" çift adı (30.11 şablon onayı) aynı sorunu burada da çözer. eMAG fiyatları müşteri metnine YAZILMAZ.

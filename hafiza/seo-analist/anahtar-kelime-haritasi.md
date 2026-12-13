@@ -206,3 +206,15 @@ NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-ço
 | teava ppr pentru gaze / aer comprimat / exterior (12.12) | emmar | genel | ürün/uygunluk doğrulanamadı → hedefleme (güvenlik: gaz için PPR iddiası YOK) | yok say | 2026-12-12 |
 | robinet pentru filtru apa (12.12) [puan 6] | emmar | genel | Robineți apă kategorisi (ürün eşleşmesi "tam" — filtre musluğu ayrıca teyit) | not | 2026-12-12 |
 | pungi cu logo / pungi personalizate cu logo / pungi hartie cu logo (12.12) [puan 6] | ambalajshop | özel | baskı hizmeti doğrulanmadı (logolu bilgi 14. gün yok) → Sacoșe și pungi sayfası, iddiasız | bekliyor | 2026-12-12 |
+| robinet coltar pret / robinet coltar 1 2 pret / dn 3 8 pret / robinet coltar dublu (13.12) [puan 9] | emmar | satın alma | Robineți apă kategorisi (#34 ile aynı küme; colțar başlık şablonu bekletildi) | eşlendi | 2026-12-13 |
+| pret sifon pardoseala / sifon pardoseala / cel mai bun sifon de pardoseala (13.12) [puan 7] | emmar | satın alma | kategori "Sifoane si rigole" (ana kelime: sifon pardoseală) + WP rehberi (bilgi) | eşlendi, kategori birleştirme önerildi | 2026-12-13 |
+| pret sifon chiuveta / sifon pentru chiuvetă / sifon chiuveta (13.12) [puan 7] | emmar | satın alma | /produs/ventil-cu-dop-sifon-flexibil-pentru-chiuveta-11240-3964 (9,19–10,19 RON) — kategoride filtre "chiuvetă" | eşlendi | 2026-12-13 |
+| sifon pentru masina de spalat (13.12) [puan 6] | emmar | genel | /produs/ventil-cu-dop-sifon-flexibil-cu-iesire-la-masina-de-spalat-11240-3963 (11,89 RON) | eşlendi | 2026-12-13 |
+| sifon bucuresti (13.12) [puan 6] | emmar | yerel | kategori "Sifoane si rigole" (Voluntari stoğu metinde) | eşlendi | 2026-12-13 |
+| sifonier* / sifon de baut / aparat sifon / albion online sifon / sifon dex (13.12) | emmar | — | dolap / soda sifonu / oyun → YOK SAY | yok say | 2026-12-13 |
+| baloane revelion / decoratiuni revelion / decoratiuni masa revelion (13.12) [puan 6, sezon] | ferroshop | genel | YENİ "Revelion" sayfası (onay 13.12) | onayda | 2026-12-13 |
+| pahare sampanie plastic / ieftine / pahare plastic pentru sampanie (13.12) [puan 7] | ambalajshop (talep ferroshop tohumundan) | satın alma | /urun/pahar-transparent-pentru-sampanie-250-ml-yg0B8 (120 ml, 50 buc, 60,75 RON; URL 250 ml ↔ başlık 120 ml teyit) | eşlendi, düzeltme | 2026-12-13 |
+| pahare sampanie plastic personalizate (13.12) | ambalajshop | özel | baskılı ürün yok → hedefleme | ürün yok | 2026-12-13 |
+| hartie pentru pizza / hartie cutii pizza / hartie pizza (13.12, kalıcı) [puan 5+pizza] | ambalajshop | genel | pizza merkez sayfa aksesuar bölümü + yayındaki "Ce hârtie se pune sub pizza" rehberi | eşlendi (onaylı, uygulanmadı) | 2026-12-13 |
+| hartie cerata pizza / hartie lwc pizza (13.12) | ambalajshop | genel | kağıt türü (cerată=mumlu, LWC) katalogda doğrulanamadı | doğrulanamadı | 2026-12-13 |
+| cutie aluat pizza / cu capac / pentru aluat / depozitare (13.12) | ambalajshop | genel | hamur mayalama kabı (plastik) katalogda YOK → ürün yok (Metro/Selgros satıyor) | ürün yok | 2026-12-13 |

@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-13 07:07",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 232,
+  "rapor": "📊 Bugün tohum dosyası ilk kez çalıştı: 103 yeni kelime geldi. Revelion için 1 sezon onayı hazır, 2 Telegram paylaşımı otomatik gidiyor.\n\n⚠️ 29-30 Kasım'da onaylanan pizza metinleri 14 gündür sitede yok (katalogda başlık hâlâ eski). Arama Konsolu bağlı değil, o yüzden sıra ve tıklamayı ölçemiyoruz.\n\n🎈 Ferroshop: Revelion aramaları başladı (\"baloane revelion\" = Yılbaşı balonu, \"decoratiuni masa revelion\" = Yılbaşı sofra süsü). Arama sonuçlarında eMAG, Action ve Altex var, Yılbaşına özel bir mağaza sayfası çıkmıyor. Bizde ürün var (5 \"Happy New Year\" balon, şişe poşeti, perde, külah, düdük) ama dağınık duruyor. Bunları tek bir \"Revelion\" sayfasında toplayan metni onaya koydum; 17-18 Aralık'a kadar yayında olmalı.\n\n🔧 Emmar: \"sifon\" (gider sifonu) 30'dan fazla yeni arama getirdi. Fiyat aramaları güçlü (\"pret sifon pardoseala\" = yer sifonu fiyatı; \"robinet coltar pret\" = köşe musluğu fiyatı). Sonuçlarda sadece Hornbach ve Altex var. Bizim yer sifonumuz 11,19 RON'dan başlıyor ama sifonlar iki kategoriye dağılmış. Bir ürün fotoğrafının dosya adı da \"sifon_ceva_nustiu\" (\"bilmem ne sifonu\"); düzeltmelere yazdım.\n\n📦 AmbalajShop: \"pahare sampanie plastic\" (plastik şampanya bardağı) talebi geldi. Ürün bizde var (120 ml, 50'li set, 60,75 RON) ama sayfa adresinde 250 ml yazıyor, hangisi doğru kontrol edilmeli. Pizza tarafında \"cutie aluat pizza\" (pizza hamuru kabı) aranıyor; bu ürün bizde yok.\n\n📢 Telegram'a 2 rehber gidiyor: Emmar'da yer sifonu rehberi, AmbalajShop'ta logolu pizza kutusu rehberi.\n\n⚠️ 3 eski blog yazısı yanlış markayı anıyor: tesisat yazısında \"FerroShop\", balon yazısında \"Emmar.ro\" geçiyor. Bu, yapay zekâya da yanlış bilgi veriyor. Düzelene kadar bu yazıları paylaşmıyorum.\n\nBugünün 3 işi:\n1) Yazılımcı: Revelion sayfası (onaylanırsa), sonra pizza başlıkları\n2) Blog Yazarı: 3 eski yazıda marka adını düzeltsin\n3) Patron: logolu kutu bilgileri (teslim süresi, baskı renk sayısı, logo dosya formatı), 15 gündür bekliyor\n\nRevelion sayfası onayını bugün verebilir misiniz?",
+  "onaylar": [
+    "Ferroshop: 'Revelion' (Yılbaşı gecesi) toplama sayfası + title/meta + giriş metni + SSS (18 gün kaldı) [f77d5900]"
+  ],
+  "eylemler": [
+    "AmbalajShop Telegram kanalında Blogger rehberini duyur: 'Cutii personalizate cu logo pentru pizza, burger și meniu' (pizza kümesi öncelik 1; 'cutii de pizza personalizate cu logo' kalıcı talep). 12.12'de yayınlandı, Telegram'da henüz yok. Üretici iddiası yok (kontrol edildi), fiyat yok. → Telegram kanalı (ambalajshop): yayınlandı https://t.me/ambalajshop_ro/14",
+    "Emmar Telegram kanalında WordPress rehberini duyur: 'Sifon de pardoseală cu ieșire laterală sau verticală' (bugünün en değerli kelimesi: sifon / pret sifon pardoseala). Rehber 11.12'de eski eşleşmeyle ferroshop_ro kanalına gitmişti; emmar_ro (tesisat) kanalında yok. Fiyat yok, ürün linki yok. → Telegram kanalı (emmar): yayınlandı https://t.me/emmar_ro/11"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
