@@ -29,3 +29,4 @@
 | 2026-12-13 | Hidroforul tău vibrează și face zgomot? \| Racord antivibrant pentru hidrofor 55cm FI-FE #Shorts | https://emmar.ro/produs/racord-antivibrant-pentru-hidrofor-3111 |  | FB+IG: ✓ 2599203993908517 |
 | 2026-12-13 | Baia ta are colțuri nefolosite? \| Coltar baie cu sertar verde #Shorts | https://emmar.ro/produs/coltar-baie-cu-sertar-verde-5251 |  | https://youtube.com/shorts/YC9jkuWR2kk |
 | 2026-12-13 | Ai de lipit lemn și nu știi ce adeziv? \| Moment woodwaterproof adeziv lemn 250g #Shorts | https://emmar.ro/produs/moment-woodwaterproof-adeziv-lemn-250g-8336 |  | https://youtube.com/shorts/_ZLj4Y9DKIE |
+| 2026-12-13 | Cum prinzi colțarele fără să se miște? \| COLTAR ASAMBLARE 60*60*60*2.0 #Shorts | https://emmar.ro/produs/coltar-asamblare-60606020-5329 |  | https://youtube.com/shorts/LnFUZ8XMydY |
