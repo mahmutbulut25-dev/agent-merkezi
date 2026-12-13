@@ -53,3 +53,4 @@
 | 2026-12-13 | ferroshop | ferroshop:https://ferroshop.ro/urun/set-128-etichete-felicitare-de-craciun-pentru-cadouri-cu-snur-auriu-94-67-cm-modele-asortate-1-set:2026-12-13 | ✓ 1156107203668983 | ✓ 18111869986980980 |
 | 2026-12-13 | ferroshop | ferroshop:https://ferroshop.ro/urun/pix-cu-coronita-decorativa-varf-10-mm-14-cm-culori-asortate-pachet-12-bucati:2026-12-13 | ✓ 1886494132351681 | ✓ 18394727911229960 |
 | 2026-12-13 | ambalajshop | https://youtube.com/shorts/yyH_0Pr_zrs | ✓ 1937764977604973 | ✓ 17973645782965711 |
+| 2026-12-13 | ambalajshop | https://youtube.com/shorts/IT6STSQu844 | ✓ 1941627730538927 | ✓ 18350416387260921 |
