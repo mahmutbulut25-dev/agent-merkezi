@@ -10,7 +10,9 @@
       "wordpress": 1
     },
     "ferroshop": {
-      "telegram_kanal": 1
+      "telegram_kanal": 3,
+      "tumblr": 1,
+      "wordpress": 1
     }
   }
 }

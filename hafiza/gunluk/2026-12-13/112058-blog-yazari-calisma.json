@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-13 11:20",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 302,
+  "rapor": "✅ FerroShop WordPress peçete yazısını editörün işaret ettiği 4 noktada düzelttim. Hâlâ onay bekliyor. Dosyaları yalnızca okuyup düzenleyebildiğim için JSON'u çalıştırıp doğrulayamadım.\n\n- **240'lık ürün:** \"Tüm modeller 120'lik\" ifadesini kaldırdım. Metinde artık \"çoğu model 120, tek istisna 'LA MULTI ANI!' multicolor (12 set × 20 = 240)\" yazıyor. Bu istisna \"Pe scurt\" maddesine, SSS cevabına ve özete de eklendi.\n- **Katman (straturi):** \"Belirtilmemiş\" yerine \"çoğunda belirtilmemiş, yalnızca multicolor modelde 2 straturi\" yazıyor.\n- **\"Tek model\" iddiası:** Kesin cümleleri yumuşattım ve SSS cevabını tutarlı hâle getirdim. Katalogda zigzag ve beyaz puantiyeli modeller için \"culorile seturilor se livrează asortate\" yazıyor. Bu yüzden bir pakette birden fazla renk olabileceğini belirttim. Karışık model paketi olduğuna dair bir bilgi katalogda yok; metin bunu artık kesin söylemiyor.\n- **Motif ve yaş grubu:**\n  - \"18 La Mulți Ani!\" için \"indicator rutier\" ve \"majorat\" katalogla birebir doğrulandı.\n  - \"Dungi colorate\" da doğrulandı (\"dungi colorate, buline\").\n  - Katalogda yaş grubu hiçbir üründe yazmıyor. \"Çocuklar için\", \"yetişkin/ergen\" ve \"zarif partiler\" gruplarını kaldırdım. Modelleri sadece üzerindeki motife göre grupladım.\n  - \"Vârsta recomandată\" maddesi ekledim: yalnızca 18. yaş modeli majorat olarak tanımlı.\n\nGüncellenen dosyalar:\n- `calisma/cikti/onaylar/ferroshop-wordpress-servetele-masa-petrecere.json`\n- `hafiza/blog-yazari/taslaklar/2026-12-13-ferroshop-wordpress-servetele-masa-petrecere-cate-iti-trebuie.html`\n\nFiyat ve mağaza linki yok, FerroShop.ro düz metin olarak duruyor.",
+  "onaylar": [],
+  "eylemler": [
+    "FerroShop · Tumblr · Pasta mumu (arabalı, 5'li set): yaşa göre kaç set → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/835876192205832192 · Telegram'a duyuruldu https://t.me/ferroshop_ro/13",
+    "FerroShop · WordPress · Parti peçetesi: kişi başı kaç adet, 120'lik paket → WordPress.com (ferroshop): yayınlandı https://petreceresidecor.wordpress.com/2026/12/13/cate-servetele-de-masa-iti-trebuie-la-o-petrecere-calcul-dupa-numarul-de-invitati/ · Telegram'a duyuruldu https://t.me/ferroshop_ro/14"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
