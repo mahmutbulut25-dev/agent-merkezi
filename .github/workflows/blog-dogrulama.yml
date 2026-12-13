@@ -1,0 +1,32 @@
+name: Blog doğrulama kodları (Search Console / Bing)
+
+# WordPress.com bloglarına config/blog-agi.json'daki "dogrulama" kodlarını site ayarı olarak ekler.
+# Yazılara dokunmaz. Kodlar herkese açık meta etiketidir (gizli değil).
+on:
+  workflow_dispatch:
+    inputs:
+      mod:
+        description: "deneme veya uygula"
+        default: "uygula"
+
+permissions:
+  contents: read
+
+jobs:
+  dogrula:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Çalıştır
+        env:
+          KAPI_URL: ${{ secrets.KAPI_URL }}
+          KAPI_SECRET: ${{ secrets.KAPI_SECRET }}
+          KANAL_HESAPLAR: ${{ secrets.KANAL_HESAPLAR }}
+        run: |
+          if [ "${{ inputs.mod }}" = "uygula" ]; then python3 araclar/blog_dogrulama.py; else python3 araclar/blog_dogrulama.py --deneme; fi

@@ -35,7 +35,10 @@
       "baslik": "Baie și Bucătărie",
       "konu": "Banyo-mutfak yenileme",
       "hesap": "kisisel-gmail",
-      "kapi_anahtari": "ferroshop"
+      "kapi_anahtari": "ferroshop",
+      "dogrulama": {
+        "google": "LUWgM5n65TEV9Wby63pECV8rXc-Gq4qHVwwaPqVtJqU"
+      }
     },
     "tumblr": {
       "adres": "https://sfatul-instalatorului.tumblr.com",
@@ -66,12 +69,17 @@
       "baslik": "Mici Idei de Decor",
       "konu": "Kısa dekor/hediye fikirleri",
       "hesap": "emmar-gmail",
-      "kapi_anahtari": "emmar"
+      "kapi_anahtari": "emmar",
+      "dogrulama": {
+        "google": "8ijUYWAHY1KtbRw9Atm2xR4tVIoV--Fnh5cyBbfJfWc",
+        "not": "Tumblr temasına elle eklendi (13.12.2026)"
+      }
     }
   },
   "notlar": [
     "novapakro@gmail.com hesabında eski 'Ambalaje in Romania' (novapakro.blogspot.com, 262 yazı) ve novapakro.wordpress.com var; bunlara DOKUNULMAZ, ağın parçası değil.",
     "Cloudflare bilgi siteleri (her marka için bir *.pages.dev) henüz kurulmadı.",
     "11.12.2026: Emmar ile FerroShop'un ürünleri yer değiştirdi (emmar.ro artık tesisat/hırdavat, ferroshop.ro Noel/hediye/parti/ev). Bloglar KONULARINA göre yeni markaya taşındı: tesisat blogları → emmar, hediye/parti blogları → ferroshop. Yayın anahtarları blogun sahibi hesapta kaldığı için 'kapi_anahtari' alanı anahtarın kapıdaki eski adını gösterir."
-  ]
+  ],
+  "_aciklama_dogrulama": "dogrulama: Search Console/Bing site doğrulama kodları (herkese açık meta etiketi, gizli değil). WordPress'te blog-dogrulama.yml ile site ayarına yazılır; Tumblr'da temaya elle eklenir; Blogger otomatik doğrulanır (blog sahibi hesap)."
 }
