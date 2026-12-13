@@ -46,3 +46,9 @@
 | 2026-12-13 | emmar | emmar:https://emmar.ro/produs/stut-filetat-2-x400mm-6767:2026-12-13 | ✓ 1406727588015968 | ✓ 18105521891392796 |
 | 2026-12-13 | emmar | emmar:https://emmar.ro/produs/baterie-bideu-class-7334:2026-12-13 | ✓ 1163021942778866 | ✓ 17905267470386819 |
 | 2026-12-13 | emmar | emmar:https://emmar.ro/produs/racord-antivibrant-pentru-hidrofor-3111:2026-12-13 | ✓ 2599203993908517 | ✓ 18137608153830398 |
+| 2026-12-13 | ferroshop | ferroshop:https://ferroshop.ro/urun/pix-cu-trifoi-decorativ-corp-in-degrade-varf-10-mm-142-cm-culori-asortate-pachet-12-bucati:2026-12-13 | ✓ 1499255938821000 | ✓ 17914844856605232 |
+| 2026-12-13 | ferroshop | ferroshop:https://ferroshop.ro/urun/set-aranjament-din-baloane-cu-suport-roz-cu-decoratiune-la-multi-ani-36-de-baloane-din-latex:2026-12-13 | ✓ 1849337592952400 | ✓ 18139129360852404 |
+| 2026-12-13 | ferroshop | ferroshop:https://ferroshop.ro/urun/cana-de-craciun-din-ceramica-cu-capac-si-lingurita-320-ml-model-asortat:2026-12-13 | ✓ 1565087145445151 | ✓ 18006049455043839 |
+| 2026-12-13 | ferroshop | ferroshop:https://ferroshop.ro/urun/punga-cadou-de-craciun-rosie-cu-globuri-si-decoratiuni-de-craciun-18-10-23-cm-pachet-12-bucati-modele-asortate:2026-12-13 | ✓ 4299144110218947 | ✓ 18188592094424211 |
+| 2026-12-13 | ferroshop | ferroshop:https://ferroshop.ro/urun/set-128-etichete-felicitare-de-craciun-pentru-cadouri-cu-snur-auriu-94-67-cm-modele-asortate-1-set:2026-12-13 | ✓ 1156107203668983 | ✓ 18111869986980980 |
+| 2026-12-13 | ferroshop | ferroshop:https://ferroshop.ro/urun/pix-cu-coronita-decorativa-varf-10-mm-14-cm-culori-asortate-pachet-12-bucati:2026-12-13 | ✓ 1886494132351681 | ✓ 18394727911229960 |
