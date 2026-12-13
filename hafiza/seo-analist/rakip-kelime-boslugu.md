@@ -1,5 +1,4 @@
 # Rakip kelime boşluğu — rakiplerin trafik aldığı kelimelerde öne geçme (patron talimatı 27.11.2026)
-> ⛔ 13.12.2026 patron kesin talimatı: müşteriye özel BASKI yapılan ürünler ("personalizate", "cu logo", ör. Cutii pizza personalizate) İPTAL — bu dosyadaki ilgili satırlar uygulanmaz, patrondan bu konuda bilgi istenmez. Ambalajında zaten baskı/desen olan hazır ürünler (ör. Cutie pizza imprimata) normal ürün olarak devam.
 Yöntem: rakibin kategori/blog URL'leri ve başlıkları → hedeflediği kelime → Romence WebSearch → kim görünüyor → bizim karşılık sayfa.
 DÜRÜSTLÜK: Rakibin tıklama/hacmi BİLİNMİYOR (ücretli araç yok, GSC bağlı değil). "Rakibin yeri" sütunu:
 - "genel arama: görüldü/görülmedi" = filtresiz Romence aramada sonuçlarda çıktı mı (Google'ın birebir sırası değil);

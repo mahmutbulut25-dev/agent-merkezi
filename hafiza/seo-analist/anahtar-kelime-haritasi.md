@@ -1,5 +1,4 @@
 # Anahtar kelime haritası (SEO Uzmanı tutar — bir URL = bir ana kelime)
-> ⛔ 13.12.2026 patron kesin talimatı: müşteriye özel BASKI yapılan ürünler ("personalizate", "cu logo", ör. Cutii pizza personalizate) İPTAL — bu dosyadaki ilgili satırlar uygulanmaz, patrondan bu konuda bilgi istenmez. Ambalajında zaten baskı/desen olan hazır ürünler (ör. Cutie pizza imprimata) normal ürün olarak devam.
 Puan = niyet (satın alma 4 / yerel 3 / özel 3 / bilgi 2 / genel 0) + kalıcılık (≥3 gün +2) + ürün var (+2) + uzun kuyruk (+1) + RO'ya özgü (+1).
 NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-çoğul tanınıyor (dibluri polistiren → kismi, doğru). Kalan kör nokta: eşanlamlılar (rigips↔gips-carton, pahar desert↔cupă desert) → "kismi" çıkıyor, katalogdan elle bakıyorum.
 "Kategori sayfası" yazan yerlerde URL katalogda yok → yazılımcı/patron gerçek URL'yi teyit etmeli.

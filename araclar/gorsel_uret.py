@@ -85,7 +85,10 @@ colors, material, quantity of pieces, and the same printed logos/labels/text on 
 invent or change any letters; if a tiny print is unreadable keep it as a plain area rather than inventing text).
 Do not add any extra product, food, accessory, lid or object that is not in the real photo, and do not duplicate the
 product. Keep it clean and naturally lit on a simple surface with a soft shadow. No text, badge or icon may overlap
-the product. Put the title and logo above it, the price badge and the small application inset photo in the right
+the product. THIRD-PARTY BRANDS: never show any other company's, restaurant's or shop's logo, brand name or
+trademark anywhere (on the product, packaging, signs, clothes or in the inset). If the product is a customizable /
+personalized ("personalizat") item, do NOT copy any customer logo from the photo: leave the print area plain or show
+only a neutral placeholder word "LOGO". Put the title and logo above it, the price badge and the small application inset photo in the right
 column, the benefit icons and the button at the bottom. Thin brand-colored frame around the whole image."""
 
 
@@ -176,6 +179,9 @@ Kontrol et:
 2. Görseldeki her yazıyı tek tek oku. Beklenen listedeki her yazı var mı, harfi harfine doğru mu (rakamlar,
    virgül, ă â î ș ț)? Bozuk, eksik, fazladan harf ya da rakam var mı?
 3. Listede olmayan fazladan bir yazı var mı (ürünün kendi baskısı hariç)?
+3b. BAŞKA FİRMA LOGOSU (patron 13.12.2026, telif/marka hakkı): ürünün, kutunun, tabelanın, kıyafetin üstünde ya da
+   köşe fotoğrafında başka bir firmanın/restoranın/mağazanın logosu, markası veya ticari adı var mı? Varsa SORUN.
+   Kişiye özel (personalizat) üründe baskı alanı boş ya da sadece "LOGO" yazılı olmalı; gerçek bir müşteri logosu = SORUN.
 4. Gerçek fotoğrafta olmayan, ürünün parçası sanılabilecek bir şey (yiyecek, kapak, aksesuar) eklenmiş mi?
 5. Logo ve satış butonu okunaklı mı?
 

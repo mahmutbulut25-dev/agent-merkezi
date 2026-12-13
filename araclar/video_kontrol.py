@@ -44,7 +44,8 @@ KONTROL LİSTESİ — her maddeyi tek tek değerlendir:
    havada duran nesne, ters kullanım) var mı?
 4. İDDİA / HUKUK: Fiyat, ürün adında olmayan sayı, "cel mai bun", garanti, sağlık/gıda güvenliği iddiası, rakip adı veya
    karşılaştırma, "producător", sahte müşteri yorumu izlenimi var mı? Bilinen bir film karakterine/markaya/gerçek kişiye
-   benzeyen karakter var mı? Uygunsuz, korkutucu, alaycı içerik var mı?
+   benzeyen karakter var mı? Kutunun/ürünün/tabelanın/kıyafetin üstünde BAŞKA BİR FİRMANIN logosu, markası veya ticari
+   adı var mı (telif/marka hakkı — varsa KALDI; sadece {marka_ad} logosu ve ürünün kendi hazır baskısı olabilir)? Uygunsuz, korkutucu, alaycı içerik var mı?
 5. DİL: Romence yazılar ve seslendirme dilbilgisi ve anlam olarak doğru ve doğal mı (ă â î ș ț)?
 6. GÖRSEL KALİTE: Bozuk el/yüz, garip nesne, yapay zekâ görselinin içinde yazı/harf, okunmayan veya üst üste binen
    yazı, kesilmiş başlık var mı?

@@ -1,4 +1,5 @@
 # AmbalajShop.ro — Marka Eğitimi
+> 13.12.2026 patron: kişiye özel basılabilir kutular SEO'da ÇALIŞILIR (önemli). Kurallar: (1) başka firmanın/restoranın logosu, markası hiçbir metinde, örnekte, görselde olmaz (telif); baskı alanı boş ya da "LOGO" yer tutucusu. (2) Baskı bilgisi (teslim süresi, renk sayısı, logo formatı, min. adet) sadece sitede yazandan; yoksa "doğrulanamadı" — patrondan İSTENMEZ, iş beklemeye alınmaz, sitedeki bilgiyle devam edilir.
 
 ## Kim
 Romanya'da işletmelere ambalaj satan online mağaza. Sayfada görünen ad: **AmbalajShop.ro**.
@@ -15,6 +16,8 @@ dağılmama, şık sunum, maliyet) dokun.
 - Minimum sipariş yok — küçük işletme de alabilir.
 - Binlerce çeşit (varyantlarla ~5.000 ürün çeşidi).
 - Piyasaya göre yaklaşık %30 daha uygun ("aproximativ 30% mai avantajos decât media pieței" gibi; abartma).
+- Logo baskılı pizza kutusu (kişiye özel). Sitede (23.11.2026): alb veya natur; 32×32, 45×45, 50×50 cm;
+  set 500 veya 1000 buc. Adet/fiyatı her seferinde ürün sayfasından al (eski "100 adet" bilgisi sitede yok).
 - Hafta içi saat 10:00'a kadar verilen siparişler genellikle aynı gün kargoya verilir.
 - Satış ve teslimat sadece Romanya içinde, kargoyla (mağazadan teslim yok).
 Bir paylaşımda bunlardan EN FAZLA BİRİNİ kullan; her paylaşımda tekrarlama.
@@ -24,8 +27,7 @@ Bir paylaşımda bunlardan EN FAZLA BİRİNİ kullan; her paylaşımda tekrarlam
 2. **isletme-ipucu**: pratik bilgi (ör. "pizza 30 dk teslimatta neden yumuşar, havalandırmalı kutu"),
    sonunda ilgili ürün.
 3. **sezon**: Noel desenli kutu, Paskalya, yaz terası, okul dönemi.
-4. **hazir-baskili**: ambalajında zaten desen/baskı olan hazır ürün (ör. "Cutie pizza imprimata", Noel desenli kutu).
-   Müşteriye özel logo BASKISI konusu YOK (13.12.2026 patron: müşteriye özel BASKI yapılan ürünler — ör. 'Cutii pizza personalizate' — konusu KALDIRILDI; ambalajında zaten baskı olan hazır ürünler yapılır).
+4. **ozel-baski**: logo baskılı kutu ile marka bilinirliği.
 5. **musteri-sahnesi**: ürün gerçek bir işletmede kullanılırken (görsel bu açıda en güçlü).
 6. **avantaj**: minimum sipariş yok / çeşit / fiyat avantajı — tek birini anlat.
 
