@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-13 08:46",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 6,
+  "rapor": "Bugün Pazar, takvimli çalışma için taslak hazırlamadım. `config/markalar.json` içindeki `paylasim_gunleri` alanında pazar günü hiçbir marka için yok:\n- AmbalajShop.ro: pazartesi–cuma\n- Emmar.ro: pazartesi–cuma\n- Ferroshop.ro: pazartesi–cumartesi\n\nOnay dosyası yazmadım ve `hazirlananlar.jsonl`'a satır eklemedim.\n\nBir marka için bugün yine de paylaşım istersen marka ve ürünü yaz, hemen hazırlarım.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
