@@ -40,3 +40,9 @@
 | 2026-12-12 | ambalajshop | https://youtube.com/shorts/OZ5Xn0akW9U | ✓ 2235688644051283 (durum sorgusu hata verdi ama Reel yayında) | ✓ 18138389377709047 |
 | 2026-12-12 | ambalajshop | https://youtube.com/shorts/Acm4vOO8ehM | ✓ 1750741423238150 (durum sorgusu hata verdi ama Reel yayında) | ✓ 18110408585328430 |
 | 2026-12-12 | ambalajshop | https://youtube.com/shorts/L3p0iGDhQG8 | ✓ 3089269474754016 | ✓ 18383901553243936 |
+| 2026-12-13 | emmar | emmar:https://emmar.ro/produs/coltar-baie-cu-sertar-verde-5251:2026-12-13 | ✓ 2238292587065786 | ✓ 18103273064666224 |
+| 2026-12-13 | emmar | emmar:https://emmar.ro/produs/moment-woodwaterproof-adeziv-lemn-250g-8336:2026-12-13 | ✓ 29085768464438379 | ✓ 18165319459511285 |
+| 2026-12-13 | emmar | emmar:https://emmar.ro/produs/coltar-asamblare-60606020-5329:2026-12-13 | ✓ 2909291172785668 | ✓ 18125341102994958 |
+| 2026-12-13 | emmar | emmar:https://emmar.ro/produs/stut-filetat-2-x400mm-6767:2026-12-13 | ✓ 1406727588015968 | ✓ 18105521891392796 |
+| 2026-12-13 | emmar | emmar:https://emmar.ro/produs/baterie-bideu-class-7334:2026-12-13 | ✓ 1163021942778866 | ✓ 17905267470386819 |
+| 2026-12-13 | emmar | emmar:https://emmar.ro/produs/racord-antivibrant-pentru-hidrofor-3111:2026-12-13 | ✓ 2599203993908517 | ✓ 18137608153830398 |

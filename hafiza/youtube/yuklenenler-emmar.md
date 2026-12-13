@@ -21,3 +21,9 @@
 | 2026-12-12 | Ai multe circuite de încălzire în pardoseală? \| Set distribuitor INOX cu debitmetre #Shorts | https://emmar.ro/produs/set-distribuitor-inox-cu-debitmetre-aerisitor-manual-si-robineti-de-golire-1-14-cai-9042 |  | https://youtube.com/shorts/DuFPctwybX8 |
 | 2026-12-12 | Iarba din grădină se usucă iar? \| Aspersor rotativ cu 2 brate PLUS #Shorts | https://emmar.ro/produs/aspersor-rotativ-cu-2-brate-plus-8798 |  | https://youtube.com/shorts/5hqoErMcpJY |
 | 2026-12-12 | Capacul de la toaleta s-a crăpat din nou? \| Capac wc Europa bleu #Shorts | https://emmar.ro/produs/capac-wc-europa-bleu-5223 |  | https://youtube.com/shorts/oyMnsoEnYtA |
+| 2026-12-13 | Baia ta are colțuri nefolosite? \| Coltar baie cu sertar verde #Shorts | https://emmar.ro/produs/coltar-baie-cu-sertar-verde-5251 |  | FB+IG: ✓ 2238292587065786 |
+| 2026-12-13 | Ai de lipit lemn și nu știi ce adeziv? \| Moment woodwaterproof adeziv lemn 250g #Shorts | https://emmar.ro/produs/moment-woodwaterproof-adeziv-lemn-250g-8336 |  | FB+IG: ✓ 29085768464438379 |
+| 2026-12-13 | Cum prinzi colțarele fără să se miște? \| COLTAR ASAMBLARE 60*60*60*2.0 #Shorts | https://emmar.ro/produs/coltar-asamblare-60606020-5329 |  | FB+IG: ✓ 2909291172785668 |
+| 2026-12-13 | Ai nevoie de un stut filetat pentru instalație? \| Stut filetat 2 x400mm #Shorts | https://emmar.ro/produs/stut-filetat-2-x400mm-6767 |  | FB+IG: ✓ 1406727588015968 |
+| 2026-12-13 | Ți s-a stricat bateria de la bideu? \| Baterie bideu CLASS #Shorts | https://emmar.ro/produs/baterie-bideu-class-7334 |  | FB+IG: ✓ 1163021942778866 |
+| 2026-12-13 | Hidroforul tău vibrează și face zgomot? \| Racord antivibrant pentru hidrofor 55cm FI-FE #Shorts | https://emmar.ro/produs/racord-antivibrant-pentru-hidrofor-3111 |  | FB+IG: ✓ 2599203993908517 |
