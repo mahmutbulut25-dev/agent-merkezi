@@ -1,4 +1,5 @@
 # Arama sonucu (SERP) notları
+> ⛔ 13.12.2026 patron kesin talimatı: müşteriye özel BASKI yapılan ürünler ("personalizate", "cu logo", ör. Cutii pizza personalizate) İPTAL — bu dosyadaki ilgili satırlar uygulanmaz, patrondan bu konuda bilgi istenmez. Ambalajında zaten baskı/desen olan hazır ürünler (ör. Cutie pizza imprimata) normal ürün olarak devam.
 Not: WebSearch sonuçları Google'ın birebir sıralaması DEĞİL; "arama sonuçlarında görülen" olarak okunmalı.
 Not (30.11): arama aracı ABD'den arıyor → yabancı siteler (walmart, droppe, takeaware) şişiyor; Romanya'daki gerçek SERP farklı olabilir. Karar için GSC şart.
 

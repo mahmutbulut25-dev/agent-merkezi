@@ -19,7 +19,7 @@ Son güncelleme: 2026-12-08 — onaylı 20 site metni, teyitli 0.
 | 11 | Ferroshop Organization şeması (25.11) + Product GTIN/mpn şeması (26.11) | ferroshop | bir kerelik şablon işi, 2543 ürün | ☐ |
 | 12 | Baterii sanitare birleştirme + title/meta (01.12) | ferroshop | | ☐ |
 | 13 | Caserole (28.11), Cutii pentru prăjituri (05.12), Cutii burger (04.12) | ambalajshop | | ☐ |
-| 14 | Cutii tort (25.11), Personalizate (26.11), Tacâmuri (27.11) | ambalajshop | | ☐ |
+| 14 | Cutii tort (25.11), Tacâmuri (27.11) — Personalizate (26.11) İPTAL (13.12.2026 patron: müşteriye özel BASKI yapılan ürünler — ör. 'Cutii pizza personalizate' — konusu KALDIRILDI; ambalajında zaten baskı olan hazır ürünler yapılır) | ambalajshop | | ☐ |
 Karar kaydı olmayanlar: Emmar ana sayfa + Ferroshop ana sayfa title/meta/H1 (24.11), Emmar lumânări tort + AmbalajShop boluri (02.12).
 
 ## Onay bekletilen (kural nedeniyle yazılmadı, uygulama açılınca sırayla)

@@ -4,8 +4,8 @@ Plan dokümanı: https://claude.ai/artifact/QiQyorER3ZfDdPFSAfP3Zs (yol haritas�
 KURAL: "producător / fabricăm" iddiası, patron üretim bilgilerini (yer, ölçü, malzeme, logolu baskı min. adet/süre,
 gıda temas belgesi) verip config'e yazılana kadar HİÇBİR taslakta kullanılmaz. Bilgi gelene kadar "doğrulanamadı".
 Mağaza adlı aramalar (metro, selgros, auchan, dedeman, lidl, carrefour) hedeflenmez. Chișinău = hedef dışı.
-Öncelik sırası: 1) logolu kutu 2) merkez "Cutii pizza" sayfası (ölçü tablosu + SSS) 3) ölçü sayfaları 4) aksesuar iç link
-5) Romence bilgi rehberleri (dimensiuni, E/B oluklu, sıcak tutma, geri dönüşüm) → dış bloglar.
+Öncelik sırası (13.12.2026 patron: müşteriye özel BASKI yapılan ürünler — ör. 'Cutii pizza personalizate' — konusu KALDIRILDI; ambalajında zaten baskı olan hazır ürünler yapılır): 1) merkez "Cutii pizza" sayfası (ölçü tablosu + SSS) 2) ölçü sayfaları 3) aksesuar iç link
+4) Romence bilgi rehberleri (dimensiuni, E/B oluklu, sıcak tutma, geri dönüşüm) → dış bloglar.
 
 ## Ham veri: Google öneri taraması 28.11 (sıklık = kaç sorguda önerildi; HACİM DEĞİL)
 - 8  cutii de pizza personalizate cu logo  [ozel]
@@ -154,4 +154,4 @@ Mağaza adlı aramalar (metro, selgros, auchan, dedeman, lidl, carrefour) hedefl
 - 11.12: betik "cutii pizza personalizate" tohumunu kullandı ama yeni kelime yok (sadece "cutii de pizza personalizate cu logo" tekrar, kalıcı talep). tohumlar.json 3. gün okunmadı. 29.11/30.11 onayları 12. gün teyitsiz. Logolu kutu bilgisi 13. gün yok. GSC yok.
 - 12.12: pizza tohumu kullanılmadı ("cutii pizza personalizate" sadece kısmi tekrar) → 0 yeni pizza kelimesi; tohumlar.json 4. gün okunmadı. Katalogda "Cutie … Pizza … — …" çift başlıklı 65 satır hâlâ → 29.11/30.11 onayları 13. gün teyitsiz. Yeni ilgili talep: "pungi cu logo / pungi hartie cu logo" (logolu poşet) — logolu kutu ile aynı 3 patron sorusu, 14. gün. GSC yok.
 - 13.12: tohumlar.json İLK KEZ okundu → "hartie pizza" + "cutie aluat pizza" tarandı. Yeni: hartie pentru pizza / hartie cutii pizza (eşlendi, rehber yayında), hartie cerata / lwc pizza (kağıt türü doğrulanamadı), cutie aluat pizza (+cu capac, depozitare, plastic) = hamur kabı ÜRÜNÜ YOK (patron isterse ürün fikri: pizzacılar arıyor, Metro/Selgros satıyor). Katalogda "Cutie Pizza Urban Albă / Natur — 25 CM Alba…" hâlâ → 29.11/30.11 onayları 14. gün teyitsiz. Kanal: 12.12 Blogger "Cutii personalizate cu logo…" rehberi (üretici iddiası yok, kontrol edildi) AmbalajShop Telegram'da duyuruldu (eylem). Logolu kutu bilgisi 15. gün yok. GSC yok.
-- Sıradaki: logolu kutu ürün sayfası metni (patron bilgisi gelince) → aksesuar iç link (hârtie, tripod, felie) → ölçü sayfaları (32x32, 40 cm, 50 cm) ancak GSC'de ayrı talep görülürse (yamyamlaşma riski).
+- Sıradaki: aksesuar iç link (hârtie, tripod, felie) → ölçü sayfaları (32x32, 40 cm, 50 cm) ancak GSC'de ayrı talep görülürse (yamyamlaşma riski).

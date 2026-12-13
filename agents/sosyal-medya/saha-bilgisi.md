@@ -23,7 +23,7 @@ Her paylaşımı bu bilgilere göre tasarla; patronun düzeltmeleri bu dosyadan 
 - Instagram Aralık 2025'ten beri gönderi başına **en fazla 5 hashtag**'e izin veriyor.
 - Hashtag artık erişim aracı değil; keşif **açıklama metnindeki doğal anahtar kelimelerle** oluyor (Instagram SEO).
 - Kural: **en fazla 5 hashtag** (Instagram sınırı), konuya özel. Asıl iş: metinde ürünü ve ihtiyacı doğal Romence kelimelerle
-  anlat (ör. "cutii de pizza personalizate", "ambalaje pentru livrare").
+  anlat (ör. "cutii pizza 32x32", "ambalaje pentru livrare").
 
 ## 4. Link
 - Facebook'ta görüntülemelerin çok büyük kısmı link içermeyen gönderilere gidiyor; Meta sayfa yöneticilerine
@@ -110,8 +110,8 @@ Uzun süre yayında kalan reklam genelde iyi performans gösteren reklamdır. "c
 Çıkarımlar (AmbalajShop için):
 1. Görsel: el + gerçek yemek + kutu, işletme ortamında. Kutunun baskısı net görünsün.
 2. Kanca: işletme sahibinin gerçek derdi (yoğun saatte stok bitmesi, teslimatta soğuyan/ezilen ürün, logosuz kutu).
-3. Mesaj: tek somut fayda (logo baskı / minimum sipariş yok / hızlı kargo). Genel "indirim" dili kullanma.
-4. Kişiselleştirme ("cu logo-ul tău") güçlü bir açı — logo baskılı kutu ürünümüz var.
+3. Mesaj: tek somut fayda (minimum sipariş yok / hızlı kargo). Genel "indirim" dili kullanma.
+4. Kişiselleştirme / müşteriye özel logo baskısı açısı KULLANILMAZ (13.12.2026 patron: müşteriye özel BASKI yapılan ürünler — ör. 'Cutii pizza personalizate' — konusu KALDIRILDI; ambalajında zaten baskı olan hazır ürünler yapılır).
 
 ## 11. İLK BAKIŞ SİNYALLERİ — kullanıcı ilk 1-2 saniyede ne anlamalı (araştırma, 23 Kasım 2026)
 Bulgular:

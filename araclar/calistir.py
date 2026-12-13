@@ -592,6 +592,11 @@ def bekci_red_kaydet(ad: str, taslak: dict, hatalar: list[str]) -> None:
                            ensure_ascii=False) + "\n")
 
 
+def _site_isi(ad: str, eylem) -> bool:
+    """Canlı siteye yapılacak iş mi (SEO metni, başlık, sayfa)? Bunlar yazılımcıya gider."""
+    return ad == "seo-analist" and (eylem or {}).get("tur") not in ("kanal_paylas", "meta_paylas")
+
+
 def ciktilari_isle(ad: str, a: dict, kapi, durum) -> dict:
     s = {"onaylar": [], "eylemler": [], "tetiklenen": [], "hatalar": [], "notlar": []}
     seviye = a.get("seviye", 0)
@@ -652,6 +657,16 @@ def ciktilari_isle(ad: str, a: dict, kapi, durum) -> dict:
                 else:
                     ozet = ("⚠️ GÖRSEL DENETİMDEN GEÇMEDİ — onaylamadan önce dikkatle bak:\n• "
                             + "\n• ".join(gs.get("sorunlar") or ["bilinmeyen sorun"]) + "\n" + ozet)
+            if a.get("patrona_sorma"):
+                # Patron kesin talimatı (13.12.2026): "bana ihtiyaç duymayan ... bütün çalışmalar hatasız eksiksiz
+                # tamamlansın". Otomatik yayınlanamayan taslak patrona GİTMEZ: site işi yazılımcı listesine, diğerleri
+                # agent'ın bir sonraki çalışmada düzelteceği klasöre konur.
+                hedef = o.HAFIZA / ad / ("yazilimciya" if _site_isi(ad, eylem) else "duzeltilecek")
+                hedef.mkdir(parents=True, exist_ok=True)
+                g["_neden"] = "; ".join(s["notlar"][-1:]) or ozet[:300]
+                (hedef / dosya.name).write_text(json.dumps(g, ensure_ascii=False, indent=2), encoding="utf-8")
+                s["notlar"].append(f"{g.get('baslik') or dosya.stem} → patrona sorulmadı, {hedef.name}/ klasörüne kondu")
+                continue
             onay_id = kapi.onay_olustur({
                 "agent": ad, "agent_ad": a["ad"], "baslik": g.get("baslik") or dosya.stem,
                 "ozet": ozet, "icerik": g.get("icerik", ""),

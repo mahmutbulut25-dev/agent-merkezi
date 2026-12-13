@@ -73,7 +73,8 @@
           "gorev": "gunluk-taslaklar"
         }
       ],
-      "otomatik_sosyal_yayin": true
+      "otomatik_sosyal_yayin": true,
+      "patrona_sorma": true
     },
     "seo-analist": {
       "ad": "SEO Uzmanı",
@@ -107,7 +108,8 @@
       "dogrudan_eylemler": [
         "bilgi",
         "kanal_paylas"
-      ]
+      ],
+      "patrona_sorma": true
     },
     "rakip-takip": {
       "ad": "Rakip Takip",
@@ -169,7 +171,8 @@
           "gorev": "blog-ferroshop"
         }
       ],
-      "otomatik_blog_yayini": true
+      "otomatik_blog_yayini": true,
+      "patrona_sorma": true
     },
     "dagitim": {
       "ad": "Dağıtım",

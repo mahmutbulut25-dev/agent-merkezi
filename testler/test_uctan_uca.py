@@ -113,6 +113,7 @@ def depo(tmp_path):
     k = json.loads((hedef / "config/agents.json").read_text())
     for a in k["agents"].values():
         a["hazirlik"] = []
+        a.pop("patrona_sorma", None)  # onay akışı testleri; patrona_sorma ayrı testte açılır
     (hedef / "config/agents.json").write_text(json.dumps(k, ensure_ascii=False, indent=2))
     for komut in (["init", "-q", "-b", "main"], ["add", "-A"],
                   ["-c", "user.email=t@t", "-c", "user.name=t", "commit", "-qm", "ilk"]):
@@ -220,6 +221,19 @@ def test_onaylanmamis_kayit_uygulanmaz(depo, kapi):
     SahteKapi.onaylar["abcd1234"] = {"id": "abcd1234", "agent": "x", "baslik": "B", "durum": "bekliyor", "eylem": {"tur": "bilgi"}}
     r, _ = calistir(depo, kapi, "onay-sonucu", {"onay_id": "abcd1234", "karar": "evet"})
     assert r.returncode == 1 and "onaylı görünmüyor" in r.stdout
+
+
+def test_patrona_sorma_taslagi_duzeltilecege_koyar(depo, kapi):
+    k = json.loads((depo / "config/agents.json").read_text())
+    k["agents"]["sosyal-medya"]["patrona_sorma"] = True
+    (depo / "config/agents.json").write_text(json.dumps(k, ensure_ascii=False, indent=2))
+    subprocess.run(["git", "-c", "user.email=t@t", "-c", "user.name=t", "commit", "-qam", "ayar"], cwd=depo, check=True)
+    r, _ = calistir(depo, kapi, "agent-calistir", {"agent": "sosyal-medya", "gorev": "gunluk-taslaklar", "kaynak": "manuel"}, "onay_ve_izinsiz")
+    assert r.returncode == 0, r.stderr
+    # Patrona onay GİTMEDİ; taslak bir sonraki çalışmada düzeltilmek üzere agent'ın klasörüne kondu
+    assert not [p for (_, p, _) in SahteKapi.istekler if p == "/onay"]
+    kondu = list((depo / "hafiza/sosyal-medya/duzeltilecek").glob("*.json"))
+    assert len(kondu) == 1 and json.loads(kondu[0].read_text())["eylem"]["metin"] == "Cutii pizza"
 
 
 def test_duzeltme_notu_agenta_gider(depo, kapi):

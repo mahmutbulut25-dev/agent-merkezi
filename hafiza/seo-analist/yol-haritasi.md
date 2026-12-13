@@ -1,4 +1,5 @@
 # SEO yol haritası — durum (SEO Uzmanı her pazartesi günceller)
+> ⛔ 13.12.2026 patron kesin talimatı: müşteriye özel BASKI yapılan ürünler ("personalizate", "cu logo", ör. Cutii pizza personalizate) İPTAL — bu dosyadaki ilgili satırlar uygulanmaz, patrondan bu konuda bilgi istenmez. Ambalajında zaten baskı/desen olan hazır ürünler (ör. Cutie pizza imprimata) normal ürün olarak devam.
 Ayrıntılı belge: patrona verilen "SEO ve Yapay Zekâ Görünürlüğü Yol Haritası" (24.11.2026).
 Durum: ☐ başlamadı · ◐ sürüyor · ☑ bitti
 Son güncelleme: 2026-12-07 (Pazartesi, hafta 2 sonu + aylık özet)

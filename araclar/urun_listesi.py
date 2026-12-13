@@ -143,9 +143,15 @@ def katalog_olustur(urunler: list[dict]) -> dict[str, dict]:
     return k
 
 
+def _sade(m: str) -> str:
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFKD", m.lower()) if not unicodedata.combining(c))
+
+
 def _iceriyor(urun: dict, kelimeler: list[str]) -> bool:
-    metin = f"{urun['baslik']} {urun['kategori']} {urun['marka']}".lower()
-    return any(k.lower() in metin for k in kelimeler)
+    """Aksan duyarsız (ă/ș/ț/î/â = a/s/t/i/a) kelime araması."""
+    metin = _sade(f"{urun['baslik']} {urun['kategori']} {urun['marka']}")
+    return any(_sade(k) in metin for k in kelimeler)
 
 
 def adaylari_sec(urunler: list[dict], ayar: dict, haric_linkler: set[str], n: int, tohum: str) -> list[dict]:
