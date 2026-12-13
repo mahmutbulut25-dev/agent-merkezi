@@ -17,3 +17,4 @@
 | 2026-12-13 | Livrezi pizza și cutiile nu se potrivesc? \| Cutie Pizza 32x32 cm | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-3-model-alba-natur-2lV9T | https://youtube.com/shorts/yyH_0Pr_zrs |
 | 2026-12-13 | Ai capace pentru paharele de cafea? \| Capac Pahar | https://ambalajshop.ro/urun/capac-pp-pentru-pahar-4-oz-alb-sigilare-eficienta-g6y3k | https://youtube.com/shorts/IT6STSQu844 |
 | 2026-12-13 | Cum duci rulada la client fără să se strice? \| Cutie tort desenată cu mâner, multicolor | https://ambalajshop.ro/urun/cutie-tort-desenata-cu-maner-multicolor-hYfMD | https://youtube.com/shorts/xRyMKqdzhO0 |
+| 2026-12-13 | Cum scoți în evidență meniul de Halloween? \| Cutie Pizza 32x32 cm | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-halloween-natur-100-bucset-CZzXO | https://youtube.com/shorts/uvlW4AnLK_A |
