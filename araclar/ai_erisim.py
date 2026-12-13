@@ -139,8 +139,13 @@ def ilk_urun(site: str, feed: str) -> str:
     if not feed:
         return ""
     d, xml, _ = getir(feed, BOTLAR["Tarayıcı"], 3_000_000)
-    m = re.search(r"<(?:g:)?link>\s*(?:<!\[CDATA\[)?\s*(https?://[^<\]\s]+)", xml) if d == 200 else None
-    return m.group(1).strip() if m else ""
+    if d != 200:
+        return ""
+    for item in re.findall(r"<(?:item|entry)>(.*?)</(?:item|entry)>", xml, re.S)[:1]:
+        m = re.search(r"<(?:g:)?link>\s*(?:<!\[CDATA\[)?\s*(https?://[^<\]\s]+)", item)
+        if m and m.group(1).rstrip("/") != site.rstrip("/"):
+            return m.group(1).strip()
+    return ""
 
 
 def site_incele(marka: str, ayar: dict) -> dict:
@@ -148,6 +153,8 @@ def site_incele(marka: str, ayar: dict) -> dict:
     s: dict = {"marka": marka, "site": taban}
     d, robots, _ = getir(f"{taban}/robots.txt", BOTLAR["Googlebot"])
     s["robots_durum"] = d
+    if d != 200:
+        s.setdefault("notlar", []).append(f"robots.txt açılmadı ({d})")
     s["robots_metni"] = robots[:4000] if d == 200 else ""
     s.update(robots_coz(robots) if d == 200 else {"engellenen_botlar": [], "ozel_kurali_olan_botlar": [],
                                                   "site_haritalari": [], "cloudflare_yonetimli": False,
@@ -157,6 +164,8 @@ def site_incele(marka: str, ayar: dict) -> dict:
     s["ana_sayfa"] = sayfa_incele(taban + "/")
     urun = ilk_urun(taban, ayar.get("urun_feed", ""))
     s["urun_sayfasi"] = sayfa_incele(urun) if urun else {}
+    if not urun:
+        s.setdefault("notlar", []).append("ürün feed'i okunamadı; ürün sayfası test edilmedi")
     haritalar = s["site_haritalari"] or [f"{taban}/sitemap.xml"]
     s["site_haritasi"] = []
     for h in haritalar[:3]:
