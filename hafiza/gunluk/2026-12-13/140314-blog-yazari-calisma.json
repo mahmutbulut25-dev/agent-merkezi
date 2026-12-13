@@ -1,0 +1,18 @@
+{
+  "zaman": "2026-12-13 14:03",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop-2",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 134,
+  "rapor": "Blog Yazarı, `blog-ambalajshop-2`: Blogger için 1 yazı hazır, onaya sunuldu.\n\n📝 AmbalajShop · Blogger: \"Ce tip de pai alegi după băutură\" (içeceğe göre pipet seçimi)\n- Sabah WordPress ve Tumblr çıkmıştı, bu yüzden uzun kanal Blogger oldu.\n- Konu daha önce yazılmamıştı. Katalogdaki 7 pipet ürünü karşılaştırıldı: esnek, kaşıklı, jumbo, kâğıt ve bubble tea pipetleri (125-500 adet/set).\n- İçinde haftalık set hesabı tablosu ve etkinlik örnek hesabı var. Ayrıca 5 soruluk SSS ve \"Pe scurt\" kutusu var.\n- Plastik pipet yasağı Direktif (UE) 2019/904 ve OG 6/2021 ile kaynak gösterildi.\n- Fiyat ve mağaza linki yok. AmbalajShop.ro adı \"Unde găsești\" paragrafında düz metin olarak geçiyor.\n- Katalogda olmayan çap ve uzunluk bilgisi \"belirtilmemiş\" diye yazıldı.\n\n⚠️ Bash reddedildi. Kelime sayısı elle tahmin (~1150), 900 sınırının rahat üstünde. JSON'u doğrulayamadım. `yazilanlar.jsonl` kaydı Edit ile eklendi.\n\nDosyalar:\n- `calisma/cikti/onaylar/ambalajshop-blogger-paie-tip-alegi.json`\n- `hafiza/blog-yazari/taslaklar/2026-12-13-ambalajshop-blogger-paie-bio-hartie-bubble-tea-ce-tip-alegi.html`\n\nKarar: Onay verir misin? Onay gelince metin değişmeden yayınlanır.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Blogger · Pipet (pai) türü seçimi → Blogger (ambalajshop): yayınlandı https://ghidulambalajelor.blogspot.com/2026/12/ce-tip-de-pai-alegi-dupa-bautura.html · Telegram duyurusu atlandı (günlük sınır)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
