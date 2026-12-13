@@ -32,3 +32,4 @@
 | 2026-12-13 | Cum prinzi colțarele fără să se miște? \| COLTAR ASAMBLARE 60*60*60*2.0 #Shorts | https://emmar.ro/produs/coltar-asamblare-60606020-5329 |  | https://youtube.com/shorts/LnFUZ8XMydY |
 | 2026-12-13 | Ai nevoie de un stut filetat pentru instalație? \| Stut filetat 2 x400mm #Shorts | https://emmar.ro/produs/stut-filetat-2-x400mm-6767 |  | https://youtube.com/shorts/flV0wZb-hFI |
 | 2026-12-13 | Ți s-a stricat bateria de la bideu? \| Baterie bideu CLASS #Shorts | https://emmar.ro/produs/baterie-bideu-class-7334 |  | https://youtube.com/shorts/RDg5FNiw6pY |
+| 2026-12-13 | Hidroforul tău vibrează și face zgomot? \| Racord antivibrant pentru hidrofor 55cm FI-FE #Shorts | https://emmar.ro/produs/racord-antivibrant-pentru-hidrofor-3111 |  | https://youtube.com/shorts/eDL__c2nAAk |
