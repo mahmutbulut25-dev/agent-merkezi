@@ -136,16 +136,9 @@
   },
   {
     "adres": "https://sfatul-instalatorului.tumblr.com",
-    "robots_durum": 200,
-    "engellenen_botlar": [
-      "claudebot",
-      "google-extended",
-      "ccbot",
-      "applebot-extended"
-    ],
-    "site_haritalari": [
-      "https://sfatul-instalatorului.tumblr.com/sitemap.xml"
-    ],
+    "robots_durum": 429,
+    "engellenen_botlar": [],
+    "site_haritalari": [],
     "ana_sayfa": {
       "Googlebot": 403,
       "Bingbot": 403,
@@ -161,7 +154,6 @@
       "adres_sayisi": 1
     },
     "sorunlar": [
-      "robots.txt engelliyor: claudebot, google-extended, ccbot, applebot-extended",
       "açılmıyor: Googlebot=403, Bingbot=403, OAI-SearchBot=429, GPTBot=406, PerplexityBot=403, ClaudeBot=403"
     ],
     "marka": "emmar",

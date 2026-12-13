@@ -3,6 +3,9 @@
   "marka": "ambalajshop",
   "site": "https://ambalajshop.ro",
   "robots_durum": 403,
+  "notlar": [
+   "robots.txt açılmadı (403)"
+  ],
   "engellenen_botlar": [],
   "ozel_kurali_olan_botlar": [],
   "site_haritalari": [],
@@ -35,7 +38,7 @@
    "hreflang": []
   },
   "urun_sayfasi": {
-   "adres": "https://ambalajshop.ro",
+   "adres": "https://ambalajshop.ro/urun/cutii-cartofi-prajiti-3vLJD?v=129480",
    "botlar": {
     "Tarayıcı": 403,
     "Googlebot": 403,
@@ -138,7 +141,7 @@
    "hreflang": []
   },
   "urun_sayfasi": {
-   "adres": "https://emmar.ro/",
+   "adres": "https://emmar.ro/produs/lacat-25mm-4073",
    "botlar": {
     "Tarayıcı": 403,
     "Googlebot": 403,
@@ -243,7 +246,7 @@
    "hreflang": []
   },
   "urun_sayfasi": {
-   "adres": "https://ferroshop.ro/",
+   "adres": "https://ferroshop.ro/urun/persil-detergent-rufe-automat-10kg-professional-colorampwhite",
    "botlar": {
     "Tarayıcı": 200,
     "Googlebot": 200,
@@ -259,16 +262,17 @@
    "cloudflare": true,
    "x_robots_tag": "",
    "noindex": false,
-   "title": "ferroshop.ro – Cumpărături în culori",
-   "canonical": "https://ferroshop.ro/",
-   "meta_description": "Baloane, decorațiuni de Crăciun, pungi cadou, lumânări și articole de petrecere. Livrare rapidă în toată România, en-gros și en-detail.",
-   "h1_sayisi": 0,
+   "title": "Persil Professional detergent pudră Color 10 kg, 66 spălări — Ferroshop",
+   "canonical": "https://ferroshop.ro/urun/persil-detergent-rufe-automat-10kg-professional-colorampwhite",
+   "meta_description": "Detergent automat Persil Professional Color, 10 kg, 66 de spălări: curăță în profunzime rufele colorate și protejează intensitatea culorilor.",
+   "h1_sayisi": 1,
    "jsonld": [
-    "OnlineStore",
-    "SearchAction",
-    "WebSite"
+    "BreadcrumbList",
+    "Offer",
+    "OfferShippingDetails",
+    "Product"
    ],
-   "gorunen_kelime": 2283,
+   "gorunen_kelime": 611,
    "hreflang": []
   },
   "site_haritasi": [
@@ -279,12 +283,7 @@
     "alt_harita": false
    }
   ],
-  "sorunlar": [
-   "ürün sayfasında Product yapılandırılmış verisi yok"
-  ],
-  "uyarilar": [
-   "ürün sayfasında Offer (fiyat/stok) verisi yok",
-   "kargo/iade politikası yapılandırılmış verisi yok"
-  ]
+  "sorunlar": [],
+  "uyarilar": []
  }
 ]
