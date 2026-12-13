@@ -1,14 +1,15 @@
 name: Yapay Zekâ Rehber Siteleri (Cloudflare Pages)
 
-# Her gece marka feed'inden (günde TEK okuma; canlı siteye başka istek yok) statik rehber sitesi üretir ve
-# 'rehber-<marka>' dalına koyar. Cloudflare Pages (ayrı hesap, cloudflare-gmail) bu dalı yayınlar.
+# Her gece marka feed'inden (günde TEK okuma; canlı sitelere başka istek yok, hiçbir şey değiştirilmez) statik rehber
+# sitesi üretir ve main dalında rehber/<marka>/ klasörüne koyar. Cloudflare Pages (ayrı hesap, cloudflare-gmail)
+# sadece bu klasör değişince yayınlar (build watch paths).
 on:
   schedule:
     - cron: "41 2 * * *"  # 04:41 Bükreş (kış)
   workflow_dispatch:
 
 permissions:
-  contents: write  # sadece rehber-<marka> dallarına yazmak için
+  contents: write
 
 concurrency:
   group: rehber-site
@@ -18,10 +19,6 @@ jobs:
   uret:
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    strategy:
-      fail-fast: false
-      matrix:
-        marka: [ambalajshop, emmar, ferroshop]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,12 +26,15 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - name: Siteyi üret
-        run: python3 araclar/rehber_site.py --marka ${{ matrix.marka }} --cikti /tmp/rehber
-      - name: Dala koy
+      - name: Siteleri üret
         run: |
-          cd /tmp/rehber/${{ matrix.marka }}
-          git init -q -b rehber-${{ matrix.marka }}
+          for m in ambalajshop emmar ferroshop; do
+            python3 araclar/rehber_site.py --marka $m --cikti rehber || echo "⚠️ $m üretilemedi"
+          done
+      - name: Değiştiyse kaydet
+        run: |
           git config user.name "agent-merkezi"; git config user.email "agent-merkezi@users.noreply.github.com"
-          git add -A && git commit -qm "Rehber sitesi $(date -u +%F)"
-          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" rehber-${{ matrix.marka }}
+          git add rehber
+          git diff --cached --quiet && { echo "Değişiklik yok"; exit 0; }
+          git commit -qm "Rehber siteleri güncellendi $(date -u +%F)"
+          for i in 1 2 3 4; do git pull -q --rebase && git push -q && break; sleep 7; done

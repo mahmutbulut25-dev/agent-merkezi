@@ -72,7 +72,7 @@ def sayfa(baslik: str, aciklama: str, govde: str, kanonik: str, jsonld: dict | l
 {govde}
 <footer>Ghid realizat de echipa {e(ayar['ad'])}. Informațiile despre produse (denumire, dimensiuni, cantitate pe
 set) provin din catalogul {e(ayar['ad'])} și se actualizează zilnic. Prețul și stocul actual se văd pe pagina
-fiecărui produs pe <a href="{e(ayar['site'])}">{e(ayar['ad'])}</a>. Actualizat: {date.today().isoformat()}.</footer>
+fiecărui produs pe <a href="{e(ayar['site'])}">{e(ayar['ad'])}</a>.</footer>
 </body></html>"""
 
 
@@ -106,6 +106,9 @@ def olustur(marka: str, cikti: Path) -> dict:
         gruplar.setdefault(kategori_adi(u["kategori"]), []).append(u)
     gruplar = {k: sorted(v, key=lambda x: x["baslik"].lower()) for k, v in gruplar.items() if v}
     sirali = sorted(gruplar.items(), key=lambda kv: (-len(kv[1]), kv[0].lower()))
+    if cikti.exists():  # silinen kategoriler eski sayfa olarak kalmasın
+        import shutil
+        shutil.rmtree(cikti)
     cikti.mkdir(parents=True, exist_ok=True)
     adresler = [taban + "/"]
     llms_full = [f"# {site['baslik']} — {ayar['ad']}", "",
@@ -155,7 +158,7 @@ def olustur(marka: str, cikti: Path) -> dict:
     (cikti / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {taban}/sitemap.xml\n", encoding="utf-8")
     (cikti / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"<url><loc>{e(a)}</loc><lastmod>{date.today().isoformat()}</lastmod></url>\n" for a in adresler)
+        + "".join(f"<url><loc>{e(a)}</loc></url>\n" for a in adresler)
         + "</urlset>\n", encoding="utf-8")
     llms = [f"# {site['baslik']} — {ayar['ad']}", "", f"> Ghid pentru {site['tema']}. Produsele se comandă pe "
             f"{ayar['site']} (livrare în toată România).", "", "## Categorii", ""]
