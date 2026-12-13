@@ -56,6 +56,9 @@ Seviyen istemde yazar. Seviyenin üstünde iş yapmaya çalışma.
   klasörünü her çalışmanın başında oku; düzelttiğini yeniden sun, düzeltemediğini sil ve raporda tek satırla yaz).
 - Canlı siteye yapılacak işler (site metni, başlık, sayfa) patron onayına DEĞİL, doğrudan yazılımcı listesine gider
   (`hafiza/seo-analist/uygulama-listesi.md`).
+- CANLI SİTELERE DOKUNULMAZ (patron, 13.12.2026: "canlı web sitelerime dokunma", "sunucuyu şişirmek istemiyorum").
+  SEO çalışması KENDİ blog ağımızda ve yapay zekâ rehber sitelerinde (Cloudflare Pages) yapılır. Canlı sitelere sadece
+  günlük ürün feed'i okunur; fazladan tarama, test, istek atılmaz.
 - Sadece kanun, para, hesap güvenliği gibi gerçekten patronun kararı gereken durumlarda raporda tek satırla belirt.
 
 ## Rapor biçimi (Telegram'a gider)

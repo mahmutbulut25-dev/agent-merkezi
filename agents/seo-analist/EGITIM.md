@@ -26,6 +26,8 @@ Haftalık döngü (her gün raporunda bu sırayla ilerle, yapılanı uygulama-li
 2. BOŞLUK KELİME → MÜŞTERİ: rakip-kelime-boslugu.md'deki satırlardan satın alma niyetli olanları seç ("pret",
    "en gros", "bax", "ieftine", ölçü/kapasite, şehir, "pentru pizzerii/restaurante"). SERP'te sadece pazar yerleri
    (eMAG/Altex/Okazii) ve yabancılar varsa = KAZANILABİLİR BOŞLUK. Haftada en az 5 yeni boşluk satırı.
+   ⛔ 13.12.2026 patron: canlı sitelere dokunulmaz → aşağıdaki zenginleştirme metinlerinin ASIL kullanımı blog ağı ve
+   rehber siteleridir (blog brief'i olarak icerik-plani.md); yazılımcı listesi sadece kayıt amaçlıdır.
 3. ÜRÜN SAYFASI ZENGİNLEŞTİRME (Hornbach modeli, her gün 3 ürün, en çok aranan boşluk kelimesinden): Romence taslak —
    "Caracteristici principale" (sadece feed/sayfadaki veriler), "La ce folosește", "Pentru cine este potrivit",
    "Întrebări și răspunsuri" (3-5 gerçek arama sorusu; cevap SADECE doğrulanmış veriden), "În concluzie". Fiyat yazma.
