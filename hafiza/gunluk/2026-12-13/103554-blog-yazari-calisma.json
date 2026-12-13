@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-13 10:35",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 281,
+  "rapor": "Düzeltmeler tamam, iki yazı da yeniden onaya hazır. Katalog doğrulaması ve metin düzeltmeleri bitti. JSON'ları yeniden okuyup doğrulamadım.\n\n- **Tumblr (PPR olandezli musluk):** Tablodaki \"FI25\", \"Ø25\" yapıldı. Artık her yerde aynı yazım var.\n- **WordPress (bakır dirsek):**\n  - \"Pe scurt\" bölümü eklendi: 4 maddelik özet, SSS'in hemen öncesinde.\n  - Katalogda 15×1/2 bakır boru için 4 ek dirsek çıktı. Bunlar pirinç FI, pirinç FE, pirinç tabanlı FI ve çift tabanlı bakır dirsek. Yazıdaki \"üç parça\" ifadesi \"dört parça\" oldu ve eksik olan \"pirinç tabanlı FI\" maddesi listeye eklendi.\n\nHem HTML taslakları hem de onay JSON'larındaki metinler güncellendi. Fiyat ve mağaza linki yok, site adı düz metin olarak duruyor.",
+  "onaylar": [],
+  "eylemler": [
+    "Emmar · Tumblr · Pirinç musluk + PPR olandez: Ø25 mi Ø32 mi → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/835873350904578048 · Telegram'a duyuruldu https://t.me/emmar_ro/12",
+    "Emmar · WordPress · Bakır dirsek: 90° mi 45° mi, FF mi MF mi → WordPress.com (emmar): yayınlandı https://baiesibucatarie.wordpress.com/2026/12/13/cot-de-cupru-90-sau-45-cum-citesti-ff-si-mf-din-denumire/ · Telegram duyurusu atlandı (günlük sınır)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: emmar-wordpress-cot-cupru.json: aynı konu bu markada zaten yayında (https://baiesibucatarie.wordpress.com/2026/11/25/ce-este-robinetul-de-colt-si-cum-il-alegi-la-renovarea-baii-si-a-bucatariei/); tekrar yazı SEO'ya zarar verir",
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
