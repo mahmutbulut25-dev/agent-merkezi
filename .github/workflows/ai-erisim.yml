@@ -1,0 +1,42 @@
+name: Yapay Zekâ Erişim Teşhisi
+
+# Ana sitelerin (ambalajshop, emmar, ferroshop) ve dış blogların arama + yapay zekâ botlarına açık olup olmadığını,
+# yapılandırılmış veriyi ve site haritalarını kontrol eder. Sadece okuma yapar; anahtar kullanmaz.
+# Haftada bir (pazartesi) + elle.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 4 * * 1"
+
+permissions:
+  contents: write  # sadece özet dosyasını (hafiza/seo-analist/ai-erisim-son.json) yazmak için
+
+jobs:
+  tani:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - run: python3 araclar/ai_erisim.py
+      - run: python3 araclar/blog_tani.py || true
+      - name: Özeti SEO Uzmanı'nın hafızasına koy
+        run: |
+          mkdir -p hafiza/seo-analist
+          python3 - <<'PY'
+          import json
+          r = json.load(open("calisma/veri/ai-erisim.json"))
+          for s in r:
+              s.pop("robots_metni", None)
+          json.dump(r, open("hafiza/seo-analist/ai-erisim-son.json", "w"), ensure_ascii=False, indent=1)
+          PY
+          cp calisma/veri/blog-tani.json hafiza/seo-analist/blog-tani-son.json 2>/dev/null || true
+          git config user.name "agent-merkezi"; git config user.email "agent-merkezi@users.noreply.github.com"
+          git add hafiza/seo-analist/ai-erisim-son.json hafiza/seo-analist/blog-tani-son.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Yapay zekâ erişim teşhisi $(date -u +%F)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
