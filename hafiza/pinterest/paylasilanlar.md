@@ -21,3 +21,4 @@ Panolar: "Cutii pizza și ambalaje pentru pizzerii", "Ambalaje pentru cofetării
 | 2026-12-12 | 🎬 Comenzile de pizza se strică pe drum? Cutie Pizza 32x32 cm | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-iasi-alba-kraft-xm5F2 | Shorts videosu (video pin, AI etiketli) | Cutii pizza |
 | 2026-12-12 | 🎬 Cum prezinți cafeaua la pachet? Manson pentru Pahar 8 OZ / 12 OZ / 16 OZ | https://ambalajshop.ro/urun/manson-carton-pentru-pahare-8-oz-protectie-termica-S1CUn | Shorts videosu (video pin, AI etiketli) | Take-away |
 | 2026-12-12 | 🎬 Cum pachetezi tortul pentru client? Cutii din Carton pentru Tort Urban | https://ambalajshop.ro/urun/cutii-tort-20x20x125-cm-urban-carton-ondulat-m7jsY | Shorts videosu (video pin, AI etiketli) | Cofetării |
+| 2026-12-13 | 🎬 Livrezi pizza și cutiile nu se potrivesc? Cutie Pizza 32x32 cm | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-3-model-alba-natur-2lV9T | Shorts videosu (video pin, AI etiketli) | Cutii pizza |
