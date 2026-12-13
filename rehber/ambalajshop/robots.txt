@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ghid-ambalaje-horeca.pages.dev/sitemap.xml

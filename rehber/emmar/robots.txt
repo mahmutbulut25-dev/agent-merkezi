@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ghid-instalatii-scule.pages.dev/sitemap.xml
