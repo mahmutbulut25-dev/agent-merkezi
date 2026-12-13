@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ghid-cadouri-petreceri.pages.dev/sitemap.xml

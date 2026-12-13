@@ -1,0 +1,46 @@
+# Ghid cadouri, Crăciun și petreceri — Ferroshop.ro
+
+> Ghid pentru decorațiuni de Crăciun, cadouri, baloane, articole de petrecere și casă. Produsele se comandă pe https://ferroshop.ro (livrare în toată România).
+
+## Categorii
+
+- [Baloane cu cifre și litere](https://ghid-cadouri-petreceri.pages.dev/baloane-cu-cifre-si-litere/): 298 produse
+- [Pungi cadou](https://ghid-cadouri-petreceri.pages.dev/pungi-cadou/): 189 produse
+- [Globuri și ornamente pentru brad](https://ghid-cadouri-petreceri.pages.dev/globuri-si-ornamente-pentru-brad/): 178 produse
+- [Lumânări și arome](https://ghid-cadouri-petreceri.pages.dev/lumanari-si-arome/): 152 produse
+- [Baloane din latex](https://ghid-cadouri-petreceri.pages.dev/baloane-din-latex/): 112 produse
+- [Lumânări cu cifre](https://ghid-cadouri-petreceri.pages.dev/lumanari-cu-cifre/): 103 produse
+- [Suveniruri din România](https://ghid-cadouri-petreceri.pages.dev/suveniruri-din-romania/): 101 produse
+- [Instalații luminoase](https://ghid-cadouri-petreceri.pages.dev/instalatii-luminoase/): 96 produse
+- [Figurine și decorațiuni de Crăciun](https://ghid-cadouri-petreceri.pages.dev/figurine-si-decoratiuni-de-craciun/): 67 produse
+- [Coronițe, ghirlande și flori de Crăciun](https://ghid-cadouri-petreceri.pages.dev/coronite-ghirlande-si-flori-de-craciun/): 65 produse
+- [Copt și patiserie](https://ghid-cadouri-petreceri.pages.dev/copt-si-patiserie/): 64 produse
+- [Coifuri și accesorii de petrecere](https://ghid-cadouri-petreceri.pages.dev/coifuri-si-accesorii-de-petrecere/): 62 produse
+- [Instrumente de scris](https://ghid-cadouri-petreceri.pages.dev/instrumente-de-scris/): 47 produse
+- [Decorațiuni de petrecere](https://ghid-cadouri-petreceri.pages.dev/decoratiuni-de-petrecere/): 43 produse
+- [Căni și seturi cadou](https://ghid-cadouri-petreceri.pages.dev/cani-si-seturi-cadou/): 41 produse
+- [Decor pentru tort și brioșe](https://ghid-cadouri-petreceri.pages.dev/decor-pentru-tort-si-briose/): 37 produse
+- [Agende cadou](https://ghid-cadouri-petreceri.pages.dev/agende-cadou/): 35 produse
+- [Funde și panglici](https://ghid-cadouri-petreceri.pages.dev/funde-si-panglici/): 35 produse
+- [Cutii cadou](https://ghid-cadouri-petreceri.pages.dev/cutii-cadou/): 33 produse
+- [Masa și textile de Crăciun](https://ghid-cadouri-petreceri.pages.dev/masa-si-textile-de-craciun/): 31 produse
+- [Masa de petrecere](https://ghid-cadouri-petreceri.pages.dev/masa-de-petrecere/): 24 produse
+- [Brazi artificiali și accesorii](https://ghid-cadouri-petreceri.pages.dev/brazi-artificiali-si-accesorii/): 23 produse
+- [Costume și accesorii de Crăciun](https://ghid-cadouri-petreceri.pages.dev/costume-si-accesorii-de-craciun/): 23 produse
+- [Seturi de lumânări pentru tort](https://ghid-cadouri-petreceri.pages.dev/seturi-de-lumanari-pentru-tort/): 23 produse
+- [Decorațiuni luminoase de Crăciun](https://ghid-cadouri-petreceri.pages.dev/decoratiuni-luminoase-de-craciun/): 20 produse
+- [Hârtie și felicitări](https://ghid-cadouri-petreceri.pages.dev/hartie-si-felicitari/): 16 produse
+- [Seturi și arcade din baloane](https://ghid-cadouri-petreceri.pages.dev/seturi-si-arcade-din-baloane/): 12 produse
+- [Accesorii pentru baloane](https://ghid-cadouri-petreceri.pages.dev/accesorii-pentru-baloane/): 8 produse
+- [Desen și pictură](https://ghid-cadouri-petreceri.pages.dev/desen-si-pictura/): 8 produse
+- [Articole de birou](https://ghid-cadouri-petreceri.pages.dev/articole-de-birou/): 7 produse
+- [Cuțite și ustensile](https://ghid-cadouri-petreceri.pages.dev/cutite-si-ustensile/): 4 produse
+- [Servire și masă](https://ghid-cadouri-petreceri.pages.dev/servire-si-masa/): 4 produse
+- [Caiete și blocnotesuri](https://ghid-cadouri-petreceri.pages.dev/caiete-si-blocnotesuri/): 3 produse
+- [Ghiozdane și penare](https://ghid-cadouri-petreceri.pages.dev/ghiozdane-si-penare/): 2 produse
+- [Mărturii și bomboniere](https://ghid-cadouri-petreceri.pages.dev/marturii-si-bomboniere/): 1 produs
+- [Tigăi și cratițe](https://ghid-cadouri-petreceri.pages.dev/tigai-si-cratite/): 1 produs
+
+## Optional
+
+- [Lista completă a produselor](https://ghid-cadouri-petreceri.pages.dev/llms-full.txt)
