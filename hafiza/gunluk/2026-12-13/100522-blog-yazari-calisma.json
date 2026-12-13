@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-13 10:05",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 268,
+  "rapor": "✅ Editörün 3 uyarısı düzeltildi: AmbalajShop WordPress yazısı (katlı kâğıt havlu ZZ/V). Dosya adı aynı kaldı.\n\n- \"Nespecificat\" talimatı kaldırıldı. Yerine \"Aceste detalii nu sunt specificate în catalog; verifică fișa produsului.\" yazıldı.\n- \"Cum alegi\" 3. maddesindeki dar dolap iddiası çıkarıldı. Katalogda yoktu ve V yaprağı ZZ'den büyük olduğu için mantıksızdı. Yerine sadece adet farkına dayanan madde kondu: ZZ pakette 200 yaprak, V pakette 150.\n- Fiyatlı hatalar maddesi \"Compari pachetele fără să ții cont că…\" olarak yeniden yazıldı. Yazıda artık fiyat dili yok.\n\nAynı üç düzeltmeyi taslak HTML dosyasına da uyguladım. Başka dosyaya dokunmadım. Düzeltme sonrası yazı yeniden editör kontrolüne gidecek.",
+  "onaylar": [
+    "AmbalajShop · WordPress · Katlı kâğıt havlu ZZ mi V mi, hangi dispenser [89b46997]"
+  ],
+  "eylemler": [
+    "AmbalajShop · Tumblr · Sıvı mı köpük mü sabun dispenseri, 500 mi 1000 ml mi → Tumblr (ambalajshop): yayınlandı https://sfaturideambalare.tumblr.com/post/835871435927011328 · Telegram'a duyuruldu https://t.me/ambalajshop_ro/15"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
