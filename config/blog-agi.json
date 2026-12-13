@@ -6,19 +6,22 @@
       "baslik": "Ghidul Ambalajelor",
       "konu": "Ambalaj rehberi: boyut, malzeme, seçim",
       "blog_id": "3636516430825993213",
-      "hesap": "novapakro@gmail.com"
+      "hesap": "novapakro@gmail.com",
+      "search_console": "doğrulandı + site haritası (novapakro)"
     },
     "wordpress": {
       "adres": "https://horecalazi.wordpress.com",
       "baslik": "HoReCa la Zi",
       "konu": "HoReCa işletme ipuçları",
-      "hesap": "novapakro@gmail.com"
+      "hesap": "novapakro@gmail.com",
+      "search_console": "doğrulandı + site haritası (novapakro)"
     },
     "tumblr": {
       "adres": "https://sfaturideambalare.tumblr.com",
       "baslik": "Sfaturi de Ambalare",
       "konu": "Kısa ambalaj ipuçları",
-      "hesap": "cloudflare-gmail"
+      "hesap": "cloudflare-gmail",
+      "search_console": "eklenmedi (Tumblr alt alan adları Google doğrulamasına yanıt vermiyor)"
     }
   },
   "emmar": {
@@ -28,7 +31,8 @@
       "konu": "Tesisat rehberi: arıza, montaj, parça seçimi",
       "blog_id": "7893298619836593842",
       "hesap": "kisisel-gmail",
-      "kapi_anahtari": "ferroshop"
+      "kapi_anahtari": "ferroshop",
+      "search_console": "doğrulandı + site haritası (mahmutbulut25)"
     },
     "wordpress": {
       "adres": "https://baiesibucatarie.wordpress.com",
@@ -38,14 +42,16 @@
       "kapi_anahtari": "ferroshop",
       "dogrulama": {
         "google": "LUWgM5n65TEV9Wby63pECV8rXc-Gq4qHVwwaPqVtJqU"
-      }
+      },
+      "search_console": "doğrulandı 13.12 + site haritası gönderildi (mahmutbulut25)"
     },
     "tumblr": {
       "adres": "https://sfatul-instalatorului.tumblr.com",
       "baslik": "Sfatul Instalatorului",
       "konu": "Kısa tesisat ipuçları",
       "hesap": "kisisel-gmail (ikincil blog)",
-      "kapi_anahtari": "ferroshop"
+      "kapi_anahtari": "ferroshop",
+      "search_console": "eklenmedi (aynı neden)"
     }
   },
   "ferroshop": {
@@ -55,14 +61,16 @@
       "konu": "Hediye fikirleri ve özel günler",
       "blog_id": "9035316160419372835",
       "hesap": "emmar-gmail",
-      "kapi_anahtari": "emmar"
+      "kapi_anahtari": "emmar",
+      "search_console": "doğrulandı + site haritası (emmarromania)"
     },
     "wordpress": {
       "adres": "https://petreceresidecor.wordpress.com",
       "baslik": "Petrecere și Decor",
       "konu": "Parti ve süsleme",
       "hesap": "emmar-gmail",
-      "kapi_anahtari": "emmar"
+      "kapi_anahtari": "emmar",
+      "search_console": "doğrulandı + site haritası (emmarromania)"
     },
     "tumblr": {
       "adres": "https://mici-idei-de-decor.tumblr.com",
@@ -73,7 +81,8 @@
       "dogrulama": {
         "google": "8ijUYWAHY1KtbRw9Atm2xR4tVIoV--Fnh5cyBbfJfWc",
         "not": "Tumblr temasına elle eklendi (13.12.2026)"
-      }
+      },
+      "search_console": "mülk eklendi, doğrulama BAŞARISIZ: Tumblr alt alan adı Google’a yanıt vermiyor (13.12)"
     }
   },
   "notlar": [
