@@ -26,11 +26,15 @@ import urun_listesi as ul  # noqa: E402
 # Pages proje adı → adres https://<proje>.pages.dev
 SITELER = {
     "ambalajshop": {"proje": "ghid-ambalaje-horeca", "baslik": "Ghid ambalaje HoReCa",
-                    "tema": "ambalaje de unică folosință pentru pizzerii, cofetării, cafenele, restaurante și catering"},
+                    "tema": "ambalaje de unică folosință pentru pizzerii, cofetării, cafenele, restaurante și catering",
+                    # Search Console doğrulama kodları (herkese açık meta etiketi; gizli değil) — blog hesabında
+                    "google": "kOrBOc-r5oIk5M31OOWbcofFZZQqBWUm1FWMBM5PgZ0"},  # novapakro@gmail.com
     "emmar": {"proje": "ghid-instalatii-scule", "baslik": "Ghid instalații sanitare, feronerie și scule",
-              "tema": "instalații sanitare, fitinguri, robineți, feronerie, scule și grădină"},
+              "tema": "instalații sanitare, fitinguri, robineți, feronerie, scule și grădină",
+              "google": "PlrUVBOoEDsWrxmbNYOQNDoAJXSwPmZfP4Q2G_2ahV8"},  # kisisel-gmail
     "ferroshop": {"proje": "ghid-cadouri-petreceri", "baslik": "Ghid cadouri, Crăciun și petreceri",
-                  "tema": "decorațiuni de Crăciun, cadouri, baloane, articole de petrecere și casă"},
+                  "tema": "decorațiuni de Crăciun, cadouri, baloane, articole de petrecere și casă",
+                  "google": "wsyaAEnCIz9bCildyZm8hvLcni9o-z3p51UB-7Y5wkY"},  # emmar-gmail
 }
 DETAY_GIZLE = {"gtin", "mpn", "durum", "google_kategori", "birim"}
 ETIKET = {"olcu": "Dimensiune", "renk": "Culoare", "malzeme": "Material", "desen": "Model"}
@@ -66,6 +70,7 @@ def sayfa(baslik: str, aciklama: str, govde: str, kanonik: str, jsonld: dict | l
 <html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(baslik)}</title><meta name="description" content="{e(aciklama)}">
 <link rel="canonical" href="{e(kanonik)}"><meta name="robots" content="index,follow,max-snippet:-1">
+{f'<meta name="google-site-verification" content="{e(site["google"])}">' if site.get("google") else ""}
 <script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>
 <style>{CSS}</style></head><body>
 <nav><a href="/">{e(site['baslik'])}</a> · <a href="{e(ayar['site'])}" rel="noopener">{e(ayar['ad'])}</a></nav>
