@@ -1,0 +1,254 @@
+[
+  {
+    "adres": "https://ghidulambalajelor.blogspot.com",
+    "robots_durum": 200,
+    "engellenen_botlar": [],
+    "site_haritalari": [
+      "https://ghidulambalajelor.blogspot.com/sitemap.xml"
+    ],
+    "ana_sayfa": {
+      "Googlebot": 200,
+      "Bingbot": 200,
+      "OAI-SearchBot": 200,
+      "GPTBot": 200,
+      "PerplexityBot": 200,
+      "ClaudeBot": 200
+    },
+    "noindex": false,
+    "site_haritasi": {
+      "adres": "https://ghidulambalajelor.blogspot.com/sitemap.xml",
+      "durum": 200,
+      "adres_sayisi": 12
+    },
+    "sorunlar": [],
+    "marka": "ambalajshop",
+    "kanal": "blogger"
+  },
+  {
+    "adres": "https://horecalazi.wordpress.com",
+    "robots_durum": 403,
+    "engellenen_botlar": [],
+    "site_haritalari": [],
+    "ana_sayfa": {
+      "Googlebot": 403,
+      "Bingbot": 403,
+      "OAI-SearchBot": 403,
+      "GPTBot": 403,
+      "PerplexityBot": 403,
+      "ClaudeBot": 403
+    },
+    "noindex": false,
+    "site_haritasi": {
+      "adres": "https://horecalazi.wordpress.com/sitemap.xml",
+      "durum": 403,
+      "adres_sayisi": 0
+    },
+    "sorunlar": [
+      "açılmıyor: Googlebot=403, Bingbot=403, OAI-SearchBot=403, GPTBot=403, PerplexityBot=403, ClaudeBot=403",
+      "site haritası açılmıyor (403)"
+    ],
+    "marka": "ambalajshop",
+    "kanal": "wordpress"
+  },
+  {
+    "adres": "https://sfaturideambalare.tumblr.com",
+    "robots_durum": 200,
+    "engellenen_botlar": [
+      "claudebot",
+      "google-extended",
+      "ccbot",
+      "applebot-extended"
+    ],
+    "site_haritalari": [
+      "https://sfaturideambalare.tumblr.com/sitemap.xml"
+    ],
+    "ana_sayfa": {
+      "Googlebot": 403,
+      "Bingbot": 403,
+      "OAI-SearchBot": 429,
+      "GPTBot": 406,
+      "PerplexityBot": 403,
+      "ClaudeBot": 403
+    },
+    "noindex": false,
+    "site_haritasi": {
+      "adres": "https://sfaturideambalare.tumblr.com/sitemap.xml",
+      "durum": 200,
+      "adres_sayisi": 1
+    },
+    "sorunlar": [
+      "robots.txt engelliyor: claudebot, google-extended, ccbot, applebot-extended",
+      "açılmıyor: Googlebot=403, Bingbot=403, OAI-SearchBot=429, GPTBot=406, PerplexityBot=403, ClaudeBot=403"
+    ],
+    "marka": "ambalajshop",
+    "kanal": "tumblr"
+  },
+  {
+    "adres": "https://ghid-instalatii.blogspot.com",
+    "robots_durum": 200,
+    "engellenen_botlar": [],
+    "site_haritalari": [
+      "https://ghid-instalatii.blogspot.com/sitemap.xml"
+    ],
+    "ana_sayfa": {
+      "Googlebot": 200,
+      "Bingbot": 200,
+      "OAI-SearchBot": 200,
+      "GPTBot": 200,
+      "PerplexityBot": 200,
+      "ClaudeBot": 200
+    },
+    "noindex": false,
+    "site_haritasi": {
+      "adres": "https://ghid-instalatii.blogspot.com/sitemap.xml",
+      "durum": 200,
+      "adres_sayisi": 10
+    },
+    "sorunlar": [],
+    "marka": "emmar",
+    "kanal": "blogger"
+  },
+  {
+    "adres": "https://baiesibucatarie.wordpress.com",
+    "robots_durum": 403,
+    "engellenen_botlar": [],
+    "site_haritalari": [],
+    "ana_sayfa": {
+      "Googlebot": 403,
+      "Bingbot": 403,
+      "OAI-SearchBot": 403,
+      "GPTBot": 403,
+      "PerplexityBot": 403,
+      "ClaudeBot": 403
+    },
+    "noindex": false,
+    "site_haritasi": {
+      "adres": "https://baiesibucatarie.wordpress.com/sitemap.xml",
+      "durum": 403,
+      "adres_sayisi": 0
+    },
+    "sorunlar": [
+      "açılmıyor: Googlebot=403, Bingbot=403, OAI-SearchBot=403, GPTBot=403, PerplexityBot=403, ClaudeBot=403",
+      "site haritası açılmıyor (403)"
+    ],
+    "marka": "emmar",
+    "kanal": "wordpress"
+  },
+  {
+    "adres": "https://sfatul-instalatorului.tumblr.com",
+    "robots_durum": 200,
+    "engellenen_botlar": [
+      "claudebot",
+      "google-extended",
+      "ccbot",
+      "applebot-extended"
+    ],
+    "site_haritalari": [
+      "https://sfatul-instalatorului.tumblr.com/sitemap.xml"
+    ],
+    "ana_sayfa": {
+      "Googlebot": 403,
+      "Bingbot": 403,
+      "OAI-SearchBot": 429,
+      "GPTBot": 406,
+      "PerplexityBot": 403,
+      "ClaudeBot": 403
+    },
+    "noindex": false,
+    "site_haritasi": {
+      "adres": "https://sfatul-instalatorului.tumblr.com/sitemap.xml",
+      "durum": 200,
+      "adres_sayisi": 1
+    },
+    "sorunlar": [
+      "robots.txt engelliyor: claudebot, google-extended, ccbot, applebot-extended",
+      "açılmıyor: Googlebot=403, Bingbot=403, OAI-SearchBot=429, GPTBot=406, PerplexityBot=403, ClaudeBot=403"
+    ],
+    "marka": "emmar",
+    "kanal": "tumblr"
+  },
+  {
+    "adres": "https://ideidecadouri-ro.blogspot.com",
+    "robots_durum": 200,
+    "engellenen_botlar": [],
+    "site_haritalari": [
+      "https://ideidecadouri-ro.blogspot.com/sitemap.xml"
+    ],
+    "ana_sayfa": {
+      "Googlebot": 200,
+      "Bingbot": 200,
+      "OAI-SearchBot": 200,
+      "GPTBot": 200,
+      "PerplexityBot": 200,
+      "ClaudeBot": 200
+    },
+    "noindex": false,
+    "site_haritasi": {
+      "adres": "https://ideidecadouri-ro.blogspot.com/sitemap.xml",
+      "durum": 200,
+      "adres_sayisi": 11
+    },
+    "sorunlar": [],
+    "marka": "ferroshop",
+    "kanal": "blogger"
+  },
+  {
+    "adres": "https://petreceresidecor.wordpress.com",
+    "robots_durum": 403,
+    "engellenen_botlar": [],
+    "site_haritalari": [],
+    "ana_sayfa": {
+      "Googlebot": 403,
+      "Bingbot": 403,
+      "OAI-SearchBot": 403,
+      "GPTBot": 403,
+      "PerplexityBot": 403,
+      "ClaudeBot": 403
+    },
+    "noindex": false,
+    "site_haritasi": {
+      "adres": "https://petreceresidecor.wordpress.com/sitemap.xml",
+      "durum": 403,
+      "adres_sayisi": 0
+    },
+    "sorunlar": [
+      "açılmıyor: Googlebot=403, Bingbot=403, OAI-SearchBot=403, GPTBot=403, PerplexityBot=403, ClaudeBot=403",
+      "site haritası açılmıyor (403)"
+    ],
+    "marka": "ferroshop",
+    "kanal": "wordpress"
+  },
+  {
+    "adres": "https://mici-idei-de-decor.tumblr.com",
+    "robots_durum": 200,
+    "engellenen_botlar": [
+      "claudebot",
+      "google-extended",
+      "ccbot",
+      "applebot-extended"
+    ],
+    "site_haritalari": [
+      "https://mici-idei-de-decor.tumblr.com/sitemap.xml"
+    ],
+    "ana_sayfa": {
+      "Googlebot": 200,
+      "Bingbot": 200,
+      "OAI-SearchBot": 429,
+      "GPTBot": 200,
+      "PerplexityBot": 200,
+      "ClaudeBot": 200
+    },
+    "noindex": false,
+    "site_haritasi": {
+      "adres": "https://mici-idei-de-decor.tumblr.com/sitemap.xml",
+      "durum": 200,
+      "adres_sayisi": 1
+    },
+    "sorunlar": [
+      "robots.txt engelliyor: claudebot, google-extended, ccbot, applebot-extended",
+      "açılmıyor: OAI-SearchBot=429"
+    ],
+    "marka": "ferroshop",
+    "kanal": "tumblr"
+  }
+]

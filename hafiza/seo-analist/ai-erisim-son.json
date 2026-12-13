@@ -1,0 +1,290 @@
+[
+ {
+  "marka": "ambalajshop",
+  "site": "https://ambalajshop.ro",
+  "robots_durum": 403,
+  "engellenen_botlar": [],
+  "ozel_kurali_olan_botlar": [],
+  "site_haritalari": [],
+  "cloudflare_yonetimli": false,
+  "content_signal": [],
+  "llms_txt": false,
+  "ana_sayfa": {
+   "adres": "https://ambalajshop.ro/",
+   "botlar": {
+    "Tarayıcı": 403,
+    "Googlebot": 403,
+    "Bingbot": 200,
+    "OAI-SearchBot": 403,
+    "ChatGPT-User": 403,
+    "GPTBot": 403,
+    "Claude-SearchBot": 403,
+    "ClaudeBot": 403,
+    "PerplexityBot": 403
+   },
+   "sunucu": "cloudflare",
+   "cloudflare": true,
+   "x_robots_tag": "",
+   "noindex": false,
+   "title": "",
+   "canonical": "",
+   "meta_description": "",
+   "h1_sayisi": 0,
+   "jsonld": [],
+   "gorunen_kelime": 0,
+   "hreflang": []
+  },
+  "urun_sayfasi": {
+   "adres": "https://ambalajshop.ro",
+   "botlar": {
+    "Tarayıcı": 403,
+    "Googlebot": 403,
+    "Bingbot": 200,
+    "OAI-SearchBot": 403,
+    "ChatGPT-User": 403,
+    "GPTBot": 403,
+    "Claude-SearchBot": 403,
+    "ClaudeBot": 403,
+    "PerplexityBot": 403
+   },
+   "sunucu": "cloudflare",
+   "cloudflare": true,
+   "x_robots_tag": "",
+   "noindex": false,
+   "title": "",
+   "canonical": "",
+   "meta_description": "",
+   "h1_sayisi": 0,
+   "jsonld": [],
+   "gorunen_kelime": 0,
+   "hreflang": []
+  },
+  "site_haritasi": [
+   {
+    "adres": "https://ambalajshop.ro/sitemap.xml",
+    "durum": 403,
+    "adres_sayisi": 0,
+    "alt_harita": false
+   }
+  ],
+  "sorunlar": [
+   "ana sayfa bot kimliğiyle açılmadı: Tarayıcı=403, Googlebot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403",
+   "ürün sayfası bot kimliğiyle açılmadı: Tarayıcı=403, Googlebot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403",
+   "ürün sayfasında Product yapılandırılmış verisi yok",
+   "site haritası açılmıyor veya boş"
+  ],
+  "uyarilar": [
+   "ürün sayfasında Offer (fiyat/stok) verisi yok",
+   "Organization/OnlineStore verisi yok (marka kimliği)",
+   "kargo/iade politikası yapılandırılmış verisi yok",
+   "llms.txt yok (Google kullanmıyor; diğer AI servisleri için zararsız ek)",
+   "robots.txt'te Sitemap satırı yok"
+  ]
+ },
+ {
+  "marka": "emmar",
+  "site": "https://emmar.ro",
+  "robots_durum": 200,
+  "engellenen_botlar": [],
+  "ozel_kurali_olan_botlar": [
+   "amazonbot",
+   "anthropic-ai",
+   "applebot-extended",
+   "bytespider",
+   "chatgpt-user",
+   "claude-searchbot",
+   "claude-user",
+   "claudebot",
+   "cohere-ai",
+   "diffbot",
+   "duckassistbot",
+   "facebookbot",
+   "google-extended",
+   "gptbot",
+   "meta-externalagent",
+   "oai-searchbot",
+   "perplexity-user",
+   "perplexitybot"
+  ],
+  "site_haritalari": [
+   "https://emmar.ro/sitemap.xml"
+  ],
+  "cloudflare_yonetimli": false,
+  "content_signal": [],
+  "llms_txt": false,
+  "ana_sayfa": {
+   "adres": "https://emmar.ro/",
+   "botlar": {
+    "Tarayıcı": 403,
+    "Googlebot": 403,
+    "Bingbot": 200,
+    "OAI-SearchBot": 403,
+    "ChatGPT-User": 403,
+    "GPTBot": 403,
+    "Claude-SearchBot": 403,
+    "ClaudeBot": 403,
+    "PerplexityBot": 403
+   },
+   "sunucu": "cloudflare",
+   "cloudflare": true,
+   "x_robots_tag": "",
+   "noindex": false,
+   "title": "",
+   "canonical": "",
+   "meta_description": "",
+   "h1_sayisi": 0,
+   "jsonld": [],
+   "gorunen_kelime": 0,
+   "hreflang": []
+  },
+  "urun_sayfasi": {
+   "adres": "https://emmar.ro/",
+   "botlar": {
+    "Tarayıcı": 403,
+    "Googlebot": 403,
+    "Bingbot": 200,
+    "OAI-SearchBot": 403,
+    "ChatGPT-User": 403,
+    "GPTBot": 403,
+    "Claude-SearchBot": 403,
+    "ClaudeBot": 403,
+    "PerplexityBot": 403
+   },
+   "sunucu": "cloudflare",
+   "cloudflare": true,
+   "x_robots_tag": "",
+   "noindex": false,
+   "title": "",
+   "canonical": "",
+   "meta_description": "",
+   "h1_sayisi": 0,
+   "jsonld": [],
+   "gorunen_kelime": 0,
+   "hreflang": []
+  },
+  "site_haritasi": [
+   {
+    "adres": "https://emmar.ro/sitemap.xml",
+    "durum": 200,
+    "adres_sayisi": 2622,
+    "alt_harita": false
+   }
+  ],
+  "sorunlar": [
+   "ana sayfa bot kimliğiyle açılmadı: Tarayıcı=403, Googlebot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403",
+   "ürün sayfası bot kimliğiyle açılmadı: Tarayıcı=403, Googlebot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403",
+   "ürün sayfasında Product yapılandırılmış verisi yok"
+  ],
+  "uyarilar": [
+   "ürün sayfasında Offer (fiyat/stok) verisi yok",
+   "Organization/OnlineStore verisi yok (marka kimliği)",
+   "kargo/iade politikası yapılandırılmış verisi yok",
+   "llms.txt yok (Google kullanmıyor; diğer AI servisleri için zararsız ek)"
+  ]
+ },
+ {
+  "marka": "ferroshop",
+  "site": "https://ferroshop.ro",
+  "robots_durum": 200,
+  "engellenen_botlar": [],
+  "ozel_kurali_olan_botlar": [
+   "amazonbot",
+   "anthropic-ai",
+   "applebot-extended",
+   "bytespider",
+   "chatgpt-user",
+   "claude-searchbot",
+   "claude-user",
+   "claudebot",
+   "cohere-ai",
+   "diffbot",
+   "duckassistbot",
+   "facebookbot",
+   "google-extended",
+   "gptbot",
+   "meta-externalagent",
+   "oai-searchbot",
+   "perplexity-user",
+   "perplexitybot"
+  ],
+  "site_haritalari": [
+   "https://ferroshop.ro/sitemap.xml"
+  ],
+  "cloudflare_yonetimli": false,
+  "content_signal": [],
+  "llms_txt": true,
+  "ana_sayfa": {
+   "adres": "https://ferroshop.ro/",
+   "botlar": {
+    "Tarayıcı": 200,
+    "Googlebot": 200,
+    "Bingbot": 200,
+    "OAI-SearchBot": 200,
+    "ChatGPT-User": 200,
+    "GPTBot": 200,
+    "Claude-SearchBot": 200,
+    "ClaudeBot": 200,
+    "PerplexityBot": 200
+   },
+   "sunucu": "cloudflare",
+   "cloudflare": true,
+   "x_robots_tag": "",
+   "noindex": false,
+   "title": "ferroshop.ro – Cumpărături în culori",
+   "canonical": "https://ferroshop.ro/",
+   "meta_description": "Baloane, decorațiuni de Crăciun, pungi cadou, lumânări și articole de petrecere. Livrare rapidă în toată România, en-gros și en-detail.",
+   "h1_sayisi": 0,
+   "jsonld": [
+    "OnlineStore",
+    "SearchAction",
+    "WebSite"
+   ],
+   "gorunen_kelime": 2283,
+   "hreflang": []
+  },
+  "urun_sayfasi": {
+   "adres": "https://ferroshop.ro/",
+   "botlar": {
+    "Tarayıcı": 200,
+    "Googlebot": 200,
+    "Bingbot": 200,
+    "OAI-SearchBot": 200,
+    "ChatGPT-User": 200,
+    "GPTBot": 200,
+    "Claude-SearchBot": 200,
+    "ClaudeBot": 200,
+    "PerplexityBot": 200
+   },
+   "sunucu": "cloudflare",
+   "cloudflare": true,
+   "x_robots_tag": "",
+   "noindex": false,
+   "title": "ferroshop.ro – Cumpărături în culori",
+   "canonical": "https://ferroshop.ro/",
+   "meta_description": "Baloane, decorațiuni de Crăciun, pungi cadou, lumânări și articole de petrecere. Livrare rapidă în toată România, en-gros și en-detail.",
+   "h1_sayisi": 0,
+   "jsonld": [
+    "OnlineStore",
+    "SearchAction",
+    "WebSite"
+   ],
+   "gorunen_kelime": 2283,
+   "hreflang": []
+  },
+  "site_haritasi": [
+   {
+    "adres": "https://ferroshop.ro/sitemap.xml",
+    "durum": 200,
+    "adres_sayisi": 2275,
+    "alt_harita": false
+   }
+  ],
+  "sorunlar": [
+   "ürün sayfasında Product yapılandırılmış verisi yok"
+  ],
+  "uyarilar": [
+   "ürün sayfasında Offer (fiyat/stok) verisi yok",
+   "kargo/iade politikası yapılandırılmış verisi yok"
+  ]
+ }
+]
