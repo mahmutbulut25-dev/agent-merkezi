@@ -56,6 +56,26 @@
 - [Fiting din inox](https://ghid-instalatii-scule.pages.dev/fiting-din-inox/): 1 produs
 - [Robineti calorifer](https://ghid-instalatii-scule.pages.dev/robineti-calorifer/): 1 produs
 
+## Ghiduri
+
+- [Cot de cupru 90° sau 45°: cum citești FF și MF din denumire](https://baiesibucatarie.wordpress.com/2026/12/13/cot-de-cupru-90-sau-45-cum-citesti-ff-si-mf-din-denumire/)
+- [Robinet din alamă cu olandez PPR: ce model alegi, Ø25 sau Ø32?](https://sfatul-instalatorului.tumblr.com/post/835873350904578048)
+- [Distribuitor PPR cu robinet sferă: câte căi alegi pentru instalația ta?](https://ghid-instalatii.blogspot.com/2026/12/distribuitor-ppr-cu-robinet-sfera-cate.html)
+- [Foarfecă pentru țevi PPR: ce taie și până la ce diametru?](https://sfatul-instalatorului.tumblr.com/post/835782770798329856)
+- [Sifon de pardoseală cu ieșire laterală sau verticală: cum alegi](https://baiesibucatarie.wordpress.com/2026/12/11/sifon-de-pardoseala-cu-iesire-laterala-sau-verticala-cum-alegi/)
+- [Bandă teflon pentru instalații: ce înseamnă 19 mm × 15 m și cum alegi între apă și gaz?](https://sfatul-instalatorului.tumblr.com/post/835695068932423680)
+- [Ce robinet pentru mașina de spălat? Robinet combinat 3/4" sau cu filtru](https://ghid-instalatii.blogspot.com/2026/12/ce-robinet-pentru-masina-de-spalat.html)
+- [Pompă de recirculare nouă: ce racorduri verifici înainte să o montezi?](https://sfatul-instalatorului.tumblr.com/post/835334704634953728)
+- [Rigolă de duș: ce lungime alegi (400–900 mm) și cum diferă modelele clasic, Stylish și placabil?](https://baiesibucatarie.wordpress.com/2026/12/04/rigola-de-dus-ce-lungime-alegi-400-900-mm-si-cum-difera-modelele-clasic-stylish-si-placabil/)
+- [Termostat de imersie: ce înseamnă teacă de 10 cm, IP40 și 0–90°C?](https://sfatul-instalatorului.tumblr.com/post/834970252134825984)
+- [Furtun de evacuare pentru mașina de spălat: extensibil 1–3 m sau fix de 2 m?](https://sfatul-instalatorului.tumblr.com/post/834879576432918528)
+- [Robinet de grădină (dublu serviciu): cu bilă, cu ventil sau cu cartuș ceramic? Cum alegi](https://ghid-instalatii.blogspot.com/2026/12/robinet-de-gradina-dublu-serviciu-cu.html)
+- [Racord flexibil din inox pentru boiler sau centrală: ce verifici înainte să-l alegi?](https://sfatul-instalatorului.tumblr.com/post/834517289718136832)
+- [Cum alegi și montezi clemele pentru țeava PPR?](https://sfatul-instalatorului.tumblr.com/post/834430089741647872)
+- [Ce este robinetul de colț și cum îl alegi la renovarea băii și a bucătăriei?](https://baiesibucatarie.wordpress.com/2026/11/25/ce-este-robinetul-de-colt-si-cum-il-alegi-la-renovarea-baii-si-a-bucatariei/)
+- [Robinet sferic cu mâner fluture: ce trebuie să știi înainte să-l alegi](https://sfatul-instalatorului.tumblr.com/post/834240222107746304)
+- [Ce dibluri se folosesc la rigips? Ghid de alegere după obiectul montat](https://ghid-instalatii.blogspot.com/2026/11/ce-dibluri-se-folosesc-la-rigips-ghid.html)
+
 ## Optional
 
 - [Lista completă a produselor](https://ghid-instalatii-scule.pages.dev/llms-full.txt)
