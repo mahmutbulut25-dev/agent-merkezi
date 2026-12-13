@@ -56,6 +56,18 @@ Durum: ☐ başlamadı · ◐ sürüyor · ☑ bitti · ✖ ürün yok (patron k
 - 30.11 güncelleme #12 (baterii) eski not: genel arama "baterii sanitare ieftine baie bucatarie pret" → sonuçların TAMAMI Altex kategori/filtre sayfaları (en ucuz görülen ≈150–160 lei); GEO F5 de 19/19 Altex. Bizde 77,69 RON'dan modeller var (katalog). Kazanmak için: tek ana "Baterii sanitare" sayfası (5 benzer alt kategori isim çakışması) + title/meta + tip filtreleri (site-duzeltmeleri P1 30.11) + seçim rehberi (brief 30.11). Durum ◐.
 - 30.11 güncelleme #2 (pizza 32x32): "cutii pizza 32x32 pret 100 buc" → eMAG ODRA PAK 32×32 100 buc ≈320 lei + yabancı toptancılar; yerli niş ambalajcı görülmedi. Bizim 32×32 ürün başlıkları çift/kesik → onay ambalajshop-pizza-urun-basliklari (30.11).
 
+## 13.12.2026 derin inceleme — kim kazanıyor, neden (WebSearch; arama aracı ABD'den, sıra sadece eğilim)
+- "cutii pizza carton pret en gros": eMAG satıcı vitrinleri (ODRA PAK 32×32 100 buc, Megacart) + yabancılar (Alibaba,
+  Faire, Packhelp). Yerli niş ambalajcı yok → BOŞLUK: "cutii pizza 32x32 100 buc pret", "cutii pizza en gros bax".
+- "caserole unica folosinta ieftine en gros": eMAG/Okazii/Altex — çoğu EV TİPİ saklama kabı (Tefal, Myria). HoReCa tek
+  kullanımlık caserole için uzman sayfa yok → BOŞLUK: "caserole unica folosinta ... buc pret", "caserole pentru catering".
+- "pahare carton cafea cu capac pret en gros": La Fantana (50'li set), Action, eMAG, Altex → BOŞLUK: "pahare carton 8 oz /
+  12 oz cu capac 1000 buc", "pahare carton cafenea bax".
+- "fitinguri ppr pret": Hornbach + Dedeman + eMAG. Hornbach ürün sayfaları SSS + "La ce folosește" ile zengin → Emmar
+  için yol: ürün sayfası zenginleştirme (uygulama-listesi T2) + "ce fiting PPR aleg" rehberleri.
+- "decoratiuni craciun en gros": Altex pazar yeri (BraziPremium 300+ ürünle Altex'te satıcı!), eMAG vitrinleri.
+  Ders: rakipler pazar yerlerinde listeleme ile Google'da görünüyor (pazar yeri sayfası = ücretsiz SEO kanalı).
+
 ## Haftanın saldırı listesi — 07.12–13.12.2026 (en değerli 5)
 Not: listedeki 1–3 numaralar geçen haftadan devam ediyor çünkü onaylı metinler UYGULANMADI; bu hafta yeni metinden çok uygulama takibi.
 1. cutii pizza / 32x32 / 40 cm (#2, #23) — merkez sayfa + başlık onayları canlıya alınsın (patron önceliği 1; 7. gün teyitsiz).

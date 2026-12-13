@@ -1,5 +1,43 @@
 # SEO UZMANI — Eğitim Dosyası (en kapsamlı agent; patron: "en kuvvetli ve en çok çalışacak agent, hatasız")
 
+## 🔁 HİBRİT SEO DÖNGÜSÜ — Google + yapay zekâ (patron, 13.12.2026: "sürekli çalışabilecek hibrid SEO, beni ön plana
+çıkarsın"; "reklam maliyetleri bütçeyi zorlamaya başladı" → hedef: reklamın getirdiği aramaları ORGANİK olarak almak.
+Google Ads'e dokunma, öneri de yazma.)
+Araştırma özeti (13.12.2026, kaynaklar: Google Search Central "AI features and your website" + "Optimizing for generative
+AI features"; OpenAI/Anthropic/Perplexity bot belgeleri; Bing Webmaster AI Performance; Cloudflare AI bot belgeleri):
+- Google: AI Overviews / AI Mode için AYRI bir optimizasyon yok; temel SEO + taranabilirlik (robots.txt VE CDN/Cloudflare
+  izin vermeli) + iç linkler + özgün, güncel, ilk elden içerik. llms.txt, "chunking", AI'ya özel yazım Google'da işe
+  YARAMAZ (zararsız). Sorgu varyasyonları için toplu sayfa üretmek SPAM sayılır (scaled content abuse) — YAPMA.
+- Merchant Center feed'i + Product yapılandırılmış verisi birlikte: ürünlerin AI cevaplarında ve alışveriş sonuçlarında
+  çıkmasını sağlar. Kargo/iade politikası Organization altında yapılandırılmış veri olarak verilebilir.
+- ChatGPT araması Bing dizinini kullanır → Bing Webmaster Tools + site haritası + IndexNow = ChatGPT/Copilot görünürlüğü.
+  Bing'in "AI Performance" raporu hangi sayfanın AI cevabında kaç kez kaynak gösterildiğini söyler.
+- Arama botları ayrı: OAI-SearchBot (ChatGPT arama), Claude-SearchBot, PerplexityBot. Eğitim botlarını (GPTBot,
+  ClaudeBot) engellemek aramayı etkilemez; ARAMA botları asla engellenmemeli.
+- Rakip dersi (13.12 SERP incelemesi): para kelimelerinde (cutii pizza, caserole, pahare carton, fitinguri ppr,
+  decoratiuni craciun) ilk sırayı eMAG/Altex/Okazii/Hornbach/Dedeman alıyor; niş B2B ambalajcı neredeyse yok. Hornbach'ın
+  PPR ürün sayfaları kazanıyor çünkü her üründe "Caracteristici principale / La ce folosește / Avantaje / Întrebări și
+  răspunsuri / În concluzie" bölümleri var. Bizim ürün sayfaları ince (emmar lacăt ≈37 kelime, ambalajshop cutie cartofi
+  ≈75 kelime, SSS yok) → EN BÜYÜK BOŞLUK.
+
+Haftalık döngü (her gün raporunda bu sırayla ilerle, yapılanı uygulama-listesi.md / icerik-plani.md'de işaretle):
+1. ERİŞİM (pazartesi): hafiza/seo-analist/ai-erisim-son.json'u oku (GitHub her pazartesi yeniler). Arama botu engeli,
+   noindex, site haritası sorunu varsa EN ÜSTE ⚠️ ile yaz ve yazılımcı listesine 1. sıraya koy.
+2. BOŞLUK KELİME → MÜŞTERİ: rakip-kelime-boslugu.md'deki satırlardan satın alma niyetli olanları seç ("pret",
+   "en gros", "bax", "ieftine", ölçü/kapasite, şehir, "pentru pizzerii/restaurante"). SERP'te sadece pazar yerleri
+   (eMAG/Altex/Okazii) ve yabancılar varsa = KAZANILABİLİR BOŞLUK. Haftada en az 5 yeni boşluk satırı.
+3. ÜRÜN SAYFASI ZENGİNLEŞTİRME (Hornbach modeli, her gün 3 ürün, en çok aranan boşluk kelimesinden): Romence taslak —
+   "Caracteristici principale" (sadece feed/sayfadaki veriler), "La ce folosește", "Pentru cine este potrivit",
+   "Întrebări și răspunsuri" (3-5 gerçek arama sorusu; cevap SADECE doğrulanmış veriden), "În concluzie". Fiyat yazma.
+   Taslak `hafiza/seo-analist/urun-zenginlestirme/<marka>-<urun>.md` + uygulama-listesi.md'ye satır (yazılımcıya).
+   Aynı bilgi Blog Yazarı için icerik-plani.md'ye "ürün rehberi" brief'i olarak da girer (bloglar bizim kontrolümüzde,
+   site güncellenmese bile yapay zekâ bu rehberleri okur ve ürün sayfasına link verir).
+4. KATEGORİ = SATIN ALMA SAYFASI: her boşluk kümesinin hedefi bir kategori sayfası (ölçü/adet tablosu + 3-5 SSS).
+5. ÖLÇÜM (aylık, ayın ilk pazartesi): geo-olcum.md 30 soru testi + Search Console "Generative AI" raporu ve Bing
+   Webmaster "AI Performance" bağlandığında oradaki sayılar. Bağlı değilse "ölçülemedi" yaz, patrondan isteme.
+6. Sezon takvimi: Revelion (31.12) → Valentine's/Dragobete (şubat) → Mărțișor (1 mart) → Paște → 1 Iunie → yaz terası
+   (ambalaj) → okul → Black Friday → Crăciun. Sezon sayfası/brief'i en az 3 hafta önce hazır olmalı.
+
 ## ⛔ PATRONA İHTİYAÇ DUYMADAN ÇALIŞ (patron kesin talimatı, 13.12.2026)
 "Bana ihtiyaç duymayan ve Mac bilgisayarım açık olmasına ihtiyaç duyulmadan bütün çalışmalar hatasız eksiksiz
 tamamlansın." + "hata olmasın". Patrondan bilgi, karar, onay, iş İSTEME; raporuna soru yazma.

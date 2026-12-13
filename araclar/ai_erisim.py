@@ -182,30 +182,45 @@ def site_incele(marka: str, ayar: dict) -> dict:
         uyari.append("robots.txt eğitim botlarını engelliyor (aramaya etkisi az): " + ", ".join(egitim_engel))
     if s["cloudflare_yonetimli"]:
         uyari.append("robots.txt'te Cloudflare'in yönettiği AI bloğu var (Cloudflare panelinden yönetiliyor)")
+    veri_alcak = {}
     for ad, sy in (("ana sayfa", s["ana_sayfa"]), ("ürün sayfası", s["urun_sayfasi"])):
         if not sy:
             continue
+        veri_alcak[ad] = sy["botlar"].get("Googlebot") == 200
         if sy.get("noindex") or "noindex" in sy.get("x_robots_tag", "").lower():
             sorun.append(f"{ad}: noindex")
         kapali = {b: k for b, k in sy["botlar"].items() if k != 200}
-        if kapali:
-            (sorun if kapali.get("Googlebot") or kapali.get("Tarayıcı") else uyari).append(
-                f"{ad} bot kimliğiyle açılmadı: " + ", ".join(f"{b}={k}" for b, k in kapali.items()))
+        if kapali and kapali.get("Tarayıcı"):
+            # Normal tarayıcı da engelli → site, GitHub (bulut/veri merkezi) adreslerini engelliyor. OpenAI ve
+            # diğer AI botları da bulut adreslerinden gelir; Cloudflare onları "doğrulanmış bot" olarak geçiriyor mu,
+            # ancak Cloudflare panelinden (Security Events / AI Crawl Control) kesin görülür.
+            uyari.append(f"{ad}: bulut sunucularından gelen istekler engelli (normal tarayıcı dahil: "
+                         + ", ".join(f"{b}={k}" for b, k in kapali.items())
+                         + ") — gerçek AI botlarının durumu Cloudflare panelinden doğrulanmalı")
+        elif kapali:
+            sorun.append(f"{ad} sadece bot kimliğiyle engelleniyor: " + ", ".join(f"{b}={k}" for b, k in kapali.items()))
     up = s["urun_sayfasi"]
-    if up and "Product" not in up.get("jsonld", []):
+    if up and not veri_alcak.get("ürün sayfası"):
+        uyari.append("ürün sayfası okunamadığı için yapılandırılmış veri test EDİLEMEDİ")
+    elif up and "Product" not in up.get("jsonld", []):
         sorun.append("ürün sayfasında Product yapılandırılmış verisi yok")
-    if up and "Offer" not in up.get("jsonld", []) and "AggregateOffer" not in up.get("jsonld", []):
+    if up and veri_alcak.get("ürün sayfası") and "Offer" not in up.get("jsonld", []) \
+            and "AggregateOffer" not in up.get("jsonld", []):
         uyari.append("ürün sayfasında Offer (fiyat/stok) verisi yok")
     tum = set(s["ana_sayfa"].get("jsonld", [])) | set(up.get("jsonld", []) if up else [])
-    if not tum & {"Organization", "OnlineStore", "LocalBusiness"}:
+    if not any(veri_alcak.values()):
+        pass  # sayfalar okunamadı; şema kontrolleri atlandı
+    elif not tum & {"Organization", "OnlineStore", "LocalBusiness"}:
         uyari.append("Organization/OnlineStore verisi yok (marka kimliği)")
-    if not tum & {"MerchantReturnPolicy", "ShippingService", "OfferShippingDetails"}:
+    if any(veri_alcak.values()) and not tum & {"MerchantReturnPolicy", "ShippingService", "OfferShippingDetails"}:
         uyari.append("kargo/iade politikası yapılandırılmış verisi yok")
-    if not s["llms_txt"]:
+    if not s["llms_txt"] and s["robots_durum"] == 200:
         uyari.append("llms.txt yok (Google kullanmıyor; diğer AI servisleri için zararsız ek)")
     if not any(h["durum"] == 200 and h["adres_sayisi"] for h in s["site_haritasi"]):
-        sorun.append("site haritası açılmıyor veya boş")
-    if not s["site_haritalari"]:
+        (uyari if all(h["durum"] == 403 for h in s["site_haritasi"]) else sorun).append(
+            "site haritası bulut adresinden açılmadı" if all(h["durum"] == 403 for h in s["site_haritasi"])
+            else "site haritası açılmıyor veya boş")
+    if not s["site_haritalari"] and s["robots_durum"] == 200:
         uyari.append("robots.txt'te Sitemap satırı yok")
     s["sorunlar"], s["uyarilar"] = sorun, uyari
     return s
