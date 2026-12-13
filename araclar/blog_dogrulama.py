@@ -15,6 +15,7 @@ import sys
 import requests
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import blog_ad_duzelt  # noqa: E402
 import dagitim  # noqa: E402
 import ortak as o  # noqa: E402
 
@@ -32,20 +33,31 @@ def main() -> int:
         if marka.startswith("_") or not isinstance(bloglar, dict) or (a.marka and marka != a.marka):
             continue
         wp = bloglar.get("wordpress") or {}
-        kodlar = {k: v for k, v in (wp.get("dogrulama") or {}).items() if v}
-        if not kodlar:
+        if not wp.get("adres"):
             continue
+        kodlar = {k: v for k, v in (wp.get("dogrulama") or {}).items() if v}
         h = dagitim.hesap_getir(marka, "wordpress")
         bas = {"Authorization": f"Bearer {h['token']}"}
         mevcut = requests.get(f"{API}/{h['site']}/settings", headers=bas, timeout=60)
-        eski = (mevcut.json().get("settings") or {}).get("verification_services_codes") if mevcut.ok else None
-        print(f"{marka} {h['site']}: mevcut={json.dumps(eski, ensure_ascii=False)} yeni={kodlar}")
-        if a.deneme:
+        ayar = (mevcut.json().get("settings") or {}) if mevcut.ok else {}
+        eski = ayar.get("verification_services_codes")
+        govde: dict = {}
+        if kodlar:
+            yeni = dict(eski) if isinstance(eski, dict) else {}
+            yeni.update(kodlar)
+            if yeni != eski:
+                govde["verification_services_codes"] = yeni
+        # 11.12.2026 marka takası: blog sloganında (tagline) eski marka adı kaldıysa düzelt
+        slogan = ayar.get("blogdescription") or (mevcut.json().get("description") if mevcut.ok else "") or ""
+        if marka in blog_ad_duzelt.DEGISIM and slogan:
+            yeni_slogan, n = blog_ad_duzelt.degistir(marka, slogan)
+            if n:
+                govde["blogdescription"] = yeni_slogan
+        print(f"{marka} {h['site']}: doğrulama={json.dumps(eski, ensure_ascii=False)} slogan={slogan!r} → "
+              f"{json.dumps(govde, ensure_ascii=False)}")
+        if a.deneme or not govde:
             continue
-        yeni = dict(eski or {}) if isinstance(eski, dict) else {}
-        yeni.update(kodlar)
-        r = requests.post(f"{API}/{h['site']}/settings", headers=bas, timeout=60,
-                          json={"verification_services_codes": yeni})
+        r = requests.post(f"{API}/{h['site']}/settings", headers=bas, timeout=60, json=govde)
         sonuc = (r.json().get("updated") or {}) if r.ok else r.text[:300]
         print(f"  → {r.status_code} {json.dumps(sonuc, ensure_ascii=False)[:300]}")
         hata += 0 if r.ok else 1
