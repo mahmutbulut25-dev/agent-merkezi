@@ -36,3 +36,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-13 | REDDEDİLDİ: Karakter Rapunzel'e benziyor (telif riski), bulanık/kesik sahneler… | https://ambalajshop.ro/urun/32x32-cutie-pizza-happy-100-bucset-8E3ye | | |
 | 2026-12-13 | REDDEDİLDİ: Mevsim dışı Halloween kancası, yazı yüze/ürüne biniyor… | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-halloween-alba-mXSRC | | |
 | 2026-12-13 | REDDEDİLDİ: Sıcak kahve hikâyesi soğuk içecek kapağıyla tutarsız, doğrulanamayan sızdırmazlık iddiası… | https://ambalajshop.ro/urun/capac-transparent-pentru-pahare-8-12-oz-siguranta-maxima-ER13f | | |
+| 2026-12-13 | Livrezi pizza și cutiile nu se potrivesc? \| Cutie Pizza 32x32 cm #Shorts | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-3-model-alba-natur-2lV9T |  | https://youtube.com/shorts/yyH_0Pr_zrs |
