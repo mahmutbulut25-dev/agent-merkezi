@@ -33,3 +33,6 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-12 | Comenzile de pizza se strică pe drum? \| Cutie Pizza 32x32 cm #Shorts | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-iasi-alba-kraft-xm5F2 |  | https://youtube.com/shorts/OZ5Xn0akW9U |
 | 2026-12-12 | Cum prezinți cafeaua la pachet? \| Manson pentru Pahar 8 OZ / 12 OZ / 16 OZ #Shorts | https://ambalajshop.ro/urun/manson-carton-pentru-pahare-8-oz-protectie-termica-S1CUn |  | https://youtube.com/shorts/Acm4vOO8ehM |
 | 2026-12-12 | Cum pachetezi tortul pentru client? \| Cutii din Carton pentru Tort Urban #Shorts | https://ambalajshop.ro/urun/cutii-tort-20x20x125-cm-urban-carton-ondulat-m7jsY |  | https://youtube.com/shorts/L3p0iGDhQG8 |
+| 2026-12-13 | REDDEDİLDİ: Karakter Rapunzel'e benziyor (telif riski), bulanık/kesik sahneler… | https://ambalajshop.ro/urun/32x32-cutie-pizza-happy-100-bucset-8E3ye | | |
+| 2026-12-13 | REDDEDİLDİ: Mevsim dışı Halloween kancası, yazı yüze/ürüne biniyor… | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-halloween-alba-mXSRC | | |
+| 2026-12-13 | REDDEDİLDİ: Sıcak kahve hikâyesi soğuk içecek kapağıyla tutarsız, doğrulanamayan sızdırmazlık iddiası… | https://ambalajshop.ro/urun/capac-transparent-pentru-pahare-8-12-oz-siguranta-maxima-ER13f | | |
