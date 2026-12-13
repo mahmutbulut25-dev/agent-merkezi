@@ -223,8 +223,10 @@ def dogrula(e: dict) -> list[str]:
         if m:
             h.append(f"blog yazısında fiyat olmaz (patron kararı): '{m.group(0).strip()}'")
     else:
-        bloglari = {_host(b.get("adres", "")) for b in ((o.json_oku(o.KOK / "config" / "blog-agi.json", {}) or {})
-                                                     .get(marka) or {}).values() if isinstance(b, dict)} - {""}
+        agi = o.json_oku(o.KOK / "config" / "blog-agi.json", {}) or {}
+        bloglari = {_host(b.get("adres", "")) for b in (agi.get(marka) or {}).values() if isinstance(b, dict)} - {""}
+        # markanın yapay zekâ rehber sitesi (Cloudflare Pages) de kendi sitemiz sayılır
+        bloglari |= {_host(((agi.get("_rehber_siteleri") or {}).get(marka) or {}).get("adres", ""))} - {""}
         yabanci = [u for u in linkler if _host(u) and not _host(u).endswith(site) and _host(u) not in bloglari]
         if yabanci:
             h.append("sosyal paylaşımda sadece markanın kendi sitesine veya kendi bloglarına link olabilir: "

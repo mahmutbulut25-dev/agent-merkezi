@@ -98,6 +98,54 @@ def kisa(t: str, n: int = 220) -> str:
     return t if len(t) <= n else t[: t.rfind(" ", 0, n)] + "…"
 
 
+BLOG_KANALLARI = {"blogger", "wordpress", "tumblr"}
+INDEXNOW_ANAHTAR = "agentmerkezirehber2026ghid"  # herkese açık IndexNow doğrulama anahtarı (gizli değil; sitede /<anahtar>.txt)
+
+
+def blog_yazilari(marka: str) -> list[dict]:
+    """Markanın dış bloglarında yayınlanmış yazılar (hafiza/dagitim/yayinlar.jsonl) — en yeniler önce, tekrarsız."""
+    yol = o.HAFIZA / "dagitim" / "yayinlar.jsonl"
+    if not yol.exists():
+        return []
+    gorulen, out = set(), []
+    for satir in reversed(yol.read_text(encoding="utf-8").splitlines()):
+        try:
+            y = json.loads(satir)
+        except ValueError:
+            continue
+        url = str(y.get("url") or "")
+        if y.get("marka") != marka or y.get("kanal") not in BLOG_KANALLARI or not url.startswith("https://") or url in gorulen:
+            continue
+        gorulen.add(url)
+        out.append({"baslik": y.get("baslik", ""), "url": url, "ozet": kisa(y.get("ozet", ""), 200)})
+    return out
+
+
+def _kelimeler(t: str) -> set[str]:
+    return {w for w in re.findall(r"[a-z0-9]+", slug(t).replace("-", " ")) if len(w) > 3}
+
+
+def ilgili_yazilar(ad: str, liste: list[dict], yazilar: list[dict], n: int = 4) -> list[dict]:
+    """Kategori adı + ürün başlıklarıyla en çok kelime paylaşan blog yazıları."""
+    kat = _kelimeler(ad)
+    urun = set().union(*(_kelimeler(u["baslik"]) for u in liste[:40])) if liste else set()
+    puanli = []
+    for y in yazilar:
+        k = _kelimeler(y["baslik"])
+        p = 3 * len(k & kat) + len(k & urun)
+        if p >= 3:
+            puanli.append((p, y))
+    return [y for _, y in sorted(puanli, key=lambda x: -x[0])[:n]]
+
+
+def yazilar_html(yazilar: list[dict], baslik: str = "Ghiduri utile") -> str:
+    if not yazilar:
+        return ""
+    return (f"<h2>{e(baslik)}</h2><ul>" + "".join(
+        f"<li><a href=\"{e(y['url'])}\">{e(y['baslik'])}</a><div class=mic>{e(y['ozet'])}</div></li>" for y in yazilar)
+        + "</ul>")
+
+
 def olustur(marka: str, cikti: Path) -> dict:
     ayar = o.markalar_yukle()[marka]
     site = SITELER[marka]
@@ -115,6 +163,7 @@ def olustur(marka: str, cikti: Path) -> dict:
         import shutil
         shutil.rmtree(cikti)
     cikti.mkdir(parents=True, exist_ok=True)
+    yazilar = blog_yazilari(marka)
     adresler = [taban + "/"]
     llms_full = [f"# {site['baslik']} — {ayar['ad']}", "",
                  f"> Lista completă a produselor {ayar['ad']} ({site['tema']}), fără prețuri. "
@@ -132,7 +181,8 @@ def olustur(marka: str, cikti: Path) -> dict:
                  f"<a href=\"{e(ayar['site'])}\">{e(ayar['ad'])}</a>, cu variantele (dimensiuni, cantitate pe set) și "
                  f"detaliile din fișa fiecărui produs. Livrare în toată România.</p>"
                  f"<table><thead><tr><th>Produs</th><th>Variante</th><th>Detalii</th></tr></thead><tbody>"
-                 + "".join(satirlar) + "</tbody></table>")
+                 + "".join(satirlar) + "</tbody></table>"
+                 + yazilar_html(ilgili_yazilar(ad, liste, yazilar)))
         jsonld = {"@context": "https://schema.org", "@type": "ItemList", "name": ad, "numberOfItems": len(liste),
                   "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": u["link"], "name": u["baslik"]}
                                       for i, u in enumerate(liste[:100])]}
@@ -154,7 +204,8 @@ def olustur(marka: str, cikti: Path) -> dict:
     govde = (f"<h1>{e(site['baslik'])}</h1><p>Ghid practic pentru {e(site['tema'])}: {produs(toplam)} în "
              f"{len(sirali)} categorii, cu variantele și detaliile din catalogul "
              f"<a href=\"{e(ayar['site'])}\">{e(ayar['ad'])}</a>. Fiecare produs are legătură directă către pagina lui din "
-             f"magazin, unde găsești prețul și stocul actual.</p><h2>Categorii</h2><ul class=cat>{liste_html}</ul>")
+             f"magazin, unde găsești prețul și stocul actual.</p><h2>Categorii</h2><ul class=cat>{liste_html}</ul>"
+             + yazilar_html(yazilar[:12], "Ghiduri și sfaturi recente"))
     org = {"@context": "https://schema.org", "@type": "WebSite", "name": site["baslik"], "url": taban + "/",
            "publisher": {"@type": "Organization", "name": ayar["ad"], "url": ayar["site"]}}
     (cikti / "index.html").write_text(sayfa(f"{site['baslik']} | {ayar['ad']}",
@@ -168,11 +219,15 @@ def olustur(marka: str, cikti: Path) -> dict:
     llms = [f"# {site['baslik']} — {ayar['ad']}", "", f"> Ghid pentru {site['tema']}. Produsele se comandă pe "
             f"{ayar['site']} (livrare în toată România).", "", "## Categorii", ""]
     llms += [f"- [{ad}]({taban}/{slug(ad)}/): {produs(len(l))}" for ad, l in sirali]
+    if yazilar:
+        llms += ["", "## Ghiduri", ""] + [f"- [{y['baslik']}]({y['url']})" for y in yazilar[:30]]
     llms += ["", "## Optional", "", f"- [Lista completă a produselor]({taban}/llms-full.txt)"]
     (cikti / "llms.txt").write_text("\n".join(llms) + "\n", encoding="utf-8")
     (cikti / "llms-full.txt").write_text("\n".join(llms_full) + "\n", encoding="utf-8")
+    (cikti / f"{INDEXNOW_ANAHTAR}.txt").write_text(INDEXNOW_ANAHTAR, encoding="utf-8")
     (cikti / "_headers").write_text("/*\n  X-Robots-Tag: index, follow\n", encoding="utf-8")
-    return {"marka": marka, "adres": taban, "kategori": len(sirali), "urun": toplam, "sayfa": len(adresler)}
+    return {"marka": marka, "adres": taban, "kategori": len(sirali), "urun": toplam, "sayfa": len(adresler),
+            "blog_yazisi": len(yazilar), "adresler": adresler}
 
 
 def main() -> int:
@@ -181,6 +236,7 @@ def main() -> int:
     ap.add_argument("--cikti", default="rehber")
     a = ap.parse_args()
     s = olustur(a.marka, Path(a.cikti) / a.marka)
+    (Path(a.cikti) / f"{a.marka}-adresler.txt").write_text("\n".join(s.pop("adresler")) + "\n", encoding="utf-8")
     print(json.dumps(s, ensure_ascii=False))
     return 0
 

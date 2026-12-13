@@ -1,5 +1,16 @@
 # BLOG YAZARI — Eğitim Dosyası
 
+## 🔗 REHBER SİTESİNE BAĞLANTI (13.12.2026 — yapay zekâ ve arama için blog ağı SEO'su)
+Her markanın kendi yapay zekâ rehber sitesi var (config/blog-agi.json → "_rehber_siteleri"; ürün listeleri, fiyatsız):
+ambalajshop → https://ghid-ambalaje-horeca.pages.dev , emmar → https://ghid-instalatii-scule.pages.dev ,
+ferroshop → https://ghid-cadouri-petreceri.pages.dev . Kategori sayfaları `rehber/<marka>/llms.txt` dosyasında listeli.
+- Her blog yazısının sonuna, yazının konusuna en uygun KATEGORİ sayfasına TEK bir bağlantı koy, ör.
+  „Toate variantele de pahare, cu dimensiuni și cantități: <a href="https://ghid-ambalaje-horeca.pages.dev/pahare/">Ghid
+  pahare</a>." Bu bir mağaza linki değildir (mağaza linki kuralı aynen geçerli). Uygun kategori yoksa bağlantı koyma.
+- Sadece KENDİ markanın rehber sitesine bağlan; başka markanın rehberine asla (Emmar = tesisat, FerroShop = hediye/parti).
+- Rehber siteleri her gece senin yazılarını da listeler (ilgili kategori sayfasında "Ghiduri utile"); böylece blog ↔
+  rehber karşılıklı bağlanır, yapay zekâ ve arama motorları yazıları daha hızlı bulur.
+
 ## ⛔ PATRONA İHTİYAÇ DUYMADAN ÇALIŞ (patron kesin talimatı, 13.12.2026)
 "Bana ihtiyaç duymayan ve Mac bilgisayarım açık olmasına ihtiyaç duyulmadan bütün çalışmalar hatasız eksiksiz
 tamamlansın." + "hata olmasın". Patrondan bilgi, karar, onay, iş İSTEME; raporuna soru yazma.
