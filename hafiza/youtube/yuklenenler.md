@@ -38,3 +38,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-13 | REDDEDİLDİ: Sıcak kahve hikâyesi soğuk içecek kapağıyla tutarsız, doğrulanamayan sızdırmazlık iddiası… | https://ambalajshop.ro/urun/capac-transparent-pentru-pahare-8-12-oz-siguranta-maxima-ER13f | | |
 | 2026-12-13 | Livrezi pizza și cutiile nu se potrivesc? \| Cutie Pizza 32x32 cm #Shorts | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-3-model-alba-natur-2lV9T |  | https://youtube.com/shorts/yyH_0Pr_zrs |
 | 2026-12-13 | Ai capace pentru paharele de cafea? \| Capac Pahar #Shorts | https://ambalajshop.ro/urun/capac-pp-pentru-pahar-4-oz-alb-sigilare-eficienta-g6y3k |  | https://youtube.com/shorts/IT6STSQu844 |
+| 2026-12-13 | Cum duci rulada la client fără să se strice? \| Cutie tort desenată cu mâner, multicolor #Shorts | https://ambalajshop.ro/urun/cutie-tort-desenata-cu-maner-multicolor-hYfMD |  | https://youtube.com/shorts/xRyMKqdzhO0 |
