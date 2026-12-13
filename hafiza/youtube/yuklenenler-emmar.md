@@ -31,3 +31,4 @@
 | 2026-12-13 | Ai de lipit lemn și nu știi ce adeziv? \| Moment woodwaterproof adeziv lemn 250g #Shorts | https://emmar.ro/produs/moment-woodwaterproof-adeziv-lemn-250g-8336 |  | https://youtube.com/shorts/_ZLj4Y9DKIE |
 | 2026-12-13 | Cum prinzi colțarele fără să se miște? \| COLTAR ASAMBLARE 60*60*60*2.0 #Shorts | https://emmar.ro/produs/coltar-asamblare-60606020-5329 |  | https://youtube.com/shorts/LnFUZ8XMydY |
 | 2026-12-13 | Ai nevoie de un stut filetat pentru instalație? \| Stut filetat 2 x400mm #Shorts | https://emmar.ro/produs/stut-filetat-2-x400mm-6767 |  | https://youtube.com/shorts/flV0wZb-hFI |
+| 2026-12-13 | Ți s-a stricat bateria de la bideu? \| Baterie bideu CLASS #Shorts | https://emmar.ro/produs/baterie-bideu-class-7334 |  | https://youtube.com/shorts/RDg5FNiw6pY |
