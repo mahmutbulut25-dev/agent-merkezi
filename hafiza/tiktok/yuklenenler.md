@@ -19,3 +19,4 @@
 | 2026-12-13 | Cum duci rulada la client fără să se strice? \| Cutie tort desenată cu mâner, multicolor | https://ambalajshop.ro/urun/cutie-tort-desenata-cu-maner-multicolor-hYfMD | https://youtube.com/shorts/xRyMKqdzhO0 |
 | 2026-12-13 | Cum scoți în evidență meniul de Halloween? \| Cutie Pizza 32x32 cm | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-halloween-natur-100-bucset-CZzXO | https://youtube.com/shorts/uvlW4AnLK_A |
 | 2026-12-13 | Ți se termină paharele la cafea? \| Pahare Plastic Albe 160 Cc 1.6gr / 200 Cc 2.5gr 200 Cc | https://ambalajshop.ro/urun/pahare-pp-albe-160-ml-16-g-pentru-servicii-de-catering-rsmUC | https://youtube.com/shorts/aR8yGjxwVjE |
+| 2026-12-13 | Ți-au rămas prăjiturile fără ambalaj potrivit? | https://ambalajshop.ro/urun/cutie-tort-ovala-cu-maner-desenat-multicolor-ZHQUV | https://youtube.com/shorts/YpwaPXwOdGc |
