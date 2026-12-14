@@ -39,3 +39,4 @@
 | 2026-12-14 | Vrei miros de brad în casă? \| Ulei parfumat „Brad”, nr. 06 #Shorts | https://ferroshop.ro/urun/ulei-parfumat-brad-nr-06 |  | FB+IG: ✓ 1184519224108361 |
 | 2026-12-14 | Organizezi o petrecere acasă? \| Ghirlandă decorativă cu cercuri roz, albe și aurii #Shorts | https://ferroshop.ro/urun/ghirlanda-decorativa-cu-cercuri-roz-albe-si-aurii-o-5-cm-3-m-pachet-12-bucati |  | FB+IG: ✓ 1155741143621869 |
 | 2026-12-14 | Ai o petrecere și tortul arată simplu? \| Decorațiune rotundă pentru tort „La Multi Ani” #Shorts | https://ferroshop.ro/urun/decoratiune-pentru-tort-la-multi-ani-rotunda-din-pvc-cu-bucatele-decorative-roz-in-interior-20-cm-pachet-12-bucati |  | https://youtube.com/shorts/AKnfqIj7tmE |
+| 2026-12-14 | Bradul tău încă arată gol? \| Beteală pentru bradul de Crăciun, verde #Shorts | https://ferroshop.ro/urun/beteala-pentru-brad-verde-14-cm-2-m-pachet-10-bucati |  | https://youtube.com/shorts/WaGLs4on3VE |
