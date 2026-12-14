@@ -46,3 +46,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-14 | Servești cafea la pachet? \| Pahare din Carton, 4 oz , 3 Modele #Shorts | https://ambalajshop.ro/urun/pahar-din-carton-pentru-bauturi-calde-4-oz-alb-5r1Xm |  | https://youtube.com/shorts/asRP-sxaYd4 |
 | 2026-12-14 | Câte cutii de tort îți mai trebuie azi? \| Cutii din Carton pentru Tort cu Inserții Aurii #Shorts | https://ambalajshop.ro/urun/cutii-tort-12-cu-insertii-aurii-PkdvR |  | https://youtube.com/shorts/vbanji2v484 |
 | 2026-12-14 | Comenzile de iarnă arată prea banal? \| Cutie Pizza 32x32 cm #Shorts | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-craciun-alba-100-bucset-Gky6Z |  | https://youtube.com/shorts/IXcK54v07BM |
+| 2026-12-14 | Cafeaua la pachet, în ce pahar o servești? \| Pahare din Carton, 12 oz, 5 Modele #Shorts | https://ambalajshop.ro/urun/pahare-din-carton-pentru-bauturi-calde-12-oz-albe-5c2tm |  | https://youtube.com/shorts/efTQt2hCEAU |
