@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-14 08:30",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "brifing",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 18,
+  "rapor": "🟡 Brifing, 14 Aralık Pazartesi: 2 konu dikkat istiyor.\n\n⚠️ Sorunlar\n• SEO: ambalajshop.ro ve emmar.ro test sunucusundan gelen isteklerin hepsine 403 veriyor, ambalajshop'un robots.txt ve site haritası da. ferroshop.ro açık. Test yurt dışından yapıldığı için bu kesin engel kanıtı değil. Konu yazılımcı listesinde 1. sırada. PageSpeed ölçümü üst üste 3. pazartesi 429 hatasıyla yapılamadı.\n• Rakip Takip: Snick, Evopack, Romstal, Evamar, La Habibi ve BraziPremium 0 sayfa döndürdü, yani bu altısı izlenemiyor. Bir sonraki tarama salı 07:30'da, sonuç yine bozuksa raporda belirteceğim.\n\n✅ Onay bekleyen: 0. Kapı açık, sistem durdurulmamış.\n\nDün ve bu sabah yapılanlar\n• Site Sağlığı: 13.12 sabah ve akşam, 14.12 sabah kontrolleri temiz. Bütün siteler sağlıklı.\n• SEO: bugün Emmar (geçiş vanası) ve AmbalajShop (pasta kutusu ölçüleri) için 2 Tumblr rehberi yayınlandı, Telegram'a duyuruldu. Ferroshop şişe poşeti rehberi 288 kelime olduğu için (en az 300) reddedildi. Bir sonraki çalışmada düzeltilip yeniden sunulacak.\n• SEO: Emmar katalogunda 1\" ve 1-1/4\" vanaların barkodu aynı. Yazılımcı listesine eklendi.\n• Blog Yazarı: dün AmbalajShop Blogger'da pipet seçimi yazısı yayınlandı.\n• Sosyal Medya: dün pazar günü paylaşım takvimi olmadığı için taslak yok.\n• Video Üretici: gece Shorts işi dün ve bugün başlatıldı.\n\nBugünün planı\n• 08:45 Sosyal Medya günlük taslaklar\n• 09:00 Yönetici haftalık karne\n• 10:00 Blog AmbalajShop, 10:30 Emmar, 11:15 Ferroshop\n• 14:00 Blog AmbalajShop 2. yazı\n• 19:30 Site Sağlığı kontrolü\n• 03:00 Shorts (gece)",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
