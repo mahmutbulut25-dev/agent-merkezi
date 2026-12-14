@@ -40,3 +40,4 @@
 | 2026-12-14 | Presiunea apei din casă e instabilă? \| XX Presostat cu olandez #Shorts | https://emmar.ro/produs/xx-presostat-cu-olandez-5650 |  | FB+IG: ✓ 1479538267008236 |
 | 2026-12-14 | Iar ai uitat de udatul grădinii? \| Pistol pulverizare 5 moduri si flux reglabil PREMIUM #Shorts | https://emmar.ro/produs/pistol-pulverizare-5-moduri-si-flux-reglabil-premium-8892 |  | FB+IG: ✓ 2239753330750142 |
 | 2026-12-14 | Ai chiuveta lângă geam? \| Baterie bucatarie INOX pipa flexibila NEGRU #Shorts | https://emmar.ro/produs/baterie-bucatarie-inox-pipa-flexibila-negru-6750 |  | https://youtube.com/shorts/d9Wa4Ljl4uM |
+| 2026-12-14 | Ai de montat o baterie la perete? \| Baterie tip lebada doua intrari prindere perete Class #Shorts | https://emmar.ro/produs/baterie-tip-lebada-doua-intrari-prindere-perete-class-9111 |  | https://youtube.com/shorts/ofz9Vhc1a2I |
