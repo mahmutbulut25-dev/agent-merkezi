@@ -44,3 +44,4 @@
 | 2026-12-14 | Colectorul de la calorifere nu se potrivește? \| Distribuitor modular 1x16x2cai #Shorts | https://emmar.ro/produs/distribuitor-modular-1x16x2cai-9011 |  | https://youtube.com/shorts/ZTqBL03in8E |
 | 2026-12-14 | Calorifer nou, dar nu ai cum să-l prinzi? \| Consola radiator 12x330 #Shorts | https://emmar.ro/produs/consola-radiator-12x330-3285 |  | https://youtube.com/shorts/gkebLhX5gc4 |
 | 2026-12-14 | Presiunea apei din casă e instabilă? \| XX Presostat cu olandez #Shorts | https://emmar.ro/produs/xx-presostat-cu-olandez-5650 |  | https://youtube.com/shorts/irEbgIAaP5A |
+| 2026-12-14 | Iar ai uitat de udatul grădinii? \| Pistol pulverizare 5 moduri si flux reglabil PREMIUM #Shorts | https://emmar.ro/produs/pistol-pulverizare-5-moduri-si-flux-reglabil-premium-8892 |  | https://youtube.com/shorts/tJ9XDPDwi6A |
