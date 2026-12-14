@@ -3,6 +3,14 @@
 Not: WebSearch sonuçları Google'ın birebir sıralaması DEĞİL; "arama sonuçlarında görülen" olarak okunmalı.
 Not (30.11): arama aracı ABD'den arıyor → yabancı siteler (walmart, droppe, takeaware) şişiyor; Romanya'daki gerçek SERP farklı olabilir. Karar için GSC şart.
 
+## 2026-12-14 — "robinet trecere 1/2 fonta pret" (emmar)
+Görülen: ~16 sonucun 14'ü Hornbach ürün sayfası (Tiemme piulițe+fluture FI 1/2 ≈43,50 lei, FI-FE ≈47; Emmeti sferă+olandez ≈34,90; Giacomini, Veporit, Ferro sertar), 2 Trendyol. Hepsi pirinç küresel/kelebek; fontă ventilli geçiş vanası sayfası ve seçim rehberi YOK. Sayfa tipi: tekil ürün sayfası (Hornbach'ın "Caracteristici/Întrebări" bölümlü şablonu).
+Kazanmak için: (1) blog ağında "ventil mi küre mi + ölçü tablosu + FF/FE anlamı" rehberi (Tumblr 14.12 yayına verildi); (2) ürün sayfası zenginleştirme (taslak hazır, canlıya dokunulmaz → kayıt); (3) fiyatımız görülen rakip fiyatlarından düşük (1/2" 27,59 RON; rakipler doğrulanmadı) — fiyatı sadece ürün linkli kanalda kullan.
+
+## 2026-12-14 — "cutii tort carton pret 25 buc" (ambalajshop)
+Görülen: eMAG satıcı vitrinleri (25'li beyaz/saplı set ≈125–190 lei görüldü, doğrulanmadı; felie kutuları), Shein, Dedeman "cutii carton" kategorisi, deliciudeciocolata.ro, Action, Altex filtre, OLX. Niş ambalajcı veya ölçü→pasta tablosu olan sayfa YOK; GEO A9 ile aynı tablo.
+Kazanmak için: ölçü seçim tablosu (tort çapı → kutu) + yüksek pasta / dilim / "La Mulți Ani" seçenekleri — bloglarda (Tumblr 14.12) ve 25.11 kategori metninde. Urban 20×20 seti 42,00 RON/25 buc = görülen eMAG setlerinin altında (doğrulanmadı) → fiyat iddiası yazma.
+
 ## 2026-12-13 — "pret sifon pardoseala" (emmar)
 Görülen: Hornbach (Valrom sifon pardoseală Ø40/Ø50, H 80, grătar inox ≈52 lei, sayfa tarihi eski, doğrulanmadı) ×2, Altex sifon filtre sayfası (Kessel Ultraflat ≈232 lei). Niş tesisat mağazası/rehber yok. Rakip sayfalarında: marka (Valrom), Ø giriş/çıkış, yükseklik H, ızgara malzemesi başlıkta. Bizde: ~42 sifon ürünü (Sifon pardoseala 32 laterală 11,19 RON; 1-3 intrări H=80 inox modeller) ama başlıklarda Ø ve "ieșire" belirsiz, kategoriler bölünmüş. KAZANMAK İÇİN: tek "Sifoane și rigole" kategorisi + filtre (pardoseală / chiuvetă / lavoar / mașină de spălat / terasă) + başlık şablonu "Sifon de pardoseală Ø40, ieșire laterală, H 80 mm, grătar inox" + kategori altına 3 SSS; WP rehberine iç link (yayında). Fiyat avantajı muhtemel ama ürün eşleniği farklı (marka/ölçü) → kıyas yazma.
 

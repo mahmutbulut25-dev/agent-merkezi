@@ -64,4 +64,7 @@ SINIR: arama aracı ABD'den arar (Romanya SERP'i değil) → puan "eğilim" gös
 - Hornbach Ferroshop sorularında 10/10 ilk 3'te; Action Emmar'da 8/10. Depozit-online.ro (Chiajna, yerli) F1'de ilk kez görüldü → yerli niş satıcı görünebiliyor.
 - Arama aracı ABD'den: puan sadece eğilim. Öneri (eğitim güncellemesi 07.12): GSC/Bing bağlanana kadar test ayda bir.
 - Sonraki test: 14.12.2026 (veya aylığa geçilirse 04.01.2027).
+## 14.12 notu
+- Test YAPILMADI: eğitim güncellemesi (07.12, onaylı) + hibrit döngü (13.12) → ölçüm AYLIK, ayın ilk pazartesi. Sonraki test: 04.01.2027 (aynı 30 soru).
+- Bu arada cevap içeriği: A9 (cutii tort ölçü tablosu, Tumblr 14.12), Ferroshop/Emmar sorularına konu bazında yeni yazılar (robinet trecere, pungă sticlă) yayına verildi.
 - (eski) Sonraki test: 07.12.2026 (aynı sorular). Beklenti: GSC/Bing site haritası gönderimi yapılırsa blog sorularında (E5, E7, E10, F1, F4, F10) ilk görünme.

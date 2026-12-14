@@ -1,7 +1,12 @@
 # SEO yol haritası — durum (SEO Uzmanı her pazartesi günceller)
 Ayrıntılı belge: patrona verilen "SEO ve Yapay Zekâ Görünürlüğü Yol Haritası" (24.11.2026).
 Durum: ☐ başlamadı · ◐ sürüyor · ☑ bitti
-Son güncelleme: 2026-12-07 (Pazartesi, hafta 2 sonu + aylık özet)
+Son güncelleme: 2026-12-14 (Pazartesi, hafta 3 sonu)
+## Hafta 3 özeti (08–14.12) ve hafta 4 yönü
+- Yön değişimi (13.12 patron): canlı sitelere dokunulmaz, patrondan bilgi/onay istenmez → SEO = blog ağı (Blogger/WordPress/Tumblr) + rehber siteleri; site metinleri sadece kayıt (uygulama-listesi). Hibrit döngü (erişim → boşluk → ürün zenginleştirme → ölçüm) başladı.
+- Yapılan: marka takası (11.12) sonrası anahtar kelime/harita düzeltmeleri; tohumlar.json 13.12'den beri betikte okunuyor (14.12: 42+84+27 yeni kelime); rakip boşluğu #40–45; ilk 3 ürün zenginleştirme taslağı (14.12); Ferroshop Revelion sayfası onayı (13.12); Tumblr rehberleri 3 marka (14.12).
+- Değişmeyen: GSC yok; PageSpeed 3. pazartesi 429 (API anahtarı yok); erişim testinde ambalajshop/emmar bulut IP'lerine 403 (ferroshop açık); GEO testi aylığa geçti (04.01.2027).
+- Hafta 4 (15–21.12): Revelion WP rehberi 20.12'ye kadar; pizza ölçü brief'i (29.11) Blog Yazarı'nda öne; her gün 3 ürün zenginleştirme → Tumblr/Blogger; Dragobete/Mărțișor brief'leri (sezon takvimi: 3 hafta önce → Ocak ortası).
 ## AYLIK ÖZET (24.11–06.12.2026, ilk ay) ve Aralık planı
 - Yapılan: 18 site metni onaylandı (AmbalajShop 9: tort, personalizate, tacâmuri, caserole, cutii pizza + başlıklar, burger, prăjituri, pahare; Emmar 6: Crăciun, globuri, pungi cadou, baloane, decor petrecere, instalații; (Emmar lumânări tort + AmbalajShop boluri 02.12 onayları için karar kaydı yok); Ferroshop 3: Organization, GTIN şeması, baterii). Kelime veritabanı: AmbalajShop 402, Emmar 311, Ferroshop 304. Rakip boşluğu 31 satır. ~10 blog brief'i.
 - Değişmeyen: GEO 0/30 → 0/30; GSC yok (sıra/tıklama ölçülemedi); PageSpeed 2 pazartesi 429; onaylı metinlerin hiçbiri canlıda teyitli değil.

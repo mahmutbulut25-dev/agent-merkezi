@@ -123,8 +123,8 @@
 "pahare sampanie plastic": {
 "kelime": "pahare sampanie plastic",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-12-14",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -1380,8 +1380,8 @@
 "cutii tort ieftine": {
 "kelime": "cutii tort ieftine",
 "ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
+"son": "2026-12-14",
+"gorulme": 6,
 "niyet": [
 "satin_alma"
 ],
@@ -1469,8 +1469,8 @@
 "cutii pentru tort": {
 "kelime": "cutii pentru tort",
 "ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
+"son": "2026-12-14",
+"gorulme": 6,
 "niyet": [
 "genel"
 ],
@@ -1480,8 +1480,8 @@
 "cutii pentru tort jumbo": {
 "kelime": "cutii pentru tort jumbo",
 "ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
+"son": "2026-12-14",
+"gorulme": 6,
 "niyet": [
 "genel"
 ],
@@ -1667,8 +1667,8 @@
 "cutii pentru tort copii": {
 "kelime": "cutii pentru tort copii",
 "ilk": "2026-11-26",
-"son": "2026-11-28",
-"gorulme": 4,
+"son": "2026-12-14",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3554,8 +3554,8 @@
 "cutii pizza 32x32": {
 "kelime": "cutii pizza 32x32",
 "ilk": "2026-12-03",
-"son": "2026-12-06",
-"gorulme": 4,
+"son": "2026-12-14",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3653,8 +3653,8 @@
 "cutii pizza 32x32 personalizate": {
 "kelime": "cutii pizza 32x32 personalizate",
 "ilk": "2026-12-04",
-"son": "2026-12-12",
-"gorulme": 5,
+"son": "2026-12-14",
+"gorulme": 6,
 "niyet": [
 "ozel"
 ],
@@ -5014,6 +5014,468 @@
 "kelime": "caserole aluminiu cu capac",
 "ilk": "2026-12-13",
 "son": "2026-12-13",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare sampanie plastic jumbo": {
+"kelime": "pahare sampanie plastic jumbo",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare sampanie plastic pepco": {
+"kelime": "pahare sampanie plastic pepco",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare sampanie plastic auchan": {
+"kelime": "pahare sampanie plastic auchan",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare sampanie plastic metro": {
+"kelime": "pahare sampanie plastic metro",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare sampanie plastic selgros": {
+"kelime": "pahare sampanie plastic selgros",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare sampanie plastic carrefour": {
+"kelime": "pahare sampanie plastic carrefour",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare sampanie plastic kaufland": {
+"kelime": "pahare sampanie plastic kaufland",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare sampanie plastic chisinau": {
+"kelime": "pahare sampanie plastic chisinau",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare sampanie plastic dedeman": {
+"kelime": "pahare sampanie plastic dedeman",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare sampanie plastic ieftine": {
+"kelime": "pahare sampanie plastic ieftine",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare plastic pentru sampanie": {
+"kelime": "pahare plastic pentru sampanie",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare sampanie plastic personalizate": {
+"kelime": "pahare sampanie plastic personalizate",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"farfurii carton": {
+"kelime": "farfurii carton",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"farfurii carton jumbo": {
+"kelime": "farfurii carton jumbo",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"farfurii carton pepco": {
+"kelime": "farfurii carton pepco",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"farfurii carton metro": {
+"kelime": "farfurii carton metro",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"farfurii carton kaufland": {
+"kelime": "farfurii carton kaufland",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"farfurii carton lidl": {
+"kelime": "farfurii carton lidl",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"farfurii carton carrefour": {
+"kelime": "farfurii carton carrefour",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"farfurii carton personalizate": {
+"kelime": "farfurii carton personalizate",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"farfurii carton mari": {
+"kelime": "farfurii carton mari",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"farfurii carton colorate": {
+"kelime": "farfurii carton colorate",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"farfurii carton pret": {
+"kelime": "farfurii carton pret",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"farfurii carton gros": {
+"kelime": "farfurii carton gros",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"farfurii carton pentru prajituri": {
+"kelime": "farfurii carton pentru prajituri",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii tort": {
+"kelime": "cutii tort",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii tort copii": {
+"kelime": "cutii tort copii",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii tort inalte": {
+"kelime": "cutii tort inalte",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii tort gradinita": {
+"kelime": "cutii tort gradinita",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii tort copii jumbo": {
+"kelime": "cutii tort copii jumbo",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii tort dulciuri": {
+"kelime": "cutii tort dulciuri",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii tort 30/30": {
+"kelime": "cutii tort 30/30",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii tort cu fereastra": {
+"kelime": "cutii tort cu fereastra",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii tort carton": {
+"kelime": "cutii tort carton",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii tort pret": {
+"kelime": "cutii tort pret",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii pentru tort de dulciuri": {
+"kelime": "cutii pentru tort de dulciuri",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii pentru tort chisinau": {
+"kelime": "cutii pentru tort chisinau",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii pentru tort md": {
+"kelime": "cutii pentru tort md",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii pentru tort gradinita": {
+"kelime": "cutii pentru tort gradinita",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii pentru tort ieftine": {
+"kelime": "cutii pentru tort ieftine",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii pentru tort bento": {
+"kelime": "cutii pentru tort bento",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii pentru tort etajat": {
+"kelime": "cutii pentru tort etajat",
+"ilk": "2026-12-14",
+"son": "2026-12-14",
 "gorulme": 1,
 "niyet": [
 "genel"

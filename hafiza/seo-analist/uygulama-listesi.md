@@ -1,7 +1,8 @@
 # Uygulama listesi — onaylı ama sitede teyitsiz metinler (eğitim güncellemesi 07.12, onay c539759f)
 Kural: onaylı-uygulanmamış > 10 → yeni site metni onayı YOK (istisna: Noel sezon acili + pizza). Bu liste yazılımcıya gider.
 Teyit kaynağı: calisma/veri/uygulanan-onaylar.json (henüz YOK). Yazılımcı her uyguladığını tarihle buraya bildirsin → deney ölçümü o tarihten başlar.
-Son güncelleme: 2026-12-08 — onaylı 20 site metni, teyitli 0.
+Son güncelleme: 2026-12-14 — onaylı 21 site metni, teyitli 0. 13.12 patron: "canlı sitelere dokunma" → bu liste sadece KAYIT; içerik blog ağı/rehberlerde yayınlanır.
+14.12 erişim (ai_erisim): ambalajshop.ro + emmar.ro bulut IP'lerinden hâlâ 403 (Bingbot UA hariç), ambalajshop robots.txt + sitemap 403; ferroshop.ro tamamen açık. Not: test GitHub IP'sinden, gerçek botlar doğrulanmış IP'den gelir (24.11 canlı kontrol açık) → kesin engel kanıtı değil; T1 kayıtta 1. sırada kalır.
 
 ## 🔧 TEKNİK — HİBRİT SEO temeli (13.12.2026 teşhis; araclar/ai_erisim.py, her pazartesi yenilenir) — EN ÖNCE BUNLAR
 | sıra | iş | site | neden | teyit |
@@ -10,6 +11,8 @@ Son güncelleme: 2026-12-08 — onaylı 20 site metni, teyitli 0.
 | T2 | Ürün sayfası şablonuna "Caracteristici principale / Întrebări și răspunsuri" bölümleri (metinler: hafiza/seo-analist/urun-zenginlestirme/) | 3 site | ürün sayfaları ince (lacăt ≈37 kelime, cutie cartofi ≈75 kelime, SSS yok); Hornbach bu yapıyla PPR aramalarında önde | ☐ |
 | T3 | JSON-LD kontrol/ekle: Product + Offer (fiyat, stok) + BreadcrumbList; site geneli Organization/OnlineStore + MerchantReturnPolicy + ShippingService | ambalajshop.ro, emmar.ro (ferroshop'ta Product/Offer/Kargo VAR, iade politikası yok) | Google merchant listing + AI alışveriş cevapları; dışarıdan test edilemedi (403) | ☐ |
 | T4 | Bing Webmaster Tools: Search Console'dan içe aktar + 3 site haritası + IndexNow (ürün/fiyat değişince bildirim) | 3 site | ChatGPT araması Bing dizinini kullanır; Bing "AI Performance" raporu AI alıntılarını gösterir | ☐ |
+| T2a | Ürün zenginleştirme metinleri hazır (14.12): emmar-robinet-trecere-fonta.md, ambalajshop-cutii-tort-urban.md, ferroshop-punga-cadou-sticla.md | 3 site | aynı içerik Tumblr'da yayına verildi (14.12); canlı site 13.12 talimatıyla dokunulmaz → sadece kayıt | ☐ |
+| T6 | GTIN çakışması: emmar.ro/produs/robinet-de-trecere-fonta-1-14-2721 (1-1/4", ION-RS114) GTIN 6421000019290 = robinet-trecere-fonta-1-2720 (1") ile AYNI; başlık "1-1/4 1-1/4\"" tekrarlı | emmar | Merchant feed'de aynı GTIN iki ürün → ürün reddi/karışma riski | ☐ |
 | T5 | Search Console: SEO Uzmanı'na salt okuma erişimi (servis hesabı) → "Generative AI" raporu + sorgular | 3 site | ölçüm olmadan neyin işe yaradığı bilinmiyor | ☐ |
 
 ## Sıra (etki × aciliyet) — dosyalar: calisma/cikti/onaylar/<ad>.json (onay geçmişi: geri-bildirim.jsonl)

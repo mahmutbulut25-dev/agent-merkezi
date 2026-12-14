@@ -1,54 +1,54 @@
 {
   "aciklama": "SEO Uzmanı'nın yarın için önerdiği arama önerisi tohumları. 12.12.2026'dan beri araclar/seo_anahtar.py bu dosyayı OKUYOR: marka listesi en önde taranır (yazıldıktan sonra 3 gün geçerli), 'kullanma' listesi taranmaz. Her gün 'yazildi' tarihini güncelle. 11.12'den beri: emmar = tesisat/hırdavat, ferroshop = Noel/hediye/parti.",
-  "tarih_icin": "2026-12-14",
-  "yazildi": "2026-12-13",
+  "tarih_icin": "2026-12-15",
+  "yazildi": "2026-12-14",
   "ambalajshop": [
-    "pahare sampanie plastic",
-    "cutii pizza 32x32",
-    "farfurii carton",
-    "cutii tort"
+    "cutii pizza 40x40",
+    "caserole aluminiu",
+    "pahare carton cafea",
+    "cutii prajituri"
   ],
   "emmar": [
-    "baterie bucatarie",
-    "suruburi",
-    "teava cupru",
-    "robinet trecere"
+    "robinet sferic",
+    "racord flexibil",
+    "fitinguri alama",
+    "robinet gaz"
   ],
   "ferroshop": [
-    "coifuri petrecere",
-    "perdea franjuri",
-    "pungi cadou sticla",
-    "accesorii petrecere revelion"
+    "decoratiuni craciun",
+    "instalatii luminoase",
+    "perdea luminoasa",
+    "lumanari tort cifre"
   ],
   "kullanma": {
     "ambalajshop": [
+      "pahare sampanie plastic",
+      "cutii tort",
+      "farfurii carton",
+      "cutii pizza 32x32",
       "hartie pizza",
-      "cutie aluat pizza",
-      "pungi hartie",
-      "pungi cu logo",
-      "tacamuri unica folosinta",
-      "cutii pizza personalizate"
+      "cutie aluat pizza"
     ],
     "emmar": [
+      "baterie bucatarie",
+      "suruburi",
+      "teava cupru",
+      "robinet trecere",
       "sifon",
-      "robinet coltar",
-      "robinet",
-      "baterie sanitara",
-      "fitinguri",
       "teava ppr"
     ],
     "ferroshop": [
-      "pahare sampanie plastic",
+      "coifuri petrecere",
+      "perdea franjuri",
+      "pungi cadou sticla",
+      "accesorii petrecere revelion",
       "decoratiuni revelion",
-      "baloane revelion",
-      "decoratiuni masa craciun",
-      "ornamente brad",
-      "Pungi cadou"
+      "baloane revelion"
     ]
   },
   "neden": {
-    "ambalajshop": "13.12 hartie pizza/cutie aluat doydu; 'pahare sampanie plastic' talebi ferroshop tohumundan geldi ama ürün AmbalajShop'ta (Revelion); 32x32 pizza ölçü talebi + tort/farfurii sezon",
-    "emmar": "13.12 'sifon' 30+ yeni getirdi (tamam); 'dibluri' ve 'fiting alama' az getirdi; sırada mutfak bataryası, vida, bakır boru, geçiş vanası",
-    "ferroshop": "Revelion'a 18 gün; 13.12 revelion tohumları 19 yeni (mağaza adlı gürültü çok); ürünü olan parti aksesuarlarına geç"
+    "ambalajshop": "14.12 tort/farfurii/şampanya bardağı tükendi (mağaza adı gürültüsü çok); pizza önceliği 1 → 40x40 ölçü; caserole/pahare/prăjituri kalıcı B2B talep tazelemesi",
+    "emmar": "14.12 robinet trecere/baterie bucătărie işlendi, teava cupru ürünü yok; sırada küresel vana, esnek bağlantı (#30), pirinç fiting, gaz vanası (ürünler katalogda)",
+    "ferroshop": "Crăciun'a 11 gün: ışık ve dekor son talep dalgası; lumânări cifre kalıcı doğum günü talebi; 'perdea' tek başına ev perdesi gürültüsü getirdi → 'perdea luminoasa'"
   }
 }
