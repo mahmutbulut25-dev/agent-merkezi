@@ -58,3 +58,9 @@
 | 2026-12-13 | ambalajshop | https://youtube.com/shorts/uvlW4AnLK_A | ✓ 2947984928916231 | ✓ 18118244603270490 |
 | 2026-12-13 | ambalajshop | https://youtube.com/shorts/aR8yGjxwVjE | ✓ 1196538489467023 | ✓ 18345019987278767 |
 | 2026-12-13 | ambalajshop | https://youtube.com/shorts/YpwaPXwOdGc | ✓ 1839373810512305 | ✓ 17896579941685852 |
+| 2026-12-14 | emmar | emmar:https://emmar.ro/produs/baterie-bucatarie-inox-pipa-flexibila-negru-6750:2026-12-14 | ✓ 1667978654813625 | ✓ 18003082688831021 |
+| 2026-12-14 | emmar | emmar:https://emmar.ro/produs/baterie-tip-lebada-doua-intrari-prindere-perete-class-9111:2026-12-14 | ✓ 1758427065851053 | ✓ 18657426196051339 |
+| 2026-12-14 | emmar | emmar:https://emmar.ro/produs/distribuitor-modular-1x16x2cai-9011:2026-12-14 | ✓ 2581122582369846 | ✓ 18085668593341065 |
+| 2026-12-14 | emmar | emmar:https://emmar.ro/produs/consola-radiator-12x330-3285:2026-12-14 | ✓ 1696816248645993 | ✓ 18117581771143055 |
+| 2026-12-14 | emmar | emmar:https://emmar.ro/produs/xx-presostat-cu-olandez-5650:2026-12-14 | ✓ 1479538267008236 | ✓ 18132752845847896 |
+| 2026-12-14 | emmar | emmar:https://emmar.ro/produs/pistol-pulverizare-5-moduri-si-flux-reglabil-premium-8892:2026-12-14 | ✓ 2239753330750142 | ✓ 18135439912703077 |

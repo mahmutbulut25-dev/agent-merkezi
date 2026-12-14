@@ -33,3 +33,9 @@
 | 2026-12-13 | Ai nevoie de un stut filetat pentru instalație? \| Stut filetat 2 x400mm #Shorts | https://emmar.ro/produs/stut-filetat-2-x400mm-6767 |  | https://youtube.com/shorts/flV0wZb-hFI |
 | 2026-12-13 | Ți s-a stricat bateria de la bideu? \| Baterie bideu CLASS #Shorts | https://emmar.ro/produs/baterie-bideu-class-7334 |  | https://youtube.com/shorts/RDg5FNiw6pY |
 | 2026-12-13 | Hidroforul tău vibrează și face zgomot? \| Racord antivibrant pentru hidrofor 55cm FI-FE #Shorts | https://emmar.ro/produs/racord-antivibrant-pentru-hidrofor-3111 |  | https://youtube.com/shorts/eDL__c2nAAk |
+| 2026-12-14 | Ai chiuveta lângă geam? \| Baterie bucatarie INOX pipa flexibila NEGRU #Shorts | https://emmar.ro/produs/baterie-bucatarie-inox-pipa-flexibila-negru-6750 |  | FB+IG: ✓ 1667978654813625 |
+| 2026-12-14 | Ai de montat o baterie la perete? \| Baterie tip lebada doua intrari prindere perete Class #Shorts | https://emmar.ro/produs/baterie-tip-lebada-doua-intrari-prindere-perete-class-9111 |  | FB+IG: ✓ 1758427065851053 |
+| 2026-12-14 | Colectorul de la calorifere nu se potrivește? \| Distribuitor modular 1x16x2cai #Shorts | https://emmar.ro/produs/distribuitor-modular-1x16x2cai-9011 |  | FB+IG: ✓ 2581122582369846 |
+| 2026-12-14 | Calorifer nou, dar nu ai cum să-l prinzi? \| Consola radiator 12x330 #Shorts | https://emmar.ro/produs/consola-radiator-12x330-3285 |  | FB+IG: ✓ 1696816248645993 |
+| 2026-12-14 | Presiunea apei din casă e instabilă? \| XX Presostat cu olandez #Shorts | https://emmar.ro/produs/xx-presostat-cu-olandez-5650 |  | FB+IG: ✓ 1479538267008236 |
+| 2026-12-14 | Iar ai uitat de udatul grădinii? \| Pistol pulverizare 5 moduri si flux reglabil PREMIUM #Shorts | https://emmar.ro/produs/pistol-pulverizare-5-moduri-si-flux-reglabil-premium-8892 |  | FB+IG: ✓ 2239753330750142 |
