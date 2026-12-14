@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-14 09:01",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "haftalik-karne",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 23,
+  "rapor": "📊 Haftalık karne (8–14 Aralık): günlüklerde hatalı çalışma yok, 🟢 genel durum iyi.\n\n• Site Sağlığı: 13 çalışma, 13 başarılı. Sorun bildirmedi, siteler sağlıklı.\n• SEO Uzmanı (seviye 2): 7 çalışma, 7 başarılı. 2 onay kaydı, ikisi de onaylandı. ⚠️ ambalajshop.ro ve emmar.ro test sunucusundan gelen isteklere 403 veriyor. Test yurt dışından yapıldığı için bu kesin engel kanıtı değil, takip ediliyor.\n• Blog Yazarı: 22 çalışma, 22 başarılı. 5 yazı onaya sunuldu, 5'i de onaylandı.\n• Sosyal Medya: 7 çalışma, 7 başarılı. 13 taslağın 11'i onaylandı, 1'i reddedildi, 1'i Ürün Bilgi Bekçisi'nden geçemedi. Dün Emmar'daki \"Garanție 5 ani\" ifadesi düzeltildi.\n• Rakip Takip: 2 çalışma, 2 başarılı. ⚠️ Snick, Evopack, Romstal, Evamar, La Habibi izlenemiyor, hepsi 0 sayfa döndürdü. BraziPremium de bu hafta 0 çıktı.\n• Video Üretici: 3 gece tetiklemesi, emmar 06 YouTube'a yüklendi.\n• Yönetici: 8 çalışma, 8 başarılı.\n\nNotlar:\n• Bu çalışmada günlükleri tam okuyamadım, çünkü komut çalıştırma izni kapalıydı. Çalışma sayılarını dosya adlarından saydım. Onay sayıları geri bildirim dosyalarının son kayıtlarından geliyor ve kabaca doğru. Hatalı çalışma yok bilgisi günlüklerdeki \"basarili: false\" aramasından geliyor.\n• Şu an bekleyen onay yok.\n\nÖneriler:\n• Blog Yazarı son 5 taslağın 5'i onaylandı. Seviye 2'ye geçirmeyi düşünebilirsiniz. Karar sizde, ben değiştirmiyorum.\n• Rakip Takip'teki 0 sayfa sorunu tarayıcı tarafı engeli gibi görünüyor. Sonraki rakip raporunda yöntem değişikliği denenecek ve sonuç raporda yazılacak.\n• Sosyal Medya, Bekçi ve görsel denetimi sayesinde sorunlu taslakları onay beklemeden eliyor. Şimdilik değişiklik gerekmiyor.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
