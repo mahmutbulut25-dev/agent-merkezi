@@ -42,3 +42,4 @@
 | 2026-12-14 | Ai chiuveta lângă geam? \| Baterie bucatarie INOX pipa flexibila NEGRU #Shorts | https://emmar.ro/produs/baterie-bucatarie-inox-pipa-flexibila-negru-6750 |  | https://youtube.com/shorts/d9Wa4Ljl4uM |
 | 2026-12-14 | Ai de montat o baterie la perete? \| Baterie tip lebada doua intrari prindere perete Class #Shorts | https://emmar.ro/produs/baterie-tip-lebada-doua-intrari-prindere-perete-class-9111 |  | https://youtube.com/shorts/ofz9Vhc1a2I |
 | 2026-12-14 | Colectorul de la calorifere nu se potrivește? \| Distribuitor modular 1x16x2cai #Shorts | https://emmar.ro/produs/distribuitor-modular-1x16x2cai-9011 |  | https://youtube.com/shorts/ZTqBL03in8E |
+| 2026-12-14 | Calorifer nou, dar nu ai cum să-l prinzi? \| Consola radiator 12x330 #Shorts | https://emmar.ro/produs/consola-radiator-12x330-3285 |  | https://youtube.com/shorts/gkebLhX5gc4 |
