@@ -44,3 +44,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-13 | Ți-au rămas prăjiturile fără ambalaj potrivit? #Shorts | https://ambalajshop.ro/urun/cutie-tort-ovala-cu-maner-desenat-multicolor-ZHQUV |  | https://youtube.com/shorts/YpwaPXwOdGc |
 | 2026-12-14 | Ai comenzi de pizza de Crăciun? \| Cutie Pizza 32x32 cm #Shorts | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-craciun-natur-100-bucset-K6zlb |  | https://youtube.com/shorts/8YZxdmy8RwA |
 | 2026-12-14 | Servești cafea la pachet? \| Pahare din Carton, 4 oz , 3 Modele #Shorts | https://ambalajshop.ro/urun/pahar-din-carton-pentru-bauturi-calde-4-oz-alb-5r1Xm |  | https://youtube.com/shorts/asRP-sxaYd4 |
+| 2026-12-14 | Câte cutii de tort îți mai trebuie azi? \| Cutii din Carton pentru Tort cu Inserții Aurii #Shorts | https://ambalajshop.ro/urun/cutii-tort-12-cu-insertii-aurii-PkdvR |  | https://youtube.com/shorts/vbanji2v484 |
