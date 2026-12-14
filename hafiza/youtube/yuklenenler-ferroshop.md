@@ -42,3 +42,4 @@
 | 2026-12-14 | Bradul tău încă arată gol? \| Beteală pentru bradul de Crăciun, verde #Shorts | https://ferroshop.ro/urun/beteala-pentru-brad-verde-14-cm-2-m-pachet-10-bucati |  | https://youtube.com/shorts/WaGLs4on3VE |
 | 2026-12-14 | Baloanele tale arată cam simplu? \| Pene decorative pentru baloane și decor #Shorts | https://ferroshop.ro/urun/pene-decorative-pentru-baloane-si-decor-culori-asortate-pachet-12-bucati-12-pungi |  | https://youtube.com/shorts/OhahwGprVSY |
 | 2026-12-14 | Vrei miros de brad în casă? \| Ulei parfumat „Brad”, nr. 06 #Shorts | https://ferroshop.ro/urun/ulei-parfumat-brad-nr-06 |  | https://youtube.com/shorts/qYFTLHTqRk8 |
+| 2026-12-14 | Organizezi o petrecere acasă? \| Ghirlandă decorativă cu cercuri roz, albe și aurii #Shorts | https://ferroshop.ro/urun/ghirlanda-decorativa-cu-cercuri-roz-albe-si-aurii-o-5-cm-3-m-pachet-12-bucati |  | https://youtube.com/shorts/_fGNykeJGjs |
