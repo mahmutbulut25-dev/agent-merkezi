@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-14 11:22",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 376,
+  "rapor": "✅ Editörün işaretlediği 3 taslağı düzelttim. Yeni yazı yazmadım, çünkü bu tur yalnızca düzeltme turuydu. JSON'ları açıp çalıştırarak doğrulamadım (Bash izni yoktu), yalnızca metin düzenlemesi yaptım.\n\n**Emmar · Tumblr · dalgıç pompa**\n- Sondaki bölümdeki \"750 veya 900 W, 13–15 m³/h\" ifadesi tabloyla çelişiyordu. \"750 W (ST'siz) veya 900 W\" olarak düzelttim. 750 W ST modelinin 10,5 m³/h olduğunu da ekledim.\n- \"Debitul maxim 7,3\" yanlıştı. Artık \"400 W modelinin debisiyle (7,3 m³/h)\" yazıyor.\n- \"Cum alegi\" bölümünün ilk maddesini doğal Romenceyle yeniden yazdım.\n\n**FerroShop · Tumblr · şişe poşeti**\n- Giriş \"4 format\" diyordu. Artık \"formatlardan bazıları\" yazıyor. Tabloya 34,5×12,5×10 cm Noel poşetini ve 37×10×15,5 cm geometrik yatay poşeti ekledim.\n- Hatalı \"ölçü sırası\" cümlesini sildim. Yerine katalogdaki gerçek yazımı koydum: dikey poşetlerde yükseklik × genişlik × derinlik, yatay poşetlerde başlıkta 15,5×37×10, açıklamada 37×10×15,5.\n- \"Sap yok/belirsiz\" ifadesini yumuşattım: \"bazı modellerde fiş belirtmiyor\", bazılarında kırmızı sap var.\n- Genişlik aralığına 12,5 cm'yi, Noel örneğine de 34,5×12,5×10 cm modelini ekledim.\n\n**FerroShop · WordPress · evde Yılbaşı**\n- Balon tablosunu \"her 3–4 davetliye 1 balon\" kuralına uydurdum: 6 davetli için 2, 12 davetli için 3–4, 24 davetli için 6–8 balon. SSS'deki \"3–8\" ifadesini \"2–8\" yaptım.\n- Kaynaksız peçete cümlesini sildim.\n- Renk ifadesini netleştirdim: Happy New Year balonları siyah ve altın, gümüş yalnızca perde ve holografik şapkada. SSS'deki renk cevabını da aynı şekilde düzelttim.\n\nFiyat ve mağaza linki yok, site adı düz metin. Üç dosya `calisma/cikti/onaylar/` altında aynı adlarla duruyor. `taslaklar/` altındaki .html taslaklarına dokunmadım.",
+  "onaylar": [],
+  "eylemler": [
+    "Emmar · Tumblr · Flotörlü dalgıç pompa: 400, 750 veya 900 W? (düzeltildi) → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/835966874777993216 · Telegram duyurusu atlandı (günlük sınır)",
+    "FerroShop · Tumblr · Şişe hediye poşeti: yatay mı dikey mi? → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/835966875564457984 · Telegram'a duyuruldu https://t.me/ferroshop_ro/16",
+    "FerroShop · WordPress · Evde Yılbaşı partisi: dekor ve aksesuar listesi → WordPress.com (ferroshop): yayınlandı https://petreceresidecor.wordpress.com/2026/12/14/ce-iti-trebuie-pentru-o-petrecere-de-revelion-acasa-lista-de-decor-si-accesorii/ · Telegram'a duyuruldu https://t.me/ferroshop_ro/17"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
