@@ -48,3 +48,6 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-14 | Comenzile de iarnă arată prea banal? \| Cutie Pizza 32x32 cm #Shorts | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-craciun-alba-100-bucset-Gky6Z |  | https://youtube.com/shorts/IXcK54v07BM |
 | 2026-12-14 | Cafeaua la pachet, în ce pahar o servești? \| Pahare din Carton, 12 oz, 5 Modele #Shorts | https://ambalajshop.ro/urun/pahare-din-carton-pentru-bauturi-calde-12-oz-albe-5c2tm |  | https://youtube.com/shorts/efTQt2hCEAU |
 | 2026-12-14 | Cum duci tortul acasă fără stres? \| Cutii tort aurii cu mâner pentru ambalare profesională #Shorts | https://ambalajshop.ro/urun/cutii-tort-aurii-cu-maner-pentru-ambalare-profesionala-mfDMt |  | https://youtube.com/shorts/SuDyyzyWCcA |
+| 2026-12-14 | REDDEDİLDİ: Kanca sahnesinde (0-4 sn) 'Ai nevoie de' başlığı, üstteki 'AmbalajShop… | https://ambalajshop.ro/urun/pahare-din-carton-pentru-bauturi-calde-capacitate-7-oz-albe-Ea7up | | |
+| 2026-12-14 | REDDEDİLDİ: Kanca sahnesinde (0.4–3.4 sn) sağ üstteki 'AmbalajShop.ro' filigranı '… | https://ambalajshop.ro/urun/pahare-din-carton-pentru-bauturi-calde-capacitate-8-oz-albe-xwVle | | |
+| 2026-12-14 | REDDEDİLDİ: Kanca yazısı (0-3.4 sn) karakterin yüzü ve saçının üstüne biniyor. 'sp… | https://ambalajshop.ro/urun/cutii-felie-tort-30x30-cm-100-buc-LgMwO | | |
