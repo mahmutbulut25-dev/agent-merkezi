@@ -31,3 +31,4 @@ Panolar: "Cutii pizza și ambalaje pentru pizzerii", "Ambalaje pentru cofetării
 | 2026-12-13 | 🎬 Ți-au rămas prăjiturile fără ambalaj potrivit? | https://ambalajshop.ro/urun/cutie-tort-ovala-cu-maner-desenat-multicolor-ZHQUV | Shorts videosu (video pin, AI etiketli) | Cofetării |
 | 2026-12-14 | 🎬 Ai comenzi de pizza de Crăciun? Cutie Pizza 32x32 cm | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-craciun-natur-100-bucset-K6zlb | Shorts videosu (video pin, AI etiketli) | Cutii pizza |
 | 2026-12-14 | 🎬 Servești cafea la pachet? Pahare din Carton, 4 oz , 3 Modele | https://ambalajshop.ro/urun/pahar-din-carton-pentru-bauturi-calde-4-oz-alb-5r1Xm | Shorts videosu (video pin, AI etiketli) | Take-away |
+| 2026-12-14 | 🎬 Câte cutii de tort îți mai trebuie azi? Cutii din Carton pentru Tort cu Inserții Aurii | https://ambalajshop.ro/urun/cutii-tort-12-cu-insertii-aurii-PkdvR | Shorts videosu (video pin, AI etiketli) | Cofetării |
