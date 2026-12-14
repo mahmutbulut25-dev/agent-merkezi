@@ -69,3 +69,4 @@
 | 2026-12-14 | ferroshop | ferroshop:https://ferroshop.ro/urun/pene-decorative-pentru-baloane-si-decor-culori-asortate-pachet-12-bucati-12-pungi:2026-12-14 | ✓ 3109401069407266 | ✓ 18125808868740453 |
 | 2026-12-14 | ferroshop | ferroshop:https://ferroshop.ro/urun/ulei-parfumat-brad-nr-06:2026-12-14 | ✓ 1184519224108361 | ✓ 17963427774015230 |
 | 2026-12-14 | ferroshop | ferroshop:https://ferroshop.ro/urun/ghirlanda-decorativa-cu-cercuri-roz-albe-si-aurii-o-5-cm-3-m-pachet-12-bucati:2026-12-14 | ✓ 1155741143621869 | ✓ 18159249175525851 |
+| 2026-12-14 | ambalajshop | https://youtube.com/shorts/8YZxdmy8RwA | ✓ 29289490854079051 | ✓ 17924855940461632 |
