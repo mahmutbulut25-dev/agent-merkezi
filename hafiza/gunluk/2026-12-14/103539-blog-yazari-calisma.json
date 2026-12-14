@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-14 10:35",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 269,
+  "rapor": "✅ Emmar Blogger mutfak bataryası yazısını düzelttim. Editörün iki uyarısı da giderildi.\n\n- Tablodaki lebădă satırı \"în general fixă\" oldu. Tablonun altına bir cümle ekledim: ayrım modele göre değişiyor, çoğu lebădă sabit boyunlu, istisna EL-B608 (esnek boyunlu lebădă).\n- SSS'deki \"Lebăda are forma fixă\" cümlesini \"în general fixă; excepția EL-B608\" diye değiştirdim. Okura esnek boyun için ürün fişine bakmasını da söylüyor.\n- Fiyat, mağaza linki ve site adı düz metin kuralları bozulmadı. Kelime sayısı yaklaşık 1200'den biraz yukarı, uzunluk sınırının üstünde.\n- Düzeltmeyi onay JSON'unda (`calisma/cikti/onaylar/emmar-blogger-baterie-bucatarie.json`) ve taslak HTML'inde yaptım. Başka dosyaya dokunmadım.\n- Bash izni verilmedi. Bu yüzden JSON'un geçerliliğini ayrıca çalıştırıp doğrulayamadım. Düzenlemeleri JSON kaçış kurallarına uygun yaptım (`\\n` ve tırnaklar).",
+  "onaylar": [],
+  "eylemler": [
+    "Emmar · Blogger · Mutfak bataryası: esnek, kuğu veya uzun lüle? → Blogger (emmar): yayınlandı https://ghid-instalatii.blogspot.com/2026/12/baterie-de-bucatarie-cu-pipa-flexibila.html · Telegram'a duyuruldu https://t.me/emmar_ro/15"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": [
+    "Emmar · Tumblr · Flotörlü dalgıç pompa: 400, 750 veya 900 W? → patrona sorulmadı, duzeltilecek/ klasörüne kondu"
+  ]
+}
