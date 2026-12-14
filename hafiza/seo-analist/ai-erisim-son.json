@@ -70,18 +70,12 @@
     "alt_harita": false
    }
   ],
-  "sorunlar": [
-   "ana sayfa bot kimliğiyle açılmadı: Tarayıcı=403, Googlebot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403",
-   "ürün sayfası bot kimliğiyle açılmadı: Tarayıcı=403, Googlebot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403",
-   "ürün sayfasında Product yapılandırılmış verisi yok",
-   "site haritası açılmıyor veya boş"
-  ],
+  "sorunlar": [],
   "uyarilar": [
-   "ürün sayfasında Offer (fiyat/stok) verisi yok",
-   "Organization/OnlineStore verisi yok (marka kimliği)",
-   "kargo/iade politikası yapılandırılmış verisi yok",
-   "llms.txt yok (Google kullanmıyor; diğer AI servisleri için zararsız ek)",
-   "robots.txt'te Sitemap satırı yok"
+   "ana sayfa: bulut sunucularından gelen istekler engelli (normal tarayıcı dahil: Tarayıcı=403, Googlebot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403) — gerçek AI botlarının durumu Cloudflare panelinden doğrulanmalı",
+   "ürün sayfası: bulut sunucularından gelen istekler engelli (normal tarayıcı dahil: Tarayıcı=403, Googlebot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403) — gerçek AI botlarının durumu Cloudflare panelinden doğrulanmalı",
+   "ürün sayfası okunamadığı için yapılandırılmış veri test EDİLEMEDİ",
+   "site haritası bulut adresinden açılmadı"
   ]
  },
  {
@@ -169,19 +163,15 @@
    {
     "adres": "https://emmar.ro/sitemap.xml",
     "durum": 200,
-    "adres_sayisi": 2622,
+    "adres_sayisi": 2627,
     "alt_harita": false
    }
   ],
-  "sorunlar": [
-   "ana sayfa bot kimliğiyle açılmadı: Tarayıcı=403, Googlebot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403",
-   "ürün sayfası bot kimliğiyle açılmadı: Tarayıcı=403, Googlebot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403",
-   "ürün sayfasında Product yapılandırılmış verisi yok"
-  ],
+  "sorunlar": [],
   "uyarilar": [
-   "ürün sayfasında Offer (fiyat/stok) verisi yok",
-   "Organization/OnlineStore verisi yok (marka kimliği)",
-   "kargo/iade politikası yapılandırılmış verisi yok",
+   "ana sayfa: bulut sunucularından gelen istekler engelli (normal tarayıcı dahil: Tarayıcı=403, Googlebot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403) — gerçek AI botlarının durumu Cloudflare panelinden doğrulanmalı",
+   "ürün sayfası: bulut sunucularından gelen istekler engelli (normal tarayıcı dahil: Tarayıcı=403, Googlebot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403) — gerçek AI botlarının durumu Cloudflare panelinden doğrulanmalı",
+   "ürün sayfası okunamadığı için yapılandırılmış veri test EDİLEMEDİ",
    "llms.txt yok (Google kullanmıyor; diğer AI servisleri için zararsız ek)"
   ]
  },

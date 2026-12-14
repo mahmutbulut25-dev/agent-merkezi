@@ -9,7 +9,7 @@
     "ana_sayfa": {
       "Googlebot": 200,
       "Bingbot": 200,
-      "OAI-SearchBot": 200,
+      "OAI-SearchBot": 429,
       "GPTBot": 200,
       "PerplexityBot": 200,
       "ClaudeBot": 200
@@ -18,9 +18,11 @@
     "site_haritasi": {
       "adres": "https://ghidulambalajelor.blogspot.com/sitemap.xml",
       "durum": 200,
-      "adres_sayisi": 12
+      "adres_sayisi": 13
     },
-    "sorunlar": [],
+    "sorunlar": [
+      "açılmıyor: OAI-SearchBot=429"
+    ],
     "marka": "ambalajshop",
     "kanal": "blogger"
   },
@@ -95,16 +97,18 @@
       "Bingbot": 200,
       "OAI-SearchBot": 200,
       "GPTBot": 200,
-      "PerplexityBot": 200,
-      "ClaudeBot": 200
+      "PerplexityBot": 429,
+      "ClaudeBot": 429
     },
     "noindex": false,
     "site_haritasi": {
       "adres": "https://ghid-instalatii.blogspot.com/sitemap.xml",
       "durum": 200,
-      "adres_sayisi": 10
+      "adres_sayisi": 11
     },
-    "sorunlar": [],
+    "sorunlar": [
+      "açılmıyor: PerplexityBot=429, ClaudeBot=429"
+    ],
     "marka": "emmar",
     "kanal": "blogger"
   },
@@ -136,9 +140,16 @@
   },
   {
     "adres": "https://sfatul-instalatorului.tumblr.com",
-    "robots_durum": 429,
-    "engellenen_botlar": [],
-    "site_haritalari": [],
+    "robots_durum": 200,
+    "engellenen_botlar": [
+      "claudebot",
+      "google-extended",
+      "ccbot",
+      "applebot-extended"
+    ],
+    "site_haritalari": [
+      "https://sfatul-instalatorului.tumblr.com/sitemap.xml"
+    ],
     "ana_sayfa": {
       "Googlebot": 403,
       "Bingbot": 403,
@@ -154,6 +165,7 @@
       "adres_sayisi": 1
     },
     "sorunlar": [
+      "robots.txt engelliyor: claudebot, google-extended, ccbot, applebot-extended",
       "açılmıyor: Googlebot=403, Bingbot=403, OAI-SearchBot=429, GPTBot=406, PerplexityBot=403, ClaudeBot=403"
     ],
     "marka": "emmar",
@@ -169,9 +181,9 @@
     "ana_sayfa": {
       "Googlebot": 200,
       "Bingbot": 200,
-      "OAI-SearchBot": 200,
+      "OAI-SearchBot": 429,
       "GPTBot": 200,
-      "PerplexityBot": 200,
+      "PerplexityBot": 429,
       "ClaudeBot": 200
     },
     "noindex": false,
@@ -180,7 +192,9 @@
       "durum": 200,
       "adres_sayisi": 11
     },
-    "sorunlar": [],
+    "sorunlar": [
+      "açılmıyor: OAI-SearchBot=429, PerplexityBot=429"
+    ],
     "marka": "ferroshop",
     "kanal": "blogger"
   },
