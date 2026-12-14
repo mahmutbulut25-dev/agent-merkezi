@@ -64,3 +64,8 @@
 | 2026-12-14 | emmar | emmar:https://emmar.ro/produs/consola-radiator-12x330-3285:2026-12-14 | ✓ 1696816248645993 | ✓ 18117581771143055 |
 | 2026-12-14 | emmar | emmar:https://emmar.ro/produs/xx-presostat-cu-olandez-5650:2026-12-14 | ✓ 1479538267008236 | ✓ 18132752845847896 |
 | 2026-12-14 | emmar | emmar:https://emmar.ro/produs/pistol-pulverizare-5-moduri-si-flux-reglabil-premium-8892:2026-12-14 | ✓ 2239753330750142 | ✓ 18135439912703077 |
+| 2026-12-14 | ferroshop | ferroshop:https://ferroshop.ro/urun/decoratiune-pentru-tort-la-multi-ani-rotunda-din-pvc-cu-bucatele-decorative-roz-in-interior-20-cm-pachet-12-bucati:2026-12-14 | ✓ 1143788058649895 | ✓ 18149422009582119 |
+| 2026-12-14 | ferroshop | ferroshop:https://ferroshop.ro/urun/beteala-pentru-brad-verde-14-cm-2-m-pachet-10-bucati:2026-12-14 | ✓ 2626580947821341 | ✓ 18102964880393596 |
+| 2026-12-14 | ferroshop | ferroshop:https://ferroshop.ro/urun/pene-decorative-pentru-baloane-si-decor-culori-asortate-pachet-12-bucati-12-pungi:2026-12-14 | ✓ 3109401069407266 | ✓ 18125808868740453 |
+| 2026-12-14 | ferroshop | ferroshop:https://ferroshop.ro/urun/ulei-parfumat-brad-nr-06:2026-12-14 | ✓ 1184519224108361 | ✓ 17963427774015230 |
+| 2026-12-14 | ferroshop | ferroshop:https://ferroshop.ro/urun/ghirlanda-decorativa-cu-cercuri-roz-albe-si-aurii-o-5-cm-3-m-pachet-12-bucati:2026-12-14 | ✓ 1155741143621869 | ✓ 18159249175525851 |
