@@ -56,3 +56,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-15 | REDDEDİLDİ: 2. sahnede (4.9-9.4 sn) kutu kalp şeklinde bozulmuş ve gerçek ürüne benzemiyor. … | https://ambalajshop.ro/urun/cutii-tort-aurii-ovale-pentru-cofetarii-si-evenimente-UodfX | | |
 | 2026-12-15 | REDDEDİLDİ: 0.4 sn karesinde kanca yazısı yarım ve arkasında silik 'turi' kalıntısı görünüyo… | https://ambalajshop.ro/urun/cutie-tort-negru-cu-maner-32x32-cm-Q3mGL | | |
 | 2026-12-15 | Ai livrări de pizza în fiecare seară? \| Cutie Pizza 32x32 cm #Shorts | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-sibiu-alba-kraft-100-buc-set-3IUb4 |  | https://youtube.com/shorts/gZu57fnbleo |
+| 2026-12-15 | Cum servești cafeaua la pachet? \| Pahare din Carton cu Perete Dublu, 3 Dimensiuni #Shorts | https://ambalajshop.ro/urun/pahar-carton-perete-dublu-8-oz-design-coffee-time-cOXBS |  | https://youtube.com/shorts/VRlHOJVOUmk |
