@@ -51,3 +51,4 @@
 | 2026-12-15 | Ai nevoie de baterie pentru cadă? \| Baterie cada pipa lunga mobila cu furtun dus Class #Shorts | https://emmar.ro/produs/baterie-cada-pipa-lunga-mobila-cu-furtun-dus-class-9099 |  | FB+IG: ✓ 1675162197393808 |
 | 2026-12-15 | Colectorul de la încălzire ți-a dat bătăi de cap? #Shorts | https://emmar.ro/produs/set-distribuitor-inox-cu-debitmetre-1-6-cai-6796 |  | FB+IG: ✓ 1606219024873342 |
 | 2026-12-15 | Calcar în boilerul clientului? \| Rezerve polifosfat #Shorts | https://emmar.ro/produs/rezerve-polifosfat-set-6-bucati-6241 |  | FB+IG: ✓ 1626005995966348 |
+| 2026-12-15 | Ai de lipit o bucată de lemn? \| Moment woodexpress adeziv rapid lemn 250g #Shorts | https://emmar.ro/produs/moment-woodexpress-adeziv-rapid-lemn-250g-8338 |  | https://youtube.com/shorts/BAwOvy9tRio |
