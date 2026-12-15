@@ -56,3 +56,4 @@
 | 2026-12-15 | Cauți o rigolă pentru duș? \| Rigola din inox CLASSIC GRAY 700x70 #Shorts | https://emmar.ro/produs/rigola-din-inox-classic-gray-700x70-8095 |  | https://youtube.com/shorts/kTZtdsn23b4 |
 | 2026-12-15 | Ai nevoie de baterie pentru cadă? \| Baterie cada pipa lunga mobila cu furtun dus Class #Shorts | https://emmar.ro/produs/baterie-cada-pipa-lunga-mobila-cu-furtun-dus-class-9099 |  | https://youtube.com/shorts/ye3Jx2jplnA |
 | 2026-12-15 | Colectorul de la încălzire ți-a dat bătăi de cap? #Shorts | https://emmar.ro/produs/set-distribuitor-inox-cu-debitmetre-1-6-cai-6796 |  | https://youtube.com/shorts/_LlsvGkxto8 |
+| 2026-12-15 | Calcar în boilerul clientului? \| Rezerve polifosfat #Shorts | https://emmar.ro/produs/rezerve-polifosfat-set-6-bucati-6241 |  | https://youtube.com/shorts/Vov-R_sEGcU |
