@@ -31,3 +31,4 @@
 | 2026-12-15 | Ruladele tale ajung întregi la client? \| Cutii pentru tort aurii cu mâner | https://ambalajshop.ro/urun/cutii-tort-aurii-cu-maner-32x32-cm-IvCtx | https://youtube.com/shorts/lzI7aLuVJ1Y |
 | 2026-12-15 | Livrările de pizza ajung cu cutia moale? \| Cutii Pizza Personalizate | https://ambalajshop.ro/urun/cutii-pizza-personalizate-FhsfO | https://youtube.com/shorts/1xbhkqOjmQI |
 | 2026-12-15 | Cafelele la pachet ajung acasă răsturnate? \| Suport Cofrag pentru 2 / 4 Pahare | https://ambalajshop.ro/urun/suport-din-cofraj-pentru-2-pahare-solutie-stabila-de-prezentare-52iP8 | https://youtube.com/shorts/WyA2DWLCaBo |
+| 2026-12-15 | Prăjiturile ajung strivite la client? \| Cutii Tort Black Square | https://ambalajshop.ro/urun/cutie-tort-neagra-patrata-pentru-cofetarii-MtToO | https://youtube.com/shorts/C_fNgCHuZ0M |
