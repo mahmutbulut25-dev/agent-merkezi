@@ -75,3 +75,9 @@
 | 2026-12-14 | ambalajshop | https://youtube.com/shorts/IXcK54v07BM | ✓ 1846975593239100 | ✓ 18134581495847239 |
 | 2026-12-14 | ambalajshop | https://youtube.com/shorts/efTQt2hCEAU | ✓ 1476255042241110 | ✓ 18664949041036201 |
 | 2026-12-14 | ambalajshop | https://youtube.com/shorts/SuDyyzyWCcA | ✓ 1758341795704813 | ✓ 18036041576858827 |
+| 2026-12-15 | emmar | emmar:https://emmar.ro/produs/moment-woodexpress-adeziv-rapid-lemn-250g-8338:2026-12-15 | ✓ 1059788843825995 | ✓ 18110260523198003 |
+| 2026-12-15 | emmar | emmar:https://emmar.ro/produs/role-porti-culisante-t-45mm-4453:2026-12-15 | ✓ 2254361288761158 | ✓ 17980469391186704 |
+| 2026-12-15 | emmar | emmar:https://emmar.ro/produs/rigola-din-inox-classic-gray-700x70-8095:2026-12-15 | ✓ 1636034788207570 | ✓ 18362161108173108 |
+| 2026-12-15 | emmar | emmar:https://emmar.ro/produs/baterie-cada-pipa-lunga-mobila-cu-furtun-dus-class-9099:2026-12-15 | ✓ 1675162197393808 | ✓ 18141459295806071 |
+| 2026-12-15 | emmar | emmar:https://emmar.ro/produs/set-distribuitor-inox-cu-debitmetre-1-6-cai-6796:2026-12-15 | ✓ 1606219024873342 | ✓ 18035472269688564 |
+| 2026-12-15 | emmar | emmar:https://emmar.ro/produs/rezerve-polifosfat-set-6-bucati-6241:2026-12-15 | ✓ 1626005995966348 | ✓ 17949032184087843 |

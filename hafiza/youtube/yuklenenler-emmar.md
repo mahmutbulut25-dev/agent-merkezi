@@ -45,3 +45,9 @@
 | 2026-12-14 | Calorifer nou, dar nu ai cum să-l prinzi? \| Consola radiator 12x330 #Shorts | https://emmar.ro/produs/consola-radiator-12x330-3285 |  | https://youtube.com/shorts/gkebLhX5gc4 |
 | 2026-12-14 | Presiunea apei din casă e instabilă? \| XX Presostat cu olandez #Shorts | https://emmar.ro/produs/xx-presostat-cu-olandez-5650 |  | https://youtube.com/shorts/irEbgIAaP5A |
 | 2026-12-14 | Iar ai uitat de udatul grădinii? \| Pistol pulverizare 5 moduri si flux reglabil PREMIUM #Shorts | https://emmar.ro/produs/pistol-pulverizare-5-moduri-si-flux-reglabil-premium-8892 |  | https://youtube.com/shorts/tJ9XDPDwi6A |
+| 2026-12-15 | Ai de lipit o bucată de lemn? \| Moment woodexpress adeziv rapid lemn 250g #Shorts | https://emmar.ro/produs/moment-woodexpress-adeziv-rapid-lemn-250g-8338 |  | FB+IG: ✓ 1059788843825995 |
+| 2026-12-15 | Poarta culisantă nu mai merge bine? \| Role porti culisante T 45mm #Shorts | https://emmar.ro/produs/role-porti-culisante-t-45mm-4453 |  | FB+IG: ✓ 2254361288761158 |
+| 2026-12-15 | Cauți o rigolă pentru duș? \| Rigola din inox CLASSIC GRAY 700x70 #Shorts | https://emmar.ro/produs/rigola-din-inox-classic-gray-700x70-8095 |  | FB+IG: ✓ 1636034788207570 |
+| 2026-12-15 | Ai nevoie de baterie pentru cadă? \| Baterie cada pipa lunga mobila cu furtun dus Class #Shorts | https://emmar.ro/produs/baterie-cada-pipa-lunga-mobila-cu-furtun-dus-class-9099 |  | FB+IG: ✓ 1675162197393808 |
+| 2026-12-15 | Colectorul de la încălzire ți-a dat bătăi de cap? #Shorts | https://emmar.ro/produs/set-distribuitor-inox-cu-debitmetre-1-6-cai-6796 |  | FB+IG: ✓ 1606219024873342 |
+| 2026-12-15 | Calcar în boilerul clientului? \| Rezerve polifosfat #Shorts | https://emmar.ro/produs/rezerve-polifosfat-set-6-bucati-6241 |  | FB+IG: ✓ 1626005995966348 |
