@@ -51,3 +51,4 @@
 | 2026-12-15 | Ai nevoie de pixuri pentru birou? \| Pix negru mat cu clip auriu, vârf 1,0 mm #Shorts | https://ferroshop.ro/urun/pix-negru-mat-cu-clip-auriu-varf-10-mm-135-cm-pachet-12-bucati |  | FB+IG: ✓ 1197251489431950 |
 | 2026-12-15 | Ai multe cadouri de împachetat? \| Set 120 etichete tip felicitare de Crăciun #Shorts | https://ferroshop.ro/urun/set-120-etichete-tip-felicitare-pentru-cadouri-de-craciun-cu-snur-auriu-65-92-cm-modele-asortate |  | https://youtube.com/shorts/-re-0suQ-V4 |
 | 2026-12-15 | Ți se pare că aerul din casă e prea închis iarna? \| Ulei esențial „Eucalyptus” #Shorts | https://ferroshop.ro/urun/ulei-esential-eucalyptus-eucalyptus-globulus-10-ml |  | https://youtube.com/shorts/Nj5If0bc6KY |
+| 2026-12-15 | Ai nevoie de decor pentru petrecere? \| Baloane folie litera „A”, argintii #Shorts | https://ferroshop.ro/urun/baloane-folie-litera-a-argintii-80-cm-pachet-12-bucati-12-litera-a |  | https://youtube.com/shorts/hR_MpxbWNl0 |
