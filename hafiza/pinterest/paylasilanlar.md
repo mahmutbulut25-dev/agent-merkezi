@@ -40,3 +40,4 @@ Panolar: "Cutii pizza și ambalaje pentru pizzerii", "Ambalaje pentru cofetării
 | 2026-12-15 | 🎬 Ruladele tale ajung întregi la client? Cutii pentru tort aurii cu mâner | https://ambalajshop.ro/urun/cutii-tort-aurii-cu-maner-32x32-cm-IvCtx | Shorts videosu (video pin, AI etiketli) | Cofetării |
 | 2026-12-15 | 🎬 Livrările de pizza ajung cu cutia moale? Cutii Pizza Personalizate | https://ambalajshop.ro/urun/cutii-pizza-personalizate-FhsfO | Shorts videosu (video pin, AI etiketli) | Cutii pizza |
 | 2026-12-15 | 🎬 Cafelele la pachet ajung acasă răsturnate? Suport Cofrag pentru 2 / 4 Pahare | https://ambalajshop.ro/urun/suport-din-cofraj-pentru-2-pahare-solutie-stabila-de-prezentare-52iP8 | Shorts videosu (video pin, AI etiketli) | Take-away |
+| 2026-12-15 | 🎬 Prăjiturile ajung strivite la client? Cutii Tort Black Square | https://ambalajshop.ro/urun/cutie-tort-neagra-patrata-pentru-cofetarii-MtToO | Shorts videosu (video pin, AI etiketli) | Cofetării |
