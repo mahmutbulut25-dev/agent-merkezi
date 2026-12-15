@@ -53,3 +53,4 @@
 | 2026-12-15 | Calcar în boilerul clientului? \| Rezerve polifosfat #Shorts | https://emmar.ro/produs/rezerve-polifosfat-set-6-bucati-6241 |  | FB+IG: ✓ 1626005995966348 |
 | 2026-12-15 | Ai de lipit o bucată de lemn? \| Moment woodexpress adeziv rapid lemn 250g #Shorts | https://emmar.ro/produs/moment-woodexpress-adeziv-rapid-lemn-250g-8338 |  | https://youtube.com/shorts/BAwOvy9tRio |
 | 2026-12-15 | Poarta culisantă nu mai merge bine? \| Role porti culisante T 45mm #Shorts | https://emmar.ro/produs/role-porti-culisante-t-45mm-4453 |  | https://youtube.com/shorts/sDqmc3zq2LA |
+| 2026-12-15 | Cauți o rigolă pentru duș? \| Rigola din inox CLASSIC GRAY 700x70 #Shorts | https://emmar.ro/produs/rigola-din-inox-classic-gray-700x70-8095 |  | https://youtube.com/shorts/kTZtdsn23b4 |
