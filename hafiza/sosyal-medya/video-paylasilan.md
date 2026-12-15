@@ -87,3 +87,9 @@
 | 2026-12-15 | ferroshop | ferroshop:https://ferroshop.ro/urun/lampion-decorativ-rotund-de-agatat-20-cm-culori-asortate-pachet-12-bucati:2026-12-15 | ✓ 1147671968260828 | ✓ 18161694757589479 |
 | 2026-12-15 | ferroshop | ferroshop:https://ferroshop.ro/urun/saculet-cadou-de-craciun-cu-spiridus-din-panza-de-sac-18-20-cm-pachet-12-bucati-3-modele-asortate:2026-12-15 | ✓ 1190294603655371 | ✓ 18130959827483358 |
 | 2026-12-15 | ferroshop | ferroshop:https://ferroshop.ro/urun/pix-negru-mat-cu-clip-auriu-varf-10-mm-135-cm-pachet-12-bucati:2026-12-15 | ✓ 1197251489431950 | ✓ 18396327526238872 |
+| 2026-12-15 | ambalajshop | https://youtube.com/shorts/gZu57fnbleo | ✓ 2669431926814663 | ✓ 18067672208555538 |
+| 2026-12-15 | ambalajshop | https://youtube.com/shorts/VRlHOJVOUmk | ✓ 1810300570194841 | ✓ 18446228818177365 |
+| 2026-12-15 | ambalajshop | https://youtube.com/shorts/lzI7aLuVJ1Y | ✓ 1938179190871733 | ✓ 18136526662772965 |
+| 2026-12-15 | ambalajshop | https://youtube.com/shorts/1xbhkqOjmQI | ✓ 1029673696229977 | ✓ 18457057390126613 |
+| 2026-12-15 | ambalajshop | https://youtube.com/shorts/WyA2DWLCaBo | ✓ 2121416451875907 | ✓ 18111966577973044 |
+| 2026-12-15 | ambalajshop | https://youtube.com/shorts/C_fNgCHuZ0M | ✓ 2419087995504297 | ✓ 18082122539443803 |
