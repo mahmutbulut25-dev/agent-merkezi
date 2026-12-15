@@ -41,3 +41,9 @@ Panolar: "Cutii pizza și ambalaje pentru pizzerii", "Ambalaje pentru cofetării
 | 2026-12-15 | 🎬 Livrările de pizza ajung cu cutia moale? Cutii Pizza Personalizate | https://ambalajshop.ro/urun/cutii-pizza-personalizate-FhsfO | Shorts videosu (video pin, AI etiketli) | Cutii pizza |
 | 2026-12-15 | 🎬 Cafelele la pachet ajung acasă răsturnate? Suport Cofrag pentru 2 / 4 Pahare | https://ambalajshop.ro/urun/suport-din-cofraj-pentru-2-pahare-solutie-stabila-de-prezentare-52iP8 | Shorts videosu (video pin, AI etiketli) | Take-away |
 | 2026-12-15 | 🎬 Prăjiturile ajung strivite la client? Cutii Tort Black Square | https://ambalajshop.ro/urun/cutie-tort-neagra-patrata-pentru-cofetarii-MtToO | Shorts videosu (video pin, AI etiketli) | Cofetării |
+| 2026-12-15 | Cum duci o felie de tort la client? Cutie din carton cu mâner | https://ambalajshop.ro/urun/cutii-felie-tort-30x30-cm-100-buc-LgMwO | aynı sayfa (ürün fotoğrafı, beyaz kutu) | Cofetării |
+| 2026-12-15 | Ce mărime de pahar de carton alegi pentru cafea? 8, 12 sau 16 oz | https://ghidulambalajelor.blogspot.com/2026/11/ce-marime-de-pahar-de-carton-pentru.html | pahare-din-carton-pentru-bauturi-calde-16-oz-alb-cnhZX sayfası (beyaz bardak ürün fotoğrafı) | Take-away |
+| 2026-12-15 | Ce tacâmuri pui la livrare? Lemn, fibră lemnoasă sau bio | https://horecalazi.wordpress.com/2026/12/11/tacamuri-de-unica-folosinta-pentru-livrare-lemn-fibra-lemnoasa-sau-bio-ce-set-alegi/ | set-tacamuri-din-fibra-lemnoasa-furca-cutit-si-servieta-U2j2L sayfası (çatal-bıçak ürün fotoğrafı) | Take-away |
+
+Not (15.12.2026): Pinterest "Siteden kaydet" yatay görselleri (en > boy) listelemiyor. ambalajshop.ro'daki pizza kutusu ve
+felie pizza ana fotoğrafları yatay (1404×1120, 1501×721) → bu yolla pinlenemiyor; kare (1080×1080) fotoğraflı ürünleri seç.
