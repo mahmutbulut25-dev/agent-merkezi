@@ -26,3 +26,4 @@
 | 2026-12-14 | Comenzile de iarnă arată prea banal? \| Cutie Pizza 32x32 cm | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-craciun-alba-100-bucset-Gky6Z | https://youtube.com/shorts/IXcK54v07BM |
 | 2026-12-14 | Cafeaua la pachet, în ce pahar o servești? \| Pahare din Carton, 12 oz, 5 Modele | https://ambalajshop.ro/urun/pahare-din-carton-pentru-bauturi-calde-12-oz-albe-5c2tm | https://youtube.com/shorts/efTQt2hCEAU |
 | 2026-12-14 | Cum duci tortul acasă fără stres? \| Cutii tort aurii cu mâner pentru ambalare profesională | https://ambalajshop.ro/urun/cutii-tort-aurii-cu-maner-pentru-ambalare-profesionala-mfDMt | https://youtube.com/shorts/SuDyyzyWCcA |
+| 2026-12-15 | Ai livrări de pizza în fiecare seară? \| Cutie Pizza 32x32 cm | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-sibiu-alba-kraft-100-buc-set-3IUb4 | https://youtube.com/shorts/gZu57fnbleo |
