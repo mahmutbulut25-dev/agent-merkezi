@@ -357,14 +357,23 @@ def kaydet_ve_gonder(mesaj: str, yollar: list[str]) -> bool:
     git("commit", "-m", mesaj, kontrol=False)
     if not git("remote", kontrol=False).stdout.strip():
         return True  # yerel deneme: uzak depo yok
-    for deneme in range(4):
-        if git("push", kontrol=False).returncode == 0:
+    son_hata = ""
+    for deneme in range(6):
+        p = git("push", kontrol=False)
+        if p.returncode == 0:
             return True
-        if git("pull", "--rebase", "--autostash", kontrol=False).returncode != 0:
-            # Çakışma: yarım kalan rebase'i geri al ki sonraki deneme temiz başlasın (jsonl dosyaları .gitattributes
-            # ile "union" birleşir; buraya düşen gerçek bir çakışmadır).
+        son_hata = (p.stderr or p.stdout or "").strip()[-400:]
+        r = git("pull", "--rebase", "--autostash", kontrol=False)
+        if r.returncode != 0:
+            # Gerçek çakışma (aynı anda çalışan başka bir iş aynı satırları değiştirmiş). Yarım rebase'i geri al ve
+            # bu kez çakışan parçalarda BU işin değişikliğini koruyarak yeniden dene — iş sessizce kaybolmasın
+            # (15.12.2026: paralel blog işlerinin kaydı çakışmada sessizce düşmüştü).
+            son_hata = (r.stderr or r.stdout or "").strip()[-400:]
             git("rebase", "--abort", kontrol=False)
+            if git("pull", "--rebase", "--autostash", "-X", "theirs", kontrol=False).returncode != 0:
+                git("rebase", "--abort", kontrol=False)
         time.sleep(2 + deneme * 3)
+    print(f"[kaydet] GÖNDERİLEMEDİ: {mesaj}\n{son_hata}", file=sys.stderr)
     return False
 
 

@@ -100,3 +100,34 @@ def test_otomatik_sosyal_yayin_yetki_yukseltmesidir():
     yeni = {"agents": {"sosyal-medya": {"seviye": 1, "aktif": True, "otomatik_sosyal_yayin": True}}}
     fark, yukseltme = o.agents_farki(eski, yeni)
     assert yukseltme and any("otomatik sosyal" in f for f in fark)
+
+
+def test_kaydet_cakismada_isi_kaybetmez(tmp_path, monkeypatch):
+    """15.12.2026: paralel iki iş aynı satırı değiştirince ikincinin kaydı sessizce düşüyordu."""
+    import subprocess
+    import ortak as o
+
+    def g(cwd, *a):
+        subprocess.run(["git", *a], cwd=cwd, check=True, capture_output=True, text=True)
+
+    uzak = tmp_path / "uzak.git"
+    g(tmp_path, "init", "-q", "--bare", "-b", "main", str(uzak))
+    a, b = tmp_path / "a", tmp_path / "b"
+    g(tmp_path, "clone", "-q", str(uzak), str(a))
+    for d in (a,):
+        g(d, "config", "user.email", "t@t"); g(d, "config", "user.name", "t")
+    (a / "hafiza").mkdir()
+    (a / "hafiza" / "not.md").write_text("baslik\nsatir\n")
+    g(a, "add", "."); g(a, "commit", "-qm", "ilk"); g(a, "push", "-q", "origin", "HEAD:main")
+    g(tmp_path, "clone", "-q", str(uzak), str(b))
+    g(b, "config", "user.email", "t@t"); g(b, "config", "user.name", "t")
+    (a / "hafiza" / "not.md").write_text("baslik\nA isi\n")
+    g(a, "commit", "-qam", "a"); g(a, "push", "-q")
+    (b / "hafiza" / "not.md").write_text("baslik\nB isi\n")
+    (b / "hafiza" / "yeni.md").write_text("B'nin yazisi\n")
+    monkeypatch.setattr(o, "KOK", b)
+    monkeypatch.setattr(o.time, "sleep", lambda s: None)
+    assert o.kaydet_ve_gonder("b isi", ["hafiza"]) is True
+    g(a, "pull", "-q")
+    assert (a / "hafiza" / "yeni.md").exists()
+    assert "B isi" in (a / "hafiza" / "not.md").read_text()

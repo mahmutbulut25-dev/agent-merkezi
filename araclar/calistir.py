@@ -232,13 +232,17 @@ def agent_calistir(ad, gorev, kaynak, kapi, durum, mesaj=None, duzeltme=None) ->
         "notlar": notlar,
         "gorsel": ciktilar.get("notlar", []),
     })
-    o.kaydet_ve_gonder(f"{a['ad']}: {gorev}", ["hafiza", "config/agents.json"])
+    kaydedildi = o.kaydet_ve_gonder(f"{a['ad']}: {gorev}", ["hafiza", "config/agents.json"])
+    if not kaydedildi:
+        # Sessiz kayıp yok: iş kırmızıya düşer, "Hata alarmı" adımı patrona Telegram'dan haber verir.
+        print(f"{ad} ({gorev}): sonuç depoya kaydedilemedi", file=sys.stderr)
+        basarili = False
     if kaynak == "takvim":
         try:
             kapi.nabiz(ad, basarili, gorev, rapor[:300])
         except Exception as e:  # noqa: BLE001
             print(f"nabız gönderilemedi: {e}", file=sys.stderr)
-    return 0
+    return 0 if kaydedildi else 1
 
 
 # ---------------------------------------------------------------------------
