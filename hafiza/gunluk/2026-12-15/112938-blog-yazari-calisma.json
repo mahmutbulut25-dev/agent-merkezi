@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-15 11:29",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 209,
+  "rapor": "✅ Editörün işaretlediği 5 sorunun hepsi düzeltildi. İki onay dosyası da aynı adla duruyor. JSON'un geçerli olup olmadığını denetleyemedim, çünkü Bash çalıştırma izni reddedildi.\n\nTumblr, shaorma kâğıdı 25×37:\n- \"cât de des recomanzi\" → \"cât de des comanzi\".\n- \"un ștampilat propriu\" → \"o ștampilă proprie\".\n- \"Dimensiunea și rolul sunt aceleași\" → \"Dimensiunea și folosirea sunt aceleași\".\n\nWordPress, cozonac ambalajı:\n- Stok/talep iddiası (\"ambalajele cerute se epuizează repede\") çıkarıldı. Yerine \"Înainte de sărbători merită să faci verificările din timp.\" geldi.\n- Tabloda \"baza\" geçmiyordu. Metinde \"baza puțin mai mică\" ifadesi vardı, onu \"lungimea și lățimea puțin mai mici\" yaptım.\n\n`taslaklar/` altındaki HTML kopyalarına dokunmadım, çünkü yalnızca bu iki onay dosyasını düzeltmem istenmişti. Yayınlanacak metin onay dosyalarındaki `eylem.metin` alanında. Bu yüzden HTML kopyaları artık eski metinle duruyor.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Tumblr · Shaorma kâğıdı 25×37: beyaz mı gazete baskılı mı → Tumblr (ambalajshop): yayınlandı https://sfaturideambalare.tumblr.com/post/836057932595609600 · Telegram'a duyuruldu https://t.me/ambalajshop_ro/19"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": [
+    "AmbalajShop · WordPress · Cozonak ambalajı: pencereli kutu mu, ahşap kalıp mı → patrona sorulmadı, duzeltilecek/ klasörüne kondu"
+  ]
+}
