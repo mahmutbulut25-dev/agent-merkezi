@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-15 14:06",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop-2",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 342,
+  "rapor": "Düzeltme turu tamamlandı. Reddedilen tepsi kâğıdı yazısını yeni bir konuyla değiştirdim, kontrol edilmedi.\n\n- Sebep: Bekçi, tepsi kâğıdı 30×40 yazısını 5 Aralık tarihli çatal-bıçak poşeti Tumblr yazısıyla \"aynı konu\" saydı. İkisi farklı ürün ama varyant yapıları aynı.\n- Yeni konu: kapaklı PP caserole (Blogger). Kare şeffaf model 3 ölçüde, siyah dikdörtgen model 500 ve 650 cc. Her sette 50 adet.\n- Yazıda ölçü tablosu, taban alanı karşılaştırması, günlük porsiyona göre set süresi tablosu, 120 kişilik etkinlik örneği (3 set), kontrol listesi ve 5 soruluk SSS var. Yaklaşık 1050 kelime, fiyat yok, mağaza linki yok.\n- AmbalajShop.ro \"Unde găsești\" paragrafında düz metin olarak geçiyor, rehber sitesine tek kategori linki var.\n- Kare modellerin hacmi, ölçü birimi, mikrodalga/dondurucu uygunluğu katalogda yok. Yazıda \"nespecificat\" olarak geçiyor.\n- Dosya adı aynı kaldı (`calisma/cikti/onaylar/ambalajshop-blogger-hartie-tava-30x40.json`), içerik yeni konu. Yeni taslak `hafiza/blog-yazari/taslaklar/` altında.\n- ⚠️ Kelime sayısını elle tahmin ettim, Bash reddedildi. Bekçi 900'ün altında sayarsa bölüm eklenmesi gerekir.\n- Eski tepsi kâğıdı `.html` taslağını Bash olmadığı için silemedim. Kullanılmıyor, çalıştırıcı temizleyebilir.\n- `yazilanlar.jsonl` ve `ogrenilenler.md` güncellendi.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Blogger · PP kapaklı caserole: kare mi dikdörtgen mi, kaç set → Blogger (ambalajshop): yayınlandı https://ghidulambalajelor.blogspot.com/2026/12/caserole-pp-cu-capac-patrate-sau.html · Telegram'a duyuruldu https://t.me/ambalajshop_ro/21",
+    "AmbalajShop · WordPress · Cozonak ambalajı: pencereli kutu mu, ahşap kalıp mı (düzeltildi v2) → WordPress.com (ambalajshop): yayınlandı https://horecalazi.wordpress.com/2026/12/15/ambalaj-pentru-cozonac-cutie-cu-fereastra-sau-tavita-din-lemn/ · Telegram'a duyuruldu https://t.me/ambalajshop_ro/22"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: ambalajshop-blogger-hartie-tava-30x40.json: aynı konu bu markada zaten yayında (https://sfaturideambalare.tumblr.com/post/835146742302408704); tekrar yazı SEO'ya zarar verir"
+  ],
+  "gorsel": []
+}
