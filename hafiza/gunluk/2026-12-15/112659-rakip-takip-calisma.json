@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-15 11:26",
+  "agent": "rakip-takip",
+  "tur": "calisma",
+  "gorev": "rakip-raporu",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 17,
+  "rapor": "⚠️ 6 rakipte tarama hâlâ 0 sayfa döndürüyor: Snick, Evopack, Romstal, Evamar, La Habibi ve BraziPremium. Bu yüzden bu 6 rakibi takip edemiyoruz.\n\nÖnemli bir hamle yok. Görülen değişiklikler küçük:\n\n- Wepack: yeni \"cutie con cartofi cu sosiera 250 cc\" (patates kızartması kutusu, sos bölmeli). Eski \"cutie cartofi prajiti\" kalktı, büyük olasılıkla yeniden adlandırma. Karşılık: gerek yok. Elimizde benzer kutu varsa başlıkta \"sosiera\" anahtar kelimesini kullanabiliriz.\n- e-ambalaj.ro: yeni \"cupe desert Lotus capac 10 buc set\" (kapaklı tatlı kasesi, 10'lu set). Karşılık: tatlı kasesi grubumuzu kontrol edelim.\n- Sanito: 3 yeni sınıflandırılmış çöp kovası (kağıt/metal/plastik, 87 L). Bu bizim ambalaj alanımızın dışında. Ayrıca yaklaşık 95 blog yazısı kalktı. Bu, blog yapısının değiştiğini gösterebilir. Neden olduğu doğrulanamadı.\n- Sanitino: yaklaşık 80 eski \"black-friday-2023\" ve marka sayfası kalktı, yaklaşık 12 yeni promosyon sayfası geldi (Deante, Ecoflow, Axor, Gelco). Bu, Black Friday sonrası temizlik. Bizim alanımız dışında.\n- Sofipex, ProfiPacking ve Batiatus: değişiklik yok.\n\nNot: Sayfanın kalkması ürünün satıştan kalktığını kanıtlamaz. Notlarımı `hafiza/rakip-takip/notlar.md` dosyasına ekledim.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
