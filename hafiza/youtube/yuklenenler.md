@@ -58,3 +58,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-15 | Ai livrări de pizza în fiecare seară? \| Cutie Pizza 32x32 cm #Shorts | https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-imprimata-sibiu-alba-kraft-100-buc-set-3IUb4 |  | https://youtube.com/shorts/gZu57fnbleo |
 | 2026-12-15 | Cum servești cafeaua la pachet? \| Pahare din Carton cu Perete Dublu, 3 Dimensiuni #Shorts | https://ambalajshop.ro/urun/pahar-carton-perete-dublu-8-oz-design-coffee-time-cOXBS |  | https://youtube.com/shorts/VRlHOJVOUmk |
 | 2026-12-15 | Ruladele tale ajung întregi la client? \| Cutii pentru tort aurii cu mâner #Shorts | https://ambalajshop.ro/urun/cutii-tort-aurii-cu-maner-32x32-cm-IvCtx |  | https://youtube.com/shorts/lzI7aLuVJ1Y |
+| 2026-12-15 | Livrările de pizza ajung cu cutia moale? \| Cutii Pizza Personalizate #Shorts | https://ambalajshop.ro/urun/cutii-pizza-personalizate-FhsfO |  | https://youtube.com/shorts/1xbhkqOjmQI |
