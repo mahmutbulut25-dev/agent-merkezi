@@ -55,3 +55,4 @@
 | 2026-12-15 | Poarta culisantă nu mai merge bine? \| Role porti culisante T 45mm #Shorts | https://emmar.ro/produs/role-porti-culisante-t-45mm-4453 |  | https://youtube.com/shorts/sDqmc3zq2LA |
 | 2026-12-15 | Cauți o rigolă pentru duș? \| Rigola din inox CLASSIC GRAY 700x70 #Shorts | https://emmar.ro/produs/rigola-din-inox-classic-gray-700x70-8095 |  | https://youtube.com/shorts/kTZtdsn23b4 |
 | 2026-12-15 | Ai nevoie de baterie pentru cadă? \| Baterie cada pipa lunga mobila cu furtun dus Class #Shorts | https://emmar.ro/produs/baterie-cada-pipa-lunga-mobila-cu-furtun-dus-class-9099 |  | https://youtube.com/shorts/ye3Jx2jplnA |
+| 2026-12-15 | Colectorul de la încălzire ți-a dat bătăi de cap? #Shorts | https://emmar.ro/produs/set-distribuitor-inox-cu-debitmetre-1-6-cai-6796 |  | https://youtube.com/shorts/_LlsvGkxto8 |
