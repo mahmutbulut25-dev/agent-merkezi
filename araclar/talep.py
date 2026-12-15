@@ -33,7 +33,8 @@ def jeton() -> str:
     from google.oauth2 import service_account
     from google.auth.transport.requests import Request
     bilgi = json.loads(os.environ["GSC_HESAP_JSON"])
-    print(f"hizmet hesabı: {bilgi.get('client_email')}")
+    e = str(bilgi.get("client_email") or "")
+    print(f"hizmet hesabı: {e[:3]}…@{e.split('@')[-1] if '@' in e else '?'}")  # açık depo: tam adres loglara yazılmaz
     k = service_account.Credentials.from_service_account_info(bilgi, scopes=KAPSAM)
     k.refresh(Request())
     return k.token
