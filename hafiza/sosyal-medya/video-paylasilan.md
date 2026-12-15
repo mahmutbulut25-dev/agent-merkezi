@@ -81,3 +81,9 @@
 | 2026-12-15 | emmar | emmar:https://emmar.ro/produs/baterie-cada-pipa-lunga-mobila-cu-furtun-dus-class-9099:2026-12-15 | ✓ 1675162197393808 | ✓ 18141459295806071 |
 | 2026-12-15 | emmar | emmar:https://emmar.ro/produs/set-distribuitor-inox-cu-debitmetre-1-6-cai-6796:2026-12-15 | ✓ 1606219024873342 | ✓ 18035472269688564 |
 | 2026-12-15 | emmar | emmar:https://emmar.ro/produs/rezerve-polifosfat-set-6-bucati-6241:2026-12-15 | ✓ 1626005995966348 | ✓ 17949032184087843 |
+| 2026-12-15 | ferroshop | ferroshop:https://ferroshop.ro/urun/set-120-etichete-tip-felicitare-pentru-cadouri-de-craciun-cu-snur-auriu-65-92-cm-modele-asortate:2026-12-15 | ✓ 1738095547883042 | ✓ 17922881817498044 |
+| 2026-12-15 | ferroshop | ferroshop:https://ferroshop.ro/urun/ulei-esential-eucalyptus-eucalyptus-globulus-10-ml:2026-12-15 | ✓ 1634589751305079 | ✓ 18034570046877596 |
+| 2026-12-15 | ferroshop | ferroshop:https://ferroshop.ro/urun/baloane-folie-litera-a-argintii-80-cm-pachet-12-bucati-12-litera-a:2026-12-15 | ✓ 1896380701789030 | ✓ 18045929381852165 |
+| 2026-12-15 | ferroshop | ferroshop:https://ferroshop.ro/urun/lampion-decorativ-rotund-de-agatat-20-cm-culori-asortate-pachet-12-bucati:2026-12-15 | ✓ 1147671968260828 | ✓ 18161694757589479 |
+| 2026-12-15 | ferroshop | ferroshop:https://ferroshop.ro/urun/saculet-cadou-de-craciun-cu-spiridus-din-panza-de-sac-18-20-cm-pachet-12-bucati-3-modele-asortate:2026-12-15 | ✓ 1190294603655371 | ✓ 18130959827483358 |
+| 2026-12-15 | ferroshop | ferroshop:https://ferroshop.ro/urun/pix-negru-mat-cu-clip-auriu-varf-10-mm-135-cm-pachet-12-bucati:2026-12-15 | ✓ 1197251489431950 | ✓ 18396327526238872 |
