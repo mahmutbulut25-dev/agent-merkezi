@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-15 11:53",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "brifing",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 12,
+  "rapor": "🟢 Her şey yolunda. Son 24 saatte hatalı çalışma yok.\n\n• Onay bekleyen iş yok. Sistem durdurulmuş değil.\n\nBugün (15.12) yapılanlar:\n• Site Sağlığı: Bütün siteler sağlıklı.\n• Sosyal Medya: 3 paylaşım hazırlandı, bekçi ve görsel denetimini geçti, onay beklemeden Facebook ve Instagram'da yayınlandı. Bunlar AmbalajShop Minerva tatlı kupası, Emmar otomatik lavabo ventili ve FerroShop 150 cm LED'li yapay çam ağacı.\n• Blog Yazarı: FerroShop için Blogger ve Tumblr yazıları onaya sunuldu, henüz yayında değil. Bash reddedildiği için kelime sayıları doğrulanamadı, elle tahmin edildi: Blogger yaklaşık 1150, Tumblr yaklaşık 400. Sistem alt sınırın (900 ve 300) altında sayarsa yazıya bölüm eklenecek.\n• SEO Uzmanı: 3 markaya Tumblr rehberi ve 3 ürün zenginleştirme metni hazırlandı.\n• Video Üretici: Gece 03:00 Shorts işi başlatıldı.\n\n⚠️ Dikkat edilecek iki konu:\n• Rakip Takip: 6 rakipte tarama hâlâ 0 sayfa döndürüyor: Snick, Evopack, Romstal, Evamar, La Habibi ve BraziPremium. Bu 6 rakibi takip edemiyoruz. Önemli bir hamle görülmedi. Wepack'te sos bölmeli patates kutusu çıkmış.\n• SEO Uzmanı: Search Console bağlı değil, bu yüzden sıra ve tıklama ölçülemiyor. Pizza kutusunda 40x40 ölçüsüne Google yeni öneri vermedi, yarın 33x33 denenecek.\n\nBugünün kalan planı:\n• Blog Yazarı: 14:00 AmbalajShop ikinci yazı\n• Site Sağlığı: 19:30 kontrol\n• Video Üretici: gece 03:00 Shorts",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
