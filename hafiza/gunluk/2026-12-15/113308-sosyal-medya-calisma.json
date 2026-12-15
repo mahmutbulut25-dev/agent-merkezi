@@ -1,0 +1,24 @@
+{
+  "zaman": "2026-12-15 11:33",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 112,
+  "rapor": "Bugün için 3 taslak hazır. Hepsi `calisma/cikti/onaylar/` klasöründe. Bekçi ve görsel denetimi çalıştırıcıda yapılacak. Bu oturumda Bash izni kalmadığı için ben çalıştıramadım.\n\n- **AmbalajShop (11:00):** Minerva şeffaf kare tatlı kupası, 150 cc, 50'lik set. Fiyat 76,36 RON, TVA dahil. Açı: ürün vitrini.\n- **Emmar (09:30):** Büyük kapaklı otomatik lavabo ventili (VEN-A1005). Kromlu pirinç, click-clack, bağlantı 1\"1/4. Fiyat 51,99 RON, TVA dahil, sette conta, somun, gövde ve kapak var. Açı: ürün vitrini.\n- **Ferroshop (19:30):** 150 cm yapay çam ağacı, 165 çok renkli LED, 8 ışık oyunu. Fiyat 479,99 RON, TVA dahil, bir adet fiyatı. Açı: Noel geri sayımı, önceliklü ürün.\n\nÜç taslakta da çerçeveli reklam istemi, görsel yazı listesi ve Türkçe çeviri var. Her birinde \"doğrulanamadı\" listesi yazdım (malzeme, gıdaya uygunluk belgesi vb.), bunlar paylaşıma girmedi.\n\nDünkü Emmar taslağı bekçiye \"garanti\" ifadesi yüzünden takılmıştı. Bu sefer garanti, kampanya ve üstünlük iddiası kullanmadım.\n\nHafıza kayıtlarını da güncelledim. `hazirlananlar.jsonl` ile üç markanın `urun-bilgi/*.jsonl` dosyalarına birer satır ekledim. `duzeltilecek/` klasörü yoktu, bekleyen düzeltme de yok.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Cupă pentru Desert Minerva, 150 cc, 50 buc/set → ambalajshop: Facebook ✓ (gönderi 721940204339192_122192763524974055), Instagram ✓ (gönderi 17898923694432256)",
+    "Emmar · Ventil automat cu dop mare (VEN-A1005) → emmar: Facebook ✓ (gönderi 1294303120443630_122128448055501036), Instagram ✓ (gönderi 18110800367205263)",
+    "Ferroshop · Brad artificial cu 165 LED-uri multicolore, 150 cm → ferroshop: Facebook ✓ (gönderi 1381610295044464_122119874013541729), Instagram ✓ (gönderi 17906944092413230)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=143sn deneme=2 gecti=True atlandi=None sorunlar=[]",
+    "görsel [emmar]: süre=51sn deneme=1 gecti=True atlandi=None sorunlar=[]",
+    "görsel [ferroshop]: süre=71sn deneme=1 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
