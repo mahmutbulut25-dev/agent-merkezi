@@ -62,3 +62,4 @@
 | 2026-12-16 | Ai o petrecere și fundalul foto arată banal? \| Perdea decorativă cu franjuri din folie #Shorts | https://ferroshop.ro/urun/perdea-decorativa-cu-franjuri-din-folie-roz-cu-efect-holografic-100-200-cm-pachet-12-bucati |  | FB+IG: ✓ 2390151958425432 |
 | 2026-12-16 | Încă nu ai găsit pungile pentru cadouri? \| Sacoșă cadou de Crăciun cu figurină cu picioare #Shorts | https://ferroshop.ro/urun/sacosa-cadou-de-craciun-cu-figurina-cu-picioare-atarnate-55-22-cm-pachet-12-bucati-3-modele-asortate |  | FB+IG: ✓ 1892303858749995 |
 | 2026-12-16 | Ai nevoie de pixuri pentru birou sau școală? #Shorts | https://ferroshop.ro/urun/set-12-pixuri-cu-gel-cu-capac-07-mm-culoare-albastru |  | https://youtube.com/shorts/2iAjplOCWkc |
+| 2026-12-16 | Bradul tău arată cam simplu anul acesta? \| Beteală pentru bradul de Crăciun #Shorts | https://ferroshop.ro/urun/beteala-pentru-brad-auriu-sampanie-14-cm-2-m-pachet-10-bucati |  | https://youtube.com/shorts/hJ89J1bsWXA |
