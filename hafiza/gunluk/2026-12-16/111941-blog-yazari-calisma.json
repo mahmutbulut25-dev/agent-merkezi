@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-12-16 11:19",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 210,
+  "rapor": "FerroShop için iki yazı hazır, ikisi de onaya sunuldu. Bash reddedildiği için JSON'u doğrulayamadım, kelimeleri elle tahmin ettim.\n\n- **WordPress, pasta altlığı (planșetă carton tort): hangi boyu seçmeli.** Yaklaşık 1150 kelime.\n  - Tablolar: katalogdaki 4 altlık (Ø42, 15×30, 25×35 altın; 40×50 gümüş; hepsi 2 mm, 12'li paket), \"pasta → altlık\" eşleşmesi, kaç altlık gerekir.\n  - Ayrıca kare pastada köşegen uyarısı, hazırlık adımları ve 5 soruluk SSS var.\n  - Kenar payı (2–3 cm) ve alan hesapları benim hesabım. Metinde öyle etiketli.\n  - Gıda teması ve malzeme katalogda yok, \"nespecificat\" yazıldı.\n  - FerroShop.ro adı düz metin. Rehber sitesinin \"Decor pentru tort și brioșe\" sayfasına tek link var. Fiyat yok.\n- **Tumblr, Noel ağacı çan süsleri: 7, 6, 5 veya 2,5 cm.** Yaklaşık 400 kelime.\n  - 4 ürünlü karşılaştırma tablosu, seçim önerileri ve \"kaç tane lazım\" bölümü var.\n  - Malzeme ve asma şekli katalogda yok, metinde belirtildi.\n- Onay dosyaları `calisma/cikti/onaylar/ferroshop-wordpress-planseta-tort.json` ve `ferroshop-tumblr-ornamente-clopotel.json`. Taslaklar ve `yazilanlar.jsonl` kaydı güncellendi.\n- `duzeltilecek/` klasöründe FerroShop'a ait dosya yoktu.\n- `icerik-plani.md`'de yeni FerroShop brief'i yok, konuları katalogdan seçtim. Konu havuzu daralıyor. Sıradaki aday konular `ogrenilenler.md`'de.",
+  "onaylar": [],
+  "eylemler": [
+    "FerroShop · Tumblr · Noel ağacı çan süsleri: 4 boy → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/836147894971170816 · Telegram'a duyuruldu https://t.me/ferroshop_ro/23",
+    "FerroShop · WordPress · Pasta altlığı (planșetă tort): hangi boyu seçmeli → WordPress.com (ferroshop): yayınlandı https://petreceresidecor.wordpress.com/2026/12/16/planseta-din-carton-pentru-tort-ce-marime-alegi-dupa-tortul-pe-care-il-faci/ · Telegram duyurusu atlandı (günlük sınır)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
