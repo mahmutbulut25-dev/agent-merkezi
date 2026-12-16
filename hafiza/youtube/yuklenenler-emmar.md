@@ -63,3 +63,4 @@
 | 2026-12-16 | Caloriferul face zgomot și nu se încălzește? \| Aerisitor manual 1/2 #Shorts | https://emmar.ro/produs/aerisitor-manual-12-3268 |  | FB+IG: ✓ 1474221224221920 |
 | 2026-12-16 | Ai o îmbinare de țeavă de cupru de făcut? \| Conector din alama ptr teava cupru 18*1/2 FE #Shorts | https://emmar.ro/produs/conector-din-alama-ptr-teava-cupru-1812-fe-2800 |  | FB+IG: ✓ 1112075848459760 |
 | 2026-12-16 | Montezi o instalație sanitară nouă? \| Filtru Y 1 #Shorts | https://emmar.ro/produs/filtru-y-1-3000 |  | FB+IG: ✓ 1172010002367138 |
+| 2026-12-16 | Cum prinzi rapid furtunul de grădină? \| Conector rapid #Shorts | https://emmar.ro/produs/conector-rapid-1213mm-eco-8728 |  | https://youtube.com/shorts/jeWihVFn37E |
