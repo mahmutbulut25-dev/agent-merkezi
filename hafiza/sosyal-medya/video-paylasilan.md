@@ -106,3 +106,4 @@
 | 2026-12-16 | ferroshop | ferroshop:https://ferroshop.ro/urun/perdea-decorativa-cu-franjuri-din-folie-roz-cu-efect-holografic-100-200-cm-pachet-12-bucati:2026-12-16 | ✓ 2390151958425432 | ✓ 17915152605570752 |
 | 2026-12-16 | ferroshop | ferroshop:https://ferroshop.ro/urun/sacosa-cadou-de-craciun-cu-figurina-cu-picioare-atarnate-55-22-cm-pachet-12-bucati-3-modele-asortate:2026-12-16 | ✓ 1892303858749995 | ✓ 18151995883572453 |
 | 2026-12-16 | ambalajshop | https://youtube.com/shorts/uk0VwstZa4w | ✓ 4620406321567653 | ✓ 17987629203067410 |
+| 2026-12-16 | ambalajshop | https://youtube.com/shorts/er2X1z60nKM | ✓ 1790048836458599 | ✓ 18134152765928340 |
