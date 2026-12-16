@@ -57,3 +57,9 @@
 | 2026-12-15 | Ai nevoie de baterie pentru cadă? \| Baterie cada pipa lunga mobila cu furtun dus Class #Shorts | https://emmar.ro/produs/baterie-cada-pipa-lunga-mobila-cu-furtun-dus-class-9099 |  | https://youtube.com/shorts/ye3Jx2jplnA |
 | 2026-12-15 | Colectorul de la încălzire ți-a dat bătăi de cap? #Shorts | https://emmar.ro/produs/set-distribuitor-inox-cu-debitmetre-1-6-cai-6796 |  | https://youtube.com/shorts/_LlsvGkxto8 |
 | 2026-12-15 | Calcar în boilerul clientului? \| Rezerve polifosfat #Shorts | https://emmar.ro/produs/rezerve-polifosfat-set-6-bucati-6241 |  | https://youtube.com/shorts/Vov-R_sEGcU |
+| 2026-12-16 | Cum prinzi rapid furtunul de grădină? \| Conector rapid #Shorts | https://emmar.ro/produs/conector-rapid-1213mm-eco-8728 |  | FB+IG: ✓ 1034990726321579 |
+| 2026-12-16 | Ai nevoie de baterie nouă la duș? \| Baterie cada cu dus pipa lunga mobila MOON GRAY #Shorts | https://emmar.ro/produs/baterie-cada-cu-dus-pipa-lunga-mobila-moon-gray-7712 |  | FB+IG: ✓ 2128720967782413 |
+| 2026-12-16 | Clientul cere siguranță la instalația de gaz? #Shorts | https://emmar.ro/produs/set-detector-gaz-220vac-cu-electrovalva-9-12vcc-34-7306 |  | FB+IG: ✓ 29791480457131596 |
+| 2026-12-16 | Caloriferul face zgomot și nu se încălzește? \| Aerisitor manual 1/2 #Shorts | https://emmar.ro/produs/aerisitor-manual-12-3268 |  | FB+IG: ✓ 1474221224221920 |
+| 2026-12-16 | Ai o îmbinare de țeavă de cupru de făcut? \| Conector din alama ptr teava cupru 18*1/2 FE #Shorts | https://emmar.ro/produs/conector-din-alama-ptr-teava-cupru-1812-fe-2800 |  | FB+IG: ✓ 1112075848459760 |
+| 2026-12-16 | Montezi o instalație sanitară nouă? \| Filtru Y 1 #Shorts | https://emmar.ro/produs/filtru-y-1-3000 |  | FB+IG: ✓ 1172010002367138 |

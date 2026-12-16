@@ -93,3 +93,9 @@
 | 2026-12-15 | ambalajshop | https://youtube.com/shorts/1xbhkqOjmQI | ✓ 1029673696229977 | ✓ 18457057390126613 |
 | 2026-12-15 | ambalajshop | https://youtube.com/shorts/WyA2DWLCaBo | ✓ 2121416451875907 | ✓ 18111966577973044 |
 | 2026-12-15 | ambalajshop | https://youtube.com/shorts/C_fNgCHuZ0M | ✓ 2419087995504297 | ✓ 18082122539443803 |
+| 2026-12-16 | emmar | emmar:https://emmar.ro/produs/conector-rapid-1213mm-eco-8728:2026-12-16 | ✓ 1034990726321579 | ✓ 18114474629575679 |
+| 2026-12-16 | emmar | emmar:https://emmar.ro/produs/baterie-cada-cu-dus-pipa-lunga-mobila-moon-gray-7712:2026-12-16 | ✓ 2128720967782413 | ✓ 18668260102027132 |
+| 2026-12-16 | emmar | emmar:https://emmar.ro/produs/set-detector-gaz-220vac-cu-electrovalva-9-12vcc-34-7306:2026-12-16 | ✓ 29791480457131596 | ✓ 18394056202227812 |
+| 2026-12-16 | emmar | emmar:https://emmar.ro/produs/aerisitor-manual-12-3268:2026-12-16 | ✓ 1474221224221920 | ✓ 18135885298892829 |
+| 2026-12-16 | emmar | emmar:https://emmar.ro/produs/conector-din-alama-ptr-teava-cupru-1812-fe-2800:2026-12-16 | ✓ 1112075848459760 | ✓ 18083293943725695 |
+| 2026-12-16 | emmar | emmar:https://emmar.ro/produs/filtru-y-1-3000:2026-12-16 | ✓ 1172010002367138 | ✓ 18123445184322957 |
