@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-16 10:05",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 252,
+  "rapor": "✅ Eldiven Tumblr yazısında editörün iki bulgusunu düzelttim. Üçüncü madde (\"Se schimbă una pe mână\") bana kesik geldi, onu cümle olarak okuyamadım. Aynı cümleyi yine de düzelttim (aşağıda 2. madde).\n\n1. **Beden seçimi:** \"Önce küçük set veya tek çift dene\" cümlesini kaldırdım. Yerine \"Katalogda bedenler sadece 100'lük setlerle satılıyor, sipariş öncesi dikkatle ölç\" anlamında bir cümle koydum.\n2. **Set hesabı:** \"50 çift, her biri bir el için değişir\" ifadesini çıkardım. Artık her değişimde 2 eldiven gittiği yazıyor. Günde 10 değişimle 20 eldiven gider, set 5 gün yeter. 3 çalışanda günde 60 eldiven gider, set \"aproape două zile\" (yaklaşık iki gün) yeter. Önceki \"bir buçuk gün\" yanlıştı.\n3. Düzeltmeleri hem taslak HTML'ine hem de `ambalajshop-tumblr-manusi-unica-folosinta.json` onay dosyasındaki metne yazdım. Fiyat, mağaza linki ve site adı düzeni aynı kaldı.\n\n⚠️ Bash izni reddedildi, bu yüzden JSON'u çalıştırıp doğrulayamadım. Düzenlemeleri Edit ile yaptım ve dosya sözdizimine dokunmadım.\n\n`duzeltilecek/` klasöründe iki dosya bekliyor (`ambalajshop-wordpress-cozonac-cutie-tavita.json` ve `emmar-tumblr-pompa-submersibila-flotor.json`). Bu turda sadece editörün işaretlediği dosyaya dokunabildiğim için onları açmadım. Sonraki normal çalışmada ele alınacaklar.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · WordPress · Çöp poşeti (saci menajeri) hacim seçimi → WordPress.com (ambalajshop): yayınlandı https://horecalazi.wordpress.com/2026/12/16/ce-sac-menajer-alegi-dupa-volum-35-60-120-240-sau-320-l-si-ce-dimensiuni-au/ · Telegram'a duyuruldu https://t.me/ambalajshop_ro/25"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": [
+    "AmbalajShop · Tumblr · Tek kullanımlık eldiven: şeffaf mı nitril mi, hangi beden → patrona sorulmadı, duzeltilecek/ klasörüne kondu"
+  ]
+}
