@@ -63,3 +63,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-15 | Prăjiturile ajung strivite la client? \| Cutii Tort Black Square #Shorts | https://ambalajshop.ro/urun/cutie-tort-neagra-patrata-pentru-cofetarii-MtToO |  | https://youtube.com/shorts/C_fNgCHuZ0M |
 | 2026-12-16 | REDDEDİLDİ: karakter bilinen film karakterine benziyor (telif riski), ürün rengi/sürekliliği hatalı | https://ambalajshop.ro/urun/platforma-tort-alba-rotunda-25-cm-12-cm-grosime-GM3U9 | | |
 | 2026-12-16 | Pui hârtie în cutia de pizza? \| Hârtie cu PP pentru Pizza #Shorts | https://ambalajshop.ro/urun/hartie-cu-pp-pentru-pizza-30x30-cm-1000-buccutie-0pQc5 |  | https://youtube.com/shorts/uk0VwstZa4w |
+| 2026-12-16 | Ai nevoie de pahare pentru servit rapid? \| Pahare din Plastic, 200 cc, Transparente / Albe #Shorts | https://ambalajshop.ro/urun/pahare-pp-transparente-200-ml-17-g-6HUKf |  | https://youtube.com/shorts/er2X1z60nKM |
