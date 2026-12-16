@@ -34,3 +34,4 @@
 | 2026-12-15 | Prăjiturile ajung strivite la client? \| Cutii Tort Black Square | https://ambalajshop.ro/urun/cutie-tort-neagra-patrata-pentru-cofetarii-MtToO | https://youtube.com/shorts/C_fNgCHuZ0M |
 | 2026-12-16 | Pui hârtie în cutia de pizza? \| Hârtie cu PP pentru Pizza | https://ambalajshop.ro/urun/hartie-cu-pp-pentru-pizza-30x30-cm-1000-buccutie-0pQc5 | https://youtube.com/shorts/uk0VwstZa4w |
 | 2026-12-16 | Ai nevoie de pahare pentru servit rapid? \| Pahare din Plastic, 200 cc, Transparente / Albe | https://ambalajshop.ro/urun/pahare-pp-transparente-200-ml-17-g-6HUKf | https://youtube.com/shorts/er2X1z60nKM |
+| 2026-12-16 | Ai prăjituri lungi de livrat? \| Cutii Tort Black Baton / Holder 33x11x12 CM | https://ambalajshop.ro/urun/cutie-tort-negru-cu-maner-baton-tXJvD | https://youtube.com/shorts/X2PhMuG87GM |
