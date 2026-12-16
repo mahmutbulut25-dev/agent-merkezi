@@ -62,3 +62,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-15 | Cafelele la pachet ajung acasă răsturnate? \| Suport Cofrag pentru 2 / 4 Pahare #Shorts | https://ambalajshop.ro/urun/suport-din-cofraj-pentru-2-pahare-solutie-stabila-de-prezentare-52iP8 |  | https://youtube.com/shorts/WyA2DWLCaBo |
 | 2026-12-15 | Prăjiturile ajung strivite la client? \| Cutii Tort Black Square #Shorts | https://ambalajshop.ro/urun/cutie-tort-neagra-patrata-pentru-cofetarii-MtToO |  | https://youtube.com/shorts/C_fNgCHuZ0M |
 | 2026-12-16 | REDDEDİLDİ: karakter bilinen film karakterine benziyor (telif riski), ürün rengi/sürekliliği hatalı | https://ambalajshop.ro/urun/platforma-tort-alba-rotunda-25-cm-12-cm-grosime-GM3U9 | | |
+| 2026-12-16 | Pui hârtie în cutia de pizza? \| Hârtie cu PP pentru Pizza #Shorts | https://ambalajshop.ro/urun/hartie-cu-pp-pentru-pizza-30x30-cm-1000-buccutie-0pQc5 |  | https://youtube.com/shorts/uk0VwstZa4w |
