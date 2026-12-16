@@ -67,3 +67,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-16 | Ai prăjituri lungi de livrat? \| Cutii Tort Black Baton / Holder 33x11x12 CM #Shorts | https://ambalajshop.ro/urun/cutie-tort-negru-cu-maner-baton-tXJvD |  | https://youtube.com/shorts/X2PhMuG87GM |
 | 2026-12-16 | Servești pizza la felie și cutiile se termină? \| Felii Pizza #Shorts | https://ambalajshop.ro/urun/cutie-kraft-pentru-felie-pizza-32-cm-95Mxt |  | https://youtube.com/shorts/xGPmm-cPSQg |
 | 2026-12-16 | Servești băuturi reci la pachet? \| Pahare Transparente din Plastic, 3 Dimensiuni #Shorts | https://ambalajshop.ro/urun/pahar-transparent-250-ml-pentru-servicii-de-catering-si-horeca-EHV3V |  | https://youtube.com/shorts/UlmZmDHd8uU |
+| 2026-12-16 | Ai porții de desert de dus acasă? \| Cutii Tort Black Oval Holder 12x12x12 CM #Shorts | https://ambalajshop.ro/urun/cutie-tort-neagra-ovala-pentru-depozitare-si-expunere-kBluv |  | https://youtube.com/shorts/QH1q-OuNIYU |
