@@ -49,3 +49,4 @@ Not (15.12.2026): Pinterest "Siteden kaydet" yatay görselleri (en > boy) listel
 felie pizza ana fotoğrafları yatay (1404×1120, 1501×721) → bu yolla pinlenemiyor; kare (1080×1080) fotoğraflı ürünleri seç.
 | 2026-12-16 | 🎬 Pui hârtie în cutia de pizza? Hârtie cu PP pentru Pizza | https://ambalajshop.ro/urun/hartie-cu-pp-pentru-pizza-30x30-cm-1000-buccutie-0pQc5 | Shorts videosu (video pin, AI etiketli) | Cutii pizza |
 | 2026-12-16 | 🎬 Ai nevoie de pahare pentru servit rapid? Pahare din Plastic, 200 cc, Transparente / Albe | https://ambalajshop.ro/urun/pahare-pp-transparente-200-ml-17-g-6HUKf | Shorts videosu (video pin, AI etiketli) | Take-away |
+| 2026-12-16 | 🎬 Ai prăjituri lungi de livrat? Cutii Tort Black Baton / Holder 33x11x12 CM | https://ambalajshop.ro/urun/cutie-tort-negru-cu-maner-baton-tXJvD | Shorts videosu (video pin, AI etiketli) | Cofetării |
