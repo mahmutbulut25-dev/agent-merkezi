@@ -66,3 +66,4 @@
 | 2026-12-16 | Cum prinzi rapid furtunul de grădină? \| Conector rapid #Shorts | https://emmar.ro/produs/conector-rapid-1213mm-eco-8728 |  | https://youtube.com/shorts/jeWihVFn37E |
 | 2026-12-16 | Ai nevoie de baterie nouă la duș? \| Baterie cada cu dus pipa lunga mobila MOON GRAY #Shorts | https://emmar.ro/produs/baterie-cada-cu-dus-pipa-lunga-mobila-moon-gray-7712 |  | https://youtube.com/shorts/uuFw8ngQgLI |
 | 2026-12-16 | Clientul cere siguranță la instalația de gaz? #Shorts | https://emmar.ro/produs/set-detector-gaz-220vac-cu-electrovalva-9-12vcc-34-7306 |  | https://youtube.com/shorts/xOSVB-4NfeU |
+| 2026-12-16 | Caloriferul face zgomot și nu se încălzește? \| Aerisitor manual 1/2 #Shorts | https://emmar.ro/produs/aerisitor-manual-12-3268 |  | https://youtube.com/shorts/HcNc9agwS1U |
