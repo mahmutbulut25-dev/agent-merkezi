@@ -105,3 +105,4 @@
 | 2026-12-16 | ferroshop | ferroshop:https://ferroshop.ro/urun/punga-cadou-de-craciun-rosie-cu-globuri-clopotei-brad-si-ren-si-inscriptia-merry-christmas-175-8-24-cm-pachet-12-bucati-modele-asortate:2026-12-16 | ✓ 1001164506046698 | ✓ 17969441889235580 |
 | 2026-12-16 | ferroshop | ferroshop:https://ferroshop.ro/urun/perdea-decorativa-cu-franjuri-din-folie-roz-cu-efect-holografic-100-200-cm-pachet-12-bucati:2026-12-16 | ✓ 2390151958425432 | ✓ 17915152605570752 |
 | 2026-12-16 | ferroshop | ferroshop:https://ferroshop.ro/urun/sacosa-cadou-de-craciun-cu-figurina-cu-picioare-atarnate-55-22-cm-pachet-12-bucati-3-modele-asortate:2026-12-16 | ✓ 1892303858749995 | ✓ 18151995883572453 |
+| 2026-12-16 | ambalajshop | https://youtube.com/shorts/uk0VwstZa4w | ✓ 4620406321567653 | ✓ 17987629203067410 |
