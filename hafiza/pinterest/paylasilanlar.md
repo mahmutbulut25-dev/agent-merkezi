@@ -47,3 +47,4 @@ Panolar: "Cutii pizza și ambalaje pentru pizzerii", "Ambalaje pentru cofetării
 
 Not (15.12.2026): Pinterest "Siteden kaydet" yatay görselleri (en > boy) listelemiyor. ambalajshop.ro'daki pizza kutusu ve
 felie pizza ana fotoğrafları yatay (1404×1120, 1501×721) → bu yolla pinlenemiyor; kare (1080×1080) fotoğraflı ürünleri seç.
+| 2026-12-16 | 🎬 Pui hârtie în cutia de pizza? Hârtie cu PP pentru Pizza | https://ambalajshop.ro/urun/hartie-cu-pp-pentru-pizza-30x30-cm-1000-buccutie-0pQc5 | Shorts videosu (video pin, AI etiketli) | Cutii pizza |
