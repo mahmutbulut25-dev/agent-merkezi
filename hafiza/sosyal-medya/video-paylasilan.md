@@ -107,3 +107,4 @@
 | 2026-12-16 | ferroshop | ferroshop:https://ferroshop.ro/urun/sacosa-cadou-de-craciun-cu-figurina-cu-picioare-atarnate-55-22-cm-pachet-12-bucati-3-modele-asortate:2026-12-16 | ✓ 1892303858749995 | ✓ 18151995883572453 |
 | 2026-12-16 | ambalajshop | https://youtube.com/shorts/uk0VwstZa4w | ✓ 4620406321567653 | ✓ 17987629203067410 |
 | 2026-12-16 | ambalajshop | https://youtube.com/shorts/er2X1z60nKM | ✓ 1790048836458599 | ✓ 18134152765928340 |
+| 2026-12-16 | ambalajshop | https://youtube.com/shorts/X2PhMuG87GM | ✓ 2253139185547892 | ✓ 18037104959912464 |
