@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-16 14:05",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop-2",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 251,
+  "rapor": "✅ Editör düzeltmesi yapıldı: AmbalajShop · Blogger · mutfak havlusu rulosu yazısı (`ambalajshop-blogger-prosop-bucatarie-rola.json`).\n\n- Giriş ve ilk H2'de \"Catalogul are șase tipuri / șapte produse\" cümleleri vardı. Bunları \"În categoria „Hârtie igienică și prosoape” … sunt șapte produse\" biçimine çevirdim.\n- Aynı bölümde, kategoride tabloya girmeyen başka rulo havluların da bulunduğunu ekledim.\n- H2 başlığını \"…există în catalog?\" yerine \"…compari aici?\" yaptım. \"Pe scurt\" ilk maddesini de aynı mantıkla düzelttim.\n- Taslak dosyasını (`taslaklar/2026-12-16-…-230-sau-350-foi.html`) JSON'la aynı hale getirdim.\n- Fiyat, mağaza linki ve imza satırı aynı kaldı. Tabloya ve hesaplara dokunmadım.\n- ⚠️ Editör notu cümlenin ortasında kesilmişti. Gerisinde başka bir madde olup olmadığını göremedim.\n- Yazı uzunluğunu ve düzeltilmiş dosyayı çalıştırmadım, kontrol etmedim. Bash izni verilmediği için bunu yapamadım.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Blogger · Mutfak havlusu rulosu: 230 mu 350 yaprak mı, 2 mi 4 kat mı → Blogger (ambalajshop): yayınlandı https://ghidulambalajelor.blogspot.com/2026/12/prosop-de-bucatarie-in-rola-230-sau-350.html · Telegram duyurusu atlandı (günlük sınır)",
+    "AmbalajShop · Tumblr · Tek kullanımlık eldiven: şeffaf mı nitril mi, hangi beden (düzeltilmiş v2) → Tumblr (ambalajshop): yayınlandı https://sfaturideambalare.tumblr.com/post/836158307670556672 · Telegram duyurusu atlandı (günlük sınır)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
