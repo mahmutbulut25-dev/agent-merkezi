@@ -65,3 +65,4 @@
 | 2026-12-16 | Montezi o instalație sanitară nouă? \| Filtru Y 1 #Shorts | https://emmar.ro/produs/filtru-y-1-3000 |  | FB+IG: ✓ 1172010002367138 |
 | 2026-12-16 | Cum prinzi rapid furtunul de grădină? \| Conector rapid #Shorts | https://emmar.ro/produs/conector-rapid-1213mm-eco-8728 |  | https://youtube.com/shorts/jeWihVFn37E |
 | 2026-12-16 | Ai nevoie de baterie nouă la duș? \| Baterie cada cu dus pipa lunga mobila MOON GRAY #Shorts | https://emmar.ro/produs/baterie-cada-cu-dus-pipa-lunga-mobila-moon-gray-7712 |  | https://youtube.com/shorts/uuFw8ngQgLI |
+| 2026-12-16 | Clientul cere siguranță la instalația de gaz? #Shorts | https://emmar.ro/produs/set-detector-gaz-220vac-cu-electrovalva-9-12vcc-34-7306 |  | https://youtube.com/shorts/xOSVB-4NfeU |
