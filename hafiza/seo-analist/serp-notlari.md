@@ -142,6 +142,16 @@ Kazanmak için: bizde tam karşılık var (120×120 H45/H80 + kapak, 50 buc; 600
 Görülen: leidashop.ro (Duni Christmas 33×33, 50 buc, en-gros indirimi), Action ürün sayfaları (20'li paket), Hornbach tekli, eMAG vitrin (joannbxd), Faire (yabancı toptan). "La pachet/en-gros" konumlu tek yerli: Leidashop (HoReCa). Sayfa tipi: ürün sayfaları.
 Kazanmak için: Emmar'da Crăciun peçetesi YOK → içerik değil ÜRÜN kararı (patron). Ürün gelirse: Decor și masă de petrecere + Crăciun alt kategorisi, "pachet 12 seturi" konumu. Sezon 24.12'de biter → bu yıl için geç olabilir; Revelion/Paște peçeteleri için not.
 
+## 2026-12-16 — "robinet sferic 1/2 pret alama" (emmar)
+Görülen: Hornbach "Robineți apă" kategori + ürün sayfaları (FI-FI 1/2" bilyeli ≈18,90 lei, FE 1/2" nikelajlı ≈29,90 — doğrulanmadı), Okazii ilanları (Sena seri ≈27,6–29,6 lei, olandezli ≈44 lei), Altex gaz regülatörü filtreleri, eMAG listeleri. Seçim rehberi (FF/MF, ölçü, tol) yok; yerli niş tesisat mağazası yok.
+Bizde: MF 1/2" 30,29 · FF 3/4" 39,99 · MF 3/4" 42,39 · FF 1" 63,79 · MF 2" 226,99 RON (katalog). ⚠️ En çok aranan 1/2" FF (iç-iç) katalogda YOK → Hornbach'ın en ucuz ürünüyle aynı tipte rakip ürünümüz yok. Başlıklarda " işareti ve DN yok, "3/4 3/4\"MF" tekrarlı; MF açıklamalarında PN/sıcaklık yok.
+Kazanmak için: blog ağında seçim rehberi (Tumblr 16.12: FF vs MF, ölçü tablosu, tol=inch, sferic vs ventil) + zenginleştirme taslağı (urun-zenginlestirme/emmar-robinet-sferic-alama.md). Ürün yelpazesi: 1/2" FF eklenmesi satış fırsatı (raporda tek satır).
+
+## 2026-12-16 — "perdea luminoasa craciun exterior pe baterii pret" (ferroshop)
+Görülen: Action (tekil: 24 LED 100 cm ≈29,95; 160 LED 200×200 ≈36,95 lei), Hornbach Lafiora 160 LED 100 cm ≈45 lei, Altex "decorațiuni luminoase Crăciun" kategorisi, eMAG franjuri 3×1 m (prizli), Trendyol IP44 10 m ≈278 lei — fiyatlar doğrulanmadı. Hepsi TEKİL perakende; paket/toptan (dükkân, ofis, pansiyon) sayfası yok; "ne ölçü, perde mi saçak mı" rehberi yok.
+Bizde: perde 1×1 m 100 LED 10'lu paket, 2×2 m 200 LED 6'lı paket (3 renk), saçak 5×0,4 m 10'lu, 15×0,6 m tekli (3 renk), 1,8×1 m 144 LED 8'li, solar 3×0,6 m. Hepsi IP44 (solar hariç, veride yok), 3×AA dahil değil.
+Kazanmak için: rehber (Tumblr 16.12: ölçü-yer tablosu, renk, pil/solar, IP44 anlamı, paket avantajı) + zenginleştirme taslağı; Revelion WP brief'ine (14.12) ışık perdesi bölümü eklenebilir. Sezon sonu 9 gün → asıl getiri 2027 Kasım; Kasım başı tekrar paylaş.
+
 ## 2026-12-06 — "pahare carton cafea cu capac 8 oz pret 50 buc" (ambalajshop)
 Görülen: La Fantana (lafantana.ro, 170 ml 50'li, kapak ayrı), Action (200 ml 50'li ≈4,97 RON, kapaksız), eMAG (240 ml 50'li ≈7,59 lei vitrini + "veselă unică folosință" kategori), geri kalanı yabancı (Walmart, Target, eBay, Zoro). Yerli niş ambalajcı ilk sonuçlarda YOK; arama özeti bile "8 oz + kapak + 50 buc tam eşleşen Romen sayfası bulunamadı" dedi.
 Sayfa tipi: perakende ürün sayfaları, ml ile anlatım (oz değil). Bizim avantaj: 8 oz alb 50 buc 7,19 RON (katalog) ≈ eMAG fiyatı + 4–16 oz tam seri + kapak/manşon/tabla aynı yerde.

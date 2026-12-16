@@ -1,27 +1,31 @@
 {
   "aciklama": "SEO Uzmanı'nın yarın için önerdiği arama önerisi tohumları. 12.12.2026'dan beri araclar/seo_anahtar.py bu dosyayı OKUYOR: marka listesi en önde taranır (yazıldıktan sonra 3 gün geçerli), 'kullanma' listesi taranmaz. Her gün 'yazildi' tarihini güncelle. 11.12'den beri: emmar = tesisat/hırdavat, ferroshop = Noel/hediye/parti.",
-  "tarih_icin": "2026-12-15",
-  "yazildi": "2026-12-14",
+  "tarih_icin": "2026-12-17",
+  "yazildi": "2026-12-16",
   "ambalajshop": [
-    "cutii pizza 40x40",
-    "caserole aluminiu",
-    "pahare carton cafea",
-    "cutii prajituri"
+    "cutii pizza 30 cm",
+    "cutii burger",
+    "boluri supa",
+    "pahare carton 12 oz"
   ],
   "emmar": [
-    "robinet sferic",
-    "racord flexibil",
-    "fitinguri alama",
-    "robinet gaz"
+    "baterie lavoar",
+    "baterie dus",
+    "fitinguri pexal",
+    "racord olandez"
   ],
   "ferroshop": [
-    "decoratiuni craciun",
-    "instalatii luminoase",
-    "perdea luminoasa",
-    "lumanari tort cifre"
+    "baloane cifre",
+    "ghirlanda la multi ani",
+    "globuri craciun",
+    "pungi cadou"
   ],
   "kullanma": {
     "ambalajshop": [
+      "cutii pizza 40x40",
+      "caserole aluminiu",
+      "pahare carton cafea",
+      "cutii prajituri",
       "pahare sampanie plastic",
       "cutii tort",
       "farfurii carton",
@@ -30,6 +34,10 @@
       "cutie aluat pizza"
     ],
     "emmar": [
+      "robinet sferic",
+      "racord flexibil",
+      "fitinguri alama",
+      "robinet gaz",
       "baterie bucatarie",
       "suruburi",
       "teava cupru",
@@ -38,6 +46,10 @@
       "teava ppr"
     ],
     "ferroshop": [
+      "decoratiuni craciun",
+      "instalatii luminoase",
+      "perdea luminoasa",
+      "lumanari tort cifre",
       "coifuri petrecere",
       "perdea franjuri",
       "pungi cadou sticla",
@@ -47,8 +59,8 @@
     ]
   },
   "neden": {
-    "ambalajshop": "14.12 tort/farfurii/şampanya bardağı tükendi (mağaza adı gürültüsü çok); pizza önceliği 1 → 40x40 ölçü; caserole/pahare/prăjituri kalıcı B2B talep tazelemesi",
-    "emmar": "14.12 robinet trecere/baterie bucătărie işlendi, teava cupru ürünü yok; sırada küresel vana, esnek bağlantı (#30), pirinç fiting, gaz vanası (ürünler katalogda)",
-    "ferroshop": "Crăciun'a 11 gün: ışık ve dekor son talep dalgası; lumânări cifre kalıcı doğum günü talebi; 'perdea' tek başına ev perdesi gürültüsü getirdi → 'perdea luminoasa'"
+    "ambalajshop": "16.12 caserole/pahare/prăjituri tükendi (mağaza adı gürültüsü); 'cutii pizza 40x40' 0 yeni → pizza önceliği 1 için 30 cm ölçüsü; burger/bol/12 oz kalıcı B2B talep tazelemesi",
+    "emmar": "16.12 sferic/racord/gaz/alamă işlendi (racord flexibil egzoz gürültüsü); sırada lavabo/duş bataryası (Baterii sanitare #12), pexal fiting (11.12 önerisi), olandez (16.12 sferic aramasında geçti)",
+    "ferroshop": "Crăciun'a 9 gün, ışık doydu; Revelion + doğum günü kalıcı talebi: balon rakamları, 'La mulți ani' girlandı, globuri ve hediye poşeti son dalga"
   }
 }

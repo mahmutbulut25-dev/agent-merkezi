@@ -1358,8 +1358,8 @@
 "cutii prajituri ieftine": {
 "kelime": "cutii prajituri ieftine",
 "ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
+"son": "2026-12-16",
+"gorulme": 6,
 "niyet": [
 "satin_alma"
 ],
@@ -1436,8 +1436,8 @@
 "cutii pentru prajituri": {
 "kelime": "cutii pentru prajituri",
 "ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
+"son": "2026-12-16",
+"gorulme": 6,
 "niyet": [
 "genel"
 ],
@@ -3543,8 +3543,8 @@
 "cutii pizza 40x40": {
 "kelime": "cutii pizza 40x40",
 "ilk": "2026-12-03",
-"son": "2026-12-06",
-"gorulme": 4,
+"son": "2026-12-16",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3884,8 +3884,8 @@
 "pahare carton cafea": {
 "kelime": "pahare carton cafea",
 "ilk": "2026-12-06",
-"son": "2026-12-13",
-"gorulme": 5,
+"son": "2026-12-16",
+"gorulme": 6,
 "niyet": [
 "genel"
 ],
@@ -3906,8 +3906,8 @@
 "pahare carton cafea cu capac": {
 "kelime": "pahare carton cafea cu capac",
 "ilk": "2026-12-06",
-"son": "2026-12-13",
-"gorulme": 5,
+"son": "2026-12-16",
+"gorulme": 6,
 "niyet": [
 "genel"
 ],
@@ -4027,8 +4027,8 @@
 "pahare carton cafea ieftine": {
 "kelime": "pahare carton cafea ieftine",
 "ilk": "2026-12-06",
-"son": "2026-12-13",
-"gorulme": 5,
+"son": "2026-12-16",
+"gorulme": 6,
 "niyet": [
 "satin_alma"
 ],
@@ -4049,8 +4049,8 @@
 "pahare carton pentru cafea": {
 "kelime": "pahare carton pentru cafea",
 "ilk": "2026-12-06",
-"son": "2026-12-13",
-"gorulme": 5,
+"son": "2026-12-16",
+"gorulme": 6,
 "niyet": [
 "genel"
 ],
@@ -5013,8 +5013,8 @@
 "caserole aluminiu cu capac": {
 "kelime": "caserole aluminiu cu capac",
 "ilk": "2026-12-13",
-"son": "2026-12-13",
-"gorulme": 1,
+"son": "2026-12-16",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -5482,5 +5482,412 @@
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
+},
+"caserole aluminiu": {
+"kelime": "caserole aluminiu",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"caserole aluminiu unica folosinta": {
+"kelime": "caserole aluminiu unica folosinta",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole aluminiu kaufland": {
+"kelime": "caserole aluminiu kaufland",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole aluminiu auchan": {
+"kelime": "caserole aluminiu auchan",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole aluminiu rotunde": {
+"kelime": "caserole aluminiu rotunde",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole aluminiu carrefour": {
+"kelime": "caserole aluminiu carrefour",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole aluminiu cozonac": {
+"kelime": "caserole aluminiu cozonac",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole aluminiu metro": {
+"kelime": "caserole aluminiu metro",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole aluminiu cuptor": {
+"kelime": "caserole aluminiu cuptor",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare carton cafea personalizate": {
+"kelime": "pahare carton cafea personalizate",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare carton cafea craciun": {
+"kelime": "pahare carton cafea craciun",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare carton cafea metro": {
+"kelime": "pahare carton cafea metro",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare carton cafea 8 oz": {
+"kelime": "pahare carton cafea 8 oz",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare carton cafea emag": {
+"kelime": "pahare carton cafea emag",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare carton cafea auchan": {
+"kelime": "pahare carton cafea auchan",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare cafea carton 7oz": {
+"kelime": "pahare cafea carton 7oz",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii prajituri": {
+"kelime": "cutii prajituri",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii prajituri cu fereastra": {
+"kelime": "cutii prajituri cu fereastra",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii prajituri jumbo": {
+"kelime": "cutii prajituri jumbo",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii prajituri cu tavita": {
+"kelime": "cutii prajituri cu tavita",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii prajituri cu fereastra jumbo": {
+"kelime": "cutii prajituri cu fereastra jumbo",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii prajituri 1 kg": {
+"kelime": "cutii prajituri 1 kg",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii prajituri craciun": {
+"kelime": "cutii prajituri craciun",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii prajituri mici": {
+"kelime": "cutii prajituri mici",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii prajituri pepco": {
+"kelime": "cutii prajituri pepco",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii prajituri pret": {
+"kelime": "cutii prajituri pret",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii carton prajituri ieftine": {
+"kelime": "cutii carton prajituri ieftine",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii de ambalat prajituri ieftine": {
+"kelime": "cutii de ambalat prajituri ieftine",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii pentru prajituri nunta ieftine": {
+"kelime": "cutii pentru prajituri nunta ieftine",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii pentru prajituri din carton": {
+"kelime": "cutii pentru prajituri din carton",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii pentru prajituri cu fereastra": {
+"kelime": "cutii pentru prajituri cu fereastra",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii pentru prajituri nunta": {
+"kelime": "cutii pentru prajituri nunta",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii pentru prajituri jumbo": {
+"kelime": "cutii pentru prajituri jumbo",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii pentru prajituri plastic": {
+"kelime": "cutii pentru prajituri plastic",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii pentru prajituri ieftine": {
+"kelime": "cutii pentru prajituri ieftine",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii pentru prajituri emag": {
+"kelime": "cutii pentru prajituri emag",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii pentru prajituri mici": {
+"kelime": "cutii pentru prajituri mici",
+"ilk": "2026-12-16",
+"son": "2026-12-16",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
 }
 }
