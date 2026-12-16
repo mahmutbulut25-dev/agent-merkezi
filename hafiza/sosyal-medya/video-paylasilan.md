@@ -99,3 +99,9 @@
 | 2026-12-16 | emmar | emmar:https://emmar.ro/produs/aerisitor-manual-12-3268:2026-12-16 | ✓ 1474221224221920 | ✓ 18135885298892829 |
 | 2026-12-16 | emmar | emmar:https://emmar.ro/produs/conector-din-alama-ptr-teava-cupru-1812-fe-2800:2026-12-16 | ✓ 1112075848459760 | ✓ 18083293943725695 |
 | 2026-12-16 | emmar | emmar:https://emmar.ro/produs/filtru-y-1-3000:2026-12-16 | ✓ 1172010002367138 | ✓ 18123445184322957 |
+| 2026-12-16 | ferroshop | ferroshop:https://ferroshop.ro/urun/set-12-pixuri-cu-gel-cu-capac-07-mm-culoare-albastru:2026-12-16 | ✓ 2059931441370120 | ✓ 18396696406229616 |
+| 2026-12-16 | ferroshop | ferroshop:https://ferroshop.ro/urun/beteala-pentru-brad-auriu-sampanie-14-cm-2-m-pachet-10-bucati:2026-12-16 | ✓ 2280018949592202 | ✓ 18123872581997822 |
+| 2026-12-16 | ferroshop | ferroshop:https://ferroshop.ro/urun/balon-folie-cutie-cadou-cu-happy-birthday-albastru-cu-auriu-68-cm-pachet-12-bucati:2026-12-16 | ✓ 1580049303960056 | ✓ 18068503886550677 |
+| 2026-12-16 | ferroshop | ferroshop:https://ferroshop.ro/urun/punga-cadou-de-craciun-rosie-cu-globuri-clopotei-brad-si-ren-si-inscriptia-merry-christmas-175-8-24-cm-pachet-12-bucati-modele-asortate:2026-12-16 | ✓ 1001164506046698 | ✓ 17969441889235580 |
+| 2026-12-16 | ferroshop | ferroshop:https://ferroshop.ro/urun/perdea-decorativa-cu-franjuri-din-folie-roz-cu-efect-holografic-100-200-cm-pachet-12-bucati:2026-12-16 | ✓ 2390151958425432 | ✓ 17915152605570752 |
+| 2026-12-16 | ferroshop | ferroshop:https://ferroshop.ro/urun/sacosa-cadou-de-craciun-cu-figurina-cu-picioare-atarnate-55-22-cm-pachet-12-bucati-3-modele-asortate:2026-12-16 | ✓ 1892303858749995 | ✓ 18151995883572453 |
