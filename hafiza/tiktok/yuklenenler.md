@@ -35,3 +35,4 @@
 | 2026-12-16 | Pui hârtie în cutia de pizza? \| Hârtie cu PP pentru Pizza | https://ambalajshop.ro/urun/hartie-cu-pp-pentru-pizza-30x30-cm-1000-buccutie-0pQc5 | https://youtube.com/shorts/uk0VwstZa4w |
 | 2026-12-16 | Ai nevoie de pahare pentru servit rapid? \| Pahare din Plastic, 200 cc, Transparente / Albe | https://ambalajshop.ro/urun/pahare-pp-transparente-200-ml-17-g-6HUKf | https://youtube.com/shorts/er2X1z60nKM |
 | 2026-12-16 | Ai prăjituri lungi de livrat? \| Cutii Tort Black Baton / Holder 33x11x12 CM | https://ambalajshop.ro/urun/cutie-tort-negru-cu-maner-baton-tXJvD | https://youtube.com/shorts/X2PhMuG87GM |
+| 2026-12-16 | Servești pizza la felie și cutiile se termină? \| Felii Pizza | https://ambalajshop.ro/urun/cutie-kraft-pentru-felie-pizza-32-cm-95Mxt | https://youtube.com/shorts/xGPmm-cPSQg |
