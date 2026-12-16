@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-16 10:36",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 309,
+  "rapor": "✅ Editörün işaretlediği iki taslak düzeltildi. Doğrulama komutu çalıştıramadım, çünkü Bash bu oturumda reddedildi. JSON'u elle yazdım ve düzenleme araçlarının başarı çıktısına güvendim.\n\nEmmar · Tumblr · modüler kolektör (`emmar-tumblr-distribuitor-modular.json`):\n- Katalogda 2, 3 ve 6 yollu modeller olduğu için \"iki distribuitor\" cümlesi düzeltildi.\n- Tablo artık eşdeğer iki ürünü karşılaştırıyor: 3/4×16×3 yollu (EVP-DA1634/3DP) ile 6 yollu (EVP-DA1634/6DP).\n- Euroconi bilgisi düzeltildi. İkisinde de \"kit euroconuri 16×2×1/2\" var. Modüler seride (/2, /3, /6) fişte bu kit geçmiyor, metin bunu söylüyor.\n- \"Fişte olmayanlar\" listesinden yanlış \"3 yollu euroconi var mı\" maddesi çıkarıldı.\n- Başlıklar H3'ten H2'ye çevrildi.\n- Montaj bölümüne yetkili tesisatçı uyarısı eklendi (boşaltılmış, basınçsız tesisat, sonrasında sızdırmazlık kontrolü).\n- Fiyat ve mağaza linki yok. Emmar.ro düz metin ve rehber linki duruyor.\n\nEmmar · WordPress · magnetik su terazisi (`emmar-wordpress-nivela-magnetica.json`):\n- \"Păstreaz-o\" yazımı \"Păstrează-o\" olarak düzeltildi, hem JSON'da hem taslak HTML'de.\n\nKolektör taslağının `.html` kopyası da yeni metne göre güncellendi.",
+  "onaylar": [],
+  "eylemler": [
+    "Emmar · Tumblr · Modüler kolektör 3 veya 6 yollu (interaks 36 mm) → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/836145172751532032 · Telegram'a duyuruldu https://t.me/emmar_ro/18"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": [
+    "Emmar · WordPress · Magnetik su terazisi 1000 mm, 3 kabarcıklı: nasıl kullanılır → patrona sorulmadı, duzeltilecek/ klasörüne kondu"
+  ]
+}
