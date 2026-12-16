@@ -68,3 +68,4 @@
 | 2026-12-16 | Clientul cere siguranță la instalația de gaz? #Shorts | https://emmar.ro/produs/set-detector-gaz-220vac-cu-electrovalva-9-12vcc-34-7306 |  | https://youtube.com/shorts/xOSVB-4NfeU |
 | 2026-12-16 | Caloriferul face zgomot și nu se încălzește? \| Aerisitor manual 1/2 #Shorts | https://emmar.ro/produs/aerisitor-manual-12-3268 |  | https://youtube.com/shorts/HcNc9agwS1U |
 | 2026-12-16 | Ai o îmbinare de țeavă de cupru de făcut? \| Conector din alama ptr teava cupru 18*1/2 FE #Shorts | https://emmar.ro/produs/conector-din-alama-ptr-teava-cupru-1812-fe-2800 |  | https://youtube.com/shorts/1vlNWQcc55k |
+| 2026-12-16 | Montezi o instalație sanitară nouă? \| Filtru Y 1 #Shorts | https://emmar.ro/produs/filtru-y-1-3000 |  | https://youtube.com/shorts/UAwPhdt1L_o |
