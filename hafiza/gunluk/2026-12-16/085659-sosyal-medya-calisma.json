@@ -1,0 +1,24 @@
+{
+  "zaman": "2026-12-16 08:56",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 123,
+  "rapor": "3 taslak hazır, 3 markanın da onay dosyası `calisma/cikti/onaylar/` altında. Yayın saatleri 09:30, 11:00 ve 19:30.\n\n- **ambalajshop:** Noel temalı beyaz pizza kutusu, 32x32 cm, 100'lük set, 6 baskı modeli, 104,71 RON TVA dahil. Açı sezon geri sayımı. Yayın 11:00.\n- **emmar:** Küvet bataryası, sabit gaga (EL-B601), 159,99 RON TVA dahil, ürün vitrini açısı. Yayın 09:30.\n- **ferroshop:** „JOY” yazılı beyaz Noel süsü, 13 cm, 12 setlik paket (24 adet), 35,99 RON TVA dahil. Açı sezon geri sayımı. Yayın 19:30.\n\nBilgiler sadece katalog kayıtlarından ve markaların onaylı mesajlarından alındı. \"garantie\" ve \"gratuită\" gibi bekçiyi takabilecek kelimeler çıkarıldı.\n\n⚠️ Bash izni bu çalışmada reddedildi. Bu yüzden taslak JSON'larını geçerlilik denetiminden geçiremedim, bekçi ve görsel denetimi çalıştırıcıda yapılacak. Hazırlananlar ve ürün bilgi kayıtları Edit ile eklendi.\n\nEmmar bataryasının sayfasında malzeme, kaplama ve bağlantı ölçüsü yok. Bunlar paylaşıma girmedi.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Cutie pizza 32x32 cm de Crăciun, albă, 100 buc/set → ambalajshop: Facebook ✓ (gönderi 721940204339192_122192883662974055), Instagram ✓ (gönderi 18136846444808706)",
+    "Emmar · Baterie cadă pipă fixă (EL-B601) → emmar: Facebook ✓ (gönderi 1294303120443630_122128673523501036), Instagram ✓ (gönderi 18138214945781616)",
+    "Ferroshop · Set 2 ornamente „JOY”, albe, 13 cm – pachet 12 seturi → ferroshop: Facebook ✓ (gönderi 1381610295044464_122120084133541729), Instagram ✓ (gönderi 18081314018460766)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=178sn deneme=2 gecti=True atlandi=None sorunlar=[]",
+    "görsel [emmar]: süre=141sn deneme=2 gecti=True atlandi=None sorunlar=[]",
+    "görsel [ferroshop]: süre=170sn deneme=2 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
