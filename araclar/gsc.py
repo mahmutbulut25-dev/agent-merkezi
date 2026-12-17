@@ -58,6 +58,14 @@ def main() -> int:
     gun = p.parse_args().gun
 
     if not os.environ.get("GSC_HESAP_JSON"):
+        # Anahtar yoksa: Mac görevinin GSC arayüzünden okuduğu veri (araclar/gsc_metin.py) kullanılır.
+        hazir = sorted((o.KOK / "hafiza" / "seo-analist" / "gsc").glob("*.json")) if hasattr(o, "KOK") else []
+        hazir = [h for h in hazir if not h.stem.endswith("-onceki")]
+        for h in hazir:
+            (o.VERI / f"gsc-{h.stem}.json").write_text(h.read_text(encoding="utf-8"), encoding="utf-8")
+        if hazir:
+            print("GSC: arayüzden alınan veri kullanıldı:", ", ".join(h.stem for h in hazir))
+            return 0
         (o.VERI / "gsc-NOT.txt").write_text(
             "Search Console bağlantısı henüz kurulmadı (GSC_HESAP_JSON yok). KURULUM.md → Bölüm 7.", encoding="utf-8")
         print("GSC_HESAP_JSON yok; atlandı.")

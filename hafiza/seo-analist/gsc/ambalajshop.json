@@ -1,0 +1,1036 @@
+{
+ "marka": "ambalajshop",
+ "mulk": "https://ambalajshop.ro/",
+ "donem": [
+  "2026-09-16",
+  "2026-12-15"
+ ],
+ "kaynak": "GSC arayüzü (Chrome, Mac görevi)",
+ "alindi": "2026-12-17",
+ "sorgular": [
+  {
+   "query": "pungi biodegradabile",
+   "tiklama": 0,
+   "gosterim": 739,
+   "to": 0.0,
+   "sira": 66.4,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "ambalaj",
+   "tiklama": 1,
+   "gosterim": 728,
+   "to": 0.1,
+   "sira": 7.4,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutii pizza",
+   "tiklama": 1,
+   "gosterim": 624,
+   "to": 0.2,
+   "sira": 31.9,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "ambalaje",
+   "tiklama": 0,
+   "gosterim": 603,
+   "to": 0.0,
+   "sira": 40.6,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutii pizza 32x32",
+   "tiklama": 2,
+   "gosterim": 361,
+   "to": 0.6,
+   "sira": 19.1,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pahare carton",
+   "tiklama": 0,
+   "gosterim": 283,
+   "to": 0.0,
+   "sira": 49.2,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "caserole aluminiu",
+   "tiklama": 0,
+   "gosterim": 266,
+   "to": 0.0,
+   "sira": 41.7,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "punga biodegradabila",
+   "tiklama": 0,
+   "gosterim": 249,
+   "to": 0.0,
+   "sira": 71.7,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "sacose biodegradabile",
+   "tiklama": 0,
+   "gosterim": 230,
+   "to": 0.0,
+   "sira": 64.6,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutie pizza",
+   "tiklama": 0,
+   "gosterim": 224,
+   "to": 0.0,
+   "sira": 49.3,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "ambalaje fast food",
+   "tiklama": 0,
+   "gosterim": 220,
+   "to": 0.0,
+   "sira": 51.9,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "ambalaj shop",
+   "tiklama": 90,
+   "gosterim": 205,
+   "to": 43.9,
+   "sira": 1.4,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutii meniu",
+   "tiklama": 0,
+   "gosterim": 194,
+   "to": 0.0,
+   "sira": 38.0,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pungi ecologice",
+   "tiklama": 0,
+   "gosterim": 191,
+   "to": 0.0,
+   "sira": 65.9,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pungi biodegradabile pret",
+   "tiklama": 0,
+   "gosterim": 186,
+   "to": 0.0,
+   "sira": 59.9,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "discuri tort",
+   "tiklama": 0,
+   "gosterim": 180,
+   "to": 0.0,
+   "sira": 39.5,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pungi bio",
+   "tiklama": 0,
+   "gosterim": 169,
+   "to": 0.0,
+   "sira": 68.5,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutii pentru prajituri",
+   "tiklama": 0,
+   "gosterim": 167,
+   "to": 0.0,
+   "sira": 50.1,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "sosiere",
+   "tiklama": 0,
+   "gosterim": 160,
+   "to": 0.0,
+   "sira": 40.3,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "ambalaj biodegradabil",
+   "tiklama": 0,
+   "gosterim": 157,
+   "to": 0.0,
+   "sira": 61.1,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pahare plastic",
+   "tiklama": 0,
+   "gosterim": 145,
+   "to": 0.0,
+   "sira": 32.6,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pungi tacamuri",
+   "tiklama": 0,
+   "gosterim": 139,
+   "to": 0.0,
+   "sira": 34.3,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "dispenser servetele",
+   "tiklama": 0,
+   "gosterim": 138,
+   "to": 0.0,
+   "sira": 60.3,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pahare cafea carton",
+   "tiklama": 0,
+   "gosterim": 137,
+   "to": 0.0,
+   "sira": 42.2,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pahar carton cafea",
+   "tiklama": 0,
+   "gosterim": 136,
+   "to": 0.0,
+   "sira": 54.3,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "ambalajshop",
+   "tiklama": 59,
+   "gosterim": 135,
+   "to": 43.7,
+   "sira": 1.1,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutii pizza personalizate",
+   "tiklama": 0,
+   "gosterim": 131,
+   "to": 0.0,
+   "sira": 29.9,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "tacamuri unica folosinta",
+   "tiklama": 0,
+   "gosterim": 128,
+   "to": 0.0,
+   "sira": 57.5,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pahare plastic transparente",
+   "tiklama": 0,
+   "gosterim": 127,
+   "to": 0.0,
+   "sira": 26.2,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutii de pizza",
+   "tiklama": 0,
+   "gosterim": 127,
+   "to": 0.0,
+   "sira": 58.2,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutii tort",
+   "tiklama": 0,
+   "gosterim": 125,
+   "to": 0.0,
+   "sira": 40.9,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pahare carton cafea",
+   "tiklama": 0,
+   "gosterim": 125,
+   "to": 0.0,
+   "sira": 51.3,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "caserole termosudabile",
+   "tiklama": 0,
+   "gosterim": 119,
+   "to": 0.0,
+   "sira": 37.4,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pungi hartie cu fereastra",
+   "tiklama": 0,
+   "gosterim": 111,
+   "to": 0.0,
+   "sira": 36.6,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pahar carton",
+   "tiklama": 0,
+   "gosterim": 109,
+   "to": 0.0,
+   "sira": 52.9,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "parfum de rufe concentrat",
+   "tiklama": 0,
+   "gosterim": 108,
+   "to": 0.0,
+   "sira": 57.1,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutie cartofi",
+   "tiklama": 0,
+   "gosterim": 104,
+   "to": 0.0,
+   "sira": 36.7,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutii prajituri cu fereastra",
+   "tiklama": 0,
+   "gosterim": 103,
+   "to": 0.0,
+   "sira": 34.7,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "ambalaje plastic",
+   "tiklama": 0,
+   "gosterim": 103,
+   "to": 0.0,
+   "sira": 74.0,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "boluri salata",
+   "tiklama": 0,
+   "gosterim": 101,
+   "to": 0.0,
+   "sira": 33.9,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutii prajituri",
+   "tiklama": 0,
+   "gosterim": 99,
+   "to": 0.0,
+   "sira": 45.0,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "servetele hartie",
+   "tiklama": 0,
+   "gosterim": 99,
+   "to": 0.0,
+   "sira": 56.0,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutii popcorn personalizate",
+   "tiklama": 0,
+   "gosterim": 97,
+   "to": 0.0,
+   "sira": 16.4,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pret pungi biodegradabile",
+   "tiklama": 0,
+   "gosterim": 95,
+   "to": 0.0,
+   "sira": 54.9,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pahare din carton",
+   "tiklama": 0,
+   "gosterim": 95,
+   "to": 0.0,
+   "sira": 55.3,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "folie stretch neagra",
+   "tiklama": 0,
+   "gosterim": 94,
+   "to": 0.0,
+   "sira": 42.4,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "folie alimentara",
+   "tiklama": 1,
+   "gosterim": 92,
+   "to": 1.1,
+   "sira": 56.0,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "folie alimentara stretch",
+   "tiklama": 0,
+   "gosterim": 92,
+   "to": 0.0,
+   "sira": 29.1,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pahare de carton cafea",
+   "tiklama": 0,
+   "gosterim": 92,
+   "to": 0.0,
+   "sira": 50.4,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "dispensere",
+   "tiklama": 0,
+   "gosterim": 92,
+   "to": 0.0,
+   "sira": 63.1,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "ambalaje biodegradabile",
+   "tiklama": 0,
+   "gosterim": 92,
+   "to": 0.0,
+   "sira": 66.0,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutii carton mancare",
+   "tiklama": 0,
+   "gosterim": 90,
+   "to": 0.0,
+   "sira": 51.2,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pungi biodegradabile producator",
+   "tiklama": 0,
+   "gosterim": 90,
+   "to": 0.0,
+   "sira": 75.9,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pungi biodegradabile si compostabile",
+   "tiklama": 0,
+   "gosterim": 88,
+   "to": 0.0,
+   "sira": 67.7,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "ambalaje cofetarie",
+   "tiklama": 0,
+   "gosterim": 84,
+   "to": 0.0,
+   "sira": 49.7,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "ambalaje catering",
+   "tiklama": 0,
+   "gosterim": 84,
+   "to": 0.0,
+   "sira": 51.5,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "prosoape hartie pliate",
+   "tiklama": 0,
+   "gosterim": 83,
+   "to": 0.0,
+   "sira": 55.0,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "dispenser prosoape hartie",
+   "tiklama": 0,
+   "gosterim": 83,
+   "to": 0.0,
+   "sira": 61.0,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "ambalaj clatite",
+   "tiklama": 0,
+   "gosterim": 82,
+   "to": 0.0,
+   "sira": 23.3,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pahare de carton",
+   "tiklama": 0,
+   "gosterim": 80,
+   "to": 0.0,
+   "sira": 58.4,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "dispenser hartie maini",
+   "tiklama": 0,
+   "gosterim": 79,
+   "to": 0.0,
+   "sira": 55.7,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutii carton albe",
+   "tiklama": 0,
+   "gosterim": 78,
+   "to": 0.0,
+   "sira": 38.4,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "coltare shaorma",
+   "tiklama": 0,
+   "gosterim": 78,
+   "to": 0.0,
+   "sira": 54.3,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "caserole prajituri",
+   "tiklama": 0,
+   "gosterim": 75,
+   "to": 0.0,
+   "sira": 19.1,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "caserole pp",
+   "tiklama": 0,
+   "gosterim": 75,
+   "to": 0.0,
+   "sira": 32.1,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutii cartofi prajiti",
+   "tiklama": 0,
+   "gosterim": 75,
+   "to": 0.0,
+   "sira": 39.2,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "producator pungi biodegradabile",
+   "tiklama": 0,
+   "gosterim": 75,
+   "to": 0.0,
+   "sira": 69.3,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pungi fast food",
+   "tiklama": 0,
+   "gosterim": 74,
+   "to": 0.0,
+   "sira": 36.0,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "tacâmuri de unică folosință pentru restaurant",
+   "tiklama": 0,
+   "gosterim": 74,
+   "to": 0.0,
+   "sira": 47.6,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pahare cocktail plastic",
+   "tiklama": 0,
+   "gosterim": 73,
+   "to": 0.0,
+   "sira": 20.5,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "sosiere plastic cu capac",
+   "tiklama": 0,
+   "gosterim": 73,
+   "to": 0.0,
+   "sira": 52.2,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutii cu fereastra",
+   "tiklama": 0,
+   "gosterim": 72,
+   "to": 0.0,
+   "sira": 43.3,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutie tort",
+   "tiklama": 0,
+   "gosterim": 71,
+   "to": 0.0,
+   "sira": 40.5,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "ambalaje horeca personalizate",
+   "tiklama": 1,
+   "gosterim": 70,
+   "to": 1.4,
+   "sira": 20.6,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "set pahare cafea carton",
+   "tiklama": 0,
+   "gosterim": 70,
+   "to": 0.0,
+   "sira": 45.9,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "ambalaje cofetarii",
+   "tiklama": 0,
+   "gosterim": 69,
+   "to": 0.0,
+   "sira": 25.5,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "bol salata",
+   "tiklama": 0,
+   "gosterim": 69,
+   "to": 0.0,
+   "sira": 47.4,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "fabrica pungi biodegradabile",
+   "tiklama": 0,
+   "gosterim": 68,
+   "to": 0.0,
+   "sira": 60.2,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "ambalaje cartofi prajiti",
+   "tiklama": 0,
+   "gosterim": 67,
+   "to": 0.0,
+   "sira": 41.4,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutie de hamburgeri",
+   "tiklama": 0,
+   "gosterim": 67,
+   "to": 0.0,
+   "sira": 53.4,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "sapun spuma",
+   "tiklama": 0,
+   "gosterim": 66,
+   "to": 0.0,
+   "sira": 58.7,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pahare din plastic",
+   "tiklama": 0,
+   "gosterim": 65,
+   "to": 0.0,
+   "sira": 41.7,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pahare carton cafea cu capac",
+   "tiklama": 0,
+   "gosterim": 65,
+   "to": 0.0,
+   "sira": 44.9,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutii burger",
+   "tiklama": 0,
+   "gosterim": 65,
+   "to": 0.0,
+   "sira": 50.2,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "sita pisoar",
+   "tiklama": 0,
+   "gosterim": 64,
+   "to": 0.0,
+   "sira": 47.0,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "sapun lichid spuma",
+   "tiklama": 0,
+   "gosterim": 64,
+   "to": 0.0,
+   "sira": 56.0,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "dispenser hartie",
+   "tiklama": 0,
+   "gosterim": 63,
+   "to": 0.0,
+   "sira": 58.6,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pahare shot plastic",
+   "tiklama": 0,
+   "gosterim": 62,
+   "to": 0.0,
+   "sira": 40.4,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "ambalaje horeca iasi",
+   "tiklama": 2,
+   "gosterim": 61,
+   "to": 3.3,
+   "sira": 10.5,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutii hamburger",
+   "tiklama": 0,
+   "gosterim": 60,
+   "to": 0.0,
+   "sira": 52.3,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "tavi carton aurii",
+   "tiklama": 0,
+   "gosterim": 59,
+   "to": 0.0,
+   "sira": 43.2,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "dispenser prosoape pliate",
+   "tiklama": 0,
+   "gosterim": 59,
+   "to": 0.0,
+   "sira": 49.3,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "tacamuri bio",
+   "tiklama": 0,
+   "gosterim": 58,
+   "to": 0.0,
+   "sira": 25.6,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pungi polipropilena",
+   "tiklama": 0,
+   "gosterim": 58,
+   "to": 0.0,
+   "sira": 55.6,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "novapak ambalaje",
+   "tiklama": 1,
+   "gosterim": 57,
+   "to": 1.8,
+   "sira": 6.4,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutii prajituri carton",
+   "tiklama": 0,
+   "gosterim": 57,
+   "to": 0.0,
+   "sira": 36.9,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "sapun lichid 5l",
+   "tiklama": 0,
+   "gosterim": 56,
+   "to": 0.0,
+   "sira": 33.5,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pahare de plastic",
+   "tiklama": 0,
+   "gosterim": 56,
+   "to": 0.0,
+   "sira": 41.3,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "ambalaje alimentare",
+   "tiklama": 0,
+   "gosterim": 56,
+   "to": 0.0,
+   "sira": 44.7,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "pahare de cafea carton",
+   "tiklama": 0,
+   "gosterim": 56,
+   "to": 0.0,
+   "sira": 48.5,
+   "onceki_sira": null,
+   "sira_degisim": null
+  }
+ ],
+ "sayfalar": [
+  {
+   "page": "https://ambalajshop.ro/",
+   "tiklama": 249,
+   "gosterim": 3488
+  },
+  {
+   "page": "https://ambalajshop.ro/sektor/shaorma-kebab-p8u9t",
+   "tiklama": 12,
+   "gosterim": 378
+  },
+  {
+   "page": "https://ambalajshop.ro/livrare/bucuresti",
+   "tiklama": 11,
+   "gosterim": 334
+  },
+  {
+   "page": "https://ambalajshop.ro/livrare/cluj",
+   "tiklama": 11,
+   "gosterim": 269
+  },
+  {
+   "page": "https://ambalajshop.ro/kategoriile",
+   "tiklama": 9,
+   "gosterim": 510
+  },
+  {
+   "page": "https://ambalajshop.ro/pagina/despre-noi",
+   "tiklama": 8,
+   "gosterim": 200
+  },
+  {
+   "page": "https://ambalajshop.ro/kategori/cutii-prajituri",
+   "tiklama": 7,
+   "gosterim": 948
+  },
+  {
+   "page": "https://ambalajshop.ro/livrare/iasi",
+   "tiklama": 7,
+   "gosterim": 157
+  },
+  {
+   "page": "https://ambalajshop.ro/kategori/cutii-pizza",
+   "tiklama": 6,
+   "gosterim": 1162
+  },
+  {
+   "page": "https://ambalajshop.ro/livrare/alba",
+   "tiklama": 6,
+   "gosterim": 96
+  }
+ ],
+ "firsatlar_sira_4_20": [
+  {
+   "query": "ambalaj",
+   "tiklama": 1,
+   "gosterim": 728,
+   "to": 0.1,
+   "sira": 7.4,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutii pizza 32x32",
+   "tiklama": 2,
+   "gosterim": 361,
+   "to": 0.6,
+   "sira": 19.1,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "cutii popcorn personalizate",
+   "tiklama": 0,
+   "gosterim": 97,
+   "to": 0.0,
+   "sira": 16.4,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "caserole prajituri",
+   "tiklama": 0,
+   "gosterim": 75,
+   "to": 0.0,
+   "sira": 19.1,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "ambalaje horeca iasi",
+   "tiklama": 2,
+   "gosterim": 61,
+   "to": 3.3,
+   "sira": 10.5,
+   "onceki_sira": null,
+   "sira_degisim": null
+  },
+  {
+   "query": "novapak ambalaje",
+   "tiklama": 1,
+   "gosterim": 57,
+   "to": 1.8,
+   "sira": 6.4,
+   "onceki_sira": null,
+   "sira_degisim": null
+  }
+ ],
+ "marka_disi_tiklama": 8,
+ "toplam_tiklama_tabloda": 158,
+ "dizin": {
+  "dizinde": "1.05K",
+  "dizinde_degil": "3.14K",
+  "nedenler": {
+   "Page with redirect": 1251,
+   "Alternate page with proper canonical tag": 1151,
+   "Not found (404)": 198,
+   "Blocked due to other 4xx issue": 1,
+   "Excluded by ‘noindex’ tag": 1,
+   "Crawled - currently not indexed": 452,
+   "Duplicate, Google chose different canonical than user": 62,
+   "Discovered - currently not indexed": 22
+  }
+ }
+}
