@@ -57,3 +57,9 @@ felie pizza ana fotoğrafları yatay (1404×1120, 1501×721) → bu yolla pinlen
 | 2026-12-17 | 🎬 Ai nevoie de cutii mici pentru deserturi? Cutii Tort Black Square Handle 12x12x12 CM | https://ambalajshop.ro/urun/cutii-tort-negre-cu-maner-design-patrat-hbxFe | Shorts videosu (video pin, AI etiketli) | Cofetării |
 | 2026-12-17 | 🎬 Servești cocktailuri în pahare potrivite? | https://ambalajshop.ro/urun/pahar-cocktail-james-tritan-300-ml-transparent-5kQo9 | Shorts videosu (video pin, AI etiketli) | Take-away |
 | 2026-12-17 | 🎬 Cum împachetezi tacâmurile la pachet? Pungă pentru Tacâmuri, 8 × 24 cm | https://ambalajshop.ro/urun/pungi-albe-pentru-tacamuri-250-buc-fixFx | Shorts videosu (video pin, AI etiketli) | Take-away |
+| 2026-12-17 | Ce cutie de pizza alegi pentru o pizza de 30 cm? 30 sau 32 cm | https://sfaturideambalare.tumblr.com/post/836222653532684288 | inaltator-cutii-pizza-triplu-pentru-depozitare-eficienta-kkhEI sayfasındaki ilgili ürün fotoğrafı (boş beyaz+kraft "PIZZA" baskılı kutu, sZU2SEIQxrOwcFBCiTu2) | Cutii pizza |
+| 2026-12-17 | Ce mărime de cutie pentru cartofi prăjiți alegi? Mică, medie, mare sau X-Large | https://ghidulambalajelor.blogspot.com/2026/12/cutii-pentru-cartofi-prajiti-ce-marime.html | cutie-carton-pentru-cartofi-mari-design-urban-7ITC0 sayfası (boş Urban baskılı cartofi kutusu ürün fotoğrafı, myWfqO1rVJklMP3qLvqU) | Take-away |
+| 2026-12-17 | Servești cartofi prăjiți la pachet? Con din carton natur, și cu variantă cu sosieră | https://ambalajshop.ro/urun/cutie-carton-mica-pentru-pizza-meniu-sau-produse-alimentare-ufX3v | aynı sayfa (boş kraft con ürün fotoğrafı, 4CZnUE9hkAtoolXC9Czp; not: URL'de "pizza" geçse de ürün "Con Carton Natur + Sosieră") | Take-away |
+
+Not (17.12.2026): Pizza kutusu ürün sayfalarının kendi fotoğrafları yine listelenmedi (yatay). Ürün sayfalarındaki "ilgili ürünler"
+kare fotoğrafları listeleniyor; "PIZZA" baskılı beyaz+kraft kutu fotoğrafı (sZU2SEIQ…) bugün kullanıldı, tekrar kullanma.
