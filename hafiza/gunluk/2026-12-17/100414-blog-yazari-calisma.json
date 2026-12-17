@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-12-17 10:04",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 205,
+  "rapor": "✅ AmbalajShop: 2 yazı onaya sunuldu, yayın onay sonrası.\n\n1) Blogger (~1100 kelime): \"Patates kızartması kutusu: hangi boyutu seçmeli\"\n- İçerik: küçük/orta/büyük/X-Large kutular, kapaklı 550 cc model, tekli/çiftli porsiyon, Street Food ve kraft zarf. Tablo, \"kaç set lazım\" hesabı ve 5 soruluk SSS var.\n- Marka adı düz metin, rehber sitesine tek kategori linki. Fiyat ve mağaza linki yok.\n\n2) Tumblr (~430 kelime): \"Oval servis tepsisi: alüminyum mu siyah mı\"\n- İçerik: alüminyum 350/450/550 mm ve siyah plastik 550×378 tepsiler. Ölçü ve set tablosu, format seçimi, Yılbaşı catering örneği.\n- Fiyat ve mağaza linki yok.\n\nNotlar:\n- Katalogda olmayan bilgiler (X-Large ölçüsü, 10 kg'daki adet, alüminyum kapak, fırın dayanımı) \"belirtilmemiş\" olarak yazıldı. Hacim ve yüzey hesapları kendi hesabım ve yazıda etiketli.\n- Kelime sayısı Bash reddedildiği için elle tahmin. Sistem sınırın altında sayarsa bölüm eklenir.\n- Hafızadaki düzeltilecek AmbalajShop dosyaları zaten düzeltilmiş.\n- Öğleden sonraki görev WordPress sırasında, farklı bir konuyla yazılacak.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Blogger · Patates kızartması kutusu: hangi boyutu seçmeli → Blogger (ambalajshop): yayınlandı https://ghidulambalajelor.blogspot.com/2026/12/cutii-pentru-cartofi-prajiti-ce-marime.html · Telegram'a duyuruldu https://t.me/ambalajshop_ro/27",
+    "AmbalajShop · Tumblr · Oval servis tepsisi: alüminyum mu siyah mı → Tumblr (ambalajshop): yayınlandı https://sfaturideambalare.tumblr.com/post/836233752107679744 · Telegram'a duyuruldu https://t.me/ambalajshop_ro/28"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
