@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-17 11:20",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 238,
+  "rapor": "Düzeltilen dosya: `ferroshop-blogger-conuri-parfumate.json` (taslak `.html` ile birlikte). JSON'u çalıştırıp doğrulayamadım, çünkü Bash bu oturumda reddedildi. Düzenleri dosya düzenleme aracıyla yaptım.\n\nEditörün mesajı yarım kesilmişti, bu yüzden yalnızca görebildiğim maddeleri düzelttim. Mesajın kesilen kısmında başka madde varsa ona dokunmadım.\n\n- **Karışık set aroması (SSS):** \"Aromele exacte sunt pe cutia transparentă\" cümlesi kaldı. Yerine fişin aromaları saymadığı, bilginin belirtilmediği yazıldı.\n- **Kullanım:** \"Instrucțiunile exacte sunt pe cutia setului\" cümlesi kaldı. Yerine fişlerde kullanım talimatı olmadığı yazıldı.\n- **Hediye kutusuna sığma:** \"încape\" ve \"ai nevoie de o cutie mai generoasă\" ifadeleri yumuşatıldı: \"poate încăpea\", \"poate fi nevoie\". Kutu ölçüsü verisi olmadığı için önce ölçüp kontrol etmeleri öneriliyor.\n- **Tutucu ölçüleri:** \"Cel mai lat 14 × 8\" ifadesi kaldı, çünkü fişlerde hangi ölçünün genişlik olduğu yazmıyor. Metin artık bunu söylüyor ve yüzey alanına göre karşılaştırıyor (13 × 11 en büyük, 8 × 10 altılı paketlerin en küçüğü).\n- **Ek temizlik (kendi bulgum):** \"o citești pe cutia produsului\" ifadesi de doğrulanamadığı için kaldırıldı.\n\nFiyat ve mağaza linki yok. Site adı düz metin olarak duruyor. `ogrenilenler.md`'ye yeni ders ekleyemedim, çünkü bunun için Bash gerekiyordu.",
+  "onaylar": [],
+  "eylemler": [
+    "FerroShop · Blogger · Kokulu koniler: set ve tutucu seçimi → Blogger (ferroshop): yayınlandı https://ideidecadouri-ro.blogspot.com/2026/12/conuri-parfumate-cu-fum-descendent-ce.html · Telegram'a duyuruldu https://t.me/ferroshop_ro/25",
+    "FerroShop · Tumblr · Organza keseler 7×9 mi 10×15 mi → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/836238525489987584 · Telegram'a duyuruldu https://t.me/ferroshop_ro/26"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
