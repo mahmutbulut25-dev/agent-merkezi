@@ -49,6 +49,10 @@ Seviyen istemde yazar. Seviyenin üstünde iş yapmaya çalışma.
   yer tutucusu olur, gerçek bir müşteri logosu asla. Baskı bilgisi (teslim süresi, renk sayısı, min. adet) sadece
   sitede yazıyorsa kullanılır; yoksa "doğrulanamadı" deyip atla, patrondan isteme.
 
+- AMBALAJ BOŞ GÖSTERİLİR (patron, 17.12.2026: "biz pasta değil kutu satıyoruz, bunu hiçbir zaman atlama"):
+  AmbalajShop görsel/videolarında ürün ambalajın kendisidir. Kutu/ambalaj açıkken içinde pasta, pizza, yiyecek
+  gösterilmez; ürün boş, temiz ve net görünür. Hikâye videosu şablonu: `hafiza/hikaye-video/SABLON.md`.
+
 ## Patrona ihtiyaç duymadan çalış (patron kesin talimatı, 13.12.2026)
 - "Bana ihtiyaç duymayan ... bütün çalışmalar hatasız eksiksiz tamamlansın." Patrondan bilgi, karar, onay veya iş
   İSTEME. Bir bilgi eksikse o konuyu atla veya "doğrulanamadı" yaz, sitede/verilerde olanla devam et.

@@ -91,6 +91,7 @@ class Sahne:
     ses: np.ndarray | None = None   # bu sahnenin Romence seslendirmesi (44.1 kHz mono)
     _cap: object | None = None
     _son_kare: np.ndarray | None = None
+    canli: object | None = None     # hazır video zemin (hikaye_video.VideoKaynak); yoksa klasik yakınlaşma
 
 
 def _zemin_marka() -> np.ndarray:
@@ -192,13 +193,16 @@ def _klip_karesi(s: Sahne) -> np.ndarray | None:
     return s._son_kare
 
 
+def _karartma(boy: int) -> np.ndarray:
+    y = np.linspace(0, 1, boy, dtype=np.float32)[:, None, None]
+    return 1 - 0.55 * np.clip((0.30 - y) / 0.30, 0, 1) - 0.60 * np.clip((y - 0.62) / 0.38, 0, 1)
+
+
 def _zemin_tam(foto: Image.Image) -> np.ndarray:
     """Çizgi film sahnesi: tam ekran (Ken Burns için %10 büyük), yazılar okunsun diye üst/alt hafif karartma."""
     W2, H2 = int(W * 1.1), int(H * 1.1)
     z = np.array(ImageOps.fit(foto.convert("RGB"), (W2, H2))).astype(np.float32)
-    y = np.linspace(0, 1, H2)[:, None, None]
-    karart = 1 - 0.55 * np.clip((0.30 - y) / 0.30, 0, 1) - 0.60 * np.clip((y - 0.62) / 0.38, 0, 1)
-    return (z * karart).astype(np.uint8)
+    return (z * _karartma(H2)).astype(np.uint8)
 
 
 def _bolunmez(metin: str) -> str:
@@ -298,7 +302,9 @@ def _yapistir(kare: np.ndarray, rgba: np.ndarray, cx: float, cy: float, olcek: f
 
 def kare_ciz(s: Sahne, t: float, t_toplam: float, toplam: float) -> np.ndarray:
     klip = _klip_karesi(s)
-    if s.tur == "tam":
+    if s.tur == "tam" and s.canli is not None:
+        kare = s.canli.kare(t, s.sure)
+    elif s.tur == "tam":
         H2, W2 = s.zemin.shape[:2]
         z = 1.0 + 0.10 * min(t / max(s.sure, 0.1), 1.0)          # yavaş yakınlaşma
         cw, ch = int(W2 / z), int(H2 / z)
@@ -320,7 +326,8 @@ def kare_ciz(s: Sahne, t: float, t_toplam: float, toplam: float) -> np.ndarray:
             continue
         _yapistir(kare, y.dizi, y.merkez[0], y.merkez[1] + (1 - min(dt / 0.22, 1)) * 24,
                   0.55 + 0.45 * _ease_back(dt / 0.26), min(1.0, dt / 0.1))
-    if t < 0.18 and t_toplam - t > 0.05:  # whip (ilk sahnede yok: ilk kare = net kapak görseli)
+    surekli = getattr(s.canli, "surekli", False)  # tek parça video zemin (Veo): sahne geçişinde kaydırma yok
+    if t < 0.18 and t_toplam - t > 0.05 and not surekli:  # whip (ilk sahnede yok: ilk kare = net kapak görseli)
         p = t / 0.18
         k = int(70 * (1 - p)) * 2 + 1
         if k > 1:
