@@ -1,0 +1,26 @@
+{
+  "zaman": "2026-12-17 08:54",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 146,
+  "rapor": "Düzeltme turu tamamlandı: Emmar ve Ferroshop taslaklarını düzelttim. Bekçiyi yeniden çalıştırmadım, çünkü Bash iznim yok. Düzeltmeyi grep ile kontrol ettim ama JSON'ları bir ayrıştırıcıdan geçirmedim.\n\nBekçi, \"500 lei\" ve \"250 lei\" geçen ücretsiz teslimat ifadelerini fiyat sandığı için reddetmişti. İki taslakta da bu ifadeyi çıkardım. Ürün ve fiyat aynı kaldı.\n\n- **Emmar (Lacat 45 mm):** \"Livrare gratuită de la 500 lei\" yerine \"Consultanță tehnică\" yazdım. Bu, sitede yazan onaylı bir mesaj. Değişiklik görsel istemi, `gorsel_yazilari` ve icerik'teki görsel yazıları listesinde (Türkçe karşılığıyla).\n- **Ferroshop (Ciorapi 6'lı paket, 161,99 RON):** \"Livrare gratuită de la 250 lei\" yerine \"Livrare rapidă în toată România\" yazdım. Bu da sitede yazan onaylı bir mesaj. Değişiklik paylaşım metni, görsel istemi, `gorsel_yazilari` ve icerik'te (Türkçe karşılığıyla).\n\nAmbalajShop taslağına dokunmadım. `duzeltilecek/` klasörü yoktu.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Palete din lemn pentru cafea, 11 cm, 1000 buc → ambalajshop: Facebook ✓ (gönderi 721940204339192_122193049784974055), Instagram ✓ (gönderi 17988477029902002)",
+    "Emmar · Lacat 45mm → emmar: Facebook ✓ (gönderi 1294303120443630_122128925061501036), Instagram ✓ (gönderi 18667487608062949)",
+    "Ferroshop · Ciorapi mari de Crăciun, 35 × 55 cm, pachet 6 → ferroshop: Facebook ✓ (gönderi 1381610295044464_122120356815541729), Instagram ✓ (gönderi 18124232587766245)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: emmar.json: görsel: 500 RON gerçek bir varyant fiyatı değil (stoktaki fiyatlar: 20.49); ferroshop.json: metin: 250 RON gerçek bir varyant fiyatı değil (stoktaki fiyatlar: 161.99)"
+  ],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=82sn deneme=1 gecti=True atlandi=None sorunlar=[]",
+    "görsel [emmar]: süre=148sn deneme=2 gecti=True atlandi=None sorunlar=[]",
+    "görsel [ferroshop]: süre=85sn deneme=1 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
