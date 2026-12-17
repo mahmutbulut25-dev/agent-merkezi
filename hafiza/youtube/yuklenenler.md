@@ -72,3 +72,14 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-17 | Ai nevoie de cutii mici pentru deserturi? \| Cutii Tort Black Square Handle 12x12x12 CM #Shorts | https://ambalajshop.ro/urun/cutii-tort-negre-cu-maner-design-patrat-hbxFe |  | https://youtube.com/shorts/VyDI4P4cz1I |
 | 2026-12-17 | Servești cocktailuri în pahare potrivite? #Shorts | https://ambalajshop.ro/urun/pahar-cocktail-james-tritan-300-ml-transparent-5kQo9 |  | https://youtube.com/shorts/2_jaiFh3aZs |
 | 2026-12-17 | Cum împachetezi tacâmurile la pachet? \| Pungă pentru Tacâmuri, 8 × 24 cm #Shorts | https://ambalajshop.ro/urun/pungi-albe-pentru-tacamuri-250-buc-fixFx |  | https://youtube.com/shorts/-AnI7UmPLnY |
+| 2026-12-17 | REDDEDİLDİ: Kanca sahnesinde (0.4-1.9 sn) 'Ce pui în comenzile la pachet de Halloween?' yazısı en üstt… | https://ambalajshop.ro/urun/pungi-de-hartie-halloween-cu-maner-plat-3-dimensiuni-set-250-buc-hhk4l | | |
+| 2026-12-17 | REDDEDİLDİ: Sahne 2'de (4.9-7.9 sn) 'Sacoșe din Hârtie cu Mâner Plat Personalizate' altyazısı çantanın… | https://ambalajshop.ro/urun/sacose-din-hartie-cu-maner-plat-personalizate-jyaec | | |
+| 2026-12-17 | REDDEDİLDİ: Sahne 2'de (4.9-9.4 sn) ürün adı kutusu paketin tam üstüne biniyor. Ürünün markası ve etik… | https://ambalajshop.ro/urun/hartie-igienica-3-straturi-0z2mv | | |
+| 2026-12-17 | REDDEDİLDİ: 2. sahnede (4.9-9.4 sn) ürün adı yazısı paketin tam üstüne biniyor. Onda logosunu ve ürün … | https://ambalajshop.ro/urun/hartie-igienica-8-buc-7jBG5 | | |
+| 2026-12-17 | REDDEDİLDİ: Kanca 'tocmai în service?' belirsiz ve doğal değil. Romencede 'service' araba servisi anla… | https://ambalajshop.ro/urun/hartie-igienica-50m-aozix | | |
+| 2026-12-17 | REDDEDİLDİ: Kanca ile görsel tutarsız: 'rafturile' (raflar) diyor, ama sahnede tuvaletteki boş rulo va… | https://ambalajshop.ro/urun/hartie-igienica-3-straturi-3OB6Z | | |
+| 2026-12-17 | REDDEDİLDİ: Sahne 2 (3.4-9.4 sn, yaklaşık 6 sn): Ürün yalnızca pastanın altından görünen küçük bir güm… | https://ambalajshop.ro/urun/platforma-argintie-30x30-cm-12-cm-grosime-lc1vb | | |
+| 2026-12-17 | REDDEDİLDİ: Karakter belirgin biçimde Disney/Pixar animasyon tarzında (iri gözler, kıvırcık kahverengi… | https://ambalajshop.ro/urun/platforma-tort-argintie-20x30-cm-x-12-cm-ZJuH4 | | |
+| 2026-12-17 | REDDEDİLDİ: Kanca yazısı (0.4 sn) taşıyor: son kelime 'pachet?' soluk ve neredeyse okunmuyor, 1.9 sn'd… | https://ambalajshop.ro/urun/punga-hartie-naturala-plata-P55uQ | | |
+| 2026-12-17 | REDDEDİLDİ: videoda başka firma logosu/markası (Emeka ambalajı) – CLAUDE.md kırmızı çizgi; YouTube'a yüklenmedi (özel taslak) | https://ambalajshop.ro/urun/hartie-igienica-3-straturi-uwGEq | | |
+| 2026-12-17 | REDDEDİLDİ: videoda başka firma logosu/markası (Zewa ambalajı) – CLAUDE.md kırmızı çizgi; YouTube'a yüklenmedi | https://ambalajshop.ro/urun/hartie-igienica-8-rulouri-KktgC | | |

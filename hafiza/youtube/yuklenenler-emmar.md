@@ -80,3 +80,4 @@
 | 2026-12-17 | Ți se strică colțarul de baie? \| Coltar baie cu sertar bleu #Shorts | https://emmar.ro/produs/coltar-baie-cu-sertar-bleu-5249 |  | https://youtube.com/shorts/CvyRedwklK0 |
 | 2026-12-17 | Ușa ta are nevoie de un mâner nou? \| Manere rotund curbat sild 90 cheie BRONZ #Shorts | https://emmar.ro/produs/manere-rotund-curbat-sild-90-cheie-bronz-5840 |  | https://youtube.com/shorts/5Z-tQ3t_spA |
 | 2026-12-17 | Țevile au diametre diferite? \| NIPLU REDUS 245 2-1 NG #Shorts | https://emmar.ro/produs/niplu-redus-245-2-1-ng-8387 |  | https://youtube.com/shorts/1UuUdfS4OKQ |
+| 2026-12-17 | REDDEDİLDİ (YouTube): videoda başka firma logosu/markası (Tangit tüpü) – CLAUDE.md kırmızı çizgi; YouTube'a yüklenmedi | https://emmar.ro/produs/tangit-pvc-u-adeziv-tevi-pvc-dur-si-abs-125g-8269 | | |
