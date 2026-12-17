@@ -69,3 +69,9 @@
 | 2026-12-16 | Caloriferul face zgomot și nu se încălzește? \| Aerisitor manual 1/2 #Shorts | https://emmar.ro/produs/aerisitor-manual-12-3268 |  | https://youtube.com/shorts/HcNc9agwS1U |
 | 2026-12-16 | Ai o îmbinare de țeavă de cupru de făcut? \| Conector din alama ptr teava cupru 18*1/2 FE #Shorts | https://emmar.ro/produs/conector-din-alama-ptr-teava-cupru-1812-fe-2800 |  | https://youtube.com/shorts/1vlNWQcc55k |
 | 2026-12-16 | Montezi o instalație sanitară nouă? \| Filtru Y 1 #Shorts | https://emmar.ro/produs/filtru-y-1-3000 |  | https://youtube.com/shorts/UAwPhdt1L_o |
+| 2026-12-17 | Caloriferele nu se încălzesc uniform? \| Pompa de circulatie electronica 25/8/180 #Shorts | https://emmar.ro/produs/pompa-de-circulatie-electronica-258180-8869 |  | FB+IG: ✓ 1719175532891811 |
+| 2026-12-17 | Ai nevoie de apă în grădină? \| Pompa submersibila cu surub 0.75HP #Shorts | https://emmar.ro/produs/pompa-submersibila-cu-surub-075hp-3046 |  | FB+IG: ✓ 2975835769466660 |
+| 2026-12-17 | Ți se strică colțarul de baie? \| Coltar baie cu sertar bleu #Shorts | https://emmar.ro/produs/coltar-baie-cu-sertar-bleu-5249 |  | FB+IG: ✓ 1869041024432380 |
+| 2026-12-17 | Cum lipești țevile din PVC? \| Tangit PVC-U adeziv tevi PVC dur si ABS 125G #Shorts | https://emmar.ro/produs/tangit-pvc-u-adeziv-tevi-pvc-dur-si-abs-125g-8269 |  | FB+IG: ✓ 1741073254094499 |
+| 2026-12-17 | Ușa ta are nevoie de un mâner nou? \| Manere rotund curbat sild 90 cheie BRONZ #Shorts | https://emmar.ro/produs/manere-rotund-curbat-sild-90-cheie-bronz-5840 |  | FB+IG: ✓ 4763897507267424 |
+| 2026-12-17 | Țevile au diametre diferite? \| NIPLU REDUS 245 2-1 NG #Shorts | https://emmar.ro/produs/niplu-redus-245-2-1-ng-8387 |  | FB+IG: ✓ 1838112594984627 |

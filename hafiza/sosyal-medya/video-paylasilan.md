@@ -111,3 +111,9 @@
 | 2026-12-16 | ambalajshop | https://youtube.com/shorts/xGPmm-cPSQg | ✓ 2120450925340948 | ✓ 17959759845322005 |
 | 2026-12-16 | ambalajshop | https://youtube.com/shorts/UlmZmDHd8uU | ✓ 1206956248341975 | ✓ 17915874654307760 |
 | 2026-12-16 | ambalajshop | https://youtube.com/shorts/QH1q-OuNIYU | ✓ 2078093042779405 | ✓ 18092212736697616 |
+| 2026-12-17 | emmar | emmar:https://emmar.ro/produs/pompa-de-circulatie-electronica-258180-8869:2026-12-17 | ✓ 1719175532891811 | ✓ 17928928614453461 |
+| 2026-12-17 | emmar | emmar:https://emmar.ro/produs/pompa-submersibila-cu-surub-075hp-3046:2026-12-17 | ✓ 2975835769466660 | ✓ 17888467893627587 |
+| 2026-12-17 | emmar | emmar:https://emmar.ro/produs/coltar-baie-cu-sertar-bleu-5249:2026-12-17 | ✓ 1869041024432380 | ✓ 18136680433689324 |
+| 2026-12-17 | emmar | emmar:https://emmar.ro/produs/tangit-pvc-u-adeziv-tevi-pvc-dur-si-abs-125g-8269:2026-12-17 | ✓ 1741073254094499 | ✓ 18252785173313493 |
+| 2026-12-17 | emmar | emmar:https://emmar.ro/produs/manere-rotund-curbat-sild-90-cheie-bronz-5840:2026-12-17 | ✓ 4763897507267424 | ✓ 18066628103534702 |
+| 2026-12-17 | emmar | emmar:https://emmar.ro/produs/niplu-redus-245-2-1-ng-8387:2026-12-17 | ✓ 1838112594984627 | ✓ 18007128545798078 |
