@@ -39,3 +39,4 @@
 | 2026-12-16 | Servești băuturi reci la pachet? \| Pahare Transparente din Plastic, 3 Dimensiuni | https://ambalajshop.ro/urun/pahar-transparent-250-ml-pentru-servicii-de-catering-si-horeca-EHV3V | https://youtube.com/shorts/UlmZmDHd8uU |
 | 2026-12-16 | Ai porții de desert de dus acasă? \| Cutii Tort Black Oval Holder 12x12x12 CM | https://ambalajshop.ro/urun/cutie-tort-neagra-ovala-pentru-depozitare-si-expunere-kBluv | https://youtube.com/shorts/QH1q-OuNIYU |
 | 2026-12-17 | Ai nevoie de pahare pentru evenimente? #Shorts | https://ambalajshop.ro/urun/pahar-san-transparent-150-cc-pentru-evenimente-tacEb | https://youtube.com/shorts/JbgCf7zX1l4 |
+| 2026-12-17 | Ai nevoie de cutii mici pentru deserturi? \| Cutii Tort Black Square Handle 12x12x12 CM #Shorts | https://ambalajshop.ro/urun/cutii-tort-negre-cu-maner-design-patrat-hbxFe | https://youtube.com/shorts/VyDI4P4cz1I |
