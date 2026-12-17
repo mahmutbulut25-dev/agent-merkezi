@@ -124,3 +124,5 @@
 | 2026-12-17 | ferroshop | ferroshop:https://ferroshop.ro/urun/ghirlanda-de-craciun-cu-ace-de-brad-si-bobite-rosii-17-m-pachet-6-bucati:2026-12-17 | ✓ 1178367231826846 | ✓ 17980287710984449 |
 | 2026-12-17 | ferroshop | ferroshop:https://ferroshop.ro/urun/lampion-decorativ-rotund-de-agatat-25-cm-culori-asortate-pachet-12-bucati:2026-12-17 | ✓ 1538474284836208 | ✓ 18381388783208579 |
 | 2026-12-17 | ambalajshop | https://youtube.com/shorts/JbgCf7zX1l4 | ✓ 1813111309957974 | ✓ 18113950733259354 |
+| 2026-12-17 | ambalajshop | https://youtube.com/shorts/VyDI4P4cz1I | ✓ 2054106458912574 | ✓ 18666375037020397 |
+| 2026-12-17 | ambalajshop | https://youtube.com/shorts/2_jaiFh3aZs | ✓ 1412196857473574 | ✓ 18364293280221587 |
