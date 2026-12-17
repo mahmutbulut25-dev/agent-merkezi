@@ -83,3 +83,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-17 | REDDEDİLDİ: Kanca yazısı (0.4 sn) taşıyor: son kelime 'pachet?' soluk ve neredeyse okunmuyor, 1.9 sn'd… | https://ambalajshop.ro/urun/punga-hartie-naturala-plata-P55uQ | | |
 | 2026-12-17 | REDDEDİLDİ: videoda başka firma logosu/markası (Emeka ambalajı) – CLAUDE.md kırmızı çizgi; YouTube'a yüklenmedi (özel taslak) | https://ambalajshop.ro/urun/hartie-igienica-3-straturi-uwGEq | | |
 | 2026-12-17 | REDDEDİLDİ: videoda başka firma logosu/markası (Zewa ambalajı) – CLAUDE.md kırmızı çizgi; YouTube'a yüklenmedi | https://ambalajshop.ro/urun/hartie-igienica-8-rulouri-KktgC | | |
+| 2026-12-17 | REDDEDİLDİ (kural): hikâye 08 — açık pizza kutusunun içinde pizza görünüyor (0-12 sn); CLAUDE.md "AMBALAJ BOŞ GÖSTERİLİR" kuralı, yeniden üretilmeli; yüklenmedi | https://ambalajshop.ro/urun/cutii-pizza-personalizate-FhsfO?utm_source=shorts&utm_campaign=hikaye | | |
