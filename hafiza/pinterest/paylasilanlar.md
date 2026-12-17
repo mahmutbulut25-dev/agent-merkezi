@@ -56,3 +56,4 @@ felie pizza ana fotoğrafları yatay (1404×1120, 1501×721) → bu yolla pinlen
 | 2026-12-17 | 🎬 Ai nevoie de pahare pentru evenimente? | https://ambalajshop.ro/urun/pahar-san-transparent-150-cc-pentru-evenimente-tacEb | Shorts videosu (video pin, AI etiketli) | Take-away |
 | 2026-12-17 | 🎬 Ai nevoie de cutii mici pentru deserturi? Cutii Tort Black Square Handle 12x12x12 CM | https://ambalajshop.ro/urun/cutii-tort-negre-cu-maner-design-patrat-hbxFe | Shorts videosu (video pin, AI etiketli) | Cofetării |
 | 2026-12-17 | 🎬 Servești cocktailuri în pahare potrivite? | https://ambalajshop.ro/urun/pahar-cocktail-james-tritan-300-ml-transparent-5kQo9 | Shorts videosu (video pin, AI etiketli) | Take-away |
+| 2026-12-17 | 🎬 Cum împachetezi tacâmurile la pachet? Pungă pentru Tacâmuri, 8 × 24 cm | https://ambalajshop.ro/urun/pungi-albe-pentru-tacamuri-250-buc-fixFx | Shorts videosu (video pin, AI etiketli) | Take-away |
