@@ -5,40 +5,40 @@
 ## Categorii
 
 - [Feronerie](https://ghid-instalatii-scule.pages.dev/feronerie/): 367 produse
-- [Accesorii instalatii termice](https://ghid-instalatii-scule.pages.dev/accesorii-instalatii-termice/): 215 produse
+- [Accesorii instalatii termice](https://ghid-instalatii-scule.pages.dev/accesorii-instalatii-termice/): 219 produse
 - [Unelte zidarie si zugravit](https://ghid-instalatii-scule.pages.dev/unelte-zidarie-si-zugravit/): 134 produse
-- [Baterii sanitare](https://ghid-instalatii-scule.pages.dev/baterii-sanitare/): 130 produse
-- [Sisteme fixare](https://ghid-instalatii-scule.pages.dev/sisteme-fixare/): 130 produse
+- [Sisteme fixare](https://ghid-instalatii-scule.pages.dev/sisteme-fixare/): 131 produse
+- [Baterii sanitare](https://ghid-instalatii-scule.pages.dev/baterii-sanitare/): 128 produse
 - [Fiting alama](https://ghid-instalatii-scule.pages.dev/fiting-alama/): 122 produse
 - [Scule electrice si accesorii](https://ghid-instalatii-scule.pages.dev/scule-electrice-si-accesorii/): 109 produse
-- [Teava si fiting PPR](https://ghid-instalatii-scule.pages.dev/teava-si-fiting-ppr/): 99 produse
 - [Elemente asamblare lemn](https://ghid-instalatii-scule.pages.dev/elemente-asamblare-lemn/): 98 produse
+- [Teava si fiting PPR](https://ghid-instalatii-scule.pages.dev/teava-si-fiting-ppr/): 97 produse
+- [Racorduri flexibile pentru apa](https://ghid-instalatii-scule.pages.dev/racorduri-flexibile-pentru-apa/): 89 produse
 - [Accesorii instalatii](https://ghid-instalatii-scule.pages.dev/accesorii-instalatii/): 85 produse
-- [Racorduri flexibile pentru apa](https://ghid-instalatii-scule.pages.dev/racorduri-flexibile-pentru-apa/): 82 produse
-- [Robineti apa](https://ghid-instalatii-scule.pages.dev/robineti-apa/): 81 produse
+- [Robineti apa](https://ghid-instalatii-scule.pages.dev/robineti-apa/): 80 produse
 - [Accesorii Baie](https://ghid-instalatii-scule.pages.dev/accesorii-baie/): 78 produse
 - [Sifoane si rigole](https://ghid-instalatii-scule.pages.dev/sifoane-si-rigole/): 66 produse
-- [Accesorii sanitare](https://ghid-instalatii-scule.pages.dev/accesorii-sanitare/): 60 produse
+- [Accesorii sanitare](https://ghid-instalatii-scule.pages.dev/accesorii-sanitare/): 61 produse
+- [Pompe hidrofoare si accesorii](https://ghid-instalatii-scule.pages.dev/pompe-hidrofoare-si-accesorii/): 61 produse
 - [Accesorii gradina](https://ghid-instalatii-scule.pages.dev/accesorii-gradina/): 59 produse
-- [Accesorii și piese pentru instalații sanitare](https://ghid-instalatii-scule.pages.dev/accesorii-si-piese-pentru-instalatii-sanitare/): 58 produse
-- [Pompe hidrofoare si accesorii](https://ghid-instalatii-scule.pages.dev/pompe-hidrofoare-si-accesorii/): 56 produse
+- [Accesorii și piese pentru instalații sanitare](https://ghid-instalatii-scule.pages.dev/accesorii-si-piese-pentru-instalatii-sanitare/): 57 produse
 - [Fiting negru](https://ghid-instalatii-scule.pages.dev/fiting-negru/): 51 produse
-- [Teava pex al pex si fitinguri detasabile](https://ghid-instalatii-scule.pages.dev/teava-pex-al-pex-si-fitinguri-detasabile/): 41 produse
 - [Accesorii si robineti gaz](https://ghid-instalatii-scule.pages.dev/accesorii-si-robineti-gaz/): 40 produse
 - [Fiting cupru](https://ghid-instalatii-scule.pages.dev/fiting-cupru/): 40 produse
+- [Teava pex al pex si fitinguri detasabile](https://ghid-instalatii-scule.pages.dev/teava-pex-al-pex-si-fitinguri-detasabile/): 40 produse
 - [Fiting pentru teava PEHD](https://ghid-instalatii-scule.pages.dev/fiting-pentru-teava-pehd/): 36 produse
 - [Capace WC și accesorii de baie](https://ghid-instalatii-scule.pages.dev/capace-wc-si-accesorii-de-baie/): 34 produse
 - [Fiting presare](https://ghid-instalatii-scule.pages.dev/fiting-presare/): 33 produse
-- [Filtre apa](https://ghid-instalatii-scule.pages.dev/filtre-apa/): 23 produse
+- [Filtre apa](https://ghid-instalatii-scule.pages.dev/filtre-apa/): 24 produse
+- [Fiting GEBO](https://ghid-instalatii-scule.pages.dev/fiting-gebo/): 21 produse
 - [Fiting pex al pex fix](https://ghid-instalatii-scule.pages.dev/fiting-pex-al-pex-fix/): 21 produse
-- [Fiting GEBO](https://ghid-instalatii-scule.pages.dev/fiting-gebo/): 19 produse
 - [Baterii sanitare pentru baie și bucătărie](https://ghid-instalatii-scule.pages.dev/baterii-sanitare-pentru-baie-si-bucatarie/): 16 produse
 - [Rame aerisire si usite vizitare](https://ghid-instalatii-scule.pages.dev/rame-aerisire-si-usite-vizitare/): 16 produse
 - [Unelte de masura si trasare](https://ghid-instalatii-scule.pages.dev/unelte-de-masura-si-trasare/): 16 produse
 - [Robineti trecere](https://ghid-instalatii-scule.pages.dev/robineti-trecere/): 15 produse
-- [Baterii sanitare gama 600](https://ghid-instalatii-scule.pages.dev/baterii-sanitare-gama-600/): 12 produse
-- [Fiting alama pentru teava cupru](https://ghid-instalatii-scule.pages.dev/fiting-alama-pentru-teava-cupru/): 12 produse
+- [Fiting alama pentru teava cupru](https://ghid-instalatii-scule.pages.dev/fiting-alama-pentru-teava-cupru/): 13 produse
 - [Garnituri](https://ghid-instalatii-scule.pages.dev/garnituri/): 12 produse
+- [Baterii sanitare gama 600](https://ghid-instalatii-scule.pages.dev/baterii-sanitare-gama-600/): 11 produse
 - [Scule pentru instalatori](https://ghid-instalatii-scule.pages.dev/scule-pentru-instalatori/): 11 produse
 - [Scule de mână](https://ghid-instalatii-scule.pages.dev/scule-de-mana/): 10 produse
 - [Smirghel](https://ghid-instalatii-scule.pages.dev/smirghel/): 9 produse
@@ -58,6 +58,8 @@
 
 ## Ghiduri
 
+- [Nivelă magnetică cu trei bule, 400–1000 mm: cum o folosești la renovarea băii și a bucătăriei?](https://baiesibucatarie.wordpress.com/2026/12/17/nivela-magnetica-cu-trei-bule-400-1000-mm-cum-o-folosesti-la-renovarea-baii-si-a-bucatariei/)
+- [Racord olandez (holender): ce este și ce mărime alegi – 1/2", 3/4", PPR 20 sau 25 mm](https://sfatul-instalatorului.tumblr.com/post/836222655206195200)
 - [Distribuitor modular cu 3 sau cu 6 căi: cum alegi pentru circuitele de încălzire?](https://sfatul-instalatorului.tumblr.com/post/836145172751532032)
 - [Filtru magnetic pentru apă: ce limite are și pe ce conductă îl poți pune?](https://sfatul-instalatorului.tumblr.com/post/836058079605964800)
 - [Pompă submersibilă cu flotor pentru apă murdară: 400, 750 sau 900 W?](https://sfatul-instalatorului.tumblr.com/post/835966874777993216)
