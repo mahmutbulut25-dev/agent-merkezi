@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-17 10:32",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 102,
+  "rapor": "✅ `emmar-wordpress-nivela-magnetica-v2.json` dosyasındaki 180° döndürme testi düzeltildi. Başka dosyaya dokunmadım; JSON'u çalıştırıp doğrulamadım.\n\nEski metin \"kabarcık aynı = terazi sağlam, farklı = terazi bozuk ya da yüzey eğimli\" diyordu. Eğimli yüzeyde döndürünce kabarcık fiziksel olarak karşı uca geçer, yani okuma de farklı çıkar. Bu yüzden eski ölçüt terazi bozukluğunu yüzey eğiminden ayırmıyordu.\n\nYeni mantık, kabarcığın terazinin hangi ucuna kaydığına bakıyor:\n- **Her iki konumda ortada:** terazi sağlam.\n- **Aynı uca kayık kalıyor** (terazi ile birlikte dönüyor): terazi bozuk.\n- **Karşı uca geçiyor, ama yüzeyin aynı tarafı yüksek görünüyor:** yüzey eğimli. Başka yüzeyde tekrar denenir.\n\nÜç yerde uyguladım:\n- \"Cum verifici dacă nivela este încă dreaptă?\" bölümünün 4. adımı.\n- O bölümün sonundaki paragraf.\n- SSS'teki \"Cum știu dacă nivela mea s-a dereglat?\" cevabı.\n\nFiyat ve mağaza linki yok. Emmar.ro \"Unde găsești\" paragrafında düz metin olarak duruyor. Uzunluk 900 kelimenin altına düşmedi.\n\n⚠️ `ozet` alanına v2 düzeltme notunu ekleyemedim, çünkü o komut Bash izni reddedildiği için çalışmadı. Özet alanı hâlâ eski editör düzeltmesini anlatıyor ve bu düzeltmeden söz etmiyor.",
+  "onaylar": [],
+  "eylemler": [
+    "Emmar · WordPress · Magnetik su terazisi 400-1000 mm, 3 kabarcıklı: nasıl kullanılır (düzeltilmiş v2) → WordPress.com (emmar): yayınlandı https://baiesibucatarie.wordpress.com/2026/12/17/nivela-magnetica-cu-trei-bule-400-1000-mm-cum-o-folosesti-la-renovarea-baii-si-a-bucatariei/ · Telegram'a duyuruldu https://t.me/emmar_ro/21"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
