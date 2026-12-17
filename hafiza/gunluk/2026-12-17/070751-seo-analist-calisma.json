@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-17 07:07",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 238,
+  "rapor": "Bugünkü SEO çalışması bitti. 3 markada 105 yeni arama kelimesi çıktı. 3 Tumblr rehberi yayına gönderildi; canlı sitelere dokunulmadı, onay dosyası yazılmadı.\n\n🔧 Emmar (78 yeni kelime): \"racord olandez\" (rakor) aramalarında Google'da çıkan 18 sonucun 18'i de Hornbach'ın. Bilgi veren bir rehber yok. Bu parçalar bizde var ama katalogda \"Holender\" adıyla duruyor, müşterinin aradığı \"racord olandez\" kelimesi ürün adlarında geçmiyor. Bu yüzden iki adı birbirine bağlayan, ölçü tablolu bir rehber Tumblr'a verildi. Ad düzeltmesi yazılımcı listesine yazıldı. Yazılımcı listesi canlı siteye dokunma yasağı sürdüğü için sadece kayıt amaçlı.\n🍕 AmbalajShop (11 yeni): \"cutii pizza 30 cm\" (30 cm pizza kutusu) için Romanya'da fiyatını gösteren tek bir satıcı sayfası çıkmadı; sonuçlar yabancı sitelerden. Bizde 30 cm'lik 100'lü set 98,63 RON (natur) ve 100,73 RON (beyaz). Pizza boyuna göre kutu ölçüsünü gösteren rehber Tumblr'a verildi.\n🎈 Ferroshop (16 yeni): \"ghirlanda la multi ani\" (Doğum günü girlandı) için Tumblr rehberi verildi. Bu aramalar yıl boyu sürüyor. 5 üründen 4'ünün adında ț harfi eksik.\n\nArama sonuçları (2 kelime): racord olandez → bulduğumuz 18 sonucun hepsi Hornbach. Cutii pizza 30 cm → Romanya'da rakip yok, boş alan.\nRakip boşluğu tablosuna 3 yeni satır (#49–51) ve 3 ürün zenginleştirme taslağı eklendi.\nYazılımcı listesine T8 (Holender adları + sayaç rakorunun 2. seçeneğinin adı ana ürün adıyla çelişiyor) ve T9 (ț düzeltmesi) eklendi.\nYarın aranacak kelimeler: 28 cm pizza kutusu, natur kutu, PPR 25 fitingleri, küvet bataryası, doğum günü ve vaftiz süsü.\n\nBugünün 3 işi:\n1. Agent: Tumblr'daki 3 rehber, yayın akışıyla gidiyor.\n2. Blog Yazarı: Yılbaşı (Revelion) WordPress yazısını 20.12'ye kadar bitirsin; 9 açık brief var.\n3. Yazılımcı: T8 ve T9 kayıtta kalıyor, canlı site yasağı sürüyor.\n\nSearch Console bağlı olmadığı için sıra ve tıklama ölçülemedi.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop Tumblr rehberi (pizza önceliği 1): 'cutii pizza 30 cm' yeni arama önerisi (17.12). Genel aramada yerli, fiyatlı 30 cm sayfası görülmedi (yabancı siteler + eMAG başka ölçüler). Katalog: Urban 30 × 30 × 3,5 cm albă/natur 100 buc/set + hârtie cu PP 30 × 30 cm. Fiyat ve mağaza linki yok (blog kuralı). → Tumblr (ambalajshop): yayınlandı https://sfaturideambalare.tumblr.com/post/836222653532684288 · Telegram'a duyuruldu https://t.me/ambalajshop_ro/26",
+    "Emmar Tumblr rehberi: 'racord olandez' (78 yeni arama önerisi, 17.12) — arama sonuçlarının tamamı Hornbach ürün sayfaları, açıklayıcı rehber yok. Katalogda bu parça 'Holender' adıyla satılıyor; rehber iki adı birleştirir. Fiyat ve mağaza linki yok (blog kuralı). → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/836222655206195200 · Telegram'a duyuruldu https://t.me/emmar_ro/20",
+    "Ferroshop Tumblr rehberi: 'ghirlanda la multi ani' (17.12 yeni öneri; doğum günü = yıl boyu kalıcı talep, Noel sonrası en güçlü parti kelimesi). Katalog: fanion/hexagon/pahar/el yazısı modelleri, 3–5 m sfoară, pachet 12 bucăți. Fiyat ve mağaza linki yok (blog kuralı). → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/836222656785367040 · Telegram'a duyuruldu https://t.me/ferroshop_ro/24"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}

@@ -4473,8 +4473,8 @@
 "fitinguri pexal dedeman": {
 "kelime": "fitinguri pexal dedeman",
 "ilk": "2026-12-11",
-"son": "2026-12-12",
-"gorulme": 2,
+"son": "2026-12-17",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -4495,8 +4495,8 @@
 "fitinguri pexal leroy merlin": {
 "kelime": "fitinguri pexal leroy merlin",
 "ilk": "2026-12-11",
-"son": "2026-12-11",
-"gorulme": 1,
+"son": "2026-12-17",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -4572,8 +4572,8 @@
 "fitinguri pentru pexal": {
 "kelime": "fitinguri pentru pexal",
 "ilk": "2026-12-11",
-"son": "2026-12-12",
-"gorulme": 2,
+"son": "2026-12-17",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -4748,8 +4748,8 @@
 "fitinguri pexal": {
 "kelime": "fitinguri pexal",
 "ilk": "2026-12-12",
-"son": "2026-12-12",
-"gorulme": 1,
+"son": "2026-12-17",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -7726,5 +7726,863 @@
 ],
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
+},
+"baterie lavoar baie": {
+"kelime": "baterie lavoar baie",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie lavoar": {
+"kelime": "baterie lavoar",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie lavoar dedeman": {
+"kelime": "baterie lavoar dedeman",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie lavoar grohe": {
+"kelime": "baterie lavoar grohe",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie lavoar cu senzor": {
+"kelime": "baterie lavoar cu senzor",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie lavoar cu dus": {
+"kelime": "baterie lavoar cu dus",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie lavoar leroy merlin": {
+"kelime": "baterie lavoar leroy merlin",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie lavoar aurie": {
+"kelime": "baterie lavoar aurie",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie lavoar inalta": {
+"kelime": "baterie lavoar inalta",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie lavoar incastrata": {
+"kelime": "baterie lavoar incastrata",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie lavoar pret": {
+"kelime": "baterie lavoar pret",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie lavoar grohe pret": {
+"kelime": "baterie lavoar grohe pret",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie lavoar baie pret": {
+"kelime": "baterie lavoar baie pret",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"montaj baterie lavoar pret": {
+"kelime": "montaj baterie lavoar pret",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie lavoar cu senzor pret": {
+"kelime": "baterie lavoar cu senzor pret",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie lavoar pentru persoane cu dizabilitati": {
+"kelime": "baterie lavoar pentru persoane cu dizabilitati",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie lavoar pentru blat": {
+"kelime": "baterie lavoar pentru blat",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie lavoar pentru perete": {
+"kelime": "baterie lavoar pentru perete",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie pentru lavoar": {
+"kelime": "baterie pentru lavoar",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie pentru lavoar baie": {
+"kelime": "baterie pentru lavoar baie",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie pentru lavoar md": {
+"kelime": "baterie pentru lavoar md",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie pentru lavoar aurie": {
+"kelime": "baterie pentru lavoar aurie",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie pentru lavoar dedeman": {
+"kelime": "baterie pentru lavoar dedeman",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie pentru lavoar grohe": {
+"kelime": "baterie pentru lavoar grohe",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie amestecatoare pentru lavoar dn 1 2": {
+"kelime": "baterie amestecatoare pentru lavoar dn 1 2",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie dus": {
+"kelime": "baterie dus",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie dus dedeman": {
+"kelime": "baterie dus dedeman",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie dus leroy merlin": {
+"kelime": "baterie dus leroy merlin",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie dus grohe": {
+"kelime": "baterie dus grohe",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie dus cu termostat": {
+"kelime": "baterie dus cu termostat",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie dus neagra": {
+"kelime": "baterie dus neagra",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie dus incastrata": {
+"kelime": "baterie dus incastrata",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie dus aurie": {
+"kelime": "baterie dus aurie",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie dus dedeman pret": {
+"kelime": "baterie dus dedeman pret",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie duster 1.5 dci start stop": {
+"kelime": "baterie duster 1.5 dci start stop",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie dus pret": {
+"kelime": "baterie dus pret",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"montaj baterie dus pret": {
+"kelime": "montaj baterie dus pret",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie dus grohe pret": {
+"kelime": "baterie dus grohe pret",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"emag baterie dus pret": {
+"kelime": "emag baterie dus pret",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie cada dus pret": {
+"kelime": "baterie cada dus pret",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie cu dus pret": {
+"kelime": "baterie cu dus pret",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie dus ferro pret": {
+"kelime": "baterie dus ferro pret",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie cada cu dus pret": {
+"kelime": "baterie cada cu dus pret",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie dus ieftine": {
+"kelime": "baterie dus ieftine",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie dus pentru cada": {
+"kelime": "baterie dus pentru cada",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie dus pentru coloana": {
+"kelime": "baterie dus pentru coloana",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie dus pentru perete": {
+"kelime": "baterie dus pentru perete",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie dus pentru cabina": {
+"kelime": "baterie dus pentru cabina",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie dus pentru wc": {
+"kelime": "baterie dus pentru wc",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie pentru dus": {
+"kelime": "baterie pentru dus",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie pentru dus dedeman": {
+"kelime": "baterie pentru dus dedeman",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie pentru dus md": {
+"kelime": "baterie pentru dus md",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie pentru dus igienic": {
+"kelime": "baterie pentru dus igienic",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie pentru dus si cada": {
+"kelime": "baterie pentru dus si cada",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ce inseamna baterie dus cu termostat": {
+"kelime": "ce inseamna baterie dus cu termostat",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ce baterie are dacia duster 1.5 dci": {
+"kelime": "ce baterie are dacia duster 1.5 dci",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"fitinguri pexal sertizare dedeman": {
+"kelime": "fitinguri pexal sertizare dedeman",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"fitinguri pexal prin presare": {
+"kelime": "fitinguri pexal prin presare",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"fitinguri pexal brico depot": {
+"kelime": "fitinguri pexal brico depot",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"fitinguri pexal hornbach": {
+"kelime": "fitinguri pexal hornbach",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"fitinguri pexal 16": {
+"kelime": "fitinguri pexal 16",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"fitinguri pexal sertizare": {
+"kelime": "fitinguri pexal sertizare",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"fitinguri pexal sertizare leroy merlin": {
+"kelime": "fitinguri pexal sertizare leroy merlin",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"racord olandez": {
+"kelime": "racord olandez",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"racord olandez ppr 25": {
+"kelime": "racord olandez ppr 25",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"racord olandez ppr 20": {
+"kelime": "racord olandez ppr 20",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"racord olandez 1 tol": {
+"kelime": "racord olandez 1 tol",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"racord olandez 1/2": {
+"kelime": "racord olandez 1/2",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"racord olandez 3/4": {
+"kelime": "racord olandez 3/4",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"racord olandez ppr": {
+"kelime": "racord olandez ppr",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"racord olandez ppr 32": {
+"kelime": "racord olandez ppr 32",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"racord olandez 1": {
+"kelime": "racord olandez 1",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"racord olandez 1 1/4": {
+"kelime": "racord olandez 1 1/4",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pret racord olandez 3 4": {
+"kelime": "pret racord olandez 3 4",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"racord olandez 1 1 2 pret": {
+"kelime": "racord olandez 1 1 2 pret",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"racord olandez pentru apometru": {
+"kelime": "racord olandez pentru apometru",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"racord olandez pentru teava ppr": {
+"kelime": "racord olandez pentru teava ppr",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ce inseamna racord olandez": {
+"kelime": "ce inseamna racord olandez",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
 }
 }

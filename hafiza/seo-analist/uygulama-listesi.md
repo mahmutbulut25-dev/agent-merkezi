@@ -15,6 +15,9 @@ Son güncelleme: 2026-12-14 — onaylı 21 site metni, teyitli 0. 13.12 patron: 
 | T2b | Ürün zenginleştirme metinleri (16.12): emmar-robinet-sferic-alama.md, ferroshop-perdea-luminoasa.md, ambalajshop-cutie-alba-fereastra.md | 3 site | aynı içerik Tumblr'a verildi (16.12); sadece kayıt | ☐ |
 | T7 | Emmar veri: robinet sferic başlıkları (" işareti/DN yok, "3/4 3/4\"MF" tekrar), MF açıklamalarında PN/sıcaklık yok, GTIN eksik (1" FF, 1"/1-1/4"/2" MF); Robinet fluture gaz açıklamasında sıcaklık "-20°+20°C" (muhtemel yazım hatası, doğrulanamadı) | emmar | feed/şema kalitesi, yanlış teknik bilgi riski | ☐ |
 | T6 | GTIN çakışması: emmar.ro/produs/robinet-de-trecere-fonta-1-14-2721 (1-1/4", ION-RS114) GTIN 6421000019290 = robinet-trecere-fonta-1-2720 (1") ile AYNI; başlık "1-1/4 1-1/4\"" tekrarlı | emmar | Merchant feed'de aynı GTIN iki ürün → ürün reddi/karışma riski | ☐ |
+| T2c | Ürün zenginleştirme metinleri (17.12): emmar-holender-racord-olandez.md, ambalajshop-cutie-pizza-urban-30cm.md, ferroshop-ghirlanda-la-multi-ani.md | 3 site | aynı içerik Tumblr'a verildi (17.12); sadece kayıt | ☐ |
+| T8 | Emmar "Holender" ürün adlarına müşteri kelimesi: "Racord olandez (holender) …" (öneriler zenginleştirme dosyasında); holender-pentru-apometru-…-2900 2. varyantı (1"×3/4") ana başlıkla çelişkili; "Holender 2" → 2"; CW617N holenderlerde GTIN yok | emmar | "racord olandez" 15 öneri, SERP 18/18 Hornbach — bizim ürün başlıklarında kelime yok | ☐ |
+| T9 | Ferroshop "La multi ani"/"LA MULTI ANI" başlıklarında ț + normal harf ("Ghirlandă „La mulți ani” …") | ferroshop | doğru Romence + tutarlılık (5 üründen sadece 1'i doğru) | ☐ |
 | T5 | Search Console: SEO Uzmanı'na salt okuma erişimi (servis hesabı) → "Generative AI" raporu + sorgular | 3 site | ölçüm olmadan neyin işe yaradığı bilinmiyor | ☐ |
 
 ## Sıra (etki × aciliyet) — dosyalar: calisma/cikti/onaylar/<ad>.json (onay geçmişi: geri-bildirim.jsonl)

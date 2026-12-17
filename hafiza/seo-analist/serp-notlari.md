@@ -147,6 +147,16 @@ Görülen: Hornbach "Robineți apă" kategori + ürün sayfaları (FI-FI 1/2" bi
 Bizde: MF 1/2" 30,29 · FF 3/4" 39,99 · MF 3/4" 42,39 · FF 1" 63,79 · MF 2" 226,99 RON (katalog). ⚠️ En çok aranan 1/2" FF (iç-iç) katalogda YOK → Hornbach'ın en ucuz ürünüyle aynı tipte rakip ürünümüz yok. Başlıklarda " işareti ve DN yok, "3/4 3/4\"MF" tekrarlı; MF açıklamalarında PN/sıcaklık yok.
 Kazanmak için: blog ağında seçim rehberi (Tumblr 16.12: FF vs MF, ölçü tablosu, tol=inch, sferic vs ventil) + zenginleştirme taslağı (urun-zenginlestirme/emmar-robinet-sferic-alama.md). Ürün yelpazesi: 1/2" FF eklenmesi satış fırsatı (raporda tek satır).
 
+## 2026-12-17 — "racord olandez 1/2 pret holender alama" (emmar)
+Görülen: 18/18 Hornbach ürün sayfası — "Olandez drept alamă 1/2" (≈9,05 lei, 3/4 ≈13,50 — doğrulanmadı), "Racord olandez din alamă pentru apometru 1/2 / 1/2×3/4", zincat/fontă FI-FI/FI-FE, "Racord olandez PPR alb 20×1/2 FI/FE", "Racord alamă cu hollender 16/20×1/2" (pexal), "Cot olandez", "Semiolandez cotit". Rehber/bilgi yok; "ce inseamna racord olandez" öneride var ama cevap sayfası yok. Hornbach başlık kalıbı: "Racord olandez + malzeme + kullanım + ölçü + FI/FE".
+Bizde: aynı parçalar "Holender …" adıyla (alamă 3/8"–2", apometru 3/4×1/2 … 2×1-1/2, PPR 20/25/32, PPR FE/FI, supapă de sens, cot cu holender). Müşterinin yazdığı "racord olandez" hiçbir başlıkta yok → Google eşleştiremez.
+Kazanmak için: başlıklara "Racord olandez (holender)" (T8) + "ce înseamnă / ce mărime" bilgi boşluğu → Tumblr rehberi 17.12 (iki adı eşitler, mărime tablosu, FI/FE). Fiyatlarımız (1/2" 19,69 RON) Hornbach'ın görülen düz olandezinden yüksek → fiyat argümanı YOK; çeşit + PPR/apometru seti argümanı.
+
+## 2026-12-17 — "cutii pizza 30 cm pret 100 buc" (ambalajshop)
+Görülen: Romen fiyatlı sayfa YOK — Vistaprint IE/DK (calzone 30×16), Skroutz (kraft 30×30×4 100 buc), Galaxus (Papstar 30×30×3), gostinstvo-online.si (30 cm 100 buc ≈39,99 €), csj-emballages (31 cm), eMAG mcpaconf vitrini (başka ölçüler), Action (balon kutusu, yanlış eşleşme). Arama özeti: "Romen satıcıda 30 cm 100'lü fiyat bulunamadı".
+Bizde: Urban 30×30×3,5 natur 98,63 / albă 100,73 RON, 100 buc + hârtie PP 30×30 (1000 buc). Başlık çift ("— 30 CM Natur 30 X 30 X 3.5 100 Buc") → 30.11 onayı uygulanmadı.
+Kazanmak için: boş alan → Tumblr rehberi 17.12 (pizza çapı → kutu ölçüsü tablosu, 30 cm = 28–29 cm pizza, kâğıt 30×30). Canlı sitede değişiklik yok; feed varyant başlıkları düzelince ürün sayfası doğrudan "30 cm" ile eşleşir.
+
 ## 2026-12-16 — "perdea luminoasa craciun exterior pe baterii pret" (ferroshop)
 Görülen: Action (tekil: 24 LED 100 cm ≈29,95; 160 LED 200×200 ≈36,95 lei), Hornbach Lafiora 160 LED 100 cm ≈45 lei, Altex "decorațiuni luminoase Crăciun" kategorisi, eMAG franjuri 3×1 m (prizli), Trendyol IP44 10 m ≈278 lei — fiyatlar doğrulanmadı. Hepsi TEKİL perakende; paket/toptan (dükkân, ofis, pansiyon) sayfası yok; "ne ölçü, perde mi saçak mı" rehberi yok.
 Bizde: perde 1×1 m 100 LED 10'lu paket, 2×2 m 200 LED 6'lı paket (3 renk), saçak 5×0,4 m 10'lu, 15×0,6 m tekli (3 renk), 1,8×1 m 144 LED 8'li, solar 3×0,6 m. Hepsi IP44 (solar hariç, veride yok), 3×AA dahil değil.

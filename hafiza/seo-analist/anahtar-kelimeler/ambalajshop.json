@@ -3102,8 +3102,8 @@
 "boluri supa": {
 "kelime": "boluri supa",
 "ilk": "2026-12-02",
-"son": "2026-12-05",
-"gorulme": 4,
+"son": "2026-12-17",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3146,8 +3146,8 @@
 "boluri supa pepco": {
 "kelime": "boluri supa pepco",
 "ilk": "2026-12-02",
-"son": "2026-12-05",
-"gorulme": 4,
+"son": "2026-12-17",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3201,8 +3201,8 @@
 "boluri supa jumbo": {
 "kelime": "boluri supa jumbo",
 "ilk": "2026-12-02",
-"son": "2026-12-05",
-"gorulme": 4,
+"son": "2026-12-17",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3245,8 +3245,8 @@
 "boluri supa ieftine": {
 "kelime": "boluri supa ieftine",
 "ilk": "2026-12-02",
-"son": "2026-12-05",
-"gorulme": 4,
+"son": "2026-12-17",
+"gorulme": 5,
 "niyet": [
 "satin_alma"
 ],
@@ -3355,8 +3355,8 @@
 "boluri pentru supa": {
 "kelime": "boluri pentru supă",
 "ilk": "2026-12-02",
-"son": "2026-12-05",
-"gorulme": 4,
+"son": "2026-12-17",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3664,8 +3664,8 @@
 "cutii burger": {
 "kelime": "cutii burger",
 "ilk": "2026-12-04",
-"son": "2026-12-07",
-"gorulme": 4,
+"son": "2026-12-17",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3675,8 +3675,8 @@
 "cutii burger personalizate": {
 "kelime": "cutii burger personalizate",
 "ilk": "2026-12-04",
-"son": "2026-12-07",
-"gorulme": 4,
+"son": "2026-12-17",
+"gorulme": 5,
 "niyet": [
 "ozel"
 ],
@@ -3686,8 +3686,8 @@
 "cutii burger metro": {
 "kelime": "cutii burger metro",
 "ilk": "2026-12-04",
-"son": "2026-12-07",
-"gorulme": 4,
+"son": "2026-12-17",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3697,8 +3697,8 @@
 "cutii burger negre": {
 "kelime": "cutii burger negre",
 "ilk": "2026-12-04",
-"son": "2026-12-07",
-"gorulme": 4,
+"son": "2026-12-17",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3708,8 +3708,8 @@
 "cutii burger carton": {
 "kelime": "cutii burger carton",
 "ilk": "2026-12-04",
-"son": "2026-12-07",
-"gorulme": 4,
+"son": "2026-12-17",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3719,8 +3719,8 @@
 "cutii burger selgros": {
 "kelime": "cutii burger selgros",
 "ilk": "2026-12-04",
-"son": "2026-12-07",
-"gorulme": 4,
+"son": "2026-12-17",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3730,8 +3730,8 @@
 "cutii meniu burger": {
 "kelime": "cutii meniu burger",
 "ilk": "2026-12-04",
-"son": "2026-12-07",
-"gorulme": 4,
+"son": "2026-12-17",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3741,8 +3741,8 @@
 "cutii pentru burger": {
 "kelime": "cutii pentru burger",
 "ilk": "2026-12-04",
-"son": "2026-12-07",
-"gorulme": 4,
+"son": "2026-12-17",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -5889,5 +5889,126 @@
 ],
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
+},
+"cutii pizza 30 cm": {
+"kelime": "cutii pizza 30 cm",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"boluri supa dedeman": {
+"kelime": "boluri supa dedeman",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"boluri supa cu maner": {
+"kelime": "boluri supa cu maner",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri supa cu capac": {
+"kelime": "boluri supa cu capac",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"boluri supa emag": {
+"kelime": "boluri supa emag",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"boluri supa auchan": {
+"kelime": "boluri supa auchan",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri supa opal": {
+"kelime": "boluri supa opal",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"boluri pentru supa cu capac": {
+"kelime": "boluri pentru supa cu capac",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"set boluri pentru supa": {
+"kelime": "set boluri pentru supa",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pahare carton 12 oz": {
+"kelime": "pahare carton 12 oz",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pahare cafea carton 12 oz": {
+"kelime": "pahare cafea carton 12 oz",
+"ilk": "2026-12-17",
+"son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
 }
 }
