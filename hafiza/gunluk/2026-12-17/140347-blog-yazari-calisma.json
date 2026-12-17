@@ -1,0 +1,18 @@
+{
+  "zaman": "2026-12-17 14:03",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop-2",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 151,
+  "rapor": "✅ AmbalajShop öğleden sonra yazısı (WordPress) onaya sunuldu: rulo gıda filmi (stretch, PVC, alüminyum) ve hangi genişliği seçeceğin.\n\n- **Neden WordPress:** sabah Blogger'da kartopu kutusu yazısı çıkmıştı, sıra WordPress'teydi. Tumblr yazılmadı, bu görevde yok.\n- **Yazı:** yaklaşık 1050 kelime, kelime sayısı elle tahmin (Bash reddedildi). İçinde tür/genişlik/gramaj tablosu, 1500 m rulodan kaç parça çıktığı (kendi hesabım, yazıda etiketli), işletme tipine göre seçim, inox dispenser genişliği ve 5 soruluk SSS var.\n- **Veri:** ölçüler ve gramajlar katalogdan alındı. Katalogda olmayan bilgiler (sıcaklık dayanımı, esneklik farkı, rulo uzunluğu) \"nespecificat\" diye yazıldı. AB gıda temas çerçevesi için Regulamentul (CE) nr. 1935/2004 anıldı.\n- **Kurallar:** fiyat yok, mağaza linki yok. AmbalajShop.ro adı \"Unde găsești\" paragrafında düz metin, altında rehber sitesinin kategori linki var. İmza satırı sadece \"Ghid realizat de echipa AmbalajShop.ro\".\n- **Dosyalar:** onay `calisma/cikti/onaylar/ambalajshop-wordpress-folie-alimentara.json`, taslak `hafiza/blog-yazari/taslaklar/2026-12-17-ambalajshop-wordpress-folie-alimentara-stretch-pvc-aluminiu-ce-latime.html`, kayıt `yazilanlar.jsonl`'a eklendi.\n- **`duzeltilecek/` klasörü:** 4 dosya var, hepsi daha önce düzeltilip \"DUZELTILDI\" işaretlenmiş. Bash reddedildiği için silemedim, çalıştırıcı temizlesin.\n- **Not:** `ogrenilenler.md`'ye bu çalışma için not eklemedim.\n- **Konu havuzu:** AmbalajShop'ta yeni konu adayları azaldı, SEO Uzmanı yeni brief yazmalı. Kalan adaylar: pizza dilimi kraft tepsi (32/40, ince), oval pasta kutusu 12×12×12 (tek ürün, ince).",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · WordPress · Rulo gıda filmi: stretch, PVC veya alüminyum, hangi genişlik → WordPress.com (ambalajshop): yayınlandı https://horecalazi.wordpress.com/2026/12/17/folie-alimentara-in-rola-stretch-pvc-sau-aluminiu-ce-latime-alegi-30-40-45-sau-50-cm/ · Telegram duyurusu atlandı (günlük sınır)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
