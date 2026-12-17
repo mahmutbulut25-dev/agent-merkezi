@@ -117,3 +117,9 @@
 | 2026-12-17 | emmar | emmar:https://emmar.ro/produs/tangit-pvc-u-adeziv-tevi-pvc-dur-si-abs-125g-8269:2026-12-17 | ✓ 1741073254094499 | ✓ 18252785173313493 |
 | 2026-12-17 | emmar | emmar:https://emmar.ro/produs/manere-rotund-curbat-sild-90-cheie-bronz-5840:2026-12-17 | ✓ 4763897507267424 | ✓ 18066628103534702 |
 | 2026-12-17 | emmar | emmar:https://emmar.ro/produs/niplu-redus-245-2-1-ng-8387:2026-12-17 | ✓ 1838112594984627 | ✓ 18007128545798078 |
+| 2026-12-17 | ferroshop | ferroshop:https://ferroshop.ro/urun/punga-cadou-de-craciun-din-hartie-kraft-cu-case-brazi-oameni-de-zapada-si-fulgi-18-10-23-cm-pachet-12-bucati-modele-asortate:2026-12-17 | ✓ 1182683360888543 | ✓ 18102109772402076 |
+| 2026-12-17 | ferroshop | ferroshop:https://ferroshop.ro/urun/perdea-decorativa-cu-franjuri-din-folie-sampanie-mat-100-200-cm-pachet-12-bucati:2026-12-17 | ✓ 1705335734501790 | ✓ 18064131854557789 |
+| 2026-12-17 | ferroshop | ferroshop:https://ferroshop.ro/urun/cutie-cadou-pliabila-de-craciun-cu-sanie-si-spiridusi-cu-funda-15-15-15-cm-pachet-12-bucati-2-modele-asortate:2026-12-17 | ✓ 1974113990219039 | ✓ 17969658204214105 |
+| 2026-12-17 | ferroshop | ferroshop:https://ferroshop.ro/urun/pix-suvenir-brasov-cu-tricolor-din-cristale-si-varf-touch-14-cm-pachet-60-bucati:2026-12-17 | ✓ 2265985810614823 | ✓ 18018162371997642 |
+| 2026-12-17 | ferroshop | ferroshop:https://ferroshop.ro/urun/ghirlanda-de-craciun-cu-ace-de-brad-si-bobite-rosii-17-m-pachet-6-bucati:2026-12-17 | ✓ 1178367231826846 | ✓ 17980287710984449 |
+| 2026-12-17 | ferroshop | ferroshop:https://ferroshop.ro/urun/lampion-decorativ-rotund-de-agatat-25-cm-culori-asortate-pachet-12-bucati:2026-12-17 | ✓ 1538474284836208 | ✓ 18381388783208579 |
