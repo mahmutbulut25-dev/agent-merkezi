@@ -78,3 +78,4 @@
 | 2026-12-17 | Caloriferele nu se încălzesc uniform? \| Pompa de circulatie electronica 25/8/180 #Shorts | https://emmar.ro/produs/pompa-de-circulatie-electronica-258180-8869 |  | https://youtube.com/shorts/xJqCaI95Ivo |
 | 2026-12-17 | Ai nevoie de apă în grădină? \| Pompa submersibila cu surub 0.75HP #Shorts | https://emmar.ro/produs/pompa-submersibila-cu-surub-075hp-3046 |  | https://youtube.com/shorts/TMPmfTxat2s |
 | 2026-12-17 | Ți se strică colțarul de baie? \| Coltar baie cu sertar bleu #Shorts | https://emmar.ro/produs/coltar-baie-cu-sertar-bleu-5249 |  | https://youtube.com/shorts/CvyRedwklK0 |
+| 2026-12-17 | Ușa ta are nevoie de un mâner nou? \| Manere rotund curbat sild 90 cheie BRONZ #Shorts | https://emmar.ro/produs/manere-rotund-curbat-sild-90-cheie-bronz-5840 |  | https://youtube.com/shorts/5Z-tQ3t_spA |
