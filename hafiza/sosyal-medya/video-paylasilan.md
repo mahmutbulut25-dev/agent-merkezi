@@ -127,3 +127,9 @@
 | 2026-12-17 | ambalajshop | https://youtube.com/shorts/VyDI4P4cz1I | ✓ 2054106458912574 | ✓ 18666375037020397 |
 | 2026-12-17 | ambalajshop | https://youtube.com/shorts/2_jaiFh3aZs | ✓ 1412196857473574 | ✓ 18364293280221587 |
 | 2026-12-17 | ambalajshop | https://youtube.com/shorts/-AnI7UmPLnY | ✓ 1723589212663336 | ✓ 18088094093384353 |
+| 2026-12-18 | emmar | emmar:https://emmar.ro/produs/stut-filetat-2-x300mm-6766:2026-12-18 | ✓ 4613996082079953 | ✓ 18124041058804054 |
+| 2026-12-18 | emmar | emmar:https://emmar.ro/produs/baterie-prindere-perete-pipa-lunga-4580:2026-12-18 | ✓ 3038212093178008 | ✓ 18653690488004546 |
+| 2026-12-18 | emmar | emmar:https://emmar.ro/produs/pattex-pu-universal-pro700-12-9063:2026-12-18 | ✓ 3818615898285376 | ✓ 18482037346139735 |
+| 2026-12-18 | emmar | emmar:https://emmar.ro/produs/racord-mono-ranforsat-cu-inox-40cm37mm-12f-6300:2026-12-18 | ✓ 1734201004729930 | ✓ 18344629180274205 |
+| 2026-12-18 | emmar | emmar:https://emmar.ro/produs/baterie-cada-3315:2026-12-18 | ✓ 1750788429713193 | ✓ 18589569280078839 |
+| 2026-12-18 | emmar | emmar:https://emmar.ro/produs/aparat-tacker-fixare-teava-1620-8973:2026-12-18 | ✓ 2297288854512897 | ✓ 18116224133229030 |

@@ -81,3 +81,9 @@
 | 2026-12-17 | Ușa ta are nevoie de un mâner nou? \| Manere rotund curbat sild 90 cheie BRONZ #Shorts | https://emmar.ro/produs/manere-rotund-curbat-sild-90-cheie-bronz-5840 |  | https://youtube.com/shorts/5Z-tQ3t_spA |
 | 2026-12-17 | Țevile au diametre diferite? \| NIPLU REDUS 245 2-1 NG #Shorts | https://emmar.ro/produs/niplu-redus-245-2-1-ng-8387 |  | https://youtube.com/shorts/1UuUdfS4OKQ |
 | 2026-12-17 | REDDEDİLDİ (YouTube): videoda başka firma logosu/markası (Tangit tüpü) – CLAUDE.md kırmızı çizgi; YouTube'a yüklenmedi | https://emmar.ro/produs/tangit-pvc-u-adeziv-tevi-pvc-dur-si-abs-125g-8269 | | |
+| 2026-12-18 | Ai de racordat două țevi filetate? \| Stut filetat 2 x300mm #Shorts | https://emmar.ro/produs/stut-filetat-2-x300mm-6766 |  | FB+IG: ✓ 4613996082079953 |
+| 2026-12-18 | Robinetul de perete picură din nou? \| Baterie prindere perete pipa lunga #Shorts | https://emmar.ro/produs/baterie-prindere-perete-pipa-lunga-4580 |  | FB+IG: ✓ 3038212093178008 |
+| 2026-12-18 | Ai de lipit sau de etanșat la finisaje? \| Pattex pu universal PRO700 12 #Shorts | https://emmar.ro/produs/pattex-pu-universal-pro700-12-9063 |  | FB+IG: ✓ 3818615898285376 |
+| 2026-12-18 | Ți s-a stricat racordul de la baterie? \| Racord mono ranforsat cu inox 40cm+37mm 1/2F #Shorts | https://emmar.ro/produs/racord-mono-ranforsat-cu-inox-40cm37mm-12f-6300 |  | FB+IG: ✓ 1734201004729930 |
+| 2026-12-18 | Ai nevoie de baterie pentru cadă? \| Baterie cada #Shorts | https://emmar.ro/produs/baterie-cada-3315 |  | FB+IG: ✓ 1750788429713193 |
+| 2026-12-18 | Ţevile de încălzire se mișcă la montaj? \| Aparat tacker fixare teava 16/20 #Shorts | https://emmar.ro/produs/aparat-tacker-fixare-teava-1620-8973 |  | FB+IG: ✓ 2297288854512897 |
