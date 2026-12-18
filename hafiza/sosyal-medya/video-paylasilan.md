@@ -134,3 +134,4 @@
 | 2026-12-18 | emmar | emmar:https://emmar.ro/produs/baterie-cada-3315:2026-12-18 | ✓ 1750788429713193 | ✓ 18589569280078839 |
 | 2026-12-18 | emmar | emmar:https://emmar.ro/produs/aparat-tacker-fixare-teava-1620-8973:2026-12-18 | ✓ 2297288854512897 | ✓ 18116224133229030 |
 | 2026-12-18 | ferroshop | ferroshop:https://ferroshop.ro/urun/ghirlanda-de-craciun-cu-5-craciunite-rosii-190-cm-pachet-8-bucati:2026-12-18 | ✓ 1804134434010067 | ✓ 17917827117594423 |
+| 2026-12-18 | ambalajshop | https://youtube.com/shorts/UjVT2uxADvE | ✓ 1703835114540254 | ✓ 17916116430486173 |
