@@ -65,3 +65,4 @@ Not (17.12.2026): Pizza kutusu ürün sayfalarının kendi fotoğrafları yine l
 kare fotoğrafları listeleniyor; "PIZZA" baskılı beyaz+kraft kutu fotoğrafı (sZU2SEIQ…) bugün kullanıldı, tekrar kullanma.
 | 2026-12-18 | 🎬 Ai rămas fără hârtie igienică în toaletă? | https://ambalajshop.ro/urun/hartie-igienica-lavanda-10-role-ygZTl | Shorts videosu (video pin, AI etiketli) | Ghiduri HoReCa |
 | 2026-12-18 | 🎬 Ai nevoie de pahare pentru terasă? Pahare Ballon Tritan Transparente, 650 cc | https://ambalajshop.ro/urun/pahar-tritan-transparent-650-ml-pentru-evenimente-iZaHf | Shorts videosu (video pin, AI etiketli) | Take-away |
+| 2026-12-18 | 🎬 Ai nevoie de prosoape pentru bucătărie? | https://ambalajshop.ro/urun/prosop-laminat-2-straturi-350-foi-pentru-uz-profesional-sic5R | Shorts videosu (video pin, AI etiketli) | Ghiduri HoReCa |
