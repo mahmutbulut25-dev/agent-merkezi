@@ -79,3 +79,4 @@
 | 2026-12-17 | Cauți pixuri pentru o întâlnire de afaceri? \| Pix suvenir Brașov #Shorts | https://ferroshop.ro/urun/pix-suvenir-brasov-cu-tricolor-din-cristale-si-varf-touch-14-cm-pachet-60-bucati |  | https://youtube.com/shorts/0FUl2C1EobI |
 | 2026-12-17 | Cum împodobești casa de Crăciun? \| Ghirlandă de Crăciun cu ace de brad și bobițe roșii #Shorts | https://ferroshop.ro/urun/ghirlanda-de-craciun-cu-ace-de-brad-si-bobite-rosii-17-m-pachet-6-bucati |  | https://youtube.com/shorts/mP9o7BqizlY |
 | 2026-12-17 | Ai nevoie de decor pentru petrecere? \| Lampion decorativ rotund de agățat #Shorts | https://ferroshop.ro/urun/lampion-decorativ-rotund-de-agatat-25-cm-culori-asortate-pachet-12-bucati |  | https://youtube.com/shorts/sJREqAKiXPM |
+| 2026-12-18 | Cum decorezi casa de Crăciun? \| Ghirlandă de Crăciun cu 5 crăciunițe roșii #Shorts | https://ferroshop.ro/urun/ghirlanda-de-craciun-cu-5-craciunite-rosii-190-cm-pachet-8-bucati |  | FB+IG: ✓ 1804134434010067 |
