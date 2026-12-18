@@ -88,3 +88,4 @@
 | 2026-12-18 | Ai nevoie de baterie pentru cadă? \| Baterie cada #Shorts | https://emmar.ro/produs/baterie-cada-3315 |  | FB+IG: ✓ 1750788429713193 |
 | 2026-12-18 | Ţevile de încălzire se mișcă la montaj? \| Aparat tacker fixare teava 16/20 #Shorts | https://emmar.ro/produs/aparat-tacker-fixare-teava-1620-8973 |  | FB+IG: ✓ 2297288854512897 |
 | 2026-12-18 | REDDEDİLDİ (YouTube): videoda başka firma logosu/markası (Pattex/Henkel tüpü) – CLAUDE.md kırmızı çizgi; YouTube'a yüklenmedi | https://emmar.ro/produs/pattex-pu-universal-pro700-12-9063 | | |
+| 2026-12-18 | Ai de racordat două țevi filetate? \| Stut filetat 2 x300mm #Shorts | https://emmar.ro/produs/stut-filetat-2-x300mm-6766 |  | https://youtube.com/shorts/HGezi9jLhGs |
