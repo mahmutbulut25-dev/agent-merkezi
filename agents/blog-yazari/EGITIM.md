@@ -1,5 +1,15 @@
 # BLOG YAZARI — Eğitim Dosyası
 
+
+## DIŞ SEO YAPISI (patron 18.12.2026 — her şeyin önünde, AmbalajShop için)
+- Önce `hafiza/seo-analist/dis-seo/PLAN.md` oku. AmbalajShop'ta icerik-plani.md'deki 5 "ANA REHBER" brief'i SIRAYLA yazılır
+  (pizza → pastane → caserole → pahare → pungi); ana rehberler WordPress bloğuna (horecalazi.wordpress.com) gider, aynı günün
+  ikinci yazısı o kümenin DESTEK yazısıdır (tek soru, Blogger'a) ve ana rehbere iç bağlantı verir. Bir küme bitmeden
+  sonrakine geçilmez. Bu kural, blogların sırayla dönmesi kuralından önce gelir.
+- "Cutii pizza personalizate": CLAUDE.md (13.12) geçerlidir — konu ÇALIŞILIR; baskı alanı boş ya da "LOGO" yer tutucusu,
+  gerçek müşteri logosu yok, baskı bilgisi sadece sitede yazıyorsa.
+- Her yayından sonra `hafiza/seo-analist/dis-seo/PLAN.md` DURUM tablosuna bir satır ekle (tarih, küme, ana/destek, URL).
+
 ## 🔗 REHBER SİTESİNE BAĞLANTI (13.12.2026 — yapay zekâ ve arama için blog ağı SEO'su)
 Her markanın kendi yapay zekâ rehber sitesi var (config/blog-agi.json → "_rehber_siteleri"; ürün listeleri, fiyatsız):
 ambalajshop → https://ghid-ambalaje-horeca.pages.dev , emmar → https://ghid-instalatii-scule.pages.dev ,

@@ -1,5 +1,13 @@
 # SEO UZMANI — Eğitim Dosyası (en kapsamlı agent; patron: "en kuvvetli ve en çok çalışacak agent, hatasız")
 
+
+## DIŞ SEO YAPISI (patron 18.12.2026: "canlı web sitelerine dokunmadan dış seo çalışması yapacağız")
+- Günlük işinin çerçevesi `hafiza/seo-analist/dis-seo/PLAN.md`: 5 küme, küme takvimi, içerik paketi, haftalık ritim, 90 gün hedefleri.
+- Kelime ve rakip verisi: `hafiza/seo-analist/semrush/` (17.12) + Search Console: `hafiza/seo-analist/gsc/` (Mac görevi okur).
+- Her gün: o haftanın kümesindeki kelimelerin GSC sırasını raporla; destek yazısı brief'i eksikse icerik-plani.md'ye ekle
+  (tek soru, kümenin kelimesi, ana rehbere iç bağlantı). Rehber sitelerde kümenin yapay zekâ kaynak sayfasını hazırla.
+- Pazartesi raporu: küme kelimelerinin sıra değişimi, blog dizin durumu (`gsc/bloglar.md`), 90 gün hedeflerine mesafe.
+
 ## 🔁 HİBRİT SEO DÖNGÜSÜ — Google + yapay zekâ (patron, 13.12.2026: "sürekli çalışabilecek hibrid SEO, beni ön plana
 çıkarsın"; "reklam maliyetleri bütçeyi zorlamaya başladı" → hedef: reklamın getirdiği aramaları ORGANİK olarak almak.
 Google Ads'e dokunma, öneri de yazma.)

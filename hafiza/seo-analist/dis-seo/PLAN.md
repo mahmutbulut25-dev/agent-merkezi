@@ -1,0 +1,57 @@
+# DIŞ SEO ÇALIŞMA YAPISI — AmbalajShop (patron, 18.12.2026)
+
+Patron: "seo için hızlı ve etkili yol haritası için bir yapı kur, hemen başlayalım. canlı web sitelerine dokunmadan dış seo
+çalışması yapacağız." · "sen paylaşımlarını yap."
+Dayanak: Semrush incelemesi 17.12 (`../semrush/OZET.md`, `../semrush/bosluk-kelimeler.csv`), Search Console (`../gsc/`),
+yol haritası belgesi https://claude.ai/artifact/RUaqRNtEo2RNcuuhTcvCwJ
+
+## Sınır (değişmez)
+- Canlı sitelere (ambalajshop.ro, emmar.ro, ferroshop.ro) HİÇBİR değişiklik, test, fazladan tarama yok. Sadece günlük feed okunur.
+- Rakip sitesi: ambalajshop.ro dışındaki HER site (e-ambalaj.ro dahil).
+- Para yok, sahte yorum/anılma yok, spam dizin yok, başka firma logosu yok. Fiyat/özellik sadece feed'den.
+
+## Hedef (90 gün, 18.12.2026 → 18.03.2027)
+marka dışı tık (3 ay) ~8 → 150 · ilk 10'da kelime 2 → 15 · ilk 3'te 0 → 3 · organik trafik ~50 → 250/ay ·
+yapay zekâ anılma 8 → 25 · Blogger dizin payı %0 → %50 · gerçek .ro referans alan adı +25.
+
+## 5 KÜME (sıra = öncelik) — her kümenin hedef sayfası AmbalajShop kategori sayfası (link verilir, sayfa değiştirilmez)
+1. PIZZA — cutii pizza (10. sıra!), cutie pizza, cutii pizza 32x32 / 40 cm, cutii pizza personalizate (baskı alanı boş/"LOGO")
+2. PASTANE — cutii tort / cutie tort (1.000+1.000), macheta tort (880), discuri tort, caserole prăjituri (9. sıra), platouri
+3. CASEROLE — caserolă termică (2.900), caserole plastic (1.900, biz 38.), caserole unică folosință (1.300), caserolă sau casoletă
+4. PAHARE — pahare din plastic (1.600), pahare unică folosință (720), pahare carton / cafea (480+520)
+5. PUNGI — pungi hârtie (1.600), pungi de hârtie (880), pungi de hârtie cu mâner (390), pungi biodegradabile
+(sonra: temizlik ürünleri kümesi 72,7K arama — 61. günden itibaren)
+
+## HER KÜME İÇİN İÇERİK PAKETİ (sırayla bitir, sonra sonraki kümeye geç)
+1. ANA REHBER (pillar) → WordPress bloğu (Google dizine alıyor) — "Ghid complet …": ilk 2 cümle net cevap, ölçü/tip TABLOSU,
+   karşılaştırma, 4–6 soruluk SSS, sonda TEK kategori bağlantısı. 1.500+ kelime.
+2. 4–6 DESTEK YAZISI → Blogger + rehber siteler (Cloudflare Pages): her biri tek bir soru ("caserolă sau casoletă?",
+   "câți ml are un pahar de 8 oz?", "ce mărime de cutie pentru pizza de 32 cm?"); ana rehbere iç bağlantı.
+3. YAPAY ZEKÂ KAYNAK SAYFASI → rehber sitede kümenin tablo + SSS sayfası (FAQPage/HowTo şeması, sayılar kaynaklı).
+4. DAĞITIM (her yayından sonra, aynı gün): Telegram kanalı, Pinterest (blog pini), YouTube Shorts başlık/açıklamasında
+   kümenin kelimesi, Tumblr kısa ipucu → WordPress rehberine yönlendir.
+5. DİZİNE SOKMA: yeni blog URL'si Search Console'da (blog mülkü, blogun kendi hesabıyla) "dizine eklenmesini iste"
+   (günde blog başına en fazla 10). Blogger yazılarına Pinterest/Telegram'dan bağlantı.
+
+## HAFTALIK RİTİM
+- Her gün: AmbalajShop 2 yazı (biri küme paketinden ana/destek, biri destek) + dağıtım + dizine sokma + GSC okuma.
+- Her gün: Shorts (6 + 1 hikâye) başlıkları o haftanın kümesiyle eşleşir.
+- Pazartesi: GSC + blog dizin durumu + küme kelimelerinin sırası → Telegram raporu (en fazla 15 satır).
+- Ayın 1'i: 30 soruluk yapay zekâ testi (ChatGPT/Gemini/Perplexity, Romence), `../geo-olcum.md`.
+- Ayda 1: Semrush (patron açarsa) rakip + kelime yenileme.
+- Haftada 1: `../link-firsatlari.md`'den en iyi 3 dış kayıt → hesap açma/form patron onayıyla Claude tarafından.
+
+## KÜME TAKVİMİ (hedef; geride kalırsa sırayı bozma, kümeyi bitir)
+| hafta | küme | ana rehber |
+|---|---|---|
+| 18–24.12 | PIZZA | Ghid complet: cutii pentru pizza — dimensiuni, carton, tipuri |
+| 25–31.12 | PASTANE | Ghid complet: cutii pentru tort și prăjituri — mărimi, machete, discuri |
+| 1–7.01 | CASEROLE | Ghid complet: caserole de unică folosință — termice, plastic, aluminiu, carton |
+| 8–14.01 | PAHARE | Ghid complet: pahare de unică folosință — plastic, carton, mărimi în oz și ml |
+| 15–21.01 | PUNGI | Ghid complet: pungi și sacoșe din hârtie — tipuri, mânere, alimentare |
+| 22.01→ | ölçüm + kazanan kümeyi derinleştir; temizlik kümesi | |
+
+## DURUM (agent'lar günceller)
+| tarih | iş | sonuç |
+|---|---|---|
+| 2026-12-18 | Yapı kuruldu; 5 ana rehber brief'i icerik-plani.md'nin en üstüne eklendi | — |

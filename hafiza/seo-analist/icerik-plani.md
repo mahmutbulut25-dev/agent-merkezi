@@ -6,6 +6,48 @@
 Genel kural: fiyatlar katalogdan (2026-11-24). Katalogda TVA bilgisi yok → yayından önce ürün sayfasında "TVA inclus" olduğu doğrulanmalı; doğrulanamazsa fiyat yazma, "vezi prețul actualizat pe pagina produsului" de.
 Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dışında ölçü) UYDURULMAZ.
 
+
+> ÖNCELİK (patron 18.12.2026, dış SEO yapısı `dis-seo/PLAN.md`): Aşağıdaki 5 "ANA REHBER" brief'i AmbalajShop'un diğer
+> bütün brief'lerinden ÖNCE ve SIRAYLA yazılır (pizza → pastane → caserole → pahare → pungi). Yayın yeri: AmbalajShop'un
+> WordPress bloğu (horecalazi.wordpress.com). Ürün adı/ölçü/fiyat/link SADECE günlük feed'den (calisma/veri); feed'de yoksa yazma.
+> Kelime hacimleri Semrush 17.12 (Google Romanya, aylık).
+
+## [ ] Ghid complet: cutii pentru pizza — dimensiuni, tipuri de carton și cum alegi cutia potrivită — ambalajshop — 2026-12-18 (ANA REHBER 1/5, küme PIZZA)
+- Ana kelime / yan kelimeler: cutii pizza (320; şu an 10. sıra), cutie pizza (140), cutii de pizza (110), cutii pizza personalizate (140), cutii pizza 32x32, cutii pizza 40 cm, cutie pizza carton, cutii pentru pizza
+- Okuyucu: pizzeria / fast-food sahibi; hangi ölçü, hangi karton (alb / kraft / natur, oluklu E/B), kaç adet, logolu kutu olur mu.
+- Yapay zekâ için ilk 2 cümle: kutu ölçüsü pizza çapından ~1–2 cm büyük seçilir (ör. 30 cm pizza → 32x32 kutu); oluklu karton ısıyı ve buharı daha iyi taşır. ("aprox." ile; feed'deki gerçek ölçülerle örnekle)
+- Başlık iskeleti: H2 Tabel: mărime pizza → mărime cutie (feed'deki ölçüler) · H2 Carton alb, kraft sau natur? · H2 Carton ondulat E sau B (feed'de yazıyorsa; yoksa genel bilgi, ürün iddiası yok) · H2 Cutii pizza personalizate cu logo (baskı alanı boş/"LOGO"; baskı süresi/min. adet sadece sitede yazıyorsa) · H2 Accesorii: hârtie pentru pizza, suport, pungi · H2 Întrebări frecvente (5)
+- Bağlantı: sonda TEK → https://ambalajshop.ro/kategori/cutii-pizza · iç bağlantı yok (ilk yazı)
+- Yasak: "producător/fabricăm" iddiası, başka pizzeria adı/logosu, mağaza adlı aramalar (metro, selgros…).
+
+## [ ] Ghid complet: cutii pentru tort și prăjituri — mărimi, cutii înalte, machete și discuri — ambalajshop — 2026-12-18 (ANA REHBER 2/5, küme PASTANE)
+- Kelimeler: cutii tort (1.000), cutie tort (1.000), cutii de tort (210), cutie tort carton (170), cutii pentru tort (170), cutii tort inalte (170), cutie tort transparenta (140), macheta tort (880), discuri tort (260), caserole prajituri (260; şu an 9. sıra), platouri prajituri (590)
+- Okuyucu: pastane, ev pastacısı, catering; tort çapı ve yüksekliğine göre kutu, tutacaklı/pencereli kutu, taşıma.
+- İlk 2 cümle: kutu iç ölçüsü tortun çapından ve yüksekliğinden birkaç cm büyük seçilir; katlı/yüksek tortlar için "înaltă" kutu gerekir.
+- İskelet: H2 Tabel diametru tort → cutie (feed ölçüleri) · H2 Cutii înalte și cutii cu mâner · H2 Cutii cu fereastră · H2 Machete și discuri pentru tort · H2 Caserole și platouri pentru prăjituri · H2 Întrebări frecvente
+- Bağlantı: sonda TEK → AmbalajShop'un tort kutusu kategori sayfası (feed'deki kategori URL'si). Ana rehber 1'e iç bağlantı yok (farklı küme).
+- Görsel/video kuralı: kutu BOŞ gösterilir (patron 17.12).
+
+## [ ] Ghid complet: caserole de unică folosință — termice, din plastic, aluminiu sau carton? — ambalajshop — 2026-12-18 (ANA REHBER 3/5, küme CASEROLE)
+- Kelimeler: caserola termica (2.900), caserole termice (1.900), caserole plastic (1.900; biz 38.), caserole unica folosinta (1.300), caserola sau casoleta / casoleta sau caserola (480+480), caserole plastic unica folosinta (480), caserole compartimentate (320), caserole mancare (320), caserola ciorba (260), caserole plastic cu capac (260)
+- Okuyucu: restoran/livrare/catering; sıcak yemek, çorba, mikrodalga, kapak sızdırmazlığı.
+- İlk 2 cümle: sıcak yemek ve çorba için kapaklı termosudable/PP kaplar, fırın ve ısıtma için alüminyum, kuru/soğuk ürün için karton seçilir. "Caserolă" ve "casoletă" aynı ürünün iki adıdır (dilbilgisi notu kısa).
+- İskelet: H2 Caserolă sau casoletă? · H2 Tabel material → utilizare → microunde/cuptor (sadece feed'de yazan özellikler) · H2 Caserole termice / termosudabile · H2 Caserole compartimentate · H2 Pentru supă și ciorbă · H2 Întrebări frecvente
+- Bağlantı: sonda TEK → AmbalajShop caserole kategori sayfası (feed).
+
+## [ ] Ghid complet: pahare de unică folosință — plastic, carton, mărimi în oz și ml — ambalajshop — 2026-12-18 (ANA REHBER 4/5, küme PAHARE)
+- Kelimeler: pahare din plastic (1.600), pahare unica folosinta (720), pahare de unica folosinta (590), pahare carton (480), pahare cafea carton / pahare carton cafea (260+260), pahare carton 8 oz (210), pahare sampanie plastic (590; biz 37.), pahare shot (320), pahare bere (390)
+- İlk 2 cümle: sıcak içecek için karton (tek/çift duvar), soğuk içecek ve kokteyl için şeffaf plastik bardak kullanılır; 1 fl oz ≈ 29,6 ml.
+- İskelet: H2 Tabel oz → ml → băutură (aprox.) · H2 Carton: perete simplu sau dublu · H2 Plastic: dur, transparent, pentru cocktail/șampanie/shot · H2 Capace și manșoane · H2 Întrebări frecvente
+- NOT: 25.11'de yayımlanan "Pahare de carton pentru cafea: ce mărime alegi" yazısına (ghidulambalajelor) iç bağlantı ver; tekrar etme.
+- Bağlantı: sonda TEK → pahare kategori sayfası (feed).
+
+## [ ] Ghid complet: pungi și sacoșe din hârtie — tipuri, mânere, pentru alimente și take-away — ambalajshop — 2026-12-18 (ANA REHBER 5/5, küme PUNGI)
+- Kelimeler: pungi hartie (1.600), pungi de hartie (880), pungi de hartie cu maner (390), pungi de hartie ieftine (260), pungi albe hartie (170), pungi hartie cu fereastra (140), pungi biodegradabile (260; GSC'de 739 gösterim, 66. sıra)
+- İlk 2 cümle: take-away ve market için kulplu kraft/beyaz kâğıt çanta, fırın ve kuru gıda için kulpsuz/pencereli kâğıt poşet kullanılır.
+- İskelet: H2 Tipuri: cu mâner răsucit / plat / fără mâner / cu fereastră · H2 Kraft sau albe · H2 Pungi biodegradabile — ce înseamnă (resmî tanım, kaynaklı) · H2 Mărimi (feed) · H2 Întrebări frecvente
+- Bağlantı: sonda TEK → pungi/sacoșe kategori sayfası (feed).
+
 ## [x yayında 25.11: https://ghid-instalatii.blogspot.com/2026/11/ce-dibluri-se-folosesc-la-rigips-ghid.html] Ce dibluri se folosesc la rigips? Ghid simplu: driva, fluture și dibluri metalice — ferroshop — 2026-11-24
 - Ana kelime / yan kelimeler: ce dibluri se folosesc la rigips / dibluri rigips, dibluri pentru rigips, pret dibluri rigips, ce suruburi se folosesc la rigips (tek H2 ile, ayrı yazı değil)
 - Arama niyeti ve okuyucu: evde raf, TV suportu, dulap veya tablo asacak kişi ya da usta; alçıpan (gips-carton) duvarın arkası boş olduğu için normal dübelin tutmadığını biliyor, hangisini alacağını soruyor.
