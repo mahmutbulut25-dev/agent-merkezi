@@ -67,3 +67,4 @@ kare fotoğrafları listeleniyor; "PIZZA" baskılı beyaz+kraft kutu fotoğrafı
 | 2026-12-18 | 🎬 Ai nevoie de pahare pentru terasă? Pahare Ballon Tritan Transparente, 650 cc | https://ambalajshop.ro/urun/pahar-tritan-transparent-650-ml-pentru-evenimente-iZaHf | Shorts videosu (video pin, AI etiketli) | Take-away |
 | 2026-12-18 | 🎬 Ai nevoie de prosoape pentru bucătărie? | https://ambalajshop.ro/urun/prosop-laminat-2-straturi-350-foi-pentru-uz-profesional-sic5R | Shorts videosu (video pin, AI etiketli) | Ghiduri HoReCa |
 | 2026-12-18 | 🎬 Cum ambalezi prăjiturile coapte la comandă? Formă de Copt din Hârtie | https://ambalajshop.ro/urun/forma-de-copt-din-hartie-300-buc-hENgy | Shorts videosu (video pin, AI etiketli) | Cofetării |
+| 2026-12-18 | 🎬 Berea ta se servește în pahare potrivite? Pahare pentru Bere PP, 300 / 450 cc | https://ambalajshop.ro/urun/pahar-plastic-pp-450-ml-si-300-ml-pentru-evenimente-lO62I | Shorts videosu (video pin, AI etiketli) | Take-away |
