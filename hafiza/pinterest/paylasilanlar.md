@@ -68,3 +68,4 @@ kare fotoğrafları listeleniyor; "PIZZA" baskılı beyaz+kraft kutu fotoğrafı
 | 2026-12-18 | 🎬 Ai nevoie de prosoape pentru bucătărie? | https://ambalajshop.ro/urun/prosop-laminat-2-straturi-350-foi-pentru-uz-profesional-sic5R | Shorts videosu (video pin, AI etiketli) | Ghiduri HoReCa |
 | 2026-12-18 | 🎬 Cum ambalezi prăjiturile coapte la comandă? Formă de Copt din Hârtie | https://ambalajshop.ro/urun/forma-de-copt-din-hartie-300-buc-hENgy | Shorts videosu (video pin, AI etiketli) | Cofetării |
 | 2026-12-18 | 🎬 Berea ta se servește în pahare potrivite? Pahare pentru Bere PP, 300 / 450 cc | https://ambalajshop.ro/urun/pahar-plastic-pp-450-ml-si-300-ml-pentru-evenimente-lO62I | Shorts videosu (video pin, AI etiketli) | Take-away |
+| 2026-12-18 | 🎬 Cum ambalezi rapid tăvile și platourile? Folie Stretch Alimentare 30 CM Transparent | https://ambalajshop.ro/urun/folie-stretch-alimentare-30-cm-transparent-xihYE | Shorts videosu (video pin, AI etiketli) | Ghiduri HoReCa |
