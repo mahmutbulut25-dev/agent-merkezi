@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-18 11:21",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 308,
+  "rapor": "Ferroshop WordPress ağaç süsü yazısı (`calisma/cikti/onaylar/ferroshop-wordpress-ornamente-brad-seturi.json`) editörün uyarılarına göre düzeltildi. Bash izni reddedildiği için JSON'u çalıştırıp doğrulayamadım. Dosyayı elle dikkatli yazdım, ama sözdizimi kontrolü yapılmadı.\n\nDüzeltmeler:\n- **Paket adedi:** \"Hep 12'li paket\" ve \"12–72\" ifadeleri kaldırıldı. Yazı artık adedin başlıkta yazdığını anlatıyor ve 6'dan 72'ye kadar paket olduğunu söylüyor. Tabloya 78 parçalık 2 tüplü paket satırı eklendi.\n- **Setler:** \"Çoğu set 2, 3, 4 veya 6 süslü\" denildi. 39'luk tüp setleri istisna olarak anıldı. Giriş ve \"Pe scurt\" bölümü de aynı şekilde değişti.\n- **Boy:** \"Çoğu 5–18 cm\" yazıldı. İstisnalar belirtildi: 2,5 cm çift çan, 21–27 cm ren ve gnom, 38×32 cm fiyonk.\n- **Fiyat dili:** \"Prețul este pentru întregul pachet\" cümleleri hem metinden hem SSS'den çıktı. SSS'deki bu soru yerine \"Pakette kaç süs var, nasıl anlarım?\" kondu.\n- **Malzeme:** Kataloğa göre doğrulandı. Şnurlu olan yalnızca 10,5 cm'lik ahşap süsler. 10 cm'lik kupa akrilik, 9 cm'lik parlak baykuşlar plastik. Cümleler bu ürünlere daraltıldı.\n- **Hesap örneği:** Tabloya her paketin toplamı ve kullanılan miktar eklendi. Fluture setinin 4 set kullandığı ve 24 parçanın arttığı netleşti. Karışık cümle yeniden yazıldı: 3 paketten 36 süs kullanılıyor, kalanlar yılbaşı sonrası için saklanıyor.\n\nBaşka bir şeye dokunmadım. `duzeltilecek/` klasöründeki 4 eski taslak bu turun kapsamı dışında kaldığı için yerinde duruyor. `taslaklar/` altındaki HTML kopyası da eski haliyle duruyor. Yayınlanacak olan onay JSON'u.",
+  "onaylar": [],
+  "eylemler": [
+    "FerroShop · Tumblr · Ağaç tepesi: 19 cm mi 27 cm mi → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/836329210663567360 · Telegram'a duyuruldu https://t.me/ferroshop_ro/27"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": [
+    "FerroShop · WordPress · Ağaç süsleri: set mi adet mi, pakette kaç süs çıkar → patrona sorulmadı, duzeltilecek/ klasörüne kondu"
+  ]
+}
