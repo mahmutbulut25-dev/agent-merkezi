@@ -135,3 +135,5 @@
 | 2026-12-18 | emmar | emmar:https://emmar.ro/produs/aparat-tacker-fixare-teava-1620-8973:2026-12-18 | ✓ 2297288854512897 | ✓ 18116224133229030 |
 | 2026-12-18 | ferroshop | ferroshop:https://ferroshop.ro/urun/ghirlanda-de-craciun-cu-5-craciunite-rosii-190-cm-pachet-8-bucati:2026-12-18 | ✓ 1804134434010067 | ✓ 17917827117594423 |
 | 2026-12-18 | ambalajshop | https://youtube.com/shorts/UjVT2uxADvE | ✓ 1703835114540254 | ✓ 17916116430486173 |
+| 2026-12-18 | ambalajshop | https://youtube.com/shorts/0qLK0qfNu48 | ✓ 1211706961421049 | ✓ 18128293525726514 |
+| 2026-12-18 | ambalajshop | https://youtube.com/shorts/MFNJrqAYoaI | ✓ 30452416247698736 | ✓ 18034598984870500 |
