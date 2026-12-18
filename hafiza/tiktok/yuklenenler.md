@@ -42,3 +42,4 @@
 | 2026-12-17 | Ai nevoie de cutii mici pentru deserturi? \| Cutii Tort Black Square Handle 12x12x12 CM #Shorts | https://ambalajshop.ro/urun/cutii-tort-negre-cu-maner-design-patrat-hbxFe | https://youtube.com/shorts/VyDI4P4cz1I |
 | 2026-12-17 | Servești cocktailuri în pahare potrivite? #Shorts | https://ambalajshop.ro/urun/pahar-cocktail-james-tritan-300-ml-transparent-5kQo9 | https://youtube.com/shorts/2_jaiFh3aZs |
 | 2026-12-17 | Cum împachetezi tacâmurile la pachet? \| Pungă pentru Tacâmuri, 8 × 24 cm #Shorts | https://ambalajshop.ro/urun/pungi-albe-pentru-tacamuri-250-buc-fixFx | https://youtube.com/shorts/-AnI7UmPLnY |
+| 2026-12-18 | Ai rămas fără hârtie igienică în toaletă? #Shorts | https://ambalajshop.ro/urun/hartie-igienica-lavanda-10-role-ygZTl | https://youtube.com/shorts/UjVT2uxADvE |
