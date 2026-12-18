@@ -218,3 +218,13 @@ Kazanmak için: "Globuri și ornamente pentru brad" metni (onay 28.11) "preț pe
 
 ## 2026-11-24 — "lumanari cifre tort pret pachet" (emmar, ek kontrol)
 Görülenler: Action (tekli XL ~4,59 lei), eMAG tekli rakam mumları (~2,90 lei), Shein, Sezamo. Hepsi TEKLİ satış. Emmar 12'li paket satıyor (ör. cifra 0, 12 buc 23,99 RON, katalog) → ayrışma: "pachet 12 bucăți / pentru cofetării și evenimente / en-gros". Kategori sayfasında bu fark ilk cümlede söylenmeli.
+
+## 2026-12-18 — "caserole cu capac pentru prajituri 50 buc pret" (ambalajshop)
+Görülen: Altex (caserole filtre sayfaları, 100'lük set 500/750cc), Okazii, eMAG (PET 1000 ml 100'lük), Action (ev tipi). Hepsi pazar yeri/perakende, çoğu ev saklama kabı; prăjitură porsiyonu için ölçü/yükseklik anlatan sayfa YOK.
+Bizde: caserolă prăjituri neagră + capac 120×120 H45 / H80, 50 buc (açıklama tek cümle, iki ayrı ürün).
+Kazanmak için: H45/H80 seçim tablosu + "capac inclus" + kullanım rehberi (Tumblr 18.12) + ürünleri varyantla birleştirme (T10, kayıt).
+
+## 2026-12-18 — "robinet coltar masina de spalat dublu 1/2 3/4 pret" (emmar)
+Görülen: ~%95 Hornbach (racorduri pentru mașina de spălat S19103 + colțar cu bilă și filtru 1/2×3/4, combi Schell 1/2×3/8×3/4, obertain cu rozetă), 1 eMAG. Fiyatlar görüldü, doğrulanmadı. Rehber yok; Hornbach başlıklarında "robinet mașină de spălat" kullanım kelimesi BAŞTA.
+Bizde: colțar 1/2×3/4 ceramic + FE varyant + combinat 1/2×3/8×3/4; başlıklarda kullanım kelimesi yok.
+Kazanmak için: kullanım kelimesi başlıkta (T10) + "simplu vs combinat" rehberi (Tumblr 18.12; Blogger brief 09.12 açık).

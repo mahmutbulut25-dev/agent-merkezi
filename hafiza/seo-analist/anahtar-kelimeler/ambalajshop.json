@@ -2871,8 +2871,8 @@
 "caserole cu capac ieftine": {
 "kelime": "caserole cu capac ieftine",
 "ilk": "2026-11-28",
-"son": "2026-12-01",
-"gorulme": 4,
+"son": "2026-12-18",
+"gorulme": 5,
 "niyet": [
 "satin_alma"
 ],
@@ -6004,6 +6004,182 @@
 "kelime": "pahare cafea carton 12 oz",
 "ilk": "2026-12-17",
 "son": "2026-12-17",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii pizza 28 cm": {
+"kelime": "cutii pizza 28 cm",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii pizza natur": {
+"kelime": "cutii pizza natur",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pahare carton 16 oz": {
+"kelime": "pahare carton 16 oz",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"caserole cu capac": {
+"kelime": "caserole cu capac",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"caserole cu capac unica folosinta": {
+"kelime": "caserole cu capac unica folosinta",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole cu capac pentru prajituri": {
+"kelime": "caserole cu capac pentru prajituri",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"caserole cu capac de plastic": {
+"kelime": "caserole cu capac de plastic",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"caserole cu capac inalt": {
+"kelime": "caserole cu capac inalt",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole cu capac etans": {
+"kelime": "caserole cu capac etans",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole cu capac transparent": {
+"kelime": "caserole cu capac transparent",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"caserole cu capac pentru ciorba": {
+"kelime": "caserole cu capac pentru ciorba",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole cu capac ermetic": {
+"kelime": "caserole cu capac ermetic",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole cu capac sticla": {
+"kelime": "caserole cu capac sticla",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole cu capac pentru aperitiv": {
+"kelime": "caserole cu capac pentru aperitiv",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole cu capac pentru tort": {
+"kelime": "caserole cu capac pentru tort",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole plastic cu capac pentru prajituri": {
+"kelime": "caserole plastic cu capac pentru prajituri",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
 "gorulme": 1,
 "niyet": [
 "genel"

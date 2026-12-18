@@ -1368,8 +1368,8 @@
 "baloane aniversare": {
 "kelime": "baloane aniversare",
 "ilk": "2026-12-01",
-"son": "2026-12-04",
-"gorulme": 4,
+"son": "2026-12-18",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -1555,8 +1555,8 @@
 "baloane folie en gros": {
 "kelime": "baloane folie en gros",
 "ilk": "2026-12-01",
-"son": "2026-12-04",
-"gorulme": 4,
+"son": "2026-12-18",
+"gorulme": 5,
 "niyet": [
 "satin_alma"
 ],
@@ -1754,8 +1754,8 @@
 "baloane aniversare ieftine": {
 "kelime": "baloane aniversare ieftine",
 "ilk": "2026-12-01",
-"son": "2026-12-04",
-"gorulme": 4,
+"son": "2026-12-18",
+"gorulme": 5,
 "niyet": [
 "satin_alma"
 ],
@@ -4761,5 +4761,588 @@
 ],
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
+},
+"decoratiuni zi de nastere jumbo": {
+"kelime": "decoratiuni zi de nastere jumbo",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni zi de nastere": {
+"kelime": "decoratiuni zi de nastere",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni zi de nastere baieti": {
+"kelime": "decoratiuni zi de nastere baieti",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni zi de nastere pepco": {
+"kelime": "decoratiuni zi de nastere pepco",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni zi de nastere fete": {
+"kelime": "decoratiuni zi de nastere fete",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni zi de nastere copii": {
+"kelime": "decoratiuni zi de nastere copii",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni zi de nastere md": {
+"kelime": "decoratiuni zi de nastere md",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni zi de nastere adulti": {
+"kelime": "decoratiuni zi de nastere adulti",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni zi de nastere emag": {
+"kelime": "decoratiuni zi de nastere emag",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni zi de nastere 1 anisor": {
+"kelime": "decoratiuni zi de nastere 1 anisor",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni pentru zi de nastere": {
+"kelime": "decoratiuni pentru zi de nastere",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane aniversare 1 an": {
+"kelime": "baloane aniversare 1 an",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane aniversare 1 an baietel": {
+"kelime": "baloane aniversare 1 an baietel",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane aniversare 1 an fetita": {
+"kelime": "baloane aniversare 1 an fetita",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane aniversare jumbo": {
+"kelime": "baloane aniversare jumbo",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane aniversare 2 ani baiat": {
+"kelime": "baloane aniversare 2 ani baiat",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane aniversare 18 ani": {
+"kelime": "baloane aniversare 18 ani",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane aniversare emag": {
+"kelime": "baloane aniversare emag",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane aniversare heliu": {
+"kelime": "baloane aniversare heliu",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane aniversare 2 ani fata": {
+"kelime": "baloane aniversare 2 ani fata",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane pentru aniversare": {
+"kelime": "baloane pentru aniversare",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane aniversare personalizate": {
+"kelime": "baloane aniversare personalizate",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane aniversare bucuresti": {
+"kelime": "baloane aniversare bucuresti",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane folie": {
+"kelime": "baloane folie",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane folie jumbo": {
+"kelime": "baloane folie jumbo",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane folie craciun": {
+"kelime": "baloane folie craciun",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane folie cifre": {
+"kelime": "baloane folie cifre",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane folie inima": {
+"kelime": "baloane folie inima",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane folie animale": {
+"kelime": "baloane folie animale",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane folie litere": {
+"kelime": "baloane folie litere",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane folie stitch": {
+"kelime": "baloane folie stitch",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane folie stea": {
+"kelime": "baloane folie stea",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane folie patrula catelusilor": {
+"kelime": "baloane folie patrula catelusilor",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane folie ieftine": {
+"kelime": "baloane folie ieftine",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane folie pentru heliu": {
+"kelime": "baloane folie pentru heliu",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"folie pentru baloane": {
+"kelime": "folie pentru baloane",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane folie personalizate": {
+"kelime": "baloane folie personalizate",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane folie bucuresti": {
+"kelime": "baloane folie bucuresti",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni botez": {
+"kelime": "decoratiuni botez",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni botez baiat": {
+"kelime": "decoratiuni botez baiat",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni botez fetita": {
+"kelime": "decoratiuni botez fetita",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni botez jumbo": {
+"kelime": "decoratiuni botez jumbo",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni botez biserica": {
+"kelime": "decoratiuni botez biserica",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni botez acasa": {
+"kelime": "decoratiuni botez acasa",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni botez fata": {
+"kelime": "decoratiuni botez fata",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni botez brasov": {
+"kelime": "decoratiuni botez brasov",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni botez iasi": {
+"kelime": "decoratiuni botez iasi",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni botez constanta": {
+"kelime": "decoratiuni botez constanta",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni botez pret": {
+"kelime": "decoratiuni botez pret",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni pentru botez": {
+"kelime": "decoratiuni pentru botez",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni pentru botez baieti": {
+"kelime": "decoratiuni pentru botez baieti",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni pentru botez fete": {
+"kelime": "decoratiuni pentru botez fete",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni cu baloane pentru botez": {
+"kelime": "decoratiuni cu baloane pentru botez",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
 }
 }

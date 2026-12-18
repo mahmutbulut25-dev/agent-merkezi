@@ -5794,8 +5794,8 @@
 "robinet coltar masina de spalat": {
 "kelime": "robinet coltar masina de spalat",
 "ilk": "2026-12-13",
-"son": "2026-12-13",
-"gorulme": 1,
+"son": "2026-12-18",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -5860,8 +5860,8 @@
 "robinet coltar pentru masina de spalat": {
 "kelime": "robinet coltar pentru masina de spalat",
 "ilk": "2026-12-13",
-"son": "2026-12-13",
-"gorulme": 1,
+"son": "2026-12-18",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -8159,8 +8159,8 @@
 "baterie cada dus pret": {
 "kelime": "baterie cada dus pret",
 "ilk": "2026-12-17",
-"son": "2026-12-17",
-"gorulme": 1,
+"son": "2026-12-18",
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
@@ -8192,8 +8192,8 @@
 "baterie cada cu dus pret": {
 "kelime": "baterie cada cu dus pret",
 "ilk": "2026-12-17",
-"son": "2026-12-17",
-"gorulme": 1,
+"son": "2026-12-18",
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
@@ -8581,6 +8581,457 @@
 "gorulme": 1,
 "niyet": [
 "bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"fitinguri ppr 25": {
+"kelime": "fitinguri ppr 25",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"fitinguri ppr 25 dedeman": {
+"kelime": "fitinguri ppr 25 dedeman",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"fitinguri ppr 25 mm": {
+"kelime": "fitinguri ppr 25 mm",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robinet apometru": {
+"kelime": "robinet apometru",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet apometru dedeman": {
+"kelime": "robinet apometru dedeman",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cheie robinet apometru": {
+"kelime": "cheie robinet apometru",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet trecere apometru": {
+"kelime": "robinet trecere apometru",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet cu apometru": {
+"kelime": "robinet cu apometru",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"schimbare robinet apometru": {
+"kelime": "schimbare robinet apometru",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet inainte de apometru": {
+"kelime": "robinet inainte de apometru",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet pentru apometru": {
+"kelime": "robinet pentru apometru",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie cada": {
+"kelime": "baterie cada",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie cada dedeman": {
+"kelime": "baterie cada dedeman",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie cada cu dus": {
+"kelime": "baterie cada cu dus",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie cada leroy merlin": {
+"kelime": "baterie cada leroy merlin",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie cada freestanding": {
+"kelime": "baterie cada freestanding",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie cada grohe": {
+"kelime": "baterie cada grohe",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie cada brico depot": {
+"kelime": "baterie cada brico depot",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie cada dus": {
+"kelime": "baterie cada dus",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie cada neagra": {
+"kelime": "baterie cada neagra",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie cada cu pipa lunga": {
+"kelime": "baterie cada cu pipa lunga",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie cada pret": {
+"kelime": "baterie cada pret",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie cada pret dedeman": {
+"kelime": "baterie cada pret dedeman",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"montaj baterie cada pret": {
+"kelime": "montaj baterie cada pret",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie baie cada pret": {
+"kelime": "baterie baie cada pret",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"schimbare baterie cada pret": {
+"kelime": "schimbare baterie cada pret",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie pentru cada": {
+"kelime": "baterie pentru cada",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie pentru cada cu dus": {
+"kelime": "baterie pentru cada cu dus",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie pentru cada freestanding": {
+"kelime": "baterie pentru cada freestanding",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie pentru cada md": {
+"kelime": "baterie pentru cada md",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie pentru cada dedeman": {
+"kelime": "baterie pentru cada dedeman",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie pentru cada cu hidromasaj": {
+"kelime": "baterie pentru cada cu hidromasaj",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baterie pentru cada de baie": {
+"kelime": "baterie pentru cada de baie",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie pentru cada si dus": {
+"kelime": "baterie pentru cada si dus",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie pentru cada dus": {
+"kelime": "baterie pentru cada dus",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baterie pentru cada grohe": {
+"kelime": "baterie pentru cada grohe",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet coltar masina de spalat vase": {
+"kelime": "robinet coltar masina de spalat vase",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet coltar masina de spalat rufe": {
+"kelime": "robinet coltar masina de spalat rufe",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet coltar masina de spalat dedeman": {
+"kelime": "robinet coltar masina de spalat dedeman",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet coltar dublu masina de spalat": {
+"kelime": "robinet coltar dublu masina de spalat",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet coltar 1 2 masina de spalat": {
+"kelime": "robinet coltar 1 2 masina de spalat",
+"ilk": "2026-12-18",
+"son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false

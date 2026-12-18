@@ -1,66 +1,68 @@
 {
   "aciklama": "SEO Uzmanı'nın yarın için önerdiği arama önerisi tohumları. 12.12.2026'dan beri araclar/seo_anahtar.py bu dosyayı OKUYOR: marka listesi en önde taranır (yazıldıktan sonra 3 gün geçerli), 'kullanma' listesi taranmaz. Her gün 'yazildi' tarihini güncelle. 11.12'den beri: emmar = tesisat/hırdavat, ferroshop = Noel/hediye/parti.",
-  "tarih_icin": "2026-12-18",
-  "yazildi": "2026-12-17",
+  "tarih_icin": "2026-12-19",
+  "yazildi": "2026-12-18",
   "ambalajshop": [
-    "cutii pizza 28 cm",
-    "cutii pizza natur",
-    "pahare carton 16 oz",
-    "caserole cu capac"
+    "cutii pizza 32 cm",
+    "cutii pizza albe",
+    "caserole termice",
+    "pahare carton 8 oz"
   ],
   "emmar": [
-    "fitinguri ppr 25",
-    "robinet apometru",
-    "baterie cada",
-    "robinet coltar masina de spalat"
+    "baterie bucatarie",
+    "robinet dublu serviciu",
+    "fitinguri ppr 32",
+    "racord apometru"
   ],
   "ferroshop": [
-    "decoratiuni zi de nastere",
-    "baloane aniversare",
-    "baloane folie",
-    "decoratiuni botez"
+    "articole petrecere",
+    "decoratiuni masa aniversare",
+    "baloane heliu",
+    "lumanari aniversare"
   ],
   "kullanma": {
     "ambalajshop": [
+      "cutii pizza 28 cm",
+      "cutii pizza natur",
       "cutii pizza 30 cm",
       "cutii pizza 40x40",
+      "caserole cu capac",
+      "pahare carton 16 oz",
       "boluri supa",
       "cutii burger",
       "pahare carton 12 oz",
       "caserole aluminiu",
       "cutii prajituri",
-      "cutii tort",
-      "hartie pizza",
-      "cutie aluat pizza"
+      "cutii tort"
     ],
     "emmar": [
+      "fitinguri ppr 25",
+      "robinet apometru",
+      "baterie cada",
+      "robinet coltar masina de spalat",
       "racord olandez",
       "baterie lavoar",
       "baterie dus",
-      "fitinguri pexal",
       "robinet sferic",
-      "racord flexibil",
-      "robinet gaz",
       "robinet trecere",
-      "sifon",
       "teava ppr"
     ],
     "ferroshop": [
+      "decoratiuni zi de nastere",
+      "baloane aniversare",
+      "baloane folie",
+      "decoratiuni botez",
       "baloane cifre",
       "ghirlanda la multi ani",
-      "globuri craciun",
-      "pungi cadou",
-      "instalatii luminoase",
       "perdea luminoasa",
-      "lumanari tort cifre",
       "pungi cadou sticla",
       "decoratiuni revelion",
       "baloane revelion"
     ]
   },
   "neden": {
-    "ambalajshop": "17.12 boluri/burger mağaza adı gürültüsü (dedeman, auchan, metro); pizza önceliği 1 → 28 cm + natur; 16 oz bardak; caserole cu capac kalıcı B2B",
-    "emmar": "17.12 racord olandez/baterie lavoar-duș işlendi (78 yeni); sırada PPR 25 fiting, apometru vanası (olandez bağlantılı), cadă bataryası, makine musluğu (#34)",
-    "ferroshop": "doğum günü kalıcı talep (girland, balon cifre çalıştı); folie balon + botez (yıl boyu parti talebi; Revelion tohumları doydu)"
+    "ambalajshop": "18.12 pizza 28 cm/natur sadece kendileri döndü (doygun) → 32 cm (#2) + albe; Semrush boşluğu 'caserola termica 2.900 / caserole termice 1.900' (termosudabile ürünlerimiz var); 8 oz bardak kalıcı",
+    "emmar": "18.12 colțar mașină/apometru/cadă işlendi (41 yeni); sırada mutfak bataryası, dublu serviciu musluk, PPR 32, apometru rakoru (olandez #49 bağlantılı)",
+    "ferroshop": "18.12 botez/aniversare/folie işlendi (53 yeni, mağaza adı gürültüsü çok: jumbo/pepco/emag); parti malzemesi genel + masa süsü + heliu + doğum günü mumu"
   }
 }
