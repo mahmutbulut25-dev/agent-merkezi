@@ -89,3 +89,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-18 | REDDEDİLDİ: 24 göz yazıyor, üründe 12 göz var | https://ambalajshop.ro/urun/caserola-pet-pentru-oua-prepelite-transparenta-si-rezistenta-NOqhh | | |
 | 2026-12-18 | REDDEDİLDİ: ekran yazısı ile seslendirme tutmuyor | https://ambalajshop.ro/urun/hartie-pentru-tava-naturala-30-x-40-cm-6prTB | | |
 | 2026-12-18 | REDDEDİLDİ: ilk karede kanca yazısı okunmuyor | https://ambalajshop.ro/urun/folie-pentru-masina-termosudabila-19-cm-300-m-Wa1cj | | |
+| 2026-12-18 | Ai rămas fără hârtie igienică în toaletă? #Shorts | https://ambalajshop.ro/urun/hartie-igienica-lavanda-10-role-ygZTl |  | https://youtube.com/shorts/UjVT2uxADvE |
