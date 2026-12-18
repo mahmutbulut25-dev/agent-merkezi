@@ -84,3 +84,8 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-17 | REDDEDİLDİ: videoda başka firma logosu/markası (Emeka ambalajı) – CLAUDE.md kırmızı çizgi; YouTube'a yüklenmedi (özel taslak) | https://ambalajshop.ro/urun/hartie-igienica-3-straturi-uwGEq | | |
 | 2026-12-17 | REDDEDİLDİ: videoda başka firma logosu/markası (Zewa ambalajı) – CLAUDE.md kırmızı çizgi; YouTube'a yüklenmedi | https://ambalajshop.ro/urun/hartie-igienica-8-rulouri-KktgC | | |
 | 2026-12-17 | REDDEDİLDİ (kural): hikâye 08 — açık pizza kutusunun içinde pizza görünüyor (0-12 sn); CLAUDE.md "AMBALAJ BOŞ GÖSTERİLİR" kuralı, yeniden üretilmeli; yüklenmedi | https://ambalajshop.ro/urun/cutii-pizza-personalizate-FhsfO?utm_source=shorts&utm_campaign=hikaye | | |
+| 2026-12-18 | REDDEDİLDİ: ürün adı yazısı bardakların üstüne biniyor | https://ambalajshop.ro/urun/pahar-plastic-transparent-firenze-325-ml-G7Dqb | | |
+| 2026-12-18 | REDDEDİLDİ: kanca ile seslendirme tutarsız (paket servis / masada servis) | https://ambalajshop.ro/urun/pahar-plastic-transparent-torino-400-ml-CBiVs | | |
+| 2026-12-18 | REDDEDİLDİ: 24 göz yazıyor, üründe 12 göz var | https://ambalajshop.ro/urun/caserola-pet-pentru-oua-prepelite-transparenta-si-rezistenta-NOqhh | | |
+| 2026-12-18 | REDDEDİLDİ: ekran yazısı ile seslendirme tutmuyor | https://ambalajshop.ro/urun/hartie-pentru-tava-naturala-30-x-40-cm-6prTB | | |
+| 2026-12-18 | REDDEDİLDİ: ilk karede kanca yazısı okunmuyor | https://ambalajshop.ro/urun/folie-pentru-masina-termosudabila-19-cm-300-m-Wa1cj | | |
