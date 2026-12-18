@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-18 10:34",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 220,
+  "rapor": "⚠️ Düzeltme turu yapılamadı. İki taslak hâlâ onaylar klasöründe duruyor, çünkü Bash izni reddedildi ve elimde dosya silme aracı yok.\n\n- **Sorun:** İki Emmar taslağının konusu zaten Tumblr'da (sfatul-instalatorului) yayında. Bekçi bu yüzden ikisini de reddetti. Yeniden yazmak aynı konuyu tekrar etmek olurdu.\n- **Taslaklar:** `emmar-blogger-racord-extensibil-gaz.json` ve `emmar-tumblr-colier-cauciuc-fixare-teava.json`.\n- **Yapmak istediğim:** İkisini `calisma/cikti/onaylar/` klasöründen silmek, `yazilanlar.jsonl`'a \"iptal, konu zaten yayında\" satırı eklemek ve `ogrenilenler.md`'ye ders notu yazmak. Bu notta, yazmadan önce aynı konunun başka kanalda yayınlanıp yayınlanmadığına bakmak yazıyor.\n- **Sonuç:** Hiçbir dosya değişmedi. Dosyalar silinirse ya da çalıştırıcı bu iki onayı reddedilmiş sayıp geçerse iş tamam. Aksi hâlde bekçi ikisini her turda yeniden reddeder.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [
+    "emmar-blogger-racord-extensibil-gaz.json: aynı konu bu markada zaten yayında (https://sfatul-instalatorului.tumblr.com/post/834517289718136832); tekrar yazı SEO'ya zarar verir",
+    "emmar-tumblr-colier-cauciuc-fixare-teava.json: aynı konu bu markada zaten yayında (https://sfatul-instalatorului.tumblr.com/post/834430089741647872); tekrar yazı SEO'ya zarar verir"
+  ],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: emmar-blogger-racord-extensibil-gaz.json: aynı konu bu markada zaten yayında (https://sfatul-instalatorului.tumblr.com/post/834517289718136832); tekrar yazı SEO'ya zarar verir; emmar-tumblr-colier-cauciuc-fixare-teava.json: aynı konu bu markada zaten yayında (https://sfatul-instalatorului.tumblr.com/post/834430089741647872); tekrar yazı SEO'ya zarar verir"
+  ],
+  "gorsel": []
+}
