@@ -44,3 +44,4 @@
 | 2026-12-17 | Cum împachetezi tacâmurile la pachet? \| Pungă pentru Tacâmuri, 8 × 24 cm #Shorts | https://ambalajshop.ro/urun/pungi-albe-pentru-tacamuri-250-buc-fixFx | https://youtube.com/shorts/-AnI7UmPLnY |
 | 2026-12-18 | Ai rămas fără hârtie igienică în toaletă? #Shorts | https://ambalajshop.ro/urun/hartie-igienica-lavanda-10-role-ygZTl | https://youtube.com/shorts/UjVT2uxADvE |
 | 2026-12-18 | Ai nevoie de pahare pentru terasă? \| Pahare Ballon Tritan Transparente, 650 cc #Shorts | https://ambalajshop.ro/urun/pahar-tritan-transparent-650-ml-pentru-evenimente-iZaHf | https://youtube.com/shorts/0qLK0qfNu48 |
+| 2026-12-18 | Ai nevoie de prosoape pentru bucătărie? #Shorts | https://ambalajshop.ro/urun/prosop-laminat-2-straturi-350-foi-pentru-uz-profesional-sic5R | https://youtube.com/shorts/MFNJrqAYoaI |
