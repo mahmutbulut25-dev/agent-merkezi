@@ -94,3 +94,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-18 | Ai nevoie de prosoape pentru bucătărie? #Shorts | https://ambalajshop.ro/urun/prosop-laminat-2-straturi-350-foi-pentru-uz-profesional-sic5R |  | https://youtube.com/shorts/MFNJrqAYoaI |
 | 2026-12-18 | Cum ambalezi prăjiturile coapte la comandă? \| Formă de Copt din Hârtie #Shorts | https://ambalajshop.ro/urun/forma-de-copt-din-hartie-300-buc-hENgy |  | https://youtube.com/shorts/aGm9xuGhj2o |
 | 2026-12-18 | Berea ta se servește în pahare potrivite? \| Pahare pentru Bere PP, 300 / 450 cc #Shorts | https://ambalajshop.ro/urun/pahar-plastic-pp-450-ml-si-300-ml-pentru-evenimente-lO62I |  | https://youtube.com/shorts/djhfO96qiYM |
+| 2026-12-18 | Cum ambalezi rapid tăvile și platourile? \| Folie Stretch Alimentare 30 CM Transparent #Shorts | https://ambalajshop.ro/urun/folie-stretch-alimentare-30-cm-transparent-xihYE |  | https://youtube.com/shorts/qhpYG9dulJw |
