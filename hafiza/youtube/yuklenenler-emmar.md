@@ -91,3 +91,4 @@
 | 2026-12-18 | Ai de racordat două țevi filetate? \| Stut filetat 2 x300mm #Shorts | https://emmar.ro/produs/stut-filetat-2-x300mm-6766 |  | https://youtube.com/shorts/HGezi9jLhGs |
 | 2026-12-18 | Robinetul de perete picură din nou? \| Baterie prindere perete pipa lunga #Shorts | https://emmar.ro/produs/baterie-prindere-perete-pipa-lunga-4580 |  | https://youtube.com/shorts/il_b0ykE6Kw |
 | 2026-12-18 | Ți s-a stricat racordul de la baterie? \| Racord mono ranforsat cu inox 40cm+37mm 1/2F #Shorts | https://emmar.ro/produs/racord-mono-ranforsat-cu-inox-40cm37mm-12f-6300 |  | https://youtube.com/shorts/EtsQuN9dfeA |
+| 2026-12-18 | Ai nevoie de baterie pentru cadă? \| Baterie cada #Shorts | https://emmar.ro/produs/baterie-cada-3315 |  | https://youtube.com/shorts/EJjx0yanqbM |
