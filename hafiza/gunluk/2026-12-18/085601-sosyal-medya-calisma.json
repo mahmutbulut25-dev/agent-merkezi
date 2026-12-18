@@ -1,0 +1,26 @@
+{
+  "zaman": "2026-12-18 08:56",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 136,
+  "rapor": "Ferroshop taslağını düzelttim. Bekçinin reddettiği \"250 lei\" ifadesi artık dosyada hiç geçmiyor. Bu bir otomatik düzeltme turu olduğu için başka dosyaya dokunmadım.\n\n- **Ne değişti:** \"Livrare gratuită de la 250 lei\" satırını paylaşım metninden, görsel istemindeki ikon listesinden, `gorsel_yazilari` listesinden ve Türkçe çeviriden çıkardım. Yerine Ferroshop'un sitesinde yazan iki onaylı ifadeyi koydum: metinde \"Livrare rapidă în toată România\", ikonlarda bunun yanında \"Plata ramburs la curier\". İkonların üçüncüsü \"Retur în 14 zile\" olarak kaldı.\n- **Değişmeyenler:** Ürün, 36,99 RON fiyatı ve TVA inclus aynı. Fiyat 1 adet içindir.\n- **Doğrulama:** Bekçiyi veya dosyanın JSON geçerliliğini çalıştıramadım, çünkü Bash izni yok. Sadece dosyada \"250\" geçip geçmediğine baktım. Hiç geçmiyor.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Meniu PP Combi cu capac, 100 buc/set → ambalajshop: Facebook ✓ (gönderi 721940204339192_122193176480974055), Instagram ✓ (gönderi 18150605464597839)",
+    "Emmar · Detector monoxid de carbon 220V/AC; 9-12V/CC → emmar: Facebook ✓ (gönderi 1294303120443630_122129141103501036), Instagram ✓ (gönderi 18029037878948780)",
+    "Ferroshop · Coroniță de Crăciun cu crăciunițe roșii, Ø 30 cm → ferroshop: Facebook ✓ (gönderi 1381610295044464_122120616267541729), Instagram ✓ (gönderi 18131384380681266)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: ferroshop.json: metin: 250 RON gerçek bir varyant fiyatı değil (stoktaki fiyatlar: 36.99)"
+  ],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=86sn deneme=1 gecti=True atlandi=None sorunlar=[]",
+    "görsel [emmar]: süre=166sn deneme=2 gecti=True atlandi=None sorunlar=[]",
+    "görsel [ferroshop]: süre=172sn deneme=2 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
