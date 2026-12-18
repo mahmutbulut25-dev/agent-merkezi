@@ -93,3 +93,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-18 | Ai nevoie de pahare pentru terasă? \| Pahare Ballon Tritan Transparente, 650 cc #Shorts | https://ambalajshop.ro/urun/pahar-tritan-transparent-650-ml-pentru-evenimente-iZaHf |  | https://youtube.com/shorts/0qLK0qfNu48 |
 | 2026-12-18 | Ai nevoie de prosoape pentru bucătărie? #Shorts | https://ambalajshop.ro/urun/prosop-laminat-2-straturi-350-foi-pentru-uz-profesional-sic5R |  | https://youtube.com/shorts/MFNJrqAYoaI |
 | 2026-12-18 | Cum ambalezi prăjiturile coapte la comandă? \| Formă de Copt din Hârtie #Shorts | https://ambalajshop.ro/urun/forma-de-copt-din-hartie-300-buc-hENgy |  | https://youtube.com/shorts/aGm9xuGhj2o |
+| 2026-12-18 | Berea ta se servește în pahare potrivite? \| Pahare pentru Bere PP, 300 / 450 cc #Shorts | https://ambalajshop.ro/urun/pahar-plastic-pp-450-ml-si-300-ml-pentru-evenimente-lO62I |  | https://youtube.com/shorts/djhfO96qiYM |
