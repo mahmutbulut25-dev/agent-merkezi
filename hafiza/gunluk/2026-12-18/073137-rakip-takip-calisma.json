@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-18 07:31",
+  "agent": "rakip-takip",
+  "tur": "calisma",
+  "gorev": "rakip-raporu",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 17,
+  "rapor": "⚠️ Rakip raporu, 18.12: büyük bir hamle yok. Üç rakipte ambalaj ürünü hareketi var. 5 rakipte tarama hâlâ çalışmıyor.\n\n📦 Wepack: Yaklaşık 100 yeni ürün görseli eklendi. Bunlar karton kutu serileri (autobox, bookbox, eurobox, fitbox, tubebox), hamburger, pizza ve salata kutuları ile kapaklar. Bunlar sayfa değil görsel. Yeni ürün olup olmadığı doğrulanamadı. Katalogları genişliyor olabilir, ambalajshop karton kutu ve HoReCa kutu ürünlerini bu seriler üzerinden karşılaştırmak gerekir.\n📦 Batiatus: Yeni otomatik kurulum kutuları (autoformare) ve CO5 klasik koli setleri eklendi, eski CO5 koliler kalktı. Kasım tarihli bir \"ambalaje personalizate horeca\" görseli de var. Kişiye özel ambalaja yöneliyor olabilirler. Bu doğrulanamadı.\n🏷️ Sanitino (Emmar rakibi): Yaklaşık 45 yeni promosyon ve özel teklif sayfası açtı, 18 eski sayfa kalktı. Emmar'ın kampanya sayfalarını gözden geçirmek yeterli.\n➖ ProfiPacking: 1 yeni 3 bölmeli termosudabil kase seti.\n➖ Sanito: 6 sayfa kalktı, çoğu görsel. Önemli değil.\n➖ Sofipex ve e-ambalaj.ro: Anlamlı değişiklik yok.\n🔧 Tarama sorunu: Snick, Evopack, Romstal, La Habibi ve BraziPremium hâlâ 0 sayfa dönüyor, bu yüzden izlenemiyorlar. Evamar ilk kez 335 sayfa verdi, karşılaştırma bir sonraki taramada başlayacak.\n\nNot: Sayfanın kalkması ürünün satıştan kalktığını kanıtlamaz. Bulgular `hafiza/rakip-takip/notlar.md`'ye işlendi.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
