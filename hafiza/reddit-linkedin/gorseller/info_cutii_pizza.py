@@ -12,7 +12,7 @@ lh=64*S; logo=logo.resize((int(logo.width*lh/logo.height),lh),Image.LANCZOS); im
 T((1008,92),"GHID PRACTIC · PIZZERII",f("SemiBold",20),ORANGE,"ra")
 T((72,170),"Ce mărime de cutie",f("ExtraBold",62)); T((72,242),"alegi pentru pizza?",f("ExtraBold",62))
 R((72,330,1008,402),fill=SOFT,r=14)
-T((96,366),"Regula simplă:",f("Medium",28),MUTED,"lm"); T((300,366),"diametrul pizzei + 2–3 cm",f("Bold",30),GREEN,"lm")
+T((96,366),"Regula simplă:",f("Medium",28),MUTED,"lm"); T((300,366),"diametrul pizzei + 2–3 cm în total",f("Bold",30),GREEN,"lm")
 # hero: box with pizza
 bx,by,bs=96,450,400
 R((bx,by,bx+bs,by+bs),fill=KRAFT,r=10)
@@ -26,8 +26,8 @@ T((cx,cy-18),"pizza",f("Medium",26),MUTED,"mm"); T((cx,cy+20),"~30 cm",f("ExtraB
 top=by+14; bot=cy-pr
 d.line([(cx*S,(top+4)*S),(cx*S,(bot-4)*S)],fill=ORANGE,width=4*S)
 for yy in (top+4,bot-4): d.line([((cx-10)*S,yy*S),((cx+10)*S,yy*S)],fill=ORANGE,width=4*S)
-R((cx+18,(top+bot)/2-17,cx+128,(top+bot)/2+17),fill=ORANGE,r=17)
-T((cx+73,(top+bot)/2),"2–3 cm",f("Bold",20),(255,255,255),"mm")
+R((cx+18,(top+bot)/2-17,cx+196,(top+bot)/2+17),fill=ORANGE,r=17)
+T((cx+107,(top+bot)/2),"≈1–1,5 cm / latură",f("Bold",20),(255,255,255),"mm")
 T((bx+bs/2,by+bs+40),"cutie 32 × 32 cm",f("Bold",30),INK,"mm")
 # table
 tx,ty,tw=560,450,448

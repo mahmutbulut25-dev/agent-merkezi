@@ -19,3 +19,8 @@ Patron: "canlı insanlara bulaşmadan internet mecrasında herşeyi yapabilirsin
 - LinkedIn gönderisine mümkünse infografik ekle (1080×1350, Inter yazı tipi, yeşil/turuncu marka renkleri, logo sol üstte, altta yeşil şerit "AmbalajShop.ro"). Örnek üretici: gorseller/info_cutii_pizza.py. Ölçü/bilgi sadece depodaki verilerden. Alt metin (ALT) mutlaka Romence yazılır.
 - Görsel yükleme: medya düzenleyici iframe içinde; sayfaya geçici bir input[type=file] ekleyip file_upload ile yükle, change olayında dosyayı iframe'deki girişe aktar.
 - Metin yazarken ilk karakterler kaybolabilir: yayından önce ekran görüntüsüyle metnin başını kontrol et.
+
+## DOĞRULUK KONTROLÜ (patron 19.12.2026: "sakın yanlış birşey paylaşma")
+- Yayından önce metin ve görseldeki HER sayı/iddia tek tek kaynağa (depodaki ürün verisi veya kendi rehberimiz) karşı kontrol edilir; şemalar dahil
+  (ör. 19.12 hatası: "+2–3 cm toplam" kuralı şemada tek kenar boşluğu gibi gösterildi → düzeltildi: "≈1–1,5 cm / latură").
+- Görsel üretildikten sonra açılıp okunur; Türkçe karşılığı yazılıp mantık kontrolü yapılır. Emin olunmayan bilgi çıkarılır.
