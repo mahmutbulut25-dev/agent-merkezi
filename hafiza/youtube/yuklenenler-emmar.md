@@ -93,3 +93,7 @@
 | 2026-12-18 | Ți s-a stricat racordul de la baterie? \| Racord mono ranforsat cu inox 40cm+37mm 1/2F #Shorts | https://emmar.ro/produs/racord-mono-ranforsat-cu-inox-40cm37mm-12f-6300 |  | https://youtube.com/shorts/EtsQuN9dfeA |
 | 2026-12-18 | Ai nevoie de baterie pentru cadă? \| Baterie cada #Shorts | https://emmar.ro/produs/baterie-cada-3315 |  | https://youtube.com/shorts/EJjx0yanqbM |
 | 2026-12-18 | Ţevile de încălzire se mișcă la montaj? \| Aparat tacker fixare teava 16/20 #Shorts | https://emmar.ro/produs/aparat-tacker-fixare-teava-1620-8973 |  | https://youtube.com/shorts/IY2uBEonFi8 |
+| 2026-12-19 | Cum împarți apa caldă pe mai multe circuite? #Shorts | https://emmar.ro/produs/distribuitor-inox-izolat-cu-debitmetre-aerisitor-automat-si-robinet-de-golire-4-cai-1x34-8941 |  | FB+IG: ✓ 1518981483503351 |
+| 2026-12-19 | Caloriferul nu se mai încălzește bine? \| Set accesorii radiator 7 piese #Shorts | https://emmar.ro/produs/set-accesorii-radiator-7-piese-3282 |  | FB+IG: ✓ 1453641096840139 |
+| 2026-12-19 | Ai apă cu sedimente în instalație? \| Filtru cu autocuratare 1 #Shorts | https://emmar.ro/produs/filtru-cu-autocuratare-1-3124 |  | FB+IG: ✓ 1752907919539521 |
+| 2026-12-19 | Ți se încurcă furtunul de grădină? #Shorts | https://emmar.ro/produs/set-tambur-cu-furtun-10m-si-pulverizator-8-moduri-plus-8722 |  | FB+IG: ✓ 29789492467329397 |

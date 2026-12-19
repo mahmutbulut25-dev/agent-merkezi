@@ -140,3 +140,7 @@
 | 2026-12-18 | ambalajshop | https://youtube.com/shorts/aGm9xuGhj2o | ✓ 1467663542200716 | ✓ 18243202537319151 |
 | 2026-12-18 | ambalajshop | https://youtube.com/shorts/djhfO96qiYM | ✓ 2316135405848060 | ✓ 17955907098084141 |
 | 2026-12-18 | ambalajshop | https://youtube.com/shorts/qhpYG9dulJw | ✓ 2470832763323800 | ✓ 18121503521606662 |
+| 2026-12-19 | emmar | emmar:https://emmar.ro/produs/distribuitor-inox-izolat-cu-debitmetre-aerisitor-automat-si-robinet-de-golire-4-cai-1x34-8941:2026-12-19 | ✓ 1518981483503351 | ✓ 18129573994697449 |
+| 2026-12-19 | emmar | emmar:https://emmar.ro/produs/set-accesorii-radiator-7-piese-3282:2026-12-19 | ✓ 1453641096840139 | ✓ 18101237681540216 |
+| 2026-12-19 | emmar | emmar:https://emmar.ro/produs/filtru-cu-autocuratare-1-3124:2026-12-19 | ✓ 1752907919539521 | ✓ 18074793224506413 |
+| 2026-12-19 | emmar | emmar:https://emmar.ro/produs/set-tambur-cu-furtun-10m-si-pulverizator-8-moduri-plus-8722:2026-12-19 | ✓ 29789492467329397 | ✓ 18104712524668618 |
