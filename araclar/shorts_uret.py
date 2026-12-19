@@ -480,7 +480,10 @@ def main() -> int:
     aciklama += ["", MB["slogan"], "", "#Shorts " + MB["etiket"] + etiket]
     soru_son = bilgi.get("soru") or soru
     baslik = f"{soru_son} | {kisa_ad(u['baslik']).replace(chr(160), ' ')}"
-    baslik = (baslik if len(baslik) <= 90 else kisalt(soru_son, 90)) + " #Shorts"
+    # Marka adı başlıkta (patron 19.12.2026): yapay zekâ çalışmalarında YouTube marka anılması başlıktan sayılıyor.
+    marka_ek = f" | {MB['ad']}"
+    sinir = 100 - len(marka_ek) - len(" #Shorts")
+    baslik = (baslik if len(baslik) <= sinir else kisalt(soru_son, sinir)) + marka_ek + " #Shorts"
     meta = {
         "baslik": baslik,
         "aciklama": "\n".join(aciklama),

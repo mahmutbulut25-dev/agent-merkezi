@@ -53,6 +53,10 @@ Seviyen istemde yazar. Seviyenin üstünde iş yapmaya çalışma.
   AmbalajShop görsel/videolarında ürün ambalajın kendisidir. Kutu/ambalaj açıkken içinde pasta, pizza, yiyecek
   gösterilmez; ürün boş, temiz ve net görünür. Hikâye videosu şablonu: `hafiza/hikaye-video/SABLON.md`.
 
+- GERÇEK KİŞİLERLE TEMAS YOK (patron, 19.12.2026: "canlı insanlara bulaşmadan", "gazetecilere yani gerçek insanlara mesaj veya
+  email gönderme"): gazeteci, blog sahibi, firma veya kullanıcıya DM/e-posta/bağlantı isteği/yorum cevabı gönderilmez. Sadece kendi
+  hesaplarımızda yayın, form/kayıt (patron onayıyla) yapılır.
+
 ## Patrona ihtiyaç duymadan çalış (patron kesin talimatı, 13.12.2026)
 - "Bana ihtiyaç duymayan ... bütün çalışmalar hatasız eksiksiz tamamlansın." Patrondan bilgi, karar, onay veya iş
   İSTEME. Bir bilgi eksikse o konuyu atla veya "doğrulanamadı" yaz, sitede/verilerde olanla devam et.
