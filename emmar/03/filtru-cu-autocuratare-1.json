@@ -1,0 +1,49 @@
+{
+ "baslik": "Ai apă cu sedimente în instalație? | Filtru cu autocuratare 1 #Shorts",
+ "aciklama": "Filtru cu autocuratare 1\n\nDetalii produs: https://emmar.ro/produs/filtru-cu-autocuratare-1-3124\n\nEmmar.ro – scule, feronerie și instalații sanitare în România.\n\n#Shorts #emmar #instalatii #bricolaj",
+ "urun_link": "https://emmar.ro/produs/filtru-cu-autocuratare-1-3124",
+ "blog": "",
+ "dosya": "filtru-cu-autocuratare-1.mp4",
+ "marka": "emmar",
+ "yapay_zeka": true,
+ "bilgi": {
+  "tur": "f_implicit",
+  "kaynaklar": [
+   "chatgpt",
+   "chatgpt",
+   "chatgpt",
+   "final"
+  ],
+  "seslendirme": true,
+  "blog_uyumlu": true,
+  "yazilar": [
+   "Ai apă cu sedimente în instalație?",
+   "Uite produsul / Filtru cu autocuratare 1",
+   "Lucrare gata",
+   "Filtru cu autocuratare 1 / emmar.ro"
+  ],
+  "sesler": [
+   "Ai apă cu sedimente în instalație?",
+   "Uite o variantă: Filtru cu autocuratare 1.",
+   "Și lucrarea e gata.",
+   "Găsești toate detaliile pe emmar punct ro."
+  ],
+  "soru": "Ai apă cu sedimente în instalație?",
+  "yapay_zeka": true
+ },
+ "kontrol": {
+  "gecti": true,
+  "puan": 7,
+  "sorunlar": [
+   "Kanca sahnesinde filtre zaten duvara takılı görünüyor; adam kirli suya bakarken ürünün orada olması hikâye mantığını biraz zayıflatıyor, ama ciddi bir sorun değil.",
+   "İlk karede başlıktaki 'în' kelimesi soluk beliriyor (yazı animasyonu), 0.4 sn'de yazı yarım görünüyor.",
+   "Ürünün üzerindeki 'Everline' yazısı ürünün kendi baskısı. Gerçek fotoğrafta da var, bu yüzden kabul edildi."
+  ],
+  "oneriler": [
+   "Kanca sahnesinde filtreyi gösterme ya da daha belirsiz bırak. Ürün 'Uite produsul' sahnesinde ortaya çıksın.",
+   "Başlık yazısını ilk karede tam göster.",
+   "Son kart temiz ve Emmar logosu ile site adı okunuyor. Olduğu gibi kalsın."
+  ]
+ },
+ "yayinla": true
+}

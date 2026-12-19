@@ -1,0 +1,50 @@
+{
+ "baslik": "Caloriferul nu se mai încălzește bine? | Set accesorii radiator 7 piese #Shorts",
+ "aciklama": "Set accesorii radiator 7 piese\n\nDetalii produs: https://emmar.ro/produs/set-accesorii-radiator-7-piese-3282\n\nEmmar.ro – scule, feronerie și instalații sanitare în România.\n\n#Shorts #emmar #instalatii #bricolaj",
+ "urun_link": "https://emmar.ro/produs/set-accesorii-radiator-7-piese-3282",
+ "blog": "",
+ "dosya": "set-accesorii-radiator-7-piese.mp4",
+ "marka": "emmar",
+ "yapay_zeka": true,
+ "bilgi": {
+  "tur": "f_implicit",
+  "kaynaklar": [
+   "chatgpt",
+   "chatgpt",
+   "chatgpt",
+   "final"
+  ],
+  "seslendirme": true,
+  "blog_uyumlu": true,
+  "yazilar": [
+   "Caloriferul nu se mai încălzește bine?",
+   "Uite produsul / Set accesorii radiator 7 piese",
+   "Și lucrarea e gata.",
+   "Set accesorii radiator 7 piese / emmar.ro"
+  ],
+  "sesler": [
+   "Caloriferul nu se mai încălzește bine?",
+   "Uite o variantă: Set accesorii radiator 7 piese.",
+   "Și lucrarea e gata.",
+   "Găsești toate detaliile pe emmar punct ro."
+  ],
+  "soru": "Caloriferul nu se mai încălzește bine?",
+  "yapay_zeka": true
+ },
+ "kontrol": {
+  "gecti": true,
+  "puan": 7,
+  "sorunlar": [
+   "Kanca ('Caloriferul nu se mai încălzește bine?') set ürününün bu sorunu çözdüğünü ima ediyor. Set tapa, bucșă ve aerisire parçalarından oluşuyor, ısınma garantisi vermez. 'O variantă' ifadesi bunu hafifletiyor, ama hafif yanıltıcı kalıyor.",
+   "Karakterin 3-8 sn arasındaki beyaz çift sıralı ceketi tesisatçıdan çok aşçı kıyafetine benziyor. Sahneler arası kıyafet tutarsız (ilk sahnede bej gömlek).",
+   "1,9 sn'de 'bine?' kelimesi karakterin saçına biniyor. 0,4 sn'de kanca yazısı yarım ve soluk görünüyor (animasyon geçişi).",
+   "4,9-7,9 sn'de ürün adı yazısı, görseldeki parçaların üstüne biniyor."
+  ],
+  "oneriler": [
+   "Kancayı 'Radiatorul are nevoie de accesorii noi?' gibi daha nötr bir soruyla değiştir.",
+   "Karakteri tüm sahnelerde aynı tesisatçı kıyafetiyle üret.",
+   "Altyazıyı karakterin yüzüne ve ürün parçalarına binmeyecek bir bölgeye koy."
+  ]
+ },
+ "yayinla": true
+}

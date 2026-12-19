@@ -1,0 +1,49 @@
+{
+ "baslik": "Ți se încurcă furtunul de grădină? #Shorts",
+ "aciklama": "Set tambur cu furtun 10m si pulverizator 8 moduri PLUS\n\nDetalii produs: https://emmar.ro/produs/set-tambur-cu-furtun-10m-si-pulverizator-8-moduri-plus-8722\n\nEmmar.ro – scule, feronerie și instalații sanitare în România.\n\n#Shorts #emmar #instalatii #bricolaj",
+ "urun_link": "https://emmar.ro/produs/set-tambur-cu-furtun-10m-si-pulverizator-8-moduri-plus-8722",
+ "blog": "",
+ "dosya": "set-tambur-cu-furtun-10m-si-pulverizator-8-moduri.mp4",
+ "marka": "emmar",
+ "yapay_zeka": true,
+ "bilgi": {
+  "tur": "f_implicit",
+  "kaynaklar": [
+   "chatgpt",
+   "gercek-foto",
+   "gercek-foto",
+   "final"
+  ],
+  "seslendirme": true,
+  "blog_uyumlu": true,
+  "yazilar": [
+   "Ți se încurcă furtunul de grădină?",
+   "Uite produsul / Set tambur cu furtun 10m si pulverizator 8 moduri PLUS",
+   "Pentru grădina ta",
+   "Set tambur cu furtun 10m si pulverizator 8 moduri PLUS / emmar.ro"
+  ],
+  "sesler": [
+   "Ți se încurcă furtunul de grădină?",
+   "Uite o variantă: Set tambur cu furtun 10m si pulverizator 8 moduri PLUS.",
+   "Pentru udatul grădinii.",
+   "Găsești toate detaliile pe emmar punct ro."
+  ],
+  "soru": "Ți se încurcă furtunul de grădină?",
+  "yapay_zeka": true
+ },
+ "kontrol": {
+  "gecti": true,
+  "puan": 7,
+  "sorunlar": [
+   "İlk karede (0.4 sn) başlık yarım görünüyor, 'de' kelimesi soluk. Sadece açılış animasyonu, ciddi değil.",
+   "İlk sahnedeki yapay zekâ görselinde ürün etiketindeki yazılar okunmuyor, anlamsız yazı gibi. Ürünün kendi hazır baskısı olduğu için kabul edilebilir.",
+   "'Uite produsul' ve 'Pentru udatul grădinii' sönük, genel; kanca dışında merak uyandıran bir şey yok."
+  ],
+  "oneriler": [
+   "Başlık animasyonunun ilk karede tam görünmesini sağla.",
+   "Ürün sahnelerinde makaranın kullanımını (sarma, toplama) gösteren bir hareket ekle.",
+   "Ürün adı sitede 'si' diye yazıldığı için aynen bırakıldı, bu doğru. Sesli anlatımda 'și' okunması sorun değil."
+  ]
+ },
+ "yayinla": true
+}

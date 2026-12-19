@@ -1,0 +1,52 @@
+{
+ "baslik": "Cum împarți apa caldă pe mai multe circuite? #Shorts",
+ "aciklama": "Distribuitor inox izolat cu debitmetre aerisitor automat si robinet de golire 4 cai 1x3/4\n\nDetalii produs: https://emmar.ro/produs/distribuitor-inox-izolat-cu-debitmetre-aerisitor-automat-si-robinet-de-golire-4-cai-1x34-8941\n\nEmmar.ro – scule, feronerie și instalații sanitare în România.\n\n#Shorts #emmar #instalatii #bricolaj",
+ "urun_link": "https://emmar.ro/produs/distribuitor-inox-izolat-cu-debitmetre-aerisitor-automat-si-robinet-de-golire-4-cai-1x34-8941",
+ "blog": "",
+ "dosya": "distribuitor-inox-izolat-cu-debitmetre-aerisitor-a.mp4",
+ "marka": "emmar",
+ "yapay_zeka": true,
+ "bilgi": {
+  "tur": "f_baterie",
+  "kaynaklar": [
+   "chatgpt",
+   "chatgpt",
+   "chatgpt",
+   "final"
+  ],
+  "seslendirme": true,
+  "blog_uyumlu": true,
+  "yazilar": [
+   "Cum împarți apa caldă pe mai multe circuite?",
+   "Uite produsul / Distribuitor inox izolat cu debitmetre aerisitor automat si robinet",
+   "Montat și gata",
+   "Distribuitor inox izolat cu debitmetre aerisitor / emmar.ro"
+  ],
+  "sesler": [
+   "Cum împarți apa caldă pe mai multe circuite?",
+   "Uite o variantă: Distribuitor inox izolat cu debitmetre aerisitor.",
+   "Montat, și gata de folosit.",
+   "Găsești toate detaliile pe emmar punct ro."
+  ],
+  "soru": "Cum împarți apa caldă pe mai multe circuite?",
+  "yapay_zeka": true
+ },
+ "kontrol": {
+  "gecti": true,
+  "puan": 6,
+  "sorunlar": [
+   "2. sahnede ekran yazısı 'si robinet' diye yarım kesiliyor, cümle bitmiyor.",
+   "0.4 sn'de başlık animasyonu henüz bitmemiş; 'pe' kelimesi silik görünüyor.",
+   "2. sahnede karakterin eli ve alttaki yazı ürünün alt kolektörünü kısmen kapatıyor.",
+   "Ürünün üstündeki 'ermetiq' etiketi ürünün kendi fabrika baskısı ve gerçek fotoğrafta da var. İzin verilen türden olduğu için sorun saymadım.",
+   "Aşçı kıyafetli karakter tesisat konusuna biraz uymuyor, ama ciddi bir sorun değil.",
+   "Ürün sayfa adresinden doğrulanamadı: ürün adındaki 'distribuitor' ile 'apa caldă' vurgusu bazı sistemlerde soğuk suyu da kapsayabilir. Seslendirme bir iddia kurmuyor, sadece 'bir variantă' diyor."
+  ],
+  "oneriler": [
+   "2. sahne yazısını 'Distribuitor inox izolat cu debitmetre' gibi tam bir ifadeye kısalt.",
+   "İlk karede başlığı baştan tam görünür yap.",
+   "2. sahnede karakteri sağa kaydır, ürünün tamamı görünsün."
+  ]
+ },
+ "yayinla": true
+}
