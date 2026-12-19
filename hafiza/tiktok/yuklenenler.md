@@ -51,3 +51,4 @@
 | 2026-12-19 | Cum aranjezi eclerele în vitrină? \| Chese din hârtie pentru ecler #Shorts | https://ambalajshop.ro/urun/cheese-eclere-alb-cu-crema-dulce-0FJqG | https://youtube.com/shorts/v5pOh0cT1ZQ |
 | 2026-12-19 | Servești băuturi reci la pahar? \| Pahare Granity Transparente, 400 cc #Shorts | https://ambalajshop.ro/urun/pahar-plastic-transparent-granity-pentru-evenimente-S6dI7 | https://youtube.com/shorts/x65pv46YHIE |
 | 2026-12-19 | Cum pregătești paletul pentru livrare? \| Folie Stretch pentru Paletizare, 50 cm, 23 mic. #Shorts | https://ambalajshop.ro/urun/folie-neagra-paletizat-XpHy5 | https://youtube.com/shorts/XMDbL-hEv2I |
+| 2026-12-19 | Cum ambalezi rapid produsele la tejghea? \| Hârtie Natur fără PE, 50 × 70 cm #Shorts | https://ambalajshop.ro/urun/hartie-naturala-fara-pe-50x70-cm-FvwB9 | https://youtube.com/shorts/wnlMtbZx7V0 |
