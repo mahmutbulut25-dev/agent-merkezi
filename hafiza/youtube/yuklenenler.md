@@ -101,3 +101,13 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-19 | Cum ambalezi rapid produsele la tejghea? \| Hârtie Natur fără PE, 50 × 70 cm #Shorts | https://ambalajshop.ro/urun/hartie-naturala-fara-pe-50x70-cm-FvwB9 |  | https://youtube.com/shorts/wnlMtbZx7V0 |
 | 2026-12-19 | Cum servești băuturile reci la cafenea? \| Pahar PET Transparent 10 OZ #Shorts | https://ambalajshop.ro/urun/pahar-pet-transparent-10-oz-300-ml-o95-mm-50-bucset-zkns0 |  | https://youtube.com/shorts/Bp78KqlyAEc |
 | 2026-12-19 | Tortul tău are contur neregulat? \| Folie Acetofan pentru Cofetărie #Shorts | https://ambalajshop.ro/urun/folie-acetofan-h60-mm-x-10-m-FBVT7 |  | https://youtube.com/shorts/XLmk8GMEM5k |
+| 2026-12-19 | REDDEDİLDİ: Pixar tarzı karakter riski, anlamsız metin | https://ambalajshop.ro/urun/pahar-transparent-pentru-evenimente-si-catering-profesional-v560x | | |
+| 2026-12-19 | REDDEDİLDİ: Bağlantı/ürün tutarsız, yazı taşıyor | https://ambalajshop.ro/urun/cutie-de-bomboane-din-carton-ondulat-100-buc-TsnhE | | |
+| 2026-12-19 | REDDEDİLDİ: Konu uyumsuz, doğrulanamayan kullanım iddiası | https://ambalajshop.ro/urun/caseta-bruna-pentru-branza-80-x-50-x-32-mm-uxuLf | | |
+| 2026-12-19 | REDDEDİLDİ: Rulo rengi yanlış, Romence doğal değil | https://ambalajshop.ro/urun/hartie-pergament-alb-38-cm-x-50-m-mzIGp | | |
+| 2026-12-19 | REDDEDİLDİ: Romence 'tapetezi' hatalı, görsel bozukluk | https://ambalajshop.ro/urun/hartie-de-copt-pergament-vegetal-profesionala-jWsCa | | |
+| 2026-12-19 | REDDEDİLDİ: AI sahnesinde bozuk baskı yazısı, yiyecek gösterimi | https://ambalajshop.ro/urun/hartie-kraft-cu-pe-fantazie-alba-ambalaj-profesional-Riq2B | | |
+| 2026-12-19 | REDDEDİLDİ: Yazı/ses uyumsuz, boyut tutarsız | https://ambalajshop.ro/urun/hartie-kraft-alb-pentru-ambalare-prajituri-32x32-cm-xdvG8 | | |
+| 2026-12-19 | REDDEDİLDİ: Lavazza logosu görünüyor | https://ambalajshop.ro/urun/pahar-din-carton-coffe-6-oz-50-buc-xtq2Q | | |
+| 2026-12-19 | REDDEDİLDİ: Lavazza logosu görünüyor | https://ambalajshop.ro/urun/pahar-din-carton-coffe-7-oz-50-buc-KiwIX | | |
+| 2026-12-19 | REDDEDİLDİ: Lavazza logosu görünüyor | https://ambalajshop.ro/urun/pahar-din-carton-coffe-12-oz-50-buc-h8aLD | | |
