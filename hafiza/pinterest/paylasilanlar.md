@@ -78,3 +78,4 @@ pencereyi ~800x814'e küçült (görüntü alanı ≈800x637 = 1404×1120 oranı
 görüntüsü al → pin oluşturucudaki dosya girişine upload_image ile yükle; bağlantıyı elle yaz. İş sonunda pencereyi eski boyutuna döndür.
 Kullanılmış banner'lar: pizza/fast-food kategori banner'ı (boş beyaz+kraft kutular) ve "YOUR LOGO" banner'ı — ikisi de 10.12'de pinlendi.
 Henüz pinlenmemiş pizza ürün sayfaları: cluj (QwGER, sadece görseli blog pininde kullanıldı), halloween-alba (mXSRC), happy (8E3ye, görseli blog pininde kullanıldı), inaltator tripod (kkhEI, kendi fotoğrafı 498×461 küçük).
+| 2026-12-19 | 🎬 Cum aranjezi eclerele în vitrină? Chese din hârtie pentru ecler | https://ambalajshop.ro/urun/cheese-eclere-alb-cu-crema-dulce-0FJqG | Shorts videosu (video pin, AI etiketli) | Cofetării |
