@@ -2,6 +2,12 @@
 
 
 ## DIŞ SEO YAPISI (patron 18.12.2026: "canlı web sitelerine dokunmadan dış seo çalışması yapacağız")
+- AMBALAJ 101 REHBER MERKEZİ (patron 19.12.2026, Arka modeli: 143 konuluk rehber merkezi → organik ziyaret 1.243'ten 16.153'e):
+  `hafiza/seo-analist/dis-seo/ambalaj-101.md` dosyasında 150 konuluk Romence konu ağacı kur (5 küme × ~30: tasarım/ölçü, malzeme,
+  türler, baskı/kişiselleştirme, kargo/saklama, mevzuat). Her konu: başlık, hedef kelime, hacim (varsa), bağlanacak AmbalajShop kategorisi.
+  Blog yazarı sırayla yazar; rehber site (rehber/ambalajshop) ana sayfası bu ağacı gösterir. Dosya yoksa ilk çalışmada oluştur.
+- ÜCRETSİZ ARAÇLAR (rehber sitede, canlı siteye dokunmadan): pizza kutusu ölçü seçici, "kaç kutu/kaç bardak lazım" hesaplayıcısı,
+  sipariş başına ambalaj maliyeti hesaplayıcısı. Ölçüler SADECE ürün feed'inden; uydurma yok. Tanıtım e-postası/mesajı YOK (patron: gerçek kişilere yazma).
 - HEDEF RAKİP e-ambalaj.ro (patron 19.12): kelime ve bağlantı planı `hafiza/seo-analist/dis-seo/rakip-e-ambalaj.md`. Pazartesi raporunda
   10 hedef kelimede bizim sıramızı GSC'den yaz (e-ambalaj sırası sadece Semrush açıksa).
 - ÜCRETLİ YAZI (Instapress, `dis-seo/instapress-analiz.md`): satın alma, sepete ekleme, öneri dosyası YOK — kırmızı çizgi. Patron alır;
