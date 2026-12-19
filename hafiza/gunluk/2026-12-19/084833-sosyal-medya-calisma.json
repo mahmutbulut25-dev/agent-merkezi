@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-19 08:48",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 63,
+  "rapor": "1 taslak hazırladım: Ferroshop. Bugün cumartesi ve takvimde taslak günü olan tek marka Ferroshop, Emmar ile AmbalajShop'un günleri hafta içi.\n\n- **Ürün:** Pungă cadou de Crăciun XL, kağıt, şöminenin önünde kırmızı süslü Noel ağacı baskılı. Pakette 12 poşet var, hepsi aynı model. Ölçü 50 × 20 × 70 cm.\n- **Fiyat:** 175,99 RON, TVA dahil. Bu fiyat 12'li paketin fiyatı, tek poşetin değil.\n- **Açı:** Noel'e 6 gün kala \"hediyeler hazır, poşetin var mı?\" (sezon geri sayımı).\n- **Metin ve görsel:** Romence metin hazır. Görsel istemi çerçeveli reklam şablonunda: turuncu çerçeve, logo, fiyat rozeti, köşede uygulama fotoğrafı, 3 onaylı fayda ikonu ve \"Comandă Acum\" butonu. Çalıştırıcı görseli üretip bekçi ve görsel denetiminden geçirecek. Taslak `calisma/cikti/onaylar/ferroshop.json` dosyasında, hafızaya da işlendi.\n- **Doğrulanamadı** (paylaşıma girmedi): kağıt gramajı, sap tipi, taşıma kapasitesi.\n- **Not:** Başlıktaki ölçü sırası (70 × 50 × 20) ile açıklamadaki sıra (50 × 20 × 70) farklı. Paylaşımda açıklamadaki sırayı, \"lățime × adâncime × înălțime\" etiketiyle yazdım.\n- **Ürün bilgi kartı:** `urun-bilgi/ferroshop.jsonl` dosyasına eklendi.\n- **Doğrulama:** Bu çalışmada Bash izni verilmedi, bu yüzden katalog kaydını link anahtarıyla doğrudan sorgulayamadım. Bilgileri aday ürün dosyasındaki aynı kayıttan aldım. Düzeltilecek bekleyen taslak yoktu.",
+  "onaylar": [],
+  "eylemler": [
+    "Ferroshop · Pungă cadou de Crăciun XL, pachet 12 bucăți → ferroshop: Facebook ✓ (gönderi 1381610295044464_122120877147541729), Instagram ✓ (gönderi 18110361194374492)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ferroshop]: süre=78sn deneme=1 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
