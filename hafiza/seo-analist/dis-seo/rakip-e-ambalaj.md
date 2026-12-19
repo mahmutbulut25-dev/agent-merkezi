@@ -36,3 +36,13 @@ YASAK: .shop/.xyz/.site gibi spam ağları, link satın alma paketleri, otomatik
 3. Hafta 3–8: yemek/pastacılık yayınlarına misafir yazı teklifleri (3) — haftada 2.
 4. Patron kararları: kupon kodu (4), sponsorlu yazı bütçesi (5).
 Ölçüm: her pazartesi hedef kelimelerde bizim ve e-ambalaj'ın sırası (GSC + Semrush açıksa).
+
+## e-ambalaj.ro'nun bağlantı listesi (Backlink Gap 19.12, tablo: `../semrush/2026-12-19-backlink-gap-tablo.csv`)
+Bize link vermeyip e-ambalaj'a veren 331 alan adı var; ~300'ü otomatik spam / site-bilgi sitesi (işe yaramaz, YASAK).
+Gerçek değerli olanlar ~25, çoğu KUPON sitesi:
+- Kupon (AS): kuplio.ro 33, cuponescu.ro 33, cuponero.ro 24, couponiada.ro 24, vouchify.ro 16, iacupon.ro 14, voucher.ro 11,
+  voucher.info.ro 10, cupoane.info.ro 9, codx.ro 9, lahabibi.ro 8, reduceria.ro 8, cuponreduceri.ro 8, codred.ro 8,
+  blackfriday.info.ro 8, codreducere.info.ro 7, codpro.ro 5, cupono.ro 2 → gerçek indirim kodu veya affiliate ağı (komisyon) = PATRON KARARI
+- Rehber: locuridinromania.ro 26, toatefirmele.ro 2 → ücretsiz kayıt, agent hazırlar
+- Yazı/haber: mamadeprofesie.ro 13 (4 link), sinaps.ro 21, stirigorj.ro 17, clandestino.ro 5 → büyük olasılıkla sponsorlu yazı = PARA
+- Diğer: bing.com, yahoo.com, softpedia.com, onlainpazar.bg (BG pazaryeri) — nasıl alındığı doğrulanamadı
