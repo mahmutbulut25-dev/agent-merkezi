@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-19 10:35",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 231,
+  "rapor": "Emmar Tumblr yazısı (PEXAL 20 × 1/2\" FE dirsek) için editörün istediği düzeltmeyi yaptım.\n\n- \"Cotul din tabel, cu celelalte…\" cümlesini \"Cotul de 20 × 1/2\" FE, cu celelalte…\" olarak değiştirdim. Metinde tablo olmadığı için eski ifade yanlıştı.\n- Değişikliği iki dosyada yaptım. Biri onay dosyasındaki `metin` alanı (`calisma/cikti/onaylar/emmar-tumblr-cot-pexal-20-12-fe.json`), öbürü taslak HTML.\n- Başka hiçbir yere dokunmadım.\n- JSON'u sözdizimi kontrolünden geçiremedim, çünkü Bash izni reddedildi. Kaçışlı tırnağı (`\\\"`) elle ekledim, bu yüzden dosyayı bir kez daha kontrol etmekte fayda var.",
+  "onaylar": [],
+  "eylemler": [
+    "Emmar · Tumblr · PEXAL 20 mm x 1/2 FE 90° dirsek: ne bağlar, nasıl sıkılır → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/836416876960710656 · Telegram'a duyuruldu https://t.me/emmar_ro/24",
+    "Emmar · WordPress · PPR Y filtre (20/25/32 mm): ne işe yarar, nereye takılır → WordPress.com (emmar): yayınlandı https://baiesibucatarie.wordpress.com/2026/12/19/filtru-y-din-ppr-la-ce-foloseste-si-ce-diametru-alegi-20-25-sau-32-mm/ · Telegram'a duyuruldu https://t.me/emmar_ro/25"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
