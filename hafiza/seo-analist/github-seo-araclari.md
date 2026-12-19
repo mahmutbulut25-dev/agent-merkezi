@@ -8,3 +8,18 @@
 | elmohq/elmo (MIT) | ChatGPT, AI Overviews, Perplexity, Copilot'ta marka görünürlüğü takibi | yapay zekâ görünürlük ölçümü | sağlayıcı API anahtarları + değerlendirme ücreti → patron kararı |
 | onvoyage-ai/gtm-engineer-skills (1.4K★) | AEO/GEO denetim + kod düzeltme becerisi | denetim: sadece kendi rehber sitelerimizde; canlı siteyi taramaz | ücretsiz |
 | Google Indexing API toplu gönderim araçları | toplu dizin isteği | HAYIR: Google API'si resmi olarak sadece iş ilanı/canlı yayın sayfaları için | — |
+
+## 2. tur (19.12.2026, "daha farklı araçlar")
+| araç | kategori | bize nasıl yarar | not |
+|---|---|---|---|
+| dgtlmoon/changedetection.io (36K★, Apache-2.0) | rakip izleme | e-ambalaj/evamar/profipacking fiyat, yeni ürün, kampanya, sayfa değişikliği → Telegram uyarısı | ücretsiz, Docker veya GitHub Actions'ta hafif sürüm |
+| puneetindersingh/open-seo-crawler (MIT) | teknik + YAPAY ZEKÂ BOT denetimi | siteyi GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, Bingbot, Googlebot gibi açıp CDN engeli/fark arar → "yapay zekâ trafiği düştü" teşhisi | canlı siteye ~10 sayfa istek → patron izni; Mac'ten (RO IP) çalıştırılmalı |
+| StJudeWasHere/seonaut (891★, MIT) | teknik denetim | kırık link, yönlendirme, eksik/çift meta, başlık sırası — bloglar ve rehber siteler | ücretsiz, Docker |
+| harlan-zw/unlighthouse (5K★) | hız / Core Web Vitals | tüm sitede Lighthouse; rehber siteler | ücretsiz |
+| treosh/lighthouse-ci-action (1.3K★) | hız takibi | GitHub Actions'ta her gece rehber sitelerin hız puanı | ücretsiz |
+| JustinBeckwith/linkinator (1.3K★) | kırık link | blog/rehber kırık link taraması (Actions) | ücretsiz |
+| meka-im/google-trends-for-agent (700★, MIT) | trend/mevsim | Romanya için göreli ilgi (geo=RO): cozonac, tort, pizza kutusu mevsimleri → içerik takvimi; RO için günlük hacim tahmini yok | ücretsiz, MCP/CLI |
+| GeneralMills/pytrends (3.7K★) | trend | eski kütüphane (arşivlendi) — yukarıdaki yerine geçti | — |
+| octopusOn/seo-keyword-research, FassihFayyaz/SEO-Clustering-Tool | kelime kümeleme | 332 boşluk kelimesini SERP benzerliğine göre kümelere ayırma | SERP verisi gerekir (ücretli API ya da Semrush) |
+| adobe/structured-data-validator | şema doğrulama | rehber sitelerdeki JSON-LD'yi Google zengin sonuç kurallarına göre test | ücretsiz |
+| koray-semantic-seo-factory, nipun-arora/semantic-seo-geek | konu haritası | "Ambalaj 101" 150 konu ağacı için yöntem | Claude becerisi |
