@@ -23,3 +23,13 @@ def test_supheli_bulur_url_haric():
 def test_rapor_agsiz():
     rp = r.rapor("Ştim si noi.")
     assert rp["cengelli_harf"] == 1 and rp["supheli"][0]["kelime"] == "si" and not rp["temiz"]
+
+
+def test_trends_mevsim():
+    from datetime import date, timedelta
+    import trends_takvim as tt
+    bas = date(2022, 1, 3)
+    seri = [(bas + timedelta(weeks=i), 100 if (bas + timedelta(weeks=i)).month == 12 else 20) for i in range(156)]
+    m = tt.mevsim(seri)
+    assert m["zirve_aylar"][0] == "Aralık" and m["ay_endeksi"][11] == 100
+    assert tt.mevsim([(bas, 0)]) is None

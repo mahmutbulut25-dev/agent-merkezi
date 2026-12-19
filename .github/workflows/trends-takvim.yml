@@ -1,0 +1,34 @@
+name: Google Trends Takvimi
+
+# Haftada bir: Romanya'da anahtar kelimelerin mevsim takvimi (Google Trends). Canlı sitelerimize istek atmaz.
+# Sonuç: hafiza/seo-analist/trends/TAKVIM.md (SEO Uzmanı ve Blog Yazarı okur).
+on:
+  schedule:
+    - cron: "17 3 * * 0"  # Pazar 05:17 Bükreş (kış)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trends-takvim
+  cancel-in-progress: false
+
+jobs:
+  takvim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytrends==4.9.2 "pandas<3"
+      - run: python3 araclar/trends_takvim.py
+      - name: Kaydet
+        run: |
+          git config user.name "agent-merkezi"; git config user.email "agent-merkezi@users.noreply.github.com"
+          git add hafiza/seo-analist/trends
+          git diff --cached --quiet && { echo "Değişiklik yok"; exit 0; }
+          git commit -qm "Trends takvimi $(date -u +%F)"
+          for i in 1 2 3 4; do git pull -q --rebase && git push -q && break; sleep 7; done

@@ -329,3 +329,4 @@ Asla uydurma sıra, trafik, hacim (aylık arama sayısı) yazma; elimizde hacim 
 - Müşteri içeriğinde bilgi kaynağı: hafiza/marka-baglam.md.
 - SEO yöntem kütüphanesi: agents/seo-analist/beceriler/claude-seo/BENIOKU.md (10 beceri). İşe göre ilgili SKILL.md'yi oku;
   canlı siteyi tarama ve ücretli API adımlarını atla.
+- Mevsim takvimi: hafiza/seo-analist/trends/TAKVIM.md (Google Trends, her pazar). İçeriği zirveden 4–8 hafta önce planla.
