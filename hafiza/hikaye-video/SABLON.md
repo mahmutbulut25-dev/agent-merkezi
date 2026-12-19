@@ -41,3 +41,7 @@ Replikler ürüne/sektöre göre değişir ama kurallar aynı kalır.
 - Kuyruğa ekleme: shorts-kuyruk dalında sıradaki klasör (07…), urun_link sonuna
   `?utm_source=shorts&utm_campaign=hikaye` (aynı ürünün normal videosuyla karışmasın).
 - Yükleme saatlik Mac görevi ile olur (YouTube + TikTok + Pinterest; FB/IG GitHub'dan).
+
+## BAŞLIK KURALI (patron 19.12.2026 — görev metnindeki başlık biçiminin yerine geçer)
+YouTube başlığı: "<Romence kanca, ≤60 karakter> | AmbalajShop.ro #Shorts". Marka adı başlıkta olmalı (yapay zekâ aramalarında
+YouTube'da marka anılması başlıktan sayılıyor). Toplam ≤ 100 karakter.
