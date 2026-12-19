@@ -1,0 +1,50 @@
+{
+ "baslik": "Cum aranjezi eclerele în vitrină? | Chese din hârtie pentru ecler #Shorts",
+ "aciklama": "Chese din hârtie pentru ecler, 105 × 40 × 25 mm, 7 culori – 1000 buc/set\n\nDetalii produs: https://ambalajshop.ro/urun/cheese-eclere-alb-cu-crema-dulce-0FJqG\n\nAmbalajShop.ro – ambalaje pentru HoReCa în România.\n\n#Shorts #ambalaje #horeca",
+ "urun_link": "https://ambalajshop.ro/urun/cheese-eclere-alb-cu-crema-dulce-0FJqG",
+ "blog": "",
+ "dosya": "chese-din-hartie-pentru-ecler-105-40-25-mm-7-culor.mp4",
+ "marka": "ambalajshop",
+ "yapay_zeka": true,
+ "bilgi": {
+  "tur": "implicit",
+  "kaynaklar": [
+   "chatgpt",
+   "chatgpt",
+   "gercek-foto",
+   "final"
+  ],
+  "seslendirme": true,
+  "blog_uyumlu": true,
+  "yazilar": [
+   "Cum aranjezi eclerele în vitrină?",
+   "Uite produsul / Chese din hârtie pentru ecler, 105 × 40 × 25 mm, 7 culori",
+   "Pentru eclere în vitrină",
+   "Chese din hârtie pentru ecler / ambalajshop.ro"
+  ],
+  "sesler": [
+   "Cum aranjezi eclerele în vitrină?",
+   "Uite o variantă: Chese din hârtie pentru ecler.",
+   "Pentru eclerele din cofetărie.",
+   "Găsești toate detaliile pe ambalajshop punct ro."
+  ],
+  "soru": "Cum aranjezi eclerele în vitrină?",
+  "yapay_zeka": true
+ },
+ "kontrol": {
+  "gecti": true,
+  "puan": 7,
+  "sorunlar": [
+   "İlk karede (0.4-1.9 sn) kanca yazısı karakterin yüzü ve gözlerinin üstüne biniyor. Yazı kademeli beliriyor, ilk karede 'în vitrină?' eksik.",
+   "Ekrandaki yazı 'Pentru eclere în vitrină', seslendirme 'Pentru eclerele din cofetărie'. Küçük bir uyumsuzluk var.",
+   "Karakter 3D çizgi film tarzında. Belirli bir film karakterine benzemiyor, ama bilinen bir karaktere benzerlik riski küçük de olsa var.",
+   "Kanca 'vitrinde nasıl dizersin' diyor, ama ürün (kağıt eclair kalıbı) vitrine dizilen şey değil. Konuyla bağı biraz zayıf."
+  ],
+  "oneriler": [
+   "Kanca yazısını yukarı kaydır veya küçült, karakterin yüzünü kapatmasın. İlk karede tam metin görünsün.",
+   "Ekran yazısı ile seslendirmeyi aynı cümleye getir.",
+   "Kancayı ürüne daha yakın kur. Örnek: 'Eclerelele tale arată mai bine în formă colorată?'"
+  ]
+ },
+ "yayinla": true
+}

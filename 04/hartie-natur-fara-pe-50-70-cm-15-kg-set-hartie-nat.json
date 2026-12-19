@@ -1,0 +1,50 @@
+{
+ "baslik": "Cum ambalezi rapid produsele la tejghea? | Hârtie Natur fără PE, 50 × 70 cm #Shorts",
+ "aciklama": "Hârtie Natur fără PE, 50 × 70 cm – 15 kg/set\n\nDetalii produs: https://ambalajshop.ro/urun/hartie-naturala-fara-pe-50x70-cm-FvwB9\n\nAmbalajShop.ro – ambalaje pentru HoReCa în România.\n\n#Shorts #ambalaje #horeca",
+ "urun_link": "https://ambalajshop.ro/urun/hartie-naturala-fara-pe-50x70-cm-FvwB9",
+ "blog": "",
+ "dosya": "hartie-natur-fara-pe-50-70-cm-15-kg-set-hartie-nat.mp4",
+ "marka": "ambalajshop",
+ "yapay_zeka": true,
+ "bilgi": {
+  "tur": "implicit",
+  "kaynaklar": [
+   "chatgpt",
+   "chatgpt",
+   "chatgpt",
+   "final"
+  ],
+  "seslendirme": true,
+  "blog_uyumlu": true,
+  "yazilar": [
+   "Cum ambalezi rapid produsele la tejghea?",
+   "Uite produsul / Hârtie Natur fără PE, 50 × 70 cm",
+   "Pentru tejghea și depozit",
+   "Hârtie Natur fără PE, 50 × 70 cm / ambalajshop.ro"
+  ],
+  "sesler": [
+   "Cum ambalezi rapid produsele la tejghea?",
+   "Uite o variantă: Hârtie Natur fără PE, 50 × 70 cm.",
+   "Pentru ambalarea la tejghea sau în depozit.",
+   "Găsești toate detaliile pe ambalajshop punct ro."
+  ],
+  "soru": "Cum ambalezi rapid produsele la tejghea?",
+  "yapay_zeka": true
+ },
+ "kontrol": {
+  "gecti": true,
+  "puan": 7,
+  "sorunlar": [
+   "Karakter Pixar/Disney tarzında. Bilinen bir karaktere belirgin benzerlik görmedim, risk düşük.",
+   "İlk karede kanca metninin 3. satırı ('la tejghea?') henüz yok ve çok soluk beliriyor. Son satır kafanın üstüne biniyor ama okunuyor.",
+   "Sahne 2'de 'Uite produsul' etiketi ile ürün adı alt yazısı aynı sahnede iki ayrı yerde duruyor. Biraz kalabalık ama hata sayılmaz.",
+   "'Pentru tejghea și depozit' hafif bir kullanım ifadesi. Fiyat, garanti, rakip adı veya başka bir firmanın logosu yok."
+  ],
+  "oneriler": [
+   "Kanca metni ilk karede tam görünsün, 3 satır da baştan yazılsın.",
+   "Karakteri daha genel bir görünüme çekmek (saç ve kazak) olası benzerlik riskini sıfırlar.",
+   "Kanca ilk saniyede biraz daha merak uyandıracak şekilde güçlendirilebilir (örneğin bir 'greșeală' sorusu)."
+  ]
+ },
+ "yayinla": true
+}

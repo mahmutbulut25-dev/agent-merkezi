@@ -1,0 +1,50 @@
+{
+ "baslik": "Servești băuturi reci la pahar? | Pahare Granity Transparente, 400 cc #Shorts",
+ "aciklama": "Pahare Granity Transparente, 400 cc – 5 buc/set\n\nDetalii produs: https://ambalajshop.ro/urun/pahar-plastic-transparent-granity-pentru-evenimente-S6dI7\n\nAmbalajShop.ro – ambalaje pentru HoReCa în România.\n\n#Shorts #ambalaje #horeca #cafenea",
+ "urun_link": "https://ambalajshop.ro/urun/pahar-plastic-transparent-granity-pentru-evenimente-S6dI7",
+ "blog": "",
+ "dosya": "pahare-granity-transparente-400-cc-5-buc-set-pahar.mp4",
+ "marka": "ambalajshop",
+ "yapay_zeka": true,
+ "bilgi": {
+  "tur": "pahar",
+  "kaynaklar": [
+   "chatgpt",
+   "chatgpt",
+   "chatgpt",
+   "final"
+  ],
+  "seslendirme": true,
+  "blog_uyumlu": true,
+  "yazilar": [
+   "Servești băuturi reci la pahar?",
+   "Uite produsul / Pahare Granity Transparente, 400 cc",
+   "Pentru băuturi reci",
+   "Pahare Granity Transparente, 400 cc / ambalajshop.ro"
+  ],
+  "sesler": [
+   "Servești băuturi reci la pahar?",
+   "Uite o variantă pentru cafeneaua ta: Pahare Granity Transparente, 400 cc.",
+   "Pentru băuturile servite la pahar.",
+   "Găsești toate detaliile pe ambalajshop punct ro."
+  ],
+  "soru": "Servești băuturi reci la pahar?",
+  "yapay_zeka": true
+ },
+ "kontrol": {
+  "gecti": true,
+  "puan": 7,
+  "sorunlar": [
+   "Ekrandaki 'Uite produsul' kalıbı biraz kuru ve çeviri gibi; 'Iată produsul' daha doğal olurdu (ciddi sorun değil).",
+   "'Pentru băuturile servite la pahar.' cümlesi anlamsız bir tekrar; bardağın ne işe yaradığını yeni bir şey söylemiyor.",
+   "Sahne 3'te ürün adı yazısı ilk karelerde yarım görünüyor (animasyon geçişi, kalıcı bir hata değil).",
+   "Karakterlerin bardağı gerçek fotoğraftan biraz farklı (yüzeyler daha belirgin), ama tür ve görünüm olarak tanınıyor."
+  ],
+  "oneriler": [
+   "'Uite produsul' yerine 'Iată produsul' kullan.",
+   "Üçüncü sahne için somut bir cümle yaz, örneğin 'Transparente, pentru limonadă sau cafea rece'. Siteden doğrulanmayan bir özellik ekleme.",
+   "İlk 1 saniyede kanca yazısı tam görünsün; 'pahar?' kelimesi başta soluk."
+  ]
+ },
+ "yayinla": true
+}

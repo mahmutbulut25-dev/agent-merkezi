@@ -1,0 +1,50 @@
+{
+ "baslik": "Tortul tău are contur neregulat? | Folie Acetofan pentru Cofetărie #Shorts",
+ "aciklama": "Folie Acetofan pentru Cofetărie – Rolă 100 m\n\nDetalii produs: https://ambalajshop.ro/urun/folie-acetofan-h60-mm-x-10-m-FBVT7\n\nAmbalajShop.ro – ambalaje pentru HoReCa în România.\n\n#Shorts #ambalaje #horeca #cofetarie",
+ "urun_link": "https://ambalajshop.ro/urun/folie-acetofan-h60-mm-x-10-m-FBVT7",
+ "blog": "",
+ "dosya": "folie-acetofan-pentru-cofetarie-rola-100-m-60mm-x.mp4",
+ "marka": "ambalajshop",
+ "yapay_zeka": true,
+ "bilgi": {
+  "tur": "cofetarie",
+  "kaynaklar": [
+   "chatgpt",
+   "chatgpt",
+   "chatgpt",
+   "final"
+  ],
+  "seslendirme": true,
+  "blog_uyumlu": true,
+  "yazilar": [
+   "Tortul tău are contur neregulat?",
+   "Uite produsul / Folie Acetofan pentru Cofetărie",
+   "Pentru conturul torturilor",
+   "Folie Acetofan pentru Cofetărie / ambalajshop.ro"
+  ],
+  "sesler": [
+   "Tortul tău are contur neregulat?",
+   "Uite o variantă pentru cofetăria ta: Folie Acetofan pentru Cofetărie.",
+   "Pentru conturul torturilor și al prăjiturilor.",
+   "Găsești toate detaliile pe ambalajshop punct ro."
+  ],
+  "soru": "Tortul tău are contur neregulat?",
+  "yapay_zeka": true
+ },
+ "kontrol": {
+  "gecti": true,
+  "puan": 7,
+  "sorunlar": [
+   "Sahne 2'deki (3-8 sn) sağdaki rulo, asetat folyodan çok çift taraflı bant rulosuna benziyor ve ürünü tam yansıtmıyor.",
+   "0.4 sn'de kanca yazısı animasyon geçişinde: 'neregulat?' soluk, 'contur' ayrı satırda. Çok kısa sürüyor ve 1.9 sn'de düzeliyor.",
+   "Son sahnedeki gerçek ürün fotoğrafında pasta görünüyor. Bu sitenin kendi ürün fotoğrafı ve yalnızca folyoyu göstermek için kullanılıyor, kutu değil. Önceki sahneler boş ve temiz.",
+   "Açıklamadaki bağlantı adresi 'h60-mm-x-10-m' diyor, başlık ise 100 m rulo. Adres feed'den geldiği için sorun sayılmadı."
+  ],
+  "oneriler": [
+   "Sahne 2'de rulo daha net bir asetat rulosu olarak (içi boş silindir, ince folyo) üretilsin.",
+   "Kanca yazısının giriş animasyonu ilk karede tam okunur olsun.",
+   "Karakter jenerik görünüyor, tanınan bir film karakterine benzemiyor. Yine de stil sabit tutulsun."
+  ]
+ },
+ "yayinla": true
+}
