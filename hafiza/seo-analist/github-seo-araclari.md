@@ -39,3 +39,15 @@ anlık görüntüler `hafiza/rakip-takip/izleme/` altında, fark varsa (fiyat, y
 | ugo-anums/log-file-analyzer | sunucu loglarından bot davranışı, LLM tarayıcı (GPTBot vb.) etkinliği, tarama bütçesi israfı | sunucu/Cloudflare logu (sunucudaki Claude dışa aktarabilir) |
 | SeoToolkit/web-analytics-agent-skill (52★) | trafik teşhisi, platformlar arası (GSC/Bing/GA) agent becerisi | ilgili API yetkileri |
 | NicoSKOOL/seo-mods, allanreda/SEO-Keyword-Cannibalization-Detector | kelime kanibalizasyonu (aynı kelimede yarışan sayfalar) | GSC verisi |
+
+## 4. tur (19.12.2026)
+| araç | ne yapar | bize nasıl | not |
+|---|---|---|---|
+| AgriciDaniel/claude-seo (36K★, MIT) | Claude Code için 30 alt beceri + 20 alt agent: teknik, içerik/E-E-A-T, kelime kümeleme, şema, GEO, yerel/GBP, backlink, e-ticaret, drift izleme | SEO agent'ımızın beyni: bloglar, rehber siteler, GSC verisi; rapor üretir, siteyi kendisi değiştirmez | temel kullanım anahtarsız; Google API'leri ücretsiz opsiyonel; DataForSEO ücretli opsiyonel. Canlı site denetimi = tarama → patron izni |
+| languagetool-org/languagetool (15K★) | 25+ dilde dilbilgisi/yazım denetimi (Romence dahil) | yayından önce Romence metin kalite kapısı ("yanlış paylaşma") | ücretsiz, Docker/CLI |
+| AndyTheFactory/RO-Diacritics | Romence diakritik (ă, â, î, ș, ț) düzeltme | blog/LinkedIn/Pinterest metinlerinde diakritik kontrolü | ücretsiz Python |
+| AnswerDotAI/llms-txt (2.7K★) | llms.txt standardı | rehber sitelerimizin llms.txt'sini standarda göre denetle | ücretsiz |
+| nuhmanpk/YoutubeTags | YouTube video etiketlerini API'siz çıkarır | rakip/sektör videolarının etiketleri → Shorts başlık/etiketleri | ücretsiz |
+| Google Suggest scraper'ları | Google otomatik tamamlama | Romence soru/kelime fikirleri (28.11'de bir kez yapıldı) → ayda 1 | Google'a hafif istek |
+| Alegzandra/Romanian-NLP-tools, AndyTheFactory/romanian-nlp-datasets | Romence NLP araç/veri listeleri | Romence metin analizi | — |
+| searxng/searxng (40K★) | meta arama motoru | sıra takibi için UYGUN DEĞİL (README sıra takibinden söz etmiyor) | — |
