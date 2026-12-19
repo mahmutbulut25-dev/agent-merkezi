@@ -83,3 +83,4 @@ Henüz pinlenmemiş pizza ürün sayfaları: cluj (QwGER, sadece görseli blog p
 | 2026-12-19 | 🎬 Cum pregătești paletul pentru livrare? Folie Stretch pentru Paletizare, 50 cm, 23 mic. | https://ambalajshop.ro/urun/folie-neagra-paletizat-XpHy5 | Shorts videosu (video pin, AI etiketli) | Ghiduri HoReCa |
 | 2026-12-19 | 🎬 Cum ambalezi rapid produsele la tejghea? Hârtie Natur fără PE, 50 × 70 cm | https://ambalajshop.ro/urun/hartie-naturala-fara-pe-50x70-cm-FvwB9 | Shorts videosu (video pin, AI etiketli) | Ghiduri HoReCa |
 | 2026-12-19 | 🎬 Cum servești băuturile reci la cafenea? Pahar PET Transparent 10 OZ | https://ambalajshop.ro/urun/pahar-pet-transparent-10-oz-300-ml-o95-mm-50-bucset-zkns0 | Shorts videosu (video pin, AI etiketli) | Take-away |
+| 2026-12-19 | 🎬 Tortul tău are contur neregulat? Folie Acetofan pentru Cofetărie | https://ambalajshop.ro/urun/folie-acetofan-h60-mm-x-10-m-FBVT7 | Shorts videosu (video pin, AI etiketli) | Cofetării |
