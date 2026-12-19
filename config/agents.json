@@ -96,7 +96,8 @@
         "python3 araclar/gsc.py --gun 28",
         "python3 araclar/dagitim.py --durum",
         "python3 araclar/dagitim.py --kaynak",
-        "python3 araclar/blog_tani.py"
+        "python3 araclar/blog_tani.py",
+        "python3 araclar/aeo_denetim.py"
       ],
       "takvim": [
         {

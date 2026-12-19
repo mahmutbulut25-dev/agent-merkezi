@@ -65,16 +65,20 @@ def kategori_adi(k: str) -> str:
     return parcalar[-1] if parcalar else "Alte produse"
 
 
-def sayfa(baslik: str, aciklama: str, govde: str, kanonik: str, jsonld: dict | list, site: dict, ayar: dict) -> str:
+def sayfa(baslik: str, aciklama: str, govde: str, kanonik: str, jsonld: dict | list, site: dict, ayar: dict,
+          md: str = "") -> str:
     return f"""<!DOCTYPE html>
 <html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(baslik)}</title><meta name="description" content="{e(aciklama)}">
 <link rel="canonical" href="{e(kanonik)}"><meta name="robots" content="index,follow,max-snippet:-1">
 {f'<meta name="google-site-verification" content="{e(site["google"])}">' if site.get("google") else ""}
 <script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>
+{f'<link rel="alternate" type="text/markdown" href="{e(md)}">' if md else ""}
 <style>{CSS}</style></head><body>
-<nav><a href="/">{e(site['baslik'])}</a> · <a href="{e(ayar['site'])}" rel="noopener">{e(ayar['ad'])}</a></nav>
+<header><nav><a href="/">{e(site['baslik'])}</a> · <a href="{e(ayar['site'])}" rel="noopener">{e(ayar['ad'])}</a></nav></header>
+<main><article>
 {govde}
+</article></main>
 <footer>Ghid realizat de echipa {e(ayar['ad'])}. Informațiile despre produse (denumire, dimensiuni, cantitate pe
 set) provin din catalogul {e(ayar['ad'])} și se actualizează zilnic. Prețul și stocul actual se văd pe pagina
 fiecărui produs pe <a href="{e(ayar['site'])}">{e(ayar['ad'])}</a>.</footer>
@@ -99,6 +103,10 @@ def kisa(t: str, n: int = 220) -> str:
 
 
 BLOG_KANALLARI = {"blogger", "wordpress", "tumblr"}
+# Rehber siteleri yapay zekâ için var: arama ve yapay zekâ botlarına robots.txt'de AÇIK izin (agentic-seo denetimi, 19.12.2026)
+AI_BOTLARI = ["OAI-SearchBot", "ChatGPT-User", "GPTBot", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot",
+              "Perplexity-User", "Google-Extended", "Applebot-Extended", "Bingbot", "Googlebot", "DuckAssistBot",
+              "MistralAI-User", "CCBot"]
 INDEXNOW_ANAHTAR = "agentmerkezirehber2026ghid"  # herkese açık IndexNow doğrulama anahtarı (gizli değil; sitede /<anahtar>.txt)
 
 
@@ -146,6 +154,57 @@ def yazilar_html(yazilar: list[dict], baslik: str = "Ghiduri utile") -> str:
         + "</ul>")
 
 
+def kategori_md(ad: str, liste: list[dict], ayar: dict) -> str:
+    """Kategori sayfasının Markdown sürümü (yapay zekâ ajanları HTML yerine bunu okur)."""
+    b = [f"# {ad}", "", f"Produse din categoria „{ad}” pe [{ayar['ad']}]({ayar['site']}) — fără prețuri; prețul și stocul "
+         "actual sunt pe pagina fiecărui produs. Livrare în toată România.", ""]
+    for u in liste:
+        vs = [v["baslik"] for v in u.get("varyantlar", []) if v.get("stokta", True)]
+        dt = html.unescape(detaylar(u))
+        b.append(f"- [{u['baslik']}]({u['link']}): {kisa(u['aciklama'], 300)}"
+                 + (f" Variante: {'; '.join(vs[:10])}." if len(vs) > 1 else "") + (f" Detalii: {dt}." if dt else ""))
+    return "\n".join(b) + "\n"
+
+
+STOK_ESLE = {"in stock": "in_stock", "in_stock": "in_stock", "out of stock": "out_of_stock", "out_of_stock": "out_of_stock",
+             "preorder": "pre_order", "pre_order": "pre_order", "backorder": "backorder"}
+
+
+def chatgpt_feed(urunler: list[dict], ayar: dict) -> list[dict]:
+    """OpenAI Product Feed Spec (developers.openai.com/commerce/specs/feed) satırları — Google Merchant feed'inin aynısı,
+    sadece alan adları dönüştürülür; hiçbir bilgi uydurulmaz. Fiyat feed'den 'tutar PARA' biçiminde aynen gelir.
+    ChatGPT'ye GÖNDERİLMEZ: başvuru (chatgpt.com/merchants) patron kararıdır. Sadece hazır dosya rehber sitesinde durur."""
+    gruplar: dict[str, int] = {}
+    for u in urunler:
+        g = ul.ana_link(u["link"])
+        gruplar[g] = gruplar.get(g, 0) + 1
+    out = []
+    for u in urunler:
+        fiyat = (u.get("fiyat") or "").strip()
+        if not (u.get("id") and fiyat and re.match(r"^\d+(?:[.,]\d+)?\s+[A-Z]{3}$", fiyat)):
+            continue  # zorunlu alan eksik/biçim belirsiz → o ürün atlanır (uydurma yok)
+        g = ul.ana_link(u["link"])
+        r = {"item_id": u["id"], "title": u["baslik"][:150],
+             "description": kisa(u.get("aciklama_tam") or u.get("aciklama") or u["baslik"], 5000),
+             "url": u["link"], "brand": u.get("marka") or ayar["ad"], "seller_name": ayar["ad"],
+             "image_url": u["foto"], "availability": STOK_ESLE.get((u.get("stok") or "").lower(), "unknown"),
+             "price": fiyat.replace(",", "."), "target_countries": ["RO"], "store_country": "RO"}
+        ek = [f for f in u.get("ek_fotolar") or [] if f.startswith("https://")]
+        if ek:
+            r["additional_image_urls"] = ek
+        if gruplar[g] > 1:
+            r["group_id"] = slug(g)[:70]
+            r["listing_has_variations"] = True
+            oz = u.get("ozellikler") or {}
+            vd = {ETIKET.get(k, k): v for k, v in oz.items() if k in ("olcu", "renk", "malzeme", "desen") and v}
+            r["variant_dict"] = vd or {"Variantă": u["baslik"][:80]}
+        gt = (u.get("ozellikler") or {}).get("gtin")
+        if gt:
+            r["gtin"] = gt
+        out.append(r)
+    return out
+
+
 def olustur(marka: str, cikti: Path) -> dict:
     ayar = o.markalar_yukle()[marka]
     site = SITELER[marka]
@@ -154,6 +213,7 @@ def olustur(marka: str, cikti: Path) -> dict:
     haric = ayar.get("haric_kelimeler") or []
     urunler = [u for u in urunler if ul.stokta_mi(u) and not (haric and ul._iceriyor(u, haric))]
     katalog = ul.katalog_olustur(urunler)
+    chatgpt_satirlari = chatgpt_feed(urunler, ayar)
     gruplar: dict[str, list[dict]] = {}
     for u in katalog.values():
         gruplar.setdefault(kategori_adi(u["kategori"]), []).append(u)
@@ -190,7 +250,8 @@ def olustur(marka: str, cikti: Path) -> dict:
         (cikti / s / "index.html").write_text(
             sayfa(f"{ad} — {site['baslik']} | {ayar['ad']}",
                   f"{ad}: {produs(len(liste))} {ayar['ad']} cu dimensiuni, cantitate pe set și detalii. Livrare în toată România.",
-                  govde, url, jsonld, site, ayar), encoding="utf-8")
+                  govde, url, jsonld, site, ayar, md=url + "index.md"), encoding="utf-8")
+        (cikti / s / "index.md").write_text(kategori_md(ad, liste, ayar), encoding="utf-8")
         llms_full += [f"## {ad}", ""]
         for u in liste:
             vs = [v["baslik"] for v in u.get("varyantlar", []) if v.get("stokta", True)]
@@ -211,7 +272,9 @@ def olustur(marka: str, cikti: Path) -> dict:
     (cikti / "index.html").write_text(sayfa(f"{site['baslik']} | {ayar['ad']}",
                                             f"{site['baslik']}: {produs(toplam)} {ayar['ad']} în {len(sirali)} categorii.",
                                             govde, taban + "/", org, site, ayar), encoding="utf-8")
-    (cikti / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {taban}/sitemap.xml\n", encoding="utf-8")
+    (cikti / "robots.txt").write_text(
+        "".join(f"User-agent: {b}\nAllow: /\n\n" for b in AI_BOTLARI) + "User-agent: *\nAllow: /\n\n"
+        f"Sitemap: {taban}/sitemap.xml\n", encoding="utf-8")
     (cikti / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{e(a)}</loc></url>\n" for a in adresler)
@@ -224,9 +287,12 @@ def olustur(marka: str, cikti: Path) -> dict:
     llms += ["", "## Optional", "", f"- [Lista completă a produselor]({taban}/llms-full.txt)"]
     (cikti / "llms.txt").write_text("\n".join(llms) + "\n", encoding="utf-8")
     (cikti / "llms-full.txt").write_text("\n".join(llms_full) + "\n", encoding="utf-8")
+    (cikti / "chatgpt-feed.jsonl").write_text(
+        "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in chatgpt_satirlari), encoding="utf-8")
     (cikti / f"{INDEXNOW_ANAHTAR}.txt").write_text(INDEXNOW_ANAHTAR, encoding="utf-8")
     (cikti / "_headers").write_text("/*\n  X-Robots-Tag: index, follow\n", encoding="utf-8")
     return {"marka": marka, "adres": taban, "kategori": len(sirali), "urun": toplam, "sayfa": len(adresler),
+            "chatgpt_feed": len(chatgpt_satirlari),
             "blog_yazisi": len(yazilar), "adresler": adresler}
 
 

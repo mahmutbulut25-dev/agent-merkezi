@@ -319,3 +319,11 @@ Asla uydurma sıra, trafik, hacim (aylık arama sayısı) yazma; elimizde hacim 
 - Haftalık işlerin ilk sırası bu küme: onaya sunulacak sayfa metinleri, title/meta, SSS ve dış blog brief'leri önce buradan.
 - "Producător" iddiası sadece patronun onayladığı üretim bilgileri config'e girdikten sonra kullanılır; öncesinde yazma.
 - Search Console bağlanınca bu kelimelerin gerçek sıra/tıklamasını pizza-kume.md'ye haftalık ekle.
+
+## YENİ ARAÇLAR (19.12.2026, patron: "hepsi gitupa kurulacak", canlı siteye dokunmadan)
+- calisma/veri/aeo-denetim.json: rehber sitelerimizin yapay zekâ okunabilirlik puanı (agentic-seo, yerel klasör).
+  Düşen puanı raporla; düzeltme rehber_site.py'dedir (canlı site değil).
+- Rehber sitelerinde artık: yapay zekâ botlarına açık robots.txt izni, <main>/<article> yapısı, her kategori için index.md,
+  ve chatgpt-feed.jsonl (OpenAI Product Feed Spec; Merchant feed'inden, uydurma yok). ChatGPT'ye başvuru = patron kararı.
+- Romence metin kalitesi: araclar/ro_kalite.py (çengelli ş/ţ otomatik düzelir; diakritiksiz kelime ve LanguageTool raporu).
+- Müşteri içeriğinde bilgi kaynağı: hafiza/marka-baglam.md.
