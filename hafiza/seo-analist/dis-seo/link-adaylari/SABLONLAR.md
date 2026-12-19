@@ -1,0 +1,62 @@
+# Link başvuru şablonları (AmbalajShop.ro) — oluşturuldu 19.12.2026
+KURAL: Sadece depoda doğrulanmış bilgi. Fiyat, stok, istatistik, müşteri sayısı, yıl YAZILMAZ. "producător" YAZILMAZ (üretici değiliz, satıcıyız).
+Kaynaklar: şirket bilgileri link-firsatlari.md (Ferroshop şemasından onaylı), açıklama metni link-firsatlari.md "A) AmbalajShop", teslimat cümleleri
+config/markalar.json → ambalajshop.onayli_gorsel_metinler. Görsel yüklenecekse: ambalaj BOŞ, başka firma logosu YOK, baskı alanı boş/"LOGO".
+Gönderim (hesap/form/e-posta) sadece patron onayıyla Claude yapar.
+
+## 0) Sabit bilgiler
+- Marka / görünen ad: AmbalajShop.ro
+- Şirket: NOVAPAK AMBALAJE S.R.L. — CUI/TVA: RO50775666
+- Adres: Șos. Afumați 96, Voluntari, Ilfov 077190, România
+- Site: https://ambalajshop.ro
+- E-posta: office@ambalajshop.ro (markalar.json'daki marka hesabı; kupon planında gönderim adresi)
+- Telefon: DOĞRULANAMADI → alan zorunlu değilse BOŞ bırak; zorunluysa o siteyi atla.
+- Çalışma saati: DOĞRULANAMADI → girme. Müşteri depoya gelip teslim alabiliyor mu: DOĞRULANAMADI → "mağaza/ziyaret" seçeneği işaretlenmez, "online" seçilir.
+- Satış: sadece online, sadece Romanya.
+
+## 1) Firma rehberi / genel katalog (ghidbucurestean, opendi, zonaro, brownbook, grupulantreprenorilor…)
+Kategori önerisi (sitede hangisi varsa): Ambalaje / Ambalaje alimentare / Ambalaje de unică folosință / Furnizori HoReCa / Magazin online
+Kısa açıklama (RO, ≤160):
+Magazin online de ambalaje de unică folosință pentru HoReCa: cutii pizza, pahare de carton, caserole, pungi de hârtie. Livrare în toată România.
+TR: HoReCa için tek kullanımlık ambalaj online mağazası: pizza kutuları, karton bardaklar, kaplar, kâğıt poşetler. Tüm Romanya'ya teslimat.
+Uzun açıklama (RO):
+AmbalajShop.ro este magazinul online de ambalaje de unică folosință pentru HoReCa: cutii pentru pizza și burger, pahare de carton pentru cafea, caserole din plastic, carton și aluminiu, tacâmuri din lemn, ambalaje pentru cofetării și patiserii, pungi și sacoșe din hârtie, plus ambalaje personalizate cu logo. Lucrăm cu pizzerii, fast-food-uri, restaurante, cafenele, cofetării și firme de catering. Livrare în toată România; comenzile primite până la ora 10:00 (luni–vineri) pleacă în aceeași zi. Operat de NOVAPAK AMBALAJE S.R.L., Voluntari, Ilfov.
+TR: AmbalajShop.ro, HoReCa için tek kullanımlık ambalaj online mağazasıdır: pizza ve burger kutuları, karton kahve bardakları, plastik/karton/alüminyum kaplar, ahşap çatal-bıçak, pastane ambalajları, kâğıt poşet ve çantalar, logolu ambalajlar. Pizzacı, fast-food, restoran, kafe, pastane ve catering firmalarıyla çalışırız. Tüm Romanya'ya teslimat; hafta içi 10:00'a kadar gelen siparişler aynı gün çıkar. NOVAPAK AMBALAJE S.R.L. tarafından işletilir, Voluntari, Ilfov.
+Etiketler (RO): cutii pizza, pahare carton, caserole unica folosinta, pungi hartie, ambalaje cofetarie, caserole aluminiu, tacamuri lemn, ambalaje horeca, ambalaje personalizate
+
+## 2) HoReCa / ambalaj tedarikçi rehberi (bursadehoreca, tipografiiromania…)
+Kategori: Ambalaje (HoReCa) — tipografiiromania'da "Ambalaje (Cutii, etichete, packaging)"
+Açıklama (RO):
+Furnizor online de ambalaje pentru HoReCa: cutii pizza (inclusiv cutii pizza personalizate), cutii burger, pahare de carton, caserole, boluri pentru supă, ambalaje pentru cofetării, pungi de hârtie și pungi cu logo. Comenzi online pe ambalajshop.ro, livrare în toată România; comenzile primite până la ora 10:00 (luni–vineri) pleacă în aceeași zi. NOVAPAK AMBALAJE S.R.L., Voluntari, Ilfov.
+TR: HoReCa için online ambalaj tedarikçisi: pizza kutuları (kişiye özel baskılı dahil), burger kutuları, karton bardaklar, kaplar, çorba kâseleri, pastane ambalajları, kâğıt poşetler ve logolu poşetler. Siparişler ambalajshop.ro üzerinden, tüm Romanya'ya teslimat; hafta içi 10:00'a kadar gelen siparişler aynı gün çıkar.
+Not: baskı süresi / renk sayısı / minimum adet sitede yazmıyorsa YAZILMAZ.
+
+## 3) AB B2B platformları (eumerx, bulk.eu…) — EN + RO
+EN (short): Online supplier of disposable food packaging for HoReCa in Romania: pizza boxes, paper cups, food containers, paper bags.
+EN (long): AmbalajShop.ro (NOVAPAK AMBALAJE S.R.L., Voluntari, Ilfov, Romania) is an online shop for disposable packaging for the food-service sector: pizza and burger boxes, paper coffee cups, plastic, cardboard and aluminium containers, wooden cutlery, pastry and cake packaging, paper bags and custom-printed packaging. Customers: pizzerias, fast-food restaurants, cafés, pastry shops and caterers. Delivery across Romania.
+TR: AmbalajShop.ro (NOVAPAK AMBALAJE S.R.L., Voluntari, Ilfov, Romanya), gıda hizmetleri sektörü için tek kullanımlık ambalaj online mağazasıdır: pizza/burger kutuları, karton kahve bardakları, plastik/karton/alüminyum kaplar, ahşap çatal-bıçak, pasta ambalajları, kâğıt poşetler ve baskılı ambalajlar. Müşteriler: pizzacılar, fast-food, kafeler, pastaneler, catering. Tüm Romanya'ya teslimat.
+Pazar alanı: "Romania" (sadece Romanya'ya satıyoruz — başka ülke işaretleme).
+
+## 4) Yorum siteleri (Trustpilot, ProvenExpert)
+Profil açıklaması = 1) kısa açıklama. Yorum DAVETİ sadece gerçek müşterilere, platformun kendi ücretsiz davet aracıyla; sahte/teşvikli yorum YOK.
+
+## 5) Sosyal / web 2.0 profilleri (LinkedIn, Vimeo, Issuu, Substack, Behance)
+Bio (RO, ≤160): Ambalaje de unică folosință pentru HoReCa — cutii pizza, pahare de carton, caserole, pungi de hârtie. Livrare în toată România. ambalajshop.ro
+TR: HoReCa için tek kullanımlık ambalaj — pizza kutuları, karton bardaklar, kaplar, kâğıt poşetler. Tüm Romanya'ya teslimat.
+LinkedIn "Despre" = 1) uzun açıklama; sektör: "Wholesale / Packaging"; şirket türü: Privately held; çalışan sayısı: DOĞRULANAMADI → en küçük aralık seçilmez, boş bırakılır.
+Issuu: sadece sitede yazan ürünlerden oluşan katalog PDF (fiyatsız). Substack: blog-yazari ajanının mevcut rehber yazılarının özeti + ambalajshop.ro linki.
+
+## 6) Ücretsiz bülten (comunicatedepresa.com) — SADECE gerçek haber olduğunda
+Gerçek haber örnekleri: yeni ürün kategorisi sitede yayına girdi, yeni rehber yayımlandı. Uydurma rakam/ödül/ortaklık YOK.
+Başlık (RO): AmbalajShop.ro lansează [categoria nouă / ghidul] pentru [pizzerii / cofetării / cafenele]
+Gövde iskeleti (RO): [Data], Voluntari — AmbalajShop.ro, magazinul online de ambalaje de unică folosință pentru HoReCa operat de NOVAPAK AMBALAJE S.R.L., anunță [ce s-a lansat, exact cum apare pe site]. [1–2 fraze despre ce găsesc clienții, doar din site.] Comenzile se plasează pe ambalajshop.ro, cu livrare în toată România. Contact: office@ambalajshop.ro.
+TR: [Tarih], Voluntari — NOVAPAK AMBALAJE S.R.L.'nin işlettiği HoReCa tek kullanımlık ambalaj mağazası AmbalajShop.ro, [sitede yayına giren yenilik] duyurur. Siparişler ambalajshop.ro'dan, tüm Romanya'ya teslimat.
+
+## 7) Kupon sitesi başvurusu (e-posta / form) — kod EN FAZLA %2
+Kod: [KOD — %2, patron/yazılımcı sitede tanımlayınca buraya yazılır; tanımlı değilse BAŞVURU YAPILMAZ]
+RO: Bună ziua, suntem AmbalajShop.ro (NOVAPAK AMBALAJE S.R.L., Voluntari, Ilfov), magazin online de ambalaje de unică folosință pentru HoReCa, cu livrare în toată România. Vă propunem listarea gratuită a magazinului nostru cu codul de reducere [KOD] (2% reducere, valabil [perioada], condiții: [condiții]). Site: https://ambalajshop.ro . Nu participăm la rețele de afiliere și nu plătim comisioane sau taxe de listare. Mulțumim!
+TR: Merhaba, biz AmbalajShop.ro'yuz (NOVAPAK AMBALAJE S.R.L.), HoReCa tek kullanımlık ambalaj online mağazası, tüm Romanya'ya teslimat. Mağazamızı [KOD] indirim koduyla (%2, geçerlilik [süre], koşullar [koşullar]) ücretsiz listelemenizi öneriyoruz. Affiliate ağlarına katılmıyoruz, komisyon veya listeleme ücreti ödemiyoruz. Teşekkürler!
+
+## 8) Yemek/pastacılık bloguna ücretsiz misafir yazı teklifi
+RO: Bună ziua, sunt din echipa AmbalajShop.ro (ambalaje pentru cofetării, patiserii și pizzerii). Vă propunem gratuit un articol practic, original, scris pentru cititorii dumneavoastră — de exemplu „Cum alegi cutia potrivită pentru tort ca să ajungă intact la client” sau „Ambalaje pentru prăjituri vândute la pachet”. Articolul nu este publicitar; ar include un singur link către ambalajshop.ro, acolo unde ajută cititorul. Dacă publicarea presupune vreo taxă, vă mulțumim și renunțăm. Mulțumim!
+TR: Merhaba, AmbalajShop.ro ekibindenim (pastane ve pizzacı ambalajları). Okurlarınız için ücretsiz, özgün ve pratik bir yazı öneriyoruz — örneğin "Pastanın müşteriye sağlam ulaşması için doğru kutu nasıl seçilir". Yazı reklam değildir; okura faydalı olduğu yerde ambalajshop.ro'ya tek bir link içerir. Yayın ücretliyse teşekkür eder, vazgeçeriz.
