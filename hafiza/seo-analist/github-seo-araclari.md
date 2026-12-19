@@ -51,3 +51,12 @@ anlık görüntüler `hafiza/rakip-takip/izleme/` altında, fark varsa (fiyat, y
 | Google Suggest scraper'ları | Google otomatik tamamlama | Romence soru/kelime fikirleri (28.11'de bir kez yapıldı) → ayda 1 | Google'a hafif istek |
 | Alegzandra/Romanian-NLP-tools, AndyTheFactory/romanian-nlp-datasets | Romence NLP araç/veri listeleri | Romence metin analizi | — |
 | searxng/searxng (40K★) | meta arama motoru | sıra takibi için UYGUN DEĞİL (README sıra takibinden söz etmiyor) | — |
+
+## 5. tur (19.12.2026) — EN ÖNEMLİ BULGU: ChatGPT ürün feed'i
+- OpenAI Product Feed Spec (developers.openai.com/commerce): ChatGPT'de ürünlerin görünmesi için yapılandırılmış ürün feed'i. Başvuru: chatgpt.com/merchants (onaylı ortaklar).
+  Google uyumlu ürün verisi biçimi kabul ediliyor → mevcut Google Merchant feed'imiz (markalar.json urun_feed) kullanılabilir. Zorunlu: 9 temel alan + target_countries/store_country.
+  Yapay zekâ trafiği düşüşüyle ilgili olabilir (ChatGPT ürün kartları). Başvuru formu = patron onayı.
+- GitHub örnekleri: arzzen/openai-product-feed (PHP üretici), rajkdas/feedship-ai-catalog-feeds (WooCommerce), angeo-dev Magento modülü — bizde gerek yok, feed GitHub Actions'ta Python ile dönüştürülebilir (canlı siteye dokunmadan, mevcut feed'den).
+- MarcinZmuda/darn-content-gap-analyzer: içerik boşluğu analizi (Claude becerisi) → DataForSEO ücretli (min. 50 $ yatırım) → patron kararı.
+- AntonioBlago/peec-ai-skills, staksoft/geo-seo-aeo-skill: GEO becerileri; piotrv1001/brand-mention-monitor: Reddit/Threads/Google News marka anılma takibi (Apify ücretli).
+- saizul/robots-txt-lab: robots.txt test/lint (Google davranışı) → rehber sitelerimiz için.
