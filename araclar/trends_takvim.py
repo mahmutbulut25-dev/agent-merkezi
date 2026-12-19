@@ -55,7 +55,7 @@ def mevsim(seri: list[tuple[date, int]]) -> dict | None:
 
 def main() -> int:
     from pytrends.request import TrendReq
-    t = TrendReq(hl="ro-RO", tz=-120, timeout=(10, 30), retries=1, backoff_factor=2)
+    t = TrendReq(hl="ro-RO", tz=-120, timeout=(10, 30))  # retries verme: pytrends+urllib3 2 TypeError
     sonuc, atlanan, ardisik = {}, [], 0
     for marka, k in kelimeler():
         if ardisik >= 3:  # Google bu IP'yi sınırlıyor: kalanları sonraki haftaya bırak
