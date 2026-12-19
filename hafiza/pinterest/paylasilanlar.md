@@ -80,3 +80,4 @@ Kullanılmış banner'lar: pizza/fast-food kategori banner'ı (boş beyaz+kraft 
 Henüz pinlenmemiş pizza ürün sayfaları: cluj (QwGER, sadece görseli blog pininde kullanıldı), halloween-alba (mXSRC), happy (8E3ye, görseli blog pininde kullanıldı), inaltator tripod (kkhEI, kendi fotoğrafı 498×461 küçük).
 | 2026-12-19 | 🎬 Cum aranjezi eclerele în vitrină? Chese din hârtie pentru ecler | https://ambalajshop.ro/urun/cheese-eclere-alb-cu-crema-dulce-0FJqG | Shorts videosu (video pin, AI etiketli) | Cofetării |
 | 2026-12-19 | 🎬 Servești băuturi reci la pahar? Pahare Granity Transparente, 400 cc | https://ambalajshop.ro/urun/pahar-plastic-transparent-granity-pentru-evenimente-S6dI7 | Shorts videosu (video pin, AI etiketli) | Take-away |
+| 2026-12-19 | 🎬 Cum pregătești paletul pentru livrare? Folie Stretch pentru Paletizare, 50 cm, 23 mic. | https://ambalajshop.ro/urun/folie-neagra-paletizat-XpHy5 | Shorts videosu (video pin, AI etiketli) | Ghiduri HoReCa |
