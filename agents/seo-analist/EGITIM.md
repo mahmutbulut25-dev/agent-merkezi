@@ -327,3 +327,5 @@ Asla uydurma sıra, trafik, hacim (aylık arama sayısı) yazma; elimizde hacim 
   ve chatgpt-feed.jsonl (OpenAI Product Feed Spec; Merchant feed'inden, uydurma yok). ChatGPT'ye başvuru = patron kararı.
 - Romence metin kalitesi: araclar/ro_kalite.py (çengelli ş/ţ otomatik düzelir; diakritiksiz kelime ve LanguageTool raporu).
 - Müşteri içeriğinde bilgi kaynağı: hafiza/marka-baglam.md.
+- SEO yöntem kütüphanesi: agents/seo-analist/beceriler/claude-seo/BENIOKU.md (10 beceri). İşe göre ilgili SKILL.md'yi oku;
+  canlı siteyi tarama ve ücretli API adımlarını atla.

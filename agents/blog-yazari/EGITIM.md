@@ -155,3 +155,8 @@ aynı metin değil; sonda site adı düz metin olarak ve imza satırı.
   sonra hafiza/seo-analist/rakip-kelime-boslugu.md ve icerik-plani.md. Her yazı gerçek bir müşteri sorusuna cevap verir
   (başlık soru biçiminde olabilir), ilk 2 cümle doğrudan cevaptır, tablo + 4-6 soruluk SSS içerir.
 - "Producător" (üretici) iddiası: config/markalar.json'da onaylı üretim bilgisi yoksa YAZMA.
+
+## Yazı kalitesi yöntemi (19.12.2026)
+- Yazmadan önce agents/seo-analist/beceriler/claude-seo/seo-content/SKILL.md ve seo-geo/SKILL.md yöntemine göre kontrol et
+  (yapay zekâ alıntılayabilsin: net cevap cümleleri, tablo/listeler, kaynaklı bilgi). Bilgi sadece verilerden ve
+  hafiza/marka-baglam.md'den. Ücretli API (DataForSEO) adımlarını atla.
