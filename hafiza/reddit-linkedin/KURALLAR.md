@@ -6,6 +6,7 @@ Patron: "canlı insanlara bulaşmadan internet mecrasında herşeyi yapabilirsin
 - Görselde başka firma logosu yok; ambalaj boş gösterilir. Konu o haftanın kümesi (dis-seo/PLAN.md takvimi).
 - Kayıt: paylasilanlar.md'ye | tarih | platform | başlık | link var mı | adres |.
 ## Reddit (u/ambalajshop, sadece kendi topluluğumuz r/AmbalajeRomania)
+- ⚠️ 19.12.2026: Claude'un tarayıcı araçları reddit.com'a erişemiyor (Chrome eklentisi ve uygulama tarayıcısı "site izinli değil"). Reddit adımını ATLA, tekrar deneme, raporda her gün yazma. Aşağıdaki kurallar erişim açılırsa geçerli.
 - Günde 1 gönderi. Başka subreddit'e gönderi/çapraz paylaşım YOK (spam ve ban riski).
 - Link kuralı: ambalajshop.ro linki haftada en fazla 2 gönderide ve gönderinin sonunda tek link; diğer günler linksiz, marka adı düz metin ("AmbalajShop.ro").
 - Aynı metni/başlığı tekrar etme; son 30 günün başlıklarına bak. Reddit uyarı/kaldırma/kısıtlama görürsen o gün dur ve ⚠️ yaz.
@@ -13,3 +14,8 @@ Patron: "canlı insanlara bulaşmadan internet mecrasında herşeyi yapabilirsin
 - Patron (19.12.2026): "linkedin benim hesabımda paylaşma ambalajshop hesabında paylaş" → Mahmut'un kişisel profilinde ASLA paylaşım, beğeni, yorum yok. Gönderi kutusunda "AmbalajShop.ro olarak paylaşılıyor" görünmüyorsa paylaşma.
 - Günde 1 sayfa gönderisi (kişisel profilden değil). Link: ilgili ambalajshop.ro kategori/ürün sayfası veya blog rehberi (her gün 1 link serbest).
 - Ayda 2 kez uzun yazı (makale) — haftanın ana rehberinin özeti.
+
+## Görsel
+- LinkedIn gönderisine mümkünse infografik ekle (1080×1350, Inter yazı tipi, yeşil/turuncu marka renkleri, logo sol üstte, altta yeşil şerit "AmbalajShop.ro"). Örnek üretici: gorseller/info_cutii_pizza.py. Ölçü/bilgi sadece depodaki verilerden. Alt metin (ALT) mutlaka Romence yazılır.
+- Görsel yükleme: medya düzenleyici iframe içinde; sayfaya geçici bir input[type=file] ekleyip file_upload ile yükle, change olayında dosyayı iframe'deki girişe aktar.
+- Metin yazarken ilk karakterler kaybolabilir: yayından önce ekran görüntüsüyle metnin başını kontrol et.
