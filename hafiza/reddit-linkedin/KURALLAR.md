@@ -10,5 +10,6 @@ Patron: "canlı insanlara bulaşmadan internet mecrasında herşeyi yapabilirsin
 - Link kuralı: ambalajshop.ro linki haftada en fazla 2 gönderide ve gönderinin sonunda tek link; diğer günler linksiz, marka adı düz metin ("AmbalajShop.ro").
 - Aynı metni/başlığı tekrar etme; son 30 günün başlıklarına bak. Reddit uyarı/kaldırma/kısıtlama görürsen o gün dur ve ⚠️ yaz.
 ## LinkedIn (AmbalajShop.ro şirket sayfası)
+- Patron (19.12.2026): "linkedin benim hesabımda paylaşma ambalajshop hesabında paylaş" → Mahmut'un kişisel profilinde ASLA paylaşım, beğeni, yorum yok. Gönderi kutusunda "AmbalajShop.ro olarak paylaşılıyor" görünmüyorsa paylaşma.
 - Günde 1 sayfa gönderisi (kişisel profilden değil). Link: ilgili ambalajshop.ro kategori/ürün sayfası veya blog rehberi (her gün 1 link serbest).
 - Ayda 2 kez uzun yazı (makale) — haftanın ana rehberinin özeti.
