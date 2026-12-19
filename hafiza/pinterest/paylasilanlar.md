@@ -84,3 +84,11 @@ Henüz pinlenmemiş pizza ürün sayfaları: cluj (QwGER, sadece görseli blog p
 | 2026-12-19 | 🎬 Cum ambalezi rapid produsele la tejghea? Hârtie Natur fără PE, 50 × 70 cm | https://ambalajshop.ro/urun/hartie-naturala-fara-pe-50x70-cm-FvwB9 | Shorts videosu (video pin, AI etiketli) | Ghiduri HoReCa |
 | 2026-12-19 | 🎬 Cum servești băuturile reci la cafenea? Pahar PET Transparent 10 OZ | https://ambalajshop.ro/urun/pahar-pet-transparent-10-oz-300-ml-o95-mm-50-bucset-zkns0 | Shorts videosu (video pin, AI etiketli) | Take-away |
 | 2026-12-19 | 🎬 Tortul tău are contur neregulat? Folie Acetofan pentru Cofetărie | https://ambalajshop.ro/urun/folie-acetofan-h60-mm-x-10-m-FBVT7 | Shorts videosu (video pin, AI etiketli) | Cofetării |
+| 2026-12-19 | Cutii pizza albe sau natur? Diferența și mărimile de la 25 la 50 cm | https://sfaturideambalare.tumblr.com/post/836403862471671808 | cutie-pizza-urban-25-cm-alba-pentru-servire-profesionala-6v7si galeri fotoğrafı (boş beyaz Urban "PIZZA" kutu, NhliDxC4fpQmg9A8pdFE; Siteden kaydet, AI kapalı) | Cutii pizza |
+| 2026-12-19 | Ce dimensiune de cutie pentru tort alegi? Tabel simplu, de la 20 la 33 cm | https://sfaturideambalare.tumblr.com/post/835950994612535296 | cutii-tort-aurii-square-32x32-cm-0Ec60 ürün fotoğrafı (boş kapalı altın kare tort kutusu, GdOMS3B8DRXaSn5Brj57; Siteden kaydet, AI kapalı) | Cofetării |
+| 2026-12-19 | Cutii negre pentru tort, cu mâner: 4 dimensiuni de la 19 la 28 cm | https://ambalajshop.ro/urun/cutie-tort-negru-cu-maner-32x32-cm-Q3mGL | aynı sayfa (ürün fotoğrafı, boş kapalı siyah mânerli tort kutusu, fI87wHFv6zjLCzngUssN; Siteden kaydet, AI kapalı) | Cofetării |
+
+Not (19.12.2026): cluj (QwGER) ve 3-model alba-natur (2lV9T) ürün sayfaları artık /kategori/cutii'ye yönleniyor (siteden kalkmış) → pinleme.
+Happy (8E3ye) ikinci fotoğrafı (qSJIqYsW…) kutuda pizza gösteriyor → kullanma (ambalaj boş kuralı). Urban albă/natur (6v7si) galerisinin
+kraft fotoğrafı WO09IR9OCypMHqRP1OCm henüz kullanılmadı. Tripod (kkhEI) fotoğrafı Siteden kaydet'te listelenmiyor (küçük) ve bugün
+resize_window pencereyi küçültmedi (görüntü alanı 1394×637 kaldı) → tripod pini yapılamadı; ürün pini olarak gelecek haftanın (pastane) ürünü seçildi.
