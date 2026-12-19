@@ -56,8 +56,11 @@ def mevsim(seri: list[tuple[date, int]]) -> dict | None:
 def main() -> int:
     from pytrends.request import TrendReq
     t = TrendReq(hl="ro-RO", tz=-120, timeout=(10, 30), retries=1, backoff_factor=2)
-    sonuc, atlanan = {}, []
+    sonuc, atlanan, ardisik = {}, [], 0
     for marka, k in kelimeler():
+        if ardisik >= 3:  # Google bu IP'yi sınırlıyor: kalanları sonraki haftaya bırak
+            atlanan.append(f"{k}: sınır (atlandı)")
+            continue
         for deneme in range(2):
             try:
                 t.build_payload([k], geo="RO", timeframe="today 5-y")
@@ -65,12 +68,15 @@ def main() -> int:
                 seri = [(i.date(), int(df.loc[i, k])) for i in df.index] if not df.empty else []
                 m = mevsim(seri)
                 sonuc[k] = {"marka": marka, **m} if m else {"marka": marka, "veri": "yetersiz arama hacmi"}
+                ardisik = 0
                 break
             except Exception as e:
                 if deneme:
                     atlanan.append(f"{k}: {e.__class__.__name__}")
-                time.sleep(60)
-        time.sleep(12)
+                    ardisik += 1
+                else:
+                    time.sleep(45)
+        time.sleep(8)
     CIKTI.mkdir(parents=True, exist_ok=True)
     eski = {}
     yol = CIKTI / "takvim.json"
