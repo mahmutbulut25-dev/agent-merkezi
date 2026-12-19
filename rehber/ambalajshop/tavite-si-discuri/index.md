@@ -1,0 +1,5 @@
+# Tăvițe și discuri
+
+Produse din categoria „Tăvițe și discuri” pe [AmbalajShop.ro](https://ambalajshop.ro) — fără prețuri; prețul și stocul actual sunt pe pagina fiecărui produs. Livrare în toată România.
+
+- [Tăvițe din Carton Plastifiate Aurii – 100 buc/set — T2 Auriu 11 × 14,6 cm – 100 Buc](https://ambalajshop.ro/urun/tavite-carton-t2-cu-strat-auriu-2-buc-HJrKE): Tăvițe din carton plastifiat auriu pentru prăjituri, 100 buc/set, mărimi T2–T12 (de la 11 x 14,6 cm la 25 x 35 cm). Variante: Tăvițe din Carton Plastifiate Aurii – 100 buc/set — T2 Auriu 11 × 14,6 cm – 100 Buc; Tăvițe din Carton Plastifiate Aurii – 100 buc/set — T4 Auriu 13,5 × 16,5 cm – 100 Buc; Tăvițe din Carton Plastifiate Aurii – 100 buc/set — T6 Auriu 15,5 × 19 cm – 100 Buc; Tăvițe din Carton Plastifiate Aurii – 100 buc/set — T8 Auriu 17 × 21 cm – 100 Buc; Tăvițe din Carton Plastifiate Aurii – 100 buc/set — T10 Auriu 19,5X22,7cm – 100 Buc; Tăvițe din Carton Plastifiate Aurii – 100 buc/set — T11 Auriu 25 × 25 cm – 100 Buc; Tăvițe din Carton Plastifiate Aurii – 100 buc/set — T12 Auriu 25 × 35 cm – 100 Buc.

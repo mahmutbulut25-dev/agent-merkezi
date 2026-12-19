@@ -1,0 +1,6 @@
+# Cutii pentru cartofi prăjiți
+
+Produse din categoria „Cutii pentru cartofi prăjiți” pe [AmbalajShop.ro](https://ambalajshop.ro) — fără prețuri; prețul și stocul actual sunt pe pagina fiecărui produs. Livrare în toată România.
+
+- [Cutie Cartofi -urban- 100 Buc — Mica -urban- 59 X 49 X 95 100 Buc](https://ambalajshop.ro/urun/cutie-carton-pentru-cartofi-mari-design-urban-7ITC0): Cutie pentru cartofi prăjiți din carton cu imprimeu Urban (desene fast-food negre pe fond alb), în 4 mărimi. 100 buc/variantă. Variante: Cutie Cartofi -urban- 100 Buc — Mica -urban- 59 X 49 X 95 100 Buc; Cutie Cartofi -urban- 100 Buc — Medie -urban- 64 X 66 X 116 100 Buc; Cutie Cartofi -urban- 100 Buc — Mare -urban- 64 X 92 X 140 100 Buc; Cutie Cartofi -urban- 100 Buc — Cutie Cartofi X - Large -urban- 100 Buc.
+- [Cutie Cartofi cu Capac – Natur – Urban / 100 Buc — Natur- 550 Cc Aprox. B 60 X 60 T 80 x80 H 120 100 Buc](https://ambalajshop.ro/urun/cutie-carton-pentru-cartofi-cu-capac-550-ml-finisaj-natural-ELS69): Cutie din carton pentru cartofi prăjiți, cu capac integrat, aprox. 550 cc, în variantele Natur sau Urban. 100 buc/variantă. Variante: Cutie Cartofi cu Capac – Natur – Urban / 100 Buc — Natur- 550 Cc Aprox. B 60 X 60 T 80 x80 H 120 100 Buc; Cutie Cartofi cu Capac – Natur – Urban / 100 Buc — Urban- 550 Cc Aprox. B 60 X 60 T 80 x80 H 120 100 Buc.

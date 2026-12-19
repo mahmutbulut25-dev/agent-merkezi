@@ -1,0 +1,6 @@
+# Mufe rapide teava PEHD
+
+Produse din categoria „Mufe rapide teava PEHD” pe [Emmar.ro](https://emmar.ro) — fără prețuri; prețul și stocul actual sunt pe pagina fiecărui produs. Livrare în toată România.
+
+- [Mufa rapida ptr.teava PEHD FE 20 mm × 1/2"](https://emmar.ro/produs/mufa-rapida-ptrteava-pehd-2012-fe-2952): Mufa rapida ptr.teava PEHD FE este un produs din categoria Mufe rapide teava PEHD, disponibil în magazinul emmar.ro. Caracteristici: tip Mufă, filet Filet exterior. Se folosește la realizarea și îmbinarea circuitelor din instalațiile sanitare și termice. Cod produs: EBE-R2012M. Produs nou, livrat… Variante: Mufa rapida ptr.teava PEHD FE 20 mm × 1/2"; Mufa rapida ptr.teava PEHD FE 25 mm × 3/4"; Mufa rapida ptr.teava PEHD FE 32 mm × 1/1".
+- [Mufa rapida ptr.teava PEHD FI 20 mm × 1/2"](https://emmar.ro/produs/mufa-rapida-ptrteava-pehd-2012-fi-2949): Conector rapid din alamă, potrivit pentru conectarea/repararea rapidă a instalaţiilor de apă cu ţeavă PEHD.Utilizat în instalaţii sanitare și termice.Produs nou, livrat din stocul nostru din Voluntari (Ilfov). Variante: Mufa rapida ptr.teava PEHD FI 20 mm × 1/2"; Mufa rapida ptr.teava PEHD FI 25 mm × 3/4"; Mufa rapida ptr.teava PEHD FI 32 mm × 1/1".

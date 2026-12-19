@@ -1,0 +1,12 @@
+# Accesorii pentru baloane
+
+Produse din categoria „Accesorii pentru baloane” pe [Ferroshop.ro](https://ferroshop.ro) — fără prețuri; prețul și stocul actual sunt pe pagina fiecărui produs. Livrare în toată România.
+
+- [Pene decorative pentru baloane și decor, culori asortate – pachet 12 bucăți (12 pungi)](https://ferroshop.ro/urun/pene-decorative-pentru-baloane-si-decor-culori-asortate-pachet-12-bucati-12-pungi): Prețul este pentru 12 bucăți (12 pungi de pene decorative). Pene colorate pentru baloane și decorul de petrecere, culori asortate.
+- [Set 10 grile pentru aranjament din baloane, bleu, 30 cm, pentru 2 cuburi](https://ferroshop.ro/urun/set-10-grile-pentru-aranjament-din-baloane-bleu-30-cm-pentru-2-cuburi): Prețul este pentru o bucată: un set cu 10 grile pătrate de 30 cm, bleu, pentru 2 cuburi de aranjament din baloane.
+- [Set 10 grile pentru aranjament din baloane, roz, 30 cm, pentru 2 cuburi](https://ferroshop.ro/urun/set-10-grile-pentru-aranjament-din-baloane-roz-30-cm-pentru-2-cuburi): Prețul este pentru o bucată: un set cu 10 grile pătrate de 30 cm, roz, pentru 2 cuburi de aranjament din baloane.
+- [Set 14 grile pentru aranjament din baloane, bleu, 30 cm, pentru 3 cuburi](https://ferroshop.ro/urun/set-14-grile-pentru-aranjament-din-baloane-bleu-30-cm-pentru-3-cuburi): Prețul este pentru o bucată: un set cu 14 grile pătrate de 30 cm, bleu, pentru 3 cuburi de aranjament din baloane.
+- [Set 14 grile pentru aranjament din baloane, roz, 30 cm, pentru 3 cuburi](https://ferroshop.ro/urun/set-14-grile-pentru-aranjament-din-baloane-roz-30-cm-pentru-3-cuburi): Prețul este pentru o bucată: un set cu 14 grile pătrate de 30 cm, roz, pentru 3 cuburi de aranjament din baloane.
+- [Set 50 clipsuri pentru baloane, culori asortate – pachet 12 seturi (600 buc)](https://ferroshop.ro/urun/set-50-clipsuri-pentru-baloane-culori-asortate-pachet-12-seturi-600-buc): Prețul este pentru 12 seturi a câte 50 de clipsuri (600 de clipsuri).
+- [Set 6 grile pentru aranjament din baloane, bleu, 30 cm, pentru 1 cub](https://ferroshop.ro/urun/set-6-grile-pentru-aranjament-din-baloane-bleu-30-cm-pentru-1-cub): Prețul este pentru o bucată: un set cu 6 grile pătrate de 30 cm, bleu, pentru 1 cub de aranjament din baloane.
+- [Set 6 grile pentru aranjament din baloane, roz, 30 cm, pentru 1 cub](https://ferroshop.ro/urun/set-6-grile-pentru-aranjament-din-baloane-roz-30-cm-pentru-1-cub): Prețul este pentru o bucată: un set cu 6 grile pătrate de 30 cm, roz, pentru 1 cub de aranjament din baloane.

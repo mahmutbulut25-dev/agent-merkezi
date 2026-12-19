@@ -1,0 +1,7 @@
+# Baterii sanitare și piese de schimb
+
+Produse din categoria „Baterii sanitare și piese de schimb” pe [Emmar.ro](https://emmar.ro) — fără prețuri; prețul și stocul actual sunt pe pagina fiecărui produs. Livrare în toată România.
+
+- [Cartus ceramic 40mm pentru baterie monocomanda](https://emmar.ro/produs/cartus-ceramic-40mm-pentru-baterie-monocomanda-3290): Cartus ceramic 40mm pentru baterie monocomanda este un produs din categoria Baterii sanitare EL A, disponibil în magazinul emmar.ro. Caracteristici: material Ceramică, dimensiune 40mm. Se folosește în instalațiile sanitare, pentru controlul circuitului de apă. Cod produs: EL-101. Produs nou, livrat…
+- [Perlator pentru baterie](https://emmar.ro/produs/perlator-pentru-baterie-3292): Perlator pentru baterie este un produs din categoria Baterii sanitare EL A, disponibil în magazinul emmar.ro. Caracteristici: tip Baterie. Se folosește în instalațiile sanitare, pentru controlul circuitului de apă. Cod produs: EL-102. Produs nou, livrat din stocul nostru din Voluntari (Ilfov).
+- [Perlator reglabil 2 functii jet/dus](https://emmar.ro/produs/perlator-reglabil-2-functii-jetdus-3293): Perlator reglabil 2 functii jet/dus este un produs din categoria Baterii sanitare EL A, disponibil în magazinul emmar.ro. Se folosește în instalațiile sanitare, pentru controlul circuitului de apă. Cod produs: EL-103. Produs nou, livrat din stocul nostru din Voluntari (Ilfov).

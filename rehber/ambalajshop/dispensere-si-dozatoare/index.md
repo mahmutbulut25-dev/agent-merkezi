@@ -1,0 +1,6 @@
+# Dispensere și dozatoare
+
+Produse din categoria „Dispensere și dozatoare” pe [AmbalajShop.ro](https://ambalajshop.ro) — fără prețuri; prețul și stocul actual sunt pe pagina fiecărui produs. Livrare în toată România.
+
+- [Vialli Dispenser Șervețel Top Black / White — Vialli Dispenser Servetel Top Black 1 Buc](https://ambalajshop.ro/urun/dispenser-servetele-vialli-top-black-lvpKX): Dispenser Vialli Top pentru șervețele, cu extragere pe partea de sus, disponibil în negru sau alb. Variante: Vialli Dispenser Șervețel Top Black / White — Vialli Dispenser Servetel Top Black 1 Buc; Vialli Dispenser Șervețel Top Black / White — Vialli Dispenser Servetel Top White 1 Buc.
+- [Vialli Dispenser Șervețele Masă — Vialli Disp. Serv.masa Black 1 Buc](https://ambalajshop.ro/urun/dispenser-vialli-pentru-servirea-mesei-finisaj-negru-5YnZD): Dispenser Vialli pentru șervețele de masă, pentru mese și tejghele, în negru, alb, metalic sau cu aspect de lemn. Variante: Vialli Dispenser Șervețele Masă — Vialli Disp. Serv.masa Black 1 Buc; Vialli Dispenser Șervețele Masă — Vialli Disp. Serv.masa Metalic Pictat 1 Buc; Vialli Dispenser Șervețele Masă — Vialli Disp. Serv.masa White 1 Buc; Vialli Dispenser Șervețele Masă — Vialli Disp. Serv.masa Wooden 1 Buc.

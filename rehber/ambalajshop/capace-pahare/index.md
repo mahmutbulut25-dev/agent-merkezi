@@ -1,0 +1,5 @@
+# Capace pahare
+
+Produse din categoria „Capace pahare” pe [AmbalajShop.ro](https://ambalajshop.ro) — fără prețuri; prețul și stocul actual sunt pe pagina fiecărui produs. Livrare în toată România.
+
+- [Capac Pahar — Capac Pahar 4 OZ Alb 4 OZ - ø40 MM 100 Buc](https://ambalajshop.ro/urun/capac-pp-pentru-pahar-4-oz-alb-sigilare-eficienta-g6y3k): Capac pentru pahare de băuturi calde, alb sau negru, pentru pahare de 4 / 7,5 / 8 / 14–16 oz, cu orificiu de băut. 100 buc. Variante: Capac Pahar — Capac Pahar 4 OZ Alb 4 OZ - ø40 MM 100 Buc; Capac Pahar — Capac Pahar 4 OZ Negru 4 OZ - ø40 MM 100 Buc; Capac Pahar — Capac Pahar 7.5 OZ Alb 7.5 OZ - ø70 MM 100 Buc; Capac Pahar — Capac Pahar 7.5 OZ Negru 7.5 OZ - ø70 MM 100 Buc; Capac Pahar — Capac Pahar 8 OZ Alb 8 OZ - ø80 MM 100 Buc; Capac Pahar — Capac Pahar 8 OZ Negru 8 OZ - ø80 MM 100 Buc; Capac Pahar — Capac Pahar 14-16 OZ Bauturi Calde Alb 14-16 OZ - ø90 MM 100 Buc; Capac Pahar — Capac Pahar 14-16 OZ Bauturi Calde Negru 14-16 OZ - ø90 MM 100 Buc.

@@ -1,0 +1,11 @@
+# Articole de birou
+
+Produse din categoria „Articole de birou” pe [Ferroshop.ro](https://ferroshop.ro) — fără prețuri; prețul și stocul actual sunt pe pagina fiecărui produs. Livrare în toată România.
+
+- [Husă pentru certificatul de înmatriculare, 12 × 7,5 cm – pachet 12 bucăți, culori asortate](https://ferroshop.ro/urun/husa-pentru-certificatul-de-inmatriculare-12-75-cm-pachet-12-bucati-culori-asortate): Prețul este pentru 12 bucăți. Huse pentru certificatul de înmatriculare, cu inscripția „CERTIFICAT DE ÎNMATRICULARE”, 12 × 7,5 cm, culori asortate (albastru și negru).
+- [Set 12 gume de șters pentru creion, 7 × 2,8 cm](https://ferroshop.ro/urun/set-12-gume-de-sters-pentru-creion-7-28-cm): Prețul este pentru un set de 12 gume. Gume de șters pentru creion, albe, 7 × 2,8 cm, în cutie de prezentare.
+- [Set 12 role bandă adezivă transparentă, 1,8 cm × 30 m](https://ferroshop.ro/urun/set-12-role-banda-adeziva-transparenta-18-cm-30-m): Prețul este pentru un set de 12 role. Bandă adezivă transparentă, lățime 1,8 cm, lungime 30 m pe rolă.
+- [Suport pentru cărți (opritor), 12,5 × 16,8 cm – pachet 2 bucăți, culori asortate](https://ferroshop.ro/urun/suport-pentru-carti-opritor-125-168-cm-pachet-2-bucati-culori-asortate): Prețul este pentru 2 bucăți. Suporturi (opritoare) pentru cărți, 12,5 × 16,8 cm, culori asortate (albastru, roz, negru, alb, verde).
+- [Suport pentru cărți (opritor), 12,5 × 19 cm – pachet 2 bucăți, culori asortate](https://ferroshop.ro/urun/suport-pentru-carti-opritor-125-19-cm-pachet-2-bucati-culori-asortate): Prețul este pentru 2 bucăți. Suporturi (opritoare) pentru cărți, 12,5 × 19 cm, culori asortate (albastru, roz, negru, alb, verde).
+- [Suport pentru cărți (opritor), 13,2 × 21 cm – pachet 2 bucăți, culori asortate](https://ferroshop.ro/urun/suport-pentru-carti-opritor-132-21-cm-pachet-2-bucati-culori-asortate): Prețul este pentru 2 bucăți. Suporturi (opritoare) pentru cărți, 13,2 × 21 cm, culori asortate (albastru, roz, negru, alb, verde).
+- [Suport pentru legitimație cu șnur, 8,2 × 12 cm – pachet 12 bucăți, culori asortate](https://ferroshop.ro/urun/suport-pentru-legitimatie-cu-snur-82-12-cm-pachet-12-bucati-culori-asortate): Prețul este pentru 12 bucăți. Suporturi pentru legitimație (ecuson) 8,2 × 12 cm, cu șnur textil și clemă, culori asortate (negru, roșu, albastru).
