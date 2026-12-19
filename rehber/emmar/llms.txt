@@ -4,24 +4,24 @@
 
 ## Categorii
 
-- [Feronerie](https://ghid-instalatii-scule.pages.dev/feronerie/): 366 produse
-- [Accesorii instalatii termice](https://ghid-instalatii-scule.pages.dev/accesorii-instalatii-termice/): 224 produse
-- [Unelte zidarie si zugravit](https://ghid-instalatii-scule.pages.dev/unelte-zidarie-si-zugravit/): 134 produse
-- [Sisteme fixare](https://ghid-instalatii-scule.pages.dev/sisteme-fixare/): 131 produse
+- [Feronerie](https://ghid-instalatii-scule.pages.dev/feronerie/): 367 produse
+- [Accesorii instalatii termice](https://ghid-instalatii-scule.pages.dev/accesorii-instalatii-termice/): 222 produse
+- [Unelte zidarie si zugravit](https://ghid-instalatii-scule.pages.dev/unelte-zidarie-si-zugravit/): 139 produse
 - [Baterii sanitare](https://ghid-instalatii-scule.pages.dev/baterii-sanitare/): 129 produse
-- [Fiting alama](https://ghid-instalatii-scule.pages.dev/fiting-alama/): 122 produse
-- [Scule electrice si accesorii](https://ghid-instalatii-scule.pages.dev/scule-electrice-si-accesorii/): 109 produse
+- [Sisteme fixare](https://ghid-instalatii-scule.pages.dev/sisteme-fixare/): 129 produse
+- [Fiting alama](https://ghid-instalatii-scule.pages.dev/fiting-alama/): 121 produse
+- [Scule electrice si accesorii](https://ghid-instalatii-scule.pages.dev/scule-electrice-si-accesorii/): 115 produse
 - [Teava si fiting PPR](https://ghid-instalatii-scule.pages.dev/teava-si-fiting-ppr/): 99 produse
 - [Elemente asamblare lemn](https://ghid-instalatii-scule.pages.dev/elemente-asamblare-lemn/): 98 produse
-- [Racorduri flexibile pentru apa](https://ghid-instalatii-scule.pages.dev/racorduri-flexibile-pentru-apa/): 89 produse
+- [Racorduri flexibile pentru apa](https://ghid-instalatii-scule.pages.dev/racorduri-flexibile-pentru-apa/): 90 produse
 - [Accesorii instalatii](https://ghid-instalatii-scule.pages.dev/accesorii-instalatii/): 86 produse
-- [Robineti apa](https://ghid-instalatii-scule.pages.dev/robineti-apa/): 82 produse
+- [Robineti apa](https://ghid-instalatii-scule.pages.dev/robineti-apa/): 83 produse
 - [Accesorii Baie](https://ghid-instalatii-scule.pages.dev/accesorii-baie/): 78 produse
 - [Sifoane si rigole](https://ghid-instalatii-scule.pages.dev/sifoane-si-rigole/): 66 produse
+- [Pompe hidrofoare si accesorii](https://ghid-instalatii-scule.pages.dev/pompe-hidrofoare-si-accesorii/): 62 produse
 - [Accesorii sanitare](https://ghid-instalatii-scule.pages.dev/accesorii-sanitare/): 61 produse
-- [Pompe hidrofoare si accesorii](https://ghid-instalatii-scule.pages.dev/pompe-hidrofoare-si-accesorii/): 61 produse
 - [Accesorii gradina](https://ghid-instalatii-scule.pages.dev/accesorii-gradina/): 59 produse
-- [Accesorii și piese pentru instalații sanitare](https://ghid-instalatii-scule.pages.dev/accesorii-si-piese-pentru-instalatii-sanitare/): 57 produse
+- [Accesorii și piese pentru instalații sanitare](https://ghid-instalatii-scule.pages.dev/accesorii-si-piese-pentru-instalatii-sanitare/): 59 produse
 - [Fiting negru](https://ghid-instalatii-scule.pages.dev/fiting-negru/): 50 produse
 - [Accesorii si robineti gaz](https://ghid-instalatii-scule.pages.dev/accesorii-si-robineti-gaz/): 40 produse
 - [Fiting cupru](https://ghid-instalatii-scule.pages.dev/fiting-cupru/): 40 produse
@@ -29,7 +29,7 @@
 - [Fiting pentru teava PEHD](https://ghid-instalatii-scule.pages.dev/fiting-pentru-teava-pehd/): 36 produse
 - [Capace WC și accesorii de baie](https://ghid-instalatii-scule.pages.dev/capace-wc-si-accesorii-de-baie/): 35 produse
 - [Fiting presare](https://ghid-instalatii-scule.pages.dev/fiting-presare/): 33 produse
-- [Filtre apa](https://ghid-instalatii-scule.pages.dev/filtre-apa/): 24 produse
+- [Filtre apa](https://ghid-instalatii-scule.pages.dev/filtre-apa/): 29 produse
 - [Fiting GEBO](https://ghid-instalatii-scule.pages.dev/fiting-gebo/): 21 produse
 - [Fiting pex al pex fix](https://ghid-instalatii-scule.pages.dev/fiting-pex-al-pex-fix/): 21 produse
 - [Baterii sanitare pentru baie și bucătărie](https://ghid-instalatii-scule.pages.dev/baterii-sanitare-pentru-baie-si-bucatarie/): 17 produse
@@ -37,8 +37,8 @@
 - [Unelte de masura si trasare](https://ghid-instalatii-scule.pages.dev/unelte-de-masura-si-trasare/): 16 produse
 - [Robineti trecere](https://ghid-instalatii-scule.pages.dev/robineti-trecere/): 15 produse
 - [Fiting alama pentru teava cupru](https://ghid-instalatii-scule.pages.dev/fiting-alama-pentru-teava-cupru/): 13 produse
-- [Baterii sanitare gama 600](https://ghid-instalatii-scule.pages.dev/baterii-sanitare-gama-600/): 12 produse
 - [Garnituri](https://ghid-instalatii-scule.pages.dev/garnituri/): 12 produse
+- [Baterii sanitare gama 600](https://ghid-instalatii-scule.pages.dev/baterii-sanitare-gama-600/): 11 produse
 - [Scule pentru instalatori](https://ghid-instalatii-scule.pages.dev/scule-pentru-instalatori/): 11 produse
 - [Scule de mână](https://ghid-instalatii-scule.pages.dev/scule-de-mana/): 10 produse
 - [Smirghel](https://ghid-instalatii-scule.pages.dev/smirghel/): 9 produse

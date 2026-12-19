@@ -7,18 +7,17 @@
 - [Igienă și curățenie](https://ghid-ambalaje-horeca.pages.dev/igiena-si-curatenie/): 114 produse
 - [Ambalaje cofetărie patiserie](https://ghid-ambalaje-horeca.pages.dev/ambalaje-cofetarie-patiserie/): 81 produse
 - [Pahare](https://ghid-ambalaje-horeca.pages.dev/pahare/): 41 produse
-- [Cutii](https://ghid-ambalaje-horeca.pages.dev/cutii/): 35 produse
 - [Accesorii & consumabile masă](https://ghid-ambalaje-horeca.pages.dev/accesorii-consumabile-masa/): 29 produse
+- [Cutii](https://ghid-ambalaje-horeca.pages.dev/cutii/): 23 produse
 - [Tacâmuri](https://ghid-ambalaje-horeca.pages.dev/tacamuri/): 21 produse
 - [Caserole](https://ghid-ambalaje-horeca.pages.dev/caserole/): 17 produse
 - [Tăvi și forme de copt](https://ghid-ambalaje-horeca.pages.dev/tavi-si-forme-de-copt/): 15 produse
-- [Sacoșe și pungi](https://ghid-ambalaje-horeca.pages.dev/sacose-si-pungi/): 12 produse
 - [Hârtie igienică și prosoape](https://ghid-ambalaje-horeca.pages.dev/hartie-igienica-si-prosoape/): 11 produse
+- [Sacoșe și pungi](https://ghid-ambalaje-horeca.pages.dev/sacose-si-pungi/): 11 produse
 - [Boluri](https://ghid-ambalaje-horeca.pages.dev/boluri/): 8 produse
 - [Cutii pentru prăjituri](https://ghid-ambalaje-horeca.pages.dev/cutii-pentru-prajituri/): 6 produse
 - [Hârtie pentru ambalat și tavă](https://ghid-ambalaje-horeca.pages.dev/hartie-pentru-ambalat-si-tava/): 6 produse
 - [Echipamente](https://ghid-ambalaje-horeca.pages.dev/echipamente/): 5 produse
-- [Ambalaje personalizate](https://ghid-ambalaje-horeca.pages.dev/ambalaje-personalizate/): 4 produse
 - [Șervețele](https://ghid-ambalaje-horeca.pages.dev/servetele/): 4 produse
 - [Cutii burger](https://ghid-ambalaje-horeca.pages.dev/cutii-burger/): 3 produse
 - [Saci menajeri](https://ghid-ambalaje-horeca.pages.dev/saci-menajeri/): 3 produse
@@ -40,6 +39,7 @@
 
 ## Ghiduri
 
+- [Cutii pizza albe sau natur? Ce diferență există și ce mărimi găsești (25–50 cm)](https://sfaturideambalare.tumblr.com/post/836403862471671808)
 - [Ghid complet: cutii pentru pizza — dimensiuni, tipuri de carton și cum alegi cutia potrivită](https://horecalazi.wordpress.com/2026/12/18/ghid-complet-cutii-pentru-pizza-dimensiuni-tipuri-de-carton-si-cum-alegi-cutia-potrivita/)
 - [Cutii pizza 32x32: Urban, imprimate sau personalizate? Ce model alegi](https://ghidulambalajelor.blogspot.com/2026/12/cutii-pizza-32x32-urban-imprimate-sau.html)
 - [Caserole cu capac pentru prăjituri: H45 sau H80, ce alegi pentru porții?](https://sfaturideambalare.tumblr.com/post/836313238153101312)
@@ -69,7 +69,6 @@
 - [Caserolă din aluminiu pentru mâncare la pachet: ce capacitate alegi?](https://horecalazi.wordpress.com/2026/12/10/caserola-din-aluminiu-pentru-mancare-la-pachet-ce-capacitate-alegi/)
 - [Paletină din lemn de 11 cm pentru cafea: câte bucăți îți trebuie?](https://sfaturideambalare.tumblr.com/post/835599716746248192)
 - [Caserolă PP Burger & Chips sau cutie meniu din carton: ce alegi pentru burger cu cartofi?](https://sfaturideambalare.tumblr.com/post/835329839432105984)
-- [Pungă pentru tacâmuri 8 × 24 cm: ce variantă alegi și câte pungi îți trebuie](https://sfaturideambalare.tumblr.com/post/835146742302408704)
 
 ## Optional
 
