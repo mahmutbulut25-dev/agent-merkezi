@@ -1,4 +1,5 @@
 # Günlük link adayı araştırması (patron 19.12.2026: "yayılabildiğimiz kadar yayılalım. linkimizi koyabileceğimiz günlük en az 30 web sitesi bul")
+Patron ek (19.12.2026): "sadece indirim olarak bakma. bizim web sitemizi internet ağına yaymak." ve "backlink almak ve web sitemize link vermek çok önemli" → kupon sadece bir tür (günde en fazla 5); asıl amaç AmbalajShop.ro'nun internette mümkün olan her kaliteli yerde görünmesi ve link alması.
 Her gün en az 30 YENİ site (önceki günlerin dosyalarında ve ../../link-firsatlari.md, ../kupon-siteleri.md, ../rakip-e-ambalaj.md'de olmayan).
 KABUL: ücretsiz; gerçek, yaşayan site (son 6 ayda güncelleme); Romanya ya da AB B2B/ambalaj/HoReCa/gıda/iş dünyası ilgisi;
 editör denetimli veya bu amaçla kurulmuş profil/listeleme. Türler: firma rehberleri, B2B tedarikçi rehberleri (europages, kompass, wlw, tedarikçi
