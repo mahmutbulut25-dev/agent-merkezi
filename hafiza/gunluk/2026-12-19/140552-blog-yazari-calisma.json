@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-19 14:05",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop-2",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 297,
+  "rapor": "Dört düzeltmeyi de `ambalajshop-wordpress-ghid-complet-cutii-tort.json` dosyasına uyguladım. Dosyayı JSON olarak yeniden doğrulamadım ve katalogla tekrar karşılaştırmadım. Shell izni verilmediği için editörün verdiği rakamları olduğu gibi kullandım.\n\n- **Planșe set adedi:** «Seturile au 25 de bucăți» yerine «15–30 de bucăți, de obicei 25» yazdım. Aynı düzeltmeyi tabanlar listesindeki planșă maddesine de uyguladım. «Pe scurt» bölümünde planșe için 25 geçmiyordu.\n- **1,2 cm platformlar:** Cümleyi çok ölçülü üç seri olarak yeniden yazdım. Rotund beyaz Ø 25–50 cm, pătrată gümüş 30×30'dan 45×45'e, dreptunghiulară gümüş 20×30'dan 40×60'a gidiyor.\n- **«Pe scurt» ifadesi:** Ø 7–40 cm aralığını yalnızca «discurile» için bıraktım. Platformların Ø 50 cm'e kadar çıktığını parantez içinde ekledim. Dikdörtgen tabanlar için de «planșele dreptunghiulare» dedim.\n- **«capac separat»:** Katalogda doğrulanamadığı için ifadeyi çıkardım.\n\nKalan bir tutarsızlık: `taslaklar/2026-12-19-ambalajshop-wordpress-ghid-complet-cutii-tort-prajituri.html` dosyası bu düzeltmeler yapılmadan kaldı. Yayına giden metin onaylar JSON'undaki metindir.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": [
+    "AmbalajShop · WordPress · ANA REHBER 2/5 PASTANE: tort ve pasta kutuları rehberi → patrona sorulmadı, duzeltilecek/ klasörüne kondu"
+  ]
+}
