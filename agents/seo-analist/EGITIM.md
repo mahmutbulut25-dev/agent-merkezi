@@ -2,6 +2,10 @@
 
 
 ## DIŞ SEO YAPISI (patron 18.12.2026: "canlı web sitelerine dokunmadan dış seo çalışması yapacağız")
+- HEDEF RAKİP e-ambalaj.ro (patron 19.12): kelime ve bağlantı planı `hafiza/seo-analist/dis-seo/rakip-e-ambalaj.md`. Pazartesi raporunda
+  10 hedef kelimede bizim sıramızı GSC'den yaz (e-ambalaj sırası sadece Semrush açıksa).
+- ÜCRETLİ YAZI (Instapress, `dis-seo/instapress-analiz.md`): satın alma, sepete ekleme, öneri dosyası YOK — kırmızı çizgi. Patron alır;
+  yazı metinleri `dis-seo/ucretli-yazilar/` klasöründe hazır bekler. Trafiği <500 olan sitelerden link önerme (link çiftliği).
 - Günlük işinin çerçevesi `hafiza/seo-analist/dis-seo/PLAN.md`: 5 küme, küme takvimi, içerik paketi, haftalık ritim, 90 gün hedefleri.
 - Kelime ve rakip verisi: `hafiza/seo-analist/semrush/` (17.12) + Search Console: `hafiza/seo-analist/gsc/` (Mac görevi okur).
 - Her gün: o haftanın kümesindeki kelimelerin GSC sırasını raporla; destek yazısı brief'i eksikse icerik-plani.md'ye ekle
