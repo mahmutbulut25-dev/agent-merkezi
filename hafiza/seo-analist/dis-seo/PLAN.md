@@ -33,6 +33,14 @@ yapay zekâ anılma 8 → 25 · Blogger dizin payı %0 → %50 · gerçek .ro re
 5. DİZİNE SOKMA: yeni blog URL'si Search Console'da (blog mülkü, blogun kendi hesabıyla) "dizine eklenmesini iste"
    (günde blog başına en fazla 10). Blogger yazılarına Pinterest/Telegram'dan bağlantı.
 
+## HEDEF RAKİP: e-ambalaj.ro (patron 19.12.2026) — ayrıntı `rakip-e-ambalaj.md`
+- Kümelerin DESTEK yazıları önce e-ambalaj'ın trafik aldığı kelimeleri hedefler: pungi hârtie / pungi de hârtie cu mâner,
+  caserole unică folosință, tăvițe cozonac, bețe frigărui, boluri supă, platou cu capac / platouri aperitive,
+  pahare bere, cutii tort / cutii prăjituri, ambalaje cofetărie. Her yazı TEK kategori sayfamıza bağlanır.
+- Haftada 3 ücretsiz bağlantı kaydı (firma rehberleri, ücretsiz bülten siteleri) + 2 misafir yazı teklifi
+  (yemek/pastacılık yayınları) hazırlanır; hesap/form patron onayıyla.
+- "ambalaj" (9.900/ay) ana kelimesi: her dış yazıda marka cümlesi "AmbalajShop.ro – magazin online de ambalaje" doğal geçer.
+
 ## HAFTALIK RİTİM
 - Her gün: AmbalajShop 2 yazı (biri küme paketinden ana/destek, biri destek) + dağıtım + dizine sokma + GSC okuma.
 - Her gün: Shorts (6 + 1 hikâye) başlıkları o haftanın kümesiyle eşleşir.
