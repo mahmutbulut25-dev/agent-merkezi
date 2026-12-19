@@ -267,6 +267,11 @@ def _kaydet(e: dict, url: str, kaynak: str = "") -> None:
 
 def uygula(e: dict) -> str:
     import yayincilar
+    import ro_kalite
+    # Romence kalite kapısı: çengelli ş/ţ → virgüllü ș/ț (güvenli, anlam değişmez)
+    for alan in ("metin", "baslik"):
+        if isinstance(e.get(alan), str):
+            e[alan] = ro_kalite.duzelt(e[alan])
     hesap = hesap_getir(e["marka"], e["kanal"])
     url = yayincilar.YAYINCILAR[e["kanal"]](hesap, e)
     _kaydet(e, url)

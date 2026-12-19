@@ -14,6 +14,8 @@ Agent'ın kendi eğitim dosyası bu kurallarla çelişirse bu dosya geçerlidir.
 - Markalar ve siteleri `config/markalar.json` dosyasındadır.
 - Müşteriye yönelik bütün içerik (sosyal medya, blog, reklam) Romence olur.
 - Hedef pazar sadece Romanya'dır.
+- Müşteriye dönük içerik yazmadan önce `hafiza/marka-baglam.md` (ortak marka bağlam belgesi) okunur; orada ve verilerde
+  olmayan bilgi yazılmaz.
 
 ## Nasıl çalışırsın
 1. Görevin, çalıştırıcının sana verdiği istemde (prompt) ve kendi eğitim dosyandadır.

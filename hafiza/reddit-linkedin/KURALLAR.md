@@ -24,3 +24,9 @@ Patron: "canlı insanlara bulaşmadan internet mecrasında herşeyi yapabilirsin
 - Yayından önce metin ve görseldeki HER sayı/iddia tek tek kaynağa (depodaki ürün verisi veya kendi rehberimiz) karşı kontrol edilir; şemalar dahil
   (ör. 19.12 hatası: "+2–3 cm toplam" kuralı şemada tek kenar boşluğu gibi gösterildi → düzeltildi: "≈1–1,5 cm / latură").
 - Görsel üretildikten sonra açılıp okunur; Türkçe karşılığı yazılıp mantık kontrolü yapılır. Emin olunmayan bilgi çıkarılır.
+
+## ROMENCE KALİTE KAPISI (19.12.2026)
+- Paylaşmadan önce metni `hafiza/marka-baglam.md` ile karşılaştır (orada/feed'de olmayan bilgi yok).
+- Metni dosyaya yaz ve çalıştır: `python3 araclar/ro_kalite.py --dosya metin.txt --lt --duzelt`
+  → çengelli ş/ţ otomatik düzelir; "supheli" (diakritiksiz kelime) ve "languagetool" bulgularını düzelt, sonra paylaş.
+  LanguageTool'a ulaşılamazsa (null) diakritik kontrolüyle devam et.
