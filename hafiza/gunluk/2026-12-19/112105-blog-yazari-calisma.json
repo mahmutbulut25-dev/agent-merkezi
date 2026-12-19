@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-19 11:21",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 310,
+  "rapor": "✅ FerroShop Blogger \"Tüp LED ışıklı figürler\" yazısı için editörün dört notu da düzeltildi. Başka dosyaya dokunmadım.\n\n- **Ventuzlu pencere silüetleri:** uydurma aralık kalktı. Artık katalogdaki üç ölçü ayrı ayrı yazıyor: Moș Crăciun 12,5 × 20 cm, ren 13 × 19 cm, om de zăpadă 14,5 × 20,5 cm.\n- **6/18 saat zamanlayıcı:** \"6 saat yanık, 18 saat kapalı\" tahmini ve 17:00 / 23:00 örneği çıkarıldı. Bölüm artık sadece fişte yazanı söylüyor: 6/18 zamanlayıcı var, işleyişi fişte yok, ambalaja bakılsın. SSS cevabı da aynı şekilde sadeleşti.\n- **Pil tüketimi karşılaştırması:** \"küçük ışık ipinden hızlı biter\" cümlesi silindi. Fişlerde çalışma süresi olmadığını söyleyen cümle yerinde duruyor.\n- **Öneriler:** \"30–40 cm dışarıdan iyi görünür\" ifadesi çıkarıldı. \"Raf veya komodin\" maddesi nötr hale geldi: her iki varyant olur, figür başına 2 veya 3 AA pil gerekir.\n\n⚠️ Kelime sayısını ölçemedim, çünkü bu oturumda Bash izni yok. Yaklaşık 110 kelime çıktı. Tahminen 900 sınırının üstünde kalıyor ama kesin değil.\n\n`duzeltilecek/` klasöründe beş eski taslak duruyor. Bu turda sadece editörün işaretlediği dosyayla ilgilendim, onlara bakmadım. Yeni yazı yazmadım.",
+  "onaylar": [],
+  "eylemler": [
+    "FerroShop · Blogger · Tüp LED ışıklı Noel figürleri: iç mekân mı IP44 mü, 2 mi 3 AA pil mi, hangi şekil → Blogger (ferroshop): yayınlandı https://ideidecadouri-ro.blogspot.com/2026/12/decoratiuni-luminoase-de-craciun-din.html · Telegram'a duyuruldu https://t.me/ferroshop_ro/29",
+    "FerroShop · Tumblr · Şişe için LED ışık: 10, 20 veya 40 LED, 1/2/4 m → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/836419774932303872 · Telegram'a duyuruldu https://t.me/ferroshop_ro/30",
+    "FerroShop · WordPress · Ağaç süsleri: set mi adet mi, pakette kaç süs çıkar (düzeltilmiş) → WordPress.com (ferroshop): yayınlandı https://petreceresidecor.wordpress.com/2026/12/19/ornamente-de-brad-seturi-sau-bucati-cate-ornamente-primesti-intr-un-pachet-si-ce-marime-alegi/ · Telegram'a duyuruldu https://t.me/ferroshop_ro/31"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}

@@ -8,6 +8,12 @@
       "tumblr": 1,
       "telegram_kanal": 2,
       "wordpress": 1
+    },
+    "ferroshop": {
+      "blogger": 1,
+      "telegram_kanal": 3,
+      "tumblr": 1,
+      "wordpress": 1
     }
   }
 }
