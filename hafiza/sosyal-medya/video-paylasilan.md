@@ -145,3 +145,5 @@
 | 2026-12-19 | emmar | emmar:https://emmar.ro/produs/filtru-cu-autocuratare-1-3124:2026-12-19 | ✓ 1752907919539521 | ✓ 18074793224506413 |
 | 2026-12-19 | emmar | emmar:https://emmar.ro/produs/set-tambur-cu-furtun-10m-si-pulverizator-8-moduri-plus-8722:2026-12-19 | ✓ 29789492467329397 | ✓ 18104712524668618 |
 | 2026-12-19 | ambalajshop | https://youtube.com/shorts/v5pOh0cT1ZQ | ✓ 4579315675657948 | ✓ 18153807997602868 |
+| 2026-12-19 | ambalajshop | https://youtube.com/shorts/x65pv46YHIE | ✓ 1942872333790054 | ✓ 18122677834814909 |
+| 2026-12-19 | ambalajshop | https://youtube.com/shorts/XMDbL-hEv2I | ✓ 2459124428167059 | ✓ 17961157035337459 |
