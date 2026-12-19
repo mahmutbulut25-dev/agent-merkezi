@@ -23,3 +23,19 @@
 | octopusOn/seo-keyword-research, FassihFayyaz/SEO-Clustering-Tool | kelime kümeleme | 332 boşluk kelimesini SERP benzerliğine göre kümelere ayırma | SERP verisi gerekir (ücretli API ya da Semrush) |
 | adobe/structured-data-validator | şema doğrulama | rehber sitelerdeki JSON-LD'yi Google zengin sonuç kurallarına göre test | ücretsiz |
 | koray-semantic-seo-factory, nipun-arora/semantic-seo-geek | konu haritası | "Ambalaj 101" 150 konu ağacı için yöntem | Claude becerisi |
+
+## KARAR (patron 19.12.2026): changedetection.io mantığıyla RAKİP İZLEME → GitHub'da kurulacak, canlı sitelerimize dokunmadan; rapor Telegram'a.
+Plan: Actions'ta günlük çalışan hafif izleyici (rakip site haritası + seçili ürün/kategori sayfaları: e-ambalaj, evamar, profipacking, sanito, snick),
+anlık görüntüler `hafiza/rakip-takip/izleme/` altında, fark varsa (fiyat, yeni ürün, kampanya, sayfa metni) Telegram özeti. Rakip başına günde en fazla ~20 istek.
+
+## 3. tur — Search Console / Bing derin analiz
+| araç | ne yapar | gereken |
+|---|---|---|
+| spcaeo/seo-audit-workbook | trafik düşüşü teşhisi: site haritası taraması + GSC (düşüş öncesi/sonrası) + canlı kontroller → kanibalizasyon, dizine girmeme, zayıf içerik, yönlendirme "düzeltme listesi" (Excel) | GSC salt-okuma (servis hesabı/OAuth); siteyi "nazik" tarar → canlı site için patron izni; bloglarda serbest |
+| Suganthan-Mohanadasan/Suganthans-GSC-MCP (207★) | Claude'a GSC verisi hakkında soru sorma (içerik çürümesi vb.) | GSC yetkisi (README okunamadı — GitHub sayfa sınırı) |
+| publicusdijital-ai/queryloom | GSC'den düşük CTR'li sorgular, 4–20. sıra (yakın) kelimeler | GSC verisi (bizde UI'dan okunan JSON var) |
+| izzipizzy/gsc-hub | çok site/hesaplı GSC paneli (3 marka + bloglar tek yerde) | GSC yetkisi |
+| NmadeleiDev/bing_webmaster_cli | Bing Webmaster API (veri + URL gönderimi), agent'lar için | Bing API anahtarı → patron GitHub secret'a koyar |
+| ugo-anums/log-file-analyzer | sunucu loglarından bot davranışı, LLM tarayıcı (GPTBot vb.) etkinliği, tarama bütçesi israfı | sunucu/Cloudflare logu (sunucudaki Claude dışa aktarabilir) |
+| SeoToolkit/web-analytics-agent-skill (52★) | trafik teşhisi, platformlar arası (GSC/Bing/GA) agent becerisi | ilgili API yetkileri |
+| NicoSKOOL/seo-mods, allanreda/SEO-Keyword-Cannibalization-Detector | kelime kanibalizasyonu (aynı kelimede yarışan sayfalar) | GSC verisi |
