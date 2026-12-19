@@ -60,3 +60,22 @@ anlık görüntüler `hafiza/rakip-takip/izleme/` altında, fark varsa (fiyat, y
 - MarcinZmuda/darn-content-gap-analyzer: içerik boşluğu analizi (Claude becerisi) → DataForSEO ücretli (min. 50 $ yatırım) → patron kararı.
 - AntonioBlago/peec-ai-skills, staksoft/geo-seo-aeo-skill: GEO becerileri; piotrv1001/brand-mention-monitor: Reddit/Threads/Google News marka anılma takibi (Apify ücretli).
 - saizul/robots-txt-lab: robots.txt test/lint (Google davranışı) → rehber sitelerimiz için.
+
+## 6. tur (19.12.2026 gece) — SEO ve SOSYAL MEDYA AGENT'LARI
+### Sosyal medya
+- gitroomhq/postiz-app (44K★, AGPL, Docker, kendi sunucunda ücretsiz): zamanlanmış paylaşım; Facebook, Instagram, LinkedIn, Pinterest, TikTok, YouTube, Threads, Reddit... RESMİ API ile.
+  postiz-agent = Claude becerisi/MCP (agent paylaşımı Postiz'e verir). EN UYGUN ADAY: şu anki tarayıcıdan yükleme (uploader) yerine API → daha az hata, Mac açık olmasa da çalışır.
+  Eksiler: sunucu gerekir (VPS = para → patron kararı) veya Postiz Cloud (ücretli); her platform için geliştirici uygulaması/anahtar gerekir (patron girer).
+  Reddit: tarayıcıda engelli; Postiz Reddit API'si ile mümkün olabilir (patron Reddit uygulaması açarsa).
+  DİKKAT: "athcagithub/postiz-leaked" = sızdırılmış kod → ASLA kullanma.
+- inovector/mixpost (4K★): benzer; Instagram/LinkedIn/TikTok/YouTube/Pinterest sadece Pro (ücretli) → Postiz daha iyi.
+- langchain-ai/social-media-agent (3K★): URL'den X/LinkedIn gönderisi, insan onaylı; Anthropic API + FireCrawl + Arcade ücretli anahtarlar → bizim sistem zaten aynı işi yapıyor, gerek yok.
+- gitroomhq/postiz-content-skills: 1 makaleden SEO blog + 30 sn Shorts (HeyGen, Seedance, ElevenLabs, DataForSEO — hepsi ücretli). Fikir alınır: "1 içerik → blog + Shorts + tüm kanallar" akışı bizde de kurulabilir (ücretsiz araçlarla).
+- ScrapeAtlas/social-media-agent-skills: rakip reklam kütüphanesi (Meta/LinkedIn ad library), yorum madenciliği, Pinterest/TikTok araştırma — ScrapeAtlas kredili (ücretli) → patron kararı.
+- LocoreMind/locoagent: tarayıcı otomasyonlu sosyal medya agent'ı — hesap kapatma riski, önerilmez.
+### SEO / marketing agent ekipleri
+- vercel-labs/marketing-team-eve-template: 1 lider + 5 uzman (ürün pazarlama, içerik, sosyal, SEO, e-posta), "marka bağlam belgesi" ortak, geri dönülmez işler onaylı. → BİZİM agent-merkezi mimarisine örnek: ortak "marka-baglam.md" belgesi eklenmeli (ücretsiz, hemen yapılabilir).
+- unifapi-agent/agents: SEO/GEO pazarlama becerileri + MCP (deneme kredisi sonra ücretli).
+- addyosmani/agentic-seo: `npx agentic-seo` — robots/llms.txt/içerik yapısı 100 puan denetimi; yerel klasörde çalışır → rehber/blog sitelerimiz (Cloudflare Pages) için ÜCRETSİZ, canlı siteye dokunmaz. Kurulum sırasına eklendi (4. madde ile birlikte).
+- yaojingang/GEOHub: GEO teşhis/ölçüm becerileri, deneysel; veri uydurmuyor ("eksik kanıt açık yazılır") — ileride.
+- JeffLi1993/seo-audit-skill: tek sayfa SEO denetimi HTML rapor; temel sürüm anahtarsız → blog ağımız için.
