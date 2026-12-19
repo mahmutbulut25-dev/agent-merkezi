@@ -95,3 +95,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-18 | Cum ambalezi prăjiturile coapte la comandă? \| Formă de Copt din Hârtie #Shorts | https://ambalajshop.ro/urun/forma-de-copt-din-hartie-300-buc-hENgy |  | https://youtube.com/shorts/aGm9xuGhj2o |
 | 2026-12-18 | Berea ta se servește în pahare potrivite? \| Pahare pentru Bere PP, 300 / 450 cc #Shorts | https://ambalajshop.ro/urun/pahar-plastic-pp-450-ml-si-300-ml-pentru-evenimente-lO62I |  | https://youtube.com/shorts/djhfO96qiYM |
 | 2026-12-18 | Cum ambalezi rapid tăvile și platourile? \| Folie Stretch Alimentare 30 CM Transparent #Shorts | https://ambalajshop.ro/urun/folie-stretch-alimentare-30-cm-transparent-xihYE |  | https://youtube.com/shorts/qhpYG9dulJw |
+| 2026-12-19 | Cum aranjezi eclerele în vitrină? \| Chese din hârtie pentru ecler #Shorts | https://ambalajshop.ro/urun/cheese-eclere-alb-cu-crema-dulce-0FJqG |  | https://youtube.com/shorts/v5pOh0cT1ZQ |
