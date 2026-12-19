@@ -98,3 +98,4 @@
 | 2026-12-19 | Ai apă cu sedimente în instalație? \| Filtru cu autocuratare 1 #Shorts | https://emmar.ro/produs/filtru-cu-autocuratare-1-3124 |  | FB+IG: ✓ 1752907919539521 |
 | 2026-12-19 | Ți se încurcă furtunul de grădină? #Shorts | https://emmar.ro/produs/set-tambur-cu-furtun-10m-si-pulverizator-8-moduri-plus-8722 |  | FB+IG: ✓ 29789492467329397 |
 | 2026-12-19 | Cum împarți apa caldă pe mai multe circuite? #Shorts | https://emmar.ro/produs/distribuitor-inox-izolat-cu-debitmetre-aerisitor-automat-si-robinet-de-golire-4-cai-1x34-8941 |  | https://youtube.com/shorts/IY_1pfK34Do |
+| 2026-12-19 | Caloriferul nu se mai încălzește bine? \| Set accesorii radiator 7 piese #Shorts | https://emmar.ro/produs/set-accesorii-radiator-7-piese-3282 |  | https://youtube.com/shorts/jELAljBuH2w |
