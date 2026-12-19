@@ -52,3 +52,4 @@
 | 2026-12-19 | Servești băuturi reci la pahar? \| Pahare Granity Transparente, 400 cc #Shorts | https://ambalajshop.ro/urun/pahar-plastic-transparent-granity-pentru-evenimente-S6dI7 | https://youtube.com/shorts/x65pv46YHIE |
 | 2026-12-19 | Cum pregătești paletul pentru livrare? \| Folie Stretch pentru Paletizare, 50 cm, 23 mic. #Shorts | https://ambalajshop.ro/urun/folie-neagra-paletizat-XpHy5 | https://youtube.com/shorts/XMDbL-hEv2I |
 | 2026-12-19 | Cum ambalezi rapid produsele la tejghea? \| Hârtie Natur fără PE, 50 × 70 cm #Shorts | https://ambalajshop.ro/urun/hartie-naturala-fara-pe-50x70-cm-FvwB9 | https://youtube.com/shorts/wnlMtbZx7V0 |
+| 2026-12-19 | Cum servești băuturile reci la cafenea? \| Pahar PET Transparent 10 OZ #Shorts | https://ambalajshop.ro/urun/pahar-pet-transparent-10-oz-300-ml-o95-mm-50-bucset-zkns0 | https://youtube.com/shorts/Bp78KqlyAEc |
