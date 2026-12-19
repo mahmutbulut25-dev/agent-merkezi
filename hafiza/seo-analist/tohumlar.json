@@ -1,27 +1,31 @@
 {
   "aciklama": "SEO Uzmanı'nın yarın için önerdiği arama önerisi tohumları. 12.12.2026'dan beri araclar/seo_anahtar.py bu dosyayı OKUYOR: marka listesi en önde taranır (yazıldıktan sonra 3 gün geçerli), 'kullanma' listesi taranmaz. Her gün 'yazildi' tarihini güncelle. 11.12'den beri: emmar = tesisat/hırdavat, ferroshop = Noel/hediye/parti.",
-  "tarih_icin": "2026-12-19",
-  "yazildi": "2026-12-18",
+  "tarih_icin": "2026-12-20",
+  "yazildi": "2026-12-19",
   "ambalajshop": [
-    "cutii pizza 32 cm",
-    "cutii pizza albe",
-    "caserole termice",
-    "pahare carton 8 oz"
+    "cutie pizza",
+    "cutii pentru pizza",
+    "caserole unica folosinta",
+    "hartie pizza"
   ],
   "emmar": [
     "baterie bucatarie",
-    "robinet dublu serviciu",
     "fitinguri ppr 32",
-    "racord apometru"
+    "robinet gradina",
+    "teava pexal"
   ],
   "ferroshop": [
-    "articole petrecere",
-    "decoratiuni masa aniversare",
-    "baloane heliu",
-    "lumanari aniversare"
+    "decoratiuni revelion masa",
+    "coifuri revelion",
+    "articole petrecere adulti",
+    "topper tort"
   ],
   "kullanma": {
     "ambalajshop": [
+      "cutii pizza 32 cm",
+      "cutii pizza albe",
+      "caserole termice",
+      "pahare carton 8 oz",
       "cutii pizza 28 cm",
       "cutii pizza natur",
       "cutii pizza 30 cm",
@@ -36,6 +40,8 @@
       "cutii tort"
     ],
     "emmar": [
+      "robinet dublu serviciu",
+      "racord apometru",
       "fitinguri ppr 25",
       "robinet apometru",
       "baterie cada",
@@ -48,6 +54,9 @@
       "teava ppr"
     ],
     "ferroshop": [
+      "articole petrecere",
+      "baloane heliu",
+      "lumanari aniversare",
       "decoratiuni zi de nastere",
       "baloane aniversare",
       "baloane folie",
@@ -61,8 +70,8 @@
     ]
   },
   "neden": {
-    "ambalajshop": "18.12 pizza 28 cm/natur sadece kendileri döndü (doygun) → 32 cm (#2) + albe; Semrush boşluğu 'caserola termica 2.900 / caserole termice 1.900' (termosudabile ürünlerimiz var); 8 oz bardak kalıcı",
-    "emmar": "18.12 colțar mașină/apometru/cadă işlendi (41 yeni); sırada mutfak bataryası, dublu serviciu musluk, PPR 32, apometru rakoru (olandez #49 bağlantılı)",
-    "ferroshop": "18.12 botez/aniversare/folie işlendi (53 yeni, mağaza adı gürültüsü çok: jumbo/pepco/emag); parti malzemesi genel + masa süsü + heliu + doğum günü mumu"
+    "ambalajshop": "19.12 'caserole termice' = tüketici sefer tası (15/15) → kullanma; pizza ölçü tohumları doygun → PIZZA haftası için genel 'cutie pizza' (140) + 'cutii pentru pizza' + aksesuar 'hartie pizza'; CASEROLE haftasına hazırlık 'caserole unica folosinta' (1.300)",
+    "emmar": "19.12 dublu serviciu (11) + racord apometru (6) işlendi; baterie bucatarie sadece 1 döndü → tekrar; PPR 32 tekrar (sadece 2 döndü); bahçe musluğu + pexal",
+    "ferroshop": "19.12 articole petrecere / heliu / lumanari aniversare çoğu mağaza+şehir gürültüsü (68); Revelion'a 12 gün → masa süsü + şampanya bardağı; topper tort katalogda var"
   }
 }

@@ -34,6 +34,7 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - İlk 2 cümle: sıcak yemek ve çorba için kapaklı termosudable/PP kaplar, fırın ve ısıtma için alüminyum, kuru/soğuk ürün için karton seçilir. "Caserolă" ve "casoletă" aynı ürünün iki adıdır (dilbilgisi notu kısa).
 - İskelet: H2 Caserolă sau casoletă? · H2 Tabel material → utilizare → microunde/cuptor (sadece feed'de yazan özellikler) · H2 Caserole termice / termosudabile · H2 Caserole compartimentate · H2 Pentru supă și ciorbă · H2 Întrebări frecvente
 - Bağlantı: sonda TEK → AmbalajShop caserole kategori sayfası (feed).
+- ⚠️ DÜZELTME (SEO Uzmanı, 19.12): "caserole termice" arama önerileri (15/15) tüketici sefer tası/termos niyeti: inox, copii, școală, electrice, Heinner, Decathlon. Semrush hacmi (2.900/1.900) bizim ürünümüze ait DEĞİL. → H1/title ana kelimesi "caserole de unică folosință" (1.300) + "caserole plastic" (1.900) olsun; "termice" sadece tek H2'de: "Caserolă termică (inox, reutilizabilă) vs caserolă de unică folosință termosudabilă — care e diferența?". "Caserolă termică" ifadesini ürünlerimiz için iddia olarak KULLANMA.
 
 ## [ ] Ghid complet: pahare de unică folosință — plastic, carton, mărimi în oz și ml — ambalajshop — 2026-12-18 (ANA REHBER 4/5, küme PAHARE)
 - Kelimeler: pahare din plastic (1.600), pahare unica folosinta (720), pahare de unica folosinta (590), pahare carton (480), pahare cafea carton / pahare carton cafea (260+260), pahare carton 8 oz (210), pahare sampanie plastic (590; biz 37.), pahare shot (320), pahare bere (390)

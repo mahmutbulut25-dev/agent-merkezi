@@ -1654,8 +1654,8 @@
 "baloane cu heliu online": {
 "kelime": "baloane cu heliu online",
 "ilk": "2026-12-01",
-"son": "2026-12-04",
-"gorulme": 4,
+"son": "2026-12-19",
+"gorulme": 5,
 "niyet": [
 "satin_alma"
 ],
@@ -1721,8 +1721,8 @@
 "baloane heliu ieftine": {
 "kelime": "baloane heliu ieftine",
 "ilk": "2026-12-01",
-"son": "2026-12-04",
-"gorulme": 4,
+"son": "2026-12-19",
+"gorulme": 5,
 "niyet": [
 "satin_alma"
 ],
@@ -1765,8 +1765,8 @@
 "baloane pentru heliu": {
 "kelime": "baloane pentru heliu",
 "ilk": "2026-12-01",
-"son": "2026-12-04",
-"gorulme": 4,
+"son": "2026-12-19",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -1919,8 +1919,8 @@
 "unde gasesc baloane cu heliu": {
 "kelime": "unde gasesc baloane cu heliu",
 "ilk": "2026-12-02",
-"son": "2026-12-04",
-"gorulme": 3,
+"son": "2026-12-19",
+"gorulme": 4,
 "niyet": [
 "genel"
 ],
@@ -1941,8 +1941,8 @@
 "unde gasesc baloane cu heliu in bucuresti": {
 "kelime": "unde gasesc baloane cu heliu in bucuresti",
 "ilk": "2026-12-02",
-"son": "2026-12-04",
-"gorulme": 3,
+"son": "2026-12-19",
+"gorulme": 4,
 "niyet": [
 "yerel"
 ],
@@ -1952,8 +1952,8 @@
 "unde se gasesc baloane cu heliu": {
 "kelime": "unde se găsesc baloane cu heliu",
 "ilk": "2026-12-02",
-"son": "2026-12-04",
-"gorulme": 3,
+"son": "2026-12-19",
+"gorulme": 4,
 "niyet": [
 "genel"
 ],
@@ -1963,8 +1963,8 @@
 "unde gasesc heliu pentru baloane": {
 "kelime": "unde gasesc heliu pentru baloane",
 "ilk": "2026-12-02",
-"son": "2026-12-04",
-"gorulme": 3,
+"son": "2026-12-19",
+"gorulme": 4,
 "niyet": [
 "genel"
 ],
@@ -4721,8 +4721,8 @@
 "baloane heliu cifre bucuresti": {
 "kelime": "baloane heliu cifre bucuresti",
 "ilk": "2026-12-17",
-"son": "2026-12-17",
-"gorulme": 1,
+"son": "2026-12-19",
+"gorulme": 2,
 "niyet": [
 "yerel"
 ],
@@ -5139,8 +5139,8 @@
 "baloane folie pentru heliu": {
 "kelime": "baloane folie pentru heliu",
 "ilk": "2026-12-18",
-"son": "2026-12-18",
-"gorulme": 1,
+"son": "2026-12-19",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -5338,6 +5338,760 @@
 "kelime": "decoratiuni cu baloane pentru botez",
 "ilk": "2026-12-18",
 "son": "2026-12-18",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"articole petrecere copii": {
+"kelime": "articole petrecere copii",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"articole petrecere": {
+"kelime": "articole petrecere",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"articole petrecere copii jumbo": {
+"kelime": "articole petrecere copii jumbo",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"articole petrecere jumbo": {
+"kelime": "articole petrecere jumbo",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"articole petrecere minecraft": {
+"kelime": "articole petrecere minecraft",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"articole petrecere katseye": {
+"kelime": "articole petrecere katseye",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"articole petrecere kpop": {
+"kelime": "articole petrecere kpop",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"articole petrecere copii ieftine": {
+"kelime": "articole petrecere copii ieftine",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"articole petrecere roblox": {
+"kelime": "articole petrecere roblox",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"articole petrecere spiderman": {
+"kelime": "articole petrecere spiderman",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"articole petrecere ieftine": {
+"kelime": "articole petrecere ieftine",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"articole pentru petrecere": {
+"kelime": "articole pentru petrecere",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"articole pentru petrecere copii": {
+"kelime": "articole pentru petrecere copii",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"articole petrecere personalizate": {
+"kelime": "articole petrecere personalizate",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"articole petrecere bucuresti": {
+"kelime": "articole petrecere bucuresti",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"magazin articole petrecere bucuresti": {
+"kelime": "magazin articole petrecere bucuresti",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"satin_alma",
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane heliu": {
+"kelime": "baloane heliu",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane heliu jumbo": {
+"kelime": "baloane heliu jumbo",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane heliu brasov": {
+"kelime": "baloane heliu brasov",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane heliu bacau": {
+"kelime": "baloane heliu bacau",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane heliu emag": {
+"kelime": "baloane heliu emag",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane heliu bucuresti": {
+"kelime": "baloane heliu bucuresti",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane heliu sibiu": {
+"kelime": "baloane heliu sibiu",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane heliu cluj": {
+"kelime": "baloane heliu cluj",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane heliu vivo": {
+"kelime": "baloane heliu vivo",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane heliu satu mare": {
+"kelime": "baloane heliu satu mare",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane heliu pret": {
+"kelime": "baloane heliu pret",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu pret": {
+"kelime": "baloane cu heliu pret",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu pret md": {
+"kelime": "baloane cu heliu pret md",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu pret chisinau": {
+"kelime": "baloane cu heliu pret chisinau",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu galati pret": {
+"kelime": "baloane cu heliu galati pret",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu oradea pret": {
+"kelime": "baloane cu heliu oradea pret",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu timisoara pret": {
+"kelime": "baloane cu heliu timisoara pret",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"satin_alma",
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu balti pret": {
+"kelime": "baloane cu heliu balti pret",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu brasov pret": {
+"kelime": "baloane cu heliu brasov pret",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"satin_alma",
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu craiova pret": {
+"kelime": "baloane cu heliu craiova pret",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu ieftine chisinau": {
+"kelime": "baloane cu heliu ieftine chisinau",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu ieftine bucuresti": {
+"kelime": "baloane cu heliu ieftine bucuresti",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"satin_alma",
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu pentru bebelusi": {
+"kelime": "baloane cu heliu pentru bebelusi",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu pentru nunta": {
+"kelime": "baloane cu heliu pentru nunta",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu pentru copii": {
+"kelime": "baloane cu heliu pentru copii",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu pentru externare": {
+"kelime": "baloane cu heliu pentru externare",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu pentru barbati": {
+"kelime": "baloane cu heliu pentru barbati",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu pentru baieti": {
+"kelime": "baloane cu heliu pentru baieti",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu pentru botez": {
+"kelime": "baloane cu heliu pentru botez",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane speciale pentru heliu": {
+"kelime": "baloane speciale pentru heliu",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane heliu personalizate": {
+"kelime": "baloane heliu personalizate",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu personalizate bucuresti": {
+"kelime": "baloane cu heliu personalizate bucuresti",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"yerel",
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"butelie heliu baloane personalizate": {
+"kelime": "butelie heliu baloane personalizate",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane heliu bucurestii noi": {
+"kelime": "baloane heliu bucurestii noi",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu bucuresti sector 6": {
+"kelime": "baloane cu heliu bucuresti sector 6",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu bucuresti sector 3": {
+"kelime": "baloane cu heliu bucuresti sector 3",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu bucuresti sector 1": {
+"kelime": "baloane cu heliu bucuresti sector 1",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane cu heliu bucuresti sector 5": {
+"kelime": "baloane cu heliu bucuresti sector 5",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"umflat baloane heliu bucuresti": {
+"kelime": "umflat baloane heliu bucuresti",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"livrare baloane heliu bucuresti": {
+"kelime": "livrare baloane heliu bucuresti",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"magazin baloane heliu bucuresti": {
+"kelime": "magazin baloane heliu bucuresti",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"satin_alma",
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari aniversare": {
+"kelime": "lumanari aniversare",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari aniversare pepco": {
+"kelime": "lumanari aniversare pepco",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari aniversare carrefour": {
+"kelime": "lumanari aniversare carrefour",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari aniversare kaufland": {
+"kelime": "lumanari aniversare kaufland",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari aniversare jumbo": {
+"kelime": "lumanari aniversare jumbo",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari aniversare auchan": {
+"kelime": "lumanari aniversare auchan",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari aniversare lidl": {
+"kelime": "lumanari aniversare lidl",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari aniversare dedeman": {
+"kelime": "lumanari aniversare dedeman",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari aniversare mega image": {
+"kelime": "lumanari aniversare mega image",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari aniversare cifre": {
+"kelime": "lumanari aniversare cifre",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lumanari pentru aniversare": {
+"kelime": "lumanari pentru aniversare",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
 "gorulme": 1,
 "niyet": [
 "genel"

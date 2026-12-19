@@ -3,6 +3,14 @@
 Not: WebSearch sonuçları Google'ın birebir sıralaması DEĞİL; "arama sonuçlarında görülen" olarak okunmalı.
 Not (30.11): arama aracı ABD'den arıyor → yabancı siteler (walmart, droppe, takeaware) şişiyor; Romanya'daki gerçek SERP farklı olabilir. Karar için GSC şart.
 
+## 2026-12-19 — "cutii pizza albe 32 cm pret 100 buc" (ambalajshop)
+Görülen: droppe.com (Noipack 32×32×3,5 / 32×32×4, 100 buc), takeaware.nl (kraft 32×32×4,2), aio.lv (Antalis ecobox), allegro.pl, csj-emballages (31/33 cm), Glovo pizzeri sayfaları, Shein. Romen ambalajcı/pazar yeri 32 cm albă sayfası GÖRÜLMEDİ (30 cm ile aynı desen, 17.12).
+Kazanmak için: ölçü + renk + adet'i ilk satırda veren tek sayfa/rehber ("32 × 32 cm, albă/natur, 100 buc"). Bizde ürün var; engel çift başlık (#2) ve "albă = baskılı" belirsizliği (T13). Dış yol: Tumblr 19.12 + WP ana rehber 1/5 tablosu.
+
+## 2026-12-19 — "robinet dublu serviciu ce inseamna 1/2 3/4" (emmar)
+Görülen: Hornbach ürün sayfaları (robinet dublu serviciu 1/2 alamă, ştuţ 1/2 / 3/4 galben/cromat), Hornbach "Robineți apă" kategorisi, eMAG robineți, üretici PDF'leri (Caleffi 01005, Schell, Herz 2502/2503). "Ce înseamnă" sorusunu cevaplayan Romence rehber YOK; arama aracının özet cevabı bile yanlış ("iki kaynak arası geçiş") → net tanım + ölçü tablosu yazan sayfa alıntılanabilir.
+Kazanmak için: tanım ilk cümlede + 1/2–3/4–1 = besleme filetinin ölçüsü + bilă/ventil tablosu (16/10 bar). Dış yol: Tumblr 19.12; Blogger "robinet" brief'ine (09.12) iç bağlantı adayı.
+
 ## 2026-12-14 — "robinet trecere 1/2 fonta pret" (emmar)
 Görülen: ~16 sonucun 14'ü Hornbach ürün sayfası (Tiemme piulițe+fluture FI 1/2 ≈43,50 lei, FI-FE ≈47; Emmeti sferă+olandez ≈34,90; Giacomini, Veporit, Ferro sertar), 2 Trendyol. Hepsi pirinç küresel/kelebek; fontă ventilli geçiş vanası sayfası ve seçim rehberi YOK. Sayfa tipi: tekil ürün sayfası (Hornbach'ın "Caracteristici/Întrebări" bölümlü şablonu).
 Kazanmak için: (1) blog ağında "ventil mi küre mi + ölçü tablosu + FF/FE anlamı" rehberi (Tumblr 14.12 yayına verildi); (2) ürün sayfası zenginleştirme (taslak hazır, canlıya dokunulmaz → kayıt); (3) fiyatımız görülen rakip fiyatlarından düşük (1/2" 27,59 RON; rakipler doğrulanmadı) — fiyatı sadece ürün linkli kanalda kullan.

@@ -55,3 +55,5 @@ yapay zekâ anılma 8 → 25 · Blogger dizin payı %0 → %50 · gerçek .ro re
 | tarih | iş | sonuç |
 |---|---|---|
 | 2026-12-18 | Yapı kuruldu; 5 ana rehber brief'i icerik-plani.md'nin en üstüne eklendi | — |
+| 2026-12-19 | PIZZA destek: Tumblr "Cutii pizza albe sau natur? (25–50 cm)" (32 cm + albe önerileri); WP ana rehber 1/5 hâlâ yazılmadı (Blog Yazarı) | GSC ölçümü pazartesi |
+| 2026-12-19 | ⚠️ CASEROLE kümesi düzeltmesi: "caserolă termică" (2.900) = tüketici sefer tası niyeti, bizim ürün değil → küme ana kelimesi "caserole unică folosință" + "caserole plastic"; 90 gün hedefi bu kelimeyle hesaplanmamalı | icerik-plani ANA REHBER 3 notu |

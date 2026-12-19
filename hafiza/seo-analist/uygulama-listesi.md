@@ -42,6 +42,9 @@ Son güncelleme: 2026-12-14 — onaylı 21 site metni, teyitli 0. 13.12 patron: 
 | 14 | Cutii tort (25.11), Personalizate (26.11), Tacâmuri (27.11) | ambalajshop | | ☐ |
 Karar kaydı olmayanlar: Emmar ana sayfa + Ferroshop ana sayfa title/meta/H1 (24.11), Emmar lumânări tort + AmbalajShop boluri (02.12).
 
+| T12 (19.12) | emmar "Robinet dublu serviciu fonta 1*3/4" (emmar.ro/produs/robinet-dublu-serviciu-fonta-134-2711): başlık 1"×3/4" diyor, açıklama "alimentare 3/4\", ștuț 1\"" → biri yanlış; kardeş ürün "1/2*3/4" = intrare 1/2 / ștuț 3/4 → başlık muhtemelen "3/4*1" olmalı (doğrulanamadı, ürün elde kontrol). Ayrıca dublu serviciu başlıklarında Romence harf yok ("alama", "doua iesiri", "anti-inghet"), RB-RA11 / RZ-RA11 aynı adla iki ürün ("Robinet dublu serviciu 1") → malzeme farkı başlığa ("alamă" / "ECO alamă-zinc"). | emmar | kayıt | ☐ |
+| T13 (19.12) | ambalajshop Urban pizza: "Albă" varyantı düz beyaz değil, Urban baskılı → ürün açıklamasına "carton alb cu imprimeu Urban" netliği (müşteri "cutii pizza albe" = baskısız sanıyor, iade/yanlış beklenti riski) | ambalajshop | kayıt | ☐ |
+
 ## Onay bekletilen (kural nedeniyle yazılmadı, uygulama açılınca sırayla)
 - 08.12 Ferroshop "Racorduri flexibile pentru apă" (site-duzeltmeleri 07.12 metni hazır)
 - 08.12 Ferroshop "Robineți apă" alt kategori (82 ürün) — metin taslağı serp-notlari 08.12

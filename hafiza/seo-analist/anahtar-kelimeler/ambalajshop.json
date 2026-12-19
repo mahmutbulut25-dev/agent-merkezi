@@ -2628,8 +2628,8 @@
 "caserole termice": {
 "kelime": "caserole termice",
 "ilk": "2026-11-28",
-"son": "2026-12-01",
-"gorulme": 4,
+"son": "2026-12-19",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -2848,8 +2848,8 @@
 "caserole termice ieftine": {
 "kelime": "caserole termice ieftine",
 "ilk": "2026-11-28",
-"son": "2026-12-01",
-"gorulme": 4,
+"son": "2026-12-19",
+"gorulme": 5,
 "niyet": [
 "satin_alma",
 "bilgi"
@@ -3961,8 +3961,8 @@
 "pahare carton 8 oz": {
 "kelime": "pahare carton 8 oz",
 "ilk": "2026-12-06",
-"son": "2026-12-13",
-"gorulme": 5,
+"son": "2026-12-19",
+"gorulme": 6,
 "niyet": [
 "genel"
 ],
@@ -5618,8 +5618,8 @@
 "pahare carton cafea 8 oz": {
 "kelime": "pahare carton cafea 8 oz",
 "ilk": "2026-12-16",
-"son": "2026-12-16",
-"gorulme": 1,
+"son": "2026-12-19",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -6183,6 +6183,171 @@
 "gorulme": 1,
 "niyet": [
 "genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii pizza 32 cm": {
+"kelime": "cutii pizza 32 cm",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii pizza albe": {
+"kelime": "cutii pizza albe",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole termice cu capac": {
+"kelime": "caserole termice cu capac",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole termice inox": {
+"kelime": "caserole termice inox",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole termice emag": {
+"kelime": "caserole termice emag",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole termice dedeman": {
+"kelime": "caserole termice dedeman",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole termice copii": {
+"kelime": "caserole termice copii",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole termice heinner": {
+"kelime": "caserole termice heinner",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole termice jumbo": {
+"kelime": "caserole termice jumbo",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole termice electrice": {
+"kelime": "caserole termice electrice",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole termice decathlon": {
+"kelime": "caserole termice decathlon",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole termice pentru mancare": {
+"kelime": "caserole termice pentru mancare",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole termice pentru copii": {
+"kelime": "caserole termice pentru copii",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole termice pentru scoala": {
+"kelime": "caserole termice pentru scoala",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole termice pentru gratar": {
+"kelime": "caserole termice pentru gratar",
+"ilk": "2026-12-19",
+"son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"bilgi"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
