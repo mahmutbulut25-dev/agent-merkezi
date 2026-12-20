@@ -50,3 +50,4 @@
 2026-12-18 19:30 | ambalajshop 403 187ms ssl:43 cf-koruma | emmar 403 166ms ssl:80 cf-koruma | ferroshop 200 1520ms ssl:42
 2026-12-19 07:30 | ambalajshop 403 160ms ssl:42 cf-koruma | emmar 403 80ms ssl:79 cf-koruma | ferroshop 200 1426ms ssl:42
 2026-12-20 07:30 | ambalajshop 403 229ms ssl:41 cf-koruma | emmar 403 123ms ssl:78 cf-koruma | ferroshop 200 1615ms ssl:41
+2026-12-20 19:30 | ambalajshop 403 194ms ssl:41 cf-koruma | emmar 403 175ms ssl:78 cf-koruma | ferroshop 200 1696ms ssl:40
