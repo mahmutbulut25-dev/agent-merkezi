@@ -104,3 +104,4 @@ bağlantıyı form_input + "End space BackSpace" ile blog/ürün URL'sine çevir
 resize_window bugün de pencereyi küçültmedi → ekran görüntüsü yolu gereksiz. Pizza ürün sayfalarının çoğu pinlendi; kalan halloween-alba (mXSRC, sezon dışı)
 ve happy (8E3ye, tek boş fotoğrafı kullanıldı). Tort pillar (WP 20.12) pinlendi. cutie-tort-alba-inalta (4WgOv) tek fotoğrafında pasta var → kullanma.
 | 2026-12-20 | 🎬 Cum sigilezi caserolele pentru livrare? Folie Eco Termosudabilă AmbalajShop.ro | https://ambalajshop.ro/urun/folie-eco-termosudabila-hard-pentru-ambalare-profesionala-NUJlu | Shorts videosu (video pin, AI etiketli) | Take-away |
+| 2026-12-20 | 🎬 Cum ambalezi pâinea pentru clienți? AmbalajShop.ro | https://ambalajshop.ro/urun/pungi-cu-fereastra-din-hartie-kraft-100-buc-ZByQl | Shorts videosu (video pin, AI etiketli) | Ghiduri HoReCa |
