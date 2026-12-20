@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-20 08:31",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "brifing",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 14,
+  "rapor": "🟢 Her şey yolunda. Onay bekleyen iş yok, sistem durdurulmamış.\n\nSorunlar\n• Kritik sorun yok. Dün 3 taslak \"bu konu zaten yayında\" diye reddedildi (SEO'dan 2, Blog Yazarı'ndan 1). Sistem bunları kendisi yakaladı, yayına çıkmadı.\n• Rakip Takip: 5 rakipte (Snick, Evopack, Romstal, La Habibi, BraziPremium) tarama hâlâ 0 sayfa dönüyor, bu yüzden bu rakipler izlenemiyor. Bir sonraki tarama Salı 07:30.\n• Emmar: Pexal borunun başlığında \"100 m\" yazıyor ama fiyat 5,89 lei, yani büyük olasılıkla metre fiyatı. SEO bunu yazılımcı listesine T14 olarak ekledi. Yazılımcı listesine ayrıca T15 eklendi: pizza kâğıdı sitede yanlış kategoride duruyor. Canlı siteye dokunulmadı.\n\nOnay bekleyenler\n• Yok.\n\nDün yapılanlar\n• SEO: Günlük analiz yapıldı. Blog Yazarı: 4 çalışma yapıldı, biri düzeltme gerektirdi.\n• Sosyal Medya: Ferroshop için 1 taslak (Noel hediye poşeti) hazırlandı.\n• Site Sağlığı: Kontroller temiz.\n• Bu sabah (20.12): SEO, AmbalajShop, Emmar ve Ferroshop için 3 Tumblr rehberi yayınladı ve Telegram'a duyurdu. Video Üretici gece 03:00'te shorts-gece iş akışını başlattı.\n\nBugünün planı (Pazar)\n• 08:45 Sosyal Medya: günlük taslaklar\n• 10:00 Blog Yazarı: AmbalajShop yazısı 1\n• 10:30 Blog Yazarı: Emmar yazısı\n• 11:15 Blog Yazarı: Ferroshop yazısı\n• 14:00 Blog Yazarı: AmbalajShop yazısı 2\n• 19:30 Site Sağlığı: akşam kontrolü\n• Rakip Takip bugün çalışmaz (Salı ve Cuma). Dağıtım agent'ı kapalı.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
