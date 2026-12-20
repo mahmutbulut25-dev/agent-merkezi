@@ -105,3 +105,4 @@
 | 2026-12-20 | Ți s-a încurcat furtunul în grădină? \| Furtun gradina 1/2x50m \| Emmar.ro #Shorts | https://emmar.ro/produs/furtun-gradina-12x50m-9080 |  | FB+IG: ✓ 1174436804950416 |
 | 2026-12-20 | Montezi accesorii de baie la client? \| Suport periute dinti Germania \| Emmar.ro #Shorts | https://emmar.ro/produs/suport-periute-dinti-germania-5257 |  | FB+IG: ✓ 1165043696432201 |
 | 2026-12-20 | Cât de caldă e apa din instalație? \| Termometru imersie axial Φ63 cu tija 100mm \| Emmar.ro #Shorts | https://emmar.ro/produs/termometru-imersie-axial-f63-cu-tija-100mm-7687 |  | FB+IG: ✓ 1120397617660331 |
+| 2026-12-20 | Ai de întreținut un boiler? \| Anod magneziu pentru boiler M6/200x18mm \| Emmar.ro #Shorts | https://emmar.ro/produs/anod-magneziu-pentru-boiler-m6200x18mm-9183 |  | https://youtube.com/shorts/UICiYs4yJuo |
