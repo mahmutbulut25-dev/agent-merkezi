@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-20 10:06",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 309,
+  "rapor": "Editörün işaretlediği iki taslağı düzelttim. Bash izni verilmediği için JSON'ların geçerliliğini çalıştırıp doğrulayamadım. Yalnızca metin parçalarını değiştirdim, bu yüzden bozulma riski düşük.\n\n**Blogger – planșă / platformă (`ambalajshop-blogger-plansa-tort-sau-platforma.json`)**\n- \"17 variante (16 dimensiuni)\" ifadesini kataloga uygun \"16 variante (15 dimensiuni)\" yaptım. Tablodaki 5+3+3+4 = 15 ölçü ile uyumlu.\n- Kutu uyum tablosunda 32 × 32 planșă için önerilen kutuyu 35 × 45 × 16'dan 33 × 33 × 16'ya çevirdim. Not şimdi \"intră la limită: 1 cm în total, 0,5 cm pe lateral\" diyor.\n- Aynı 1 cm payın geçtiği diğer iki cümleyi (\"cel puțin 1 cm … pe fiecare latură\") \"toplamda en az 1 cm, ideal olarak her kenarda 1 cm\" biçimine getirdim. Böylece 33 × 33 satırı metinle çelişmiyor.\n\n**WordPress – tort kutuları ana rehberi (`ambalajshop-wordpress-ghid-complet-cutii-tort-v2.json`)**\n- Editörün notu bu dosya için yarım kesilmişti. Gördüğüm çelişkiyi düzelttim: \"Exemplu: tort de 26 cm\" bölümü 28 × 28 kutuyu \"prea strâmtă\" diye eliyordu. Ø26 tablo satırı ise aynı kutuyu \"marjă mică\" diyerek kabul ediyor.\n- Örneği 1–2 cm kuralıyla uyumlu yaptım: en az 28 cm, rahat ölçü 30 cm. 28 × 28 kutu sınırda sayılıyor, 30 × 30 uygun. Bu hâliyle tablo satırı ve SSS (\"cel puțin 28–30 cm\") ile aynı şeyi söylüyor.\n- Editörün notunun kesilen kısmında başka bir madde olabilir. Onu göremedim, bu yüzden dosyayı yalnızca yukarıdaki çelişki için düzelttim.\n\nFiyat ve mağaza linki yok, AmbalajShop.ro düz metin olarak duruyor. Diğer dosyalara dokunmadım.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · WordPress · ANA REHBER 2/5 PASTANE: tort ve pasta kutuları rehberi (v2, düzeltilmiş) → WordPress.com (ambalajshop): yayınlandı https://horecalazi.wordpress.com/2026/12/20/ghid-complet-cutii-pentru-tort-si-prajituri-marimi-cutii-inalte-planse-si-discuri/ · Telegram'a duyuruldu https://t.me/ambalajshop_ro/35"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": [
+    "AmbalajShop · Blogger · PASTANE destek: planșă de tort 3 mm sau platformă 1,2 cm → patrona sorulmadı, duzeltilecek/ klasörüne kondu"
+  ]
+}
