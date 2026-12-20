@@ -49,10 +49,11 @@ def _sitemap_tara(baslangic: str, sinir: int) -> list[str]:
             kok = ET.fromstring(requests.get(s, timeout=30, headers={"User-Agent": UA}).content)
         except Exception:  # noqa: BLE001
             continue
+        indeks = kok.tag.lower().endswith("sitemapindex")  # dizin ise altındakiler sitemap'tir (uzantıya bakma)
         for loc in kok.iter():
             if loc.tag.endswith("loc") and loc.text:
                 u = loc.text.strip()
-                (kuyruk if u.endswith(".xml") else urller).append(u)
+                (kuyruk if indeks or u.endswith(".xml") else urller).append(u)
     return urller
 
 
