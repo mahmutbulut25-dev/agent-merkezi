@@ -94,3 +94,12 @@ kraft fotoğrafı WO09IR9OCypMHqRP1OCm henüz kullanılmadı. Tripod (kkhEI) fot
 resize_window pencereyi küçültmedi (görüntü alanı 1394×637 kaldı) → tripod pini yapılamadı; ürün pini olarak gelecek haftanın (pastane) ürünü seçildi.
 | 2026-12-20 | 🎬 Ai nevoie de hârtie pentru shaorma? Hârtie Kraft cu PE pentru Shaworma AmbalajShop.ro | https://ambalajshop.ro/urun/hartie-kraft-cu-pe-pentru-shaorma-30x40-cm-LJbyM | Shorts videosu (video pin, AI etiketli) | Take-away |
 | 2026-12-20 | 🎬 Ai prăjituri mici de livrat? AmbalajShop.ro | https://ambalajshop.ro/urun/caserola-neagra-pentru-prajituri-cu-capac-120120-mm-h45-mm-MXdDh | Shorts videosu (video pin, AI etiketli) | Cofetării |
+| 2026-12-20 | Hârtie pentru pizza: ce mărime alegi și ce înseamnă PP, cerată sau LWC? | https://sfaturideambalare.tumblr.com/post/836494518460235776 | cutie-pizza-urban-25-cm-alba-...-6v7si galeri fotoğrafı (boş kapalı kraft "PIZZA" kutu, WO09IR9OCypMHqRP1OCm; Siteden kaydet'e doğrudan görsel URL'si girildi, AI kapalı) | Cutii pizza |
+| 2026-12-20 | Ce cutie de tort alegi? Ghid complet: mărimi, cutii înalte, planșe și discuri | https://horecalazi.wordpress.com/2026/12/20/ghid-complet-cutii-pentru-tort-si-prajituri-marimi-cutii-inalte-planse-si-discuri/ | cutii-tort-aurii-25-buc-x-25-cm-t64FZ ürün fotoğrafı (boş kapalı altın mânerli tort kutusu, lmxiXZbKwfAEuns3ocsz; doğrudan görsel URL'si, AI kapalı) | Cofetării |
+| 2026-12-20 | Ambalezi prăjituri mici sau dulciuri? Cutii fluture din carton plastifiat, 9,5 cm | https://ambalajshop.ro/urun/cutii-fluture-albe-pentru-prajituri-BGxpR | aynı sayfa (ürün fotoğrafı, boş kapalı beyaz fluture kutu, f3hHy2fsukASnGJQYyz6; doğrudan görsel URL'si, AI kapalı) | Cofetării |
+
+Not (20.12.2026): EN KOLAY YOL — "URL'den kaydet" alanına ürün sayfası yerine doğrudan görsel URL'sini
+(https://ambalajshop.ro/storage/products/....webp) yaz: Pinterest sadece o görseli listeler (yatay/galeri görselleri dahil). Sonra hedef
+bağlantıyı form_input + "End space BackSpace" ile blog/ürün URL'sine çevir. Görsel URL'leri ürün sayfasındaki img src'lerinden alınır.
+resize_window bugün de pencereyi küçültmedi → ekran görüntüsü yolu gereksiz. Pizza ürün sayfalarının çoğu pinlendi; kalan halloween-alba (mXSRC, sezon dışı)
+ve happy (8E3ye, tek boş fotoğrafı kullanıldı). Tort pillar (WP 20.12) pinlendi. cutie-tort-alba-inalta (4WgOv) tek fotoğrafında pasta var → kullanma.
