@@ -14,3 +14,11 @@ Bilgi sadece katalog/feed ve hafiza/marka-baglam.md'den; fiyat yok.
 - cutii tort (1K): 20.12'de ana rehber yayınlandı; zirve Eylül/Kasım → yeni tort yazısı Ağustos'a kadar bekler
 
 ## 3) Pizza (Trends: Haziran + Aralık zirvesi) — pizza-kume.md sırası devam eder
+
+## 4) Semrush 20.12 — rakiplerin trafik aldığı bilgi konuları (semrush/2026-12-20-rakip-analizi.md)
+- Simbolurile de reciclare de pe ambalaje (PET 1, PP 5, PS 6…) — Evamar bu yazıyla 4 kelimede trafik alıyor
+- Cum deschizi o gogoșerie / pizzerie / cafenea: lista de ambalaje necesare (Evamar "gogoserie" 880)
+- Metoda FIFO în bucătăria profesională și depozitarea ambalajelor
+- Caserole plastic: PP vs PET vs PS, care merg la microunde (evamar #2, ambalajmarket #7)
+- Pahare din plastic: mărimi în ml, PP vs PET, pentru ce băutură (evamar #1)
+- Platou cu capac: câte persoane, ce mărime (e-ambalaj #1) · Bețe frigărui: lungimi și utilizări (batiatus/e-ambalaj #5)
