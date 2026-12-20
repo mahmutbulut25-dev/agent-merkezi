@@ -119,3 +119,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-20 | REDDEDİLDİ: Ambalajın içinde yiyecek | https://ambalajshop.ro/urun/folie-alimentara-pvc-galbena-30-cm-R1p9d | | |
 | 2026-12-20 | REDDEDİLDİ: Romence kanca bozuk | https://ambalajshop.ro/urun/folie-aluminiu-profesionala-30x1000-cm-grosime-12-microni-VfN6Z | | |
 | 2026-12-20 | REDDEDİLDİ: Başlık/filigran üst üste, hayalet yazı | https://ambalajshop.ro/urun/folie-stretch-30-mm-alba-pentru-pastrare-alimente-6EFbP | | |
+| 2026-12-20 | Ai nevoie de hârtie pentru shaorma? \| Hârtie Kraft cu PE pentru Shaworma \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/hartie-kraft-cu-pe-pentru-shaorma-30x40-cm-LJbyM |  | https://youtube.com/shorts/Yewerti6j1Q |
