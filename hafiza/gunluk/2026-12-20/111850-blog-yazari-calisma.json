@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-20 11:18",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 156,
+  "rapor": "⚠️ FerroShop WordPress beteală yazısı yayınlanmaya uygun değil, ama onay dosyasını silemedim.\n\n- Bekçi doğru söylüyor. Aynı konu 19 Aralık'ta \"Beteală pentru brad: câți metri îți trebuie…\" başlığıyla Tumblr'da yayınlandı (mici-idei-de-decor, post 835261135490105344). Aynı konuyu WordPress'te yeniden yazmak tekrar içerik olur ve SEO'ya zarar verir. Kelime ekleyerek ya da düzenleyerek düzelmez, yazı silinmeli.\n- Bash bu oturumda \"don't ask\" modunda reddedildi. Bu yüzden `calisma/cikti/onaylar/ferroshop-wordpress-beteala-brad.json` ile taslak `.html` dosyası hâlâ yerinde duruyor.\n- Yapabildiğim tek şeyi yaptım: `yazilanlar.jsonl` kaydını \"İPTAL: konu zaten yayında, tekrar içerik, yayınlanmamalı, dosyalar silinecek\" olarak işaretledim.\n- Çalıştırıcının bu onay dosyasını reddetmesi gerekir. Reddetmezse manuel silinmesi lazım.\n- Yeni FerroShop yazısı yazmadım, çünkü bu tur sadece o dosyanın düzeltilmesi istenmişti. WordPress için 20 Aralık'ta yeni bir konu gerekiyorsa bir sonraki normal çalışmada yazılır.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [
+    "ferroshop-wordpress-beteala-brad.json: aynı konu bu markada zaten yayında (https://mici-idei-de-decor.tumblr.com/post/835261135490105344); tekrar yazı SEO'ya zarar verir"
+  ],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: ferroshop-wordpress-beteala-brad.json: aynı konu bu markada zaten yayında (https://mici-idei-de-decor.tumblr.com/post/835261135490105344); tekrar yazı SEO'ya zarar verir"
+  ],
+  "gorsel": []
+}
