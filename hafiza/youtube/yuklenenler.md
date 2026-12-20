@@ -123,3 +123,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-20 | Ai prăjituri mici de livrat? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/caserola-neagra-pentru-prajituri-cu-capac-120120-mm-h45-mm-MXdDh |  | https://youtube.com/shorts/0ovpWFdXinE |
 | 2026-12-20 | Cum sigilezi caserolele pentru livrare? \| Folie Eco Termosudabilă \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/folie-eco-termosudabila-hard-pentru-ambalare-profesionala-NUJlu |  | https://youtube.com/shorts/jspVFgA1wJ0 |
 | 2026-12-20 | Cum ambalezi pâinea pentru clienți? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/pungi-cu-fereastra-din-hartie-kraft-100-buc-ZByQl |  | https://youtube.com/shorts/oyyUYxq15nk |
+| 2026-12-20 | Cum împachetezi mâncarea pentru livrare? \| Caserola Aluminiu 187l \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/caserola-din-aluminiu-187l-pentru-productie-horeca-l8I8P |  | https://youtube.com/shorts/FOMWEW2Q9rQ |
