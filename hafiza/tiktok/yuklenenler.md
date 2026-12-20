@@ -57,3 +57,4 @@
 | 2026-12-20 | Ai nevoie de hârtie pentru shaorma? \| Hârtie Kraft cu PE pentru Shaworma \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/hartie-kraft-cu-pe-pentru-shaorma-30x40-cm-LJbyM | https://youtube.com/shorts/Yewerti6j1Q |
 | 2026-12-20 | Ai prăjituri mici de livrat? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/caserola-neagra-pentru-prajituri-cu-capac-120120-mm-h45-mm-MXdDh | https://youtube.com/shorts/0ovpWFdXinE |
 | 2026-12-20 | Cum sigilezi caserolele pentru livrare? \| Folie Eco Termosudabilă \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/folie-eco-termosudabila-hard-pentru-ambalare-profesionala-NUJlu | https://youtube.com/shorts/jspVFgA1wJ0 |
+| 2026-12-20 | Cum ambalezi pâinea pentru clienți? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/pungi-cu-fereastra-din-hartie-kraft-100-buc-ZByQl | https://youtube.com/shorts/oyyUYxq15nk |
