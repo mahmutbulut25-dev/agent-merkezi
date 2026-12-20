@@ -92,3 +92,4 @@ Not (19.12.2026): cluj (QwGER) ve 3-model alba-natur (2lV9T) ürün sayfaları a
 Happy (8E3ye) ikinci fotoğrafı (qSJIqYsW…) kutuda pizza gösteriyor → kullanma (ambalaj boş kuralı). Urban albă/natur (6v7si) galerisinin
 kraft fotoğrafı WO09IR9OCypMHqRP1OCm henüz kullanılmadı. Tripod (kkhEI) fotoğrafı Siteden kaydet'te listelenmiyor (küçük) ve bugün
 resize_window pencereyi küçültmedi (görüntü alanı 1394×637 kaldı) → tripod pini yapılamadı; ürün pini olarak gelecek haftanın (pastane) ürünü seçildi.
+| 2026-12-20 | 🎬 Ai nevoie de hârtie pentru shaorma? Hârtie Kraft cu PE pentru Shaworma AmbalajShop.ro | https://ambalajshop.ro/urun/hartie-kraft-cu-pe-pentru-shaorma-30x40-cm-LJbyM | Shorts videosu (video pin, AI etiketli) | Take-away |
