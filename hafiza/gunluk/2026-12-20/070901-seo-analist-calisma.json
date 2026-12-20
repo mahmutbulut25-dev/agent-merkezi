@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-20 07:09",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 305,
+  "rapor": "SEO 20.12: Bugün 63 yeni arama kelimesi geldi. İçinde Romanya'da hiç sayfası olmayan 2 boşluk bulduk, üç blogda Tumblr rehberi hazırladım. Veri hatası yok.\n\n⚠️ Emmar'da fiyat birimi belirsiz. Pexal borunun başlığında \"100 m\" yazıyor ama fiyatı 5,89 lei. Bu büyük olasılıkla metre fiyatı. Müşteri \"100 metresi bu fiyata\" sanabilir. Yazılımcı listesine T14 olarak eklendi.\n\nAmbalajShop (pizza haftası):\n- \"hartie pizza\" (pizza kutusuna konan kâğıt) aramasında Romanya'dan tek sonuç yok, sadece yabancı toptancılar çıkıyor. Bizde 30×30 cm, 1000'li koli var. Rehber yazıldı.\n- Bu ürün sitede yanlış kategoride (\"Cutii\") duruyor; yazılımcı listesine T15 olarak eklendi.\n- Ambalaj 101 rehber merkezinin konu ağacı kuruldu: 150 konu, 6 küme. Blog Yazarı sırayla yazacak; önce pizza, sonra kaseroller ve bardaklar.\n\nEmmar:\n- \"teava pexal\" (çok katmanlı tesisat borusu) için 35 yeni arama geldi. Arama sonuçlarında sadece Hornbach ve Dedeman ürün sayfaları var, Romence rehber yok.\n- \"Ce este țeava pexal\" (pexal boru nedir) rehberi yazıldı: PPR ile farkı ve gereken bağlantı parçaları anlatılıyor.\n\nFerroshop:\n- \"topper tort\" (pasta süsü çubuğu) aramaları için rehber yazıldı; katalogda 12 model var.\n- Kişiye özel ve çizgi film karakterli aramalar telif nedeniyle atlandı.\n\nBugünün 3 işi:\n1. Agent (Tumblr): 3 rehber yayın sırasına kondu (marka başına 1).\n2. Blog Yazarı: Ambalaj 101'in ilk konuları (pizza kutusu ölçüleri ve pizza kâğıdı).\n3. Yazılımcı: T14 ve T15 kayda girdi; canlı siteye dokunulmadı.\n\nYarın pazartesi: Search Console haftalık okuması ve bu haftanın en değerli 5 kelimelik saldırı listesi. Yarının arama tohumları yazıldı (plastik bardak, tek kullanımlık tabak, pexal bağlantı parçaları, Revelion balonları).",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop Tumblr rehberi: 'hârtie pentru pizza' (hartie pizza / cerată / LWC) — Romence sonuç yok, boşluk kelime (20.12). Ambalaj 101 #28-#29. Fiyat yok, mağaza linki yok. → Tumblr (ambalajshop): yayınlandı https://sfaturideambalare.tumblr.com/post/836494518460235776 · Telegram'a duyuruldu https://t.me/ambalajshop_ro/34",
+    "Emmar Tumblr rehberi: 'ce este țeava pexal' + pexal vs PPR + fitinguri — 35 yeni öneri (20.12), SERP'te sadece Hornbach/Dedeman ürün sayfaları, Romence rehber yok. Fiyat yok (fiyat birimi belirsiz, T14), mağaza linki yok. → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/836494519881072640 · Telegram'a duyuruldu https://t.me/emmar_ro/27",
+    "Ferroshop Tumblr rehberi: 'topper tort' (15 yeni öneri, 20.12) — 12 model katalogda. Kişiye özel/karakter-marka adlı sorgular yok sayıldı. Fiyat yok, mağaza linki yok. → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/836494521083789312 · Telegram'a duyuruldu https://t.me/ferroshop_ro/32"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}

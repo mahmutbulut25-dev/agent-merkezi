@@ -236,3 +236,13 @@ Kazanmak için: H45/H80 seçim tablosu + "capac inclus" + kullanım rehberi (Tum
 Görülen: ~%95 Hornbach (racorduri pentru mașina de spălat S19103 + colțar cu bilă și filtru 1/2×3/4, combi Schell 1/2×3/8×3/4, obertain cu rozetă), 1 eMAG. Fiyatlar görüldü, doğrulanmadı. Rehber yok; Hornbach başlıklarında "robinet mașină de spălat" kullanım kelimesi BAŞTA.
 Bizde: colțar 1/2×3/4 ceramic + FE varyant + combinat 1/2×3/8×3/4; başlıklarda kullanım kelimesi yok.
 Kazanmak için: kullanım kelimesi başlıkta (T10) + "simplu vs combinat" rehberi (Tumblr 18.12; Blogger brief 09.12 açık).
+
+## 2026-12-20 — "teava pexal ce este pret 16 20 26" (emmar)
+Görülen: Hornbach ürün sayfaları (pex-al 16 ve 20 colac 100 m, teu, cot), Dedeman (Firat 16×2 izolată ≈5,75 lei/m görüldü, doğrulanmadı; Purmo PE-X), eMAG kategori, yabancı (prom.ua, aio.lv). Romence "ce este țeava pexal" / pexal vs PPR rehberi YOK.
+Bizde: multistrat PEX-AL-PEX 20 ve 26 mm (16 mm țeavă YOK) + geniş fiting ailesi (eurocon, distribuitoare 2–5 căi, robinet fluture, calibrator, conector PPR/pexal). Fiyat birimi belirsiz (T14).
+Kazanmak için: bilgi rehberi + fiting seçim listesi (Tumblr 20.12); sonra PPR rehberleriyle iç bağ (pexal↔PPR geçiş). Ürün sayfası savaşı Hornbach'la zor; kazanma yolu bilgi sorusu.
+
+## 2026-12-20 — "hartie pizza 30x30 pret bax" (ambalajshop, PIZZA haftası)
+Görülen: tamamen yabancı — tingstad.se (pizza paper 30×30 greaseproof, 1000'li), huhtamaki, pakowanko.pl, droppe; tek Romen sonuç ilgisiz (Hornbach pizza tahtası). Romence satıcı/rehber YOK.
+Bizde: Hârtie cu PP pentru pizza 30 × 30 cm, 1000 buc/bax (kategori yanlış "Cutii", T15).
+Kazanmak için: tek Romen sayfa olmak yeterli → rehber (Tumblr 20.12) + Ambalaj 101 #28/#29 + cutii pizza rehberinden iç bağ.

@@ -1072,8 +1072,8 @@
 "pret cutii pizza": {
 "kelime": "pret cutii pizza",
 "ilk": "2026-11-25",
-"son": "2026-12-06",
-"gorulme": 9,
+"son": "2026-12-20",
+"gorulme": 10,
 "niyet": [
 "satin_alma"
 ],
@@ -2606,8 +2606,8 @@
 "caserole unica folosinta": {
 "kelime": "caserole unica folosinta",
 "ilk": "2026-11-28",
-"son": "2026-12-08",
-"gorulme": 8,
+"son": "2026-12-20",
+"gorulme": 9,
 "niyet": [
 "genel"
 ],
@@ -2860,8 +2860,8 @@
 "caserole unica folosinta ieftine": {
 "kelime": "caserole unica folosinta ieftine",
 "ilk": "2026-11-28",
-"son": "2026-12-08",
-"gorulme": 8,
+"son": "2026-12-20",
+"gorulme": 9,
 "niyet": [
 "satin_alma"
 ],
@@ -3003,8 +3003,8 @@
 "unde gasesc caserole unica folosinta": {
 "kelime": "unde gasesc caserole unica folosinta",
 "ilk": "2026-11-29",
-"son": "2026-12-08",
-"gorulme": 6,
+"son": "2026-12-20",
+"gorulme": 7,
 "niyet": [
 "genel"
 ],
@@ -3499,8 +3499,8 @@
 "cutii pizza": {
 "kelime": "cutii pizza",
 "ilk": "2026-12-03",
-"son": "2026-12-06",
-"gorulme": 4,
+"son": "2026-12-20",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3510,19 +3510,19 @@
 "cutii pizza personalizate": {
 "kelime": "cutii pizza personalizate",
 "ilk": "2026-12-03",
-"son": "2026-12-12",
-"gorulme": 6,
+"son": "2026-12-20",
+"gorulme": 7,
 "niyet": [
 "ozel"
 ],
-"urun_eslesmesi": "tam",
-"urunumuz_var": true
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
 },
 "cutii pizza metro": {
 "kelime": "cutii pizza metro",
 "ilk": "2026-12-03",
-"son": "2026-12-06",
-"gorulme": 4,
+"son": "2026-12-20",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3532,8 +3532,8 @@
 "cutii pizza selgros": {
 "kelime": "cutii pizza selgros",
 "ilk": "2026-12-03",
-"son": "2026-12-06",
-"gorulme": 4,
+"son": "2026-12-20",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3554,8 +3554,8 @@
 "cutii pizza 32x32": {
 "kelime": "cutii pizza 32x32",
 "ilk": "2026-12-03",
-"son": "2026-12-14",
-"gorulme": 5,
+"son": "2026-12-20",
+"gorulme": 6,
 "niyet": [
 "genel"
 ],
@@ -3565,8 +3565,8 @@
 "cutii pizza 33x33": {
 "kelime": "cutii pizza 33x33",
 "ilk": "2026-12-03",
-"son": "2026-12-06",
-"gorulme": 4,
+"son": "2026-12-20",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3576,8 +3576,8 @@
 "cutii pizza 60x40": {
 "kelime": "cutii pizza 60x40",
 "ilk": "2026-12-03",
-"son": "2026-12-06",
-"gorulme": 4,
+"son": "2026-12-20",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3587,8 +3587,8 @@
 "cutii pizza ieftine": {
 "kelime": "cutii pizza ieftine",
 "ilk": "2026-12-03",
-"son": "2026-12-06",
-"gorulme": 4,
+"son": "2026-12-20",
+"gorulme": 5,
 "niyet": [
 "satin_alma"
 ],
@@ -3609,8 +3609,8 @@
 "cutii pentru pizza": {
 "kelime": "cutii pentru pizza",
 "ilk": "2026-12-03",
-"son": "2026-12-06",
-"gorulme": 4,
+"son": "2026-12-20",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3620,8 +3620,8 @@
 "cutii pentru pizza chisinau": {
 "kelime": "cutii pentru pizza chisinau",
 "ilk": "2026-12-03",
-"son": "2026-12-06",
-"gorulme": 4,
+"son": "2026-12-20",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3642,8 +3642,8 @@
 "cutii de pizza personalizate cu logo": {
 "kelime": "cutii de pizza personalizate cu logo",
 "ilk": "2026-12-04",
-"son": "2026-12-12",
-"gorulme": 5,
+"son": "2026-12-20",
+"gorulme": 6,
 "niyet": [
 "ozel"
 ],
@@ -3752,8 +3752,8 @@
 "caserole unica folosinta kaufland": {
 "kelime": "caserole unica folosinta kaufland",
 "ilk": "2026-12-05",
-"son": "2026-12-08",
-"gorulme": 4,
+"son": "2026-12-20",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3763,8 +3763,8 @@
 "caserole unica folosinta jumbo": {
 "kelime": "caserole unica folosinta jumbo",
 "ilk": "2026-12-05",
-"son": "2026-12-08",
-"gorulme": 4,
+"son": "2026-12-20",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3774,8 +3774,8 @@
 "caserole unica folosinta carrefour": {
 "kelime": "caserole unica folosinta carrefour",
 "ilk": "2026-12-05",
-"son": "2026-12-08",
-"gorulme": 4,
+"son": "2026-12-20",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3785,8 +3785,8 @@
 "caserole unica folosinta auchan": {
 "kelime": "caserole unica folosinta auchan",
 "ilk": "2026-12-05",
-"son": "2026-12-08",
-"gorulme": 4,
+"son": "2026-12-20",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3796,8 +3796,8 @@
 "caserole unica folosinta dedeman": {
 "kelime": "caserole unica folosinta dedeman",
 "ilk": "2026-12-05",
-"son": "2026-12-08",
-"gorulme": 4,
+"son": "2026-12-20",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3807,8 +3807,8 @@
 "caserole unica folosinta metro": {
 "kelime": "caserole unica folosinta metro",
 "ilk": "2026-12-05",
-"son": "2026-12-08",
-"gorulme": 4,
+"son": "2026-12-20",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3818,8 +3818,8 @@
 "caserole unica folosinta selgros": {
 "kelime": "caserole unica folosinta selgros",
 "ilk": "2026-12-05",
-"son": "2026-12-08",
-"gorulme": 4,
+"son": "2026-12-20",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3829,8 +3829,8 @@
 "caserole unica folosinta cu capac": {
 "kelime": "caserole unica folosinta cu capac",
 "ilk": "2026-12-05",
-"son": "2026-12-07",
-"gorulme": 3,
+"son": "2026-12-20",
+"gorulme": 4,
 "niyet": [
 "genel"
 ],
@@ -3840,8 +3840,8 @@
 "caserole unica folosinta pret": {
 "kelime": "caserole unica folosinta pret",
 "ilk": "2026-12-05",
-"son": "2026-12-08",
-"gorulme": 4,
+"son": "2026-12-20",
+"gorulme": 5,
 "niyet": [
 "satin_alma"
 ],
@@ -3851,8 +3851,8 @@
 "caserole unica folosinta pentru prajituri": {
 "kelime": "caserole unica folosinta pentru prajituri",
 "ilk": "2026-12-05",
-"son": "2026-12-08",
-"gorulme": 4,
+"son": "2026-12-20",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3862,8 +3862,8 @@
 "caserole unica folosinta pentru ciorba": {
 "kelime": "caserole unica folosinta pentru ciorba",
 "ilk": "2026-12-05",
-"son": "2026-12-08",
-"gorulme": 4,
+"son": "2026-12-20",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -4859,8 +4859,8 @@
 "hartie pizza": {
 "kelime": "hartie pizza",
 "ilk": "2026-12-13",
-"son": "2026-12-13",
-"gorulme": 1,
+"son": "2026-12-20",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -4870,8 +4870,8 @@
 "hartie cerata pizza": {
 "kelime": "hartie cerata pizza",
 "ilk": "2026-12-13",
-"son": "2026-12-13",
-"gorulme": 1,
+"son": "2026-12-20",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -4881,8 +4881,8 @@
 "hartie cutii pizza": {
 "kelime": "hartie cutii pizza",
 "ilk": "2026-12-13",
-"son": "2026-12-13",
-"gorulme": 1,
+"son": "2026-12-20",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -4892,8 +4892,8 @@
 "hartie lwc pizza": {
 "kelime": "hartie lwc pizza",
 "ilk": "2026-12-13",
-"son": "2026-12-13",
-"gorulme": 1,
+"son": "2026-12-20",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -4903,8 +4903,8 @@
 "hartie pentru pizza": {
 "kelime": "hartie pentru pizza",
 "ilk": "2026-12-13",
-"son": "2026-12-13",
-"gorulme": 1,
+"son": "2026-12-20",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -6348,6 +6348,149 @@
 "gorulme": 1,
 "niyet": [
 "bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutie pizza": {
+"kelime": "cutie pizza",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutie pizza metro": {
+"kelime": "cutie pizza metro",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutie pizza 32x32": {
+"kelime": "cutie pizza 32x32",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutie pizza personalizata": {
+"kelime": "cutie pizza personalizata",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutie pizza 40x40": {
+"kelime": "cutie pizza 40x40",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutie pizza 50 cm": {
+"kelime": "cutie pizza 50 cm",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutie pizza scuter": {
+"kelime": "cutie pizza scuter",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutie pizza dreptunghiulara": {
+"kelime": "cutie pizza dreptunghiulara",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutie pizza alba": {
+"kelime": "cutie pizza alba",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutie pizza mica": {
+"kelime": "cutie pizza mica",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutie pizza pret": {
+"kelime": "cutie pizza pret",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutie pentru pizza": {
+"kelime": "cutie pentru pizza",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii pentru aluat pizza": {
+"kelime": "cutii pentru aluat pizza",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"genel"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false

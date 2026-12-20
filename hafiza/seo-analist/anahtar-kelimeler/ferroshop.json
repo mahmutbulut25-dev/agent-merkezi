@@ -3907,8 +3907,8 @@
 "decoratiuni masa revelion": {
 "kelime": "decoratiuni masa revelion",
 "ilk": "2026-12-13",
-"son": "2026-12-13",
-"gorulme": 1,
+"son": "2026-12-20",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -6092,6 +6092,171 @@
 "kelime": "lumanari pentru aniversare",
 "ilk": "2026-12-19",
 "son": "2026-12-19",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni pentru masa de revelion": {
+"kelime": "decoratiuni pentru masa de revelion",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"articole petrecere adulti": {
+"kelime": "articole petrecere adulti",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"topper tort": {
+"kelime": "topper tort",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"topper tort personalizat": {
+"kelime": "topper tort personalizat",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"topper tort jumbo": {
+"kelime": "topper tort jumbo",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"topper tort personalizat cu nume": {
+"kelime": "topper tort personalizat cu nume",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"topper tort copii": {
+"kelime": "topper tort copii",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"topper tort kpop": {
+"kelime": "topper tort kpop",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"topper tort spiderman": {
+"kelime": "topper tort spiderman",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"topper tort katseye": {
+"kelime": "topper tort katseye",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"topper tort fotbal": {
+"kelime": "topper tort fotbal",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"topper tort la multi ani": {
+"kelime": "topper tort la multi ani",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"topper pentru tort": {
+"kelime": "topper pentru tort",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"topper pentru tort personalizat": {
+"kelime": "topper pentru tort personalizat",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"topper cu nume pentru tort": {
+"kelime": "topper cu nume pentru tort",
+"ilk": "2026-12-20",
+"son": "2026-12-20",
 "gorulme": 1,
 "niyet": [
 "genel"

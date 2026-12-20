@@ -1,27 +1,31 @@
 {
   "aciklama": "SEO Uzmanı'nın yarın için önerdiği arama önerisi tohumları. 12.12.2026'dan beri araclar/seo_anahtar.py bu dosyayı OKUYOR: marka listesi en önde taranır (yazıldıktan sonra 3 gün geçerli), 'kullanma' listesi taranmaz. Her gün 'yazildi' tarihini güncelle. 11.12'den beri: emmar = tesisat/hırdavat, ferroshop = Noel/hediye/parti.",
-  "tarih_icin": "2026-12-20",
-  "yazildi": "2026-12-19",
+  "tarih_icin": "2026-12-21",
+  "yazildi": "2026-12-20",
   "ambalajshop": [
-    "cutie pizza",
-    "cutii pentru pizza",
-    "caserole unica folosinta",
-    "hartie pizza"
+    "pahare plastic",
+    "farfurii unica folosinta",
+    "casoleta",
+    "pungi hartie"
   ],
   "emmar": [
-    "baterie bucatarie",
-    "fitinguri ppr 32",
-    "robinet gradina",
-    "teava pexal"
+    "teava multistrat",
+    "distribuitor pexal",
+    "racord flexibil",
+    "sifon chiuveta"
   ],
   "ferroshop": [
-    "decoratiuni revelion masa",
-    "coifuri revelion",
-    "articole petrecere adulti",
-    "topper tort"
+    "baloane happy new year",
+    "lumanari tort",
+    "farfurii petrecere",
+    "confetti"
   ],
   "kullanma": {
     "ambalajshop": [
+      "cutie pizza",
+      "cutii pentru pizza",
+      "caserole unica folosinta",
+      "hartie pizza",
       "cutii pizza 32 cm",
       "cutii pizza albe",
       "caserole termice",
@@ -40,6 +44,10 @@
       "cutii tort"
     ],
     "emmar": [
+      "teava pexal",
+      "robinet gradina",
+      "baterie bucatarie",
+      "fitinguri ppr 32",
       "robinet dublu serviciu",
       "racord apometru",
       "fitinguri ppr 25",
@@ -54,6 +62,10 @@
       "teava ppr"
     ],
     "ferroshop": [
+      "topper tort",
+      "decoratiuni revelion masa",
+      "coifuri revelion",
+      "articole petrecere adulti",
       "articole petrecere",
       "baloane heliu",
       "lumanari aniversare",
@@ -70,8 +82,8 @@
     ]
   },
   "neden": {
-    "ambalajshop": "19.12 'caserole termice' = tüketici sefer tası (15/15) → kullanma; pizza ölçü tohumları doygun → PIZZA haftası için genel 'cutie pizza' (140) + 'cutii pentru pizza' + aksesuar 'hartie pizza'; CASEROLE haftasına hazırlık 'caserole unica folosinta' (1.300)",
-    "emmar": "19.12 dublu serviciu (11) + racord apometru (6) işlendi; baterie bucatarie sadece 1 döndü → tekrar; PPR 32 tekrar (sadece 2 döndü); bahçe musluğu + pexal",
-    "ferroshop": "19.12 articole petrecere / heliu / lumanari aniversare çoğu mağaza+şehir gürültüsü (68); Revelion'a 12 gün → masa süsü + şampanya bardağı; topper tort katalogda var"
+    "ambalajshop": "20.12 pizza genel tohumları 13 yeni (çoğu ölçü/mağaza adı, doygun) + hartie pizza işlendi → PIZZA haftası kapanıyor; Semrush hacimli ambalaj boşlukları: pahare din plastic 1.600, farfurii unica folosinta 720, casoleta 720, pungi hartie 1.600 (Ambalaj 101 K1-K3 konuları için talep)",
+    "emmar": "20.12 teava pexal (20 öneri) + robinet gradina (17) işlendi; baterie bucatarie ve ppr 32 iki kez az döndü → kullanma; pexal kümesini fitinglerle derinleştir (multistrat, distribuitor) + flexibil/sifon",
+    "ferroshop": "20.12 topper tort işlendi; coifuri revelion 0 öneri → kullanma; Revelion'a 11 gün → baloane happy new year; doğum günü kalıcı talep → lumanari tort, farfurii petrecere, confetti (katalog eşleşmesi yarın doğrulanacak)"
   }
 }
