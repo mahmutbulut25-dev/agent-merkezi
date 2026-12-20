@@ -150,3 +150,7 @@
 | 2026-12-19 | ambalajshop | https://youtube.com/shorts/wnlMtbZx7V0 | ✓ 1589966156484198 | ✓ 18055855061817645 |
 | 2026-12-19 | ambalajshop | https://youtube.com/shorts/Bp78KqlyAEc | ✓ 1064435403336193 | ✓ 17956460067349285 |
 | 2026-12-19 | ambalajshop | https://youtube.com/shorts/XLmk8GMEM5k | ✓ 4497968687120576 | ✓ 18133465810880167 |
+| 2026-12-20 | emmar | emmar:https://emmar.ro/produs/anod-magneziu-pentru-boiler-m6200x18mm-9183:2026-12-20 | ✓ 1202072972174534 | ✓ 18461138905125406 |
+| 2026-12-20 | emmar | emmar:https://emmar.ro/produs/furtun-gradina-12x50m-9080:2026-12-20 | ✓ 1174436804950416 | ✓ 17896065927460591 |
+| 2026-12-20 | emmar | emmar:https://emmar.ro/produs/suport-periute-dinti-germania-5257:2026-12-20 | ✓ 1165043696432201 | ✓ 18121712774239146 |
+| 2026-12-20 | emmar | emmar:https://emmar.ro/produs/termometru-imersie-axial-f63-cu-tija-100mm-7687:2026-12-20 | ✓ 1120397617660331 | ✓ 18351300085280525 |

@@ -101,3 +101,7 @@
 | 2026-12-19 | Caloriferul nu se mai încălzește bine? \| Set accesorii radiator 7 piese #Shorts | https://emmar.ro/produs/set-accesorii-radiator-7-piese-3282 |  | https://youtube.com/shorts/jELAljBuH2w |
 | 2026-12-19 | Ai apă cu sedimente în instalație? \| Filtru cu autocuratare 1 #Shorts | https://emmar.ro/produs/filtru-cu-autocuratare-1-3124 |  | https://youtube.com/shorts/cVcDL8dAXCs |
 | 2026-12-19 | Ți se încurcă furtunul de grădină? #Shorts | https://emmar.ro/produs/set-tambur-cu-furtun-10m-si-pulverizator-8-moduri-plus-8722 |  | https://youtube.com/shorts/gr-X1OKbegg |
+| 2026-12-20 | Ai de întreținut un boiler? \| Anod magneziu pentru boiler M6/200x18mm \| Emmar.ro #Shorts | https://emmar.ro/produs/anod-magneziu-pentru-boiler-m6200x18mm-9183 |  | FB+IG: ✓ 1202072972174534 |
+| 2026-12-20 | Ți s-a încurcat furtunul în grădină? \| Furtun gradina 1/2x50m \| Emmar.ro #Shorts | https://emmar.ro/produs/furtun-gradina-12x50m-9080 |  | FB+IG: ✓ 1174436804950416 |
+| 2026-12-20 | Montezi accesorii de baie la client? \| Suport periute dinti Germania \| Emmar.ro #Shorts | https://emmar.ro/produs/suport-periute-dinti-germania-5257 |  | FB+IG: ✓ 1165043696432201 |
+| 2026-12-20 | Cât de caldă e apa din instalație? \| Termometru imersie axial Φ63 cu tija 100mm \| Emmar.ro #Shorts | https://emmar.ro/produs/termometru-imersie-axial-f63-cu-tija-100mm-7687 |  | FB+IG: ✓ 1120397617660331 |
