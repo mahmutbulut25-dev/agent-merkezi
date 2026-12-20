@@ -55,3 +55,4 @@
 | 2026-12-19 | Cum servești băuturile reci la cafenea? \| Pahar PET Transparent 10 OZ #Shorts | https://ambalajshop.ro/urun/pahar-pet-transparent-10-oz-300-ml-o95-mm-50-bucset-zkns0 | https://youtube.com/shorts/Bp78KqlyAEc |
 | 2026-12-19 | Tortul tău are contur neregulat? \| Folie Acetofan pentru Cofetărie #Shorts | https://ambalajshop.ro/urun/folie-acetofan-h60-mm-x-10-m-FBVT7 | https://youtube.com/shorts/XLmk8GMEM5k |
 | 2026-12-20 | Ai nevoie de hârtie pentru shaorma? \| Hârtie Kraft cu PE pentru Shaworma \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/hartie-kraft-cu-pe-pentru-shaorma-30x40-cm-LJbyM | https://youtube.com/shorts/Yewerti6j1Q |
+| 2026-12-20 | Ai prăjituri mici de livrat? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/caserola-neagra-pentru-prajituri-cu-capac-120120-mm-h45-mm-MXdDh | https://youtube.com/shorts/0ovpWFdXinE |
