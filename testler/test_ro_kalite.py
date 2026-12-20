@@ -33,3 +33,18 @@ def test_trends_mevsim():
     m = tt.mevsim(seri)
     assert m["zirve_aylar"][0] == "Aralık" and m["ay_endeksi"][11] == 100
     assert tt.mevsim([(bas, 0)]) is None
+
+
+def test_rakip_sitemap_robots(monkeypatch):
+    import rakip_takip as rt
+
+    class R:
+        def __init__(self, t): self.text = t; self.content = t.encode()
+
+    sayfalar = {
+        "https://x.ro/robots.txt": "User-agent: *\nSitemap : https://www.x.ro/1_index_sitemap.xml\n",
+        "https://www.x.ro/1_index_sitemap.xml": '<sitemapindex><sitemap><loc>https://www.x.ro/p.xml</loc></sitemap></sitemapindex>',
+        "https://www.x.ro/p.xml": '<urlset><url><loc>https://www.x.ro/a</loc></url><url><loc>https://www.x.ro/b</loc></url></urlset>',
+    }
+    monkeypatch.setattr(rt.requests, "get", lambda u, **k: R(sayfalar.get(u, "yok")))
+    assert rt.sitemap_urlleri("https://x.ro") == ["https://www.x.ro/a", "https://www.x.ro/b"]

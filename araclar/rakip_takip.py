@@ -20,9 +20,26 @@ UA = "Mozilla/5.0 (compatible; AgentMerkezi/1.0)"
 HAF = o.HAFIZA / "rakip-takip"
 
 
-def sitemap_urlleri(site: str, sinir: int = 5000) -> list[str]:
+def sitemap_adresleri(site: str) -> list[str]:
+    """Sitemap adresi her sitede /sitemap.xml değil (20.12.2026 teşhisi: PrestaShop → /1_index_sitemap.xml,
+    Romstal → /sitemap-index.xml, www. yönlendirmesi). Önce robots.txt'deki "Sitemap:" satırları, sonra yaygın yollar."""
+    kok = site.rstrip("/")
+    bulunan = []
+    try:
+        r = requests.get(kok + "/robots.txt", timeout=20, headers={"User-Agent": UA})
+        for satir in r.text.splitlines():
+            m = re.match(r"\s*sitemap\s*:\s*(\S+)", satir, re.I)
+            if m and m.group(1).startswith("http"):
+                bulunan.append(m.group(1).strip())
+    except Exception:  # noqa: BLE001
+        pass
+    return bulunan + [kok + y for y in ("/sitemap.xml", "/sitemap_index.xml", "/sitemap-index.xml", "/1_index_sitemap.xml")
+                      if kok + y not in bulunan]
+
+
+def _sitemap_tara(baslangic: str, sinir: int) -> list[str]:
     import xml.etree.ElementTree as ET
-    urller, kuyruk, gorulen = [], [site.rstrip("/") + "/sitemap.xml"], set()
+    urller, kuyruk, gorulen = [], [baslangic], set()
     while kuyruk and len(urller) < sinir and len(gorulen) < 15:
         s = kuyruk.pop(0)
         if s in gorulen:
@@ -37,6 +54,15 @@ def sitemap_urlleri(site: str, sinir: int = 5000) -> list[str]:
                 u = loc.text.strip()
                 (kuyruk if u.endswith(".xml") else urller).append(u)
     return urller
+
+
+def sitemap_urlleri(site: str, sinir: int = 5000) -> list[str]:
+    """Aday sitemap adreslerini sırayla dener; sayfa dönen ilk adayda durur (en fazla 3 deneme, rakibi yormaz)."""
+    for aday in sitemap_adresleri(site)[:3]:
+        u = _sitemap_tara(aday, sinir)
+        if u:
+            return u
+    return []
 
 
 def dosya_adi(ad: str) -> str:
