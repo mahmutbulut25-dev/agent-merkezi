@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-20 08:45",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 6,
+  "rapor": "Bugün pazar olduğu için hiçbir markanın paylaşım günü değil, bu yüzden taslak hazırlamadım.\n\n- AmbalajShop ve Emmar yalnızca pazartesi–cuma, FerroShop pazartesi–cumartesi paylaşım yapıyor (`config/markalar.json`).\n- `duzeltilecek/` klasörü yok, yani düzeltilecek eski taslak da yok.\n- Onay dosyası yazılmadı. Bir sonraki paylaşım günü pazartesi.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
