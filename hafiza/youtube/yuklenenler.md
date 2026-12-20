@@ -111,3 +111,11 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-19 | REDDEDİLDİ: Lavazza logosu görünüyor | https://ambalajshop.ro/urun/pahar-din-carton-coffe-6-oz-50-buc-xtq2Q | | |
 | 2026-12-19 | REDDEDİLDİ: Lavazza logosu görünüyor | https://ambalajshop.ro/urun/pahar-din-carton-coffe-7-oz-50-buc-KiwIX | | |
 | 2026-12-19 | REDDEDİLDİ: Lavazza logosu görünüyor | https://ambalajshop.ro/urun/pahar-din-carton-coffe-12-oz-50-buc-h8aLD | | |
+| 2026-12-20 | REDDEDİLDİ: Yazı yüze biniyor, hayalet yazı | https://ambalajshop.ro/urun/caserola-neagra-cu-capac-120120-mm-h80-mm-3cgVR | | |
+| 2026-12-20 | REDDEDİLDİ: Ambalajın içinde yiyecek | https://ambalajshop.ro/urun/plicuri-kraft-pentru-cartofi-prajiti-200x150-mm-2eN54 | | |
+| 2026-12-20 | REDDEDİLDİ: Konu bütünlüğü zayıf (tava buruşmaz) | https://ambalajshop.ro/urun/hartie-tava-alba-30x40-cm-36wCJ | | |
+| 2026-12-20 | REDDEDİLDİ: İlk karede yazı artefaktı | https://ambalajshop.ro/urun/caserola-pp-neagra-burger-chips-cu-capac-10-buc-6SvCz | | |
+| 2026-12-20 | REDDEDİLDİ: Yanıltıcı vaat (bölmesiz kap) | https://ambalajshop.ro/urun/caserola-pp-rectangulara-neagra-500-ml-cu-capac-Y7kIC | | |
+| 2026-12-20 | REDDEDİLDİ: Ambalajın içinde yiyecek | https://ambalajshop.ro/urun/folie-alimentara-pvc-galbena-30-cm-R1p9d | | |
+| 2026-12-20 | REDDEDİLDİ: Romence kanca bozuk | https://ambalajshop.ro/urun/folie-aluminiu-profesionala-30x1000-cm-grosime-12-microni-VfN6Z | | |
+| 2026-12-20 | REDDEDİLDİ: Başlık/filigran üst üste, hayalet yazı | https://ambalajshop.ro/urun/folie-stretch-30-mm-alba-pentru-pastrare-alimente-6EFbP | | |
