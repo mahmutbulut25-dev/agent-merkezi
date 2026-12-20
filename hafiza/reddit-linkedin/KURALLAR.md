@@ -15,6 +15,14 @@ Patron: "canlı insanlara bulaşmadan internet mecrasında herşeyi yapabilirsin
 - Günde 1 sayfa gönderisi (kişisel profilden değil). Link: ilgili ambalajshop.ro kategori/ürün sayfası veya blog rehberi (her gün 1 link serbest).
 - Ayda 2 kez uzun yazı (makale) — haftanın ana rehberinin özeti.
 
+## LinkedIn — Emmar.ro ve FerroShop.ro sayfaları (20.12.2026 açıldı, patron onayı)
+- Emmar.ro: linkedin.com/company/emmar-ro (yönetici: /company/145624445/admin/) — tesisat, hırdavat, el aletleri, bahçe.
+- FerroShop.ro: linkedin.com/company/ferroshop-ro (yönetici: /company/145636205/admin/) — Noel, hediye, parti, ev.
+- Tempo DENGELİ: her sayfaya günde 1 gönderi (AmbalajShop dahil toplam 3). Kurallar AmbalajShop ile aynı: sadece şirket sayfası
+  olarak paylaş ("<Marka> olarak paylaşılıyor" görünmeli), kişisel profil ASLA; bilgi sadece o markanın feed/katalog verisinden ve
+  hafiza/marka-baglam.md'den; marka karıştırma (Emmar=tesisat, FerroShop=Noel/hediye — 11.12 takası).
+- Link: o markanın sitesindeki ilgili kategori/ürün sayfası veya o markanın blog rehberi.
+
 ## Görsel
 - LinkedIn gönderisine mümkünse infografik ekle (1080×1350, Inter yazı tipi, yeşil/turuncu marka renkleri, logo sol üstte, altta yeşil şerit "AmbalajShop.ro"). Örnek üretici: gorseller/info_cutii_pizza.py. Ölçü/bilgi sadece depodaki verilerden. Alt metin (ALT) mutlaka Romence yazılır.
 - Görsel yükleme: medya düzenleyici iframe içinde; sayfaya geçici bir input[type=file] ekleyip file_upload ile yükle, change olayında dosyayı iframe'deki girişe aktar.
