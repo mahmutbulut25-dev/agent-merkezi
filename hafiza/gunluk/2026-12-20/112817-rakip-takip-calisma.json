@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-20 11:28",
+  "agent": "rakip-takip",
+  "tur": "calisma",
+  "gorev": "rakip-raporu",
+  "kaynak": "manuel",
+  "basarili": true,
+  "sure_sn": 24,
+  "rapor": "⚠️ Önemli rakip hamlesi yok. 2 rakipte tarama hâlâ çalışmıyor.\n\n- Tarama: Evopack ve Romstal 0 sayfa döndü. Snick (5535) ve La Habibi (2999) ilk kez çalıştı, bu yüzden bugün karşılaştırma yok.\n- Wepack: yeni \"pahare albe PP\" sayfası eklendi. Yaklaşık 18 sayfa veya görsel kalktı (temizlik ürünleri, burger kâğıdı, biyobozunur rulo poşet). Bazıları yeniden adlandırma olabilir. Satıştan kalktıkları doğrulanamadı.\n- Evamar: yeni blog yazısı \"cofetărie de sărbători, premium vitrin ambalajı\". Yaklaşık 95 \"/en/\" blog sayfası kalktı. Bu muhtemelen dil yolu değişikliği, doğrulanamadı.\n- ProfiPacking: izlenen sayfa sayısı 5'e düştü. Bunlar sitemap dosyaları, yani tarama kaynaklı görünüyor. Gerçek bir değişiklik sayılmaz.\n- BraziPremium (Ferroshop rakibi): Noel ağacı ürünleri değişti. Pino Luxury, Alaska ve Vienna eklendi. Franklin, Helsinki ve Licurici kalktı. Sezon sonu rotasyonu.\n- Sanito: Oti 120L çöp torbası dahil 8 kalkan var, çoğu görsel. Sanitino: 3 yeni indirim sayfası, 4 kalkan.\n- Sofipex, Batiatus ve e-ambalaj.ro'da değişiklik yok.\n- Önerilen karşılık: AmbalajShop için tek konu var, o da Evamar'ın sezonluk pasta ambalajı içeriği. Mevcut kampanyalarda bu içeriğin bir karşılığı olup olmadığına bakılabilir.\n\nGözlemleri `hafiza/rakip-takip/notlar.md` dosyasına ekledim.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
