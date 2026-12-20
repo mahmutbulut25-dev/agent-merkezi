@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19",
+ "guncelleme": "2026-12-20",
  "kaynak": "Google Trends, Romanya, son 5 yıl",
  "kelimeler": {
   "cutii pizza": {
@@ -9,22 +9,22 @@
     0,
     0,
     0,
+    52,
+    0,
+    83,
     0,
     100,
     0,
-    0,
-    0,
-    0,
-    0,
-    44
+    65,
+    27
    ],
    "zirve_aylar": [
-    "Haziran",
-    "Aralık"
+    "Eylül",
+    "Temmuz"
    ],
-   "dip_ay": "Kasım",
+   "dip_ay": "Ekim",
    "son8_hafta_degisim_yuzde": null,
-   "son_deger": 18
+   "son_deger": 0
   },
   "cutii burger": {
    "marka": "ambalajshop",
@@ -33,74 +33,74 @@
   "caserole unica folosinta": {
    "marka": "ambalajshop",
    "ay_endeksi": [
-    0,
     100,
-    23,
-    52,
-    31,
+    37,
+    78,
+    34,
+    36,
     0,
+    40,
     0,
+    39,
+    28,
     0,
-    0,
-    0,
-    2,
-    32
+    60
    ],
    "zirve_aylar": [
-    "Şubat",
-    "Nisan"
+    "Ocak",
+    "Mart"
    ],
-   "dip_ay": "Ekim",
+   "dip_ay": "Kasım",
    "son8_hafta_degisim_yuzde": null,
-   "son_deger": 47
+   "son_deger": 0
   },
   "pahare carton": {
    "marka": "ambalajshop",
    "ay_endeksi": [
-    78,
-    62,
+    71,
+    86,
     100,
-    47,
-    79,
-    34,
-    35,
+    45,
+    70,
     37,
-    19,
-    55,
-    65,
-    37
+    23,
+    22,
+    61,
+    48,
+    28,
+    26
    ],
    "zirve_aylar": [
     "Mart",
-    "Mayıs"
+    "Şubat"
    ],
-   "dip_ay": "Eylül",
-   "son8_hafta_degisim_yuzde": -29,
-   "son_deger": 37
+   "dip_ay": "Ağustos",
+   "son8_hafta_degisim_yuzde": -55,
+   "son_deger": 0
   },
   "pungi hartie": {
    "marka": "ambalajshop",
    "ay_endeksi": [
-    80,
-    85,
+    79,
     84,
-    66,
-    94,
-    75,
-    53,
-    63,
+    90,
+    64,
+    92,
+    65,
     62,
-    75,
+    62,
+    68,
+    91,
     100,
-    68
+    86
    ],
    "zirve_aylar": [
     "Kasım",
     "Mayıs"
    ],
-   "dip_ay": "Temmuz",
-   "son8_hafta_degisim_yuzde": 38,
-   "son_deger": 57
+   "dip_ay": "Ağustos",
+   "son8_hafta_degisim_yuzde": -49,
+   "son_deger": 0
   },
   "ambalaje unica folosinta": {
    "marka": "ambalajshop",
@@ -111,6 +111,22 @@
    "veri": "yetersiz arama hacmi"
   },
   "tacamuri unica folosinta": {
+   "marka": "ambalajshop",
+   "veri": "yetersiz arama hacmi"
+  },
+  "cutii pizza personalizate": {
+   "marka": "ambalajshop",
+   "veri": "yetersiz arama hacmi"
+  },
+  "pungi cu logo": {
+   "marka": "ambalajshop",
+   "veri": "yetersiz arama hacmi"
+  },
+  "ambalaje cofetarie": {
+   "marka": "ambalajshop",
+   "veri": "yetersiz arama hacmi"
+  },
+  "caserole aluminiu": {
    "marka": "ambalajshop",
    "ay_endeksi": [
     0,
@@ -134,45 +150,29 @@
    "son8_hafta_degisim_yuzde": null,
    "son_deger": 0
   },
-  "cutii pizza personalizate": {
-   "marka": "ambalajshop",
-   "veri": "yetersiz arama hacmi"
-  },
-  "pungi cu logo": {
-   "marka": "ambalajshop",
-   "veri": "yetersiz arama hacmi"
-  },
-  "ambalaje cofetarie": {
-   "marka": "ambalajshop",
-   "veri": "yetersiz arama hacmi"
-  },
-  "caserole aluminiu": {
-   "marka": "ambalajshop",
-   "veri": "yetersiz arama hacmi"
-  },
   "cutii tort": {
    "marka": "ambalajshop",
    "ay_endeksi": [
-    75,
-    66,
-    21,
-    8,
-    13,
-    18,
+    79,
+    58,
+    19,
     0,
-    21,
-    76,
-    72,
+    12,
+    7,
+    17,
+    29,
+    86,
+    28,
     100,
-    23
+    27
    ],
    "zirve_aylar": [
     "Kasım",
     "Eylül"
    ],
-   "dip_ay": "Temmuz",
-   "son8_hafta_degisim_yuzde": -4,
-   "son_deger": 32
+   "dip_ay": "Nisan",
+   "son8_hafta_degisim_yuzde": -39,
+   "son_deger": 0
   },
   "cutii cartofi prajiti": {
    "marka": "ambalajshop",
@@ -205,50 +205,50 @@
   "folie stretch": {
    "marka": "ambalajshop",
    "ay_endeksi": [
-    20,
-    55,
-    98,
-    21,
-    100,
-    37,
+    9,
     25,
-    35,
+    100,
+    32,
+    63,
+    38,
+    42,
+    19,
+    53,
     23,
-    40,
-    37,
-    93
+    62,
+    56
    ],
    "zirve_aylar": [
-    "Mayıs",
-    "Mart"
+    "Mart",
+    "Mayıs"
    ],
    "dip_ay": "Ocak",
-   "son8_hafta_degisim_yuzde": -22,
-   "son_deger": 30
+   "son8_hafta_degisim_yuzde": null,
+   "son_deger": 0
   },
   "robinet": {
    "marka": "emmar",
    "ay_endeksi": [
-    82,
-    79,
+    83,
+    80,
     87,
     88,
     88,
-    83,
-    82,
     84,
+    83,
+    85,
     94,
     100,
     97,
-    79
+    80
    ],
    "zirve_aylar": [
     "Ekim",
     "Kasım"
    ],
    "dip_ay": "Aralık",
-   "son8_hafta_degisim_yuzde": -5,
-   "son_deger": 76
+   "son8_hafta_degisim_yuzde": -6,
+   "son_deger": 79
   },
   "baterie sanitara": {
    "marka": "emmar",
@@ -277,50 +277,50 @@
   "fitinguri": {
    "marka": "emmar",
    "ay_endeksi": [
-    80,
-    90,
-    74,
+    73,
+    83,
+    77,
     76,
     100,
-    82,
-    98,
-    78,
-    76,
-    81,
+    88,
     89,
+    77,
+    75,
+    76,
+    90,
     45
    ],
    "zirve_aylar": [
     "Mayıs",
-    "Temmuz"
+    "Kasım"
    ],
    "dip_ay": "Aralık",
-   "son8_hafta_degisim_yuzde": -8,
-   "son_deger": 28
+   "son8_hafta_degisim_yuzde": 18,
+   "son_deger": 0
   },
   "teava ppr": {
    "marka": "emmar",
    "ay_endeksi": [
-    85,
-    92,
+    84,
+    95,
     100,
     97,
-    98,
+    100,
+    88,
     86,
-    84,
-    87,
-    99,
-    90,
-    85,
-    71
+    89,
+    97,
+    96,
+    88,
+    72
    ],
    "zirve_aylar": [
     "Mart",
-    "Eylül"
+    "Mayıs"
    ],
    "dip_ay": "Aralık",
-   "son8_hafta_degisim_yuzde": -15,
-   "son_deger": 55
+   "son8_hafta_degisim_yuzde": -26,
+   "son_deger": 0
   },
   "silicon": {
    "marka": "emmar",
@@ -328,62 +328,62 @@
     91,
     89,
     95,
-    88,
-    87,
+    89,
+    86,
     97,
     87,
-    90,
-    96,
+    91,
+    95,
     95,
     100,
-    89
+    90
    ],
    "zirve_aylar": [
     "Kasım",
     "Haziran"
    ],
-   "dip_ay": "Temmuz",
-   "son8_hafta_degisim_yuzde": 4,
-   "son_deger": 30
+   "dip_ay": "Mayıs",
+   "son8_hafta_degisim_yuzde": 2,
+   "son_deger": 26
   },
   "spuma poliuretanica": {
    "marka": "emmar",
    "ay_endeksi": [
-    87,
-    77,
-    73,
-    74,
-    77,
+    84,
     75,
-    83,
-    82,
-    93,
+    71,
+    74,
+    75,
+    73,
+    81,
+    80,
+    91,
     100,
-    96,
-    77
+    93,
+    76
    ],
    "zirve_aylar": [
     "Ekim",
     "Kasım"
    ],
    "dip_ay": "Mart",
-   "son8_hafta_degisim_yuzde": 22,
-   "son_deger": 44
+   "son8_hafta_degisim_yuzde": 14,
+   "son_deger": 59
   },
   "pompa apa": {
    "marka": "emmar",
    "ay_endeksi": [
-    68,
-    66,
-    79,
-    82,
+    69,
+    65,
+    78,
+    81,
     87,
     100,
     95,
     81,
-    71,
+    70,
     69,
-    67,
+    66,
     61
    ],
    "zirve_aylar": [
@@ -391,8 +391,8 @@
     "Temmuz"
    ],
    "dip_ay": "Aralık",
-   "son8_hafta_degisim_yuzde": -6,
-   "son_deger": 47
+   "son8_hafta_degisim_yuzde": -4,
+   "son_deger": 48
   },
   "filtru apa": {
    "marka": "emmar",
@@ -402,165 +402,165 @@
     97,
     89,
     85,
-    93,
+    92,
     97,
-    95,
+    96,
     90,
+    87,
     88,
-    89,
-    77
+    79
    ],
    "zirve_aylar": [
     "Ocak",
     "Mart"
    ],
    "dip_ay": "Aralık",
-   "son8_hafta_degisim_yuzde": -9,
-   "son_deger": 53
+   "son8_hafta_degisim_yuzde": -2,
+   "son_deger": 87
   },
   "racorduri": {
    "marka": "emmar",
    "ay_endeksi": [
-    73,
-    73,
-    66,
-    64,
-    45,
-    62,
-    77,
-    86,
+    69,
+    60,
     100,
-    37,
-    95,
-    50
+    53,
+    69,
+    89,
+    60,
+    72,
+    85,
+    69,
+    81,
+    42
    ],
    "zirve_aylar": [
-    "Eylül",
-    "Kasım"
+    "Mart",
+    "Haziran"
    ],
-   "dip_ay": "Ekim",
-   "son8_hafta_degisim_yuzde": 33,
-   "son_deger": 37
+   "dip_ay": "Aralık",
+   "son8_hafta_degisim_yuzde": -38,
+   "son_deger": 0
   },
   "feronerie": {
    "marka": "emmar",
    "ay_endeksi": [
     25,
     100,
-    25,
     24,
-    22,
-    21,
+    24,
     23,
-    26,
+    20,
+    24,
+    25,
+    28,
     29,
     27,
-    27,
-    20
+    21
    ],
    "zirve_aylar": [
     "Şubat",
-    "Eylül"
+    "Ekim"
    ],
-   "dip_ay": "Aralık",
+   "dip_ay": "Haziran",
    "son8_hafta_degisim_yuzde": -7,
-   "son_deger": 3
+   "son_deger": 4
   },
   "suruburi": {
    "marka": "emmar",
    "ay_endeksi": [
-    78,
+    79,
     80,
     94,
-    89,
-    94,
-    89,
-    92,
-    97,
+    90,
+    95,
+    90,
+    93,
+    99,
     100,
     97,
-    94,
-    77
+    95,
+    78
    ],
    "zirve_aylar": [
     "Eylül",
     "Ağustos"
    ],
    "dip_ay": "Aralık",
-   "son8_hafta_degisim_yuzde": -10,
-   "son_deger": 77
+   "son8_hafta_degisim_yuzde": -12,
+   "son_deger": 61
   },
   "dibluri": {
    "marka": "emmar",
    "ay_endeksi": [
     65,
-    66,
-    79,
-    77,
-    82,
+    64,
     80,
-    87,
-    89,
+    78,
+    83,
+    82,
+    88,
+    93,
     100,
-    97,
-    89,
-    64
+    98,
+    90,
+    65
    ],
    "zirve_aylar": [
     "Eylül",
     "Ekim"
    ],
-   "dip_ay": "Aralık",
-   "son8_hafta_degisim_yuzde": -22,
-   "son_deger": 55
+   "dip_ay": "Şubat",
+   "son8_hafta_degisim_yuzde": -25,
+   "son_deger": 45
   },
   "lacat": {
    "marka": "emmar",
    "ay_endeksi": [
+    88,
+    88,
+    97,
+    90,
+    89,
     86,
-    87,
-    94,
-    91,
-    90,
-    87,
-    90,
+    93,
     100,
-    100,
+    99,
+    95,
     89,
-    89,
-    87
+    85
    ],
    "zirve_aylar": [
     "Ağustos",
     "Eylül"
    ],
-   "dip_ay": "Ocak",
-   "son8_hafta_degisim_yuzde": -2,
-   "son_deger": 73
+   "dip_ay": "Aralık",
+   "son8_hafta_degisim_yuzde": 2,
+   "son_deger": 78
   },
   "scule": {
    "marka": "emmar",
    "ay_endeksi": [
-    81,
+    82,
     100,
     81,
-    75,
-    72,
-    65,
-    66,
-    70,
     76,
+    72,
+    66,
+    67,
+    70,
+    77,
     80,
-    81,
-    73
+    82,
+    74
    ],
    "zirve_aylar": [
     "Şubat",
     "Ocak"
    ],
    "dip_ay": "Haziran",
-   "son8_hafta_degisim_yuzde": 2,
-   "son_deger": 26
+   "son8_hafta_degisim_yuzde": 0,
+   "son_deger": 28
   },
   "materiale instalatii sanitare": {
    "marka": "emmar",
@@ -576,19 +576,19 @@
     0,
     0,
     0,
-    0,
+    2,
     7,
-    34,
+    33,
     100,
-    87
+    85
    ],
    "zirve_aylar": [
     "Kasım",
     "Aralık"
    ],
-   "dip_ay": "Ağustos",
-   "son8_hafta_degisim_yuzde": 646,
-   "son_deger": 36
+   "dip_ay": "Temmuz",
+   "son8_hafta_degisim_yuzde": 462,
+   "son_deger": 21
   },
   "globuri craciun": {
    "marka": "ferroshop",
@@ -601,7 +601,7 @@
     0,
     0,
     0,
-    4,
+    5,
     29,
     100,
     83
@@ -611,32 +611,32 @@
     "Aralık"
    ],
    "dip_ay": "Ağustos",
-   "son8_hafta_degisim_yuzde": 837,
-   "son_deger": 53
+   "son8_hafta_degisim_yuzde": 503,
+   "son_deger": 42
   },
   "pungi cadou": {
    "marka": "ferroshop",
    "ay_endeksi": [
-    10,
-    45,
-    20,
-    13,
-    13,
-    17,
+    11,
+    51,
+    22,
     5,
+    21,
+    9,
+    3,
+    8,
+    14,
     6,
-    9,
-    9,
-    100,
+    93,
     100
    ],
    "zirve_aylar": [
-    "Kasım",
-    "Aralık"
+    "Aralık",
+    "Kasım"
    ],
    "dip_ay": "Temmuz",
-   "son8_hafta_degisim_yuzde": null,
-   "son_deger": 97
+   "son8_hafta_degisim_yuzde": 738,
+   "son_deger": 84
   },
   "ambalaje cadou": {
    "marka": "ferroshop",
@@ -660,21 +660,21 @@
    ],
    "dip_ay": "Kasım",
    "son8_hafta_degisim_yuzde": null,
-   "son_deger": 100
+   "son_deger": 0
   },
   "baloane": {
    "marka": "ferroshop",
    "ay_endeksi": [
-    73,
-    71,
-    66,
     72,
+    70,
+    66,
+    71,
     100,
     88,
     80,
     80,
     76,
-    70,
+    69,
     55,
     50
    ],
@@ -683,56 +683,56 @@
     "Haziran"
    ],
    "dip_ay": "Aralık",
-   "son8_hafta_degisim_yuzde": -12,
-   "son_deger": 83
+   "son8_hafta_degisim_yuzde": -14,
+   "son_deger": 26
   },
   "lumanari tort": {
    "marka": "ferroshop",
    "ay_endeksi": [
     100,
-    44,
-    25,
-    15,
-    49,
     37,
-    40,
-    85,
-    61,
-    73,
+    27,
+    29,
+    78,
+    54,
+    33,
+    60,
     68,
-    43
+    10,
+    19,
+    34
    ],
    "zirve_aylar": [
     "Ocak",
-    "Ağustos"
+    "Mayıs"
    ],
-   "dip_ay": "Nisan",
-   "son8_hafta_degisim_yuzde": 27,
-   "son_deger": 30
+   "dip_ay": "Ekim",
+   "son8_hafta_degisim_yuzde": -8,
+   "son_deger": 0
   },
   "decoratiuni petrecere": {
    "marka": "ferroshop",
    "ay_endeksi": [
-    0,
-    0,
-    0,
-    0,
-    100,
-    0,
+    68,
     0,
     0,
     0,
     0,
     0,
-    33
+    77,
+    0,
+    83,
+    0,
+    0,
+    100
    ],
    "zirve_aylar": [
-    "Mayıs",
-    "Aralık"
+    "Aralık",
+    "Eylül"
    ],
    "dip_ay": "Kasım",
    "son8_hafta_degisim_yuzde": null,
-   "son_deger": 17
+   "son_deger": 0
   },
   "instalatie craciun": {
    "marka": "ferroshop",
@@ -745,18 +745,18 @@
     0,
     0,
     0,
-    0,
-    21,
+    2,
+    22,
     100,
-    83
+    81
    ],
    "zirve_aylar": [
     "Kasım",
     "Aralık"
    ],
-   "dip_ay": "Eylül",
-   "son8_hafta_degisim_yuzde": 1562,
-   "son_deger": 53
+   "dip_ay": "Ağustos",
+   "son8_hafta_degisim_yuzde": 664,
+   "son_deger": 41
   },
   "servetele craciun": {
    "marka": "ferroshop",
@@ -771,16 +771,16 @@
     0,
     0,
     0,
-    2,
+    0,
     100
    ],
    "zirve_aylar": [
     "Aralık",
-    "Kasım"
+    "Ocak"
    ],
-   "dip_ay": "Ekim",
+   "dip_ay": "Kasım",
    "son8_hafta_degisim_yuzde": null,
-   "son_deger": 27
+   "son_deger": 0
   }
  },
  "atlanan": []
