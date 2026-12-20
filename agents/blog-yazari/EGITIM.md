@@ -160,4 +160,5 @@ aynı metin değil; sonda site adı düz metin olarak ve imza satırı.
 - Yazmadan önce agents/seo-analist/beceriler/claude-seo/seo-content/SKILL.md ve seo-geo/SKILL.md yöntemine göre kontrol et
   (yapay zekâ alıntılayabilsin: net cevap cümleleri, tablo/listeler, kaynaklı bilgi). Bilgi sadece verilerden ve
   hafiza/marka-baglam.md'den. Ücretli API (DataForSEO) adımlarını atla.
+- AmbalajShop konu ÖNCELİĞİ (patron onayı 20.12): hafiza/seo-analist/sezon-plani.md (sezon + e-ambalaj boşluk kelimeleri).
 - Konu seçerken hafiza/seo-analist/trends/TAKVIM.md'ye bak: zirvesi 4–8 hafta sonra olan konular önce yazılır.

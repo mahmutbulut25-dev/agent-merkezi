@@ -665,6 +665,11 @@ def ciktilari_isle(ad: str, a: dict, kapi, durum) -> dict:
                 # Patron kesin talimatı (13.12.2026): "bana ihtiyaç duymayan ... bütün çalışmalar hatasız eksiksiz
                 # tamamlansın". Otomatik yayınlanamayan taslak patrona GİTMEZ: site işi yazılımcı listesine, diğerleri
                 # agent'ın bir sonraki çalışmada düzelteceği klasöre konur.
+                if "zaten yayında" in " ".join(s["notlar"][-1:]):
+                    # Tekrar konu düzeltmeyle düzelmez (blog-yazari 20.12 raporu): düzeltilecek klasörüne konmaz,
+                    # aksi halde agent her çalışmada silemediği aynı taslakla uğraşır. Taslak atılır, kayıt düşülür.
+                    s["notlar"].append(f"{g.get('baslik') or dosya.stem} → konu zaten yayında, taslak atıldı")
+                    continue
                 hedef = o.HAFIZA / ad / ("yazilimciya" if _site_isi(ad, eylem) else "duzeltilecek")
                 hedef.mkdir(parents=True, exist_ok=True)
                 g["_neden"] = "; ".join(s["notlar"][-1:]) or ozet[:300]
