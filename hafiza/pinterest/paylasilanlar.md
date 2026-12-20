@@ -93,3 +93,4 @@ Happy (8E3ye) ikinci fotoğrafı (qSJIqYsW…) kutuda pizza gösteriyor → kull
 kraft fotoğrafı WO09IR9OCypMHqRP1OCm henüz kullanılmadı. Tripod (kkhEI) fotoğrafı Siteden kaydet'te listelenmiyor (küçük) ve bugün
 resize_window pencereyi küçültmedi (görüntü alanı 1394×637 kaldı) → tripod pini yapılamadı; ürün pini olarak gelecek haftanın (pastane) ürünü seçildi.
 | 2026-12-20 | 🎬 Ai nevoie de hârtie pentru shaorma? Hârtie Kraft cu PE pentru Shaworma AmbalajShop.ro | https://ambalajshop.ro/urun/hartie-kraft-cu-pe-pentru-shaorma-30x40-cm-LJbyM | Shorts videosu (video pin, AI etiketli) | Take-away |
+| 2026-12-20 | 🎬 Ai prăjituri mici de livrat? AmbalajShop.ro | https://ambalajshop.ro/urun/caserola-neagra-pentru-prajituri-cu-capac-120120-mm-h45-mm-MXdDh | Shorts videosu (video pin, AI etiketli) | Cofetării |
