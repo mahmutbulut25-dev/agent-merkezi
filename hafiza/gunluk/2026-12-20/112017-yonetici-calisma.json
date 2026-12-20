@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-20 11:20",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "patron-mesaji",
+  "kaynak": "telegram",
+  "basarili": true,
+  "sure_sn": 8,
+  "rapor": "Yeterli bilgi var; cevap veriyorum.\n\n🟢 Durum iyi. Sistem çalışıyor, durdurulmuş değil, onay bekleyen iş yok.\n\nSon çalışmalar:\n• Site Sağlığı: bütün siteler sağlıklı.\n• SEO Analist (bugün): 63 yeni arama kelimesi geldi. Romanya'da sayfamız olmayan 2 boşluk bulundu. Üç blog için Tumblr rehberi hazırlandı.\n• Sosyal Medya: bugün pazar, hiçbir markanın paylaşım günü değil. Taslak hazırlanmadı, bu normal.\n• Blog Yazarı: FerroShop beteală (brad süsü) yazısı yayına uygun değil. Aynı konu 19 Aralık'ta Tumblr'da yayınlanmıştı. Tekrar çıkmasın diye bekçi durdurdu.\n• Rakip Takip (18.12 raporu): büyük hamle yok. Wepack yaklaşık 100 yeni kutu görseli ekledi.\n• Video Üretici: gece Shorts işi başlatıldı.\n\n⚠️ Dikkat edilecek iki konu:\n• Rakip Takip: 5 rakipte tarama hâlâ çalışmıyor. Bu yüzden o rakiplerde veri eksik.\n• Emmar'da Pexal borunun fiyat birimi belirsiz. Başlıkta \"100 m\", fiyat 5,89 lei. Büyük olasılıkla metre fiyatı. Doğrulanamadığı için fiyat yayına verilmeyecek.\n\nSistemde şu an senden bekleyen iş yok.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
