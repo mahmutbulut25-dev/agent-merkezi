@@ -154,3 +154,4 @@
 | 2026-12-20 | emmar | emmar:https://emmar.ro/produs/furtun-gradina-12x50m-9080:2026-12-20 | ✓ 1174436804950416 | ✓ 17896065927460591 |
 | 2026-12-20 | emmar | emmar:https://emmar.ro/produs/suport-periute-dinti-germania-5257:2026-12-20 | ✓ 1165043696432201 | ✓ 18121712774239146 |
 | 2026-12-20 | emmar | emmar:https://emmar.ro/produs/termometru-imersie-axial-f63-cu-tija-100mm-7687:2026-12-20 | ✓ 1120397617660331 | ✓ 18351300085280525 |
+| 2026-12-20 | ambalajshop | https://youtube.com/shorts/Yewerti6j1Q | ✓ 1201285639328380 | ✓ 18027231974928876 |
