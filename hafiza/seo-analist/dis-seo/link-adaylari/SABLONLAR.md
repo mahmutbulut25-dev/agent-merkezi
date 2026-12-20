@@ -60,3 +60,11 @@ TR: Merhaba, biz AmbalajShop.ro'yuz (NOVAPAK AMBALAJE S.R.L.), HoReCa tek kullan
 ## 8) Yemek/pastacılık bloguna ücretsiz misafir yazı teklifi
 RO: Bună ziua, sunt din echipa AmbalajShop.ro (ambalaje pentru cofetării, patiserii și pizzerii). Vă propunem gratuit un articol practic, original, scris pentru cititorii dumneavoastră — de exemplu „Cum alegi cutia potrivită pentru tort ca să ajungă intact la client” sau „Ambalaje pentru prăjituri vândute la pachet”. Articolul nu este publicitar; ar include un singur link către ambalajshop.ro, acolo unde ajută cititorul. Dacă publicarea presupune vreo taxă, vă mulțumim și renunțăm. Mulțumim!
 TR: Merhaba, AmbalajShop.ro ekibindenim (pastane ve pizzacı ambalajları). Okurlarınız için ücretsiz, özgün ve pratik bir yazı öneriyoruz — örneğin "Pastanın müşteriye sağlam ulaşması için doğru kutu nasıl seçilir". Yazı reklam değildir; okura faydalı olduğu yerde ambalajshop.ro'ya tek bir link içerir. Yayın ücretliyse teşekkür eder, vazgeçeriz.
+
+## 9) Uluslararası ambalaj sektörü rehberleri (packagingonlinedirectory, packaura, mygreendirectory, pack-finder, linkcentre, b2bmap, romanian-supplier) — eklendi 20.12.2026
+Kullan: 3) EN kısa/uzun açıklama. Firma türü: "Distributor / Wholesaler / Online shop" (ASLA "Manufacturer"). Ülke / hizmet bölgesi: sadece "Romania".
+Kategori önerisi (sitede hangisi varsa): Food service packaging / Disposable food packaging / Food containers / Paper bags / Paper cups / Pizza boxes.
+mygreendirectory: sadece sitede gerçekten satılan kâğıt/karton/ahşap ürün grupları (pungi de hârtie, cutii carton, tacâmuri din lemn) listelenir;
+"compostable / biodegradable / recyclable" gibi çevre iddiası SADECE ürün sayfasında yazıyorsa kullanılır, yoksa yazılmaz.
+Zorunlu telefon alanı: telefon DOĞRULANAMADI → o site atlanır (packaura formunda telefon zorunlu → hesapla "claim" yolu denenir; o da isterse atla).
+Logo yüklenecekse sadece AmbalajShop.ro logosu; ürün görseli: ambalaj BOŞ, başka firma logosu YOK.
