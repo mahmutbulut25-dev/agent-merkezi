@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-20 10:33",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 170,
+  "rapor": "⚠️ Emmar racord flexibil taslağını silemedim. Shell izni reddedildi, ben de dosya silmek için başka yol denemedim.\n\n- Sorun: Blogger için hazırladığım \"racord flexibil apă\" yazısının konusu bu markada zaten Tumblr'da yayında (sfatul-instalatorului.tumblr.com/post/834517289718136832). Bekçi bu yüzden reddetti.\n- Çözüm: Konu tekrarı metinle düzelmez. Yazı yeni bilgi eklenerek uzatılsa bile aynı konu kalır ve SEO'ya zarar verir. Doğru adım dosyaları silmek.\n- Silinmesi gerekenler: `calisma/cikti/onaylar/emmar-blogger-racord-flexibil-apa.json` ve `hafiza/blog-yazari/taslaklar/2026-12-20-emmar-blogger-racord-flexibil-apa-lungime-filet-cauciuc-sau-inox.html`.\n- Henüz yapmadığım kayıtlar: `yazilanlar.jsonl`'a \"iptal\" satırı eklemek ve `ogrenilenler.md`'ye \"yazmadan önce `hafiza/dagitim/yayinlar.jsonl`'da konuyu ara\" notunu yazmak. İkisi için de Bash gerekiyor.\n- Sonraki çalışmada: Bash izni verilirse veya çalıştırıcı bu iki dosyayı reddedilmiş sayıp temizlerse sorun kalmaz. Aksi halde bir sonraki çalışmamda aynı temizliği yapacağım ve Emmar için `yayinlar.jsonl`'da olmayan yeni bir Blogger konusu seçeceğim.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [
+    "emmar-blogger-racord-flexibil-apa.json: aynı konu bu markada zaten yayında (https://sfatul-instalatorului.tumblr.com/post/834517289718136832); tekrar yazı SEO'ya zarar verir"
+  ],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: emmar-blogger-racord-flexibil-apa.json: aynı konu bu markada zaten yayında (https://sfatul-instalatorului.tumblr.com/post/834517289718136832); tekrar yazı SEO'ya zarar verir"
+  ],
+  "gorsel": []
+}
