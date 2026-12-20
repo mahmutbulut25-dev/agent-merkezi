@@ -30,3 +30,17 @@ pahare carton 480 · cutii carton ieftine 2.400 · folie stretch 1.900 · hartie
 ## Emmar / FerroShop
 emmar.ro AS 2, 18 kelime, trafik ~0; 654 alan adından 3,4 milyon bağlantı (site çapı/spam şüphesi).
 ferroshop.ro 11 kelime, trafik ~4, bağlantı yok (yeni site).
+
+## Günlük değişim
+### 20.12.2026 (Semrush; Position Tracking ilk gün, rakip sıraları henüz yok)
+- Hedef kelimeler — biz (PT canlı 20.12 / OR veritabanı 19.12) | e-ambalaj (OR 19.12):
+  ambalaj 31 / 17 | 1-2 (+ AI Overview) · cutii pizza 28 / 10 | SF (Image pack) · cutii tort 40 / — | SF (Image pack) ·
+  cutie tort 38 / 31 | 16-17 · pungi hartie yok / yok | 2 · pungi de hartie yok / yok | 2 · caserole unica folosinta yok / yok | 2 ·
+  tavite cozonac yok / yok | KAYBETTİ (19.12, -112 trafik) · bete frigarui yok | SF · boluri supa yok | 4 · platou cu capac yok | 1 ·
+  pahare bere yok | 2 · ambalaje cofetarie 55 / — | 1 · caserole plastic 42 / 38 | 26.
+- Dünden bugüne: bizde 1 yeni kelime (servetele verzi 32). e-ambalaj 19 değişim: "tavite cozonac" ve "manusi de unica folosinta" kayıp;
+  pungi hartie en gros 8→4. e-ambalaj ana sayfa trafiği +521, kâğıt poşet sayfaları +172/+97.
+- Rakip sayfa düşüşleri: profipacking /cutii-pentru-tort-si-prajituri -876 trafik (hâlâ 681, "cutii tort" 1.), /pungi-de-vidat -503.
+- Backlink yeni/kaybedilen: bugün alınmadı (blok 4-5 sırada).
+- Yeni boşluk kelimeleri (KMT): caserola termica 2,9K, caserole termice 1,9K, platouri aperitive 12,1K (çoğu yemek niyetli),
+  platouri prajituri 590, platouri unica folosinta 210, pungi hartie personalizate 320, pahare carton personalizate 140, cutii pizza personalizate 140 (KD 3).

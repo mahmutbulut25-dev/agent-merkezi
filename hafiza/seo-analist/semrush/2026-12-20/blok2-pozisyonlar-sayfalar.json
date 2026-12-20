@@ -1,0 +1,4878 @@
+{
+"kaynak": "Semrush RO masaüstü, 20.12.2026",
+"pozisyonlar_e-ambalaj": [
+{
+"kelime": "ambalaj",
+"niyet": "N",
+"sira": "SF:AI Overview",
+"trafik": "1.1K",
+"hacim": "9.9K",
+"KD": "24",
+"url": "/"
+},
+{
+"kelime": "e ambalaj",
+"niyet": "N",
+"sira": "1",
+"trafik": "1K",
+"hacim": "1.3K",
+"KD": "27",
+"url": "/"
+},
+{
+"kelime": "ambalaj",
+"niyet": "N",
+"sira": "2",
+"trafik": "693",
+"hacim": "9.9K",
+"KD": "24",
+"url": "/"
+},
+{
+"kelime": "pungi hartie",
+"niyet": "C",
+"sira": "SF:Image pack",
+"trafik": "188",
+"hacim": "1.6K",
+"KD": "12",
+"url": "/produs/sacose-din-hartie-kraft-alb/"
+},
+{
+"kelime": "caserole unica folosinta",
+"niyet": "n/a",
+"sira": "2",
+"trafik": "117",
+"hacim": "1.3K",
+"KD": "7",
+"url": "/categorie-produs/caserole/"
+},
+{
+"kelime": "pungi de hartie",
+"niyet": "I",
+"sira": "2",
+"trafik": "114",
+"hacim": "880",
+"KD": "7",
+"url": "/categorie-produs/sacose-si-pungi-hartie/"
+},
+{
+"kelime": "ambalaje cofetarie",
+"niyet": "I",
+"sira": "1",
+"trafik": "112",
+"hacim": "140",
+"KD": "14",
+"url": "/categorie-produs/ambalaje-cofetarii/"
+},
+{
+"kelime": "pungi hartie",
+"niyet": "C",
+"sira": "2",
+"trafik": "112",
+"hacim": "1.6K",
+"KD": "12",
+"url": "/categorie-produs/sacose-si-pungi-hartie/"
+},
+{
+"kelime": "ambalaj",
+"niyet": "N",
+"sira": "SF:AI Overview",
+"trafik": "97",
+"hacim": "9.9K",
+"KD": "24",
+"url": "/"
+},
+{
+"kelime": "servetele",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "78",
+"hacim": "1K",
+"KD": "12",
+"url": "/produs/servetele-de-masa-colorate/"
+},
+{
+"kelime": "bete frigarui",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "69",
+"hacim": "590",
+"KD": "17",
+"url": "/produs/bete-frigarui/"
+},
+{
+"kelime": "cutii prajituri",
+"niyet": "I T",
+"sira": "4",
+"trafik": "65",
+"hacim": "1.3K",
+"KD": "6",
+"url": "/categorie-produs/ambalaje-cofetarii/cutii-prajituri-ambalaje-cofetarii/"
+},
+{
+"kelime": "platou cu capac",
+"niyet": "I",
+"sira": "1",
+"trafik": "62",
+"hacim": "480",
+"KD": "8",
+"url": "/produs/platou-catering-cu-capac/"
+},
+{
+"kelime": "e ambalaje ro",
+"niyet": "N",
+"sira": "SF:AI Overview",
+"trafik": "62",
+"hacim": "320",
+"KD": "19",
+"url": "/"
+},
+{
+"kelime": "pahar de inghetata",
+"niyet": "I",
+"sira": "1",
+"trafik": "51",
+"hacim": "110",
+"KD": "4",
+"url": "/categorie-produs/ambalaje-pentru-cafenele-si-baruri/pahare-inghetata/"
+},
+{
+"kelime": "pahare bere",
+"niyet": "I",
+"sira": "2",
+"trafik": "50",
+"hacim": "390",
+"KD": "9",
+"url": "/produs/pahare-din-pet-pentru-bere/"
+},
+{
+"kelime": "pungi de hartie cu maner",
+"niyet": "I",
+"sira": "2",
+"trafik": "50",
+"hacim": "390",
+"KD": "5",
+"url": "/categorie-produs/sacose-si-pungi-hartie/sacose-din-hartie-cu-maner/"
+},
+{
+"kelime": "ambalaje de unica folosinta",
+"niyet": "I",
+"sira": "1",
+"trafik": "42",
+"hacim": "90",
+"KD": "6",
+"url": "/"
+},
+{
+"kelime": "tissue paper",
+"niyet": "I",
+"sira": "2",
+"trafik": "41",
+"hacim": "320",
+"KD": "14",
+"url": "/eticheta-produs/tissue-paper/"
+},
+{
+"kelime": "e ambalaj",
+"niyet": "N",
+"sira": "SF:Knowledge panel",
+"trafik": "41",
+"hacim": "1.3K",
+"KD": "27",
+"url": "/"
+},
+{
+"kelime": "pungi de vidat alimente",
+"niyet": "I",
+"sira": "9",
+"trafik": "40",
+"hacim": "1.6K",
+"KD": "14",
+"url": "/produs/pungi-de-vidat-gofrate-pentru-alimente-90-microni/"
+},
+{
+"kelime": "tava unica folosinta",
+"niyet": "I T",
+"sira": "8",
+"trafik": "39",
+"hacim": "1.3K",
+"KD": "14",
+"url": "/produs/tavi-de-unica-folosinta-din-aluminiu/"
+},
+{
+"kelime": "platou cu capac",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "37",
+"hacim": "480",
+"KD": "8",
+"url": "/produs/platou-catering-cu-capac/"
+},
+{
+"kelime": "cutii pentru tort",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "34",
+"hacim": "170",
+"KD": "10",
+"url": "/produs/cutii-pentru-tort-etajat-albe/"
+},
+{
+"kelime": "servetele de masa",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "30",
+"hacim": "390",
+"KD": "14",
+"url": "/produs/servetele-de-masa-colorate/"
+},
+{
+"kelime": "cutii ambalare",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "30",
+"hacim": "390",
+"KD": "21",
+"url": "/produs/cutii-carton-pentru-fast-food-city-interior-aluminiu/"
+},
+{
+"kelime": "pungi de hartie ieftine",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "30",
+"hacim": "260",
+"KD": "6",
+"url": "/produs/pungi-de-hartie-mov/"
+},
+{
+"kelime": "pungi de hartie ieftine",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "30",
+"hacim": "260",
+"KD": "6",
+"url": "/categorie-produs/sacose-si-pungi-hartie/"
+},
+{
+"kelime": "platouri pentru aperitive",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "30",
+"hacim": "390",
+"KD": "9",
+"url": "/produs/platou-catering-cu-capac/"
+},
+{
+"kelime": "hartie cadouri",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "30",
+"hacim": "260",
+"KD": "14",
+"url": "/produs/hartie-cadouri-pastel-pinck/"
+},
+{
+"kelime": "boluri supa",
+"niyet": "I",
+"sira": "4",
+"trafik": "29",
+"hacim": "590",
+"KD": "10",
+"url": "/categorie-produs/boluri-ieftine-castroane-biodegradabile/boluri-supa/"
+},
+{
+"kelime": "confeti",
+"niyet": "N",
+"sira": "4",
+"trafik": "29",
+"hacim": "590",
+"KD": "16",
+"url": "/categorie-produs/articole-petrecere/confeti/"
+},
+{
+"kelime": "pahare shot",
+"niyet": "I",
+"sira": "2",
+"trafik": "28",
+"hacim": "320",
+"KD": "10",
+"url": "/produs/pahare-plastic-shot-si-cocktail/"
+},
+{
+"kelime": "cutii prajituri",
+"niyet": "I T",
+"sira": "SF:Image pack",
+"trafik": "28",
+"hacim": "1.3K",
+"KD": "6",
+"url": "/produs/cutii-albe-cu-fereastra-pentru-prajituri/"
+},
+{
+"kelime": "cutii de tort",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "27",
+"hacim": "210",
+"KD": "15",
+"url": "/produs/cutii-pentru-tort-etajat-albe/"
+},
+{
+"kelime": "ambalaje ro",
+"niyet": "I",
+"sira": "2",
+"trafik": "27",
+"hacim": "210",
+"KD": "31",
+"url": "/"
+},
+{
+"kelime": "tava aluminiu unica folosinta",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "26",
+"hacim": "170",
+"KD": "11",
+"url": "/produs/tavi-de-unica-folosinta-din-aluminiu/"
+},
+{
+"kelime": "pungi alimentare",
+"niyet": "n/a",
+"sira": "SF:Image pack",
+"trafik": "25",
+"hacim": "320",
+"KD": "9",
+"url": "/produs/pungi-alimentare-la-rola/"
+},
+{
+"kelime": "pahare unica folosinta plastic",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "24",
+"hacim": "210",
+"KD": "6",
+"url": "/produs/pahare-albe-de-unica-folosinta/"
+},
+{
+"kelime": "sacose hartie cu maner",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "24",
+"hacim": "210",
+"KD": "4",
+"url": "/produs/sacose-din-hartie-kraft-alb/"
+},
+{
+"kelime": "caserole plastic unica folosinta",
+"niyet": "I",
+"sira": "3",
+"trafik": "24",
+"hacim": "480",
+"KD": "10",
+"url": "/categorie-produs/caserole/"
+},
+{
+"kelime": "hartie impachetat",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "20",
+"hacim": "260",
+"KD": "14",
+"url": "/produs/hartie-de-ambalat-alba/"
+},
+{
+"kelime": "caserola ciorba",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "20",
+"hacim": "260",
+"KD": "13",
+"url": "/produs/bol-din-carton-natur-pentru-supacapac/"
+},
+{
+"kelime": "cutii macarons",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "20",
+"hacim": "260",
+"KD": "5",
+"url": "/produs/cutii-albe-cu-fereastra-pentru-macarons/"
+},
+{
+"kelime": "folie de aluminiu",
+"niyet": "I T",
+"sira": "SF:Image pack",
+"trafik": "19",
+"hacim": "2.4K",
+"KD": "18",
+"url": "/produs/folie-aluminiu/"
+},
+{
+"kelime": "pahare unica folosinta carton",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "19",
+"hacim": "170",
+"KD": "14",
+"url": "/produs/pahare-din-carton-alb/"
+},
+{
+"kelime": "pungi hartie kraft",
+"niyet": "I",
+"sira": "1",
+"trafik": "18",
+"hacim": "40",
+"KD": "2",
+"url": "/categorie-produs/sacose-si-pungi-hartie/"
+},
+{
+"kelime": "tacamuri de unica folosinta",
+"niyet": "I",
+"sira": "2",
+"trafik": "18",
+"hacim": "140",
+"KD": "6",
+"url": "/categorie-produs/tacamuri-unica-folosinta/"
+},
+{
+"kelime": "pahare din plastic",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "18",
+"hacim": "1.6K",
+"KD": "7",
+"url": "/produs/pahare-albe-de-unica-folosinta/"
+},
+{
+"kelime": "pungi pentru vidat alimente",
+"niyet": "I",
+"sira": "6",
+"trafik": "17",
+"hacim": "590",
+"KD": "14",
+"url": "/produs/pungi-de-vidat-gofrate-pentru-alimente-90-microni/"
+},
+{
+"kelime": "pahare sampanie plastic",
+"niyet": "I",
+"sira": "7",
+"trafik": "17",
+"hacim": "590",
+"KD": "10",
+"url": "/eticheta-produs/pahare-pentru-sampanie-din-plastic/"
+},
+{
+"kelime": "pungi hartie cu fereastra",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "16",
+"hacim": "140",
+"KD": "3",
+"url": "/produs/pungi-din-hartie-cu-fereastra-zip-lock-100-buc-set/"
+},
+{
+"kelime": "cutii mici",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "16",
+"hacim": "140",
+"KD": "9",
+"url": "/produs/mini-cutii-cu-capac-fereastra-50-buc-set/"
+},
+{
+"kelime": "pungi hartie albe",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "16",
+"hacim": "140",
+"KD": "7",
+"url": "/produs/sacose-din-hartie-kraft-alb/"
+},
+{
+"kelime": "hartie copt",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "16",
+"hacim": "210",
+"KD": "10",
+"url": "/produs/hartie-de-copt/"
+},
+{
+"kelime": "caserole de unica folosinta",
+"niyet": "I",
+"sira": "4",
+"trafik": "16",
+"hacim": "320",
+"KD": "10",
+"url": "/categorie-produs/caserole/"
+},
+{
+"kelime": "sacose hartie",
+"niyet": "T",
+"sira": "2",
+"trafik": "16",
+"hacim": "320",
+"KD": "10",
+"url": "/categorie-produs/sacose-si-pungi-hartie/"
+},
+{
+"kelime": "pahare plastic",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "15",
+"hacim": "720",
+"KD": "12",
+"url": "/produs/pahare-albe-de-unica-folosinta/"
+},
+{
+"kelime": "pahare shot plastic",
+"niyet": "I T",
+"sira": "2",
+"trafik": "14",
+"hacim": "110",
+"KD": "10",
+"url": "/produs/pahare-plastic-shot-si-cocktail/"
+},
+{
+"kelime": "paie",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "13",
+"hacim": "880",
+"KD": "16",
+"url": "/produs/paie-drepte-colorate-ambalate-individual/"
+},
+{
+"kelime": "bete de frigarui",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "13",
+"hacim": "170",
+"KD": "14",
+"url": "/produs/bete-frigarui/"
+},
+{
+"kelime": "cutii mici carton",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "13",
+"hacim": "170",
+"KD": "21",
+"url": "/produs/mini-cutii-cu-capac-fereastra-50-buc-set/"
+},
+{
+"kelime": "pahare inghetata",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "13",
+"hacim": "170",
+"KD": "6",
+"url": "/categorie-produs/ambalaje-pentru-cafenele-si-baruri/pahare-inghetata/"
+},
+{
+"kelime": "bol supa",
+"niyet": "I",
+"sira": "3",
+"trafik": "13",
+"hacim": "260",
+"KD": "12",
+"url": "/categorie-produs/boluri-ieftine-castroane-biodegradabile/boluri-supa/"
+},
+{
+"kelime": "pungi cadou ieftine",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "13",
+"hacim": "170",
+"KD": "10",
+"url": "/produs/pungi-de-cadou-rosii-cu-maner-sfoara/"
+},
+{
+"kelime": "forme de copt",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "13",
+"hacim": "170",
+"KD": "9",
+"url": "/produs/forme-de-copt-din-carton/"
+},
+{
+"kelime": "pungi kraft",
+"niyet": "I",
+"sira": "2",
+"trafik": "12",
+"hacim": "140",
+"KD": "5",
+"url": "/categorie-produs/pungi-si-sacose-din-hartie/"
+},
+{
+"kelime": "cutii pentru prajituri",
+"niyet": "n/a",
+"sira": "SF:Image pack",
+"trafik": "12",
+"hacim": "590",
+"KD": "24",
+"url": "/produs/cutii-albe-cu-fereastra-pentru-prajituri/"
+},
+{
+"kelime": "cutie pizza",
+"niyet": "I",
+"sira": "1",
+"trafik": "12",
+"hacim": "140",
+"KD": "4",
+"url": "/categorie-produs/cutii-pentru-pizza/"
+},
+{
+"kelime": "cutii cozonac",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "12",
+"hacim": "110",
+"KD": "4",
+"url": "/produs/cutii-aurii-cu-fereastra-cozonac-50-buc-set/"
+},
+{
+"kelime": "ambalaj cozonac",
+"niyet": "I",
+"sira": "2",
+"trafik": "12",
+"hacim": "140",
+"KD": "4",
+"url": "/produs/cutii-cozonac-cu-fereastra-made-with-love-40-buc-set/"
+},
+{
+"kelime": "pahare de unica folosinta",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "12",
+"hacim": "590",
+"KD": "8",
+"url": "/produs/pahare-albe-de-unica-folosinta/"
+},
+{
+"kelime": "punga hartie cu fereastra",
+"niyet": "I",
+"sira": "1",
+"trafik": "11",
+"hacim": "90",
+"KD": "3",
+"url": "/categorie-produs/pungi-si-sacose-din-hartie/pungi-hartie-simingerie/pungi-cu-fereastra/"
+},
+{
+"kelime": "tacamuri unica folosinta",
+"niyet": "I",
+"sira": "3",
+"trafik": "11",
+"hacim": "170",
+"KD": "6",
+"url": "/categorie-produs/tacamuri-unica-folosinta/"
+},
+{
+"kelime": "cutii tort ieftine",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "11",
+"hacim": "90",
+"KD": "13",
+"url": "/produs/cutii-tort-model-city-25-buc-set/"
+},
+{
+"kelime": "cutii tort",
+"niyet": "N",
+"sira": "SF:Image pack",
+"trafik": "11",
+"hacim": "1K",
+"KD": "10",
+"url": "/produs/cutii-pentru-tort-etajat-albe/"
+},
+{
+"kelime": "farfurii de plastic",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "10",
+"hacim": "140",
+"KD": "11",
+"url": "/produs/farfurii-din-plastic-de-unica-folosinta/"
+},
+{
+"kelime": "tavi cozonac aluminiu",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "10",
+"hacim": "70",
+"KD": "7",
+"url": "/produs/caserole-aluminiu-816/"
+},
+{
+"kelime": "pahare pt vin",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "10",
+"hacim": "140",
+"KD": "10",
+"url": "/produs/pahare-plastic-pentru-vin/"
+},
+{
+"kelime": "cutii de prajituri",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "10",
+"hacim": "140",
+"KD": "9",
+"url": "/produs/cutii-albe-cu-fereastra-pentru-prajituri/"
+},
+{
+"kelime": "platou de unica folosinta",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "10",
+"hacim": "140",
+"KD": "11",
+"url": "/produs/platou-oval-negrucapac/"
+},
+{
+"kelime": "tava de prajituri",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "10",
+"hacim": "90",
+"KD": "7",
+"url": "/produs/tava-de-carton-lux-tort-prajituri/"
+},
+{
+"kelime": "dispenser hartie",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "10",
+"hacim": "480",
+"KD": "13",
+"url": "/produs/dispenser-hartie-maxi-jumbo-white/"
+},
+{
+"kelime": "pahare pentru desert",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "10",
+"hacim": "140",
+"KD": "13",
+"url": "/produs/cupe-pentru-desert-pagoda/"
+},
+{
+"kelime": "platouri de unica folosinta",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "10",
+"hacim": "140",
+"KD": "7",
+"url": "/produs/platouri-din-aluminiu/"
+},
+{
+"kelime": "pungi de cadou",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "10",
+"hacim": "480",
+"KD": "10",
+"url": "/produs/pungi-de-cadou-rosii-cu-maner-sfoara/"
+},
+{
+"kelime": "tavi de cozonac",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "10",
+"hacim": "480",
+"KD": "6",
+"url": "/produs/caserole-aluminiu-816/"
+},
+{
+"kelime": "folie tort",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "10",
+"hacim": "140",
+"KD": "8",
+"url": "/produs/rola-folie-acetofan-1-buc-set/"
+},
+{
+"kelime": "pahare unica folosinta",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "10",
+"hacim": "720",
+"KD": "9",
+"url": "/produs/pahare-albe-de-unica-folosinta/"
+},
+{
+"kelime": "ambalaje prajituri",
+"niyet": "T",
+"sira": "3",
+"trafik": "10",
+"hacim": "210",
+"KD": "10",
+"url": "/categorie-produs/ambalaje-cofetarii/"
+},
+{
+"kelime": "tava unica folosinta",
+"niyet": "I T",
+"sira": "SF:Image pack",
+"trafik": "10",
+"hacim": "1.3K",
+"KD": "14",
+"url": "/produs/tavi-de-unica-folosinta-din-aluminiu/"
+},
+{
+"kelime": "betisoare de frigarui",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "10",
+"hacim": "140",
+"KD": "14",
+"url": "/produs/bete-frigarui/"
+},
+{
+"kelime": "pungi cuptor",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "10",
+"hacim": "140",
+"KD": "14",
+"url": "/produs/alufix-pungi-pentru-friptura-25x38-cm-8buc-set/"
+},
+{
+"kelime": "pungi din hartie",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "10",
+"hacim": "140",
+"KD": "4",
+"url": "/produs/pungi-hartie-natur-la-kg/"
+},
+{
+"kelime": "cutii macarons",
+"niyet": "I",
+"sira": "5",
+"trafik": "10",
+"hacim": "260",
+"KD": "5",
+"url": "/produs/cutii-albe-cu-fereastra-pentru-macarons/"
+},
+{
+"kelime": "hartie de impachetat",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "10",
+"hacim": "480",
+"KD": "14",
+"url": "/produs/hartie-pentru-impachetat-cofetarii/"
+},
+{
+"kelime": "pahare plastic sampanie",
+"niyet": "I",
+"sira": "5",
+"trafik": "10",
+"hacim": "260",
+"KD": "9",
+"url": "/eticheta-produs/pahare-pentru-sampanie-din-plastic/"
+},
+{
+"kelime": "casolete unica folosinta",
+"niyet": "I",
+"sira": "1",
+"trafik": "9",
+"hacim": "140",
+"KD": "7",
+"url": "/categorie-produs/caserole/"
+},
+{
+"kelime": "pungi gofrate pentru vidat",
+"niyet": "C",
+"sira": "3",
+"trafik": "9",
+"hacim": "140",
+"KD": "6",
+"url": "/produs/pungi-de-vidat-gofrate-pentru-alimente-90-microni/"
+},
+{
+"kelime": "caserole termosudabile",
+"niyet": "I",
+"sira": "3",
+"trafik": "9",
+"hacim": "110",
+"KD": "5",
+"url": "/categorie-produs/caserole-termosudabile/"
+},
+{
+"kelime": "pungi hartie albe",
+"niyet": "I",
+"sira": "3",
+"trafik": "9",
+"hacim": "140",
+"KD": "7",
+"url": "/categorie-produs/sacose-si-pungi-hartie/"
+},
+{
+"kelime": "tavite pentru prajituri",
+"niyet": "I",
+"sira": "2",
+"trafik": "9",
+"hacim": "110",
+"KD": "6",
+"url": "/categorie-produs/ambalaje-cofetarii/accesorii/tavite-prajituri/"
+},
+{
+"kelime": "bol supa cu capac",
+"niyet": "I T",
+"sira": "1",
+"trafik": "9",
+"hacim": "110",
+"KD": "5",
+"url": "/categorie-produs/boluri-ieftine-castroane-biodegradabile/boluri-supa/"
+},
+{
+"kelime": "boluri salata",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "8",
+"hacim": "110",
+"KD": "12",
+"url": "/produs/boluri-salata-kraft-natur/"
+},
+{
+"kelime": "rola servetele",
+"niyet": "I",
+"sira": "1",
+"trafik": "8",
+"hacim": "90",
+"KD": "18",
+"url": "/categorie-produs/servetele/servetele-la-rola/"
+},
+{
+"kelime": "sosiere",
+"niyet": "n/a",
+"sira": "5",
+"trafik": "8",
+"hacim": "210",
+"KD": "9",
+"url": "/categorie-produs/ambalaje-pizzerii/sosiere/"
+},
+{
+"kelime": "folie aluminiu",
+"niyet": "I T",
+"sira": "SF:Image pack",
+"trafik": "8",
+"hacim": "1K",
+"KD": "15",
+"url": "/produs/folie-aluminiu/"
+},
+{
+"kelime": "naproane",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "8",
+"hacim": "390",
+"KD": "22",
+"url": "/produs/naproane-de-masa-roz-pal-40x30-cm-100-buc-set/"
+},
+{
+"kelime": "folie de acetat",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "8",
+"hacim": "720",
+"KD": "8",
+"url": "/produs/rola-folie-acetofan-1-buc-set/"
+},
+{
+"kelime": "hartie copt air fryer",
+"niyet": "I",
+"sira": "12",
+"trafik": "8",
+"hacim": "1.6K",
+"KD": "19",
+"url": "/produs/hartie-de-copt-pentru-air-fryer-patrata-100-buc-set/"
+},
+{
+"kelime": "cutii prajituri nunta",
+"niyet": "I",
+"sira": "4",
+"trafik": "8",
+"hacim": "170",
+"KD": "4",
+"url": "/eticheta-produs/cutii-prajituri/"
+},
+{
+"kelime": "caserole carton",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "8",
+"hacim": "110",
+"KD": "4",
+"url": "/produs/caserole-meniuri-din-carton-cu-2-compartimente/"
+},
+{
+"kelime": "pungi aluminiu",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "8",
+"hacim": "110",
+"KD": "14",
+"url": "/produs/pungi-din-aluminiu-cu-fereastra-zip-lock-100-buc-set/"
+},
+{
+"kelime": "caserole aluminiu",
+"niyet": "n/a",
+"sira": "4",
+"trafik": "8",
+"hacim": "170",
+"KD": "6",
+"url": "/categorie-produs/cutii-meniu/caserole-din-aluminiu/"
+},
+{
+"kelime": "pahare hartie",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "8",
+"hacim": "110",
+"KD": "9",
+"url": "/produs/pahare-din-carton-alb/"
+},
+{
+"kelime": "hartie de copt",
+"niyet": "I T",
+"sira": "SF:Image pack",
+"trafik": "8",
+"hacim": "1K",
+"KD": "12",
+"url": "/produs/hartie-de-copt/"
+},
+{
+"kelime": "ambalaj clatite",
+"niyet": "I",
+"sira": "2",
+"trafik": "7",
+"hacim": "140",
+"KD": "5",
+"url": "/categorie-produs/cutii-din-carton/cutii-clatite-cutii-din-carton/"
+},
+{
+"kelime": "cutii marturii nunta",
+"niyet": "I",
+"sira": "8",
+"trafik": "7",
+"hacim": "260",
+"KD": "5",
+"url": "/eticheta-produs/cutii-marturii-nunta/"
+},
+{
+"kelime": "pungi de hartie",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "7",
+"hacim": "880",
+"KD": "7",
+"url": "/produs/pungi-hartie-natur-la-kg/"
+},
+{
+"kelime": "cutii briose",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "7",
+"hacim": "90",
+"KD": "5",
+"url": "/produs/cutii-briose/"
+},
+{
+"kelime": "chese prajituri",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "7",
+"hacim": "90",
+"KD": "5",
+"url": "/produs/chese-prajituri/"
+},
+{
+"kelime": "caserole mici",
+"niyet": "I",
+"sira": "3",
+"trafik": "7",
+"hacim": "110",
+"KD": "8",
+"url": "/categorie-produs/caserole/"
+},
+{
+"kelime": "pahare sampanie unica folosinta",
+"niyet": "I",
+"sira": "3",
+"trafik": "7",
+"hacim": "110",
+"KD": "3",
+"url": "/eticheta-produs/pahare-pentru-sampanie-din-plastic/"
+},
+{
+"kelime": "bete frigarui 40 cm",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "7",
+"hacim": "90",
+"KD": "12",
+"url": "/produs/bete-frigarui/"
+},
+{
+"kelime": "pungi de carton",
+"niyet": "I",
+"sira": "2",
+"trafik": "7",
+"hacim": "110",
+"KD": "10",
+"url": "/categorie-produs/sacose-si-pungi-hartie/"
+},
+{
+"kelime": "pahare de sampanie plastic",
+"niyet": "I",
+"sira": "4",
+"trafik": "7",
+"hacim": "110",
+"KD": "8",
+"url": "/eticheta-produs/pahare-pentru-sampanie-din-plastic/"
+},
+{
+"kelime": "cutii pizza",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "6",
+"hacim": "320",
+"KD": "6",
+"url": "/produs/cutii-pizzahappy-world-100buc-set/"
+},
+{
+"kelime": "cutii marturii",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "6",
+"hacim": "320",
+"KD": "6",
+"url": "/produs/cutii-prajituri-marturii-roz/"
+},
+{
+"kelime": "platouri unica folosinta",
+"niyet": "I",
+"sira": "7",
+"trafik": "6",
+"hacim": "210",
+"KD": "7",
+"url": "/produs/platou-oval-negrucapac/"
+},
+{
+"kelime": "cutii pentru dulciuri",
+"niyet": "I",
+"sira": "6",
+"trafik": "6",
+"hacim": "210",
+"KD": "5",
+"url": "/categorie-produs/ambalaje-cofetarii/cutii-prajituri-ambalaje-cofetarii/"
+},
+{
+"kelime": "caserola ciorba",
+"niyet": "I",
+"sira": "8",
+"trafik": "6",
+"hacim": "260",
+"KD": "13",
+"url": "/categorie-produs/boluri-ieftine-castroane-biodegradabile/boluri-supa/"
+},
+{
+"kelime": "ambalaj",
+"niyet": "N",
+"sira": "32",
+"trafik": "6",
+"hacim": "9.9K",
+"KD": "24",
+"url": "/categorie-produs/ambalaje-cofetarii/"
+},
+{
+"kelime": "caserola microunde",
+"niyet": "I",
+"sira": "1",
+"trafik": "6",
+"hacim": "50",
+"KD": "12",
+"url": "/produs/bol-supa-pp-negru-cu-capac-460-cc/"
+},
+{
+"kelime": "sacose de hartie",
+"niyet": "C",
+"sira": "1",
+"trafik": "6",
+"hacim": "70",
+"KD": "9",
+"url": "/categorie-produs/sacose-si-pungi-hartie/"
+},
+{
+"kelime": "caserole pentru ciorba",
+"niyet": "I",
+"sira": "6",
+"trafik": "6",
+"hacim": "170",
+"KD": "12",
+"url": "/categorie-produs/boluri-ieftine-castroane-biodegradabile/boluri-supa/"
+},
+{
+"kelime": "pahare de bere",
+"niyet": "n/a",
+"sira": "7",
+"trafik": "6",
+"hacim": "210",
+"KD": "5",
+"url": "/produs/pahare-din-pet-pentru-bere/"
+},
+{
+"kelime": "pungi vidat alimente",
+"niyet": "I",
+"sira": "11",
+"trafik": "5",
+"hacim": "720",
+"KD": "18",
+"url": "/produs/pungi-de-vidat-gofrate-pentru-alimente-90-microni/"
+},
+{
+"kelime": "suport pahare carton",
+"niyet": "I",
+"sira": "2",
+"trafik": "5",
+"hacim": "40",
+"KD": "6",
+"url": "/produs/suport-2-pahare-city/"
+},
+{
+"kelime": "cutii carton cu capac transparent",
+"niyet": "I",
+"sira": "5",
+"trafik": "5",
+"hacim": "140",
+"KD": "2",
+"url": "/eticheta-produs/cutii-din-carton-cu-capac-transparent/"
+},
+{
+"kelime": "farfurii de unica folosinta",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "5",
+"hacim": "390",
+"KD": "10",
+"url": "/produs/farfurii-din-plastic-de-unica-folosinta/"
+},
+{
+"kelime": "pahare cafea carton",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "5",
+"hacim": "260",
+"KD": "14",
+"url": "/produs/pahare-carton-imprimat-tea-coffee/"
+},
+{
+"kelime": "farfurii unica folosinta",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "5",
+"hacim": "720",
+"KD": "12",
+"url": "/produs/farfurii-din-plastic-de-unica-folosinta/"
+},
+{
+"kelime": "caserole carton",
+"niyet": "I",
+"sira": "4",
+"trafik": "5",
+"hacim": "110",
+"KD": "4",
+"url": "/categorie-produs/cutii-din-carton/"
+},
+{
+"kelime": "pungi popcorn",
+"niyet": "I",
+"sira": "4",
+"trafik": "5",
+"hacim": "110",
+"KD": "6",
+"url": "/categorie-produs/cutii-din-carton/cutii-popcorn-cutii-din-carton/"
+},
+{
+"kelime": "cupe desert",
+"niyet": "I",
+"sira": "5",
+"trafik": "4",
+"hacim": "140",
+"KD": "8",
+"url": "/eticheta-produs/cupe-desert-2/"
+},
+{
+"kelime": "pungi hartie en gros",
+"niyet": "I T",
+"sira": "4",
+"trafik": "4",
+"hacim": "90",
+"KD": "4",
+"url": "/categorie-produs/sacose-si-pungi-hartie/"
+},
+{
+"kelime": "pahare de plastic",
+"niyet": "I T",
+"sira": "SF:Image pack",
+"trafik": "4",
+"hacim": "320",
+"KD": "8",
+"url": "/produs/pahare-albe-de-unica-folosinta/"
+},
+{
+"kelime": "ambalaje alimentare",
+"niyet": "C",
+"sira": "1",
+"trafik": "4",
+"hacim": "70",
+"KD": "28",
+"url": "/"
+},
+{
+"kelime": "pungi pentru vidat",
+"niyet": "I",
+"sira": "15",
+"trafik": "4",
+"hacim": "1.6K",
+"KD": "21",
+"url": "/produs/pungi-de-vidat-gofrate-pentru-alimente-90-microni/"
+},
+{
+"kelime": "pungi hartie",
+"niyet": "C",
+"sira": "SF:AI Overview",
+"trafik": "4",
+"hacim": "1.6K",
+"KD": "12",
+"url": "/categorie-produs/sacose-si-pungi-hartie/"
+},
+{
+"kelime": "caserole pentru prajituri",
+"niyet": "I",
+"sira": "5",
+"trafik": "4",
+"hacim": "110",
+"KD": "3",
+"url": "/categorie-produs/caserole/"
+},
+{
+"kelime": "bol ciorba",
+"niyet": "I",
+"sira": "7",
+"trafik": "4",
+"hacim": "140",
+"KD": "11",
+"url": "/categorie-produs/boluri-ieftine-castroane-biodegradabile/boluri-supa/"
+},
+{
+"kelime": "caserole prajituri",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "3",
+"hacim": "260",
+"KD": "8",
+"url": "/produs/caserole-pet-pentru-mini-prajituri-l-355-100-buc-set/"
+},
+{
+"kelime": "pungi celofan",
+"niyet": "I",
+"sira": "9",
+"trafik": "3",
+"hacim": "260",
+"KD": "5",
+"url": "/categorie-produs/ambalaje-cofetarii/accesorii/pungi-celofan-bopp/"
+},
+{
+"kelime": "cutie tort",
+"niyet": "I",
+"sira": "16",
+"trafik": "3",
+"hacim": "1K",
+"KD": "8",
+"url": "/eticheta-produs/cutie-pentru-tort/"
+},
+{
+"kelime": "cutie tort",
+"niyet": "I",
+"sira": "17",
+"trafik": "3",
+"hacim": "1K",
+"KD": "8",
+"url": "/produs/cutii-pentru-tort-story/"
+},
+{
+"kelime": "pahare carton",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "3",
+"hacim": "480",
+"KD": "20",
+"url": "/produs/pahare-din-carton-alb/"
+},
+{
+"kelime": "tavi aluminiu",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "3",
+"hacim": "170",
+"KD": "7",
+"url": "/produs/tavi-de-unica-folosinta-din-aluminiu/"
+},
+{
+"kelime": "caserole plastic",
+"niyet": "I",
+"sira": "26",
+"trafik": "2",
+"hacim": "1.9K",
+"KD": "10",
+"url": "/categorie-produs/caserole/"
+},
+{
+"kelime": "pungi de vidat",
+"niyet": "I",
+"sira": "19",
+"trafik": "2",
+"hacim": "1.9K",
+"KD": "21",
+"url": "/produs/pungi-de-vidat-gofrate-pentru-alimente-90-microni/"
+},
+{
+"kelime": "tavite pentru prajituri",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "2",
+"hacim": "110",
+"KD": "6",
+"url": "/produs/tavite-din-carton-alb/"
+},
+{
+"kelime": "farfurii unica folosinta",
+"niyet": "I",
+"sira": "15",
+"trafik": "2",
+"hacim": "720",
+"KD": "12",
+"url": "/eticheta-produs/farfurii-de-unica-folosinta/"
+},
+{
+"kelime": "discuri tort",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "2",
+"hacim": "260",
+"KD": "6",
+"url": "/produs/discuri-aurii/"
+},
+{
+"kelime": "cupe inghetata",
+"niyet": "I",
+"sira": "8",
+"trafik": "2",
+"hacim": "70",
+"KD": "6",
+"url": "/categorie-produs/ambalaje-pentru-cafenele-si-baruri/pahare-inghetata/"
+},
+{
+"kelime": "cutii popcorn",
+"niyet": "I T",
+"sira": "SF:Image pack",
+"trafik": "2",
+"hacim": "140",
+"KD": "6",
+"url": "/produs/cutii-popcorn/"
+},
+{
+"kelime": "caserole mancare",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "2",
+"hacim": "320",
+"KD": "6",
+"url": "/categorie-produs/caserole-termosudabile/"
+},
+{
+"kelime": "pungi biodegradabile",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "2",
+"hacim": "260",
+"KD": "16",
+"url": "/produs/pungi-biodegradabile/"
+},
+{
+"kelime": "cofraje oua",
+"niyet": "I",
+"sira": "22",
+"trafik": "2",
+"hacim": "1.6K",
+"KD": "8",
+"url": "/produs/caserole-plastic-pentru-oua/"
+},
+{
+"kelime": "cutii marturii",
+"niyet": "I",
+"sira": "12",
+"trafik": "1",
+"hacim": "320",
+"KD": "6",
+"url": "/eticheta-produs/cutii-marturii-nunta/"
+},
+{
+"kelime": "cutii pizza personalizate",
+"niyet": "n/a",
+"sira": "SF:Image pack",
+"trafik": "1",
+"hacim": "140",
+"KD": "3",
+"url": "/produs/cutii-pizzahappy-world-100buc-set/"
+},
+{
+"kelime": "pungi cu fermoar",
+"niyet": "I",
+"sira": "27",
+"trafik": "1",
+"hacim": "1K",
+"KD": "10",
+"url": "/produs/pungi-alimentare-cu-fermoar/"
+},
+{
+"kelime": "cutii de pizza",
+"niyet": "I",
+"sira": "7",
+"trafik": "1",
+"hacim": "50",
+"KD": "6",
+"url": "/categorie-produs/cutii-pentru-pizza/"
+},
+{
+"kelime": "platouri unica folosinta",
+"niyet": "I",
+"sira": "12",
+"trafik": "1",
+"hacim": "210",
+"KD": "7",
+"url": "/eticheta-produs/platouri-de-unica-folosinta/"
+},
+{
+"kelime": "caserole unica folosinta",
+"niyet": "n/a",
+"sira": "SF:Image pack",
+"trafik": "1",
+"hacim": "1.3K",
+"KD": "7",
+"url": "/eticheta-produs/caserole-unica-folosinta/"
+},
+{
+"kelime": "platouri pentru aperitive",
+"niyet": "I",
+"sira": "15",
+"trafik": "1",
+"hacim": "390",
+"KD": "9",
+"url": "/produs/platou-catering-cu-capac/"
+},
+{
+"kelime": "bete frigarui",
+"niyet": "I",
+"sira": "15",
+"trafik": "1",
+"hacim": "590",
+"KD": "17",
+"url": "/produs/bete-frigarui/"
+},
+{
+"kelime": "cutii prajituri",
+"niyet": "I T",
+"sira": "17",
+"trafik": "1",
+"hacim": "1.3K",
+"KD": "6",
+"url": "/categorie-produs/ambalaje-cofetarii/cutii-prajituri/"
+},
+{
+"kelime": "discuri tort",
+"niyet": "I",
+"sira": "13",
+"trafik": "1",
+"hacim": "260",
+"KD": "6",
+"url": "/categorie-produs/ambalaje-cofetarii/discuri-dantele-chese/"
+},
+{
+"kelime": "caserole plastic unica folosinta",
+"niyet": "I",
+"sira": "SF:AI Overview",
+"trafik": "1",
+"hacim": "480",
+"KD": "10",
+"url": "/categorie-produs/caserole/"
+},
+{
+"kelime": "caserole oua prepelita",
+"niyet": "I",
+"sira": "18",
+"trafik": "0",
+"hacim": "110",
+"KD": "5",
+"url": "/categorie-produs/caserole-pet-3/caserole-oua/"
+},
+{
+"kelime": "gogosi inelus",
+"niyet": "I",
+"sira": "52",
+"trafik": "0",
+"hacim": "90",
+"KD": "13",
+"url": "/eticheta-produs/cutii-gogosi-inelus/"
+}
+],
+"pozisyonlar_profipacking": [
+{
+"kelime": "profi packing",
+"niyet": "N",
+"sira": "1",
+"trafik": "1.5K",
+"hacim": "1.9K",
+"KD": "38",
+"url": "/"
+},
+{
+"kelime": "cutii tort",
+"niyet": "N",
+"sira": "1",
+"trafik": "470",
+"hacim": "1K",
+"KD": "10",
+"url": "/cutii-pentru-tort-si-prajituri"
+},
+{
+"kelime": "caserole prajituri",
+"niyet": "I",
+"sira": "1",
+"trafik": "122",
+"hacim": "260",
+"KD": "8",
+"url": "/caserole-pentru-tort-si-prajituri"
+},
+{
+"kelime": "macheta tort",
+"niyet": "I",
+"sira": "SF:AI Overview",
+"trafik": "101",
+"hacim": "880",
+"KD": "9",
+"url": "/machete-tort"
+},
+{
+"kelime": "ambalaje prajituri",
+"niyet": "T",
+"sira": "1",
+"trafik": "98",
+"hacim": "210",
+"KD": "10",
+"url": "/cutii-pentru-tort-si-prajituri"
+},
+{
+"kelime": "foita de aur comestibila",
+"niyet": "I",
+"sira": "2",
+"trafik": "93",
+"hacim": "720",
+"KD": "8",
+"url": "/blog/foita-de-aur-comestibila-ghid-cofetarie.html"
+},
+{
+"kelime": "profipacking",
+"niyet": "N",
+"sira": "1",
+"trafik": "88",
+"hacim": "110",
+"KD": "36",
+"url": "/"
+},
+{
+"kelime": "pungi vidat",
+"niyet": "I",
+"sira": "6",
+"trafik": "87",
+"hacim": "2.9K",
+"KD": "18",
+"url": "/pungi-de-vidat/pungi-de-vidat-gofrate-40x30cm-100buc/set-7781.html"
+},
+{
+"kelime": "pahare din plastic",
+"niyet": "I",
+"sira": "3",
+"trafik": "80",
+"hacim": "1.6K",
+"KD": "7",
+"url": "/pahare-plastic"
+},
+{
+"kelime": "discuri pentru tort",
+"niyet": "I",
+"sira": "1",
+"trafik": "79",
+"hacim": "170",
+"KD": "5",
+"url": "/discuri-carton"
+},
+{
+"kelime": "macheta tort",
+"niyet": "I",
+"sira": "2",
+"trafik": "79",
+"hacim": "880",
+"KD": "9",
+"url": "/machete-tort"
+},
+{
+"kelime": "platouri prajituri",
+"niyet": "I",
+"sira": "1",
+"trafik": "76",
+"hacim": "590",
+"KD": "11",
+"url": "/platouri-prajituri-si-torturi/platou-prajituri-cu-capac-15x11x8cm-30buc/set-1410dxn02-1410dxn30.html"
+},
+{
+"kelime": "cutii prajituri",
+"niyet": "I T",
+"sira": "3",
+"trafik": "65",
+"hacim": "1.3K",
+"KD": "6",
+"url": "/cutii-pentru-tort-si-prajituri"
+},
+{
+"kelime": "caserole plastic",
+"niyet": "I",
+"sira": "8",
+"trafik": "57",
+"hacim": "1.9K",
+"KD": "10",
+"url": "/caserole-plastic-cu-capac"
+},
+{
+"kelime": "pungi de vidat",
+"niyet": "I",
+"sira": "7",
+"trafik": "57",
+"hacim": "1.9K",
+"KD": "21",
+"url": "/pungi-de-vidat/pungi-de-vidat-gofrate-40x30cm-100buc/set-7781.html"
+},
+{
+"kelime": "pungi bopp",
+"niyet": "I",
+"sira": "1",
+"trafik": "51",
+"hacim": "110",
+"KD": "4",
+"url": "/pungi-bopp"
+},
+{
+"kelime": "monoportii prajituri",
+"niyet": "I T",
+"sira": "1",
+"trafik": "51",
+"hacim": "110",
+"KD": "16",
+"url": "/monoportii/monoportii-o8cm-250buc/set-slfvd80.html"
+},
+{
+"kelime": "tavite pentru prajituri",
+"niyet": "I",
+"sira": "1",
+"trafik": "51",
+"hacim": "110",
+"KD": "6",
+"url": "/tavite-din-carton"
+},
+{
+"kelime": "pungi de vidat alimente",
+"niyet": "I",
+"sira": "6",
+"trafik": "48",
+"hacim": "1.6K",
+"KD": "14",
+"url": "/pungi-de-vidat"
+},
+{
+"kelime": "pungi pentru vidat",
+"niyet": "I",
+"sira": "6",
+"trafik": "48",
+"hacim": "1.6K",
+"KD": "21",
+"url": "/pungi-de-vidat/pungi-de-vidat-gofrate-40x30cm-100buc/set-7781.html"
+},
+{
+"kelime": "tavite carton",
+"niyet": "I",
+"sira": "1",
+"trafik": "42",
+"hacim": "90",
+"KD": "4",
+"url": "/tavite-din-carton"
+},
+{
+"kelime": "pahare de plastic",
+"niyet": "I T",
+"sira": "2",
+"trafik": "41",
+"hacim": "320",
+"KD": "8",
+"url": "/pahare-plastic"
+},
+{
+"kelime": "platou cu capac",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "37",
+"hacim": "480",
+"KD": "8",
+"url": "/platouri-catering/platouri-festive-cu-capac-35cm-10buc/set-74935/74930.html"
+},
+{
+"kelime": "pahare plastic",
+"niyet": "I",
+"sira": "4",
+"trafik": "36",
+"hacim": "720",
+"KD": "12",
+"url": "/pahare-plastic"
+},
+{
+"kelime": "cutii pentru tort",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "34",
+"hacim": "170",
+"KD": "10",
+"url": "/cutii-pentru-tort-si-prajituri/cutie-tort-30x30x30cm-25buc/set-726.html"
+},
+{
+"kelime": "discuri tort",
+"niyet": "I",
+"sira": "1",
+"trafik": "33",
+"hacim": "260",
+"KD": "6",
+"url": "/discuri-carton"
+},
+{
+"kelime": "cutii cu fereastra",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "30",
+"hacim": "260",
+"KD": "6",
+"url": "/cutii-pentru-tort-si-prajituri/cutii-prajituri-albe-cu-fereastra-23x20x9cm-25buc/set-60142.html"
+},
+{
+"kelime": "caserole plastic",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "28",
+"hacim": "1.9K",
+"KD": "10",
+"url": "/caserole-plastic-cu-capac/caserola-cu-capac-1000ml-100-buc/set-ft-208-kd-1000.html"
+},
+{
+"kelime": "cutii prajituri",
+"niyet": "I T",
+"sira": "SF:Image pack",
+"trafik": "28",
+"hacim": "1.3K",
+"KD": "6",
+"url": "/cutii-pentru-tort-si-prajituri/cutii-prajituri-albe-cu-fereastra-23x20x9cm-25buc/set-60142.html"
+},
+{
+"kelime": "profipack",
+"niyet": "C",
+"sira": "3",
+"trafik": "27",
+"hacim": "390",
+"KD": "16",
+"url": "/"
+},
+{
+"kelime": "cutii de tort",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "27",
+"hacim": "210",
+"KD": "15",
+"url": "/cutii-pentru-tort-si-prajituri/cutie-tort-25x25x25cm-25buc/set-725.html"
+},
+{
+"kelime": "bitartrat de potasiu",
+"niyet": "I",
+"sira": "SF:AI Overview",
+"trafik": "24",
+"hacim": "210",
+"KD": "9",
+"url": "/ingrediente-diverse/bitartrat-de-potasiu-/-cream-of-tartar-50gr-9261664.html"
+},
+{
+"kelime": "caserole fructe",
+"niyet": "I",
+"sira": "1",
+"trafik": "23",
+"hacim": "50",
+"KD": "3",
+"url": "/caserole-legume-fructe"
+},
+{
+"kelime": "pungi vidat gofrate",
+"niyet": "I",
+"sira": "2",
+"trafik": "22",
+"hacim": "170",
+"KD": "7",
+"url": "/pungi-de-vidat"
+},
+{
+"kelime": "caserole aluminiu",
+"niyet": "n/a",
+"sira": "2",
+"trafik": "22",
+"hacim": "170",
+"KD": "6",
+"url": "/caserole-aluminiu"
+},
+{
+"kelime": "pungi pt vidat",
+"niyet": "I",
+"sira": "SF:AI Overview",
+"trafik": "21",
+"hacim": "1.6K",
+"KD": "16",
+"url": "/blog/pungi-de-vidat-tipuri-utilizari-ghid.html"
+},
+{
+"kelime": "baloane colorate",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "20",
+"hacim": "260",
+"KD": "25",
+"url": "/articole-party/baloane-colorate-30cm-100buc/set-54099.html"
+},
+{
+"kelime": "colorant alimentar negru",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "20",
+"hacim": "260",
+"KD": "8",
+"url": "/coloranti-alimentari/colorant-alimentar-gel-negru-28gr-9600820.html"
+},
+{
+"kelime": "pungi pentru gheata",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "20",
+"hacim": "260",
+"KD": "6",
+"url": "/pungi-plastic/pungi-pentru-cuburi-de-gheata-308bucati-344.html"
+},
+{
+"kelime": "pungi gofrate pentru vidat",
+"niyet": "C",
+"sira": "2",
+"trafik": "18",
+"hacim": "140",
+"KD": "6",
+"url": "/pungi-de-vidat"
+},
+{
+"kelime": "sosiere plastic",
+"niyet": "I",
+"sira": "1",
+"trafik": "18",
+"hacim": "140",
+"KD": "6",
+"url": "/sosiere-din-plastic"
+},
+{
+"kelime": "folie de copt",
+"niyet": "I",
+"sira": "1",
+"trafik": "18",
+"hacim": "210",
+"KD": "10",
+"url": "/hartie-de-copt"
+},
+{
+"kelime": "bete vata de zahar",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "16",
+"hacim": "210",
+"KD": "16",
+"url": "/articole-de-decor-din-lemn/bete-vata-de-zahar-40cm-100buc/set-66774.html"
+},
+{
+"kelime": "pungi hartie cu fereastra",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "16",
+"hacim": "140",
+"KD": "3",
+"url": "/pungi-hartie-cu-fereastra/pungi-hartie-cu-fereastra-18x6x25cm-1000buc/set-18016.html"
+},
+{
+"kelime": "cutii mici",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "16",
+"hacim": "140",
+"KD": "9",
+"url": "/cutii-pentru-tort-si-prajituri/cutii-prajituri-albe-cu-fereastra-13x13x7cm-20buc/set-41876.html"
+},
+{
+"kelime": "colorant alimentar",
+"niyet": "I T",
+"sira": "12",
+"trafik": "16",
+"hacim": "5.4K",
+"KD": "20",
+"url": "/coloranti-alimentari"
+},
+{
+"kelime": "cutie tort",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "15",
+"hacim": "1K",
+"KD": "8",
+"url": "/cutii-pentru-tort-si-prajituri/cutie-tort-25x25x25cm-25buc/set-725.html"
+},
+{
+"kelime": "pungi pentru aparat de vidat",
+"niyet": "I",
+"sira": "8",
+"trafik": "14",
+"hacim": "590",
+"KD": "14",
+"url": "/pungi-de-vidat/pungi-de-vidat-gofrate-40x30cm-100buc/set-7781.html"
+},
+{
+"kelime": "pungi pentru vidat alimente",
+"niyet": "I",
+"sira": "9",
+"trafik": "14",
+"hacim": "590",
+"KD": "14",
+"url": "/pungi-de-vidat"
+},
+{
+"kelime": "caserole termosudabile",
+"niyet": "I",
+"sira": "2",
+"trafik": "14",
+"hacim": "110",
+"KD": "5",
+"url": "/caserole-termosudabile"
+},
+{
+"kelime": "platouri pentru prajituri",
+"niyet": "I",
+"sira": "2",
+"trafik": "14",
+"hacim": "210",
+"KD": "7",
+"url": "/platouri-prajituri-si-torturi"
+},
+{
+"kelime": "packing",
+"niyet": "I",
+"sira": "1",
+"trafik": "14",
+"hacim": "210",
+"KD": "53",
+"url": "/"
+},
+{
+"kelime": "cutii cu fereastra",
+"niyet": "I",
+"sira": "3",
+"trafik": "13",
+"hacim": "260",
+"KD": "6",
+"url": "/cutii-pentru-tort-si-prajituri"
+},
+{
+"kelime": "pahare cocktail plastic",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "12",
+"hacim": "110",
+"KD": "6",
+"url": "/pahare-transparente/pahare-cocktail-300ml-30buc/set-73131.html"
+},
+{
+"kelime": "cutii pentru prajituri",
+"niyet": "n/a",
+"sira": "SF:Image pack",
+"trafik": "12",
+"hacim": "590",
+"KD": "24",
+"url": "/cutii-pentru-tort-si-prajituri/cutii-prajituri-albe-cu-fereastra-23x20x9cm-25buc/set-60142.html"
+},
+{
+"kelime": "pahare shot uri",
+"niyet": "I",
+"sira": "2",
+"trafik": "12",
+"hacim": "140",
+"KD": "12",
+"url": "/pahare-transparente/pahare-shoturi-40ml-50buc/set-73104.html"
+},
+{
+"kelime": "cutii de prajituri",
+"niyet": "I",
+"sira": "1",
+"trafik": "12",
+"hacim": "140",
+"KD": "9",
+"url": "/cutii-pentru-tort-si-prajituri"
+},
+{
+"kelime": "profi packing",
+"niyet": "N",
+"sira": "SF:AI Overview",
+"trafik": "12",
+"hacim": "1.9K",
+"KD": "38",
+"url": "/"
+},
+{
+"kelime": "cutii albe",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "12",
+"hacim": "110",
+"KD": "6",
+"url": "/cutii-pentru-tort-si-prajituri/cutii-prajituri-albe-cu-fereastra-13x13x7cm-20buc/set-41876.html"
+},
+{
+"kelime": "set pahare plastic",
+"niyet": "I",
+"sira": "3",
+"trafik": "11",
+"hacim": "170",
+"KD": "8",
+"url": "/pahare-plastic"
+},
+{
+"kelime": "pungi pt vidat",
+"niyet": "I",
+"sira": "9",
+"trafik": "11",
+"hacim": "1.6K",
+"KD": "16",
+"url": "/pungi-de-vidat/pungi-de-vidat-gofrate-40x30cm-100buc/set-7781.html"
+},
+{
+"kelime": "chese prajituri",
+"niyet": "I",
+"sira": "1",
+"trafik": "11",
+"hacim": "90",
+"KD": "5",
+"url": "/chese-prajituri"
+},
+{
+"kelime": "cutii tort",
+"niyet": "N",
+"sira": "SF:Image pack",
+"trafik": "11",
+"hacim": "1K",
+"KD": "10",
+"url": "/cutii-pentru-tort-si-prajituri/cutie-tort-25x25x25cm-25buc/set-725.html"
+},
+{
+"kelime": "ambalaje tort",
+"niyet": "I",
+"sira": "2",
+"trafik": "11",
+"hacim": "170",
+"KD": "5",
+"url": "/cutii-pentru-tort-si-prajituri"
+},
+{
+"kelime": "foaie de copt",
+"niyet": "I",
+"sira": "2",
+"trafik": "11",
+"hacim": "390",
+"KD": "17",
+"url": "/hartie-de-copt"
+},
+{
+"kelime": "sacosa",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "10",
+"hacim": "480",
+"KD": "16",
+"url": "/sacose-hartie/sacosa-din-hartie-natur-22x12x26cm-100buc/set-772.html"
+},
+{
+"kelime": "cutii de prajituri",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "10",
+"hacim": "140",
+"KD": "9",
+"url": "/cutii-pentru-tort-si-prajituri/cutii-prajituri-albe-cu-fereastra-23x20x9cm-25buc/set-60142.html"
+},
+{
+"kelime": "pahare plastic cocktail",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "10",
+"hacim": "90",
+"KD": "6",
+"url": "/pahare-transparente/pahare-cocktail-300ml-30buc/set-73131.html"
+},
+{
+"kelime": "pahare shot",
+"niyet": "I",
+"sira": "8",
+"trafik": "9",
+"hacim": "320",
+"KD": "10",
+"url": "/pahare-transparente/pahare-shoturi-40ml-50buc/set-73104.html"
+},
+{
+"kelime": "monoportii tort",
+"niyet": "I",
+"sira": "7",
+"trafik": "9",
+"hacim": "390",
+"KD": "7",
+"url": "/monoportii"
+},
+{
+"kelime": "pahare plastic transparente",
+"niyet": "I",
+"sira": "3",
+"trafik": "9",
+"hacim": "140",
+"KD": "7",
+"url": "/pahare-transparente"
+},
+{
+"kelime": "cutie tort",
+"niyet": "I",
+"sira": "10",
+"trafik": "9",
+"hacim": "1K",
+"KD": "8",
+"url": "/cutii-pentru-tort-si-prajituri/filtre/sortiment-cutii-dots/lungime-cm-15-20/latime-cm-20-25/autoformare-nu"
+},
+{
+"kelime": "pungi vidat",
+"niyet": "I",
+"sira": "SF:AI Overview",
+"trafik": "9",
+"hacim": "2.9K",
+"KD": "18",
+"url": "/blog/pungi-de-vidat-tipuri-utilizari-ghid.html"
+},
+{
+"kelime": "pahare candy bar",
+"niyet": "I",
+"sira": "2",
+"trafik": "9",
+"hacim": "110",
+"KD": "7",
+"url": "/candy-bar-si-finger-food"
+},
+{
+"kelime": "caserola tort",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "8",
+"hacim": "110",
+"KD": "6",
+"url": "/caserole-pentru-tort-si-prajituri/caserola-prajituri-9x9x8cm-100buc/set-0808dx03-0808dx31.html"
+},
+{
+"kelime": "caserola tort",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "8",
+"hacim": "110",
+"KD": "6",
+"url": "/caserole-pentru-tort-si-prajituri/caserola-tort-22x22x10cm-70buc/set-235bg100.html"
+},
+{
+"kelime": "forme copt panettone",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "8",
+"hacim": "110",
+"KD": "6",
+"url": "/forme-din-carton/forma-carton-panetone-900gr-10buc/set-191.html"
+},
+{
+"kelime": "cutii carton albe",
+"niyet": "n/a",
+"sira": "SF:Image pack",
+"trafik": "8",
+"hacim": "110",
+"KD": "6",
+"url": "/cutii-pentru-tort-si-prajituri/cutii-prajituri-albe-cu-fereastra-13x13x7cm-20buc/set-41876.html"
+},
+{
+"kelime": "forma cozonac lemn",
+"niyet": "I",
+"sira": "2",
+"trafik": "8",
+"hacim": "90",
+"KD": "3",
+"url": "/forme-din-lemn/forma-lemn-cozonac-25x11x7-5cm-50buc/set-wbcb25012075.html"
+},
+{
+"kelime": "cutii tort inalte",
+"niyet": "I",
+"sira": "4",
+"trafik": "8",
+"hacim": "170",
+"KD": "6",
+"url": "/cutii-pentru-tort-si-prajituri/filtre/material-carton/inaltime-cm-6-10/latime-cm-20-25"
+},
+{
+"kelime": "pungi aparat vidat",
+"niyet": "I",
+"sira": "7",
+"trafik": "8",
+"hacim": "320",
+"KD": "19",
+"url": "/pungi-de-vidat/pungi-de-vidat-gofrate-40x30cm-100buc/set-7781.html"
+},
+{
+"kelime": "hartie de copt",
+"niyet": "I T",
+"sira": "SF:Image pack",
+"trafik": "8",
+"hacim": "1K",
+"KD": "12",
+"url": "/fino/fino-hartie-de-copt-8m-x-38cm-finhc8.html"
+},
+{
+"kelime": "platouri plastic",
+"niyet": "I T",
+"sira": "2",
+"trafik": "7",
+"hacim": "110",
+"KD": "8",
+"url": "/platouri-catering/platouri-festive-cu-capac-35cm-10buc/set-74935/74930.html"
+},
+{
+"kelime": "punga hartie cu fereastra",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "7",
+"hacim": "90",
+"KD": "3",
+"url": "/pungi-hartie-cu-fereastra/pungi-hartie-cu-fereastra-18x6x25cm-1000buc/set-18016.html"
+},
+{
+"kelime": "colorant alimentar lidl",
+"niyet": "I",
+"sira": "7",
+"trafik": "7",
+"hacim": "1.3K",
+"KD": "22",
+"url": "/coloranti-alimentari"
+},
+{
+"kelime": "macheta tort",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "7",
+"hacim": "880",
+"KD": "9",
+"url": "/machete-rotunde/macheta-tort-o30x10h-cm-0173815.html"
+},
+{
+"kelime": "pahare hartie",
+"niyet": "I",
+"sira": "3",
+"trafik": "7",
+"hacim": "110",
+"KD": "9",
+"url": "/pahare-carton"
+},
+{
+"kelime": "caserole plastic cu capac",
+"niyet": "I",
+"sira": "3",
+"trafik": "7",
+"hacim": "260",
+"KD": "7",
+"url": "/caserole-plastic-cu-capac"
+},
+{
+"kelime": "cutii pizza",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "6",
+"hacim": "320",
+"KD": "6",
+"url": "/cutii-pizza/cutie-pizza-24cm-100buc/set-202.html"
+},
+{
+"kelime": "ambalaje carton",
+"niyet": "C",
+"sira": "8",
+"trafik": "6",
+"hacim": "260",
+"KD": "23",
+"url": "/ambalaje-din-carton"
+},
+{
+"kelime": "punga hartie cu fereastra",
+"niyet": "I",
+"sira": "2",
+"trafik": "6",
+"hacim": "90",
+"KD": "3",
+"url": "/pungi-hartie-cu-fereastra/pungi-hartie-cu-fereastra-18x6x25cm-1000buc/set-18016.html"
+},
+{
+"kelime": "foita aur comestibila",
+"niyet": "I",
+"sira": "8",
+"trafik": "6",
+"hacim": "210",
+"KD": "8",
+"url": "/blog/foita-de-aur-comestibila-ghid-cofetarie.html"
+},
+{
+"kelime": "pahare plastic cocktail",
+"niyet": "I",
+"sira": "3",
+"trafik": "6",
+"hacim": "90",
+"KD": "6",
+"url": "/pahare-transparente"
+},
+{
+"kelime": "profi packing",
+"niyet": "N",
+"sira": "SF:Image pack",
+"trafik": "6",
+"hacim": "1.9K",
+"KD": "38",
+"url": "/blog/reduceri-automate-ambalaje.html"
+},
+{
+"kelime": "profi packing",
+"niyet": "N",
+"sira": "SF:Image pack",
+"trafik": "6",
+"hacim": "1.9K",
+"KD": "38",
+"url": "/cutii-pentru-meniu/cutie-meniu-kraft-m-1400ml-50buc/set-fbk45oz.html"
+},
+{
+"kelime": "forma panetone",
+"niyet": "I T",
+"sira": "2",
+"trafik": "6",
+"hacim": "70",
+"KD": "4",
+"url": "/forme-din-carton/forma-carton-panetone-900gr-10buc/set-191.html"
+},
+{
+"kelime": "ambalaje din plastic",
+"niyet": "I",
+"sira": "2",
+"trafik": "6",
+"hacim": "90",
+"KD": "11",
+"url": "/caserole-plastic"
+},
+{
+"kelime": "pungi",
+"niyet": "I",
+"sira": "10",
+"trafik": "6",
+"hacim": "720",
+"KD": "9",
+"url": "/pungi"
+},
+{
+"kelime": "pahare plastic",
+"niyet": "I",
+"sira": "11",
+"trafik": "6",
+"hacim": "720",
+"KD": "12",
+"url": "/pahare-plastic"
+},
+{
+"kelime": "pahare cocktail plastic",
+"niyet": "I",
+"sira": "3",
+"trafik": "5",
+"hacim": "110",
+"KD": "6",
+"url": "/pahare-transparente"
+},
+{
+"kelime": "caserole salata",
+"niyet": "I",
+"sira": "1",
+"trafik": "5",
+"hacim": "40",
+"KD": "3",
+"url": "/boluri-salata-plastic/caserola-salata-cu-capac-375ml-50buc/set-l-333.html"
+},
+{
+"kelime": "cutii prajituri ieftine",
+"niyet": "I",
+"sira": "9",
+"trafik": "5",
+"hacim": "170",
+"KD": "4",
+"url": "/cutii-pentru-tort-si-prajituri"
+},
+{
+"kelime": "cutii tort inalte",
+"niyet": "I",
+"sira": "8",
+"trafik": "5",
+"hacim": "170",
+"KD": "6",
+"url": "/cutii-pentru-tort-si-prajituri/filtre/sortiment-cutii-kraft/bucati-slash-set-25/latime-cm-20-25/latime-cm-25-30/inaltime-cm-10-15"
+},
+{
+"kelime": "cutii de tort",
+"niyet": "I",
+"sira": "1",
+"trafik": "5",
+"hacim": "210",
+"KD": "15",
+"url": "/cutii-pentru-tort-si-prajituri"
+},
+{
+"kelime": "cutii negre",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "5",
+"hacim": "50",
+"KD": "5",
+"url": "/cutii-pentru-tort-si-prajituri/cutii-negre-cu-fereastra-17x12x5cm-15buc/set-44360.html"
+},
+{
+"kelime": "pungi vidat",
+"niyet": "I",
+"sira": "SF:AI Overview",
+"trafik": "5",
+"hacim": "2.9K",
+"KD": "18",
+"url": "/blog/ghid-pungi-vidat-compatibilitate-aparat-dimensiuni.html"
+},
+{
+"kelime": "cupe inghetata",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "5",
+"hacim": "70",
+"KD": "6",
+"url": "/cupe-si-caserole-pentru-inghetata/cupe-inghetata-200ml-25buc/set-335.html"
+},
+{
+"kelime": "profi packing team srl",
+"niyet": "N",
+"sira": "SF:Knowledge panel",
+"trafik": "5",
+"hacim": "170",
+"KD": "15",
+"url": "/"
+},
+{
+"kelime": "bete de frigarui",
+"niyet": "I",
+"sira": "8",
+"trafik": "4",
+"hacim": "170",
+"KD": "14",
+"url": "/articole-de-decor-din-lemn/bete-frigarui-25cm-100buc/set-326.html"
+},
+{
+"kelime": "colorant alimentar profi",
+"niyet": "I",
+"sira": "2",
+"trafik": "4",
+"hacim": "170",
+"KD": "12",
+"url": "/coloranti-alimentari"
+},
+{
+"kelime": "mop bumbac",
+"niyet": "I",
+"sira": "3",
+"trafik": "4",
+"hacim": "70",
+"KD": "13",
+"url": "/maturi-mopuri-farase/mop-bumbac-250gr-461.html"
+},
+{
+"kelime": "cutie tort",
+"niyet": "I",
+"sira": "14",
+"trafik": "4",
+"hacim": "1K",
+"KD": "8",
+"url": "/cutii-pentru-tort-si-prajituri/filtre/sortiment-cutii-amore/sortiment-cutii-color/sortiment-cutii-rendez-vous/sortiment-cutii-tort-inalt/sortiment-cutii-packipack"
+},
+{
+"kelime": "cutii tort inalte",
+"niyet": "I",
+"sira": "10",
+"trafik": "4",
+"hacim": "170",
+"KD": "6",
+"url": "/cutii-pentru-tort-si-prajituri/filtre/sortiment-cutii-albe/sortiment-cutii-donuts/sortiment-cutii-tort/latime-cm-10-15/latime-cm-15-20/posibilitate-personalizare-nu"
+},
+{
+"kelime": "forme cozonac",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "4",
+"hacim": "210",
+"KD": "6",
+"url": "/forme-din-carton/forma-carton-cozonac-500gr-10buc/set-197.html"
+},
+{
+"kelime": "platou tort carton",
+"niyet": "I",
+"sira": "6",
+"trafik": "4",
+"hacim": "140",
+"KD": "10",
+"url": "/platouri-prajituri-si-torturi"
+},
+{
+"kelime": "tork dispenser",
+"niyet": "I",
+"sira": "6",
+"trafik": "4",
+"hacim": "170",
+"KD": "10",
+"url": "/dispensere-tork"
+},
+{
+"kelime": "farfurii plastic dur",
+"niyet": "I",
+"sira": "5",
+"trafik": "4",
+"hacim": "110",
+"KD": "11",
+"url": "/candy-bar-si-finger-food/farfurii-piano-n-280x230mm-12buc/set-6050-19.html"
+},
+{
+"kelime": "pungi de vidat carne",
+"niyet": "I",
+"sira": "2",
+"trafik": "4",
+"hacim": "50",
+"KD": "14",
+"url": "/pungi-de-vidat/pungi-de-vidat-gofrate-40x30cm-100buc/set-7781.html"
+},
+{
+"kelime": "profi packing team srl",
+"niyet": "N",
+"sira": "2",
+"trafik": "4",
+"hacim": "170",
+"KD": "15",
+"url": "/"
+},
+{
+"kelime": "caserole prajituri",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "3",
+"hacim": "260",
+"KD": "8",
+"url": "/caserole-pentru-tort-si-prajituri/caserola-prajituri-9x9x8cm-100buc/set-0808dx03-0808dx31.html"
+},
+{
+"kelime": "cutii cu geam",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "3",
+"hacim": "40",
+"KD": "3",
+"url": "/cutii-pentru-tort-si-prajituri/cutii-prajituri-albe-cu-fereastra-13x13x7cm-20buc/set-41876.html"
+},
+{
+"kelime": "cutii cofetarie",
+"niyet": "N",
+"sira": "5",
+"trafik": "3",
+"hacim": "390",
+"KD": "17",
+"url": "/cutii-pentru-tort-si-prajituri/filtre/material-carton/inaltime-cm-6-10/latime-cm-20-25"
+},
+{
+"kelime": "foita aur comestibila",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "3",
+"hacim": "210",
+"KD": "8",
+"url": "/folii-alimentare/foite-de-aur-comestibile-5buc/set-9570104.html"
+},
+{
+"kelime": "caserola tort",
+"niyet": "I",
+"sira": "8",
+"trafik": "3",
+"hacim": "110",
+"KD": "6",
+"url": "/caserole-pentru-tort-si-prajituri/caserola-tort-22x22x10cm-70buc/set-235bg100.html"
+},
+{
+"kelime": "forme copt panettone",
+"niyet": "I",
+"sira": "7",
+"trafik": "3",
+"hacim": "110",
+"KD": "6",
+"url": "/forme-din-carton/forma-carton-panetone-900gr-10buc/set-191.html"
+},
+{
+"kelime": "pungi pt vidat",
+"niyet": "I",
+"sira": "SF:AI Overview",
+"trafik": "3",
+"hacim": "1.6K",
+"KD": "16",
+"url": "/blog/ghid-pungi-vidat-compatibilitate-aparat-dimensiuni.html"
+},
+{
+"kelime": "ambalaje din carton",
+"niyet": "N",
+"sira": "9",
+"trafik": "3",
+"hacim": "590",
+"KD": "27",
+"url": "/ambalaje-din-carton"
+},
+{
+"kelime": "cartoane tort",
+"niyet": "I",
+"sira": "8",
+"trafik": "3",
+"hacim": "110",
+"KD": "7",
+"url": "/cutii-pentru-tort-si-prajituri/filtre/culoare-alb"
+},
+{
+"kelime": "cutii prajituri ieftine",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "3",
+"hacim": "170",
+"KD": "4",
+"url": "/cutii-pentru-tort-si-prajituri/cutii-prajituri-albe-cu-fereastra-23x20x9cm-25buc/set-60142.html"
+},
+{
+"kelime": "askania ambalaje",
+"niyet": "N",
+"sira": "9",
+"trafik": "3",
+"hacim": "260",
+"KD": "10",
+"url": "/"
+},
+{
+"kelime": "pungi de vidat",
+"niyet": "I",
+"sira": "SF:AI Overview",
+"trafik": "3",
+"hacim": "1.9K",
+"KD": "21",
+"url": "/blog/pungi-de-vidat-tipuri-utilizari-ghid.html"
+},
+{
+"kelime": "pungi de vidat",
+"niyet": "I",
+"sira": "SF:AI Overview",
+"trafik": "3",
+"hacim": "1.9K",
+"KD": "21",
+"url": "/blog/ghid-pungi-vidat-compatibilitate-aparat-dimensiuni.html"
+},
+{
+"kelime": "profipacking",
+"niyet": "N",
+"sira": "SF:Knowledge panel",
+"trafik": "3",
+"hacim": "110",
+"KD": "36",
+"url": "/"
+},
+{
+"kelime": "pahare frappe plastic",
+"niyet": "I",
+"sira": "6",
+"trafik": "3",
+"hacim": "90",
+"KD": "4",
+"url": "/pahare-pentru-fresh/pahare-fresh-frape-350ml-50buc/set-ft-151-95-350.html"
+},
+{
+"kelime": "bitartrat de potasiu",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "3",
+"hacim": "210",
+"KD": "9",
+"url": "/ingrediente-diverse/bitartrat-de-potasiu-/-cream-of-tartar-50gr-9261664.html"
+},
+{
+"kelime": "pungi plastic groase",
+"niyet": "I",
+"sira": "6",
+"trafik": "3",
+"hacim": "90",
+"KD": "3",
+"url": "/pungi-plastic"
+},
+{
+"kelime": "caserole pentru prajituri",
+"niyet": "I",
+"sira": "SF:AI Overview",
+"trafik": "3",
+"hacim": "110",
+"KD": "3",
+"url": "/caserole-pentru-tort-si-prajituri"
+},
+{
+"kelime": "colorant alimentar gel",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "3",
+"hacim": "260",
+"KD": "8",
+"url": "/coloranti-alimentari/colorant-alimentar-gel-albastru-28gr-9600817.html"
+},
+{
+"kelime": "ambalaje plastic cu capac",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "3",
+"hacim": "50",
+"KD": "2",
+"url": "/caserole-plastic-cu-capac-inalt"
+},
+{
+"kelime": "caserole plastic ieftine",
+"niyet": "I",
+"sira": "3",
+"trafik": "3",
+"hacim": "50",
+"KD": "6",
+"url": "/caserole-plastic-cu-capac"
+},
+{
+"kelime": "pungi pentru aparat de vidat",
+"niyet": "I",
+"sira": "12",
+"trafik": "2",
+"hacim": "590",
+"KD": "14",
+"url": "/pungi-de-vidat"
+},
+{
+"kelime": "bete de inghetata",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "2",
+"hacim": "210",
+"KD": "18",
+"url": "/ambalaje-lollipops/bete-pentru-inghetata-93x10mm-100buc/set-9280124.html"
+},
+{
+"kelime": "cutii cofetarie",
+"niyet": "N",
+"sira": "9",
+"trafik": "2",
+"hacim": "390",
+"KD": "17",
+"url": "/cutii-pentru-tort-si-prajituri/filtre/bucati-slash-set-20/bucati-slash-set-25/latime-cm-15-20/material-carton"
+},
+{
+"kelime": "sacosa de hartie",
+"niyet": "I",
+"sira": "SF:Image pack",
+"trafik": "2",
+"hacim": "110",
+"KD": "7",
+"url": "/sacose-hartie"
+},
+{
+"kelime": "servetele negre",
+"niyet": "I",
+"sira": "4",
+"trafik": "2",
+"hacim": "50",
+"KD": "7",
+"url": "/servetele-colorate/servetele-negre-33x33cm-2straturi-150buc/set-403.html"
+},
+{
+"kelime": "caserole de plastic",
+"niyet": "I T",
+"sira": "7",
+"trafik": "2",
+"hacim": "90",
+"KD": "6",
+"url": "/caserole-plastic-cu-capac"
+},
+{
+"kelime": "pungi de vidat gofrate",
+"niyet": "I",
+"sira": "SF:AI Overview",
+"trafik": "2",
+"hacim": "140",
+"KD": "6",
+"url": "/pungi-de-vidat"
+},
+{
+"kelime": "platou tort cu capac",
+"niyet": "I",
+"sira": "7",
+"trafik": "2",
+"hacim": "70",
+"KD": "10",
+"url": "/platouri-prajituri-si-torturi/platou-prajituri-cu-capac-20x20x10cm-30buc/set-1919dxn03-1919dxn30.html"
+},
+{
+"kelime": "stegulete decorative",
+"niyet": "I",
+"sira": "7",
+"trafik": "2",
+"hacim": "90",
+"KD": "8",
+"url": "/articole-de-decor-din-lemn/stegulete-decor-50buc/set-334.html"
+},
+{
+"kelime": "platou tort",
+"niyet": "I",
+"sira": "11",
+"trafik": "2",
+"hacim": "320",
+"KD": "8",
+"url": "/platouri-prajituri-si-torturi"
+},
+{
+"kelime": "cutii pizza 40 cm",
+"niyet": "I",
+"sira": "3",
+"trafik": "2",
+"hacim": "30",
+"KD": "2",
+"url": "/cutii-pizza"
+},
+{
+"kelime": "platou cu capac",
+"niyet": "I",
+"sira": "11",
+"trafik": "2",
+"hacim": "480",
+"KD": "8",
+"url": "/platouri-catering/platouri-festive-cu-capac-35cm-10buc/set-74935/74930.html"
+},
+{
+"kelime": "folie de copt",
+"niyet": "I",
+"sira": "9",
+"trafik": "2",
+"hacim": "210",
+"KD": "10",
+"url": "/blog/hartie-de-copt-folie-sau-covoras-silicon.html"
+},
+{
+"kelime": "pahare frappe plastic",
+"niyet": "I",
+"sira": "10",
+"trafik": "2",
+"hacim": "90",
+"KD": "4",
+"url": "/pahare-pentru-fresh/pahare-fresh-frape-250ml-50buc/set-ft-151-95-250.html"
+},
+{
+"kelime": "caserola salata",
+"niyet": "I",
+"sira": "5",
+"trafik": "2",
+"hacim": "50",
+"KD": "7",
+"url": "/boluri-salata-plastic/caserola-salata-cu-capac-375ml-50buc/set-l-333.html"
+},
+{
+"kelime": "aur comestibil",
+"niyet": "I",
+"sira": "4",
+"trafik": "2",
+"hacim": "40",
+"KD": "7",
+"url": "/blog/foita-de-aur-comestibila-ghid-cofetarie.html"
+},
+{
+"kelime": "ciocolata proxi",
+"niyet": "I",
+"sira": "7",
+"trafik": "2",
+"hacim": "90",
+"KD": "14",
+"url": "/ciocolata"
+},
+{
+"kelime": "ambalaje prajituri",
+"niyet": "T",
+"sira": "SF:Image pack",
+"trafik": "2",
+"hacim": "210",
+"KD": "10",
+"url": "/cutii-pentru-tort-si-prajituri/cutii-prajituri-albe-cu-fereastra-23x20x9cm-25buc/set-60142.html"
+},
+{
+"kelime": "pungi gofrate",
+"niyet": "I",
+"sira": "8",
+"trafik": "2",
+"hacim": "110",
+"KD": "7",
+"url": "/pungi-de-vidat/pungi-de-vidat-gofrate-35x50cm-100buc/set-7782.html"
+},
+{
+"kelime": "cofetari",
+"niyet": "C",
+"sira": "10",
+"trafik": "2",
+"hacim": "590",
+"KD": "22",
+"url": "/blog/ustensile-cofetarie-profesionale-ghid-complet.html"
+},
+{
+"kelime": "cupe inghetata",
+"niyet": "I",
+"sira": "6",
+"trafik": "2",
+"hacim": "70",
+"KD": "6",
+"url": "/cupe-si-caserole-pentru-inghetata"
+},
+{
+"kelime": "caserole inghetata",
+"niyet": "I",
+"sira": "8",
+"trafik": "2",
+"hacim": "70",
+"KD": "5",
+"url": "/cupe-si-caserole-pentru-inghetata"
+},
+{
+"kelime": "profi packing team srl",
+"niyet": "N",
+"sira": "4",
+"trafik": "2",
+"hacim": "170",
+"KD": "15",
+"url": "/articole/contact.html"
+},
+{
+"kelime": "ambalaje plastic cu capac",
+"niyet": "I",
+"sira": "5",
+"trafik": "2",
+"hacim": "50",
+"KD": "2",
+"url": "/caserole-plastic"
+}
+],
+"sayfalar": [
+{
+"site": "e-ambalaj.ro",
+"url": "/",
+"trafik": "3.2K",
+"trafik_degisim": "+521",
+"trafik_yuzde": "39.79",
+"kelime_sayisi": "60",
+"LLM_prompt": "7",
+"ref_alan": "28",
+"ust_kelime": "ambalaj",
+"niyet": "N"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/categorie-produs/sacose-si-pungi-hartie/",
+"trafik": "340",
+"trafik_degisim": "+97",
+"trafik_yuzde": "4.26",
+"kelime_sayisi": "28",
+"LLM_prompt": "2",
+"ref_alan": "0",
+"ust_kelime": "pungi de hartie",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/sacose-din-hartie-kraft-alb/",
+"trafik": "246",
+"trafik_degisim": "+172",
+"trafik_yuzde": "3.08",
+"kelime_sayisi": "12",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pungi hartie",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/categorie-produs/caserole/",
+"trafik": "180",
+"trafik_degisim": "-50",
+"trafik_yuzde": "2.25",
+"kelime_sayisi": "25",
+"LLM_prompt": "2",
+"ref_alan": "1",
+"ust_kelime": "caserole unica folosinta",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/platou-catering-cu-capac/",
+"trafik": "133",
+"trafik_degisim": "-3",
+"trafik_yuzde": "1.66",
+"kelime_sayisi": "12",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "platou cu capac",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/categorie-produs/ambalaje-cofetarii/",
+"trafik": "130",
+"trafik_degisim": "-13",
+"trafik_yuzde": "1.62",
+"kelime_sayisi": "12",
+"LLM_prompt": "0",
+"ref_alan": "1",
+"ust_kelime": "ambalaje cofetarie",
+"niyet": "N"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/servetele-de-masa-colorate/",
+"trafik": "124",
+"trafik_degisim": "-23",
+"trafik_yuzde": "1.55",
+"kelime_sayisi": "9",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "servetele",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/bete-frigarui/",
+"trafik": "102",
+"trafik_degisim": "+10",
+"trafik_yuzde": "1.27",
+"kelime_sayisi": "8",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "bete frigarui",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/tavi-de-unica-folosinta-din-aluminiu/",
+"trafik": "94",
+"trafik_degisim": "0",
+"trafik_yuzde": "1.17",
+"kelime_sayisi": "12",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "tava unica folosinta",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/pahare-albe-de-unica-folosinta/",
+"trafik": "88",
+"trafik_degisim": "+17",
+"trafik_yuzde": "1.10",
+"kelime_sayisi": "9",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pahare unica folosinta plastic",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/pungi-de-vidat-gofrate-pentru-alimente-90-microni/",
+"trafik": "82",
+"trafik_degisim": "-49",
+"trafik_yuzde": "1.02",
+"kelime_sayisi": "13",
+"LLM_prompt": "1",
+"ref_alan": "0",
+"ust_kelime": "pungi de vidat alimente",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/cutii-pentru-tort-etajat-albe/",
+"trafik": "73",
+"trafik_degisim": "+9",
+"trafik_yuzde": "0.91",
+"kelime_sayisi": "6",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "cutii pentru tort",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/categorie-produs/ambalaje-cofetarii/cutii-prajituri-ambalaje-cofetarii/",
+"trafik": "71",
+"trafik_degisim": "+65",
+"trafik_yuzde": "0.88",
+"kelime_sayisi": "15",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "cutii prajituri",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/categorie-produs/boluri-ieftine-castroane-biodegradabile/boluri-supa/",
+"trafik": "68",
+"trafik_degisim": "+1",
+"trafik_yuzde": "0.85",
+"kelime_sayisi": "9",
+"LLM_prompt": "1",
+"ref_alan": "0",
+"ust_kelime": "boluri supa",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/categorie-produs/ambalaje-pentru-cafenele-si-baruri/pahare-inghetata/",
+"trafik": "66",
+"trafik_degisim": "+53",
+"trafik_yuzde": "0.82",
+"kelime_sayisi": "4",
+"LLM_prompt": "4",
+"ref_alan": "0",
+"ust_kelime": "pahar de inghetata",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/cutii-albe-cu-fereastra-pentru-prajituri/",
+"trafik": "60",
+"trafik_degisim": "+9",
+"trafik_yuzde": "0.75",
+"kelime_sayisi": "7",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "cutii prajituri",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/pahare-din-pet-pentru-bere/",
+"trafik": "56",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.70",
+"kelime_sayisi": "3",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pahare bere",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/pahare-plastic-shot-si-cocktail/",
+"trafik": "55",
+"trafik_degisim": "-2",
+"trafik_yuzde": "0.68",
+"kelime_sayisi": "6",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pahare shot",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/rola-prosop-de-bucatarie-2-straturi/",
+"trafik": "54",
+"trafik_degisim": "-5",
+"trafik_yuzde": "0.67",
+"kelime_sayisi": "13",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "hartie de bucatarie",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/categorie-produs/sacose-si-pungi-hartie/sacose-din-hartie-cu-maner/",
+"trafik": "53",
+"trafik_degisim": "-7",
+"trafik_yuzde": "0.66",
+"kelime_sayisi": "3",
+"LLM_prompt": "1",
+"ref_alan": "0",
+"ust_kelime": "pungi de hartie cu maner",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/eticheta-produs/tissue-paper/",
+"trafik": "41",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.51",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "tissue paper",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/eticheta-produs/pahare-pentru-sampanie-din-plastic/",
+"trafik": "41",
+"trafik_degisim": "+17",
+"trafik_yuzde": "0.51",
+"kelime_sayisi": "4",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pahare sampanie plastic",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/hartie-cadouri-pastel-pinck/",
+"trafik": "39",
+"trafik_degisim": "-1",
+"trafik_yuzde": "0.48",
+"kelime_sayisi": "5",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "hartie cadouri",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/cutii-din-carton-pentru-prajituri-si-tort/",
+"trafik": "39",
+"trafik_degisim": "-34",
+"trafik_yuzde": "0.48",
+"kelime_sayisi": "5",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "cutii de tort",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/hartie-de-ambalat-alba/",
+"trafik": "34",
+"trafik_degisim": "+3",
+"trafik_yuzde": "0.42",
+"kelime_sayisi": "5",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "hartie impachetat",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/pungi-din-hartie-cu-fereastra-zip-lock-100-buc-set/",
+"trafik": "33",
+"trafik_degisim": "+10",
+"trafik_yuzde": "0.41",
+"kelime_sayisi": "4",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pungi hartie cu fereastra",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/pungi-de-cadou-rosii-cu-maner-sfoara/",
+"trafik": "32",
+"trafik_degisim": "-4",
+"trafik_yuzde": "0.40",
+"kelime_sayisi": "4",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pungi cadou ieftine",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/categorie-produs/tacamuri-unica-folosinta/",
+"trafik": "32",
+"trafik_degisim": "-3",
+"trafik_yuzde": "0.40",
+"kelime_sayisi": "6",
+"LLM_prompt": "1",
+"ref_alan": "0",
+"ust_kelime": "tacamuri de unica folosinta",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/folie-aluminiu/",
+"trafik": "31",
+"trafik_degisim": "-47",
+"trafik_yuzde": "0.38",
+"kelime_sayisi": "5",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "folie de aluminiu",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/pahare-din-carton-alb/",
+"trafik": "31",
+"trafik_degisim": "-2",
+"trafik_yuzde": "0.38",
+"kelime_sayisi": "9",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pahare unica folosinta carton",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/cutii-carton-pentru-fast-food-city-interior-aluminiu/",
+"trafik": "30",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.37",
+"kelime_sayisi": "2",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "cutii ambalare",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/cutii-albe-cu-fereastra-pentru-macarons/",
+"trafik": "30",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.37",
+"kelime_sayisi": "3",
+"LLM_prompt": "1",
+"ref_alan": "0",
+"ust_kelime": "cutii macarons",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/pungi-de-hartie-mov/",
+"trafik": "30",
+"trafik_degisim": "-68",
+"trafik_yuzde": "0.37",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pungi de hartie ieftine",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/caserole-aluminiu-816/",
+"trafik": "30",
+"trafik_degisim": "-274",
+"trafik_yuzde": "0.37",
+"kelime_sayisi": "7",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "tavi de cozonac",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/hartie-pentru-impachetat-cofetarii/",
+"trafik": "30",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.37",
+"kelime_sayisi": "2",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "hartie impachetat",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/mini-cutii-cu-capac-fereastra-50-buc-set/",
+"trafik": "29",
+"trafik_degisim": "-5",
+"trafik_yuzde": "0.36",
+"kelime_sayisi": "2",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "cutii mici",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/cutii-aurii-cu-fereastra-cozonac-50-buc-set/",
+"trafik": "28",
+"trafik_degisim": "-8",
+"trafik_yuzde": "0.35",
+"kelime_sayisi": "8",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "cutii cozonac",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/hartie-de-copt/",
+"trafik": "28",
+"trafik_degisim": "-7",
+"trafik_yuzde": "0.35",
+"kelime_sayisi": "4",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "hartie copt",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/rola-folie-acetofan-1-buc-set/",
+"trafik": "25",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.31",
+"kelime_sayisi": "7",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "folie tort",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/forme-de-copt-din-carton/",
+"trafik": "25",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.31",
+"kelime_sayisi": "4",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "forme de copt",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/pungi-alimentare-la-rola/",
+"trafik": "25",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.31",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pungi alimentare",
+"niyet": ""
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/sacose-din-hartie-kraft-natur-cu-manare-de-sfoara/",
+"trafik": "24",
+"trafik_degisim": "+8",
+"trafik_yuzde": "0.30",
+"kelime_sayisi": "3",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "sacose hartie cu maner",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/pungi-de-hartie-albe/",
+"trafik": "23",
+"trafik_degisim": "+8",
+"trafik_yuzde": "0.28",
+"kelime_sayisi": "3",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pungi hartie albe",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/farfurii-din-plastic-de-unica-folosinta/",
+"trafik": "21",
+"trafik_degisim": "-4",
+"trafik_yuzde": "0.26",
+"kelime_sayisi": "6",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "farfurii de plastic",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/bol-din-carton-natur-pentru-supacapac/",
+"trafik": "20",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.25",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "caserola ciorba",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/pungi-hartie-natur-la-kg/",
+"trafik": "17",
+"trafik_degisim": "-67",
+"trafik_yuzde": "0.21",
+"kelime_sayisi": "2",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pungi din hartie",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/platou-oval-negrucapac/",
+"trafik": "16",
+"trafik_degisim": "-2",
+"trafik_yuzde": "0.20",
+"kelime_sayisi": "4",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "platou de unica folosinta",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/pahare-pentru-desert-cups-100-buc-set/",
+"trafik": "16",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.20",
+"kelime_sayisi": "4",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pahare pentru desert",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/dispenser-hartie-maxi-jumbo-white/",
+"trafik": "16",
+"trafik_degisim": "-6",
+"trafik_yuzde": "0.20",
+"kelime_sayisi": "4",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "dispenser hartie",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/tava-de-carton-lux-tort-prajituri/",
+"trafik": "16",
+"trafik_degisim": "-17",
+"trafik_yuzde": "0.20",
+"kelime_sayisi": "7",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "tava de prajituri",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/pungi-din-aluminiu-cu-fereastra-zip-lock-100-buc-set/",
+"trafik": "16",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.20",
+"kelime_sayisi": "3",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pungi aluminiu",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/farfurii-biodegradabile-patrate/",
+"trafik": "15",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.18",
+"kelime_sayisi": "5",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "set farfurii patrate",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/cutii-aurii-cu-fereastra-cozonac-50-buc-set-copiaza/",
+"trafik": "15",
+"trafik_degisim": "+4",
+"trafik_yuzde": "0.18",
+"kelime_sayisi": "2",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "cutii cozonac",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/paie-drepte-colorate-ambalate-individual/",
+"trafik": "13",
+"trafik_degisim": "-25",
+"trafik_yuzde": "0.16",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "paie",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/categorie-produs/cutii-pentru-pizza/",
+"trafik": "13",
+"trafik_degisim": "+1",
+"trafik_yuzde": "0.16",
+"kelime_sayisi": "6",
+"LLM_prompt": "1",
+"ref_alan": "0",
+"ust_kelime": "cutie pizza",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/categorie-produs/caserole-termosudabile/",
+"trafik": "12",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.15",
+"kelime_sayisi": "3",
+"LLM_prompt": "0",
+"ref_alan": "1",
+"ust_kelime": "caserole termosudabile",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/pahare-plastic-pentru-vin/",
+"trafik": "12",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.15",
+"kelime_sayisi": "4",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pahare pt vin",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/cutii-cozonac-cu-fereastra-made-with-love-40-buc-set/",
+"trafik": "12",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.15",
+"kelime_sayisi": "2",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "ambalaj cozonac",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/categorie-produs/pungi-si-sacose-din-hartie/",
+"trafik": "12",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.15",
+"kelime_sayisi": "2",
+"LLM_prompt": "1",
+"ref_alan": "0",
+"ust_kelime": "pungi kraft",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/cupe-pentru-desert-pagoda/",
+"trafik": "12",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.15",
+"kelime_sayisi": "5",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pahare pentru desert",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/cutii-tort-model-city-25-buc-set/",
+"trafik": "11",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.13",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "cutii tort ieftine",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/platouri-din-aluminiu/",
+"trafik": "11",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.13",
+"kelime_sayisi": "2",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "platouri de unica folosinta",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/categorie-produs/pungi-si-sacose-din-hartie/pungi-hartie-simingerie/pungi-cu-fereastra/",
+"trafik": "11",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.13",
+"kelime_sayisi": "1",
+"LLM_prompt": "2",
+"ref_alan": "0",
+"ust_kelime": "punga hartie cu fereastra",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/chese-prajituri/",
+"trafik": "11",
+"trafik_degisim": "-1",
+"trafik_yuzde": "0.13",
+"kelime_sayisi": "3",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "chese prajituri",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/alufix-pungi-pentru-friptura-25x38-cm-8buc-set/",
+"trafik": "11",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.13",
+"kelime_sayisi": "2",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pungi cuptor",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/cutii-briose/",
+"trafik": "10",
+"trafik_degisim": "-4",
+"trafik_yuzde": "0.12",
+"kelime_sayisi": "3",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "cutii briose",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/categorie-produs/pungi-cadou-accesorii-cadouri/",
+"trafik": "10",
+"trafik_degisim": "-2",
+"trafik_yuzde": "0.12",
+"kelime_sayisi": "17",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "hartie cadouri",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/hartie-de-copt-pentru-air-fryer-patrata-100-buc-set/",
+"trafik": "10",
+"trafik_degisim": "+8",
+"trafik_yuzde": "0.12",
+"kelime_sayisi": "2",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "hartie copt air fryer",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/categorie-produs/ambalaje-cofetarii/accesorii/tavite-prajituri/",
+"trafik": "9",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.11",
+"kelime_sayisi": "3",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "tavite pentru prajituri",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/categorie-produs/ambalaje-pizzerii/sosiere/",
+"trafik": "9",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.11",
+"kelime_sayisi": "4",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "sosiere",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/categorie-produs/cutii-din-carton/cutii-clatite-cutii-din-carton/",
+"trafik": "9",
+"trafik_degisim": "-3",
+"trafik_yuzde": "0.11",
+"kelime_sayisi": "12",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "ambalaj clatite",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/eticheta-produs/cutii-prajituri/",
+"trafik": "9",
+"trafik_degisim": "-6",
+"trafik_yuzde": "0.11",
+"kelime_sayisi": "7",
+"LLM_prompt": "1",
+"ref_alan": "0",
+"ust_kelime": "cutii prajituri nunta",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/cutii-pizzahappy-world-100buc-set/",
+"trafik": "8",
+"trafik_degisim": "-1",
+"trafik_yuzde": "0.10",
+"kelime_sayisi": "4",
+"LLM_prompt": "1",
+"ref_alan": "0",
+"ust_kelime": "cutii pizza",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/categorie-produs/cutii-meniu/caserole-din-aluminiu/",
+"trafik": "8",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.10",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "caserole aluminiu",
+"niyet": ""
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/boluri-salata-kraft-natur/",
+"trafik": "8",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.10",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "boluri salata",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/eticheta-produs/cutii-marturii-nunta/",
+"trafik": "8",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.10",
+"kelime_sayisi": "2",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "cutii marturii nunta",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/caserole-meniuri-din-carton-cu-2-compartimente/",
+"trafik": "8",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.10",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "caserole carton",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/bol-supa-pp-negru-cu-capac-460-cc/",
+"trafik": "6",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.07",
+"kelime_sayisi": "2",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "caserola microunde",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/suport-2-pahare-city/",
+"trafik": "5",
+"trafik_degisim": "+5",
+"trafik_yuzde": "0.06",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "suport pahare carton",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/pahare-carton-imprimat-tea-coffee/",
+"trafik": "5",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.06",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pahare cafea carton",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/pungi-biodegradabile/",
+"trafik": "5",
+"trafik_degisim": "+2",
+"trafik_yuzde": "0.06",
+"kelime_sayisi": "7",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pungi biodegradabile",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/tavite-din-carton-alb/",
+"trafik": "4",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.05",
+"kelime_sayisi": "4",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "tavite pentru prajituri",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/caserole-pet-pentru-mini-prajituri-l-355-100-buc-set/",
+"trafik": "3",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.03",
+"kelime_sayisi": "2",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "caserole prajituri",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/cutii-pentru-tort-story/",
+"trafik": "3",
+"trafik_degisim": "+3",
+"trafik_yuzde": "0.03",
+"kelime_sayisi": "3",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "cutie tort",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/categorie-produs/ambalaje-cofetarii/accesorii/pungi-celofan-bopp/",
+"trafik": "3",
+"trafik_degisim": "-3",
+"trafik_yuzde": "0.03",
+"kelime_sayisi": "3",
+"LLM_prompt": "2",
+"ref_alan": "0",
+"ust_kelime": "pungi celofan",
+"niyet": "I"
+},
+{
+"site": "e-ambalaj.ro",
+"url": "/produs/discuri-aurii/",
+"trafik": "3",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.03",
+"kelime_sayisi": "2",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "discuri tort",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/",
+"trafik": "1.7K",
+"trafik_degisim": "+1.5K",
+"trafik_yuzde": "35.34",
+"kelime_sayisi": "23",
+"LLM_prompt": "8",
+"ref_alan": "62",
+"ust_kelime": "profi packing",
+"niyet": "N"
+},
+{
+"site": "profipacking.ro",
+"url": "/cutii-pentru-tort-si-prajituri",
+"trafik": "681",
+"trafik_degisim": "-876",
+"trafik_yuzde": "14.41",
+"kelime_sayisi": "106",
+"LLM_prompt": "1",
+"ref_alan": "10",
+"ust_kelime": "cutii tort",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/pungi-de-vidat/pungi-de-vidat-gofrate-40x30cm-100buc/set-7781.html",
+"trafik": "229",
+"trafik_degisim": "+14",
+"trafik_yuzde": "4.84",
+"kelime_sayisi": "9",
+"LLM_prompt": "3",
+"ref_alan": "0",
+"ust_kelime": "pungi vidat",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/machete-tort",
+"trafik": "180",
+"trafik_degisim": "+50",
+"trafik_yuzde": "3.80",
+"kelime_sayisi": "2",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "macheta tort",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/pahare-plastic",
+"trafik": "174",
+"trafik_degisim": "+42",
+"trafik_yuzde": "3.68",
+"kelime_sayisi": "8",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pahare din plastic",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/caserole-pentru-tort-si-prajituri",
+"trafik": "125",
+"trafik_degisim": "0",
+"trafik_yuzde": "2.64",
+"kelime_sayisi": "6",
+"LLM_prompt": "1",
+"ref_alan": "32",
+"ust_kelime": "caserole prajituri",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/discuri-carton",
+"trafik": "112",
+"trafik_degisim": "0",
+"trafik_yuzde": "2.37",
+"kelime_sayisi": "4",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "discuri pentru tort",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/pungi-de-vidat",
+"trafik": "107",
+"trafik_degisim": "-503",
+"trafik_yuzde": "2.26",
+"kelime_sayisi": "18",
+"LLM_prompt": "1",
+"ref_alan": "0",
+"ust_kelime": "pungi de vidat alimente",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/blog/foita-de-aur-comestibila-ghid-cofetarie.html",
+"trafik": "101",
+"trafik_degisim": "0",
+"trafik_yuzde": "2.13",
+"kelime_sayisi": "5",
+"LLM_prompt": "1",
+"ref_alan": "0",
+"ust_kelime": "foita de aur comestibila",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/tavite-din-carton",
+"trafik": "94",
+"trafik_degisim": "0",
+"trafik_yuzde": "1.98",
+"kelime_sayisi": "4",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "tavite pentru prajituri",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/cutii-pentru-tort-si-prajituri/cutii-prajituri-albe-cu-fereastra-23x20x9cm-25buc/set-60142.html",
+"trafik": "85",
+"trafik_degisim": "+9",
+"trafik_yuzde": "1.79",
+"kelime_sayisi": "7",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "cutii cu fereastra",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/platouri-prajituri-si-torturi/platou-prajituri-cu-capac-15x11x8cm-30buc/set-1410dxn02-1410dxn30.html",
+"trafik": "76",
+"trafik_degisim": "0",
+"trafik_yuzde": "1.60",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "platouri prajituri",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/caserole-plastic-cu-capac",
+"trafik": "70",
+"trafik_degisim": "-1",
+"trafik_yuzde": "1.48",
+"kelime_sayisi": "6",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "caserole plastic",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/cutii-pentru-tort-si-prajituri/cutie-tort-25x25x25cm-25buc/set-725.html",
+"trafik": "53",
+"trafik_degisim": "+26",
+"trafik_yuzde": "1.12",
+"kelime_sayisi": "3",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "cutii de tort",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/pungi-bopp",
+"trafik": "51",
+"trafik_degisim": "0",
+"trafik_yuzde": "1.07",
+"kelime_sayisi": "4",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pungi bopp",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/monoportii/monoportii-o8cm-250buc/set-slfvd80.html",
+"trafik": "51",
+"trafik_degisim": "0",
+"trafik_yuzde": "1.07",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "monoportii prajituri",
+"niyet": "T I"
+},
+{
+"site": "profipacking.ro",
+"url": "/platouri-catering/platouri-festive-cu-capac-35cm-10buc/set-74935/74930.html",
+"trafik": "47",
+"trafik_degisim": "-8",
+"trafik_yuzde": "0.99",
+"kelime_sayisi": "5",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "platou cu capac",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/cutii-pentru-tort-si-prajituri/cutii-prajituri-albe-cu-fereastra-13x13x7cm-20buc/set-41876.html",
+"trafik": "39",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.82",
+"kelime_sayisi": "5",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "cutii mici",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/pungi-hartie-cu-fereastra/pungi-hartie-cu-fereastra-18x6x25cm-1000buc/set-18016.html",
+"trafik": "36",
+"trafik_degisim": "-68",
+"trafik_yuzde": "0.76",
+"kelime_sayisi": "4",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pungi hartie cu fereastra",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/cutii-pentru-tort-si-prajituri/cutie-tort-30x30x30cm-25buc/set-726.html",
+"trafik": "35",
+"trafik_degisim": "-23",
+"trafik_yuzde": "0.74",
+"kelime_sayisi": "5",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "cutii pentru tort",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/blog/pungi-de-vidat-tipuri-utilizari-ghid.html",
+"trafik": "33",
+"trafik_degisim": "+33 (yeni)",
+"trafik_yuzde": "0.69",
+"kelime_sayisi": "3",
+"LLM_prompt": "7",
+"ref_alan": "0",
+"ust_kelime": "pungi pt vidat",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/hartie-de-copt",
+"trafik": "29",
+"trafik_degisim": "-3",
+"trafik_yuzde": "0.61",
+"kelime_sayisi": "2",
+"LLM_prompt": "2",
+"ref_alan": "0",
+"ust_kelime": "folie de copt",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/caserole-plastic-cu-capac/caserola-cu-capac-1000ml-100-buc/set-ft-208-kd-1000.html",
+"trafik": "28",
+"trafik_degisim": "+28 (yeni)",
+"trafik_yuzde": "0.59",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "caserole plastic",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/coloranti-alimentari",
+"trafik": "28",
+"trafik_degisim": "+21",
+"trafik_yuzde": "0.59",
+"kelime_sayisi": "9",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "colorant alimentar",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/ingrediente-diverse/bitartrat-de-potasiu-/-cream-of-tartar-50gr-9261664.html",
+"trafik": "27",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.57",
+"kelime_sayisi": "4",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "bitartrat de potasiu",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/caserole-legume-fructe",
+"trafik": "23",
+"trafik_degisim": "-19",
+"trafik_yuzde": "0.48",
+"kelime_sayisi": "5",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "caserole fructe",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/pahare-transparente/pahare-cocktail-300ml-30buc/set-73131.html",
+"trafik": "22",
+"trafik_degisim": "+3",
+"trafik_yuzde": "0.46",
+"kelime_sayisi": "4",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pahare cocktail plastic",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/caserole-aluminiu",
+"trafik": "22",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.46",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "23",
+"ust_kelime": "caserole aluminiu",
+"niyet": ""
+},
+{
+"site": "profipacking.ro",
+"url": "/pahare-transparente/pahare-shoturi-40ml-50buc/set-73104.html",
+"trafik": "21",
+"trafik_degisim": "-53",
+"trafik_yuzde": "0.44",
+"kelime_sayisi": "2",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pahare shot uri",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/platouri-prajituri-si-torturi",
+"trafik": "21",
+"trafik_degisim": "-3",
+"trafik_yuzde": "0.44",
+"kelime_sayisi": "15",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "platouri pentru prajituri",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/pungi-plastic/pungi-pentru-cuburi-de-gheata-308bucati-344.html",
+"trafik": "20",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.42",
+"kelime_sayisi": "4",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pungi pentru gheata",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/articole-party/baloane-colorate-30cm-100buc/set-54099.html",
+"trafik": "20",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.42",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "baloane colorate",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/coloranti-alimentari/colorant-alimentar-gel-negru-28gr-9600820.html",
+"trafik": "20",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.42",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "colorant alimentar negru",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/pahare-transparente",
+"trafik": "20",
+"trafik_degisim": "-6",
+"trafik_yuzde": "0.42",
+"kelime_sayisi": "7",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pahare plastic transparente",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/sosiere-din-plastic",
+"trafik": "18",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.38",
+"kelime_sayisi": "1",
+"LLM_prompt": "2",
+"ref_alan": "0",
+"ust_kelime": "sosiere plastic",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/forme-din-carton/forma-carton-panetone-900gr-10buc/set-191.html",
+"trafik": "17",
+"trafik_degisim": "+11",
+"trafik_yuzde": "0.35",
+"kelime_sayisi": "4",
+"LLM_prompt": "1",
+"ref_alan": "0",
+"ust_kelime": "forme copt panettone",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/articole-de-decor-din-lemn/bete-vata-de-zahar-40cm-100buc/set-66774.html",
+"trafik": "16",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.33",
+"kelime_sayisi": "2",
+"LLM_prompt": "1",
+"ref_alan": "0",
+"ust_kelime": "bete vata de zahar",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/caserole-termosudabile",
+"trafik": "14",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.29",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "caserole termosudabile",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/caserole-pentru-tort-si-prajituri/caserola-prajituri-9x9x8cm-100buc/set-0808dx03-0808dx31.html",
+"trafik": "11",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.23",
+"kelime_sayisi": "2",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "caserola tort",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/blog/ghid-pungi-vidat-compatibilitate-aparat-dimensiuni.html",
+"trafik": "11",
+"trafik_degisim": "-81",
+"trafik_yuzde": "0.23",
+"kelime_sayisi": "4",
+"LLM_prompt": "8",
+"ref_alan": "0",
+"ust_kelime": "pungi vidat",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/chese-prajituri",
+"trafik": "11",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.23",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "chese prajituri",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/caserole-pentru-tort-si-prajituri/caserola-tort-22x22x10cm-70buc/set-235bg100.html",
+"trafik": "11",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.23",
+"kelime_sayisi": "2",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "caserola tort",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/sacose-hartie/sacosa-din-hartie-natur-22x12x26cm-100buc/set-772.html",
+"trafik": "10",
+"trafik_degisim": "-8",
+"trafik_yuzde": "0.21",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "sacosa",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/candy-bar-si-finger-food",
+"trafik": "9",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.19",
+"kelime_sayisi": "3",
+"LLM_prompt": "0",
+"ref_alan": "11",
+"ust_kelime": "pahare candy bar",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/monoportii",
+"trafik": "9",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.19",
+"kelime_sayisi": "1",
+"LLM_prompt": "1",
+"ref_alan": "0",
+"ust_kelime": "monoportii tort",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/ambalaje-din-carton",
+"trafik": "9",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.19",
+"kelime_sayisi": "7",
+"LLM_prompt": "1",
+"ref_alan": "61",
+"ust_kelime": "ambalaje carton",
+"niyet": "N"
+},
+{
+"site": "profipacking.ro",
+"url": "/pahare-carton",
+"trafik": "8",
+"trafik_degisim": "+8 (yeni)",
+"trafik_yuzde": "0.16",
+"kelime_sayisi": "3",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pahare hartie",
+"niyet": "N I"
+},
+{
+"site": "profipacking.ro",
+"url": "/caserole-plastic",
+"trafik": "8",
+"trafik_degisim": "-2",
+"trafik_yuzde": "0.16",
+"kelime_sayisi": "2",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "ambalaje din plastic",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/forme-din-lemn/forma-lemn-cozonac-25x11x7-5cm-50buc/set-wbcb25012075.html",
+"trafik": "8",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.16",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "forma cozonac lemn",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/boluri-salata-plastic/caserola-salata-cu-capac-375ml-50buc/set-l-333.html",
+"trafik": "8",
+"trafik_degisim": "+3",
+"trafik_yuzde": "0.16",
+"kelime_sayisi": "3",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "caserole salata",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/machete-rotunde/macheta-tort-o30x10h-cm-0173815.html",
+"trafik": "7",
+"trafik_degisim": "+7 (yeni)",
+"trafik_yuzde": "0.14",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "macheta tort",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/cutii-pizza/cutie-pizza-24cm-100buc/set-202.html",
+"trafik": "7",
+"trafik_degisim": "-1",
+"trafik_yuzde": "0.14",
+"kelime_sayisi": "3",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "cutii pizza",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/pungi",
+"trafik": "6",
+"trafik_degisim": "+6 (yeni)",
+"trafik_yuzde": "0.12",
+"kelime_sayisi": "5",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "pungi",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/blog/reduceri-automate-ambalaje.html",
+"trafik": "6",
+"trafik_degisim": "-6",
+"trafik_yuzde": "0.12",
+"kelime_sayisi": "2",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "profi packing",
+"niyet": "N"
+},
+{
+"site": "profipacking.ro",
+"url": "/cupe-si-caserole-pentru-inghetata/cupe-inghetata-200ml-25buc/set-335.html",
+"trafik": "5",
+"trafik_degisim": "+2",
+"trafik_yuzde": "0.10",
+"kelime_sayisi": "3",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "cupe inghetata",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/forme-din-carton/forma-carton-cozonac-500gr-10buc/set-197.html",
+"trafik": "5",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.10",
+"kelime_sayisi": "4",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "forme cozonac",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/articole-de-decor-din-lemn/bete-frigarui-25cm-100buc/set-326.html",
+"trafik": "4",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.08",
+"kelime_sayisi": "4",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "bete de frigarui",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/blog/hartie-de-copt-folie-sau-covoras-silicon.html",
+"trafik": "4",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.08",
+"kelime_sayisi": "5",
+"LLM_prompt": "2",
+"ref_alan": "0",
+"ust_kelime": "folie de copt",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/cupe-si-caserole-pentru-inghetata",
+"trafik": "4",
+"trafik_degisim": "+2",
+"trafik_yuzde": "0.08",
+"kelime_sayisi": "3",
+"LLM_prompt": "1",
+"ref_alan": "0",
+"ust_kelime": "caserole inghetata",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/pungi-plastic",
+"trafik": "3",
+"trafik_degisim": "-1",
+"trafik_yuzde": "0.06",
+"kelime_sayisi": "6",
+"LLM_prompt": "2",
+"ref_alan": "0",
+"ust_kelime": "pungi plastic groase",
+"niyet": "I"
+},
+{
+"site": "profipacking.ro",
+"url": "/caserole-plastic-cu-capac-inalt",
+"trafik": "3",
+"trafik_degisim": "0",
+"trafik_yuzde": "0.06",
+"kelime_sayisi": "1",
+"LLM_prompt": "0",
+"ref_alan": "0",
+"ust_kelime": "ambalaje plastic cu capac",
+"niyet": "I"
+}
+]
+}
