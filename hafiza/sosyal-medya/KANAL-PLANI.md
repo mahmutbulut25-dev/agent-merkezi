@@ -1,0 +1,23 @@
+# Sosyal medya kanal planı (patron 20.12.2026: "sosyal medyada çok görünür ve kuvvetli olmamız gerekiyor")
+Tempo: DENGELİ — her kanalda günde 1–3 paylaşım (spam/kapatma riski düşük). Kurallar: CLAUDE.md + hafiza/marka-baglam.md.
+Gerçek kişilere DM/yorum/takip isteği yok; sadece kendi hesaplarımızda yayın. Yanlış bilgi yok.
+
+## Şu an aktif
+Facebook + Instagram (3 marka, Meta API) · YouTube Shorts · TikTok · Pinterest (AmbalajShop) · LinkedIn (AmbalajShop sayfası)
+· Telegram kanalları (3) · 9 dış blog (Blogger/WordPress/Tumblr)
+
+## Patronun onayladığı yeni kanallar (20.12)
+1. Threads — 3 marka (Instagram hesaplarıyla). Altyapı hazır: araclar/yayincilar.py threads() (KANAL_HESAPLAR secret).
+2. Bluesky — 3 marka. Altyapı hazır: yayincilar.bluesky() (handle + uygulama şifresi, secret).
+3. X (Twitter) — 3 marka. API ücretsiz katmanı sınırlı → Mac tarayıcı görevinden paylaşım.
+4. Pinterest — Emmar + FerroShop (AmbalajShop'taki günlük pin görevine eklenecek).
+5. LinkedIn — Emmar + FerroShop şirket sayfaları (patronun kişisel profili ASLA).
+
+## Postiz listesindeki diğerlerinin değerlendirmesi (20.12)
+- EKLENMELİ: Google Business Profile (AmbalajShop profili var; haftada birkaç gönderi — yerel arama),
+  Medium (uzun yazı; yapay zekâ kaynak gösteriyor; blog yazılarının özgün kısa sürümleri, kopya değil).
+- SONRA: Mastodon (küçük kitle), ListMonk (e-posta bülteni; müşteri listesi ve sunucu gerekir — Brevo zaten var).
+- UYGUN DEĞİL: VK (Rusya), MeWe, Farcaster, Nostr (kripto kitlesi), Moltbook (yapay zekâ ajan ağı), Lemmy/Reddit
+  (topluluk — gerçek kişilerle etkileşim gerekir; Reddit tarayıcıda engelli), Discord/Slack/Skool/Whop (sohbet toplulukları),
+  Dev.to/Hashnode (yazılım), Twitch/Kick (canlı yayın), Dribbble (tasarımcı portföyü), LinkedIn kişisel profil (patron yasağı).
+- ZATEN VAR: Tumblr, WordPress, Telegram, Instagram, Facebook, YouTube, TikTok, Pinterest, LinkedIn Pages.
