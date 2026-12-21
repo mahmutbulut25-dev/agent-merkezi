@@ -169,3 +169,5 @@
 | 2026-12-21 | ferroshop | ferroshop:https://ferroshop.ro/urun/set-12-markere-permanente-culoare-negru-135-cm:2026-12-21 | ✓ 1471600524606684 | ✓ 17918759040517308 |
 | 2026-12-21 | ferroshop | ferroshop:https://ferroshop.ro/urun/ornamente-din-lemn-pentru-brad-stea-casuta-si-bradut-105-cm-pachet-12-bucati:2026-12-21 | ✓ 1648632213039619 | ✓ 18443513011194311 |
 | 2026-12-21 | ambalajshop | https://youtube.com/shorts/4A5peMyJhZo | ✓ 1184894864135857 | ✓ 18104671433380433 |
+| 2026-12-21 | ambalajshop | https://youtube.com/shorts/xX9kYcBF9uQ | ✓ 1168517929234844 | ✓ 18189706528441134 |
+| 2026-12-21 | ambalajshop | https://youtube.com/shorts/hB4H-pq3Ab0 | ✓ 1185342877377774 | ✓ 18120056183522703 |
