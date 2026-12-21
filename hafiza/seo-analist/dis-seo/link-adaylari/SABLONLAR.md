@@ -68,3 +68,21 @@ mygreendirectory: sadece sitede gerçekten satılan kâğıt/karton/ahşap ürü
 "compostable / biodegradable / recyclable" gibi çevre iddiası SADECE ürün sayfasında yazıyorsa kullanılır, yoksa yazılmaz.
 Zorunlu telefon alanı: telefon DOĞRULANAMADI → o site atlanır (packaura formunda telefon zorunlu → hesapla "claim" yolu denenir; o da isterse atla).
 Logo yüklenecekse sadece AmbalajShop.ro logosu; ürün görseli: ambalaj BOŞ, başka firma logosu YOK.
+Ek (21.12.2026): paperindex, paper-world, industorya, tridge, eggify, macro.market da bu şablonu kullanır. paper-world firma türü: "Merchants";
+kategoriler: "Boxes, packages", "Sacks, bags, carrier bags". UKERS (kahve rehberi): iş türü seçeneklerinde uygun olan "supplier / packaging"; yoksa atla.
+
+## 10) RO etkinlik / nikâh tedarikçi platformları (evento, luvoraapp, eventist, event-flow, ourday, wedday, upeventi, weddingo, evenimentebuzau) — eklendi 21.12.2026
+Kategori (sitede hangisi varsa): "Diverse / Altele / Alte servicii" → yoksa "Tort & Candy bar" veya "Catering". "Mărturii" kategorisi SEÇİLMEZ (mărturie satmıyoruz).
+Hizmet bölgesi: "Toată România" (livrare); şehir zorunluysa "Voluntari, Ilfov". Ücretli plan, deneme, "Pro" SEÇİLMEZ; kart istenirse o site atlanır.
+Kısa açıklama (RO, ≤160):
+Ambalaje de unică folosință pentru evenimente, catering și cofetării: cutii pentru tort și prăjituri, pahare de carton, caserole. Livrare în toată România.
+TR: Etkinlik, catering ve pastaneler için tek kullanımlık ambalaj: pasta ve tatlı kutuları, karton bardaklar, kaplar. Tüm Romanya'ya teslimat.
+Uzun açıklama (RO):
+AmbalajShop.ro este magazinul online de ambalaje de unică folosință pentru HoReCa, potrivit și pentru firmele de catering, cofetării și organizatorii de evenimente: ambalaje pentru cofetării și patiserii, pahare de carton pentru cafea, caserole din plastic, carton și aluminiu, tacâmuri din lemn, pungi și sacoșe din hârtie, plus ambalaje personalizate cu logo. Nu organizăm evenimente; vindem ambalajele. Comenzi online pe ambalajshop.ro, livrare în toată România; comenzile primite până la ora 10:00 (luni–vineri) pleacă în aceeași zi. Operat de NOVAPAK AMBALAJE S.R.L., Voluntari, Ilfov.
+TR: AmbalajShop.ro HoReCa için tek kullanımlık ambalaj online mağazasıdır; catering firmaları, pastaneler ve etkinlik organizatörleri için de uygundur: pastane ambalajları, karton kahve bardakları, plastik/karton/alüminyum kaplar, ahşap çatal-bıçak, kâğıt poşet ve çantalar, logolu ambalajlar. Etkinlik düzenlemiyoruz; ambalaj satıyoruz. Siparişler ambalajshop.ro'dan, tüm Romanya'ya teslimat; hafta içi 10:00'a kadar gelen siparişler aynı gün çıkar.
+Fotoğraf: sadece ürün görseli — ambalaj BOŞ (içinde pasta/yiyecek YOK), başka firma logosu YOK, baskı alanı boş veya "LOGO". Fiyat/paket fiyatı alanı varsa BOŞ.
+
+## 11) Ek web 2.0 / profil (Gravatar, Linktree, Mastodon, Google Sites, Glassdoor) — eklendi 21.12.2026
+Bio = 5) bölümündeki bio. Link: sadece https://ambalajshop.ro (+ varsa mevcut resmi sosyal hesaplar). Linktree: ÜCRETSİZ hesap; "7 Days Free"/Pro denemesi SEÇİLMEZ (otomatik ücretliye döner).
+Google Sites: site adı "Ghid ambalaje HoReCa – AmbalajShop.ro"; içerik = blog-yazari ajanının yayımlanmış rehberlerinin kısa özetleri + ambalajshop.ro kategori linkleri; "Public", arama motoru engeli KAPALI.
+Mastodon: profil doğrulaması (rel="me") canlı siteye kod eklemeyi gerektirir → YAPILMAZ. Glassdoor: "Despre" = 1) uzun açıklama; çalışan sayısı/maaş/kuruluş yılı DOĞRULANAMADI → boş.
