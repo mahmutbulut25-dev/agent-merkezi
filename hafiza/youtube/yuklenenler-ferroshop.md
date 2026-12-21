@@ -83,3 +83,4 @@
 | 2026-12-18 | Cum decorezi casa de Crăciun? \| Ghirlandă de Crăciun cu 5 crăciunițe roșii #Shorts | https://ferroshop.ro/urun/ghirlanda-de-craciun-cu-5-craciunite-rosii-190-cm-pachet-8-bucati |  | https://youtube.com/shorts/H7wRDFXoiIU |
 | 2026-12-21 | Cum etichetezi cutiile de cadouri? \| Set 12 markere permanente, culoare negru \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/set-12-markere-permanente-culoare-negru-135-cm |  | FB+IG: ✓ 1471600524606684 |
 | 2026-12-21 | Bradul tău încă arată gol? \| Ornamente de Crăciun din lemn, stea \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/ornamente-din-lemn-pentru-brad-stea-casuta-si-bradut-105-cm-pachet-12-bucati |  | FB+IG: ✓ 1648632213039619 |
+| 2026-12-21 | Cum etichetezi cutiile de cadouri? \| Set 12 markere permanente, culoare negru \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/set-12-markere-permanente-culoare-negru-135-cm |  | https://youtube.com/shorts/dZT7vLCn77o |
