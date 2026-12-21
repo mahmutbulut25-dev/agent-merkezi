@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-21 10:34",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 215,
+  "rapor": "Düzelttim: `emmar-wordpress-balamale.json` dosyasında editörün beş uyarısına göre metni değiştirdim. Sonuçları yeniden taramadım, değişiklikleri tek tek uyguladım. Bash izni verilmediği için Python betiğiyle toplu doğrulama yapamadım. Taslak HTML dosyası (`taslaklar/2026-12-21-emmar-wordpress-balamale-...html`) güncellenmedi, düzeltmeler sadece onay JSON'unda.\n\n- **Sudabilă ölçüleri:** Katalogdaki 12×56 (EV-OP12A) ve 24×28×180 artık metinde. Tablo, poartă bölümü, \"Pe scurt\" ve SSS'te \"14×65'ten\" yerine \"12×56 – 30×160 mm\" yazıyor. Eski \"diametre de la 14\", \"lungimi de la 65 la 160\" ifadeleri kalktı. Kod aralığı da EV-OP12A … EV-OP30A oldu.\n- **Poartă familya sayısı:** \"trei familii\" yerine \"patru familii\" yazıyor. Dördüncü olan cilindrică için \"utilizarea nespecificată\" notu eklendi.\n- **Ușă balama sayısı:** Tek ifade kullanıldı: \"ca regulă generală, două sau trei balamale\".\n- **Doğrulanamayan iddialar:** \"cele mai simple din grup\", \"poarta mai mare trebuie să stea pe balama mai lungă și mai groasă\" ve \"lemn: cu șuruburi sau piulițe pe stâlp\" cümleleri çıkarıldı. Son cümlenin yerine yalnızca sudabilă (EV-OP) balamaların metal çerçeveye kaynaklandığını söyleyen cümle geldi.\n- **Kullanım bilgisi uydurma:** Cilindrică ve fluture için tablodaki kullanım hücreleri \"nespecificat în catalog\" oldu. Cilindrică maddesine \"catalogul nu spune pentru ce se folosește\" notu eklendi. Sudabilă satırının kullanımı \"structuri metalice (se sudează)\" olarak daraltıldı.\n\nFiyat ve mağaza linki yok, site adı düz metin ve imza satırı yerinde. Metin onay dosyasında; yayın sırası çalıştırıcıda.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": [
+    "Emmar · WordPress · Menteşe (balama) seçimi: kapı, bahçe kapısı, mobilya, kaynaklı → patrona sorulmadı, duzeltilecek/ klasörüne kondu"
+  ]
+}
