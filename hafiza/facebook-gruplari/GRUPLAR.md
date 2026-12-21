@@ -42,5 +42,6 @@ Yemek tarifi grupları (Retete..., 621B/173B) ev kullanıcısı + reklam yasağ�
 - Genel HoReCa → karma (haftanın sezon-plani konusu).
 
 ## Üyelik durumu (21.12)
-AmbalajShop.ro sayfası üye: 680928095405569 (HoReCa Providers), 357656575034283 (Specialistilor Cofetari), 1307997639796866 (firma de catering), 177998876170268 (cofetării/patiserii/brutarii — zaten üye), 1326007064889893 (HoReCa România — zaten üye).
-Sıradaki katılımlar (haftada ≤5): 585156396101336, outlethoreca, 1182074732849535, 1472881680227241, 553971468643249, 1422620098073817, 683254235104173, 1168067877028343.
+Not (21.12): yeni katılınan 3 grubun "Hakkında"sında yazılı kural yok (alım-satım grupları → A); konu ekipman ağırlıklı, ilk paylaşım katılımdan sonraki gün.
+AmbalajShop.ro sayfası üye: 585156396101336 (Outlet Horeca — 21.12 katıldı, anında kabul), outlethoreca (Outlet HoReCa - România — 21.12 katıldı, anında kabul), 1182074732849535 (Echipamente restaurante/brutărie/fast-food — 21.12 katıldı, anında kabul), 680928095405569 (HoReCa Providers), 357656575034283 (Specialistilor Cofetari), 1307997639796866 (firma de catering), 177998876170268 (cofetării/patiserii/brutarii — zaten üye), 1326007064889893 (HoReCa România — zaten üye).
+Bu hafta katılım: 3/5 (21.12). Sıradaki katılımlar (haftada ≤5): 1472881680227241, 553971468643249, 1422620098073817, 683254235104173, 1168067877028343.

@@ -34,3 +34,11 @@
 
 ## Kayıt
 paylasilanlar.md: | tarih | grup | ürün | fiyat yazıldı mı | durum (yayında/onay bekliyor/silindi) | gönderi adresi |
+
+## Teknik not (21.12 öğrenildi)
+- Metni `type` ile yazma: diyalog kapanabiliyor/odak kayıyor. Doğrusu: composer diyaloğunu bul (role=dialog + contenteditable + "Gönderi oluştur"),
+  görseli O DİYALOGUN input[type=file]'ına DataTransfer ile ekle, sonra editöre focus + ClipboardEvent('paste', text/plain) ile metni yapıştır.
+  Sayfadaki ilk input[type=file] yorum kutusuna ait olabilir — asla diyalog dışındaki input'u kullanma.
+- Linkin sonundaki büyük harfli parça "bahsetme" önerisi açabilir: metinde boş bir yere tıklayıp kapat, editörde mention olmadığını kontrol et.
+- Sayfa fotoğraf ızgarasında fbid eşlemesi kayabiliyor: görseli almadan önce fotoğraf sayfasını ekran görüntüsüyle doğrula.
+- Yeni katılınan gruba aynı gün paylaşım yapılmaz (agresif görünmesin); ertesi gün başlanır.
