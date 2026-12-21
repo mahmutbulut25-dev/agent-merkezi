@@ -64,3 +64,4 @@
 | 2026-12-21 | Cum împachetezi lasagna pentru livrare? \| Caserolă din aluminiu 784 / 107L \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/caserola-aluminiu-784-107l-707-pentru-productie-horeca-i03wT | https://youtube.com/shorts/xX9kYcBF9uQ |
 | 2026-12-21 | Cozonacii tăi arată banal pe tejghea? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/tava-lemn-cozonac-100x50-cm-LyMlK | https://youtube.com/shorts/hB4H-pq3Ab0 |
 | 2026-12-21 | Vitrina ta de patiserie arată dezordonat? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/punga-kraft-alba-14-pentru-ambalare-profesionala-b2o3A | https://youtube.com/shorts/twVMKpk2hYQ |
+| 2026-12-21 | Ai nevoie de caserole pentru cuptor? \| Caserolă din aluminiu 729 / 129L \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/caserola-din-aluminiu-729-129l-pentru-productie-horeca-ksrgy | https://youtube.com/shorts/nsUtbau2CVA |
