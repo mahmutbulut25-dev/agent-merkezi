@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-21 07:09",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 281,
+  "rapor": "Pazartesi SEO raporu (21.12): bugünkü işler tamamlandı ama Search Console verisi 17.12'den beri yenilenmediği için haftalık sıra değişimini ölçemedim.\n\n⚠️ Search Console'dan yeni veri gelmedi; sıra değişimi gelecek veriyle ölçülecek.\n⚠️ Emmar'da olası fiyat hatası: dağıtıcıda 6 yollu (82,59 lei) 3 yolludan (83,79 lei) ucuz görünüyor. Yazılımcı listesine yazdım.\n\n📊 Haftalık durum (17.12 verisiyle)\n- Ana rehberlerin 2'si yayında: pizza (18.12) ve pastane (20.12). Takvimin 4 gün önündeyiz.\n- Marka adı dışındaki aramalardan 8 tık geldi. İlk 10'da 2 kelimemiz var: \"ambalaj\" 7,4. sırada, \"novapak ambalaje\" 6,4. sırada.\n- En yakın fırsatlar: \"cutii pizza 32x32\" ve \"caserole prajituri\" 19. sırada.\n- Bloglar: Blogger'da Google'ın dizine aldığı yazı 0/12, WordPress horecalazi'de 3/13. Henüz hiçbir blog tık getirmiyor.\n- e-ambalaj'ın 10 hedef kelimesi: \"ambalaj\" 7,4; \"cutii tort\" 40,9; \"cutii prajituri\" 45; \"ambalaje cofetarie\" 49,7. Kalan 6 kelimede hiç görünmüyoruz. e-ambalaj'ın sırası yazılamadı, Semrush kapalı.\n\n🔑 Bugünün kelimeleri (165 yeni)\n- AmbalajShop: \"pahare plastic sampanie\" (plastik şampanya bardağı), yılbaşına 10 gün var. Romanya'da toptan 50'lik set satan bir sayfa çıkmadı, bu boşluğu alabiliriz.\n- Emmar: \"distribuitor pexal\" (pexal boru dağıtıcısı). Arama sonuçlarında sadece ürün sayfaları var, seçim rehberi yok.\n- Ferroshop: \"baloane happy new year\" (yılbaşı balonu) ve \"confetti\".\n\n✅ Yapılanlar\n- 3 Tumblr rehberi paylaşıma hazır: şampanya bardağı (kaç tane, kaç ml), pexal dağıtıcı (kaç yol, kırmızı/mavi), yılbaşı balonları + konfeti.\n- 3 ürün tanıtım taslağı yazıldı ve yazılımcı listesine 3 iş eklendi:\n  - Şarap bardağı açıklamasında \"cam\" yazıyor; ölçü ve adet bilgisi birbirini tutmuyor.\n  - Dağıtıcı fiyatları kontrol edilecek.\n  - Rehber sitedeki bazı kategori sayfaları yapay zekâ araçlarının okuyabileceğinden uzun; bölünmeli.\n- Bu haftanın 5 hedef kelimesi belirlendi; yarın için e-ambalaj'ın kelimeleri (\"tăvițe cozonac\", \"bețe frigărui\") taranacak.\n\nBugünü",
+  "onaylar": [],
+  "eylemler": [
+    "Emmar Tumblr rehberi: pexal dağıtıcı (distribuitor pexal 16 mm) — kaç yol, kırmızı/mavi, 3/4\" mü 1\" mi. Hedef: distribuitor pexal / 16 / 3-4-5 cai (21.12, 11 öneri). SERP'te sadece ürün sayfaları var, rehber yok. Bilgiler katalogdan; fiyat yok, mağaza linki yok. 16.12'deki modüler dağıtıcı yazısından farklı ürün (pexal 16 mm). → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/836585116659761152 · Telegram'a duyuruldu https://t.me/emmar_ro/29",
+    "Ferroshop Tumblr rehberi (Revelion 10 gün): 'Happy New Year' folyo balonlar — 5 model, hangisi nereye, yanına konfeti. Hedef: baloane happy new year, baloane revelion, confetti (21.12). Bilgiler katalogdan; fiyat yok, mağaza linki yok, başka marka/karakter yok. → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/836585117958963200 · Telegram'a duyuruldu https://t.me/ferroshop_ro/34"
+  ],
+  "tetiklenen": [],
+  "hatalar": [
+    "ambalajshop-tumblr-pahare-sampanie.json: Eylem kurallara uymuyor: aynı konu bu markada zaten yayında (https://ghidulambalajelor.blogspot.com/2026/12/pahare-de-sampanie-si-de-vin-pentru.html); tekrar yazı SEO'ya zarar verir"
+  ],
+  "notlar": [],
+  "gorsel": []
+}

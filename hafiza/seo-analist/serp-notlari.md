@@ -246,3 +246,13 @@ Kazanmak için: bilgi rehberi + fiting seçim listesi (Tumblr 20.12); sonra PPR 
 Görülen: tamamen yabancı — tingstad.se (pizza paper 30×30 greaseproof, 1000'li), huhtamaki, pakowanko.pl, droppe; tek Romen sonuç ilgisiz (Hornbach pizza tahtası). Romence satıcı/rehber YOK.
 Bizde: Hârtie cu PP pentru pizza 30 × 30 cm, 1000 buc/bax (kategori yanlış "Cutii", T15).
 Kazanmak için: tek Romen sayfa olmak yeterli → rehber (Tumblr 20.12) + Ambalaj 101 #28/#29 + cutii pizza rehberinden iç bağ.
+
+## 2026-12-21 — "pahare sampanie plastic cu picior set 50 buc" (ambalajshop, Revelion)
+Görülen: Action (6'lı, 130 ml, perakende), eMAG ve Altex "pahare" kategori filtreleri (çoğu cam/kristal), Shein, Fruugo (330 ml 50'li bardak, ayaksız), Walmart (ABD). Romen B2B/HoReCa "50 buc cu picior" sayfası ve "kaç bardak lazım" rehberi YOK.
+Bizde: Pahare transparente pentru șampanie 120 ml cu picior, 50 buc (URL 250 ml uyuşmazlığı); SAN 150 cc 6 buc (3 renk); Vin 160 ml 50 buc (malzeme çelişkisi T16).
+Kazanmak için: adet hesabı (kişi × 1–2 kadeh) + 50'lik set + ml tablosu olan Romence rehber → Tumblr (21.12); PAHARE ana rehberinde "Revelion" bölümü.
+
+## 2026-12-21 — "distribuitor pexal 16 mm 4 cai tur retur" (emmar)
+Görülen: Dedeman (Ferro inox debitmetreli 3–8 căi, 16 × 1/2 racord), Hornbach (PPR distribuitor 3–5 căi roșu/albastru — 20 mm, pexal değil), Uponor katalog, Festo PDF (alakasız). Tamamı ürün sayfası; "kaç yol / kırmızı mı mavi mi / 3/4 mü 1 mi" Romence rehberi YOK.
+Bizde: Distribuitor pexal 16 mm 2–5 căi, roșu/albastru, racord 3/4" ve 1" (5 căi albastru sadece 1"); modüler pirinç 3/4 × 1/2 (fiyat anomalisi T17).
+Kazanmak için: seçim rehberi (yol sayısı = devre sayısı, tur/retur çifti, 3/4"/1" ana bağlantı) → Tumblr (21.12) + pexal rehberine iç bağ.
