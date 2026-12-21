@@ -1,0 +1,24 @@
+{
+  "zaman": "2026-12-21 08:54",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 119,
+  "rapor": "3 taslak hazır, hafıza kayıtları yazıldı. İşim bitti; rapor aşağıda.\n\n✅ 3 marka için 1'er taslak hazır. Görseller bulutta üretilecek, ardından kontrollerden geçip yayınlanacak.\n\n- AmbalajShop (11:00): Fish & Chips kraft menü kutusu, kapaklı, 100'lük set. Fiyatlar 77,55 / 102,91 / 156,85 RON (TVA dahil). Görselde kutu boş.\n- Emmar (09:30): İnox ısıtma kollektörü seti, 556,99 RON (TVA dahil). Kış sezonunda ısıtma tesisatı yapan ustalara yönelik.\n- Ferroshop (19:30): Işıklı, numaralı çekmeceli ahşap Noel evi, 37 cm, 70,99 RON (TVA dahil). Noel'e 4 gün kaldığı için sezon geri sayımı açısıyla.\n\nℹ️ Doğrulanamadığı için paylaşıma girmeyenler:\n- AmbalajShop: kutu ölçü birimi (mm mi cm mi), gıdaya uygunluk ve yağ geçirmezlik.\n- Emmar: kollektörün bağlantı çapları, basıncı ve tam çıkış sayısı.\n- Ferroshop: ışık rengi ve modu.\n\nBu çalışmada bu ortamda Bash izni verilmedi. Ürün Bilgi Bekçisi'ni ben çalıştırmadım. Taslakları kontrol listesine göre elle denetledim. Bekçi taslakları çalıştırıcıda otomatik geçecek.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Cutii Fish & Chips Natur cu capac, 100 buc/set → ambalajshop: Facebook ✓ (gönderi 721940204339192_122193556388974055), Instagram ✓ (gönderi 18027507146950614)",
+    "Emmar · Set distribuitor INOX cu aerisitor manual și robinet de golire, 1-7 căi → emmar: Facebook ✓ (gönderi 1294303120443630_122129773419501036), Instagram ✓ (gönderi 18136790975498940)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=85sn deneme=1 gecti=True atlandi=None sorunlar=[]",
+    "görsel [emmar]: süre=125sn deneme=2 gecti=True atlandi=None sorunlar=[]",
+    "görsel [ferroshop]: süre=180sn deneme=2 gecti=False atlandi=None sorunlar=[\"'Sertărașe' kelimesindeki 'ș' harfi bozuk ya da cedilli 'ş' gibi görünüyor, virgüllü 'ș' olduğu doğrulanamadı\", 'Ürün gerçek fotoğrafla büyük ölçüde aynı, ancak üretilen görselde ürün daha dik ve önden çekilmiş. Çekmece numaraları ve oranlar gerçek fotoğrafla harf harf doğrulanamadı', \"'Căsuță' kelimesindeki 'ț' işaretinin doğruluğu küçük boyutta kesin okunamadı\"]",
+    "Ferroshop · Căsuță decorativă din lemn de Crăciun cu lumină, 37 cm → patrona sorulmadı, duzeltilecek/ klasörüne kondu"
+  ]
+}
