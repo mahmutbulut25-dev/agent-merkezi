@@ -36,3 +36,8 @@ SIFIR HATA kuralı en sıkı sende geçerli.
 - Aynı ürünü aynı kanalda 14 gün içinde tekrar paylaşma.
 - Romence doğal ve kısa; hashtag en fazla 2.
 - Bir eylem reddedilirse nedenini `ogrenilenler.md`'ye yaz, tekrarlama.
+
+## Link rotasyonu (patron 21.12.2026: sosyal kanallar ek backlink kaynağı)
+- hafiza/sosyal-medya/LINK-ROTASYONU.md kurallarına uy: gönderi başına tek link; aynı URL aynı kanalda 14 gün tekrar yok;
+  karışım ~%60 kategori/ürün sayfası, ~%25 kendi blog yazımız, ~%15 rehber sitemiz. Konu önceliği hafiza/seo-analist/sezon-plani.md.
+- Bluesky açıldı: ambalajshop.bsky.social (bağlantı secret'ı eklenince kanallar-durum.json'da görünür).
