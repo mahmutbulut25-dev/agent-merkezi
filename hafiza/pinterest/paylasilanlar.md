@@ -107,3 +107,4 @@ ve happy (8E3ye, tek boş fotoğrafı kullanıldı). Tort pillar (WP 20.12) pinl
 | 2026-12-20 | 🎬 Cum ambalezi pâinea pentru clienți? AmbalajShop.ro | https://ambalajshop.ro/urun/pungi-cu-fereastra-din-hartie-kraft-100-buc-ZByQl | Shorts videosu (video pin, AI etiketli) | Ghiduri HoReCa |
 | 2026-12-20 | 🎬 Cum împachetezi mâncarea pentru livrare? Caserola Aluminiu 187l AmbalajShop.ro | https://ambalajshop.ro/urun/caserola-din-aluminiu-187l-pentru-productie-horeca-l8I8P | Shorts videosu (video pin, AI etiketli) | Take-away |
 | 2026-12-20 | 🎬 Folia alimentară se rupe pe tejghea? AmbalajShop.ro | https://ambalajshop.ro/urun/dispenser-folie-stretch-inox-30-UWf74 | Shorts videosu (video pin, AI etiketli) | Ghiduri HoReCa |
+| 2026-12-21 | 🎬 Ai lipii de împachetat azi? Pungi din Hârtie Natur pentru Lipie AmbalajShop.ro | https://ambalajshop.ro/urun/pungi-hartie-kraft-natur-cu-lipire-ambalaj-eco-8Eatq | Shorts videosu (video pin, AI etiketli) | Ghiduri HoReCa |
