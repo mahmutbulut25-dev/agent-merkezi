@@ -111,3 +111,12 @@ ve happy (8E3ye, tek boş fotoğrafı kullanıldı). Tort pillar (WP 20.12) pinl
 | 2026-12-21 | 🎬 Cum împachetezi lasagna pentru livrare? Caserolă din aluminiu 784 / 107L AmbalajShop.ro | https://ambalajshop.ro/urun/caserola-aluminiu-784-107l-707-pentru-productie-horeca-i03wT | Shorts videosu (video pin, AI etiketli) | Take-away |
 | 2026-12-21 | 🎬 Cozonacii tăi arată banal pe tejghea? AmbalajShop.ro | https://ambalajshop.ro/urun/tava-lemn-cozonac-100x50-cm-LyMlK | Shorts videosu (video pin, AI etiketli) | Cofetării |
 | 2026-12-21 | 🎬 Vitrina ta de patiserie arată dezordonat? AmbalajShop.ro | https://ambalajshop.ro/urun/punga-kraft-alba-14-pentru-ambalare-profesionala-b2o3A | Shorts videosu (video pin, AI etiketli) | Cofetării |
+| 2026-12-21 | Ce cutie cu fereastră alegi pentru fursecuri, prăjituri cu cremă sau torturi mici? | https://sfaturideambalare.tumblr.com/post/836132072980692992 | cutie-alba-cu-fereastra-pentru-pachete-premium-cegJk ürün fotoğrafı (boş beyaz pencereli kutu, I3aUNQwD6YPpEnn7wxCJ; doğrudan görsel URL'si, AI kapalı) | Cofetării |
+| 2026-12-21 | Caserole PP cu capac: pătrate sau dreptunghiulare? Ce dimensiune alegi pentru porții | https://ghidulambalajelor.blogspot.com/2026/12/caserole-pp-cu-capac-patrate-sau.html | caserola-pp-rectangulara-neagra-500-ml-cu-capac-Y7kIC ürün fotoğrafı (boş kapalı siyah caserolă, şeffaf capac, cRaSgdOerZm7ZaOsz9Gs; doğrudan görsel URL'si, AI kapalı) | Take-away |
+| 2026-12-21 | Ai porții mici de desert sau praline? Cutii aurii ovale cu mâner | https://ambalajshop.ro/urun/cutii-tort-aurii-ovale-pentru-cofetarii-si-evenimente-UodfX | aynı sayfa (ürün fotoğrafı, boş kapalı altın oval mânerli kutu, NvxRHxUza8bmVyIyc8IN; doğrudan görsel URL'si, AI kapalı) | Cofetării |
+
+Not (21.12.2026): PIZZA kümesinin yayımlanmış blog yazılarının hepsi pinlendi (WP 40-45-50 cm yazısı henüz yayımlanmadı) → bugün blog pinleri
+PASTANE (Tumblr pencereli kutular) + CASEROLE (Blogger caserole PP). Tripod (kkhEI, GdTOVc5Bm0TUZLwIz6Z3 498×461) ve disk (a4V979I1…, llejqjSW…
+1600×1310) görselleri yatay → doğrudan görsel URL'si de "Uygun görsel bulunamadı" veriyor; zoom ile alınan görüntünün ID'si yok (upload_image'e verilemez),
+ambalajshop görselleri CORS'a kapalı (Pinterest sekmesinden fetch olmuyor). Bu ikisi için kare görsel yolu yok → pinleme. Pizza ürün sayfaları tükendi;
+ürün pini olarak gelecek haftanın (PASTANE) ürünü seçildi.
