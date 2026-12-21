@@ -125,3 +125,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-20 | Cum ambalezi pâinea pentru clienți? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/pungi-cu-fereastra-din-hartie-kraft-100-buc-ZByQl |  | https://youtube.com/shorts/oyyUYxq15nk |
 | 2026-12-20 | Cum împachetezi mâncarea pentru livrare? \| Caserola Aluminiu 187l \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/caserola-din-aluminiu-187l-pentru-productie-horeca-l8I8P |  | https://youtube.com/shorts/FOMWEW2Q9rQ |
 | 2026-12-20 | Folia alimentară se rupe pe tejghea? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/dispenser-folie-stretch-inox-30-UWf74 |  | https://youtube.com/shorts/k9Jw0OWgWF4 |
+| 2026-12-21 | Ai lipii de împachetat azi? \| Pungi din Hârtie Natur pentru Lipie \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/pungi-hartie-kraft-natur-cu-lipire-ambalaj-eco-8Eatq |  | https://youtube.com/shorts/4A5peMyJhZo |
