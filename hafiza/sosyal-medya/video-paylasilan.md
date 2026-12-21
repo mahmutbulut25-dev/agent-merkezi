@@ -160,3 +160,9 @@
 | 2026-12-20 | ambalajshop | https://youtube.com/shorts/oyyUYxq15nk | ✓ 2225660764975442 | ✓ 18159096283466891 |
 | 2026-12-20 | ambalajshop | https://youtube.com/shorts/FOMWEW2Q9rQ | ✓ 1197473152967480 | ✓ 18436135255149413 |
 | 2026-12-20 | ambalajshop | https://youtube.com/shorts/k9Jw0OWgWF4 | ✓ 2927908297594080 | ✓ 17900127900511017 |
+| 2026-12-21 | emmar | emmar:https://emmar.ro/produs/distribuitor-modular-34x-12-3-cai-6327:2026-12-21 | ✓ 1880107129706437 | ✓ 18110596577356340 |
+| 2026-12-21 | emmar | emmar:https://emmar.ro/produs/prescontrol-epc1-3103:2026-12-21 | ✓ 1668069884252551 | ✓ 18016533635808635 |
+| 2026-12-21 | emmar | emmar:https://emmar.ro/produs/conector-reparatie-furtun-12-13mm-eco-8734:2026-12-21 | ✓ 1151257444179880 | ✓ 18143814112638262 |
+| 2026-12-21 | emmar | emmar:https://emmar.ro/produs/lacat-40mm-4104:2026-12-21 | ✓ 1228866223129811 | ✓ 18083675888760363 |
+| 2026-12-21 | emmar | emmar:https://emmar.ro/produs/para-dus-trei-functii-buton-onoff-si-reglaj-debit-6595:2026-12-21 | ✓ 1726675245646408 | ✓ 18178496296461841 |
+| 2026-12-21 | emmar | emmar:https://emmar.ro/produs/baterie-bucatarie-tip-lebada-gat-flexibil-4554:2026-12-21 | ✓ 3737322086437088 | ✓ 18360950668284937 |

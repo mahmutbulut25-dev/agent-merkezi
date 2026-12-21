@@ -109,3 +109,9 @@
 | 2026-12-20 | Ți s-a încurcat furtunul în grădină? \| Furtun gradina 1/2x50m \| Emmar.ro #Shorts | https://emmar.ro/produs/furtun-gradina-12x50m-9080 |  | https://youtube.com/shorts/WL6W6vMnVc4 |
 | 2026-12-20 | Montezi accesorii de baie la client? \| Suport periute dinti Germania \| Emmar.ro #Shorts | https://emmar.ro/produs/suport-periute-dinti-germania-5257 |  | https://youtube.com/shorts/aFjSGNmmlyM |
 | 2026-12-20 | Cât de caldă e apa din instalație? \| Termometru imersie axial Φ63 cu tija 100mm \| Emmar.ro #Shorts | https://emmar.ro/produs/termometru-imersie-axial-f63-cu-tija-100mm-7687 |  | https://youtube.com/shorts/o8DQKonpOY4 |
+| 2026-12-21 | Ai calorifer cu mai multe racorduri? \| Distribuitor modular 3/4x 1/2 \| Emmar.ro #Shorts | https://emmar.ro/produs/distribuitor-modular-34x-12-3-cai-6327 |  | FB+IG: ✓ 1880107129706437 |
+| 2026-12-21 | Pompa de apă pornește și se oprește mereu? \| Prescontrol EPC1 \| Emmar.ro #Shorts | https://emmar.ro/produs/prescontrol-epc1-3103 |  | FB+IG: ✓ 1668069884252551 |
+| 2026-12-21 | Ți s-a tăiat furtunul din grădină? \| Conector reparatie furtun \| Emmar.ro #Shorts | https://emmar.ro/produs/conector-reparatie-furtun-12-13mm-eco-8734 |  | FB+IG: ✓ 1151257444179880 |
+| 2026-12-21 | Ai nevoie de un lacăt pentru ușa de la magazie? \| Lacat 40mm \| Emmar.ro #Shorts | https://emmar.ro/produs/lacat-40mm-4104 |  | FB+IG: ✓ 1228866223129811 |
+| 2026-12-21 | Duș slab, cu apă puțină? \| Para dus trei functii buton on/off si reglaj debit \| Emmar.ro #Shorts | https://emmar.ro/produs/para-dus-trei-functii-buton-onoff-si-reglaj-debit-6595 |  | FB+IG: ✓ 1726675245646408 |
+| 2026-12-21 | Se scurge apa pe lângă chiuvetă? \| Baterie bucatarie tip lebada gat flexibil \| Emmar.ro #Shorts | https://emmar.ro/produs/baterie-bucatarie-tip-lebada-gat-flexibil-4554 |  | FB+IG: ✓ 3737322086437088 |
