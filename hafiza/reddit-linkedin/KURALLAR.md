@@ -38,3 +38,8 @@ Patron: "canlı insanlara bulaşmadan internet mecrasında herşeyi yapabilirsin
 - Metni dosyaya yaz ve çalıştır: `python3 araclar/ro_kalite.py --dosya metin.txt --lt --duzelt`
   → çengelli ş/ţ otomatik düzelir; "supheli" (diakritiksiz kelime) ve "languagetool" bulgularını düzelt, sonra paylaş.
   LanguageTool'a ulaşılamazsa (null) diakritik kontrolüyle devam et.
+
+## X (Twitter) — AmbalajShop.ro: x.com/ambalajshop (21.12.2026; eski @novapakro hesabı patron onayıyla AmbalajShop.ro'ya çevrildi)
+- Günde 1 gönderi (DENGELİ). Tarayıcıdan, sadece bu hesaptan. Kısa Romence metin (≤280), 1 görsel, 1 ambalajshop.ro linki.
+- Konu: o günün LinkedIn/blog rehberinin kısa özeti veya bir ürün; bilgi sadece feed/katalog + hafiza/marka-baglam.md.
+- Takip etme, beğeni, yanıt, DM YOK (gerçek kişilerle temas yasağı). Eski Novapak gönderilerine dokunma.
