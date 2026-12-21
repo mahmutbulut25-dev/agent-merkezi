@@ -121,3 +121,4 @@ PASTANE (Tumblr pencereli kutular) + CASEROLE (Blogger caserole PP). Tripod (kkh
 ambalajshop görselleri CORS'a kapalı (Pinterest sekmesinden fetch olmuyor). Bu ikisi için kare görsel yolu yok → pinleme. Pizza ürün sayfaları tükendi;
 ürün pini olarak gelecek haftanın (PASTANE) ürünü seçildi.
 | 2026-12-21 | 🎬 Ai nevoie de caserole pentru cuptor? Caserolă din aluminiu 729 / 129L AmbalajShop.ro | https://ambalajshop.ro/urun/caserola-din-aluminiu-729-129l-pentru-productie-horeca-ksrgy | Shorts videosu (video pin, AI etiketli) | Take-away |
+| 2026-12-21 | 🎬 Cum prezinți pasca în cofetărie? Tăviță din Lemn pentru Pască AmbalajShop.ro | https://ambalajshop.ro/urun/tava-lemn-pentru-pasca-18-x-5-cm-EulpM | Shorts videosu (video pin, AI etiketli) | Cofetării |
