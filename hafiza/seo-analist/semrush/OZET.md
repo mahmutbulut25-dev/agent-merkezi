@@ -44,3 +44,15 @@ ferroshop.ro 11 kelime, trafik ~4, bağlantı yok (yeni site).
 - Backlink yeni/kaybedilen: bugün alınmadı (blok 4-5 sırada).
 - Yeni boşluk kelimeleri (KMT): caserola termica 2,9K, caserole termice 1,9K, platouri aperitive 12,1K (çoğu yemek niyetli),
   platouri prajituri 590, platouri unica folosinta 210, pungi hartie personalizate 320, pahare carton personalizate 140, cutii pizza personalizate 140 (KD 3).
+
+### 21.12.2026 (Semrush; Position Tracking canlı 20.12 → 21.12, rakiplerle birlikte ilk gün)
+- Hedef kelimeler — biz | e-ambalaj (PT 20→21): ambalaj 31→33 | 5→1 · cutii pizza 28→27 | 17 · cutii tort 40→39 | 27→26 · cutie tort 38 | 32 ·
+  pungi hartie yok | 3→4 · pungi de hartie yok | 3→1 · caserole unica folosinta yok | 7→1 · tavite cozonac yok | yok (evamar 6.) ·
+  bete frigarui yok | 19→18 · boluri supa yok | 7 · platou cu capac yok | 2 · pahare bere yok | yok · ambalaje cofetarie 55 | 2 ·
+  caserole plastic 42 | 21 · sosiere 37→47 (biz düştü) | 8→1 · cutii burger 3→2 (en iyi kelimemiz; e-ambalaj 7→2, evamar 1).
+- Rakip liderlikleri (PT 21.12): profipacking cutii tort/cutii pentru tort/discuri tort 1.; evamar cutii pizza, pahare din plastic, pahare unica folosinta,
+  caserole unica folosinta 1.; snick tacamuri unica folosinta 1.; e-ambalaj sacose hartie, punga hartie cu fereastra, tacamuri 1. Görünürlük: e-ambalaj %16,8, evamar %15,3, profipacking %9,8, sanito %1,3, biz %0,86.
+- Organic (veri 20.12): biz 136 kelime / 49 trafik (değişmedi); yeni "caserole plastic cu capac" 33., kayıp "pungi nunta". e-ambalaj 16 değişim: caserole plastic cu capac 38→26, cutii dulci 20→42, "set caserole" ve "pungi nunta" kayıp.
+- Backlink: bize 6 yeni alan (5'i .shop spam, 1 gerçek: shaormap.ro AS 11), kayıp yok. e-ambalaj 397 alan (+19 yeni / -39 kayıp; kuplio.ro, couponiada.ro, stirigorj.ro kaybetti);
+  profipacking 518 (+18 yeni; yeni .ro'lar yerel haber advertorial'ları), shaormap.ro üçümüze de aynı gün bağlandı.
+- Rakip sayfa bulguları: evamar /categorie/pahare-plastic/ 1,3K trafik (+347) — "pahare din plastic" (1,6K) 1.; evamar ve snick blog yazıları (reciclare simboluri, materiale biodegradabile, napron, FIFO) trafik getiriyor.
