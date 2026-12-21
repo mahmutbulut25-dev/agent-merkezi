@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-21 09:01",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "haftalik-karne",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 26,
+  "rapor": "📊 Haftalık karne (15–21 Aralık)\n\n🟢 Hiçbir çalışma başarısız olmadı. Onay bekleyen iş yok, sistem durdurulmamış.\n\n• Yönetici: 8 çalışma, 8 başarılı, 0 hatalı.\n• Site Sağlığı: 12 kontrol, 12 başarılı. Sorun çıkmadı.\n• Sosyal Medya: 7 çalışma, 7 başarılı. Pazar günü paylaşım günü olmadığı için taslak çıkmadı. Bugün 3 marka için 1'er taslak hazırlandı.\n• SEO Uzmanı: 6 çalışma, 6 başarılı. Search Console verisi 17.12'den beri yenilenmediği için sıra değişimi ölçülemiyor. Emmar'da olası fiyat hatası var (dağıtıcıda 6 yollu 82,59 lei). Bu konu SEO'nun takibinde.\n• Blog Yazarı: 20 çalışma, 20 başarılı, 2 atlama (18 ve 20.12, o gün için yazı zaten yazılmıştı).\n• Rakip Takip: 3 rapor, 3 başarılı. 5 rakipte tarama hâlâ çalışmıyor, büyük bir rakip hamlesi yok.\n• Video Üretici: 7 gece çalışması, 7 başarılı.\n\nOnay ve geri bildirim: Bu hafta onaya sunulan, onaylanan, reddedilen veya düzeltilen kayıt yok. Geri bildirim dosyalarında son 7 güne ait kayıt çıkmadı. Sosyal medya ve blog kural uyumu, bu yüzden bu hafta ölçülemedi.\n\n⚠️ Tekrar konu sorunu: 8 yazı taslağı \"aynı konu bu markada zaten yayında\" diye sistem tarafından durduruldu. Emmar'da 5, AmbalajShop'ta 2, FerroShop'ta 2 (SEO ve Blog Yazarı toplamı). Bir taslak da 298 kelime ile 300 sınırının altında kaldı. Hiçbiri yayına çıkmadı, kural çalışıyor. Ama konu seçimi aynı konulara dönüyor.\n\nÖneriler:\n• Blog Yazarı ve SEO, taslak yazmadan önce markanın yayınlanmış konu listesine bakmalı. Emmar için özellikle racord, robinet ve colier konuları tekrar ediyor. Bunu bir sonraki çalışmalarında eğitim notlarına ekletiyorum.\n• Search Console verisi yenilenmezse SEO hedeflerini ölçemez. Veri aracı (`araclar/gsc.py`) bir sonraki SEO çalışmasında yeniden denenecek.\n• Yetki değişikliği önermiyorum. Bu hafta onay kaydı olmadığı için karar verecek veri yok.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
