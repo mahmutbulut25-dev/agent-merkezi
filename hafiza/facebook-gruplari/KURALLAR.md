@@ -7,10 +7,14 @@
 - Grup listesi ve sınıflar: GRUPLAR.md. Yeni grup: haftada en fazla 5 katılım, sadece A/B sınıfı, önce "Hakkında" kuralı okunur.
   Katılım sorusu çıkarsa dürüst cevap: "Furnizor pentru industria HoReCa: AmbalajShop.ro – ambalaje ... livrare în toată România."
 
-## Tempo (DENGELİ)
-- Günde 1 grup paylaşımı. Aynı gruba en fazla 7 günde 1 (grubun kuralı daha sıkıysa o). C sınıfına en fazla 14 günde 1 ve LİNKSİZ bilgi.
-- B sınıfı: sadece izin verilen gün (ör. HoReCa România → PAZARTESİ, fiyat yazılması ŞART, paylaşım değil doğrudan gönderi).
+## Tempo (patron 21.12 10:02: "gruplarda 1 paylaşım günde yap. ama bir çok grupta gruba göre farklı paylaşım yap")
+- Her GRUPTA günde en fazla 1 paylaşım; her gün BİRÇOK grupta paylaşım (günde en fazla 6 grup), her gruba KENDİ konusuna göre farklı
+  ürün + farklı metin. Aynı gün iki grupta aynı ürün/metin YOK.
+- Grubun kuralı daha sıkıysa grubun kuralı geçerli: B sınıfı sadece izinli gün (HoReCa România → pazartesi, fiyat şart);
+  C sınıfı (reklam yasak) 14 günde 1 linksiz bilgi. A sınıfında da aynı gruba üst üste gönderi yönetici onayında bekliyorsa yenisini atma.
+- Gönderiler arasında en az 10 dakika bekle (art arda hızlı paylaşım Facebook'ta spam sayılır).
 - Gönderi "yönetici onayı bekliyor" olabilir: normal. Reddedilen/silinen gönderi olursa o grubu 30 gün dinlendir, GRUPLAR.md'ye not.
+- Grup havuzu: günde en fazla 3 yeni gruba katıl (sadece A/B, önce Hakkında kuralı) — havuz büyüdükçe günlük grup sayısı dolar.
 
 ## İçerik (gruba göre)
 - GRUPLAR.md "Konu eşleşmesi": pizza grubu → pizza kutusu; cofetărie → tort/prăjitură kutuları; catering → caserole/platouri; vb.
