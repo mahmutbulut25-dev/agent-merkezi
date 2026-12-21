@@ -115,3 +115,4 @@
 | 2026-12-21 | Ai nevoie de un lacăt pentru ușa de la magazie? \| Lacat 40mm \| Emmar.ro #Shorts | https://emmar.ro/produs/lacat-40mm-4104 |  | FB+IG: ✓ 1228866223129811 |
 | 2026-12-21 | Duș slab, cu apă puțină? \| Para dus trei functii buton on/off si reglaj debit \| Emmar.ro #Shorts | https://emmar.ro/produs/para-dus-trei-functii-buton-onoff-si-reglaj-debit-6595 |  | FB+IG: ✓ 1726675245646408 |
 | 2026-12-21 | Se scurge apa pe lângă chiuvetă? \| Baterie bucatarie tip lebada gat flexibil \| Emmar.ro #Shorts | https://emmar.ro/produs/baterie-bucatarie-tip-lebada-gat-flexibil-4554 |  | FB+IG: ✓ 3737322086437088 |
+| 2026-12-21 | Ai calorifer cu mai multe racorduri? \| Distribuitor modular 3/4x 1/2 \| Emmar.ro #Shorts | https://emmar.ro/produs/distribuitor-modular-34x-12-3-cai-6327 |  | https://youtube.com/shorts/W2CeMtDpb-8 |
