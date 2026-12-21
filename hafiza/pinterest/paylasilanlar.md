@@ -110,3 +110,4 @@ ve happy (8E3ye, tek boş fotoğrafı kullanıldı). Tort pillar (WP 20.12) pinl
 | 2026-12-21 | 🎬 Ai lipii de împachetat azi? Pungi din Hârtie Natur pentru Lipie AmbalajShop.ro | https://ambalajshop.ro/urun/pungi-hartie-kraft-natur-cu-lipire-ambalaj-eco-8Eatq | Shorts videosu (video pin, AI etiketli) | Ghiduri HoReCa |
 | 2026-12-21 | 🎬 Cum împachetezi lasagna pentru livrare? Caserolă din aluminiu 784 / 107L AmbalajShop.ro | https://ambalajshop.ro/urun/caserola-aluminiu-784-107l-707-pentru-productie-horeca-i03wT | Shorts videosu (video pin, AI etiketli) | Take-away |
 | 2026-12-21 | 🎬 Cozonacii tăi arată banal pe tejghea? AmbalajShop.ro | https://ambalajshop.ro/urun/tava-lemn-cozonac-100x50-cm-LyMlK | Shorts videosu (video pin, AI etiketli) | Cofetării |
+| 2026-12-21 | 🎬 Vitrina ta de patiserie arată dezordonat? AmbalajShop.ro | https://ambalajshop.ro/urun/punga-kraft-alba-14-pentru-ambalare-profesionala-b2o3A | Shorts videosu (video pin, AI etiketli) | Cofetării |
