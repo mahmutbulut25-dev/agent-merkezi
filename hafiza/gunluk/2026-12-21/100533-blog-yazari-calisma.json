@@ -1,0 +1,23 @@
+{
+  "zaman": "2026-12-21 10:05",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 276,
+  "rapor": "Caserole rehberi taslağındaki 3 editör notunu düzelttim (`ambalajshop-wordpress-ghid-complet-caserole.json`). Başka dosyaya dokunmadım.\n\n- **\"Pe scurt\" maddesi:** Artık \"Cele mai multe caserole din PP vin în seturi de 50 (Burger & Chips și cele pentru ouă: 100)\" diyor.\n- **Alüminyum kaseler:** \"volume de la 320 cc până la 1125 cc\" olarak değişti. Katalogda 930 ve 1125 cc'lik kaseler var, ama cümleyi bunlara göre yeniden yazmadım. Aynı paragraf kapak ölçülerini sadece 320/500/650 cc'lik modeller için veriyor, 930 ve 1125 cc'lik modellerin kapakları yok.\n- **Giriş paragrafı:** \"se vinde și la coacere\" yerine \"se poate folosi și la coacere\" yazıyor. Düzeltme hem yazı metninde hem onay kutusundaki özette uygulandı.\n\nDüzeltmeleri yapınca dosyayı yeniden okumadım, ayrıca fiyat, link ve kelime sayısı kontrollerini de yeniden çalıştırmadım. Yalnızca bu üç kısa ifade değişti.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Tumblr · Porsiyonluk sos için CUPS kase: 125 mi 200 ml mi → Tumblr (ambalajshop): yayınlandı https://sfaturideambalare.tumblr.com/post/836596221802168320 · Telegram'a duyuruldu https://t.me/ambalajshop_ro/37"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: ambalajshop-tumblr-caserole-cups-125-500.json: aynı konu bu markada zaten yayında (https://sfaturideambalare.tumblr.com/post/836313238153101312); tekrar yazı SEO'ya zarar verir",
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": [
+    "AmbalajShop · WordPress · ANA REHBER 3/5 CASEROLE: caserole unica folosinta rehberi → patrona sorulmadı, duzeltilecek/ klasörüne kondu"
+  ]
+}
