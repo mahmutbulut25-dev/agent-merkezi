@@ -116,3 +116,4 @@
 | 2026-12-21 | Duș slab, cu apă puțină? \| Para dus trei functii buton on/off si reglaj debit \| Emmar.ro #Shorts | https://emmar.ro/produs/para-dus-trei-functii-buton-onoff-si-reglaj-debit-6595 |  | FB+IG: ✓ 1726675245646408 |
 | 2026-12-21 | Se scurge apa pe lângă chiuvetă? \| Baterie bucatarie tip lebada gat flexibil \| Emmar.ro #Shorts | https://emmar.ro/produs/baterie-bucatarie-tip-lebada-gat-flexibil-4554 |  | FB+IG: ✓ 3737322086437088 |
 | 2026-12-21 | Ai calorifer cu mai multe racorduri? \| Distribuitor modular 3/4x 1/2 \| Emmar.ro #Shorts | https://emmar.ro/produs/distribuitor-modular-34x-12-3-cai-6327 |  | https://youtube.com/shorts/W2CeMtDpb-8 |
+| 2026-12-21 | Pompa de apă pornește și se oprește mereu? \| Prescontrol EPC1 \| Emmar.ro #Shorts | https://emmar.ro/produs/prescontrol-epc1-3103 |  | https://youtube.com/shorts/eJzUZXyr12k |
