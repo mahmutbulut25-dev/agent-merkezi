@@ -135,3 +135,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-21 | REDDEDİLDİ: ürün adı yazısı ürünün üstünü kapatıyor | https://ambalajshop.ro/urun/tava-aurieneagra-pentru-ecler-12-buc-FWtuu | | |
 | 2026-12-21 | REDDEDİLDİ: kanca başlığı logo yazısıyla üst üste | https://ambalajshop.ro/urun/tava-triunghi-aurieneagra-pentru-prajituri-200-buc-bYncS | | |
 | 2026-12-21 | REDDEDİLDİ: bağlantı/ürün ölçüsü uyuşmuyor | https://ambalajshop.ro/urun/tava-lemn-pentru-cozonac-32x32-cm-zl7vA | | |
+| 2026-12-21 | Ai nevoie de caserole pentru cuptor? \| Caserolă din aluminiu 729 / 129L \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/caserola-din-aluminiu-729-129l-pentru-productie-horeca-ksrgy |  | https://youtube.com/shorts/nsUtbau2CVA |
