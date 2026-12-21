@@ -154,14 +154,30 @@ def _iceriyor(urun: dict, kelimeler: list[str]) -> bool:
     return any(_sade(k) in metin for k in kelimeler)
 
 
+def sezon_disi(urun: dict, kelimeler: list[str]) -> bool:
+    """Sezonu geçmiş ürün mü (ör. FerroShop'ta 21.12.2026'dan sonra Crăciun). KELİME BAŞI eşleşme: 'mos' → 'Moș' evet,
+    'frumos' hayır; 'ren' → 'ren' evet, 'tren' hayır. Başlık + kategoriye bakar."""
+    if not kelimeler:
+        return False
+    metin = " " + re.sub(r"[^a-z0-9]+", " ", _sade(f"{urun.get('baslik', '')} {urun.get('kategori', '')}")) + " "
+    for k in kelimeler:
+        kk = re.sub(r"[^a-z0-9]+", " ", _sade(k)).strip()
+        if kk and re.search(r"(?<![a-z0-9])" + re.escape(kk) + (r"(?![a-z0-9])" if len(kk) <= 3 else ""), metin):
+            return True
+    return False
+
+
 def adaylari_sec(urunler: list[dict], ayar: dict, haric_linkler: set[str], n: int, tohum: str) -> list[dict]:
     haric = ayar.get("haric_kelimeler") or []
+    sezon = ayar.get("sezon_disi_kelimeler") or []
     oncelikli = ayar.get("oncelikli_kelimeler") or []
     gruplar: dict[str, dict] = {}
     for u in urunler:
         if not stokta_mi(u):
             continue
         if haric and _iceriyor(u, haric):
+            continue
+        if sezon_disi(u, sezon):
             continue
         anahtar = ana_link(u["link"])
         if anahtar in haric_linkler:

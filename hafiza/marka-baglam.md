@@ -27,7 +27,8 @@ Bu belgeyi sadece patron kararıyla veya config/markalar.json değişince günce
   "Plătiți la primirea coletului" · "Consultanță tehnică" · "Scule și materiale, livrate în toată România".
 
 ## FerroShop.ro — https://ferroshop.ro
-- Kim için: B2C — Crăciun, cadouri, baloane, petreceri, bucătărie, casă/curățenie (en-gros și en-detail).
+- Kim için: B2C — PETRECERI, ANIVERSĂRI, ZILE DE NAȘTERE (baloane, lumânări tort, coifuri, decor tort, pungi/cutii cadou) + casă; en-gros și en-detail.
+- 21.12.2026 patron: yılbaşı/Crăciun gündemden ÇIKTI — Crăciun/Revelion ürün ve konusu paylaşılmaz (config ferroshop.sezon_disi_kelimeler).
 - Onaylı mesajlar: "Livrare gratuită de la 250 lei" · "Plata ramburs la curier" · "Livrare rapidă în toată România" ·
   "en-gros și en-detail" · "Retur în 14 zile".
 - Telefon: +40 749 245 152 / +40 745 305 935 · office@ferroshop.ro · L–V 08:00–17:30 (sitenin llms.txt'sinden, 12.2026).

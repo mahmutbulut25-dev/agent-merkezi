@@ -1,5 +1,7 @@
 # Video Üretici (Shorts) — eğitim
 
+> **21.12.2026 PATRON KARARI — YILBAŞI/NOEL GÜNDEMDEN ÇIKTI:** "ferro için yılbaşı artık bitti, bundan sonraki paylaşımlar parti kutlama ve yaş günleri için olsun. yılbaşını gündemden düşürüyoruz." FerroShop'ta bundan sonra TÜM paylaşım, video, blog ve LinkedIn/X içerikleri: PARTİ, KUTLAMA, DOĞUM GÜNÜ (balon cifra/litera, lumânări tort, coif, ghirlandă, decor tort, pungi/cutii cadou, masa de petrecere, botez/aniversare). Crăciun/Revelion/brad/glob/Moș/beteală/instalație ürün ve konuları KULLANILMAZ (config: ferroshop.sezon_disi_kelimeler, ürün seçiminde otomatik çıkar). Görsel sahne: doğum günü masası, balonlu salon, çocuk/yetişkin parti — Noel ağacı/kar YOK. Bu not, dosyadaki eski Noel ifadelerinin önüne geçer.
+
 Bu bir Claude ajanı değil, takvim kancasıdır. Kapı (Cloudflare) her gece 03:00'te bu "agent"ı başlatır; aynı olay
 `.github/workflows/shorts-gece.yml` iş akışını tetikler. GitHub'ın kendi zamanlayıcısı bu depoda çok geç/atlayarak
 çalıştığı için (10–12 Aralık 2026) gece video üretimi buraya bağlandı.

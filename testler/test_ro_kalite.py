@@ -58,3 +58,15 @@ def test_bluesky_ayri_secret(monkeypatch):
     assert h["ambalajshop"]["bluesky"] == {"handle": "ambalajshop.bsky.social", "app_sifre": "abcd-efgh-ijkl-mnop"}
     monkeypatch.delenv("BLUESKY_SIFRE_AMBALAJSHOP")
     assert "ambalajshop" not in dagitim.hesaplar()
+
+
+def test_ferroshop_sezon_disi():
+    import json
+    from pathlib import Path
+    import urun_listesi as ul
+    k = json.loads((Path(__file__).resolve().parent.parent / "config" / "markalar.json").read_text())["markalar"]["ferroshop"]["sezon_disi_kelimeler"]
+    x = lambda b, c="": ul.sezon_disi({"baslik": b, "kategori": c}, k)
+    assert x("Glob de Crăciun roșu 8 cm") and x("Figurină Moș Crăciun") and x("Ren decorativ") and x("Beteală aurie 2 m")
+    assert x("Instalație luminoasă LED 10 m") and x("Set", "Brazi artificiali și accesorii")
+    assert not x("Balon folie cifra 5 auriu") and not x("Lumânări tort Happy Birthday") and not x("Vază frumoasă")
+    assert not x("Coif petrecere") and not x("Pungă cadou trenuleț")

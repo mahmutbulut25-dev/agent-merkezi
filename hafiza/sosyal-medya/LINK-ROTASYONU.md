@@ -8,7 +8,7 @@ Amaç: her kanal markanın sitesine ve kendi içerik ağımıza DÜZENLİ ve ÇE
 - Linkler SADECE depodan: feed/katalog (calisma/veri/katalog-<marka>.json veya rehber/<marka>/chatgpt-feed.jsonl "url"),
   yayinlar.jsonl, rehber/<marka>/sitemap.xml. Canlı siteye istek atılmaz, link uydurulmaz. UTM ekleme (temiz adres).
 - Marka eşleşmesi: AmbalajShop gönderisi → ambalajshop.ro; Emmar → emmar.ro; FerroShop → ferroshop.ro (11.12 takası: Emmar=tesisat/hırdavat,
-  FerroShop=Noel/hediye/parti/ev).
+  FerroShop=parti/kutlama/doğum günü; 21.12'den beri Crăciun/yılbaşı linki YOK).
 - Konu sırası: hafiza/seo-analist/sezon-plani.md (önce oradaki kategoriler) — paylaşım, blogda yazılan konunun aynı kategori sayfasına
   link verirse Google'a "konu + sayfa" sinyali güçlenir.
 

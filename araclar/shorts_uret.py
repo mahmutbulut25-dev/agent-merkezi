@@ -129,6 +129,8 @@ def urun_sec(urunler: list[dict], marka_ayar: dict, oncelik: list[str], haric: s
         metin = sade(f"{u['baslik']} {u.get('kategori', '')}")
         if link in gorulen or link in haric or not ul.stokta_mi(u) or any(k in metin for k in haric_k):
             continue
+        if ul.sezon_disi(u, marka_ayar.get("sezon_disi_kelimeler") or []):  # ör. FerroShop: Crăciun bitti (21.12.2026)
+            continue
         if aile(u["baslik"]) in haric_aile:
             continue
         gorulen.add(link)

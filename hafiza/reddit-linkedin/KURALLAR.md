@@ -17,10 +17,10 @@ Patron: "canlı insanlara bulaşmadan internet mecrasında herşeyi yapabilirsin
 
 ## LinkedIn — Emmar.ro ve FerroShop.ro sayfaları (20.12.2026 açıldı, patron onayı)
 - Emmar.ro: linkedin.com/company/emmar-ro (yönetici: /company/145624445/admin/) — tesisat, hırdavat, el aletleri, bahçe.
-- FerroShop.ro: linkedin.com/company/ferroshop-ro (yönetici: /company/145636205/admin/) — Noel, hediye, parti, ev.
+- FerroShop.ro: linkedin.com/company/ferroshop-ro (yönetici: /company/145636205/admin/) — PARTİ, KUTLAMA, DOĞUM GÜNÜ (21.12'den itibaren Crăciun/yılbaşı YOK).
 - Tempo DENGELİ: her sayfaya günde 1 gönderi (AmbalajShop dahil toplam 3). Kurallar AmbalajShop ile aynı: sadece şirket sayfası
   olarak paylaş ("<Marka> olarak paylaşılıyor" görünmeli), kişisel profil ASLA; bilgi sadece o markanın feed/katalog verisinden ve
-  hafiza/marka-baglam.md'den; marka karıştırma (Emmar=tesisat, FerroShop=Noel/hediye — 11.12 takası).
+  hafiza/marka-baglam.md'den; marka karıştırma (Emmar=tesisat, FerroShop=parti/kutlama/doğum günü — Crăciun yok, 21.12).
 - Link: o markanın sitesindeki ilgili kategori/ürün sayfası veya o markanın blog rehberi.
 
 ## Görsel

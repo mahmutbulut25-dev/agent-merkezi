@@ -1,5 +1,7 @@
 # Ferroshop.ro — Marka Eğitimi
 
+> **21.12.2026 PATRON KARARI — YILBAŞI/NOEL GÜNDEMDEN ÇIKTI:** "ferro için yılbaşı artık bitti, bundan sonraki paylaşımlar parti kutlama ve yaş günleri için olsun. yılbaşını gündemden düşürüyoruz." FerroShop'ta bundan sonra TÜM paylaşım, video, blog ve LinkedIn/X içerikleri: PARTİ, KUTLAMA, DOĞUM GÜNÜ (balon cifra/litera, lumânări tort, coif, ghirlandă, decor tort, pungi/cutii cadou, masa de petrecere, botez/aniversare). Crăciun/Revelion/brad/glob/Moș/beteală/instalație ürün ve konuları KULLANILMAZ (config: ferroshop.sezon_disi_kelimeler, ürün seçiminde otomatik çıkar). Görsel sahne: doğum günü masası, balonlu salon, çocuk/yetişkin parti — Noel ağacı/kar YOK. Bu not, dosyadaki eski Noel ifadelerinin önüne geçer.
+
 ## Kim
 > 11 Aralık 2026: Emmar ile FerroShop'un ürünleri yer değiştirdi. ferroshop.ro artık Noel, hediye, balon, parti,
 > mutfak ve ev ürünleri satıyor (bu dosya eski Emmar eğitiminden taşındı). Logo ve sosyal hesaplar FerroShop'un kendi olanları

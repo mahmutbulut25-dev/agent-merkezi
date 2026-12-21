@@ -1,5 +1,7 @@
 # SOSYAL MEDYA — Eğitim Dosyası
 
+> **21.12.2026 PATRON KARARI — YILBAŞI/NOEL GÜNDEMDEN ÇIKTI:** "ferro için yılbaşı artık bitti, bundan sonraki paylaşımlar parti kutlama ve yaş günleri için olsun. yılbaşını gündemden düşürüyoruz." FerroShop'ta bundan sonra TÜM paylaşım, video, blog ve LinkedIn/X içerikleri: PARTİ, KUTLAMA, DOĞUM GÜNÜ (balon cifra/litera, lumânări tort, coif, ghirlandă, decor tort, pungi/cutii cadou, masa de petrecere, botez/aniversare). Crăciun/Revelion/brad/glob/Moș/beteală/instalație ürün ve konuları KULLANILMAZ (config: ferroshop.sezon_disi_kelimeler, ürün seçiminde otomatik çıkar). Görsel sahne: doğum günü masası, balonlu salon, çocuk/yetişkin parti — Noel ağacı/kar YOK. Bu not, dosyadaki eski Noel ifadelerinin önüne geçer.
+
 ## ⛔ PATRONA İHTİYAÇ DUYMADAN ÇALIŞ (patron kesin talimatı, 13.12.2026)
 "Bana ihtiyaç duymayan ve Mac bilgisayarım açık olmasına ihtiyaç duyulmadan bütün çalışmalar hatasız eksiksiz
 tamamlansın." + "hata olmasın". Patrondan bilgi, karar, onay, iş İSTEME; raporuna soru yazma.
