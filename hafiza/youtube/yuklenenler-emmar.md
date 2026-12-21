@@ -118,3 +118,4 @@
 | 2026-12-21 | Ai calorifer cu mai multe racorduri? \| Distribuitor modular 3/4x 1/2 \| Emmar.ro #Shorts | https://emmar.ro/produs/distribuitor-modular-34x-12-3-cai-6327 |  | https://youtube.com/shorts/W2CeMtDpb-8 |
 | 2026-12-21 | Pompa de apă pornește și se oprește mereu? \| Prescontrol EPC1 \| Emmar.ro #Shorts | https://emmar.ro/produs/prescontrol-epc1-3103 |  | https://youtube.com/shorts/eJzUZXyr12k |
 | 2026-12-21 | Ți s-a tăiat furtunul din grădină? \| Conector reparatie furtun \| Emmar.ro #Shorts | https://emmar.ro/produs/conector-reparatie-furtun-12-13mm-eco-8734 |  | https://youtube.com/shorts/ognabPPvcgE |
+| 2026-12-21 | Ai nevoie de un lacăt pentru ușa de la magazie? \| Lacat 40mm \| Emmar.ro #Shorts | https://emmar.ro/produs/lacat-40mm-4104 |  | https://youtube.com/shorts/4QoqLtXlucU |
