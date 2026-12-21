@@ -48,3 +48,13 @@ def test_rakip_sitemap_robots(monkeypatch):
     }
     monkeypatch.setattr(rt.requests, "get", lambda u, **k: R(sayfalar.get(u, "yok")))
     assert rt.sitemap_urlleri("https://x.ro") == ["https://www.x.ro/a", "https://www.x.ro/b"]
+
+
+def test_bluesky_ayri_secret(monkeypatch):
+    import dagitim
+    monkeypatch.delenv("KANAL_HESAPLAR", raising=False)
+    monkeypatch.setenv("BLUESKY_SIFRE_AMBALAJSHOP", "abcd-efgh-ijkl-mnop")
+    h = dagitim.hesaplar()
+    assert h["ambalajshop"]["bluesky"] == {"handle": "ambalajshop.bsky.social", "app_sifre": "abcd-efgh-ijkl-mnop"}
+    monkeypatch.delenv("BLUESKY_SIFRE_AMBALAJSHOP")
+    assert "ambalajshop" not in dagitim.hesaplar()

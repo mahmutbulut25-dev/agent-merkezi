@@ -1,0 +1,24 @@
+name: Bluesky Profil
+
+# Elle çalıştırılır: profil fotoğrafı yoksa marka logosunu yükler (ad/tanıtıma dokunmaz).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  profil:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - env:
+          BLUESKY_SIFRE_AMBALAJSHOP: ${{ secrets.BLUESKY_SIFRE_AMBALAJSHOP }}
+          BLUESKY_SIFRE_EMMAR: ${{ secrets.BLUESKY_SIFRE_EMMAR }}
+          BLUESKY_SIFRE_FERROSHOP: ${{ secrets.BLUESKY_SIFRE_FERROSHOP }}
+        run: python3 araclar/bluesky_profil.py

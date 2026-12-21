@@ -54,13 +54,24 @@ LINK = re.compile(r"https?://[^\s\"'<>)]+", re.I)
 
 def hesaplar() -> dict:
     ham = os.environ.get("KANAL_HESAPLAR", "").strip()
-    if not ham:
-        return {}
+    v: dict = {}
+    if ham:
+        try:
+            v = json.loads(ham)
+            v = v if isinstance(v, dict) else {}
+        except json.JSONDecodeError:
+            v = {}
+    # Bluesky (20.12.2026): handle herkese açık → config/markalar.json "bluesky"; uygulama şifresi AYRI secret'ta:
+    # BLUESKY_SIFRE_<MARKA> (ör. BLUESKY_SIFRE_AMBALAJSHOP). Patron tek değeri GitHub'a ekler, JSON düzenlemez.
     try:
-        v = json.loads(ham)
-        return v if isinstance(v, dict) else {}
-    except json.JSONDecodeError:
-        return {}
+        for marka, a in (o.markalar_yukle() or {}).items():
+            handle = str((a or {}).get("bluesky") or "").strip()
+            sifre = os.environ.get(f"BLUESKY_SIFRE_{marka.upper()}", "").strip()
+            if handle and sifre and "bluesky" not in (v.get(marka) or {}):
+                v.setdefault(marka, {})["bluesky"] = {"handle": handle, "app_sifre": sifre}
+    except Exception as e:  # noqa: BLE001
+        print(f"[dagitim] bluesky ayarı okunamadı: {e}", file=sys.stderr)
+    return v
 
 
 # Kapıda (OAuth) yönetilen kanallar: anahtarlar kapıda şifreli durur, yayın anında kısa ömürlü anahtar alınır.

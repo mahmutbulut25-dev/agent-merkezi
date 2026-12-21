@@ -8,7 +8,7 @@ Facebook + Instagram (3 marka, Meta API) · YouTube Shorts · TikTok · Pinteres
 
 ## Patronun onayladığı yeni kanallar (20.12)
 1. Threads — 3 marka (Instagram hesaplarıyla). Profil SADECE telefondaki Threads uygulamasından açılıyor (web QR'a yönlendiriyor, 20.12 denendi). Sonra Instagram'da "Threads'te otomatik paylaş" açılırsa her foto gönderi Threads'e de gider (Reels hariç). Altyapı hazır: araclar/yayincilar.py threads() (KANAL_HESAPLAR secret).
-2. Bluesky — 3 marka. Altyapı hazır: yayincilar.bluesky() (handle + uygulama şifresi, secret).
+2. Bluesky — 3 marka. ✅ 21.12 AmbalajShop açıldı: ambalajshop.bsky.social (ad + Romence tanıtım ayarlandı). Bağlantı: GitHub secret BLUESKY_SIFRE_AMBALAJSHOP (uygulama şifresi, patron ekler) → dağıtım ajanı otomatik paylaşır; avatar: "Bluesky Profil" iş akışı. Altyapı hazır: yayincilar.bluesky() (handle + uygulama şifresi, secret).
 3. X (Twitter) — 3 marka. API ücretsiz katmanı sınırlı → Mac tarayıcı görevinden paylaşım.
 4. Pinterest — Emmar + FerroShop (AmbalajShop'taki günlük pin görevine eklenecek).
 5. LinkedIn — Emmar + FerroShop şirket sayfaları (patronun kişisel profili ASLA). ✅ 20.12 AÇILDI: emmar-ro, ferroshop-ro; günlük görev KURALLAR.md'de.
