@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-12-21 14:04",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop-2",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 182,
+  "rapor": "⚠️ blog-ambalajshop-2: yeni yazı yazmadım. Bu çalışmada editör uyarısı alan iki taslağı düzeltip yeniden onaya sundum. Bash reddedildi, Read/Grep/Write ile çalıştım. JSON'u doğrulayamadım, kelime sayıları elle tahmin.\n\n1) Caserole ana rehberi (WordPress, ANA REHBER 3/5), v2:\n- Alüminyum kaseler için \"320–1125 cc\" ifadesini kaldırdım. Tablodaki kaplar 320–650 cc; gamda daha küçük (135/180 ml) ve daha büyük formlar da var diye yazdım.\n- Çorba kasesi bölümüne katalogdaki PP siyah kaseleri (360/460/560/680 ml, kapak ayrı), sigilabil 560 ml'yi ve karton kraft 26 oz'u ekledim.\n- \"Gamdaki en büyük\" ifadesini kaldırdım. SSS cevabını \"listelenenler arasında\" diye daralttım.\n\n2) Pastane destek yazısı (Blogger), v2, planșă 3 mm / platformă 1,2 cm:\n- Planșe için \"malzeme belirtilmemiş\" cümlesini düzelttim. Katalogda planșe \"carton rigid\" olarak geçiyor; \"malzeme belirtilmemiş\" sadece platformă için kaldı. Yasal bölümde de aynı düzeltmeyi yaptım.\n- \"15 dimensiuni,32\" yazım hatasını düzelttim.\n\n- Yeni konu bulundu ama yazılmadı: kraft laminat karton tepsiler (20/26/38 oz). Düzeltmeler Blogger'ın günlük 1 yazı limitini doldurduğu için yarına bıraktım.\n- Eski düzeltilecek dosyalarını silemedim, içlerini \"DÜZELTİLDİ\" diye işaretledim. Kalan düzeltilecek dosyaları bu görevin dışında.\n- Yazılanlar kaydı eklendi.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Blogger · PASTANE destek: planșă de tort 3 mm sau platformă 1,2 cm (DÜZELTİLDİ v2) → Blogger (ambalajshop): yayınlandı https://ghidulambalajelor.blogspot.com/2026/12/plansa-de-tort-3-mm-sau-platforma-12-cm.html · Telegram'a duyuruldu https://t.me/ambalajshop_ro/38",
+    "AmbalajShop · WordPress · ANA REHBER 3/5 CASEROLE: caserole unica folosinta rehberi (DÜZELTİLDİ v2) → WordPress.com (ambalajshop): yayınlandı https://horecalazi.wordpress.com/2026/12/21/ghid-complet-caserole-de-unica-folosinta-pp-aluminiu-termosudabile-si-boluri-pentru-supa/ · Telegram'a duyuruldu https://t.me/ambalajshop_ro/39"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
