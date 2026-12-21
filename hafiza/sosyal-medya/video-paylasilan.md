@@ -166,3 +166,5 @@
 | 2026-12-21 | emmar | emmar:https://emmar.ro/produs/lacat-40mm-4104:2026-12-21 | ✓ 1228866223129811 | ✓ 18083675888760363 |
 | 2026-12-21 | emmar | emmar:https://emmar.ro/produs/para-dus-trei-functii-buton-onoff-si-reglaj-debit-6595:2026-12-21 | ✓ 1726675245646408 | ✓ 18178496296461841 |
 | 2026-12-21 | emmar | emmar:https://emmar.ro/produs/baterie-bucatarie-tip-lebada-gat-flexibil-4554:2026-12-21 | ✓ 3737322086437088 | ✓ 18360950668284937 |
+| 2026-12-21 | ferroshop | ferroshop:https://ferroshop.ro/urun/set-12-markere-permanente-culoare-negru-135-cm:2026-12-21 | ✓ 1471600524606684 | ✓ 17918759040517308 |
+| 2026-12-21 | ferroshop | ferroshop:https://ferroshop.ro/urun/ornamente-din-lemn-pentru-brad-stea-casuta-si-bradut-105-cm-pachet-12-bucati:2026-12-21 | ✓ 1648632213039619 | ✓ 18443513011194311 |
