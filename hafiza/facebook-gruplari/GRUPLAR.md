@@ -40,3 +40,7 @@ Yemek tarifi grupları (Retete..., 621B/173B) ev kullanıcısı + reklam yasağ�
 - Fast-food / food truck / brutărie → caserole, boluri supă, pahare, pungi hârtie, cutii burger.
 - Catering → caserole, platouri cu capac, tacâmuri, bețe frigărui.
 - Genel HoReCa → karma (haftanın sezon-plani konusu).
+
+## Üyelik durumu (21.12)
+AmbalajShop.ro sayfası üye: 680928095405569 (HoReCa Providers), 357656575034283 (Specialistilor Cofetari), 1307997639796866 (firma de catering), 177998876170268 (cofetării/patiserii/brutarii — zaten üye), 1326007064889893 (HoReCa România — zaten üye).
+Sıradaki katılımlar (haftada ≤5): 585156396101336, outlethoreca, 1182074732849535, 1472881680227241, 553971468643249, 1422620098073817, 683254235104173, 1168067877028343.
