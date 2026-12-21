@@ -9,7 +9,7 @@
     "ana_sayfa": {
       "Googlebot": 200,
       "Bingbot": 200,
-      "OAI-SearchBot": 429,
+      "OAI-SearchBot": 200,
       "GPTBot": 200,
       "PerplexityBot": 200,
       "ClaudeBot": 200
@@ -18,11 +18,9 @@
     "site_haritasi": {
       "adres": "https://ghidulambalajelor.blogspot.com/sitemap.xml",
       "durum": 200,
-      "adres_sayisi": 13
+      "adres_sayisi": 17
     },
-    "sorunlar": [
-      "açılmıyor: OAI-SearchBot=429"
-    ],
+    "sorunlar": [],
     "marka": "ambalajshop",
     "kanal": "blogger"
   },
@@ -97,8 +95,8 @@
       "Bingbot": 200,
       "OAI-SearchBot": 200,
       "GPTBot": 200,
-      "PerplexityBot": 429,
-      "ClaudeBot": 429
+      "PerplexityBot": 200,
+      "ClaudeBot": 200
     },
     "noindex": false,
     "site_haritasi": {
@@ -106,9 +104,7 @@
       "durum": 200,
       "adres_sayisi": 11
     },
-    "sorunlar": [
-      "açılmıyor: PerplexityBot=429, ClaudeBot=429"
-    ],
+    "sorunlar": [],
     "marka": "emmar",
     "kanal": "blogger"
   },
@@ -173,28 +169,24 @@
   },
   {
     "adres": "https://ideidecadouri-ro.blogspot.com",
-    "robots_durum": 200,
+    "robots_durum": 404,
     "engellenen_botlar": [],
-    "site_haritalari": [
-      "https://ideidecadouri-ro.blogspot.com/sitemap.xml"
-    ],
+    "site_haritalari": [],
     "ana_sayfa": {
       "Googlebot": 200,
       "Bingbot": 200,
-      "OAI-SearchBot": 429,
+      "OAI-SearchBot": 200,
       "GPTBot": 200,
-      "PerplexityBot": 429,
+      "PerplexityBot": 200,
       "ClaudeBot": 200
     },
     "noindex": false,
     "site_haritasi": {
       "adres": "https://ideidecadouri-ro.blogspot.com/sitemap.xml",
       "durum": 200,
-      "adres_sayisi": 11
+      "adres_sayisi": 15
     },
-    "sorunlar": [
-      "açılmıyor: OAI-SearchBot=429, PerplexityBot=429"
-    ],
+    "sorunlar": [],
     "marka": "ferroshop",
     "kanal": "blogger"
   },

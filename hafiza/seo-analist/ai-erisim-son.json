@@ -17,7 +17,7 @@
    "botlar": {
     "Tarayıcı": 403,
     "Googlebot": 403,
-    "Bingbot": 200,
+    "Bingbot": 403,
     "OAI-SearchBot": 403,
     "ChatGPT-User": 403,
     "GPTBot": 403,
@@ -42,7 +42,7 @@
    "botlar": {
     "Tarayıcı": 403,
     "Googlebot": 403,
-    "Bingbot": 200,
+    "Bingbot": 403,
     "OAI-SearchBot": 403,
     "ChatGPT-User": 403,
     "GPTBot": 403,
@@ -72,8 +72,8 @@
   ],
   "sorunlar": [],
   "uyarilar": [
-   "ana sayfa: bulut sunucularından gelen istekler engelli (normal tarayıcı dahil: Tarayıcı=403, Googlebot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403) — gerçek AI botlarının durumu Cloudflare panelinden doğrulanmalı",
-   "ürün sayfası: bulut sunucularından gelen istekler engelli (normal tarayıcı dahil: Tarayıcı=403, Googlebot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403) — gerçek AI botlarının durumu Cloudflare panelinden doğrulanmalı",
+   "ana sayfa: bulut sunucularından gelen istekler engelli (normal tarayıcı dahil: Tarayıcı=403, Googlebot=403, Bingbot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403) — gerçek AI botlarının durumu Cloudflare panelinden doğrulanmalı",
+   "ürün sayfası: bulut sunucularından gelen istekler engelli (normal tarayıcı dahil: Tarayıcı=403, Googlebot=403, Bingbot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403) — gerçek AI botlarının durumu Cloudflare panelinden doğrulanmalı",
    "ürün sayfası okunamadığı için yapılandırılmış veri test EDİLEMEDİ",
    "site haritası bulut adresinden açılmadı"
   ]
@@ -114,7 +114,7 @@
    "botlar": {
     "Tarayıcı": 403,
     "Googlebot": 403,
-    "Bingbot": 200,
+    "Bingbot": 403,
     "OAI-SearchBot": 403,
     "ChatGPT-User": 403,
     "GPTBot": 403,
@@ -139,7 +139,7 @@
    "botlar": {
     "Tarayıcı": 403,
     "Googlebot": 403,
-    "Bingbot": 200,
+    "Bingbot": 403,
     "OAI-SearchBot": 403,
     "ChatGPT-User": 403,
     "GPTBot": 403,
@@ -163,14 +163,14 @@
    {
     "adres": "https://emmar.ro/sitemap.xml",
     "durum": 200,
-    "adres_sayisi": 2627,
+    "adres_sayisi": 2656,
     "alt_harita": false
    }
   ],
   "sorunlar": [],
   "uyarilar": [
-   "ana sayfa: bulut sunucularından gelen istekler engelli (normal tarayıcı dahil: Tarayıcı=403, Googlebot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403) — gerçek AI botlarının durumu Cloudflare panelinden doğrulanmalı",
-   "ürün sayfası: bulut sunucularından gelen istekler engelli (normal tarayıcı dahil: Tarayıcı=403, Googlebot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403) — gerçek AI botlarının durumu Cloudflare panelinden doğrulanmalı",
+   "ana sayfa: bulut sunucularından gelen istekler engelli (normal tarayıcı dahil: Tarayıcı=403, Googlebot=403, Bingbot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403) — gerçek AI botlarının durumu Cloudflare panelinden doğrulanmalı",
+   "ürün sayfası: bulut sunucularından gelen istekler engelli (normal tarayıcı dahil: Tarayıcı=403, Googlebot=403, Bingbot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403) — gerçek AI botlarının durumu Cloudflare panelinden doğrulanmalı",
    "ürün sayfası okunamadığı için yapılandırılmış veri test EDİLEMEDİ",
    "llms.txt yok (Google kullanmıyor; diğer AI servisleri için zararsız ek)"
   ]
