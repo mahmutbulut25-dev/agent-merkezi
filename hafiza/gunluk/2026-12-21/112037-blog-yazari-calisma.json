@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-21 11:20",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 280,
+  "rapor": "Editör notlarının ikisi de düzeltildi. İki onay JSON'u güncellendi. Taslak .html dosyalarına dokunmadım ve düzeltilmiş JSON'ları yeniden doğrulamadım.\n\n- **Coifuri (Blogger):** Örnek bölümü, paket mantığıyla tutarlı olacak biçimde baştan yazıldı.\n  - Ghirlandalar artık \"12 bucăți (12 ghirlande identice)\" paketi olarak geçiyor. \"3 m\" ifadesi kaldırıldı, çünkü katalogda bu uzunluk yok.\n  - Şalvetler 12 setlik pakette satıldığı için \"2 set ihtiyaç, kalanı başka ocazii için\" olarak açıklandı.\n  - Başlık \"Cum se traduce un pachet într-o petrecere cu 15 invitați?\" oldu.\n  - Aynı düzeltme \"Ce se potrivește cu coifurile…\" bölümündeki ghirlanda ifadesinde ve adım listesinde de yapıldı.\n- **Banner 18 (Tumblr):**\n  - Girişteki \"se vede din toată camera\" çıkarıldı, \"decor discret\" ile çelişki kalmadı.\n  - \"Se combină ușor … negre cu auriu\" ifadesi sonuçtan çıkarıldı. Yerine bannerin kırmızı, siyah ve beyaz renklerine göre aksesuar seçilmesi önerisi geldi.\n  - \"Cu ce se combină?\" bölümüne de aynı renk notu eklendi.\n\nDosya biçimi hâlâ geçerli JSON.",
+  "onaylar": [],
+  "eylemler": [
+    "FerroShop · Blogger · Parti külahları: yükseklik ve kaç paket gerekir → Blogger (ferroshop): yayınlandı https://ideidecadouri-ro.blogspot.com/2026/12/coifuri-de-petrecere-pentru-o-zi-de.html · Telegram'a duyuruldu https://t.me/ferroshop_ro/35",
+    "FerroShop · Tumblr · 18. yaş 'LA MULTI ANI' flaması: pakette ne var → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/836600946678235136 · Telegram'a duyuruldu https://t.me/ferroshop_ro/36"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
