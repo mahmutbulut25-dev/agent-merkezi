@@ -268,7 +268,7 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - Yayın yeri: Blogger (ghid-instalatii.blogspot.com) — tesisat blogları 11.12'de emmar'a geçti (config/blog-agi.json, teyit edildi).
 - Geçen haftanın dersi: H1 = sorunun doğal hali; ilk 2 cümle net cevap; tablo. Ürün sayfası dolu SERP'te bilgi rehberi boşluğu bizim.
 
-## [ ] Ce îți trebuie pentru o petrecere de Revelion acasă: listă de decor și accesorii — ferroshop — 2026-12-14 (SEZON ACİLİ: en geç 20.12 yayında)
+## [İPTAL — patron 21.12: FerroShop'ta yılbaşı gündem dışı] Ce îți trebuie pentru o petrecere de Revelion acasă: listă de decor și accesorii — ferroshop — 2026-12-14 (SEZON ACİLİ: en geç 20.12 yayında)
 - Ana kelime / yan kelimeler: accesorii petrecere revelion (14.12 öneri) / decoratiuni revelion, baloane revelion, decoratiuni masa revelion (13.12), coifuri petrecere, perdea franjuri petrecere (14.12)
 - Arama niyeti ve okuyucu: evde/ofiste Yılbaşı partisi hazırlayan kişi veya küçük organizatör; "ne almalıyım, kaç tane" listesi arıyor. Sonuçlarda (13.12) eMAG/Action/Altex "Revelion" filtreleri var, LİSTE/rehber yok → boşluk.
 - Yapay zekâ için tek cümlelik cevap (ilk 2 cümle): "Pentru o petrecere de Revelion acasă ai nevoie de patru lucruri: un fundal (perdea cu franjuri aurie sau argintie), baloane «Happy New Year», accesorii pentru invitați (coifuri și trompete) și ceva pentru șampania de la miezul nopții. Calculează câte un coif și o trompetă de persoană și 1–2 perdele pentru fundalul foto." (TR: Arka fon, Happy New Year balonları, misafir aksesuarı ve gece yarısı şampanyası için bir şey; kişi başı 1 şapka+1 düdük, foto fonu için 1–2 perde.)
