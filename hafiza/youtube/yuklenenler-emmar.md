@@ -119,3 +119,4 @@
 | 2026-12-21 | Pompa de apă pornește și se oprește mereu? \| Prescontrol EPC1 \| Emmar.ro #Shorts | https://emmar.ro/produs/prescontrol-epc1-3103 |  | https://youtube.com/shorts/eJzUZXyr12k |
 | 2026-12-21 | Ți s-a tăiat furtunul din grădină? \| Conector reparatie furtun \| Emmar.ro #Shorts | https://emmar.ro/produs/conector-reparatie-furtun-12-13mm-eco-8734 |  | https://youtube.com/shorts/ognabPPvcgE |
 | 2026-12-21 | Ai nevoie de un lacăt pentru ușa de la magazie? \| Lacat 40mm \| Emmar.ro #Shorts | https://emmar.ro/produs/lacat-40mm-4104 |  | https://youtube.com/shorts/4QoqLtXlucU |
+| 2026-12-21 | Duș slab, cu apă puțină? \| Para dus trei functii buton on/off si reglaj debit \| Emmar.ro #Shorts | https://emmar.ro/produs/para-dus-trei-functii-buton-onoff-si-reglaj-debit-6595 |  | https://youtube.com/shorts/95IH3kPxh7Y |
