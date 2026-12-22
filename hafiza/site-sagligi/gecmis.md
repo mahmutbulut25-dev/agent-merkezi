@@ -54,3 +54,4 @@
 2026-12-21 07:31 | ambalajshop 403 68ms ssl:40 cf-koruma | emmar 403 73ms ssl:77 cf-koruma | ferroshop 200 1829ms ssl:40
 2026-12-21 19:30 | ambalajshop 403 221ms ssl:40 cf-koruma | emmar 403 260ms ssl:77 cf-koruma | ferroshop 200 1946ms ssl:39
 2026-12-22 07:30 | ambalajshop 403 227ms ssl:39 cf-koruma | emmar 403 218ms ssl:76 cf-koruma | ferroshop 200 2000ms ssl:39
+2026-12-22 19:30 | ambalajshop 403 287ms ssl:39 cf-koruma | emmar 403 221ms ssl:76 cf-koruma | ferroshop 200 1650ms ssl:38
