@@ -18,6 +18,20 @@ Veo 3.1 Lite 8 sn klip (Kareler, 9:16, x1) = 10 kredi. Bir video = 2 klip = 20 k
 7. Video yapay zekâ ile üretildiği belirtilerek yayınlanır (açıklamada "Animație realizată cu inteligență
    artificială."; TikTok/Pinterest AI etiketi). Gerçek müşteri yorumu gibi SUNULMAZ.
 8. Aynı ürün art arda kullanılmaz (hafiza/hikaye-video/yapilanlar.md).
+9. ÜRÜN GERÇEK ŞEKLİYLE GÖSTERİLİR (patron, 22.12.2026: "eline aldığı ürün süt kabı oluyor, normalde patates kutusu
+   olması lazım"). Kahramanın eline aldığı ve kameraya gösterdiği nesne, satılan ürünün kendisi olmalı: aynı tür, aynı
+   biçim, aynı renk, aynı açıklık/kapak. Görev metniyle çelişirse bu kural geçerlidir. Adımlar:
+   a) Ürünün gerçek fotoğrafına BAK: günün kuyruğundaki o ürün videosunun son kartından (son 4 sn) kare çıkar, ürünü kırp.
+   b) Bu fotoğrafı Flow'da "teslimat" resmine referans/malzeme görseli olarak ekle. Eklenemezse şekli İngilizce prompta
+      ayrıntılı yaz (ör. patates kutusu: "short, wide-mouthed open-top paper fries scoop, curved front lip, tapered flat
+      bottom, no lid"). Sadece "box"/"packaging" yazma; "not a milk carton, not a tall gable-top box" gibi yanlış şekli de dışla.
+      Üründe kendi genel deseni varsa sade/baskısız gösterilebilir; başka firma logosu yine yok.
+   c) Teslimat resminde ürün hem kolide en önde olsun hem doğru şekilde görünsün; değilse resmi yeniden üret (0 kredi).
+      Şekil doğru olmadan video klibine GEÇME.
+   d) Klip 2'den ürünün elde tutulduğu 8–16. sn arası her saniyenin karesini al, gerçek fotoğrafla YAN YANA koyup bak.
+      Süt kutusu, bardak, başka kutu gibi görünüyorsa klip KULLANILMAZ, bir kez yeniden üret.
+      Yine yanlışsa video KUYRUĞA KONMAZ; raporun üstüne ⚠️ yaz.
+   e) Hareket ürüne uysun: kapaksız üründe "kapağı açma/kapatma" yok; sadece içi boş gösterilir ve hafifçe sıkılır.
 
 ## Kalıcı oyuncular
 - AmbalajShop kuryesi: genç, güler yüzlü, lacivert ceket, düz sarı şapka (yazısız/logosuz).
