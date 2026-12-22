@@ -124,3 +124,4 @@ ambalajshop görselleri CORS'a kapalı (Pinterest sekmesinden fetch olmuyor). Bu
 | 2026-12-21 | 🎬 Cum prezinți pasca în cofetărie? Tăviță din Lemn pentru Pască AmbalajShop.ro | https://ambalajshop.ro/urun/tava-lemn-pentru-pasca-18-x-5-cm-EulpM | Shorts videosu (video pin, AI etiketli) | Cofetării |
 | 2026-12-22 | 🎬 Cum servești un hot dog la pachet? Colțar din Hârtie pentru Hot Dog AmbalajShop.ro | https://ambalajshop.ro/urun/coltar-din-hartie-albita-pentru-colturi-de-masa-ZDjVD | Shorts videosu (video pin, AI etiketli) | Take-away |
 | 2026-12-22 | 🎬 Cum închizi porțiile pentru livrare? AmbalajShop.ro | https://ambalajshop.ro/urun/caserola-termosudabila-neagra-pentru-servicii-de-catering-Wi8iT | Shorts videosu (video pin, AI etiketli) | Take-away |
+| 2026-12-22 | 🎬 Servești cartofi prăjiți la pachet? Cutii Cartofi Prajiti Street Food AmbalajShop.ro | https://ambalajshop.ro/urun/cutii-cartofi-prajiti-3vLJD | Shorts videosu (video pin, AI etiketli) | Take-away |
