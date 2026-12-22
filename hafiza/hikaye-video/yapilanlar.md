@@ -4,3 +4,4 @@
 |---|---|---|---|---|
 | 2026-12-17 | Cutii Tort Black Square Handle 12x12x12 (v2, şablon örneği) | https://ambalajshop.ro/urun/cutii-tort-negre-cu-maner-design-patrat-hbxFe?utm_source=shorts&utm_campaign=hikaye | 07 | patron onayladı |
 | 2026-12-17 | Cutii pentru pizza (pizza hikâyesi) | https://ambalajshop.ro/urun/cutii-pizza-personalizate-FhsfO?utm_source=shorts&utm_campaign=hikaye | 08 | patron paylaşılmasını istedi |
+| 2026-12-22 | Cutii Cartofi Prajiti Street Food | https://ambalajshop.ro/urun/cutii-cartofi-prajiti-3vLJD?utm_source=shorts&utm_campaign=hikaye | 07 | büfeci: "Nicio cutie pentru cartofi?!" → arkadaş telefonla AmbalajShop'u önerir → kurye kolide boş ambalajlarla gelir, büfeci boş beyaz kutuyu gösterip sıkar (sağlam) |
