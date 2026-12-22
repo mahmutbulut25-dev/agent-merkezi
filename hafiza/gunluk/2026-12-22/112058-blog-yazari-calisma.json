@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-22 11:20",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 299,
+  "rapor": "Editörün iki notunu lateks balon yazısında düzelttim (FerroShop · WordPress). Yazı yine onay klasöründe, aynı dosya adıyla.\n\n🎈 Salon örneği: ihtiyaç 70 balon, %10 yedekle en az 77. Yeni hesapta 6 adet 6'lı set, 2 adet 20'li set ve 1 adet 10'lu set var, toplam 86 balon.\n✂️ Yedek balonla ilgili mantıksız cümleyi sildim. Yerine \"patlayanlar için yaklaşık %10 yedek al\" cümlesi geldi.\n\nFiyat ve mağaza linki eklenmedi, diğer dosyalara dokunmadım.",
+  "onaylar": [],
+  "eylemler": [
+    "FerroShop · Tumblr · Hediye kutusunda şekil ve ölçü seçimi → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/836691558577356800 · Telegram'a duyuruldu https://t.me/ferroshop_ro/38",
+    "FerroShop · WordPress · Lateks balonda hangi boy, kaç paket → WordPress.com (ferroshop): yayınlandı https://petreceresidecor.wordpress.com/2026/12/22/baloane-din-latex-pentru-aniversari-marimi-de-la-12-la-90-cm-si-calculul-baloanelor/ · Telegram'a duyuruldu https://t.me/ferroshop_ro/39"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: ferroshop-wordpress-baloane-latex.json: aynı konu bu markada zaten yayında (https://ideidecadouri-ro.blogspot.com/2026/12/coifuri-de-petrecere-pentru-o-zi-de.html); tekrar yazı SEO'ya zarar verir",
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
