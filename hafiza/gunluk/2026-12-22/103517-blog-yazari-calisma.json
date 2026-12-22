@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-22 10:35",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 222,
+  "rapor": "Editörün istediği düzeltmeler iki taslakta yapıldı (dosya adları aynı), ikisi de onay klasöründe.\n\n🔧 Emmar · Tumblr (perlatör)\n- Yasak satış kelimesi \"ofertă\" geçen cümle, editörün önerdiği biçimde değiştirildi.\n\n🔧 Emmar · WordPress (menteşe)\n- Tablonun ilk iki satırında ölçüler (100×75 mm ve 100×70 mm) ölçü sütununa taşındı; renk de aynı hücrede ayrıca yazılı.\n- \"Sayı/değer\" anlamında yanlış kullanılan \"cifră\" ifadeleri \"valoare\" olarak düzeltildi.\n- Giriş kısmındaki \"cifre și prescurtări\" (rakamlar ve kısaltmalar) doğru kullanım olduğu için kaldı.\n\nDiğer dosyalara dokunulmadı.",
+  "onaylar": [],
+  "eylemler": [
+    "Emmar · Tumblr · Batarya perlatörü: sabit mi, jet/duş ayarlı mı? → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/836688680854994944 · Telegram'a duyuruldu https://t.me/emmar_ro/32",
+    "Emmar · WordPress · Menteşe seçimi: iç kapı, bahçe kapısı, mobilya, kaynaklı (düzeltildi) → WordPress.com (emmar): yayınlandı https://baiesibucatarie.wordpress.com/2026/12/22/ce-balama-alegi-pentru-usa-poarta-mobila-sau-de-sudat/ · Telegram'a duyuruldu https://t.me/emmar_ro/33"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: emmar-tumblr-perlator-baterie.json: blog yazısı çok kısa (299 kelime; en az 300 kelime)",
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
