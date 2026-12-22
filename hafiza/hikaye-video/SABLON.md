@@ -55,6 +55,10 @@ Replikler ürüne/sektöre göre değişir ama kurallar aynı kalır.
 - Kuyruğa ekleme: shorts-kuyruk dalında sıradaki klasör (07…), urun_link sonuna
   `?utm_source=shorts&utm_campaign=hikaye` (aynı ürünün normal videosuyla karışmasın).
 - Yükleme saatlik Mac görevi ile olur (YouTube + TikTok + Pinterest; FB/IG GitHub'dan).
+- plan.json aralıkları BOŞLUKSUZ 0.0–16.0 sn'yi kaplamalı (boşluk kalırsa görüntü kısalır, ses kayar). Bitince video ve
+  ses süresini ffprobe ile karşılaştır.
+- Boş kalması garanti olsun diye klip 2'de hem "Başlat" hem "Bitir" karesine aynı boş kutulu teslimat resmi konur;
+  promptta "fries/pizza/cake" gibi yiyecek adı geçmez ("white paper holder" gibi yaz), yoksa Veo kutuyu dolduruyor.
 
 ## BAŞLIK KURALI (patron 19.12.2026 — görev metnindeki başlık biçiminin yerine geçer)
 YouTube başlığı: "<Romence kanca, ≤60 karakter> | AmbalajShop.ro #Shorts". Marka adı başlıkta olmalı (yapay zekâ aramalarında
