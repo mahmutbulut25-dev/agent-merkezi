@@ -140,3 +140,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-22 | Cum servești un hot dog la pachet? \| Colțar din Hârtie pentru Hot Dog \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/coltar-din-hartie-albita-pentru-colturi-de-masa-ZDjVD |  | https://youtube.com/shorts/5v4pri26m14 |
 | 2026-12-22 | Cum închizi porțiile pentru livrare? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/caserola-termosudabila-neagra-pentru-servicii-de-catering-Wi8iT |  | https://youtube.com/shorts/zUgIun6AGLw |
 | 2026-12-22 | Servești cartofi prăjiți la pachet? \| Cutii Cartofi Prajiti Street Food \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutii-cartofi-prajiti-3vLJD |  | https://youtube.com/shorts/tfa4KL9v08o |
+| 2026-12-22 | Paie pentru băuturile la pachet? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/paie-bio-flex-negre-ambalare-individuala-in-hartie-set-400-buc-EDbD9 |  | https://youtube.com/shorts/4Vakkssg7WI |
