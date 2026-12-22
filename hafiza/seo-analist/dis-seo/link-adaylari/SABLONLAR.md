@@ -86,3 +86,17 @@ Fotoğraf: sadece ürün görseli — ambalaj BOŞ (içinde pasta/yiyecek YOK), 
 Bio = 5) bölümündeki bio. Link: sadece https://ambalajshop.ro (+ varsa mevcut resmi sosyal hesaplar). Linktree: ÜCRETSİZ hesap; "7 Days Free"/Pro denemesi SEÇİLMEZ (otomatik ücretliye döner).
 Google Sites: site adı "Ghid ambalaje HoReCa – AmbalajShop.ro"; içerik = blog-yazari ajanının yayımlanmış rehberlerinin kısa özetleri + ambalajshop.ro kategori linkleri; "Public", arama motoru engeli KAPALI.
 Mastodon: profil doğrulaması (rel="me") canlı siteye kod eklemeyi gerektirir → YAPILMAZ. Glassdoor: "Despre" = 1) uzun açıklama; çalışan sayısı/maaş/kuruluş yılı DOĞRULANAMADI → boş.
+
+## 12) Yerel rehber, şirket veritabanı, yemek topluluğu ve site oluşturucular — eklendi 22.12.2026
+Gazeta de Ilfov /firme (yerel, editör onaylı): kategori sitede hangisi uygunsa ("Comerț" / "Furnizori" / "Altele"); açıklama = 1) kısa + uzun açıklama;
+adres Șos. Afumați 96, Voluntari, Ilfov; telefon zorunluysa ATLA (telefon DOĞRULANAMADI); çalışma saati girilmez.
+Planifici.ro (Cofetărie kategorisi, București–Ilfov): açıklama = 10) uzun açıklama ("Nu organizăm evenimente; vindem ambalajele."); sitenin şartı en az 5
+kendi fotoğrafı → sadece ürün görseli, ambalaj BOŞ, başka firma logosu YOK; "prețuri clare" şartı: sadece sitedeki güncel ürün fiyatı yazılabilir, yoksa ATLA;
+48 saat içinde teklif cevabı şartı var → başvurmadan önce iç mesajları kimin yanıtlayacağı belli olmalı (gerçek kişi teması kuralı: Claude yanıtlamaz).
+Crunchbase: şirket adı NOVAPAK AMBALAJE S.R.L., marka AmbalajShop.ro, açıklama = 3) EN kısa açıklama; kuruluş yılı/çalışan/gelir DOĞRULANAMADI → boş. Pro denemesi SEÇİLMEZ.
+EuroBizGuide: FREE plan; kategori "Packaging / Wholesale"; açıklama = 3) EN uzun açıklama; şehir Voluntari, Romania.
+Bucataras.ro: firma tanıtımı DEĞİL; kullanıcı adı "AmbalajShop"; sadece özgün, pratik tarif/pişirme sonrası saklama içeriği; ürün reklamı ve link doldurma YOK;
+profilde site alanı varsa sadece https://ambalajshop.ro.
+Medium / Notion / Wix / WordPress.com / Webnode / Site123: başlık "Ghid ambalaje HoReCa – AmbalajShop.ro"; her platformda FARKLI, kısa, özgün özet
+(blog-yazari ajanının yayımlanmış rehberlerinden), 1–3 kategori linki; aynı metni kopyalama; ücretli plan/özel alan adı ALINMAZ.
+Flickr / Beacons: bio = 5) bölümündeki bio; Flickr'a sadece ürün görseli (ambalaj BOŞ, logo yok); Beacons mağaza/satış özelliği KULLANILMAZ.
