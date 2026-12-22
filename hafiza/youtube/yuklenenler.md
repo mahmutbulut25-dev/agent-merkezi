@@ -153,3 +153,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-22 | REDDEDİLDİ: İlk sahne kancayla çelişiyor: 'nicio caserolă' (hiç kase yok)… | https://ambalajshop.ro/urun/caserola-rectangulara-kraft-26-oz-750-ml-9cmMd | | |
 | 2026-12-22 | REDDEDİLDİ: İlk sahnede (0.4–3.4 sn) üstteki sarı 'AmbalajShop.ro' yazısı 'Cum… | https://ambalajshop.ro/urun/caserola-din-trestie-de-zahar-pentru-burgeri-set-50-buc-BDXDX | | |
 | 2026-12-22 | Nicio cutie pentru cartofi prăjiți?! \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutii-cartofi-prajiti-3vLJD?utm_source=shorts&utm_campaign=hikaye |  | https://youtube.com/shorts/djnvzpF5XaU |
+| 2026-12-22 | S-au terminat cutiile de cartofi?! \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutii-cartofi-prajiti-3vLJD?utm_source=shorts&utm_campaign=hikaye-v2 |  | https://youtube.com/shorts/rTbH3h3lM7U |
