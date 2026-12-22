@@ -174,3 +174,7 @@
 | 2026-12-21 | ambalajshop | https://youtube.com/shorts/twVMKpk2hYQ | ✓ 2185062985719427 | ✓ 17920081149664125 |
 | 2026-12-21 | ambalajshop | https://youtube.com/shorts/nsUtbau2CVA | ✓ 1046190371861704 | ✓ 18108372362438208 |
 | 2026-12-21 | ambalajshop | https://youtube.com/shorts/wXsIFSNQMDU | ✓ 1739913584318448 | ✓ 18152668423601445 |
+| 2026-12-22 | emmar | emmar:https://emmar.ro/produs/roti-pentru-porti-culisante-u-70mm-5462:2026-12-22 | ✓ 1748800050018865 | ✓ 17923661358498684 |
+| 2026-12-22 | emmar | emmar:https://emmar.ro/produs/baterie-bucatarie-pipa-flexibila-alb-4593:2026-12-22 | ✓ 1918899185959398 | ✓ 18328238896304840 |
+| 2026-12-22 | emmar | emmar:https://emmar.ro/produs/robinet-gaz-12ff-7359:2026-12-22 | ✓ 1748932976801268 | ✓ 18419980819094329 |
+| 2026-12-22 | emmar | emmar:https://emmar.ro/produs/para-dus-5-functii-9171:2026-12-22 | ✓ 1611155207444779 | ✓ 18504591484104109 |

@@ -121,3 +121,7 @@
 | 2026-12-21 | Ai nevoie de un lacăt pentru ușa de la magazie? \| Lacat 40mm \| Emmar.ro #Shorts | https://emmar.ro/produs/lacat-40mm-4104 |  | https://youtube.com/shorts/4QoqLtXlucU |
 | 2026-12-21 | Duș slab, cu apă puțină? \| Para dus trei functii buton on/off si reglaj debit \| Emmar.ro #Shorts | https://emmar.ro/produs/para-dus-trei-functii-buton-onoff-si-reglaj-debit-6595 |  | https://youtube.com/shorts/95IH3kPxh7Y |
 | 2026-12-21 | Se scurge apa pe lângă chiuvetă? \| Baterie bucatarie tip lebada gat flexibil \| Emmar.ro #Shorts | https://emmar.ro/produs/baterie-bucatarie-tip-lebada-gat-flexibil-4554 |  | https://youtube.com/shorts/pFbA2rv-6xA |
+| 2026-12-22 | Clientul cere roți pentru poartă culisantă? \| Roti pentru porti culisante U 70mm \| Emmar.ro #Shorts | https://emmar.ro/produs/roti-pentru-porti-culisante-u-70mm-5462 |  | FB+IG: ✓ 1748800050018865 |
+| 2026-12-22 | Ți se cere o baterie flexibilă? \| Baterie bucatarie pipa flexibila ALB \| Emmar.ro #Shorts | https://emmar.ro/produs/baterie-bucatarie-pipa-flexibila-alb-4593 |  | FB+IG: ✓ 1918899185959398 |
+| 2026-12-22 | Ce robinet pui pe conducta de gaz? \| Robinet gaz FF 1/2" \| Emmar.ro #Shorts | https://emmar.ro/produs/robinet-gaz-12ff-7359 |  | FB+IG: ✓ 1748932976801268 |
+| 2026-12-22 | Clientul cere o pară de duș? \| Para dus 5 functii \| Emmar.ro #Shorts | https://emmar.ro/produs/para-dus-5-functii-9171 |  | FB+IG: ✓ 1611155207444779 |
