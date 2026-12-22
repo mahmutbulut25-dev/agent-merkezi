@@ -134,3 +134,4 @@ ambalajshop görselleri CORS'a kapalı (Pinterest sekmesinden fetch olmuyor). Bu
 Not (22.12.2026): PIZZA kümesinin blog yazıları ve ürün sayfaları tükendi → blog pinleri CASEROLE ana rehberi (WP 21.12) + PASTANE (Blogger planșă/platformă 21.12),
 ürün pini gelecek haftanın (PASTANE) ürünü. Henüz pinlenmemiş yeni yazılar: WP "Ghid complet: pahare" (22.12, PAHARE ana rehberi), Tumblr tăvi aluminiu chec/cozonac (22.12),
 Tumblr sos CUPS 125/200 ml (21.12). 25–31.12 haftası PASTANE: kalan pastane ürünleri platforma-tort-argintie-20x30 (ZJuH4), platforma-tort-alba-rotunda-25 (GM3U9).
+| 2026-12-22 | 🎬 Nicio cutie pentru cartofi prăjiți?! AmbalajShop.ro | https://ambalajshop.ro/urun/cutii-cartofi-prajiti-3vLJD?utm_source=shorts&utm_campaign=hikaye | Shorts videosu (video pin, AI etiketli) | Take-away |
