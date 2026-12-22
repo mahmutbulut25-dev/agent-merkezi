@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-22 07:31",
+  "agent": "rakip-takip",
+  "tur": "calisma",
+  "gorev": "rakip-raporu",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 22,
+  "rapor": "Rakip verilerini inceledim ve notlara ekledim; şimdi raporu yazıyorum.\n\n⚠️ 14 rakipten 9'unda tarama 0 sayfa döndü: Snick, Evopack, Wepack, BraziPremium, Romstal, e-ambalaj.ro, La Habibi, Batiatus, AmbalajMarket. Bunlarda değişiklik olup olmadığı bilinmiyor.\n\nÖzet: Taranabilen 5 rakipte karşılık gerektiren önemli bir hamle görmedim; başlık veya fiyat değişikliği kaydı yok.\n\n📦 Sanito: 200'lü paket peçete (Super 150V) sayfası kalktı. Satıştan kalktığı doğrulanamadı; şimdilik işlem gerekmiyor.\n\n🚿 Sanitino (Emmar rakibi): Spirella, Fiskars ve Kolo için kategori sayfaları eklendi, birkaç Axor ve indirim sayfası kalktı. Emmar için izlemek yeterli.\n\nℹ️ Sofipex, Evamar ve ProfiPacking'de çok sayıda \"yeni\" adres görünüyor. Sayfa sayısı bir anda arttığı için bunu tarama kapsamı farkı sayıyorum, yeni ürün hamlesi olarak değil.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
