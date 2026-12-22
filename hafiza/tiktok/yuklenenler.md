@@ -66,3 +66,4 @@
 | 2026-12-21 | Vitrina ta de patiserie arată dezordonat? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/punga-kraft-alba-14-pentru-ambalare-profesionala-b2o3A | https://youtube.com/shorts/twVMKpk2hYQ |
 | 2026-12-21 | Ai nevoie de caserole pentru cuptor? \| Caserolă din aluminiu 729 / 129L \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/caserola-din-aluminiu-729-129l-pentru-productie-horeca-ksrgy | https://youtube.com/shorts/nsUtbau2CVA |
 | 2026-12-21 | Cum prezinți pasca în cofetărie? \| Tăviță din Lemn pentru Pască \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/tava-lemn-pentru-pasca-18-x-5-cm-EulpM | https://youtube.com/shorts/wXsIFSNQMDU |
+| 2026-12-22 | Cum servești un hot dog la pachet? \| Colțar din Hârtie pentru Hot Dog \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/coltar-din-hartie-albita-pentru-colturi-de-masa-ZDjVD | https://youtube.com/shorts/5v4pri26m14 |
