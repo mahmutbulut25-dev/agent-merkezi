@@ -142,3 +142,13 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-22 | Servești cartofi prăjiți la pachet? \| Cutii Cartofi Prajiti Street Food \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutii-cartofi-prajiti-3vLJD |  | https://youtube.com/shorts/tfa4KL9v08o |
 | 2026-12-22 | Paie pentru băuturile la pachet? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/paie-bio-flex-negre-ambalare-individuala-in-hartie-set-400-buc-EDbD9 |  | https://youtube.com/shorts/4Vakkssg7WI |
 | 2026-12-22 | Cum prezinți preparatele la un eveniment? \| Platou Oval Negru \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/platou-oval-negru-din-pet-550-ml-200-buc-vxBAW |  | https://youtube.com/shorts/buiwAhZ4pyo |
+| 2026-12-22 | REDDEDİLDİ: İlk sahnede (0.4–1.9 sn) karakterin gözleri belirgin şaşı; kancada… | https://ambalajshop.ro/urun/tava-tuk-500-cc-din-carton-kraft-laminat-7pY41 | | |
+| 2026-12-22 | REDDEDİLDİ: Son sahnede (yaklaşık 12-16 sn) tepsi et, salata, süt bardağı ve… | https://ambalajshop.ro/urun/tava-carton-20-oz-kraft-laminata-DTLPE | | |
+| 2026-12-22 | REDDEDİLDİ: Ters kullanım: 9-12 sn'de tuvalet kâğıdı, lavabo yanındaki kâğıt… | https://ambalajshop.ro/urun/hartie-igienica-bulky-pentru-uz-profesional-si-institutional-qTmxw | | |
+| 2026-12-22 | REDDEDİLDİ: Kanca sorusu ve başlık 'Cum pui hârtia igienică în toaletă?' yanlış… | https://ambalajshop.ro/urun/dispenser-vialli-hartie-igienica-bulk-black-3X5i3 | | |
+| 2026-12-22 | REDDEDİLDİ: Satılan ürün ve bağlantı siyah (Black) model, ama ilk sahnede beyaz… | https://ambalajshop.ro/urun/dispenser-vialli-hartie-maxi-jumbo-black-p2NSZ | | |
+| 2026-12-22 | REDDEDİLDİ: Seslendirme dispenserin "șervete de hârtie" (kâğıt peçete) için… | https://ambalajshop.ro/urun/disenser-vialli-hartie-mini-point-black-DdwGP | | |
+| 2026-12-22 | REDDEDİLDİ: 3,4-9,4 sn arasındaki ürün adı yazısı yarım kesilmiş: "Capac Vândut… | https://ambalajshop.ro/urun/caserola-termosudabila-1-compartiment-culoare-neagra-hSYp5 | | |
+| 2026-12-22 | REDDEDİLDİ: 2. sahnedeki ürün yazısı yarım kalmış: "Capac Vândut" ile bitiyor,… | https://ambalajshop.ro/urun/caserola-termosudabila-neagra-1-compartiment-HWTvi | | |
+| 2026-12-22 | REDDEDİLDİ: İlk sahne kancayla çelişiyor: 'nicio caserolă' (hiç kase yok)… | https://ambalajshop.ro/urun/caserola-rectangulara-kraft-26-oz-750-ml-9cmMd | | |
+| 2026-12-22 | REDDEDİLDİ: İlk sahnede (0.4–3.4 sn) üstteki sarı 'AmbalajShop.ro' yazısı 'Cum… | https://ambalajshop.ro/urun/caserola-din-trestie-de-zahar-pentru-burgeri-set-50-buc-BDXDX | | |
