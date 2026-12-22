@@ -127,3 +127,4 @@
 | 2026-12-22 | Clientul cere o pară de duș? \| Para dus 5 functii \| Emmar.ro #Shorts | https://emmar.ro/produs/para-dus-5-functii-9171 |  | FB+IG: ✓ 1611155207444779 |
 | 2026-12-22 | Clientul cere roți pentru poartă culisantă? \| Roti pentru porti culisante U 70mm \| Emmar.ro #Shorts | https://emmar.ro/produs/roti-pentru-porti-culisante-u-70mm-5462 |  | https://youtube.com/shorts/kNfu6BMm9Dk |
 | 2026-12-22 | Ți se cere o baterie flexibilă? \| Baterie bucatarie pipa flexibila ALB \| Emmar.ro #Shorts | https://emmar.ro/produs/baterie-bucatarie-pipa-flexibila-alb-4593 |  | https://youtube.com/shorts/aafVM5_bdQQ |
+| 2026-12-22 | Ce robinet pui pe conducta de gaz? \| Robinet gaz FF 1/2" \| Emmar.ro #Shorts | https://emmar.ro/produs/robinet-gaz-12ff-7359 |  | https://youtube.com/shorts/GypCN8mvPw4 |
