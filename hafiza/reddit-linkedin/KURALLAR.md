@@ -43,3 +43,8 @@ Patron: "canlı insanlara bulaşmadan internet mecrasında herşeyi yapabilirsin
 - Günde 1 gönderi (DENGELİ). Tarayıcıdan, sadece bu hesaptan. Kısa Romence metin (≤280), 1 görsel, 1 ambalajshop.ro linki.
 - Konu: o günün LinkedIn/blog rehberinin kısa özeti veya bir ürün; bilgi sadece feed/katalog + hafiza/marka-baglam.md.
 - Takip etme, beğeni, yanıt, DM YOK (gerçek kişilerle temas yasağı). Eski Novapak gönderilerine dokunma.
+
+## Notlar (22.12.2026)
+- LinkedIn görsel yükleme: gönderi kutusunda fotoğraf simgesi → "Bilgisayardan yükle" file input'u doğrudan file_upload ile çalışıyor (iframe hilesi gerekmedi). Dosya /mnt/user-data/outputs/ altında olmalı.
+- Yayından sonra "Bu gönderiyi profilinizde paylaşın" penceresi çıkar → "Şimdi değil" (kişisel profil YASAK).
+- X'te yayından sonra "Terms of Service güncellemesi" bildirimi çıktı; dokunulmadı (patron isterse kendisi kapatır).
