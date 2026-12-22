@@ -180,3 +180,5 @@
 | 2026-12-22 | emmar | emmar:https://emmar.ro/produs/para-dus-5-functii-9171:2026-12-22 | ✓ 1611155207444779 | ✓ 18504591484104109 |
 | 2026-12-22 | ambalajshop | https://youtube.com/shorts/5v4pri26m14 | ✓ 1129605960037789 | ✓ 18364354168171965 |
 | 2026-12-22 | ambalajshop | https://youtube.com/shorts/zUgIun6AGLw | ✓ 3137804506635234 | ✓ 18136994443700019 |
+| 2026-12-22 | ambalajshop | https://youtube.com/shorts/tfa4KL9v08o | ✓ 1123557100661774 | ✓ 18113966537367011 |
+| 2026-12-22 | ambalajshop | https://youtube.com/shorts/4Vakkssg7WI | ✓ 1159463650162566 | ✓ 18039424262903467 |
