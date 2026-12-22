@@ -1,0 +1,32 @@
+{
+  "gorsel_istemi": "Create a vertical 4:5 promotional social media ad for Emmar.ro. Use the FIRST image only as the brand style reference (logo exactly as shown, colors, typography, ad style). The SECOND image is the real product photo: keep the product EXACTLY as it is (metal case, welding plate, welding heads, parts, colors, label, print); do not redraw, add or remove parts. Layout: thin blue frame around the whole ad; logo top-left; blue ribbon title with the category and a large bold product name; the welding kit as the large hero on a blurred plumbing workshop bench; in the bottom-right corner a rounded-square inset photo with a thin blue border showing hands joining a PPR pipe and fitting on the welding plate (no text, no faces, no brand logos); a bold round price badge in blue and orange; a row of 3 small icons with short texts; a blue pill button. Use exactly these Romanian texts with correct diacritics and nothing else: \"Teava si fiting PPR\", \"Trusa lipit tevi PPR 20-63\", \"1000 W\", \"Doar 183,99 RON\", \"TVA inclus\", \"Bacuri 20–63 mm\", \"Trusă metalică\", \"Stoc real, actualizat zilnic\", \"Comandă Acum\", \"pe Emmar.ro\".",
+  "baslik": "Emmar · PPR boru kaynak seti 20-63, 1000 W",
+  "ozet": "Tesisatçılar için kış işlerinde temel alet. Açı: usta ipucu. Sayfada 'Tensiune 220W' yazıyor (V olmalı), bu bilgi kullanılmadı. Kaynak: https://emmar.ro/produs/trusa-lipit-tevi-ppr-20-63-1000-w-3895",
+  "icerik": "📋 ÜRÜN BİLGİSİ (TR)\nPPR boru kaynak seti, 20-63, 1000 W, otomatik termostat 270°C, 2 LED (enerji ve hazır sıcaklık).\nSette: metal taşıma çantası, teflon kaplı 20/25/32/40/50/63 mm başlıklar, alyan anahtarı, metal ayak.\nFiyat: 183,99 RON (TVA dahil), tek varyant, stokta.\nDoğrulanamadı: gerilim (sayfada '220W' yazım hatası var), ağırlık.\n\n📝 PAYLAȘIM (RO)\nAi de lipit țevi PPR pe mai multe diametre? 🔧\n\nTrusa lipit tevi PPR 20-63, 1000 W, vine cu bacuri de sudură acoperite cu teflon. Sfat: așteaptă LED-ul care arată că plita a ajuns la temperatura de lucru.\n\n✅ Bacuri 20/25/32/40/50/63 mm\n✅ Termostat automat 270°C\n✅ Trusă metalică, cheie imbus și talpă metalică\n✅ 183,99 RON (TVA inclus)\n\n🛒 Comandă pe Emmar.ro, link în bio\n\nCe diametru lipești cel mai des?\n\n#instalatii #sanitare #meserias #scule #ppr\n\n🇹🇷 ÇEVİRİ\nBirkaç farklı çapta PPR boru mu kaynaklayacaksın? 20-63, 1000 W set, teflon kaplı başlıklarla geliyor. İpucu: plakanın çalışma sıcaklığına ulaştığını gösteren LED'i bekle.\n✅ 20–63 mm başlıklar ✅ 270°C otomatik termostat ✅ Metal çanta, alyan anahtarı, metal ayak ✅ 183,99 RON (TVA dahil)\n🛒 Emmar.ro'dan sipariş ver, link biyografide. En sık hangi çapı kaynaklıyorsun?\n\n🔍 GÖRSELDEKİ YAZILAR\nTeava si fiting PPR = PPR boru ve ek parça · Trusa lipit tevi PPR 20-63 = boru kaynak seti · 1000 W · Doar 183,99 RON = sadece · TVA inclus = KDV dahil · Bacuri 20–63 mm = başlıklar · Trusă metalică = metal çanta · Stoc real, actualizat zilnic = gerçek stok, günlük güncel · Comandă Acum / pe Emmar.ro = hemen sipariş ver",
+  "foto_url": "https://agent-merkezi-kapi.novapakro.workers.dev/gorsel/63cc2d835aea2e6befb4ab038a2598e6.jpg",
+  "eylem": {
+    "tur": "meta_paylas",
+    "marka": "emmar",
+    "platformlar": [
+      "facebook",
+      "instagram"
+    ],
+    "metin": "Ai de lipit țevi PPR pe mai multe diametre? 🔧\n\nTrusa lipit tevi PPR 20-63, 1000 W, vine cu bacuri de sudură acoperite cu teflon. Sfat: așteaptă LED-ul care arată că plita a ajuns la temperatura de lucru.\n\n✅ Bacuri 20/25/32/40/50/63 mm\n✅ Termostat automat 270°C\n✅ Trusă metalică, cheie imbus și talpă metalică\n✅ 183,99 RON (TVA inclus)\n\n🛒 Comandă pe Emmar.ro, link în bio\n\nCe diametru lipești cel mai des?\n\n#instalatii #sanitare #meserias #scule #ppr",
+    "foto_url": "https://agent-merkezi-kapi.novapakro.workers.dev/gorsel/63cc2d835aea2e6befb4ab038a2598e6.jpg",
+    "urun_link": "https://emmar.ro/produs/trusa-lipit-tevi-ppr-20-63-1000-w-3895",
+    "gorsel_yazilari": [
+      "Teava si fiting PPR",
+      "Trusa lipit tevi PPR 20-63",
+      "1000 W",
+      "Doar 183,99 RON",
+      "TVA inclus",
+      "Bacuri 20–63 mm",
+      "Trusă metalică",
+      "Stoc real, actualizat zilnic",
+      "Comandă Acum",
+      "pe Emmar.ro"
+    ],
+    "urun_foto": "https://emmar.ro/medya/tenants/4/magazalar/5/urunler/3895_IMG_6093_6673e405a1be2.webp"
+  },
+  "_neden": "görsel [emmar]: süre=176sn deneme=2 gecti=False atlandi=None sorunlar=[\"Ürün etiketindeki model kodu gerçek fotoğraftaki 'PPR-E963X' ile birebir okunmuyor; 'E' ve son 'X' harfleri bozuk görünüyor (büyütme yapılamadı, mevcut çözünürlükten değerlendirildi).\", \"Etiketteki 'Everline' logosu bozulmuş; 'line' kısmı okunmuyor ve farklı bir kelime gibi duruyor.\", 'Etiketteki küçük yazılar ve teknik tablo bulanık, uydurma karakterlere dönüşmüş; gerçek baskıyla harf harf eşleşmiyor.']"
+}

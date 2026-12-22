@@ -1,0 +1,24 @@
+{
+  "zaman": "2026-12-22 08:55",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 77,
+  "rapor": "✅ Bugün için 3 taslak hazır. Kontrolleri (bilgi bekçisi ve görsel denetimi) geçerse onay beklemeden yayınlanır.\n\n☕ AmbalajShop: 2 bardaklık karton taşıyıcı, 100 adet 43,83 RON (işletme ipucu)\n🔧 Emmar: PPR boru kaynak seti 20-63, 1000 W, 183,99 RON (usta ipucu)\n🎉 Ferroshop: pembe holografik saçaklı parti perdesi, 12'li paket 48,99 RON (parti süslemesi)\n\nNot: Emmar'ın kaynak seti sayfasında gerilim \"220W\" yazıyor, \"220V\" olmalı. Bu bilgiyi paylaşıma koymadım.",
+  "onaylar": [],
+  "eylemler": [
+    "Ferroshop · Pembe holografik saçaklı perde, 12'li → ferroshop: Facebook ✓ (gönderi 1381610295044464_122121572211541729), Instagram ✓ (gönderi 18121939187584251)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=181sn deneme=2 gecti=False atlandi=None sorunlar=['\"Expediere în aceeași zi\" yazısındaki ș harfi, virgüllü ș yerine çengelli ş (sedil) gibi görünüyor; küçük boyutta kesin doğrulanamadı']",
+    "AmbalajShop · 2 bardaklık karton taşıyıcı, 100 adet → patrona sorulmadı, duzeltilecek/ klasörüne kondu",
+    "görsel [emmar]: süre=176sn deneme=2 gecti=False atlandi=None sorunlar=[\"Ürün etiketindeki model kodu gerçek fotoğraftaki 'PPR-E963X' ile birebir okunmuyor; 'E' ve son 'X' harfleri bozuk görünüyor (büyütme yapılamadı, mevcut çözünürlükten değerlendirildi).\", \"Etiketteki 'Everline' logosu bozulmuş; 'line' kısmı okunmuyor ve farklı bir kelime gibi duruyor.\", 'Etiketteki küçük yazılar ve teknik tablo bulanık, uydurma karakterlere dönüşmüş; gerçek baskıyla harf harf eşleşmiyor.']",
+    "Emmar · PPR boru kaynak seti 20-63, 1000 W → patrona sorulmadı, duzeltilecek/ klasörüne kondu",
+    "görsel [ferroshop]: süre=118sn deneme=2 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
