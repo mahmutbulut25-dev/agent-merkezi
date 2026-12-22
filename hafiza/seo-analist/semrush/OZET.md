@@ -56,3 +56,18 @@ ferroshop.ro 11 kelime, trafik ~4, bağlantı yok (yeni site).
 - Backlink: bize 6 yeni alan (5'i .shop spam, 1 gerçek: shaormap.ro AS 11), kayıp yok. e-ambalaj 397 alan (+19 yeni / -39 kayıp; kuplio.ro, couponiada.ro, stirigorj.ro kaybetti);
   profipacking 518 (+18 yeni; yeni .ro'lar yerel haber advertorial'ları), shaormap.ro üçümüze de aynı gün bağlandı.
 - Rakip sayfa bulguları: evamar /categorie/pahare-plastic/ 1,3K trafik (+347) — "pahare din plastic" (1,6K) 1.; evamar ve snick blog yazıları (reciclare simboluri, materiale biodegradabile, napron, FIFO) trafik getiriyor.
+
+### 22.12.2026 (Semrush; Position Tracking canlı 21.12 → 22.12)
+- Hedef kelimeler — biz | e-ambalaj (PT 21→22): ambalaj 33 | 1 · cutii pizza 27→28 | 17→20 · cutii tort 39→41 | 26→28 · cutie tort 38 | 32 ·
+  cutii pentru tort 38→41 | 23→26 · pungi hartie yok | 4→3 · pungi de hartie yok | 1 · caserole unica folosinta yok | 1 · tavite cozonac yok | yok (evamar 6.) ·
+  bete frigarui yok | 18 · boluri supa yok | 7→4 · platou cu capac yok | 2 · pahare bere yok | yok · ambalaje cofetarie 55→57 | 2→1 · caserole plastic 42 | 21 ·
+  sosiere 47 | 1 · cutii burger 2 | 2. Bizde küçük düşüşler: cutii cozonac 27→29, cutii popcorn 27→29, cutii pentru cozonac 30→31; yükselen: caserole oua 33→32.
+- Görünürlük (PT 22.12): e-ambalaj %18,68 (+1,86), evamar %16,18 (+0,89), profipacking %8,56 (-1,23), snick %4,46, sanito %1,24, biz %0,86 (değişmedi).
+- Organic (veri 21.12): biz 137 kelime (+1: "servetele de bucatarie" 44.) / 49 trafik. e-ambalaj 25 değişim: yeni "cutii albe", "carton ambalaj" 11., "producator ambalaje" 53.;
+  kayıp "caserole mici"; düşen pungi carton 2→4.
+- Backlink: bize yeni/kayıp yok (125 alan, gerçek değerli: starbt.ro AS 38, depozitalimente.ro, shaormap.ro). evamar 454 alan: +24 yeni (a1.ro 60, manager.ro 45, datefirma.ro,
+  "actualitati-*" yerel haber ağı) / -22 kayıp (tvrinfo, clickpentrufemei, viata-libera, gazetadecluj — eski advertorial'lar). sanito 960 alan: +26 yeni (radardemedia 30, livepr 21; 20'si spam) / 226 kayıp etiketli.
+- Keyword Gap (biz vs 4 rakip): Missing 12, Weak 4, Untapped 2.820. Önemli boşluklar: pahare din plastic 1,6K (4 rakip de sırada, evamar 1.), pungi hartie 1,6K (e-amb 2.),
+  caserole unica folosinta 1,3K, cutii prajituri 1,3K, tava unica folosinta 1,3K, macheta tort 880 (profi 2.), boluri supa 590, bete frigarui 590, platouri prajituri 590 (profi 1.),
+  caserola ciorba 260. Zayıf: caserole plastic 1,9K (biz 38 / evamar 2), pahare sampanie plastic 590 (biz 37 / evamar 2).
+- AI Visibility: skor 20/100, anılma 8, alıntı 12 (çoğu ChatGPT); tek görünen konu "cutii pizza personalizate" (görünürlük 25). Fırsat sekmeleri ücretli yükseltme istiyor.
