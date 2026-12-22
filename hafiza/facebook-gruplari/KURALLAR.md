@@ -42,3 +42,8 @@ paylasilanlar.md: | tarih | grup | ürün | fiyat yazıldı mı | durum (yayınd
 - Linkin sonundaki büyük harfli parça "bahsetme" önerisi açabilir: metinde boş bir yere tıklayıp kapat, editörde mention olmadığını kontrol et.
 - Sayfa fotoğraf ızgarasında fbid eşlemesi kayabiliyor: görseli almadan önce fotoğraf sayfasını ekran görüntüsüyle doğrula.
 - Yeni katılınan gruba aynı gün paylaşım yapılmaz (agresif görünmesin); ertesi gün başlanır.
+- (22.12) Görsel seçerken köşedeki küçük uygulama fotoğrafına da bak: içinde yiyecek olan reklam görseli (ör. Doner Box, Pungi covrigi,
+  Cutie natur cu fereastră) "ambalaj boş" kuralı gereği gruplarda KULLANILMAZ. Temiz (boş) görseller: Fish & Chips, Meniu PP Combi,
+  Set Bis, Cutii Premium aurii tort, Palete lemn, Caserolă 187L, Cupă Minerva, Cutii tort aurii square.
+- (22.12) "Yayında" yazmadan önce grubun /my_pending_content/ sayfasına bak: akışta görünen gönderi onayda olabilir (177998876170268 öyleydi).
+- (22.12) Sayfa fotoğraf ızgarası → fbid: [role=main] a[href*="fbid="] sırası ekrandaki ızgarayla birebir eşleşti; yine de fotoğraf sayfasında ekran görüntüsüyle doğrula.
