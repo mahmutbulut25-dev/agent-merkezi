@@ -69,4 +69,7 @@ GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5 ◐ · 6 ◐ (hazırlık) · 
 - Yeni SSS üretimi durduruldu (14 kategori SSS onaylı, 0 canlıda teyitli) → madde 6 uygulama teyidini bekliyor.
 ## 2026-12-09 — Madde 5 (kategori SSS): "ce robinet trebuie la masina de spalat"
 - Bu soruda rehber yok; cevap kaynağı Hornbach ürün sayfaları. "Robineți apă" metni (bekletilen) SSS'ine bu soru + net cevap ("1/2" × 3/4"; chiuvetă + mașină → combinat 1/2 × 3/8 × 3/4") eklenecek; Blogger rehberi (brief 09.12) alıntılanabilir ilk 2 cümleyle.
+## 2026-12-22 — Madde 5/9: 3 rehber (ilk cümle net cevap + tablo + SSS)
+- Karşılanan sorular: "robinet tur sau retur", "ce înseamnă cc la o formă de copt", "câte tunuri de confetti". Yazılardan mevcut 4 blog yazımıza iç bağ (dizine girme sinyali).
+- AEO 22.12: ambalajshop 58/70, emmar 54/70, ferroshop 58/70 (değişmedi); emmar feronerie/index.md hâlâ 51K token (T18).
 (eski) Sıradaki: madde 6 (SSS sayfası) — onaylanan kategori SSS'lerini tek sayfada toplamak. (kategori rehber + SSS; tort ve personalizate onayları buna da sayılır; sırada Ferroshop "Sisteme fixare").

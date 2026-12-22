@@ -4139,8 +4139,8 @@
 "pungi hartie cu maner": {
 "kelime": "pungi hartie cu maner",
 "ilk": "2026-12-07",
-"son": "2026-12-21",
-"gorulme": 5,
+"son": "2026-12-22",
+"gorulme": 6,
 "niyet": [
 "genel"
 ],
@@ -4216,8 +4216,8 @@
 "pungi hartie cu maner jumbo": {
 "kelime": "pungi hartie cu maner jumbo",
 "ilk": "2026-12-07",
-"son": "2026-12-21",
-"gorulme": 5,
+"son": "2026-12-22",
+"gorulme": 6,
 "niyet": [
 "genel"
 ],
@@ -4317,8 +4317,8 @@
 "pungi hartie cu maner ieftine": {
 "kelime": "pungi hartie cu maner ieftine",
 "ilk": "2026-12-07",
-"son": "2026-12-21",
-"gorulme": 5,
+"son": "2026-12-22",
+"gorulme": 6,
 "niyet": [
 "satin_alma"
 ],
@@ -7165,5 +7165,821 @@
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
+},
+"tavite cozonac": {
+"kelime": "tavite cozonac",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"tavite cozonac lemn": {
+"kelime": "tavite cozonac lemn",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"tavite cozonac hartie siliconata": {
+"kelime": "tavite cozonac hartie siliconata",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"tavite carton cozonac": {
+"kelime": "tavite carton cozonac",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"tavite ambalare cozonac": {
+"kelime": "tavite ambalare cozonac",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"tavite pentru cozonac": {
+"kelime": "tavite pentru cozonac",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"bete frigarui": {
+"kelime": "bete frigarui",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"bete frigarui lidl": {
+"kelime": "bete frigarui lidl",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"bete frigarui kaufland": {
+"kelime": "bete frigarui kaufland",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"bete frigarui 40 cm": {
+"kelime": "bete frigarui 40 cm",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"bete frigarui metal": {
+"kelime": "bete frigarui metal",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"bete frigarui carrefour": {
+"kelime": "bete frigarui carrefour",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"bete frigarui dedeman": {
+"kelime": "bete frigarui dedeman",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"bete frigarui pepco": {
+"kelime": "bete frigarui pepco",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"bete frigarui 50 cm": {
+"kelime": "bete frigarui 50 cm",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"bete frigarui jumbo": {
+"kelime": "bete frigarui jumbo",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"bete frigarui pret": {
+"kelime": "bete frigarui pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"bete pentru frigarui": {
+"kelime": "bete pentru frigarui",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"bete pentru frigarui lidl": {
+"kelime": "bete pentru frigarui lidl",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"bete pentru frigarui kaufland": {
+"kelime": "bete pentru frigarui kaufland",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"bete metalice pentru frigarui": {
+"kelime": "bete metalice pentru frigarui",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"bete de lemn pentru frigarui": {
+"kelime": "bete de lemn pentru frigarui",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"bete din lemn pentru frigarui": {
+"kelime": "bete din lemn pentru frigarui",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"unde gasesc bete de frigarui": {
+"kelime": "unde gasesc bete de frigarui",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive": {
+"kelime": "platouri aperitive",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive simple": {
+"kelime": "platouri aperitive simple",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive de post": {
+"kelime": "platouri aperitive de post",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive deosebite": {
+"kelime": "platouri aperitive deosebite",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive reci": {
+"kelime": "platouri aperitive reci",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive auchan": {
+"kelime": "platouri aperitive auchan",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive carrefour": {
+"kelime": "platouri aperitive carrefour",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive cu peste": {
+"kelime": "platouri aperitive cu peste",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive de craciun": {
+"kelime": "platouri aperitive de craciun",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive lemn": {
+"kelime": "platouri aperitive lemn",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive pret": {
+"kelime": "platouri aperitive pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive pret baia mare": {
+"kelime": "platouri aperitive pret baia mare",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive auchan pret": {
+"kelime": "platouri aperitive auchan pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive brasov preturi": {
+"kelime": "platouri aperitive brasov preturi",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma",
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive sibiu pret": {
+"kelime": "platouri aperitive sibiu pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive oradea pret": {
+"kelime": "platouri aperitive oradea pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive reci pret": {
+"kelime": "platouri aperitive reci pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive satu mare preturi": {
+"kelime": "platouri aperitive satu mare preturi",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive baia mare preturi": {
+"kelime": "platouri aperitive baia mare preturi",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive online": {
+"kelime": "platouri aperitive online",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive ieftine": {
+"kelime": "platouri aperitive ieftine",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive cluj ieftine": {
+"kelime": "platouri aperitive cluj ieftine",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma",
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive pentru craciun": {
+"kelime": "platouri aperitive pentru craciun",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive pentru copii": {
+"kelime": "platouri aperitive pentru copii",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive pentru nunta": {
+"kelime": "platouri aperitive pentru nunta",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive pentru revelion": {
+"kelime": "platouri aperitive pentru revelion",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive pentru pasti": {
+"kelime": "platouri aperitive pentru pasti",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive pentru botez": {
+"kelime": "platouri aperitive pentru botez",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri pentru aperitive": {
+"kelime": "platouri pentru aperitive",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri pentru aperitive cu capac": {
+"kelime": "platouri pentru aperitive cu capac",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri pentru aperitive din lemn": {
+"kelime": "platouri pentru aperitive din lemn",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri pentru aperitive lemn": {
+"kelime": "platouri pentru aperitive lemn",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive bucuresti": {
+"kelime": "platouri aperitive bucuresti",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive bucuresti sector 3": {
+"kelime": "platouri aperitive bucuresti sector 3",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive bucuresti sector 4": {
+"kelime": "platouri aperitive bucuresti sector 4",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"comenzi platouri aperitive bucuresti": {
+"kelime": "comenzi platouri aperitive bucuresti",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"comenzi platouri aperitive bucuresti fotografii": {
+"kelime": "comenzi platouri aperitive bucuresti fotografii",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"comenzi platouri aperitive bucuresti recenzii": {
+"kelime": "comenzi platouri aperitive bucuresti recenzii",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive reci bucuresti": {
+"kelime": "platouri aperitive reci bucuresti",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive livrare bucuresti": {
+"kelime": "platouri aperitive livrare bucuresti",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"comenzi platouri aperitive bucuresti de la proprietar": {
+"kelime": "comenzi platouri aperitive bucuresti de la proprietar",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri aperitive calde bucuresti": {
+"kelime": "platouri aperitive calde bucuresti",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi hartie cu maner selgros": {
+"kelime": "pungi hartie cu maner selgros",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi hartie cu maner emag": {
+"kelime": "pungi hartie cu maner emag",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pungi hartie cu maner metro": {
+"kelime": "pungi hartie cu maner metro",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi hartie cu maner personalizate": {
+"kelime": "pungi hartie cu maner personalizate",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi hartie cu maner dedeman": {
+"kelime": "pungi hartie cu maner dedeman",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pungi hartie cu maner rasucit": {
+"kelime": "pungi hartie cu maner rasucit",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi hartie cu maner albe": {
+"kelime": "pungi hartie cu maner albe",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi hartie cu maner mici": {
+"kelime": "pungi hartie cu maner mici",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
 }
 }

@@ -256,3 +256,13 @@ Kazanmak için: adet hesabı (kişi × 1–2 kadeh) + 50'lik set + ml tablosu ol
 Görülen: Dedeman (Ferro inox debitmetreli 3–8 căi, 16 × 1/2 racord), Hornbach (PPR distribuitor 3–5 căi roșu/albastru — 20 mm, pexal değil), Uponor katalog, Festo PDF (alakasız). Tamamı ürün sayfası; "kaç yol / kırmızı mı mavi mi / 3/4 mü 1 mi" Romence rehberi YOK.
 Bizde: Distribuitor pexal 16 mm 2–5 căi, roșu/albastru, racord 3/4" ve 1" (5 căi albastru sadece 1"); modüler pirinç 3/4 × 1/2 (fiyat anomalisi T17).
 Kazanmak için: seçim rehberi (yol sayısı = devre sayısı, tur/retur çifti, 3/4"/1" ana bağlantı) → Tumblr (21.12) + pexal rehberine iç bağ.
+
+## 2026-12-22 — "tavite cozonac lemn carton set 50 buc pret" (ambalajshop)
+Görülen: Altex filtre sayfaları, eMAG (10'lu karton kalıp), Trendyol (5'li ahşap 185×105×65 ve 150×90×55), deliciudeciocolata (5'li karton). 50–100'lük B2B set sayfası görülmedi.
+Bizde: alüminyum 5 model 100 buc, ahşap 2 model 50 buc, pencereli kutu 25 buc.
+Kazanmak için: hacim (cc) + ölçü tablosu + set adedi olan tek sayfa. Alüminyum açısı Tumblr'da (22.12); ana cozonac yazısı Paskalya için Mart'ta.
+
+## 2026-12-22 — "robinet calorifer tur retur diferenta termostatic 1/2 cum alegi" (emmar)
+Görülen: ağırlıkla Hornbach set sayfaları (Ferro, Giacomini, Danfoss, Heimeier), 1 Dedeman kit, 1 eMAG, Caleffi PDF. "Tur mu retur mu, hangi set" Romence rehberi görülmedi.
+Bizde: manuel set, 5 termostatik set (beyaz, siyah, eurocon, cuplare rapidă, în linie), tekli tur/retur, 2 cap.
+Kazanmak için: tur/retur farkını ilk cümlede söyleyen, filet (FI/FE) ve colțar/linie ayrımlı rehber (Tumblr 22.12).

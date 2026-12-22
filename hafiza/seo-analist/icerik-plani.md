@@ -12,7 +12,7 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 > WordPress bloğu (horecalazi.wordpress.com). Ürün adı/ölçü/fiyat/link SADECE günlük feed'den (calisma/veri); feed'de yoksa yazma.
 > Kelime hacimleri Semrush 17.12 (Google Romanya, aylık).
 
-## [ ] Ghid complet: cutii pentru pizza — dimensiuni, tipuri de carton și cum alegi cutia potrivită — ambalajshop — 2026-12-18 (ANA REHBER 1/5, küme PIZZA)
+## [x yayında 18.12 WP] Ghid complet: cutii pentru pizza — dimensiuni, tipuri de carton și cum alegi cutia potrivită — ambalajshop — 2026-12-18 (ANA REHBER 1/5, küme PIZZA)
 - Ana kelime / yan kelimeler: cutii pizza (320; şu an 10. sıra), cutie pizza (140), cutii de pizza (110), cutii pizza personalizate (140), cutii pizza 32x32, cutii pizza 40 cm, cutie pizza carton, cutii pentru pizza
 - Okuyucu: pizzeria / fast-food sahibi; hangi ölçü, hangi karton (alb / kraft / natur, oluklu E/B), kaç adet, logolu kutu olur mu.
 - Yapay zekâ için ilk 2 cümle: kutu ölçüsü pizza çapından ~1–2 cm büyük seçilir (ör. 30 cm pizza → 32x32 kutu); oluklu karton ısıyı ve buharı daha iyi taşır. ("aprox." ile; feed'deki gerçek ölçülerle örnekle)
@@ -20,7 +20,7 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - Bağlantı: sonda TEK → https://ambalajshop.ro/kategori/cutii-pizza · iç bağlantı yok (ilk yazı)
 - Yasak: "producător/fabricăm" iddiası, başka pizzeria adı/logosu, mağaza adlı aramalar (metro, selgros…).
 
-## [ ] Ghid complet: cutii pentru tort și prăjituri — mărimi, cutii înalte, machete și discuri — ambalajshop — 2026-12-18 (ANA REHBER 2/5, küme PASTANE)
+## [x yayında 20.12 WP] Ghid complet: cutii pentru tort și prăjituri — mărimi, cutii înalte, machete și discuri — ambalajshop — 2026-12-18 (ANA REHBER 2/5, küme PASTANE)
 - Kelimeler: cutii tort (1.000), cutie tort (1.000), cutii de tort (210), cutie tort carton (170), cutii pentru tort (170), cutii tort inalte (170), cutie tort transparenta (140), macheta tort (880), discuri tort (260), caserole prajituri (260; şu an 9. sıra), platouri prajituri (590)
 - Okuyucu: pastane, ev pastacısı, catering; tort çapı ve yüksekliğine göre kutu, tutacaklı/pencereli kutu, taşıma.
 - İlk 2 cümle: kutu iç ölçüsü tortun çapından ve yüksekliğinden birkaç cm büyük seçilir; katlı/yüksek tortlar için "înaltă" kutu gerekir.
@@ -28,7 +28,7 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - Bağlantı: sonda TEK → AmbalajShop'un tort kutusu kategori sayfası (feed'deki kategori URL'si). Ana rehber 1'e iç bağlantı yok (farklı küme).
 - Görsel/video kuralı: kutu BOŞ gösterilir (patron 17.12).
 
-## [ ] Ghid complet: caserole de unică folosință — termice, din plastic, aluminiu sau carton? — ambalajshop — 2026-12-18 (ANA REHBER 3/5, küme CASEROLE)
+## [x yayında 21.12 WP] Ghid complet: caserole de unică folosință — termice, din plastic, aluminiu sau carton? — ambalajshop — 2026-12-18 (ANA REHBER 3/5, küme CASEROLE)
 - Kelimeler: caserola termica (2.900), caserole termice (1.900), caserole plastic (1.900; biz 38.), caserole unica folosinta (1.300), caserola sau casoleta / casoleta sau caserola (480+480), caserole plastic unica folosinta (480), caserole compartimentate (320), caserole mancare (320), caserola ciorba (260), caserole plastic cu capac (260)
 - Okuyucu: restoran/livrare/catering; sıcak yemek, çorba, mikrodalga, kapak sızdırmazlığı.
 - İlk 2 cümle: sıcak yemek ve çorba için kapaklı termosudable/PP kaplar, fırın ve ısıtma için alüminyum, kuru/soğuk ürün için karton seçilir. "Caserolă" ve "casoletă" aynı ürünün iki adıdır (dilbilgisi notu kısa).

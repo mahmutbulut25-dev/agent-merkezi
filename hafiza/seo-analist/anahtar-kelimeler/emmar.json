@@ -3503,8 +3503,8 @@
 "robinet calorifer": {
 "kelime": "robinet calorifer",
 "ilk": "2026-12-09",
-"son": "2026-12-12",
-"gorulme": 4,
+"son": "2026-12-22",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3547,8 +3547,8 @@
 "robinet calorifer cu termostat": {
 "kelime": "robinet calorifer cu termostat",
 "ilk": "2026-12-09",
-"son": "2026-12-12",
-"gorulme": 4,
+"son": "2026-12-22",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -4066,8 +4066,8 @@
 "robinet pentru calorifer": {
 "kelime": "robinet pentru calorifer",
 "ilk": "2026-12-09",
-"son": "2026-12-12",
-"gorulme": 4,
+"son": "2026-12-22",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -10113,5 +10113,830 @@
 ],
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
+},
+"eurocon pexal 16": {
+"kelime": "eurocon pexal 16",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"eurocon pexal": {
+"kelime": "eurocon pexal",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robinet calorifer dedeman": {
+"kelime": "robinet calorifer dedeman",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robinet calorifer tur retur": {
+"kelime": "robinet calorifer tur retur",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet calorifer termostatat": {
+"kelime": "robinet calorifer termostatat",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet calorifer 1/2": {
+"kelime": "robinet calorifer 1/2",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robinet calorifer leroy merlin": {
+"kelime": "robinet calorifer leroy merlin",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robinet calorifer tur": {
+"kelime": "robinet calorifer tur",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robinet calorifer giacomini": {
+"kelime": "robinet calorifer giacomini",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet calorifer retur": {
+"kelime": "robinet calorifer retur",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet calorifer pret": {
+"kelime": "robinet calorifer pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"schimbat robinet calorifer pret": {
+"kelime": "schimbat robinet calorifer pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet tur calorifer pret": {
+"kelime": "robinet tur calorifer pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robinet termostatat calorifer pret": {
+"kelime": "robinet termostatat calorifer pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet calorifer romstal pret": {
+"kelime": "robinet calorifer romstal pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"montaj robinet calorifer pret": {
+"kelime": "montaj robinet calorifer pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet pentru calorifer pret": {
+"kelime": "robinet pentru calorifer pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robinet retur calorifer pret": {
+"kelime": "robinet retur calorifer pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet termostat calorifer pret": {
+"kelime": "robinet termostat calorifer pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet calorifer tur retur pret": {
+"kelime": "robinet calorifer tur retur pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet calorifer pentru pexal": {
+"kelime": "robinet calorifer pentru pexal",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet calorifer pentru cupru": {
+"kelime": "robinet calorifer pentru cupru",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet calorifer pentru pex": {
+"kelime": "robinet calorifer pentru pex",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet calorifer pentru teava cupru": {
+"kelime": "robinet calorifer pentru teava cupru",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet calorifer pentru cap termostatic": {
+"kelime": "robinet calorifer pentru cap termostatic",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet calorifer pentru termostat": {
+"kelime": "robinet calorifer pentru termostat",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet calorifer pentru ppr": {
+"kelime": "robinet calorifer pentru ppr",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet pentru calorifer dedeman": {
+"kelime": "robinet pentru calorifer dedeman",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"clema teava": {
+"kelime": "clema teava",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"clema teava cupru": {
+"kelime": "clema teava cupru",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"clema teava rotunda": {
+"kelime": "clema teava rotunda",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"clema teava dedeman": {
+"kelime": "clema teava dedeman",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"clema teava cupru 15": {
+"kelime": "clema teava cupru 15",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"clema teava pvc": {
+"kelime": "clema teava pvc",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"clema teava ppr": {
+"kelime": "clema teava ppr",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"clema teava esapament": {
+"kelime": "clema teava esapament",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"clema teava 32": {
+"kelime": "clema teava 32",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"clema teava 25mm": {
+"kelime": "clema teava 25mm",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"clema pentru teava": {
+"kelime": "clema pentru teava",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"clema metalica pentru teava": {
+"kelime": "clema metalica pentru teava",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pompa submersibila": {
+"kelime": "pompa submersibila",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pompa submersibila dedeman": {
+"kelime": "pompa submersibila dedeman",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pompa submersibila apa murdara": {
+"kelime": "pompa submersibila apa murdara",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pompa submersibila leroy merlin": {
+"kelime": "pompa submersibila leroy merlin",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pompa submersibila cu presostat": {
+"kelime": "pompa submersibila cu presostat",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pompa submersibila brico depot": {
+"kelime": "pompa submersibila brico depot",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pompa submersibila cu tocator": {
+"kelime": "pompa submersibila cu tocator",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pompa submersibila apa curata": {
+"kelime": "pompa submersibila apa curata",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pompa submersibila fantana": {
+"kelime": "pompa submersibila fantana",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pompa submersibila micul fermier": {
+"kelime": "pompa submersibila micul fermier",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pompa submersibila pret": {
+"kelime": "pompa submersibila pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pompa submersibila pret dedeman": {
+"kelime": "pompa submersibila pret dedeman",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pompa submersibila grundfos pret": {
+"kelime": "pompa submersibila grundfos pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pompa submersibila 24v pret": {
+"kelime": "pompa submersibila 24v pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pompa submersibila wilo pret": {
+"kelime": "pompa submersibila wilo pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pompa submersibila lowara pret": {
+"kelime": "pompa submersibila lowara pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pompa submersibila elefant pret": {
+"kelime": "pompa submersibila elefant pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pompa submersibila pedrollo pret": {
+"kelime": "pompa submersibila pedrollo pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pompa submersibila inox pret": {
+"kelime": "pompa submersibila inox pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pompa submersibila fantana pret": {
+"kelime": "pompa submersibila fantana pret",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pompa submersibila grosiera": {
+"kelime": "pompa submersibila grosiera",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cel mai bun presostat pentru pompa submersibila": {
+"kelime": "cel mai bun presostat pentru pompa submersibila",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pompa submersibila pentru fantana": {
+"kelime": "pompa submersibila pentru fantana",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pompa submersibila pentru fosa septica": {
+"kelime": "pompa submersibila pentru fosa septica",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pompa submersibila pentru hidrofor": {
+"kelime": "pompa submersibila pentru hidrofor",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pompa submersibila pentru ape murdare": {
+"kelime": "pompa submersibila pentru ape murdare",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pompa submersibila pentru denisipari": {
+"kelime": "pompa submersibila pentru denisipari",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pompa submersibila pentru apa murdara": {
+"kelime": "pompa submersibila pentru apa murdara",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pompa submersibila pentru puturi": {
+"kelime": "pompa submersibila pentru puturi",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pompa submersibila pentru apa cu nisip": {
+"kelime": "pompa submersibila pentru apa cu nisip",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pompa submersibila pentru irigatii": {
+"kelime": "pompa submersibila pentru irigatii",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pompa submersibila pentru namol": {
+"kelime": "pompa submersibila pentru namol",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ce pompa submersibila sa cumpar": {
+"kelime": "ce pompa submersibila sa cumpar",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ce pompa submersibila sa aleg": {
+"kelime": "ce pompa submersibila sa aleg",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ce inseamna pompa submersibila": {
+"kelime": "ce inseamna pompa submersibila",
+"ilk": "2026-12-22",
+"son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
 }
 }

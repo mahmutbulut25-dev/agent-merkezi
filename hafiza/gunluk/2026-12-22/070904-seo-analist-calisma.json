@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-22 07:09",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 281,
+  "rapor": "SEO raporu (22.12): 3 yeni rehber yazıldı, yayın sırasında. Yayın betiğinin ön kontrolünü bu oturumda çalıştıramadım; kuralları ve başlık tekrarını elle kontrol ettim.\n\n⚠️ Dünkü raporda iki düzeltme:\n- Şampanya bardağı yazısı yayınlanmadı. Aynı konu blogumuzda zaten vardı, sistem reddetti.\n- \"Semrush kapalı\" demiştim, yanlıştı; veriler günlük geliyor.\n\n📊 Google sıralarımız (Semrush, 21.12)\n- \"cutii burger\" (burger kutusu) 3'ten 2'ye, \"cutii pizza\" 28'den 27'ye çıktı. \"ambalaj\" 31'den 33'e düştü.\n- e-ambalaj \"ambalaj\"da 1., \"cutii pizza\"da 17. sırada.\n- Search Console'dan yeni veri gelmedi.\n\n🔑 Bugünün kelimeleri (161 yeni) ve rehberleri\n- AmbalajShop: \"tăvițe cozonac\" (kek/çörek kalıbı, ayda 720 arama). e-ambalaj bu kelimedeki yerini kaybetti. Rehber: hangi alüminyum kalıp, kaç cc.\n- Emmar: \"robinet calorifer\" (kalorifer vanası). Gördüğüm sonuçlar çoğunlukla Hornbach ürün sayfaları, rehber yok. Rehber: gidiş/dönüş vanası farkı, hangi termostatik set.\n- FerroShop: \"tun confetti\" (konfeti tüpü). Rehber: doğum gününde kaç tane gerekir. Yılbaşı içeriği yok.\n\n🛠 Yazılımcı listesine eklendi\n- Emmar: termostatik vana başlığının açıklamasında \"duş başlığı\" yazıyor.\n- AmbalajShop: ahşap kek tepsisinde \"küçük\" model \"büyük\"ten daha geniş görünüyor; ölçüler kontrol edilmeli.\n\n➡️ Sırada: 5 ana rehberin 3'ü yayında, 4.'sü bardaklar (Blog Yazarı). Yarın bardak, kapaklı tabak ve parti kelimeleri taranacak.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop Tumblr rehberi: kek ve cozonac için alüminyum kalıplar (R42G, R59G, R88G, 815, 816), ölçü ve hacim tablosu. Hedef: tavi cozonac / tavite cozonac (720/ay), forme cozonac, caserole aluminiu (Trends zirvesi Aralık-Ocak). Bilgiler katalogdan; fiyat yok, mağaza linki yok; 15.12 WordPress cozonac rehberine iç bağlantı. → Tumblr (ambalajshop): yayınlandı https://sfaturideambalare.tumblr.com/post/836675710696521728 · Telegram'a duyuruldu https://t.me/ambalajshop_ro/40",
+    "Emmar Tumblr rehberi: kalorifer (radyatör) vanası, tur/retur farkı ve hangi termostatik set. Hedef: robinet calorifer / tur retur / termostatat / 1/2 / pret (22.12). Arama sonuçlarında ağırlıkla Hornbach ürün sayfaları var, rehber görülmedi. Bilgiler katalogdan; fiyat yok, mağaza linki yok. → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/836675714250096641 · Telegram'a duyuruldu https://t.me/emmar_ro/31",
+    "FerroShop Tumblr rehberi (parti/doğum günü; yılbaşı yok): konfeti tüpü mü, poşet konfeti mi, kaç tane gerekir. Hedef: tun confetti / pret / nunta / gender reveal (22.12, 11 yeni öneri). Bilgiler katalogdan; fiyat yok, mağaza linki yok, başka marka yok. → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/836675717389582336 · Telegram'a duyuruldu https://t.me/ferroshop_ro/37"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}

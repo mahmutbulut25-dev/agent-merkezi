@@ -1,27 +1,31 @@
 {
-  "aciklama": "SEO Uzmanı'nın yarın için önerdiği arama önerisi tohumları. 12.12.2026'dan beri araclar/seo_anahtar.py bu dosyayı OKUYOR: marka listesi en önde taranır (yazıldıktan sonra 3 gün geçerli), 'kullanma' listesi taranmaz. Her gün 'yazildi' tarihini güncelle. 11.12'den beri: emmar = tesisat/hırdavat, ferroshop = Noel/hediye/parti.",
-  "tarih_icin": "2026-12-22",
-  "yazildi": "2026-12-21",
+  "aciklama": "SEO Uzmanı'nın yarın için önerdiği arama önerisi tohumları. 12.12.2026'dan beri araclar/seo_anahtar.py bu dosyayı OKUYOR: marka listesi en önde taranır (yazıldıktan sonra 3 gün geçerli), 'kullanma' listesi taranmaz. Her gün 'yazildi' tarihini güncelle. 11.12'den beri: emmar = tesisat/hırdavat, ferroshop = parti/doğum günü/hediye (21.12'den beri Noel/yılbaşı YOK).",
+  "tarih_icin": "2026-12-23",
+  "yazildi": "2026-12-22",
   "ambalajshop": [
-    "tavite cozonac",
-    "bete frigarui",
-    "platouri aperitive",
-    "pungi hartie cu maner"
+    "pahare bere",
+    "platou cu capac",
+    "forme copt aluminiu",
+    "pahare unica folosinta"
   ],
   "emmar": [
-    "eurocon pexal",
-    "robinet calorifer",
-    "clema teava",
-    "pompa submersibila"
+    "cap termostatic calorifer",
+    "colier teava",
+    "consola calorifer",
+    "termostat ambient"
   ],
   "ferroshop": [
-    "tun confetti",
-    "articole revelion",
-    "coifuri petrecere",
-    "farfurii carton petrecere"
+    "decoratiuni petrecere",
+    "fata de masa petrecere",
+    "pinata",
+    "baloane litere"
   ],
   "kullanma": {
     "ambalajshop": [
+      "tavite cozonac",
+      "bete frigarui",
+      "platouri aperitive",
+      "pungi hartie cu maner",
       "pahare plastic",
       "farfurii unica folosinta",
       "casoleta",
@@ -48,6 +52,10 @@
       "cutii tort"
     ],
     "emmar": [
+      "eurocon pexal",
+      "robinet calorifer",
+      "clema teava",
+      "pompa submersibila",
       "teava multistrat",
       "distribuitor pexal",
       "racord flexibil",
@@ -70,6 +78,10 @@
       "teava ppr"
     ],
     "ferroshop": [
+      "tun confetti",
+      "articole revelion",
+      "coifuri petrecere",
+      "farfurii carton petrecere",
       "baloane happy new year",
       "lumanari tort",
       "farfurii petrecere",
@@ -94,8 +106,8 @@
     ]
   },
   "neden": {
-    "ambalajshop": "21.12 pahare plastic (Revelion şampanya işlendi) + farfurii (çoğu mağaza adı) + casoleta (tamamı tüketici/elektrikli → yok say) + pungi hartie (paine/parastas yeni) → e-ambalaj hedef kelimeleri: tăvițe cozonac 720, bețe frigărui 590, platouri aperitive 390, pungi hârtie cu mâner 390 (katalog eşleşmesi yarın doğrulanacak)",
-    "emmar": "21.12 teava multistrat + distribuitor pexal işlendi; sifon/flexibil çoğu mağaza adı → pexal fitingleri (eurocon) + kalorifer robineti + kelepçe + yayımlanmış pompa yazısı (20.12) kelimeleri",
-    "ferroshop": "21.12 baloane happy new year + confetti işlendi; farfurii petrecere = karakter adları (yok say) → Revelion 10 gün: tun confetti, articole revelion; parti tabak/külah genel"
+    "ambalajshop": "22.12 cozonac + frigărui işlendi; platouri aperitive = hazır yemek siparişi (yok say) → sıradaki ana rehber PAHARE (4/5) için pahare bere + pahare unica folosinta; e-ambalaj hedefi platou cu capac; forme copt aluminiu bugünkü yazının devamı",
+    "emmar": "22.12 robinet calorifer işlendi (en çok yeni öneri) → aynı küme: cap termostatic, consola, termostat ambient; bakır/PPR kelepçe için colier teava",
+    "ferroshop": "22.12 tun confetti işlendi; patron 21.12: yılbaşı gündem dışı → sadece parti/doğum günü tohumları (decoratiuni petrecere, fata de masa, pinata, baloane litere)"
   }
 }
