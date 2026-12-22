@@ -125,3 +125,4 @@ ambalajshop görselleri CORS'a kapalı (Pinterest sekmesinden fetch olmuyor). Bu
 | 2026-12-22 | 🎬 Cum servești un hot dog la pachet? Colțar din Hârtie pentru Hot Dog AmbalajShop.ro | https://ambalajshop.ro/urun/coltar-din-hartie-albita-pentru-colturi-de-masa-ZDjVD | Shorts videosu (video pin, AI etiketli) | Take-away |
 | 2026-12-22 | 🎬 Cum închizi porțiile pentru livrare? AmbalajShop.ro | https://ambalajshop.ro/urun/caserola-termosudabila-neagra-pentru-servicii-de-catering-Wi8iT | Shorts videosu (video pin, AI etiketli) | Take-away |
 | 2026-12-22 | 🎬 Servești cartofi prăjiți la pachet? Cutii Cartofi Prajiti Street Food AmbalajShop.ro | https://ambalajshop.ro/urun/cutii-cartofi-prajiti-3vLJD | Shorts videosu (video pin, AI etiketli) | Take-away |
+| 2026-12-22 | 🎬 Paie pentru băuturile la pachet? AmbalajShop.ro | https://ambalajshop.ro/urun/paie-bio-flex-negre-ambalare-individuala-in-hartie-set-400-buc-EDbD9 | Shorts videosu (video pin, AI etiketli) | Take-away |
