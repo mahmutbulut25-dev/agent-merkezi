@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-23 10:34",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 208,
+  "rapor": "Editörün işaret ettiği iki Emmar taslağını düzelttim; ikisi de aynı dosya adıyla onay klasöründe.\n\n📝 Blogger, hidrofor seçimi\n- Tablonun altındaki yanlış karşılaştırmayı yeniden yazdım. Ejektörlü model (son satır) artık yalnızca 24 L tanklı 1100 W jet modelle karşılaştırılıyor: 35'e karşı 52 L/dk debi, 40'a karşı 50 m basma yüksekliği.\n- 50 L tanklı 1100 W modelde bu değerlerin belirtilmediği yazıldı.\n\n📝 Tumblr, PPR kaynak seti\n- 20–32 setin gücü: 600, 800 veya 1000 W.\n- 20–63 setin gücü: 800, 1000 veya 1500 W.\n- Metal taban ifadesi \"bazı modellerde\" olarak düzeltildi. Güç ve taban bilgilerini katalogdan kontrol ettim.\n\nDiğer dosyalara dokunmadım; fiyat veya mağaza linki eklenmedi.",
+  "onaylar": [],
+  "eylemler": [
+    "Emmar · Blogger · Ev için hidrofor nasıl seçilir → Blogger (emmar): yayınlandı https://ghid-instalatii.blogspot.com/2026/12/hidrofor-pentru-casa-cum-alegi-dupa.html · Telegram'a duyuruldu https://t.me/emmar_ro/35",
+    "Emmar · Tumblr · PPR kaynak seti: 20-32 mi 20-63 mü → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/836779232911900672 · Telegram'a duyuruldu https://t.me/emmar_ro/36"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
