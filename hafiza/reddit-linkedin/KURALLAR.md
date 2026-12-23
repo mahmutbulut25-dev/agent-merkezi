@@ -48,3 +48,4 @@ Patron: "canlı insanlara bulaşmadan internet mecrasında herşeyi yapabilirsin
 - LinkedIn görsel yükleme: gönderi kutusunda fotoğraf simgesi → "Bilgisayardan yükle" file input'u doğrudan file_upload ile çalışıyor (iframe hilesi gerekmedi). Dosya /mnt/user-data/outputs/ altında olmalı.
 - Yayından sonra "Bu gönderiyi profilinizde paylaşın" penceresi çıkar → "Şimdi değil" (kişisel profil YASAK).
 - X'te yayından sonra "Terms of Service güncellemesi" bildirimi çıktı; dokunulmadı (patron isterse kendisi kapatır).
+- 23.12.2026: X'te yayından sonra "Unlock more on X" (graduated access) bilgi penceresi çıktı; gönderi yayımlandı, pencereye dokunulmadı.
