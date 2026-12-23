@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-23 10:32",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar · patronun isteği: \"sosyal medyalar yapay zeka ve google tarafından indexleniyormu kontrol et bakalım\"",
+  "kaynak": "manuel",
+  "basarili": true,
+  "sure_sn": 65,
+  "rapor": "⚠️ Paylaşımların Google'da ya da yapay zekâ cevaplarında gerçekten çıkıp çıkmadığını doğrulayamadım, arama aracı bu çalışmada izinli değildi. Aşağıdakiler yalnızca \"botlar girebiliyor mu\" kontrolü; girebilmek indekslendiği anlamına gelmez.\n\n✅ YouTube ve Bluesky: kurallar Google'a ve yapay zekâ botlarına genel olarak açık.\n✅ Blogger ve WordPress (AmbalajShop örnekleri): açık.\n🟡 Facebook, Instagram, TikTok, Pinterest: Google botuna kısmen ya da büyük ölçüde açık; ChatGPT (GPTBot, OAI-SearchBot), Claude ve Perplexity botlarına kapalı. Bunu platform belirliyor.\n🟡 LinkedIn: şirket sayfaları Google ve Bing'e açık; yapay zekâ botları doğrulanamadı.\n🟡 Tumblr: önceki teknik kontrole göre Claude ve bazı yapay zekâ botları engelli.\n❔ Telegram: kanal girişsiz okunuyor (baktığım: AmbalajShop), indeks izni doğrulanamadı.\n\n📌 Sonuç: yapay zekâda görünmek için Facebook/Instagram'a güvenmeyelim; blog yazıları ve YouTube bu iş için daha uygun.\n🔧 AmbalajShop WordPress pizza rehberinin altında şablondan kalma \"123 Example Street\" ve \"hi@example.com\" görünüyor. Henüz düzeltilmedi, not aldım.\n\nBu çalışmada yeni paylaşım taslağı hazırlamadım.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
