@@ -154,3 +154,11 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-22 | REDDEDİLDİ: İlk sahnede (0.4–3.4 sn) üstteki sarı 'AmbalajShop.ro' yazısı 'Cum… | https://ambalajshop.ro/urun/caserola-din-trestie-de-zahar-pentru-burgeri-set-50-buc-BDXDX | | |
 | 2026-12-22 | Nicio cutie pentru cartofi prăjiți?! \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutii-cartofi-prajiti-3vLJD?utm_source=shorts&utm_campaign=hikaye |  | https://youtube.com/shorts/djnvzpF5XaU |
 | 2026-12-22 | S-au terminat cutiile de cartofi?! \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutii-cartofi-prajiti-3vLJD?utm_source=shorts&utm_campaign=hikaye-v2 |  | https://youtube.com/shorts/rTbH3h3lM7U |
+| 2026-12-23 | REDDEDİLDİ: 7,9-10,9 sn: Satıcı kuryeye paket servisle birlikte bir tutam pipet uzatıyor. Bu… | https://ambalajshop.ro/urun/pai-bio-drepte-jumbo-negre-ambalaj-hartie-250-buc-uEb15 | | |
+| 2026-12-23 | REDDEDİLDİ: 3-13. saniyeler arasında ürün aşırı yakınlaştırılıp kesilmiş: kaşık ucu neredeys… | https://ambalajshop.ro/urun/pai-din-hartie-alba-cu-lingurita-integrata-XldPQ | | |
+| 2026-12-23 | REDDEDİLDİ: İlk sahnede (0-4 sn) büyük kanca başlığı üstteki sarı 'AmbalajShop.ro' yazısının… | https://ambalajshop.ro/urun/scobitori-frigarui-ambalate-individual-cu-hartie-pachet-1000-buci-itJHQ | | |
+| 2026-12-23 | REDDEDİLDİ: İlk sahnede (0-3 sn) rulo, kadının kafasına yakın büyüklükte, dev gibi duruyor | https://ambalajshop.ro/urun/set-hartie-igienica-profesionala-24-role-KT4P4 | | |
+| 2026-12-23 | REDDEDİLDİ: İlk sahne mantıksız: 'dispenser yine boş mu?' diye sorulurken adamın hemen önünd… | https://ambalajshop.ro/urun/prosop-de-maini-v-verzi-190-bucati-XhB2Z | | |
+| 2026-12-23 | REDDEDİLDİ: Yaklaşık 3-14. saniyelerde rulo düz beyaz; Dada etiketi yok, gerçek ürün tanınmı… | https://ambalajshop.ro/urun/prosop-bucatarie-2-straturi-HItqw | | |
+| 2026-12-23 | REDDEDİLDİ: 2. sahnede (yaklaşık 4-8 sn) ürün gerçeğinden farklı: paketteki Gillette Blue3 y… | https://ambalajshop.ro/urun/aparat-de-ras-cu-10-lame-1Jby1 | | |
+| 2026-12-23 | REDDEDİLDİ: 3-9 sn sahnesinde sprey mavi kapağı takılıyken sıkılıyor, püskürtme kapağın için… | https://ambalajshop.ro/urun/deodorant-250ml-R0JTl | | |
