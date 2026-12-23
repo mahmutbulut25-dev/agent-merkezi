@@ -72,4 +72,7 @@ GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5 ◐ · 6 ◐ (hazırlık) · 
 ## 2026-12-22 — Madde 5/9: 3 rehber (ilk cümle net cevap + tablo + SSS)
 - Karşılanan sorular: "robinet tur sau retur", "ce înseamnă cc la o formă de copt", "câte tunuri de confetti". Yazılardan mevcut 4 blog yazımıza iç bağ (dizine girme sinyali).
 - AEO 22.12: ambalajshop 58/70, emmar 54/70, ferroshop 58/70 (değişmedi); emmar feronerie/index.md hâlâ 51K token (T18).
+## 2026-12-23 — Madde 5/9: 3 rehber (ilk cümle net cevap + tablo + SSS)
+- Karşılanan sorular: "ce pungă pentru baghetă", "termostat cu fir sau fără fir", "ce inscripție din baloane aleg". 3 iç bağ (kraft poşet, calorifer vanası, lateks balon).
+- AEO 23.12: ambalajshop 59/70 (+1), emmar 54/70, ferroshop 58/70. Emmar feronerie/index.md 51.305 token, hâlâ sınırın üstünde (T18).
 (eski) Sıradaki: madde 6 (SSS sayfası) — onaylanan kategori SSS'lerini tek sayfada toplamak. (kategori rehber + SSS; tort ve personalizate onayları buna da sayılır; sırada Ferroshop "Sisteme fixare").

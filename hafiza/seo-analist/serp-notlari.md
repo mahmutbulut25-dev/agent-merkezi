@@ -3,6 +3,15 @@
 Not: WebSearch sonuçları Google'ın birebir sıralaması DEĞİL; "arama sonuçlarında görülen" olarak okunmalı.
 Not (30.11): arama aracı ABD'den arıyor → yabancı siteler (walmart, droppe, takeaware) şişiyor; Romanya'daki gerçek SERP farklı olabilir. Karar için GSC şart.
 
+## 2026-12-23 — "pungi hartie cu fereastra pentru paine 1000 buc pret" (ambalajshop)
+Görülen: eMAG (1000'lik penceresiz gıda poşeti ve baghetă poşeti), Trendyol (stand-up), Hornbach/Action/Shein (hediye poşeti). Pencereli ekmek poşeti satan yerli sayfa görülmedi; ama Semrush PT'de e-ambalaj 1., profipacking 7. → gerçek Google'da rakip var.
+Kazanmak için: ürün → ölçü tablosu (baghetă, pâine), set adedi. Dış yol: Tumblr 23.12 + PUNGI ana rehberi.
+
+## 2026-12-23 — "termostat ambient centrala cu fir sau fara fir" (emmar)
+Görülen: Hornbach (ürünler + "cele mai bune termostate" yazısı), Dedeman, Altex filtreleri, bzi.ro ve profit.ro karşılaştırma yazıları. Bilgi rehberi mevcut → sadece "cu fir mi fără fir mi" yetmez.
+Kazanmak için: tip tablosu + kazan girişi kontrolü + pencere algılama değeri + peleti/lemne sorusu. Dış yol: Tumblr 23.12.
+(Ayrıca bakıldı: "pahare bere plastic unica folosinta" → eMAG, Action, Altex; "pahare bere" cam bardak niyetli, yazı açılmadı.)
+
 ## 2026-12-19 — "cutii pizza albe 32 cm pret 100 buc" (ambalajshop)
 Görülen: droppe.com (Noipack 32×32×3,5 / 32×32×4, 100 buc), takeaware.nl (kraft 32×32×4,2), aio.lv (Antalis ecobox), allegro.pl, csj-emballages (31/33 cm), Glovo pizzeri sayfaları, Shein. Romen ambalajcı/pazar yeri 32 cm albă sayfası GÖRÜLMEDİ (30 cm ile aynı desen, 17.12).
 Kazanmak için: ölçü + renk + adet'i ilk satırda veren tek sayfa/rehber ("32 × 32 cm, albă/natur, 100 buc"). Bizde ürün var; engel çift başlık (#2) ve "albă = baskılı" belirsizliği (T13). Dış yol: Tumblr 19.12 + WP ana rehber 1/5 tablosu.

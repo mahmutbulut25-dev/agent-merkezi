@@ -36,7 +36,7 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - Bağlantı: sonda TEK → AmbalajShop caserole kategori sayfası (feed).
 - ⚠️ DÜZELTME (SEO Uzmanı, 19.12): "caserole termice" arama önerileri (15/15) tüketici sefer tası/termos niyeti: inox, copii, școală, electrice, Heinner, Decathlon. Semrush hacmi (2.900/1.900) bizim ürünümüze ait DEĞİL. → H1/title ana kelimesi "caserole de unică folosință" (1.300) + "caserole plastic" (1.900) olsun; "termice" sadece tek H2'de: "Caserolă termică (inox, reutilizabilă) vs caserolă de unică folosință termosudabilă — care e diferența?". "Caserolă termică" ifadesini ürünlerimiz için iddia olarak KULLANMA.
 
-## [ ] Ghid complet: pahare de unică folosință — plastic, carton, mărimi în oz și ml — ambalajshop — 2026-12-18 (ANA REHBER 4/5, küme PAHARE)
+## [x yayında 22.12 WP: https://horecalazi.wordpress.com/2026/12/22/ghid-complet-pahare-de-unica-folosinta-din-carton-si-plastic-marimi-in-oz-si-ml/] Ghid complet: pahare de unică folosință — plastic, carton, mărimi în oz și ml — ambalajshop — 2026-12-18 (ANA REHBER 4/5, küme PAHARE)
 - Kelimeler: pahare din plastic (1.600), pahare unica folosinta (720), pahare de unica folosinta (590), pahare carton (480), pahare cafea carton / pahare carton cafea (260+260), pahare carton 8 oz (210), pahare sampanie plastic (590; biz 37.), pahare shot (320), pahare bere (390)
 - İlk 2 cümle: sıcak içecek için karton (tek/çift duvar), soğuk içecek ve kokteyl için şeffaf plastik bardak kullanılır; 1 fl oz ≈ 29,6 ml.
 - İskelet: H2 Tabel oz → ml → băutură (aprox.) · H2 Carton: perete simplu sau dublu · H2 Plastic: dur, transparent, pentru cocktail/șampanie/shot · H2 Capace și manșoane · H2 Întrebări frecvente
@@ -48,6 +48,18 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - İlk 2 cümle: take-away ve market için kulplu kraft/beyaz kâğıt çanta, fırın ve kuru gıda için kulpsuz/pencereli kâğıt poşet kullanılır.
 - İskelet: H2 Tipuri: cu mâner răsucit / plat / fără mâner / cu fereastră · H2 Kraft sau albe · H2 Pungi biodegradabile — ce înseamnă (resmî tanım, kaynaklı) · H2 Mărimi (feed) · H2 Întrebări frecvente
 - Bağlantı: sonda TEK → pungi/sacoșe kategori sayfası (feed).
+- SIRADAKİ ANA REHBER (23.12 notu): iç bağ → Tumblr "Pungi cu fereastră pentru pâine și patiserie" (23.12, yayınlandıysa) ve "Pungă de hârtie kraft cu mâner plat" (sfaturideambalare.tumblr.com/post/834965585858281472). "Punga hartie cu fereastra" Semrush'ta 26. sıradayız → pencereli poşete ayrı H2 ver. Mâner răsucit ve beyaz kulplu ürün doğrulanamadı → ürün iddiası yok.
+
+## [ ] Decor de Ziua Îndrăgostiților și Dragobete acasă: baloane, lumânări și pungi cadou — ferroshop — 2026-12-23 (SEZON: ocak ortasında yayında olsun; 14.02 ve 24.02)
+- Ana kelime / yan kelimeler: decoratiuni ziua indragostitilor, baloane te iubesc, decor dragobete, idei surpriza acasa (hacim ölçülemedi; 24.12 tohumlarıyla doğrulanacak, öneri gelmezse başlığı ona göre daralt)
+- Okuyucu: evde sürpriz hazırlayan çift; küçük organizatör, party/hediye dükkânı (paketler 12'li).
+- İlk 2 cümle: "Pentru un decor de Ziua Îndrăgostiților acasă ajung trei lucruri: o inscripție din baloane, câteva baloane inimă și un detaliu pe masă, cum ar fi o lumânare „Love”. Le poți refolosi pe 24 februarie, de Dragobete, dacă păstrezi inscripția întreagă." (TR: Üç şey yeter: harf balon yazısı, birkaç kalp balon, masada küçük bir detay; Dragobete'de tekrar kullanılır.)
+- İskelet: H2 Răspunsul scurt · H2 Peretele: inscripția „TE IUBESC” și baloane inimă · H2 Masa și tortul · H2 Cum ambalezi cadoul · H2 Tabel: ce iei pentru acasă / pentru un magazin · H2 Întrebări frecvente
+- Doğrulanmış bilgiler (katalog 23.12, dış blogda fiyat ve mağaza linki YOK): Set 8 baloane folie „TE IUBESC” roșii 40 cm, 12 seturi · Set 6 baloane latex inimă roșii 30 cm, 12 seturi · Set 6 baloane latex roșii cu „Te iubesc” 30 cm, 12 seturi · Set 20 baloane latex roșii cu inimă și „Te iubesc” 30 cm, 12 seturi · Lumânare tort „Love” roșie 8,1 × 4 cm, 12 buc · Lumânare inimă 3D roșie metalizată 11 cm, 24 buc · Pungă cadou XL „Te iubesc!” 41,5 × 30 × 12 cm, 12 buc · Pungă cu inimioare 19,5 × 14,5 × 10 / 24,5 × 19,5 × 9,5 / 33 × 25 × 12 cm, 12 buc · Set 3 cutii cadou inimă 16 × 18,3 × 7 – 20 × 22,3 × 9 cm
+- İç bağ: Tumblr "Baloane litere de 40 cm" (23.12, yayınlandıysa); WP baloane din latex (22.12).
+- SSS: Câte baloane îmi trebuie pentru o cameră? · Cum prind baloanele pe perete? · Ce diferență e între 14 și 24 februarie?
+- Yayın yeri: Blogger (ideidecadouri-ro.blogspot.com).
+- Geçen haftanın dersi: yayindaki başlıkları önce tara; ilk 2 cümle net cevap + tablo.
 
 ## [x yayında 25.11: https://ghid-instalatii.blogspot.com/2026/11/ce-dibluri-se-folosesc-la-rigips-ghid.html] Ce dibluri se folosesc la rigips? Ghid simplu: driva, fluture și dibluri metalice — ferroshop — 2026-11-24
 - Ana kelime / yan kelimeler: ce dibluri se folosesc la rigips / dibluri rigips, dibluri pentru rigips, pret dibluri rigips, ce suruburi se folosesc la rigips (tek H2 ile, ayrı yazı değil)
@@ -284,7 +296,7 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - Yayın yeri: WordPress (petreceresidecor.wordpress.com) — Blogger'da balon yazısı var.
 - Geçen haftanın dersi: ilk 2 cümle net cevap + sayılı liste; sezon içeriği tarihten ≥10 gün önce yayında olmalı.
 
-## [ ] Baterie de bucătărie cu pipă flexibilă, tip lebădă sau pipă lungă: cum alegi — emmar — 2026-12-14
+## [x yayında 14.12 Blogger (yayinlar.jsonl, 23.12 kontrol)] Baterie de bucătărie cu pipă flexibilă, tip lebădă sau pipă lungă: cum alegi — emmar — 2026-12-14
 - Ana kelime / yan kelimeler: baterie bucatarie (14.12, 30 öneri) / baterie bucatarie flexibila, baterie pentru bucatarie cu pipa flexibila, baterie bucatarie neagra, baterie bucatarie pret / ieftine, baterie chiuveta bucatarie, baterie bucatarie prindere perete
 - Arama niyeti ve okuyucu: mutfak bataryasını değiştiren ev sahibi; pipa tipi, renk ve montaj (tezgâh/duvar) arasında seçim yapıyor. Ayrım: 30.11 brief'i (baterie sanitară — lavoar/baie, pipă scurtă/medie/lungă) BANYO odaklı; bu yazı SADECE MUTFAK → yamyamlaşma yok, birbirine atıf.
 - Yapay zekâ için tek cümlelik cevap (ilk 2 cümle): "Pentru chiuveta de bucătărie, bateria cu pipă flexibilă sau tip lebădă (înaltă) e cea mai practică dacă speli oale mari, iar bateria cu prindere pe perete se alege când racordurile de apă ies din perete, nu din blat. Verifică întotdeauna tipul de montaj (pe chiuvetă/blat sau pe perete) înainte de culoare și model." (TR: Büyük tencere yıkıyorsan esnek/kuğu boyunlu; su çıkışı duvardaysa duvar tipi; önce montaj tipine bak, sonra renk.)

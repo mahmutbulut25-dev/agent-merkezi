@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-23 07:07",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 233,
+  "rapor": "📈 SEO günlük raporu, 23 Aralık: 3 yeni rehber yazısı Tumblr'a gönderime hazır. Dünkü 3 yazı yayında.\n\n🔎 Semrush sıraları (22.12, dünle kıyas)\n• cutii burger 2 (aynı) • cutii pizza 28 (dün 27) • ambalaj 33 (aynı) • cutii tort 41 (dün 39)\n\n📦 AmbalajShop (48 yeni kelime)\n• Hedef: \"pungă hârtie cu fereastră\" (pencereli kâğıt poşet). Biz 26., e-ambalaj 1. sırada.\n• Yazı: ekmek ve patiserie poşetleri, 8 ölçü tablosu.\n• Bardak ana rehberi dün yayınlandı (4/5). Sırada kâğıt poşet rehberi var.\n\n🔧 Emmar (66 yeni kelime)\n• En güçlü talep \"termostat ambient\" (oda termostatı), 24 arama önerisi geldi.\n• Yazı: kablolu mu, kablosuz mu, WiFi mi?\n\n🎈 FerroShop (67 yeni kelime)\n• Hedef: \"baloane litere\" (harf balon). Yazı: doğum günü, çift ve baby shower setleri.\n• Sevgililer Günü ve Dragobete (24 Şubat) yazısının planı Blog Yazarı'na hazır.\n\n⚠️ Site kayıtları (canlı siteye dokunulmadı)\n• Emmar'da programsız termostatlar programlılardan pahalı görünüyor (113,99 ↔ 106,99 RON ve 207,99 ↔ 206,99 RON). Fiyat hatası olabilir.\n• AmbalajShop pencereli poşetin adresinde 100, başlığında 1000 adet yazıyor.\n\nℹ️ Google Search Console verisi hâlâ 17 Aralık tarihli, bu yüzden yeni tıklama ölçülemedi. Yazıların otomatik ön kontrolünü çalıştıramadım, kuralları elle kontrol ettim. Son kontrol yayın sırasında yapılacak.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop Tumblr: pencereli ekmek/patiserie kâğıt poşetleri, 8 ölçü tablosu (PUNGI kümesi; 'punga hartie cu fereastra' Semrush 22.12'de 26. sıra). Fiyat ve mağaza linki yok. → Tumblr (ambalajshop): yayınlandı https://sfaturideambalare.tumblr.com/post/836766239965773824 · Telegram'a duyuruldu https://t.me/ambalajshop_ro/43",
+    "Emmar Tumblr: oda termostatı rehberi (kablolu / kablosuz / programlı / WiFi). Bugün 'termostat ambient' tohumundan 24 öneri geldi. Fiyat ve mağaza linki yok. → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/836766241140211712 · Telegram'a duyuruldu https://t.me/emmar_ro/34",
+    "FerroShop Tumblr: 40 cm harf balon setleri (LA MULTI ANI / TE IUBESC / BABY SHOWER) rehberi. Parti/doğum günü konusu; yılbaşı yok. Fiyat ve mağaza linki yok. → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/836766242480242688 · Telegram'a duyuruldu https://t.me/ferroshop_ro/40"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}

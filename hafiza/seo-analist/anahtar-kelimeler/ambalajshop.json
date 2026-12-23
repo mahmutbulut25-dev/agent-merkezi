@@ -101,8 +101,8 @@
 "pahare unica folosinta": {
 "kelime": "pahare unica folosinta",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-12-23",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -519,8 +519,8 @@
 "pahare pentru bere": {
 "kelime": "pahare pentru bere",
 "ilk": "2026-11-24",
-"son": "2026-11-26",
-"gorulme": 4,
+"son": "2026-12-23",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -6641,8 +6641,8 @@
 "pahare unica folosinta plastic pret": {
 "kelime": "pahare unica folosinta plastic pret",
 "ilk": "2026-12-21",
-"son": "2026-12-21",
-"gorulme": 1,
+"son": "2026-12-23",
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
@@ -7981,5 +7981,533 @@
 ],
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
+},
+"pahare bere": {
+"kelime": "pahare bere",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pahare bere cu picior": {
+"kelime": "pahare bere cu picior",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare bere 400 ml": {
+"kelime": "pahare bere 400 ml",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pahare bere stella artois": {
+"kelime": "pahare bere stella artois",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare bere heineken": {
+"kelime": "pahare bere heineken",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare bere carlsberg": {
+"kelime": "pahare bere carlsberg",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare bere carrefour": {
+"kelime": "pahare bere carrefour",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare bere paulaner": {
+"kelime": "pahare bere paulaner",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare bere ursus": {
+"kelime": "pahare bere ursus",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare bere jumbo": {
+"kelime": "pahare bere jumbo",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare de bere pret": {
+"kelime": "pahare de bere pret",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pahare pentru bere plastic": {
+"kelime": "pahare pentru bere plastic",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare pentru bere chisinau": {
+"kelime": "pahare pentru bere chisinau",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare pentru bere md": {
+"kelime": "pahare pentru bere md",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pahare speciale pentru bere": {
+"kelime": "pahare speciale pentru bere",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"set pahare pentru bere": {
+"kelime": "set pahare pentru bere",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pahare cu picior pentru bere": {
+"kelime": "pahare cu picior pentru bere",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare bere personalizate": {
+"kelime": "pahare bere personalizate",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platou cu capac": {
+"kelime": "platou cu capac",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"platou cu capac jumbo": {
+"kelime": "platou cu capac jumbo",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platou cu capac sticla": {
+"kelime": "platou cu capac sticla",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platou cu capac pentru prajituri": {
+"kelime": "platou cu capac pentru prajituri",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platou cu capac plastic": {
+"kelime": "platou cu capac plastic",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platou cu capac transparent": {
+"kelime": "platou cu capac transparent",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platou cu capac pepco": {
+"kelime": "platou cu capac pepco",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platou cu capac metro": {
+"kelime": "platou cu capac metro",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platou cu capac pentru tort": {
+"kelime": "platou cu capac pentru tort",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platou cu capac pentru aperitiv": {
+"kelime": "platou cu capac pentru aperitiv",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platou pentru branzeturi cu capac": {
+"kelime": "platou pentru branzeturi cu capac",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platou pentru coliva cu capac": {
+"kelime": "platou pentru coliva cu capac",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"forme copt aluminiu": {
+"kelime": "forme copt aluminiu",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pahare unica folosinta carton": {
+"kelime": "pahare unica folosinta carton",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare unica folosinta plastic": {
+"kelime": "pahare unica folosinta plastic",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare unica folosinta jumbo": {
+"kelime": "pahare unica folosinta jumbo",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare unica folosinta cu capac": {
+"kelime": "pahare unica folosinta cu capac",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare unica folosinta sampanie": {
+"kelime": "pahare unica folosinta sampanie",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare unica folosinta cafea": {
+"kelime": "pahare unica folosinta cafea",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare unica folosinta kaufland": {
+"kelime": "pahare unica folosinta kaufland",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare unica folosinta craciun": {
+"kelime": "pahare unica folosinta craciun",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare unica folosinta metro": {
+"kelime": "pahare unica folosinta metro",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare unica folosinta pret": {
+"kelime": "pahare unica folosinta pret",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare unica folosinta 500 ml pret": {
+"kelime": "pahare unica folosinta 500 ml pret",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare unica folosinta ieftine": {
+"kelime": "pahare unica folosinta ieftine",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare de unica folosinta pentru sampanie": {
+"kelime": "pahare de unica folosinta pentru sampanie",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare de unica folosinta pentru cafea": {
+"kelime": "pahare de unica folosinta pentru cafea",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare de unica folosinta pentru desert": {
+"kelime": "pahare de unica folosinta pentru desert",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare de unica folosinta pentru vin": {
+"kelime": "pahare de unica folosinta pentru vin",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare de unica folosinta cu capac pentru cafea": {
+"kelime": "pahare de unica folosinta cu capac pentru cafea",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
 }
 }

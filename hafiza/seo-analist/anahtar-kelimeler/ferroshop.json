@@ -2442,8 +2442,8 @@
 "decoratiuni petrecere": {
 "kelime": "decoratiuni petrecere",
 "ilk": "2026-12-03",
-"son": "2026-12-06",
-"gorulme": 4,
+"son": "2026-12-23",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -2453,8 +2453,8 @@
 "decoratiuni petrecere copii": {
 "kelime": "decoratiuni petrecere copii",
 "ilk": "2026-12-03",
-"son": "2026-12-06",
-"gorulme": 4,
+"son": "2026-12-23",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -2464,8 +2464,8 @@
 "decoratiuni petrecere 1 an": {
 "kelime": "decoratiuni petrecere 1 an",
 "ilk": "2026-12-03",
-"son": "2026-12-06",
-"gorulme": 4,
+"son": "2026-12-23",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -2475,8 +2475,8 @@
 "decoratiuni petrecere stitch": {
 "kelime": "decoratiuni petrecere stitch",
 "ilk": "2026-12-03",
-"son": "2026-12-06",
-"gorulme": 4,
+"son": "2026-12-23",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -2486,8 +2486,8 @@
 "decoratiuni petrecere adulti": {
 "kelime": "decoratiuni petrecere adulti",
 "ilk": "2026-12-03",
-"son": "2026-12-06",
-"gorulme": 4,
+"son": "2026-12-23",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -2497,8 +2497,8 @@
 "decoratiuni petrecere 50 ani": {
 "kelime": "decoratiuni petrecere 50 ani",
 "ilk": "2026-12-03",
-"son": "2026-12-06",
-"gorulme": 4,
+"son": "2026-12-23",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -2508,8 +2508,8 @@
 "decoratiuni petrecere 40 ani": {
 "kelime": "decoratiuni petrecere 40 ani",
 "ilk": "2026-12-03",
-"son": "2026-12-06",
-"gorulme": 4,
+"son": "2026-12-23",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -2519,8 +2519,8 @@
 "decoratiuni petrecere spiderman": {
 "kelime": "decoratiuni petrecere spiderman",
 "ilk": "2026-12-03",
-"son": "2026-12-06",
-"gorulme": 4,
+"son": "2026-12-23",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -2530,8 +2530,8 @@
 "decoratiuni petrecere minecraft": {
 "kelime": "decoratiuni petrecere minecraft",
 "ilk": "2026-12-03",
-"son": "2026-12-06",
-"gorulme": 4,
+"son": "2026-12-23",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -2541,8 +2541,8 @@
 "decoratiuni petrecere jumbo": {
 "kelime": "decoratiuni petrecere jumbo",
 "ilk": "2026-12-03",
-"son": "2026-12-06",
-"gorulme": 4,
+"son": "2026-12-23",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -2552,8 +2552,8 @@
 "decoratiuni petrecere ieftine": {
 "kelime": "decoratiuni petrecere ieftine",
 "ilk": "2026-12-03",
-"son": "2026-12-06",
-"gorulme": 4,
+"son": "2026-12-23",
+"gorulme": 5,
 "niyet": [
 "satin_alma"
 ],
@@ -2563,8 +2563,8 @@
 "decoratiuni pentru petrecere": {
 "kelime": "decoratiuni pentru petrecere",
 "ilk": "2026-12-03",
-"son": "2026-12-06",
-"gorulme": 4,
+"son": "2026-12-23",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -2607,8 +2607,8 @@
 "decoratiuni petrecere personalizate": {
 "kelime": "decoratiuni petrecere personalizate",
 "ilk": "2026-12-04",
-"son": "2026-12-06",
-"gorulme": 3,
+"son": "2026-12-23",
+"gorulme": 4,
 "niyet": [
 "ozel"
 ],
@@ -2618,8 +2618,8 @@
 "decoratiuni.petrecere bucuresti": {
 "kelime": "decoratiuni.petrecere bucuresti",
 "ilk": "2026-12-04",
-"son": "2026-12-06",
-"gorulme": 3,
+"son": "2026-12-23",
+"gorulme": 4,
 "niyet": [
 "yerel"
 ],
@@ -7060,6 +7060,743 @@
 "kelime": "farfurii carton petrecere",
 "ilk": "2026-12-22",
 "son": "2026-12-22",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"fata de masa petrecere copii": {
+"kelime": "fata de masa petrecere copii",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"fata de masa petrecere": {
+"kelime": "fata de masa petrecere",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"fata de masa petrecere jumbo": {
+"kelime": "fata de masa petrecere jumbo",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"fata de masa petrecere copii jumbo": {
+"kelime": "fata de masa petrecere copii jumbo",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"fata de masa pentru petrecere": {
+"kelime": "fata de masa pentru petrecere",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pinata": {
+"kelime": "pinata",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pinata jumbo": {
+"kelime": "pinata jumbo",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata copii": {
+"kelime": "pinata copii",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata party": {
+"kelime": "pinata party",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata pepco": {
+"kelime": "pinata pepco",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata minecraft": {
+"kelime": "pinata minecraft",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata cu dulciuri": {
+"kelime": "pinata cu dulciuri",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata spiderman": {
+"kelime": "pinata spiderman",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata stitch": {
+"kelime": "pinata stitch",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata k pop": {
+"kelime": "pinata k pop",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata pret": {
+"kelime": "pinata pret",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pinata pret a boire": {
+"kelime": "pinata pret a boire",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata pretoria": {
+"kelime": "pinata pretoria",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata pretztail": {
+"kelime": "pinata pretztail",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata pretzel": {
+"kelime": "pinata pretzel",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata pretty": {
+"kelime": "pinata pretty",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pret pinata jumbo": {
+"kelime": "pret pinata jumbo",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"viva pinata pretztail": {
+"kelime": "viva pinata pretztail",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"viva pinata pretztail variants": {
+"kelime": "viva pinata pretztail variants",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"viva pinata pretztail evolution": {
+"kelime": "viva pinata pretztail evolution",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata grosera": {
+"kelime": "piñata grosera",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata gross": {
+"kelime": "pinata gross",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata grosera para mujer": {
+"kelime": "piñata grosera para mujer",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata gross kaufen": {
+"kelime": "pinata gross kaufen",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata groseras": {
+"kelime": "piñata groseras",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata grosera para hombre": {
+"kelime": "piñata grosera para hombre",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata online": {
+"kelime": "pinata online",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pinata online kaufen": {
+"kelime": "pinata online kaufen",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata online marketplace": {
+"kelime": "pinata online marketplace",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata online shop": {
+"kelime": "pinata online shop",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata online chat": {
+"kelime": "pinata online chat",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata online order": {
+"kelime": "pinata online order",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata online india": {
+"kelime": "pinata online india",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"viva pinata online free": {
+"kelime": "viva pinata online free",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"online pinata game for adults": {
+"kelime": "online pinata game for adults",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"online pinata cake": {
+"kelime": "online pinata cake",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata pentru copii": {
+"kelime": "pinata pentru copii",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata pentru adulti": {
+"kelime": "pinata pentru adulti",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"jucarii pentru pinata": {
+"kelime": "jucarii pentru pinata",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"dulciuri pentru pinata": {
+"kelime": "dulciuri pentru pinata",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"bomboane pentru pinata": {
+"kelime": "bomboane pentru pinata",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"accesorii pentru pinata": {
+"kelime": "accesorii pentru pinata",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"bat pentru pinata": {
+"kelime": "bat pentru pinata",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata ce este": {
+"kelime": "pinata ce este",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ce punem in pinata": {
+"kelime": "ce punem in pinata",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ce pui in pinata": {
+"kelime": "ce pui in pinata",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"halo ce pinata skull": {
+"kelime": "halo ce pinata skull",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"halo ce pinata skull location": {
+"kelime": "halo ce pinata skull location",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"halo ce pinata": {
+"kelime": "halo ce pinata",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"skulltaker halo ce pinata": {
+"kelime": "skulltaker halo ce pinata",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"unde gasesc pinata": {
+"kelime": "unde gasesc pinata",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata bucuresti": {
+"kelime": "pinata bucuresti",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane litere": {
+"kelime": "baloane litere",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane litere jumbo": {
+"kelime": "baloane litere jumbo",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane litere auchan": {
+"kelime": "baloane litere auchan",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane litere carrefour": {
+"kelime": "baloane litere carrefour",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane litere mari": {
+"kelime": "baloane litere mari",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane litere pepco": {
+"kelime": "baloane litere pepco",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane litere roz": {
+"kelime": "baloane litere roz",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane litere albe": {
+"kelime": "baloane litere albe",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane litere negre": {
+"kelime": "baloane litere negre",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane litere verzi": {
+"kelime": "baloane litere verzi",
+"ilk": "2026-12-23",
+"son": "2026-12-23",
 "gorulme": 1,
 "niyet": [
 "genel"
