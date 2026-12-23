@@ -196,3 +196,4 @@
 | 2026-12-23 | ambalajshop | https://youtube.com/shorts/WBFVGG1797Q | ✓ 1530254395662473 | ✓ 18226553722352126 |
 | 2026-12-23 | ambalajshop | https://youtube.com/shorts/9yd-RK2iKp0 | ✓ 4179633142338413 | ✓ 18021457130971706 |
 | 2026-12-23 | ambalajshop | https://youtube.com/shorts/DzIFq-rfTOA | ✓ 1201174562277533 | ✓ 18122047367043511 |
+| 2026-12-23 | ambalajshop | https://youtube.com/shorts/opV5JrumdGQ | ✓ 1699336131987602 | ✓ 18137199046913950 |
