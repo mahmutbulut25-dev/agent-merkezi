@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-23 08:31",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "brifing",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 26,
+  "rapor": "⚠️ 3 konu dikkat istiyor (23.12 Çarşamba). Siteler sağlıklı, onay bekleyen iş yok.\n\n⚠️ Sosyal Medya (dün): 3 görselden 2'si denetimden geçmedi (AmbalajShop'ta bir Romence harf, Emmar'da bozuk ürün etiketi). Yayınlanmadı; Sosyal Medya 08:45'te düzeltecek.\n⚠️ Rakip Takip (dün): 14 rakibin 9'unda tarama 0 sayfa döndü. Tarama aracının sistem bakımında düzeltilmesi gerekiyor.\n⚠️ Emmar: programsız termostatlar programlılardan pahalı görünüyor, fiyat hatası olabilir. Yazılımcı listesine kaydedildi (T22).\n\nDün ve bu sabah:\n• Blog Yazarı (dün): 6 yazı yayında (marka başına 2). Eski taslakları silme izni yok; sistem bakımında açılmalı.\n• Sosyal Medya (dün): FerroShop parti perdesi Facebook ve Instagram'da yayında.\n• SEO (bu sabah): 3 Tumblr yazısı yayında. \"cutii pizza\" 27→28, \"cutii tort\" 39→41 (ikisi de geriledi).\n• Site Sağlığı: dün akşam ve bu sabah sorun yok.\n• Video: 03:00'te gece üretimi başlatıldı; sonucu kayıtlardan doğrulanamadı.\n\n📅 Bugün: 08:45 sosyal medya • 10:00 ve 14:00 AmbalajShop blog • 10:30 Emmar blog • 11:15 FerroShop blog • 19:30 site kontrolü • gece 03:00 video",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
