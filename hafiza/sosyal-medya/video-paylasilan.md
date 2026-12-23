@@ -193,3 +193,4 @@
 | 2026-12-23 | emmar | emmar:https://emmar.ro/produs/racord-flexibil-monocomanda-din-inox-12-60cm-2bucset-3414:2026-12-23 | ✓ 3040963886257613 | ✓ 18081723506726834 |
 | 2026-12-23 | ambalajshop | https://youtube.com/shorts/RBMVOxIvmXY | ✓ 2015933409383134 | ✓ 18116872640353225 |
 | 2026-12-23 | ambalajshop | https://youtube.com/shorts/Jpqaql8XElw | ✓ 2966013923767508 | ✓ 18217327729365735 |
+| 2026-12-23 | ambalajshop | https://youtube.com/shorts/WBFVGG1797Q | ✓ 1530254395662473 | ✓ 18226553722352126 |
