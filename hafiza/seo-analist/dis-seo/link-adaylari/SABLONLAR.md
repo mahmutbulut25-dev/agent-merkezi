@@ -100,3 +100,21 @@ profilde site alanı varsa sadece https://ambalajshop.ro.
 Medium / Notion / Wix / WordPress.com / Webnode / Site123: başlık "Ghid ambalaje HoReCa – AmbalajShop.ro"; her platformda FARKLI, kısa, özgün özet
 (blog-yazari ajanının yayımlanmış rehberlerinden), 1–3 kategori linki; aynı metni kopyalama; ücretli plan/özel alan adı ALINMAZ.
 Flickr / Beacons: bio = 5) bölümündeki bio; Flickr'a sadece ürün görseli (ambalaj BOŞ, logo yok); Beacons mağaza/satış özelliği KULLANILMAZ.
+
+## 13) İşveren profilleri, doküman/katalog yayını, video, yorum portalı ve vitrinler — eklendi 23.12.2026
+Undelucram.ro / Indeed şirket sayfası (işveren profili): şirket adı NOVAPAK AMBALAJE S.R.L., marka AmbalajShop.ro; "Despre companie" = 1) uzun açıklama;
+çalışan sayısı, maaş, kuruluş yılı, yan haklar DOĞRULANAMADI → BOŞ. İlan açılmaz (ücretli); Corporate/Premium ALINMAZ. Yorumlara cevap = gerçek kişi teması → Claude YAZMAZ.
+Dealroom: kayıt e-postası alan adı = site alan adı olmalı → office@ambalajshop.ro; açıklama = 3) EN kısa açıklama; yatırım/gelir/çalışan alanları BOŞ.
+ShopVote (DE): firma türü "Online-Shop"; açıklama (DE yoksa EN) = 3) EN kısa açıklama; satış ülkesi sadece Rumänien/Romania. Ücretli eklenti (199 €/yıl, ürün yorumları) ALINMAZ.
+Yumpu / FlipHTML5 / Speaker Deck / Microsoft Sway (katalog/rehber yayını):
+ Başlık (RO): "Ghid ambalaje HoReCa – AmbalajShop.ro" veya "Catalog ambalaje pentru pizzerii, cofetării și cafenele – AmbalajShop.ro"
+ Açıklama (RO): Ghid practic despre ambalajele de unică folosință pentru HoReCa: cutii pizza, pahare de carton, caserole, ambalaje pentru cofetării și pungi de hârtie. Comenzi online pe ambalajshop.ro, livrare în toată România.
+ TR: HoReCa için tek kullanımlık ambalajlar hakkında pratik rehber: pizza kutuları, karton bardaklar, kaplar, pastane ambalajları ve kâğıt poşetler. Siparişler ambalajshop.ro'dan, tüm Romanya'ya teslimat.
+ İçerik: blog-yazari ajanının yayımlanmış rehberlerinden özgün PDF; FİYAT YAZILMAZ (fiyat sadece sitede); görseller: ambalaj BOŞ, başka firma logosu YOK; 1–3 kategori linki.
+Rumble: kanal adı AmbalajShop.ro; açıklama = 5) bio; sadece kendi ürettiğimiz videolar (hikaye-video/SABLON.md kuralları); para kazanma/sponsor özelliği açılmaz.
+Vocal.media: yazı = blog rehberinin farklı, kısa, özgün özeti; en fazla 2 link (ambalajshop.ro). Vocal+ ALINMAZ.
+Webflow (webflow.io) / Adobe Express sayfası: Google Sites kuralı (11) ile aynı; her platformda FARKLI özet; özel alan adı/ücretli plan ALINMAZ.
+Big Cartel (Gold, ücretsiz): mağaza adı "AmbalajShop.ro"; SATIŞ AÇILMAZ, ödeme sistemi bağlanmaz; ürün yerine 3–5 ürün grubu tanıtımı + "Comandă pe ambalajshop.ro" linki;
+ fiyat alanı zorunluysa site ATLANIR (fiyat uydurma yok).
+lnk.bio / Taplink / Milkshake: bio = 5) bölümündeki bio; link: https://ambalajshop.ro + mevcut resmi sosyal hesaplar. Ücretli plan, satış kartı KULLANILMAZ.
+ Linktree/Beacons ile birlikte aynı anda en fazla 2 link-in-bio profil.
