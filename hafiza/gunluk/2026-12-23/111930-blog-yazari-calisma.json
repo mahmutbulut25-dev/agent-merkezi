@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-23 11:19",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 210,
+  "rapor": "✅ Editörün işaret ettiği iki FerroShop taslağı düzeltildi, aynı dosya adlarıyla onay klasöründe duruyor.\n\n• Blogger (pasta kalıbı çapı): şirket adı geçen çift imza kaldırıldı, \"Actualizat\" ve \"Ghid realizat de echipa FerroShop.ro\" satırları kaldı.\n• Aynı yazıya paket adetleri eklendi: dantel 600, tablalar 12'şer, 19 cm mum 24 set (192 mum), rakam mumu aynı rakamdan 24 adet. Adetler katalogdan.\n• Aynı yazıya, bu paketlerin tek bir aile doğum günü için büyük olduğunu söyleyen bir cümle de eklendi.\n• Tumblr (balon küpü ızgaraları): şirket adı ve çift imza kaldırıldı.\n• Aynı hata tekrarlanmasın diye notlarıma kural olarak yazdım.",
+  "onaylar": [],
+  "eylemler": [
+    "FerroShop · Blogger · Doğum günü pastası için kalıp çapı → Blogger (ferroshop): yayınlandı https://ideidecadouri-ro.blogspot.com/2026/12/ce-diametru-de-forma-de-tort-alegi.html · Telegram'a duyuruldu https://t.me/ferroshop_ro/41",
+    "FerroShop · Tumblr · Balon küpü için kaç ızgara gerekir → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/836782070921560064 · Telegram'a duyuruldu https://t.me/ferroshop_ro/42"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
