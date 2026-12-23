@@ -192,3 +192,4 @@
 | 2026-12-23 | emmar | emmar:https://emmar.ro/produs/balama-sudabila-20x85mm-4281:2026-12-23 | ✓ 1178862964994393 | ✓ 17962648923290540 |
 | 2026-12-23 | emmar | emmar:https://emmar.ro/produs/racord-flexibil-monocomanda-din-inox-12-60cm-2bucset-3414:2026-12-23 | ✓ 3040963886257613 | ✓ 18081723506726834 |
 | 2026-12-23 | ambalajshop | https://youtube.com/shorts/RBMVOxIvmXY | ✓ 2015933409383134 | ✓ 18116872640353225 |
+| 2026-12-23 | ambalajshop | https://youtube.com/shorts/Jpqaql8XElw | ✓ 2966013923767508 | ✓ 18217327729365735 |
