@@ -1,5 +1,5 @@
 # Paylaşımların gerçek sonucu (otomatik, her gece; araclar/satis_beyni.py)
-Güncelleme: 2026-12-23 04:39. 100 izlenmenin altındaki gönderiden ders ÇIKARILMAZ.
+Güncelleme: 2026-12-23 04:42. 100 izlenmenin altındaki gönderiden ders ÇIKARILMAZ.
 
 | marka | platform | tür | gönderi | toplam izlenme | ortanca | en çok | beğeni | yorum |
 |---|---|---|---|---|---|---|---|---|
