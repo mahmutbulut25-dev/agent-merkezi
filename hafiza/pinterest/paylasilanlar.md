@@ -142,3 +142,12 @@ Tumblr sos CUPS 125/200 ml (21.12). 25–31.12 haftası PASTANE: kalan pastane �
 | 2026-12-23 | 🎬 Cu ce ștergi blatul din bucătărie? Prosop din hârtie, 75 m / 100 m AmbalajShop.ro | https://ambalajshop.ro/urun/prosop-de-hartie-profesional-pentru-uz-comercial-dS5Ki | Shorts videosu (video pin, AI etiketli) | Ghiduri |
 | 2026-12-23 | 🎬 Cauți cupe transparente pentru desert? Cupă pentru Desert Arissa , 230 cc AmbalajShop.ro | https://ambalajshop.ro/urun/cupa-desert-arissa-120-ml-transparenta-AY4uF | Shorts videosu (video pin, AI etiketli) | Cofetării |
 | 2026-12-23 | 🎬 Ai stropi pe blatul de lucru? Fiore Prosop Bucătărie 2buc 2straturi AmbalajShop.ro | https://ambalajshop.ro/urun/pahare-bucatarie-2-straturi-a30Le | Shorts videosu (video pin, AI etiketli) | Ghiduri |
+| 2026-12-23 | Ce pahare de unică folosință alegi? Carton sau plastic, mărimi în oz și ml | https://horecalazi.wordpress.com/2026/12/22/ghid-complet-pahare-de-unica-folosinta-din-carton-si-plastic-marimi-in-oz-si-ml/ | pahare-din-carton-pentru-bauturi-calde-capacitate-8-oz-albe-xwVle ürün fotoğrafı (boş beyaz karton pahar, 3kvA4EzEHqW5UyXHAOoP; doğrudan görsel URL'si, AI kapalı) | Ghiduri HoReCa |
+| 2026-12-23 | Ambalaj pentru cozonac: cutie cu fereastră sau tăviță din lemn? Ce alegi | https://horecalazi.wordpress.com/2026/12/15/ambalaj-pentru-cozonac-cutie-cu-fereastra-sau-tavita-din-lemn/ | cutie-cozonac-cu-fereastra-alba-rUogw ürün fotoğrafı (boş beyaz pencereli cozonac kutusu, KTWwzyawI6slqMHoScy0; doğrudan görsel URL'si, AI kapalı) | Cofetării |
+| 2026-12-23 | Ai torturi mari de livrat? Platformă rotundă albă pentru tort, 1,2 cm grosime | https://ambalajshop.ro/urun/platforma-tort-alba-rotunda-25-cm-12-cm-grosime-GM3U9 | aynı sayfa (ürün fotoğrafı, boş beyaz yuvarlak platform yığını, rRVhXhsQx78kNAcCCIkX; doğrudan görsel URL'si, AI kapalı) | Cofetării |
+
+Not (23.12.2026): Blog pinleri PAHARE ana rehberi (WP 22.12) + PASTANE (WP 15.12 cozonac), ürün pini gelecek haftanın (PASTANE) ürünü GM3U9.
+Henüz pinlenmemiş yayımlanmış yazılar: WP "Ghid complet: pungi" (23.12, PUNGI ana rehberi), Tumblr pungi cu fereastră pâine (836766239965773824, 23.12),
+Tumblr tăvi aluminiu chec/cozonac (836675710696521728), Tumblr sos CUPS (836596221802168320), Blogger disc auriu tort 2/3 mm, Blogger pahare plastic reci,
+Blogger pahare șampanie/vin, Blogger pai după băutură, Blogger prosop bucătărie rolă, WP forme de copt (12.12), WP farfurii (14.12), WP sac menajer (16.12), WP folie alimentară (17.12).
+Kalan pastane ürünü: platforma-tort-argintie-20x30 (ZJuH4).
