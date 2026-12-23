@@ -16,7 +16,7 @@ Katılım ve paylaşım SADECE "AmbalajShop.ro" SAYFASI olarak (patronun kişise
 | 585156396101336 | Outlet Horeca | 56B | vânzare/cumpărare | A | genel (ilan) |
 | outlethoreca | Outlet HoReCa - România | 3.7B | satış | A | genel (ilan) |
 | 1182074732849535 | Echipamente restaurante/brutărie/fast-food | 8.2B | vânzări echipamente | A | fast-food/brutărie ambalaj |
-| 553971468643249 | Echipamente Profesionale Horeca | 4B | kural yok | A | genel |
+| 553971468643249 | Echipamente Profesionale Horeca | 4B | kural yok; grubu Direca.ro (ekipman firması) kurmuş | DİNLENİYOR (23.12 ilk gönderi dakikalar içinde kaldırıldı → 22.01.2027'ye kadar paylaşım yok; sonra en fazla C) | genel |
 | 1422620098073817 | HORECA | 3.5B | kural yok | A | genel |
 | 683254235104173 | HoReCa Cluj | 4.4B | kural yok | A | genel (Cluj) |
 | 1168067877028343 | HoReCa Connect România | 41B | kural yok | A | genel |
@@ -47,3 +47,4 @@ AmbalajShop.ro sayfası üye: 585156396101336 (Outlet Horeca — 21.12 katıldı
 22.12 katılım (anında kabul, Hakkında'da yazılı kural yok → A): 1472881680227241 (Produse Cofetarie și Patisarie — ev yapımı tort/prăjitură satıcıları; konu: cofetărie kutuları), 553971468643249 (Echipamente Profesionale Horeca — grubu bir ekipman firması kurmuş, çok aktif; konu: genel). İlk paylaşım 23.12'den itibaren.
 Not (22.12): HoReCa România (1326007064889893) üyeliği hâlâ "yeni katılımcı değerlendirmesi beklemede"; cofetării/patiserii/brutarii (177998876170268) 21.12 gönderisi hâlâ onayda.
 Bu hafta (21–27.12) katılım: 5/5 — dolu. Sıradaki katılımlar (28.12'den, haftada ≤5): 1422620098073817, 683254235104173, 1168067877028343.
+23.12: 553971468643249 gönderisi kaldırıldı (Kaldırılanlar) → 30 gün dinlenme. Yeni katılım yok (haftalık 5/5 dolu). 1472881680227241 ilk gönderisi 'yeni katılımcı değerlendirmesi'nde — onaylanana kadar yenisi atılmaz. 1326007064889893, 357656575034283, 177998876170268 gönderileri hâlâ onayda.

@@ -51,3 +51,7 @@ paylasilanlar.md: | tarih | grup | ürün | fiyat yazıldı mı | durum (yayınd
   Set Bis, Cutii Premium aurii tort, Palete lemn, Caserolă 187L, Cupă Minerva, Cutii tort aurii square.
 - (22.12) "Yayında" yazmadan önce grubun /my_pending_content/ sayfasına bak: akışta görünen gönderi onayda olabilir (177998876170268 öyleydi).
 - (22.12) Sayfa fotoğraf ızgarası → fbid: [role=main] a[href*="fbid="] sırası ekrandaki ızgarayla birebir eşleşti; yine de fotoğraf sayfasında ekran görüntüsüyle doğrula.
+- (23.12) Feed fiyatları 23.12'de ~%10 arttı; sayfadaki eski reklam görsellerinde eski fiyat yazıyor. Görseldeki fiyat güncel feed fiyatıyla BİREBİR
+  değilse o görsel kullanılmaz (yanlış fiyat paylaşılmaz) — o gün sadece fiyatı tutan görsel + hesaplayıcı (görselde fiyat yok) paylaşılır.
+- (23.12) Gönderiden ~10 dk sonra /my_posted_content, /my_pending_content ve /my_removed_content kontrol et: kaldırılan gönderi akışta görünmeye devam edebilir.
+- (23.12) Yerel PNG görsel: /mnt/user-data/outputs/ altına kopyala, diyalogdaki input[type=file]'ı find ile bul, file_upload ile ekle (çalıştı).
