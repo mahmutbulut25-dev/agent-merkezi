@@ -164,3 +164,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-23 | REDDEDİLDİ: 3-9 sn sahnesinde sprey mavi kapağı takılıyken sıkılıyor, püskürtme kapağın için… | https://ambalajshop.ro/urun/deodorant-250ml-R0JTl | | |
 | 2026-12-23 | Ai paie pentru băuturile reci? \| Paie Drepte din Hârtie, Albe / Colorate \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/pai-din-hartie-albi-drept-pentru-servicii-de-catering-0PraR |  | https://youtube.com/shorts/RBMVOxIvmXY |
 | 2026-12-23 | Cum ambalezi prăjiturile pentru acasă? \| Cutii Color din Carton cu Capac \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutii-patiserie-color-cu-capac-ambalaj-igienic-uxBnt |  | https://youtube.com/shorts/Jpqaql8XElw |
+| 2026-12-23 | Stropi pe blatul din bucătărie? \| Patrice Prosop Bucătărie 4 Straturi \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/prosoape-bucatarie-4-straturi-9Zn2s |  | https://youtube.com/shorts/WBFVGG1797Q |
