@@ -73,3 +73,4 @@
 | 2026-12-22 | Cum prezinți preparatele la un eveniment? \| Platou Oval Negru \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/platou-oval-negru-din-pet-550-ml-200-buc-vxBAW | https://youtube.com/shorts/buiwAhZ4pyo |
 | 2026-12-22 | Nicio cutie pentru cartofi prăjiți?! \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutii-cartofi-prajiti-3vLJD?utm_source=shorts&utm_campaign=hikaye | https://youtube.com/shorts/djnvzpF5XaU |
 | 2026-12-22 | S-au terminat cutiile de cartofi?! \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutii-cartofi-prajiti-3vLJD?utm_source=shorts&utm_campaign=hikaye-v2 | https://youtube.com/shorts/rTbH3h3lM7U |
+| 2026-12-23 | Ai paie pentru băuturile reci? \| Paie Drepte din Hârtie, Albe / Colorate \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/pai-din-hartie-albi-drept-pentru-servicii-de-catering-0PraR | https://youtube.com/shorts/RBMVOxIvmXY |
