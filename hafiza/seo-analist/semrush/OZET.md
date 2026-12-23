@@ -71,3 +71,17 @@ ferroshop.ro 11 kelime, trafik ~4, bağlantı yok (yeni site).
   caserole unica folosinta 1,3K, cutii prajituri 1,3K, tava unica folosinta 1,3K, macheta tort 880 (profi 2.), boluri supa 590, bete frigarui 590, platouri prajituri 590 (profi 1.),
   caserola ciorba 260. Zayıf: caserole plastic 1,9K (biz 38 / evamar 2), pahare sampanie plastic 590 (biz 37 / evamar 2).
 - AI Visibility: skor 20/100, anılma 8, alıntı 12 (çoğu ChatGPT); tek görünen konu "cutii pizza personalizate" (görünürlük 25). Fırsat sekmeleri ücretli yükseltme istiyor.
+
+### 23.12.2026 (Semrush; Position Tracking canlı 22.12 → 23.12)
+- Hedef kelimeler — biz | e-ambalaj (PT 22→23): ambalaj 33→36 | 1 · cutii pizza 28→29 | 20→21 · cutii tort 41 | 28 · cutie tort 38 | 32 · cutii pentru tort 41 | 26 ·
+  pungi hartie yok | 3 · pungi de hartie yok | 1 · caserole unica folosinta yok | 1 · tavite cozonac yok | yok (evamar 6.) · bete frigarui yok | 18→19 · boluri supa yok | 4 ·
+  platou cu capac yok | 2 · pahare bere yok | yok · ambalaje cofetarie 57 | 1 · caserole plastic 42 | 21 · sosiere 47→48 | 1→2 · cutii burger 2 | 2.
+- Bizde düşüşler: ambalaj 33→36, caserole plastic cu capac 33→36, punga hartie cu fereastra 26→28, cutii pentru cozonac 31→33, cutii pizza 32 29→31, caserole aluminiu 42→44. Yükselen yok.
+- Rakip hareketleri: e-ambalaj cutii prajituri 17→4 (1,3K/ay), pahare din carton 27→17; profipacking cutii pentru cozonac 19→1, punga hartie cu fereastra 7→3, pahare din carton 26→8;
+  evamar ambalaj 41→20; snick ambalaj 24→16, sosiere 26→17.
+- Görünürlük (PT 23.12): e-ambalaj %18,08 (-0,60), evamar %16,37 (+0,19), profipacking %10,67 (+2,11), snick %4,32 (-0,14), sanito %1,10 (-0,14), biz %0,85 (-0,01).
+- Organic (veri 22.12): biz 134 kelime (dün 137) / 49 trafik; yeni "ambalaje online srl" 16., "cutii de tort" URL değişti (/kategori/cutii-tort 42.); kayıp "caserole carton" 39. ve 4 temizlik kelimesi.
+  e-ambalaj 1,3K kelime / 7,9K trafik, 28 değişim: caserole carton 4. (yeni URL), ambalaje din hartie si carton 4., cutii de tort 24. (kategori), cutii pentru marturii 15.; temizlik kelimeleri kaybediyor.
+- Backlink: bize 125 alan (değişmedi), yeni/kayıp yok.
+- Blok 9: emmar.ro 24 kelime / trafik 0 (en yakın rakipler balon-parti siteleri); ferroshop.ro 13 kelime / 4 trafik (burghiu pentru inox 3.). Ayrıntı 2026-12-23/blok9-*.
+- Kapanan bloklar: 7 (AI Competitor/Prompt Research ücretli "Semrush One" istiyor), 8 (Topic Research Romanya'yı desteklemiyor).
