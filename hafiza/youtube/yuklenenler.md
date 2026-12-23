@@ -163,3 +163,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-23 | REDDEDİLDİ: 2. sahnede (yaklaşık 4-8 sn) ürün gerçeğinden farklı: paketteki Gillette Blue3 y… | https://ambalajshop.ro/urun/aparat-de-ras-cu-10-lame-1Jby1 | | |
 | 2026-12-23 | REDDEDİLDİ: 3-9 sn sahnesinde sprey mavi kapağı takılıyken sıkılıyor, püskürtme kapağın için… | https://ambalajshop.ro/urun/deodorant-250ml-R0JTl | | |
 | 2026-12-23 | Ai paie pentru băuturile reci? \| Paie Drepte din Hârtie, Albe / Colorate \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/pai-din-hartie-albi-drept-pentru-servicii-de-catering-0PraR |  | https://youtube.com/shorts/RBMVOxIvmXY |
+| 2026-12-23 | Cum ambalezi prăjiturile pentru acasă? \| Cutii Color din Carton cu Capac \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutii-patiserie-color-cu-capac-ambalaj-igienic-uxBnt |  | https://youtube.com/shorts/Jpqaql8XElw |
