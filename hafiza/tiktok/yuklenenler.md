@@ -74,3 +74,4 @@
 | 2026-12-22 | Nicio cutie pentru cartofi prăjiți?! \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutii-cartofi-prajiti-3vLJD?utm_source=shorts&utm_campaign=hikaye | https://youtube.com/shorts/djnvzpF5XaU |
 | 2026-12-22 | S-au terminat cutiile de cartofi?! \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutii-cartofi-prajiti-3vLJD?utm_source=shorts&utm_campaign=hikaye-v2 | https://youtube.com/shorts/rTbH3h3lM7U |
 | 2026-12-23 | Ai paie pentru băuturile reci? \| Paie Drepte din Hârtie, Albe / Colorate \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/pai-din-hartie-albi-drept-pentru-servicii-de-catering-0PraR | https://youtube.com/shorts/RBMVOxIvmXY |
+| 2026-12-23 | Cum ambalezi prăjiturile pentru acasă? \| Cutii Color din Carton cu Capac \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutii-patiserie-color-cu-capac-ambalaj-igienic-uxBnt | https://youtube.com/shorts/Jpqaql8XElw |
