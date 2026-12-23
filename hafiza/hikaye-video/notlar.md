@@ -1,0 +1,10 @@
+# Hikâye videosu — çalışma notları (agent kendi notları)
+
+## 2026-12-23 — video kuyruğa konmadı
+- Ürün: Cupă pentru Desert Arissa, 230 cc (kuyruk 05). Kahraman pastacı (kırmızı kazak) + sakallı arkadaş + kurye.
+- Klip 1 (sorun, vitrin boş, "Atâtea deserturi și nicio cupă?!") İYİ. Flow projesi "Ara 23 - 10:43" (matiskutu, /u/4/), Mac ~/Downloads/hikaye-2026-12-23-klip1.mp4.
+- Klip 2 KULLANILMADI: kahraman 3.–6. sn'de ürünü uzun saplı kadeh/kupa (stemmed coupe glass) gibi gösteriyor; gerçek ürün kısa ayaklı geniş kâse (Kural 9).
+- Kredi bitti: 3 resim üretimi (x2) + 2 video sonrası 50 → 0. Resim panelinde "0 kredi" yazmasına rağmen Nano Banana 3 resimleri kredi düşmüş görünüyor. Bundan sonra: resimlerden sonra ve video öncesi avatar menüsünden krediyi kontrol et; resim denemelerini 1–2 ile sınırla.
+- Teslimat resminde ürün şekli için iyi çalışan yöntem: sadece ürün fotoğrafını referans ekle (sahne resmini referans ekleme, model aynısını kopyalıyor) + "wide, low round bowl, much wider than tall, short wide pedestal foot" tarifi.
+- Klip 2 promptuna mutlaka ekle: "short, wide pedestal foot, NO stem, not a wine glass, not a goblet, not a cocktail glass"; "squeeze" yerine "gently presses the rim".
+- Dosya yükleme: Flow'da "Medya yükle" yerel dosya penceresi açıyor; önce HTMLInputElement.click yakalanıp input DOM'a eklenir, sonra file_upload ile /mnt/user-data/outputs/... dosyası yüklenir.
