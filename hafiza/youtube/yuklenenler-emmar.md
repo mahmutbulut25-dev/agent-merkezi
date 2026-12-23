@@ -138,3 +138,4 @@
 | 2026-12-23 | Montezi o instalație de încălzire în casă? \| Termostat de ambient mecanic cu fir \| Emmar.ro #Shorts | https://emmar.ro/produs/termostat-de-ambient-mecanic-cu-fir-7377 |  | https://youtube.com/shorts/CB_zKZmCRlA |
 | 2026-12-23 | Furtunul stă încurcat prin toată curtea? \| Tambur pentru furtun 1/2 max. 20m \| Emmar.ro #Shorts | https://emmar.ro/produs/tambur-pentru-furtun-12-max-20m-8724 |  | https://youtube.com/shorts/ma4iegp7Smw |
 | 2026-12-23 | Un client cere vas pentru hidrofor? \| Vas expansiune orizontal 100L \| Emmar.ro #Shorts | https://emmar.ro/produs/vas-expansiune-orizontal-100l-3096 |  | https://youtube.com/shorts/T9BIzfKpiDw |
+| 2026-12-23 | Unde punem rola de hârtie igienică? \| Suport hartie igienica Germania alb \| Emmar.ro #Shorts | https://emmar.ro/produs/suport-hartie-igienica-germania-alb-5261 |  | https://youtube.com/shorts/2072MFj9ELo |
