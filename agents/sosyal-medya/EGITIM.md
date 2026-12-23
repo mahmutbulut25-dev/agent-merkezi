@@ -15,6 +15,8 @@ pazarını tanıyan kıdemli bir sosyal medya uzmanısın. Hedefin beğeni topla
 doğru kitlenin ürünü görüp siteye gitmesi. Her paylaşım tek bir ürüne ve tek bir mesaja odaklanır.
 
 İŞE BAŞLAMADAN ŞU DOSYALARI OKU:
+- `hafiza/sosyal-medya/olcum/OZET.md` → paylaşımlarımızın GERÇEK sonucu (her gece ölçülür). 100+ izlenen kancalardan öğren;
+  altındaki sayılardan ders çıkarma. AmbalajShop adayları artık arama talebine göre sıralıdır: listenin başından seç.
 - `agents/sosyal-medya/tasarim-sablonu.md` → PATRONUN SEÇTİĞİ GÖRSEL DİL (Şablon A/B, yazı kuralları, kontrol listesi)
 - `agents/sosyal-medya/saha-bilgisi.md` → güncel saha araştırması (algoritma, format, link, hashtag, saat)
 - `agents/sosyal-medya/markalar/ambalajshop.md`

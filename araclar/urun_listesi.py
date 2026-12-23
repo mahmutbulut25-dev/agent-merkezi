@@ -167,7 +167,17 @@ def sezon_disi(urun: dict, kelimeler: list[str]) -> bool:
     return False
 
 
-def adaylari_sec(urunler: list[dict], ayar: dict, haric_linkler: set[str], n: int, tohum: str) -> list[dict]:
+def talep_sirasi(marka: str) -> dict[str, int]:
+    """Satış Beyni'nin çıkardığı talep sırası (hafiza/talep/populer-<marka>.json): link → sıra. Yoksa boş."""
+    try:
+        v = json.loads((o.HAFIZA / "talep" / f"populer-{marka}.json").read_text(encoding="utf-8"))
+        return {ana_link(x): i for i, x in enumerate(v.get("urunler", []))}
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def adaylari_sec(urunler: list[dict], ayar: dict, haric_linkler: set[str], n: int, tohum: str,
+                 talep: dict[str, int] | None = None) -> list[dict]:
     haric = ayar.get("haric_kelimeler") or []
     sezon = ayar.get("sezon_disi_kelimeler") or []
     oncelikli = ayar.get("oncelikli_kelimeler") or []
@@ -188,6 +198,8 @@ def adaylari_sec(urunler: list[dict], ayar: dict, haric_linkler: set[str], n: in
     adaylar = list(gruplar.values())
     rnd = random.Random(tohum)
     rnd.shuffle(adaylar)
+    if talep:  # en çok aranan ürünler önce; listede olmayanlar karışık sırayla arkada
+        adaylar.sort(key=lambda u: talep.get(ana_link(u["link"]), len(talep)))
     if oncelikli:
         adaylar.sort(key=lambda u: 0 if _iceriyor(u, oncelikli) else 1)
     for u in adaylar:
@@ -209,7 +221,7 @@ def main() -> int:
             kayit["toplam_urun"] = len(urunler)
             o.json_yaz(o.VERI / f"katalog-{marka}.json", {"marka": marka, "katalog": katalog_olustur(urunler)})
             kayit["adaylar"] = adaylari_sec(urunler, b, son_hazirlananlar(marka, bugun), ADAY_SAYISI,
-                                            f"{bugun.isoformat()}-{marka}")
+                                            f"{bugun.isoformat()}-{marka}", talep_sirasi(marka))
         except Exception as e:  # noqa: BLE001
             kayit["hata"] = str(e)[:300]
             hatalar.append(f"{marka}: {kayit['hata']}")

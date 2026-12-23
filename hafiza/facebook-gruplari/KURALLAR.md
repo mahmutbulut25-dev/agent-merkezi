@@ -26,6 +26,10 @@
   Uydurma, "producător", rakip adı, abartı ("cel mai ieftin") YOK. Ambalaj boş gösterilir. python3 araclar/ro_kalite.py ile kontrol.
 - Yayından önce gönderi kutusundaki metnin başını yakınlaştırıp kontrol et (ilk karakterler düşebiliyor).
 
+## Hesaplayıcı gönderisi (23.12.2026)
+- A sınıfı grupta o günkü ürün gönderisinin YERİNE hesaplayıcı paylaşılabilir: günde en fazla 2 grup, aynı grupta 21 günde 1.
+  Kural, link, metin ve görsel: hafiza/hesaplayici/PAYLASIM.md (önce sayfanın açıldığını doğrula; metinde fiyat yok).
+
 ## Etkileşim
 - Yorumlara/mesajlara CEVAP YOK, kimseyi etiketleme, admin'e mesaj yok (gerçek kişilerle temas yasağı).
 - Her çalışmada son 14 günün grup gönderilerimizin yorumlarını OKU; yeni soru/yorum varsa patrona raporda: grup + kısa özet (Türkçe) +

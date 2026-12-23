@@ -190,9 +190,33 @@ SADECE şu JSON ile cevap ver, başka hiçbir şey yazma:
 Ana ürün, fiyat, rakamlar ve listedeki yazılar konusunda emin olmadığın her şeyi sorun say (gecti=false)."""
 
 
+def buyut(gorsel_yolu: Path) -> list[Path]:
+    """Görseli üst üste binen 6 parçaya bölüp 2 kat büyütür (denetçi ș/ş, ț/ţ gibi küçük farkları kesin görsün).
+    22.12.2026: AmbalajShop paylaşımı sadece "küçük boyutta kesin doğrulanamadı" yüzünden yayınlanmamıştı."""
+    from PIL import Image
+    im = Image.open(gorsel_yolu).convert("RGB")
+    w, h = im.size
+    out = []
+    for s in range(3):
+        for k in range(2):
+            kutu = (int(w * k * 0.45), int(h * s * 0.31), int(w * (k * 0.45 + 0.55)), int(h * (s * 0.31 + 0.38)))
+            p = im.crop(kutu)
+            yol = gorsel_yolu.with_name(f"{gorsel_yolu.stem}-buyuk-{s * 2 + k + 1}.png")
+            p.resize((p.width * 2, p.height * 2), Image.LANCZOS).save(yol)
+            out.append(yol)
+    return out
+
+
 def denetle(gorsel_yolu: Path, urun_yolu: Path, yazilar: list[str]) -> dict:
     istem = DENETCI_ISTEMI.format(gorsel=gorsel_yolu, urun=urun_yolu,
                                   yazilar="\n".join(f"- {y}" for y in yazilar) or "- (liste yok)")
+    try:
+        istem += ("\n\nBÜYÜTÜLMÜŞ PARÇALAR (aynı üretilen görsel, 2 kat): " + ", ".join(str(p) for p in buyut(gorsel_yolu))
+                  + "\nYazı, rakam, ș/ț işareti veya etiket konusunda karar vermeden önce ilgili parçayı da Read ile aç. "
+                    "'Küçük boyutta okunamadı' deme: büyütülmüş parçaya bakıp kesin karar ver. Harf orada doğruysa sorun yazma, "
+                    "yanlışsa sorun yaz.")
+    except Exception as e:  # noqa: BLE001
+        print(f"büyütme yapılamadı: {e}", file=sys.stderr)
     komut = ["claude", "-p", "--allowedTools", "Read", "--output-format", "json", "--permission-mode", "dontAsk",
              "--no-session-persistence", "--model", "sonnet"]
     try:

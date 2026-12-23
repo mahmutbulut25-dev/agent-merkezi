@@ -226,6 +226,8 @@ def test_onaylanmamis_kayit_uygulanmaz(depo, kapi):
 def test_patrona_sorma_taslagi_duzeltilecege_koyar(depo, kapi):
     k = json.loads((depo / "config/agents.json").read_text())
     k["agents"]["sosyal-medya"]["patrona_sorma"] = True
+    # Depoda o gün gerçekten bekleyen taslak olabilir; test kendi taslağını saysın.
+    shutil.rmtree(depo / "hafiza/sosyal-medya/duzeltilecek", ignore_errors=True)
     (depo / "config/agents.json").write_text(json.dumps(k, ensure_ascii=False, indent=2))
     subprocess.run(["git", "-c", "user.email=t@t", "-c", "user.name=t", "commit", "-qam", "ayar"], cwd=depo, check=True)
     r, _ = calistir(depo, kapi, "agent-calistir", {"agent": "sosyal-medya", "gorev": "gunluk-taslaklar", "kaynak": "manuel"}, "onay_ve_izinsiz")

@@ -1,0 +1,41 @@
+{
+ "_aciklama": "AmbalajShop hesaplayıcısı: https://ghid-ambalaje-horeca.pages.dev/calculator/ — hangi işletme türünde hangi ürünler çıkar. 'id' = feed linkindeki v= numarası, yoksa ürün linkinin son parçası. 'buc' setteki adet; feed başlığında bu sayı yoksa ürün otomatik gizlenir (yanlış hesap çıkmasın). Fiyat buraya YAZILMAZ, her gün feed'den gelir. 'cu': bu satırın seçeneği, adı verilen satırda seçilen seçeneğe bağlıdır (ör. 8 oz bardak → 8 oz kapak). 'per': sipariş başına varsayılan adet (müşteri değiştirebilir). Başka marka baskılı ürün (ör. Lavazza bardak) eklenmez.",
+ "tipuri": [
+  {"cod": "pizzerie", "ad": "Pizzerie", "comenzi": 40, "randuri": [
+   {"cod": "cutie", "ad": "Cutie pizza", "per": 1, "activ": true, "implicit": "134303", "variante": [
+    {"id": "134298", "ad": "25 cm, albă", "buc": 100}, {"id": "134299", "ad": "28 cm, natur", "buc": 100}, {"id": "134300", "ad": "28 cm, albă", "buc": 100},
+    {"id": "134301", "ad": "30 cm, natur", "buc": 100}, {"id": "134302", "ad": "30 cm, albă", "buc": 100}, {"id": "134303", "ad": "32 cm, natur", "buc": 100},
+    {"id": "134304", "ad": "32 cm, albă", "buc": 100}, {"id": "134305", "ad": "40 cm, albă", "buc": 50}, {"id": "134306", "ad": "45 cm, albă", "buc": 50}, {"id": "134307", "ad": "50 cm, albă", "buc": 50}]},
+   {"cod": "tripod", "ad": "Înălțător (tripod) pentru cutie", "per": 1, "activ": true, "variante": [{"id": "inaltator-cutii-pizza-triplu-pentru-depozitare-eficienta-kkhEI", "alt": "134373", "ad": "standard", "buc": 500}]},
+   {"cod": "hartie", "ad": "Hârtie cu PP sub blat", "per": 1, "activ": false, "variante": [{"id": "134234", "ad": "30 × 30 cm", "buc": 1000}]},
+   {"cod": "sosiera", "ad": "Sosieră", "per": 1, "activ": true, "implicit": "134341", "variante": [{"id": "134341", "ad": "50 ml, transparentă", "buc": 100}, {"id": "134342", "ad": "80 ml, transparentă", "buc": 100}, {"id": "134343", "ad": "100 ml, transparentă", "buc": 100}]},
+   {"cod": "capac", "ad": "Capac sosieră", "per": 1, "activ": true, "variante": [{"id": "134348", "ad": "50 / 80 / 100 ml", "buc": 100}]},
+   {"cod": "servetele", "ad": "Șervețele", "per": 3, "activ": false, "variante": [{"id": "134726", "ad": "17 × 17 cm, 1 strat", "buc": 600}, {"id": "134732", "ad": "33 × 33 cm, 2 straturi", "buc": 250}]}]},
+  {"cod": "burger", "ad": "Burger / fast-food", "comenzi": 50, "randuri": [
+   {"cod": "cutie", "ad": "Cutie hamburger", "per": 1, "activ": true, "implicit": "134223", "variante": [{"id": "134222", "ad": "mică, natur", "buc": 100}, {"id": "134223", "ad": "medie, natur", "buc": 100}, {"id": "134224", "ad": "mare, natur", "buc": 100}]},
+   {"cod": "cartofi", "ad": "Cutie cartofi prăjiți", "per": 1, "activ": true, "implicit": "134271", "variante": [{"id": "134270", "ad": "mică, natur", "buc": 100}, {"id": "134271", "ad": "medie, natur", "buc": 100}, {"id": "134272", "ad": "mare, natur", "buc": 100}]},
+   {"cod": "sosiera", "ad": "Sosieră", "per": 1, "activ": true, "variante": [{"id": "134341", "ad": "50 ml, transparentă", "buc": 100}, {"id": "134342", "ad": "80 ml, transparentă", "buc": 100}]},
+   {"cod": "capac", "ad": "Capac sosieră", "per": 1, "activ": true, "variante": [{"id": "134348", "ad": "50 / 80 / 100 ml", "buc": 100}]},
+   {"cod": "punga", "ad": "Pungă de hârtie", "per": 1, "activ": true, "implicit": "134871", "variante": [{"id": "134870", "ad": "22 × 10 × 28 cm", "buc": 250}, {"id": "134871", "ad": "28 × 17 × 29 cm", "buc": 250}, {"id": "134872", "ad": "32 × 16 × 35 cm", "buc": 250}]},
+   {"cod": "servetele", "ad": "Șervețele", "per": 3, "activ": true, "variante": [{"id": "134726", "ad": "17 × 17 cm, 1 strat", "buc": 600}, {"id": "134732", "ad": "33 × 33 cm, 2 straturi", "buc": 250}]}]},
+  {"cod": "cafenea", "ad": "Cafenea", "comenzi": 80, "randuri": [
+   {"cod": "pahar", "ad": "Pahar carton", "per": 1, "activ": true, "implicit": "134617", "variante": [{"id": "134613", "ad": "7 oz, alb", "buc": 50}, {"id": "134617", "ad": "8 oz, alb", "buc": 50}, {"id": "134621", "ad": "8 oz, natur", "buc": 50}, {"id": "134622", "ad": "12 oz, alb", "buc": 50}, {"id": "134626", "ad": "12 oz, natur", "buc": 50}, {"id": "134627", "ad": "16 oz, alb", "buc": 50}, {"id": "134630", "ad": "16 oz, natur", "buc": 50}]},
+   {"cod": "capac", "ad": "Capac băuturi calde", "per": 1, "activ": true, "cu": {"rand": "pahar", "harta": {"134617": "134455", "134621": "134455", "134627": "134457", "134630": "134457"}}, "variante": [{"id": "134455", "ad": "8 oz, alb", "buc": 100}, {"id": "134457", "ad": "14–16 oz, alb", "buc": 100}]},
+   {"cod": "manson", "ad": "Manșon carton", "per": 1, "activ": false, "cu": {"rand": "pahar", "harta": {"134617": "134449", "134621": "134449", "134622": "134450", "134626": "134450", "134627": "134450", "134630": "134450"}}, "variante": [{"id": "134449", "ad": "8 oz", "buc": 1000}, {"id": "134450", "ad": "12 / 16 oz", "buc": 1000}]},
+   {"cod": "palete", "ad": "Palete din lemn", "per": 1, "activ": true, "variante": [{"id": "134698", "ad": "11 cm, neambalate", "buc": 1000}, {"id": "palete-din-lemn-standardizate-11-cm-pentru-logistica-profesionala-Ct2gv", "ad": "11 cm, ambalate individual", "buc": 1000}]},
+   {"cod": "suport", "ad": "Suport pahare la pachet", "per": 0.2, "activ": true, "variante": [{"id": "suport-carton-2-cupe-pentru-livrare-rapida-xjRHn", "ad": "2 pahare", "buc": 100}, {"id": "suport-carton-4-cupe-100-buc-ambalaj-alimentar-f7Fwg", "ad": "4 pahare", "buc": 100}]}]},
+  {"cod": "cofetarie", "ad": "Cofetărie", "comenzi": 15, "randuri": [
+   {"cod": "cutie", "ad": "Cutie tort aurie, cu capac", "per": 1, "activ": true, "implicit": "134028", "variante": [{"id": "134026", "ad": "19 × 19 × 13 cm", "buc": 25}, {"id": "134027", "ad": "21 × 21 × 13 cm", "buc": 25}, {"id": "134028", "ad": "25 × 25 × 13 cm", "buc": 25}, {"id": "134029", "ad": "28 × 28 × 13 cm", "buc": 25}]},
+   {"cod": "tava", "ad": "Tăviță rotundă pentru tort", "per": 1, "activ": true, "variante": [{"id": "133835", "ad": "23 cm", "buc": 100}, {"id": "133836", "ad": "26 cm", "buc": 100}, {"id": "133837", "ad": "32 cm", "buc": 100}]},
+   {"cod": "felie", "ad": "Cutie pentru felie de tort", "per": 1, "activ": false, "variante": [{"id": "cutii-felie-tort-30x30-cm-100-buc-LgMwO", "ad": "12 × 16 × 7,5 cm", "buc": 50}]},
+   {"cod": "prajituri", "ad": "Caserolă prăjituri cu capac", "per": 1, "activ": false, "variante": [{"id": "134180", "ad": "120 × 120 mm, H 80", "buc": 50}, {"id": "134182", "ad": "120 × 120 mm, H 45", "buc": 50}]},
+   {"cod": "punga", "ad": "Pungă de hârtie", "per": 1, "activ": true, "implicit": "134872", "variante": [{"id": "134870", "ad": "22 × 10 × 28 cm", "buc": 250}, {"id": "134871", "ad": "28 × 17 × 29 cm", "buc": 250}, {"id": "134872", "ad": "32 × 16 × 35 cm", "buc": 250}]}]},
+  {"cod": "restaurant", "ad": "Restaurant cu livrare", "comenzi": 30, "randuri": [
+   {"cod": "meniu", "ad": "Caserolă meniu cu capac", "per": 1, "activ": true, "variante": [{"id": "134490", "ad": "1 compartiment", "buc": 100}, {"id": "134491", "ad": "2 compartimente", "buc": 100}, {"id": "134492", "ad": "3 compartimente", "buc": 100}]},
+   {"cod": "supa", "ad": "Bol supă carton cu capac", "per": 1, "activ": true, "implicit": "134420", "variante": [{"id": "134417", "ad": "14 oz, color", "buc": 25}, {"id": "134420", "ad": "16 oz, kraft", "buc": 25}, {"id": "134419", "ad": "16 oz, negru", "buc": 25}]},
+   {"cod": "sosiera", "ad": "Sosieră", "per": 1, "activ": true, "variante": [{"id": "134341", "ad": "50 ml, transparentă", "buc": 100}, {"id": "134342", "ad": "80 ml, transparentă", "buc": 100}]},
+   {"cod": "capac", "ad": "Capac sosieră", "per": 1, "activ": true, "variante": [{"id": "134348", "ad": "50 / 80 / 100 ml", "buc": 100}]},
+   {"cod": "tacamuri", "ad": "Set tacâmuri", "per": 1, "activ": true, "variante": [{"id": "134676", "alt": "set-tacamuri-bio-furca-cutit-si-servetel-mccXc", "ad": "furculiță + cuțit + șervețel", "buc": 100}, {"id": "134678", "ad": "lingură + furculiță + cuțit + șervețel", "buc": 100}]},
+   {"cod": "punga", "ad": "Pungă de hârtie", "per": 1, "activ": true, "implicit": "134872", "variante": [{"id": "134870", "ad": "22 × 10 × 28 cm", "buc": 250}, {"id": "134871", "ad": "28 × 17 × 29 cm", "buc": 250}, {"id": "134872", "ad": "32 × 16 × 35 cm", "buc": 250}]}]}
+ ]
+}

@@ -260,12 +260,23 @@ def olustur(marka: str, cikti: Path) -> dict:
             llms_full.append(f"- [{u['baslik']}]({u['link']}): {kisa(u['aciklama'], 300)}{ek}"
                              + (f" Detalii: {html.unescape(dt)}." if dt else ""))
         llms_full.append("")
+    hesap = False
+    if marka == "ambalajshop":  # müşteriyi siparişe götüren hesaplayıcı (23.12.2026); hata rehberi durdurmaz
+        try:
+            import hesaplayici
+            hesap = hesaplayici.olustur(urunler, cikti, taban)
+        except Exception as x:  # noqa: BLE001
+            print(f"⚠️ hesaplayıcı üretilemedi: {x}", file=sys.stderr)
+        if hesap:
+            adresler.append(f"{taban}/calculator/")
     liste_html = "".join(f"<li><a href=\"/{slug(ad)}/\">{e(ad)}</a> <span class=mic>({len(l)})</span></li>" for ad, l in sirali)
     toplam = sum(len(l) for _, l in sirali)
     govde = (f"<h1>{e(site['baslik'])}</h1><p>Ghid practic pentru {e(site['tema'])}: {produs(toplam)} în "
              f"{len(sirali)} categorii, cu variantele și detaliile din catalogul "
              f"<a href=\"{e(ayar['site'])}\">{e(ayar['ad'])}</a>. Fiecare produs are legătură directă către pagina lui din "
-             f"magazin, unde găsești prețul și stocul actual.</p><h2>Categorii</h2><ul class=cat>{liste_html}</ul>"
+             f"magazin, unde găsești prețul și stocul actual.</p>"
+             + ('<p><a href="/calculator/"><strong>Calculator: cât te costă ambalajul pe comandă</strong></a></p>' if hesap else "")
+             + f"<h2>Categorii</h2><ul class=cat>{liste_html}</ul>"
              + yazilar_html(yazilar[:12], "Ghiduri și sfaturi recente"))
     org = {"@context": "https://schema.org", "@type": "WebSite", "name": site["baslik"], "url": taban + "/",
            "publisher": {"@type": "Organization", "name": ayar["ad"], "url": ayar["site"]}}
@@ -282,6 +293,8 @@ def olustur(marka: str, cikti: Path) -> dict:
     llms = [f"# {site['baslik']} — {ayar['ad']}", "", f"> Ghid pentru {site['tema']}. Produsele se comandă pe "
             f"{ayar['site']} (livrare în toată România).", "", "## Categorii", ""]
     llms += [f"- [{ad}]({taban}/{slug(ad)}/): {produs(len(l))}" for ad, l in sirali]
+    if hesap:
+        llms += ["", "## Calculator", "", f"- [Calculator ambalaje HoReCa]({taban}/calculator/): necesar lunar și cost pe comandă"]
     if yazilar:
         llms += ["", "## Ghiduri", ""] + [f"- [{y['baslik']}]({y['url']})" for y in yazilar[:30]]
     llms += ["", "## Optional", "", f"- [Lista completă a produselor]({taban}/llms-full.txt)"]

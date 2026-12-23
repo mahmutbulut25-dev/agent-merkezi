@@ -5,6 +5,8 @@ Amaç: her kanal markanın sitesine ve kendi içerik ağımıza DÜZENLİ ve ÇE
 - Her gönderide TEK link. Aynı URL aynı kanalda 14 gün içinde tekrar edilmez (kayıt: paylasilanlar.md).
 - Karışım (haftalık, kanal başına): %60 sitenin KATEGORİ/ÜRÜN sayfası · %25 kendi blog yazımız (Blogger/WordPress/Tumblr,
   hafiza/dagitim/yayinlar.jsonl) · %15 yapay zekâ rehber sitemiz (rehber/<marka>/ — Cloudflare Pages adresi config'de).
+- AmbalajShop'ta rehber payının içinde haftada 1 kez hesaplayıcı: https://ghid-ambalaje-horeca.pages.dev/calculator/
+  (kural ve metin: hafiza/hesaplayici/PAYLASIM.md).
 - Linkler SADECE depodan: feed/katalog (calisma/veri/katalog-<marka>.json veya rehber/<marka>/chatgpt-feed.jsonl "url"),
   yayinlar.jsonl, rehber/<marka>/sitemap.xml. Canlı siteye istek atılmaz, link uydurulmaz. UTM ekleme (temiz adres).
 - Marka eşleşmesi: AmbalajShop gönderisi → ambalajshop.ro; Emmar → emmar.ro; FerroShop → ferroshop.ro (11.12 takası: Emmar=tesisat/hırdavat,

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculator ambalaje HoReCa: cât te costă ambalajul pe comandă | AmbalajShop.ro</title>
+<meta name="description" content="Alegi tipul de local și câte comenzi ai pe zi. Vezi necesarul lunar de ambalaje, costul pe comandă și lista de produse. Gratuit, fără cont.">
+<link rel="canonical" href="__TABAN__/calculator/"><meta name="robots" content="index,follow,max-snippet:-1">
+<meta property="og:type" content="website"><meta property="og:locale" content="ro_RO">
+<meta property="og:title" content="Cât te costă ambalajul pe comandă?">
+<meta property="og:description" content="Calculator gratuit pentru pizzerii, fast-food, cafenele, cofetării și restaurante cu livrare.">
+<meta property="og:url" content="__TABAN__/calculator/"><meta property="og:image" content="__TABAN__/calculator/card.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculator ambalaje HoReCa","url":"__TABAN__/calculator/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"ro","isAccessibleForFree":true,"publisher":{"@type":"Organization","name":"AmbalajShop.ro","url":"https://ambalajshop.ro"}}</script>
+<style>
+:root{--verde:#12402c;--rosu:#c4161c;--linie:#d9ded9;--mut:#56635b;--fond:#f3f5f2}
+*{box-sizing:border-box}body{margin:0;font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#17211b;background:var(--fond);padding-bottom:190px}
+a{color:var(--verde)}.w{max-width:720px;margin:0 auto;padding:0 16px}
+header{background:var(--verde);color:#fff;padding:14px 0 26px}header a{color:#fff;text-decoration:none;font-weight:700}
+h1{font-size:clamp(1.75rem,7.4vw,2.6rem);line-height:1.08;margin:22px 0 10px;letter-spacing:-.02em;text-wrap:balance}header p{margin:0;color:#d5e3da;max-width:46ch}
+h2{font-size:1.08rem;margin:26px 0 10px}
+.tip{display:flex;flex-wrap:wrap;gap:8px}.tip button{font:inherit;font-weight:600;min-height:44px;padding:8px 14px;border:1px solid var(--linie);border-radius:8px;background:#fff;color:inherit;cursor:pointer}
+.tip button[aria-pressed=true]{background:var(--verde);border-color:var(--verde);color:#fff}
+.doi{display:grid;grid-template-columns:1fr 1fr;gap:12px}.doi label{font-size:.92rem;color:var(--mut)}
+input[type=number],select{font:inherit;width:100%;min-height:44px;border:1px solid #aeb8b0;border-radius:8px;background:#fff;color:inherit;padding:8px 10px}
+.doi input{font-size:1.4rem;font-weight:700;color:#17211b;margin-top:4px}
+.r{background:#fff;border:1px solid var(--linie);border-radius:10px;padding:12px;margin-bottom:10px}
+.r.off{background:transparent}.cap{display:flex;gap:10px;align-items:center;font-weight:650;min-height:32px;cursor:pointer}
+.cap input{width:22px;height:22px;accent-color:var(--verde);flex:none}.cap b{margin-left:auto;font-variant-numeric:tabular-nums;white-space:nowrap}
+.det{display:grid;grid-template-columns:1fr 104px;gap:10px;margin-top:8px}.det label{font-size:.82rem;color:var(--mut)}
+.jos{display:flex;justify-content:space-between;gap:12px;font-size:.9rem;margin-top:8px;color:var(--mut)}.jos a{font-weight:600;white-space:nowrap;padding:4px 0}
+.bara{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:3px solid var(--rosu);padding:10px 0 max(12px,env(safe-area-inset-bottom))}
+.tot{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:8px}.tot span{display:block;font-size:.82rem;color:var(--mut)}
+.tot strong{font-size:1.55rem;line-height:1.1;font-variant-numeric:tabular-nums}.tot div:last-child{text-align:right}
+.act{display:grid;grid-template-columns:1fr auto;gap:8px}.act a,.act button{font:inherit;font-weight:700;min-height:48px;border-radius:8px;border:0;display:flex;align-items:center;justify-content:center;padding:8px 14px;text-decoration:none;cursor:pointer;text-align:center}
+.act a{background:var(--rosu);color:#fff}.act button{background:#e4ebe5;color:var(--verde)}
+.act a[aria-disabled=true]{opacity:.45;pointer-events:none}:focus-visible{outline:3px solid #e0a100;outline-offset:2px}
+.nota,.faq{font-size:.92rem;color:var(--mut)}.faq h3{color:#17211b;font-size:1rem;margin:16px 0 4px}.faq p{margin:0}
+</style></head><body>
+<header><div class="w"><a href="https://ambalajshop.ro">AmbalajShop.ro</a>
+<h1>Cât te costă ambalajul pe comandă?</h1>
+<p>Alege tipul de local și câte comenzi ai pe zi. Primești necesarul lunar și lista de produse.</p></div></header>
+<main class="w">
+<h2 id="h1t">Ce local ai?</h2><div class="tip" id="tip" role="group" aria-labelledby="h1t"></div>
+<h2>Cât vinzi?</h2>
+<div class="doi"><label>Comenzi pe zi<input type="number" id="com" min="1" max="5000" inputmode="numeric"></label>
+<label>Zile deschise pe lună<input type="number" id="zile" min="1" max="31" inputmode="numeric"></label></div>
+<h2>Ce folosești la o comandă?</h2><div id="lista"></div>
+<p class="nota">Prețuri din __ZI__, cu TVA inclus, fără transport. Cantitățile pe comandă sunt doar un punct de plecare: schimbă-le după cum lucrezi. Prețul final este cel de pe pagina produsului.</p>
+<section class="faq"><h2>Cum se face calculul</h2>
+<h3>Costul pe comandă</h3><p>Prețul setului împărțit la numărul de bucăți din set, înmulțit cu câte bucăți folosești la o comandă, adunat pentru toate produsele bifate.</p>
+<h3>Necesarul lunar</h3><p>Comenzi pe zi × zile pe lună × bucăți pe comandă, rotunjit în sus la seturi întregi. De aceea totalul lunar poate fi mai mare decât costul pe comandă înmulțit cu numărul de comenzi: îți rămân bucăți pentru luna următoare.</p>
+<p style="margin-top:16px"><a href="/">Toate produsele, pe categorii</a></p></section>
+</main>
+<div class="bara"><div class="w"><div class="tot"><div><span>Ambalaj pe comandă</span><strong id="tc" aria-live="polite"></strong></div>
+<div><span>Necesar pe lună</span><strong id="tl"></strong></div></div>
+<div class="act"><a id="wa" target="_blank" rel="noopener">Trimite lista pe WhatsApp</a><button id="sh" type="button">Distribuie</button></div></div></div>
+<script>
+const T=__DATE__,$=i=>document.getElementById(i),fmt=n=>n.toLocaleString('ro-RO',{minimumFractionDigits:2,maximumFractionDigits:2})+' lei';
+const set=n=>n===1?'1 set':(n===0||(n%100>=1&&n%100<=19)?n+' seturi':n+' de seturi');
+const num=(v,d,a,b)=>{v=parseFloat(String(v).replace(',','.'));return isFinite(v)?Math.min(b,Math.max(a,v)):d};
+let S={};
+function start(cod,p){const t=T.find(x=>x.cod===cod)||T[0];S={t,com:num(p&&p.get('c'),t.comenzi,1,5000),zile:num(p&&p.get('z'),26,1,31),r:{}};
+ t.randuri.forEach(r=>{const g=p&&p.get(r.cod),a=g?g.split('~'):[],v=r.variante.some(x=>x.id===a[1])?a[1]:(r.variante.some(x=>x.id===r.implicit)?r.implicit:r.variante[0].id);
+  S.r[r.cod]={on:g?a[0]==='1':!!r.activ,v,per:num(a[2],r.per,0,50)}})}
+function varianta(r){let id=S.r[r.cod].v;if(r.cu&&S.t.randuri.some(x=>x.cod===r.cu.rand))id=r.cu.harta[S.r[r.cu.rand].v];return r.variante.find(x=>x.id===id)}
+function calc(){let tc=0,tl=0;const L=[];S.t.randuri.forEach(r=>{const s=S.r[r.cod],v=varianta(r);if(!v)return;
+  const nec=Math.ceil(S.com*S.zile*s.per-1e-9),n=Math.ceil(nec/v.buc);const x={r,s,v,n,nec,cost:n*v.pret};L.push(x);if(s.on&&n>0){tc+=s.per*v.pret/v.buc;tl+=x.cost}});return{L,tc,tl}}
+const leg=v=>v.link+(v.link.includes('?')?'&':'?')+'utm_source=calculator&utm_medium=tool';
+function adresa(){const p=new URLSearchParams({t:S.t.cod,c:S.com,z:S.zile});S.t.randuri.forEach(r=>{const s=S.r[r.cod];p.set(r.cod,[s.on?1:0,s.v,s.per].join('~'))});return location.origin+location.pathname+'#'+p}
+function totaluri(){const c=calc();$('tc').textContent=fmt(c.tc);$('tl').textContent=fmt(c.tl);
+ c.L.forEach(x=>{const e=document.querySelector('[data-r="'+x.r.cod+'"]');if(!e)return;e.querySelector('b').textContent=x.s.on?fmt(x.cost):'';const q=e.querySelector('.q');if(q){q.textContent=set(x.n)+' × '+fmt(x.v.pret)+' ('+x.v.buc+' buc/set)';e.querySelector('a').href=leg(x.v)}});
+ const l=c.L.filter(x=>x.s.on&&x.n>0);$('wa').setAttribute('aria-disabled',l.length?'false':'true');
+ const m='Bună ziua! Am calculat necesarul lunar pentru '+S.t.ad.toLowerCase()+' ('+S.com+' comenzi/zi):\n'+l.map(x=>'- '+set(x.n)+': '+x.r.ad+', '+x.v.ad+', '+x.v.buc+' buc/set').join('\n')+'\nTotal orientativ: '+fmt(c.tl)+' (TVA inclus, fără transport).\nAș dori să comand.';
+ $('wa').href='https://wa.me/40745305935?text='+encodeURIComponent(m);try{history.replaceState(null,'',adresa())}catch(e){}}
+function deseneaza(){$('tip').innerHTML='';T.forEach(t=>{const b=document.createElement('button');b.type='button';b.textContent=t.ad;b.setAttribute('aria-pressed',t===S.t);b.onclick=()=>{start(t.cod);deseneaza()};$('tip').append(b)});
+ $('com').value=S.com;$('zile').value=S.zile;randuri()}
+function randuri(){$('lista').innerHTML='';S.t.randuri.forEach(r=>{const v=varianta(r);if(!v)return;const s=S.r[r.cod],d=document.createElement('div');d.className='r'+(s.on?'':' off');d.dataset.r=r.cod;
+  d.innerHTML='<label class="cap"><input type="checkbox"><span></span><b></b></label>';d.querySelector('span').textContent=r.ad+(!s.on&&(r.cu||r.variante.length===1)?', '+v.ad:'');const k=d.querySelector('input');k.checked=s.on;k.onchange=()=>{s.on=k.checked;randuri();document.querySelector('[data-r="'+r.cod+'"] input').focus()};
+  if(s.on){const j=document.createElement('div');j.className='det';
+   if(!r.cu&&r.variante.length>1){const l=document.createElement('label');l.textContent='Variantă';const e=document.createElement('select');r.variante.forEach(x=>e.add(new Option(x.ad,x.id,false,x.id===s.v)));e.onchange=()=>{s.v=e.value;randuri()};l.append(e);j.append(l)}else{const f=document.createElement('div');f.style.alignSelf='center';f.textContent=v.ad;j.append(f)}
+   const l=document.createElement('label');l.textContent='Buc/comandă';const e=document.createElement('input');e.type='number';e.min=0;e.max=50;e.step='any';e.inputMode='decimal';e.value=s.per;e.oninput=()=>{s.per=num(e.value,0,0,50);totaluri()};l.append(e);j.append(l);d.append(j);
+   const f=document.createElement('div');f.className='jos';f.innerHTML='<span class="q"></span><a target="_blank" rel="noopener">Vezi produsul</a>';d.append(f)}
+  $('lista').append(d)});totaluri()}
+$('com').oninput=e=>{S.com=num(e.target.value,1,1,5000);totaluri()};$('zile').oninput=e=>{S.zile=num(e.target.value,1,1,31);totaluri()};
+['com','zile'].forEach(i=>$(i).onblur=e=>{e.target.value=S[i]});
+$('sh').onclick=async()=>{const u=adresa();try{if(navigator.share)await navigator.share({title:document.title,text:'Calculator pentru ambalaje: '+$('tc').textContent+' pe comandă',url:u});else{await navigator.clipboard.writeText(u);$('sh').textContent='Link copiat';setTimeout(()=>$('sh').textContent='Distribuie',2000)}}catch(e){}};
+function dinAdresa(){const p=new URLSearchParams(location.hash.slice(1));start(p.get('t'),p.get('t')?p:null);deseneaza()}
+addEventListener('hashchange',dinAdresa);dinAdresa();
+</script></body></html>
