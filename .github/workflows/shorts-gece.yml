@@ -115,8 +115,8 @@ jobs:
           MARKALAR="${{ inputs.markalar || 'ambalajshop emmar ferroshop' }}"
           git config user.name "agent-merkezi"; git config user.email "agent-merkezi@users.noreply.github.com"
           # Sıra her gün değişir (23.12.2026): ChatGPT görsel sınırı gecenin sonunda dolunca hep sonda kalan FerroShop
-          # 21–23.12'de 0 video aldı. Tek günler FerroShop önce, çift günler Emmar önce.
-          if [ $(( 10#$(date -u +%j) % 2 )) -eq 1 ]; then SIRALI="ferroshop emmar"; else SIRALI="emmar ferroshop"; fi
+          # 21–23.12'de 0 video aldı. Çift günler FerroShop önce, tek günler Emmar önce.
+          if [ $(( 10#$(date -u +%j) % 2 )) -eq 0 ]; then SIRALI="ferroshop emmar"; else SIRALI="emmar ferroshop"; fi
           for m in $SIRALI; do
             [[ " $MARKALAR " == *" $m "* ]] || continue
             n=$(python3 -c "import json;print(json.load(open('config/markalar.json'))['markalar']['$m'].get('youtube',{}).get('gunluk',0))")
