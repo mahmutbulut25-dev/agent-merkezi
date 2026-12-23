@@ -135,3 +135,4 @@
 | 2026-12-23 | Unde punem rola de hârtie igienică? \| Suport hartie igienica Germania alb \| Emmar.ro #Shorts | https://emmar.ro/produs/suport-hartie-igienica-germania-alb-5261 |  | FB+IG: ✓ 1170787265804919 |
 | 2026-12-23 | Ai de montat o poartă metalică? \| Balama sudabila 20x85mm \| Emmar.ro #Shorts | https://emmar.ro/produs/balama-sudabila-20x85mm-4281 |  | FB+IG: ✓ 1178862964994393 |
 | 2026-12-23 | Montezi o baterie și cauți racorduri? \| Emmar.ro #Shorts | https://emmar.ro/produs/racord-flexibil-monocomanda-din-inox-12-60cm-2bucset-3414 |  | FB+IG: ✓ 3040963886257613 |
+| 2026-12-23 | Montezi o instalație de încălzire în casă? \| Termostat de ambient mecanic cu fir \| Emmar.ro #Shorts | https://emmar.ro/produs/termostat-de-ambient-mecanic-cu-fir-7377 |  | https://youtube.com/shorts/CB_zKZmCRlA |
