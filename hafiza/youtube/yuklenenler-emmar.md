@@ -129,3 +129,9 @@
 | 2026-12-22 | Ți se cere o baterie flexibilă? \| Baterie bucatarie pipa flexibila ALB \| Emmar.ro #Shorts | https://emmar.ro/produs/baterie-bucatarie-pipa-flexibila-alb-4593 |  | https://youtube.com/shorts/aafVM5_bdQQ |
 | 2026-12-22 | Ce robinet pui pe conducta de gaz? \| Robinet gaz FF 1/2" \| Emmar.ro #Shorts | https://emmar.ro/produs/robinet-gaz-12ff-7359 |  | https://youtube.com/shorts/GypCN8mvPw4 |
 | 2026-12-22 | Clientul cere o pară de duș? \| Para dus 5 functii \| Emmar.ro #Shorts | https://emmar.ro/produs/para-dus-5-functii-9171 |  | https://youtube.com/shorts/d50w8AAFL4k |
+| 2026-12-23 | Montezi o instalație de încălzire în casă? \| Termostat de ambient mecanic cu fir \| Emmar.ro #Shorts | https://emmar.ro/produs/termostat-de-ambient-mecanic-cu-fir-7377 |  | FB+IG: ✓ 1107618548958787 |
+| 2026-12-23 | Furtunul stă încurcat prin toată curtea? \| Tambur pentru furtun 1/2 max. 20m \| Emmar.ro #Shorts | https://emmar.ro/produs/tambur-pentru-furtun-12-max-20m-8724 |  | FB+IG: ✓ 1789880975425664 |
+| 2026-12-23 | Un client cere vas pentru hidrofor? \| Vas expansiune orizontal 100L \| Emmar.ro #Shorts | https://emmar.ro/produs/vas-expansiune-orizontal-100l-3096 |  | FB+IG: ✓ 1768001597991408 |
+| 2026-12-23 | Unde punem rola de hârtie igienică? \| Suport hartie igienica Germania alb \| Emmar.ro #Shorts | https://emmar.ro/produs/suport-hartie-igienica-germania-alb-5261 |  | FB+IG: ✓ 1170787265804919 |
+| 2026-12-23 | Ai de montat o poartă metalică? \| Balama sudabila 20x85mm \| Emmar.ro #Shorts | https://emmar.ro/produs/balama-sudabila-20x85mm-4281 |  | FB+IG: ✓ 1178862964994393 |
+| 2026-12-23 | Montezi o baterie și cauți racorduri? \| Emmar.ro #Shorts | https://emmar.ro/produs/racord-flexibil-monocomanda-din-inox-12-60cm-2bucset-3414 |  | FB+IG: ✓ 3040963886257613 |

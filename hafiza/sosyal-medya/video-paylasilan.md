@@ -185,3 +185,9 @@
 | 2026-12-22 | ambalajshop | https://youtube.com/shorts/buiwAhZ4pyo | ✓ 29647277644934888 | ✓ 18123839473978835 |
 | 2026-12-22 | ambalajshop | https://youtube.com/shorts/djnvzpF5XaU | ✓ 4660456454273511 | ✓ 18119935028163473 |
 | 2026-12-22 | ambalajshop | https://youtube.com/shorts/rTbH3h3lM7U | ✓ 1735898171447473 | ✓ 18160393786616147 |
+| 2026-12-23 | emmar | emmar:https://emmar.ro/produs/termostat-de-ambient-mecanic-cu-fir-7377:2026-12-23 | ✓ 1107618548958787 | ✓ 18056688713821227 |
+| 2026-12-23 | emmar | emmar:https://emmar.ro/produs/tambur-pentru-furtun-12-max-20m-8724:2026-12-23 | ✓ 1789880975425664 | ✓ 18665356633011703 |
+| 2026-12-23 | emmar | emmar:https://emmar.ro/produs/vas-expansiune-orizontal-100l-3096:2026-12-23 | ✓ 1768001597991408 | ✓ 18450631483198733 |
+| 2026-12-23 | emmar | emmar:https://emmar.ro/produs/suport-hartie-igienica-germania-alb-5261:2026-12-23 | ✓ 1170787265804919 | ✓ 17992994537878122 |
+| 2026-12-23 | emmar | emmar:https://emmar.ro/produs/balama-sudabila-20x85mm-4281:2026-12-23 | ✓ 1178862964994393 | ✓ 17962648923290540 |
+| 2026-12-23 | emmar | emmar:https://emmar.ro/produs/racord-flexibil-monocomanda-din-inox-12-60cm-2bucset-3414:2026-12-23 | ✓ 3040963886257613 | ✓ 18081723506726834 |
