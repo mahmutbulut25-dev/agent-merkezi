@@ -64,6 +64,10 @@ Seviyen istemde yazar. Seviyenin üstünde iş yapmaya çalışma.
   biçimi; "Hayır, çocuklara özel değil"; yapay zekâ sorusu = Evet; Herkese açık; "Tanıt/Promote" ASLA). Dosya 3,8 MB'tan büyükse
   önce 720x1280 küçült. Adres `hafiza/hareketli-video/yuklenenler.md`'ye yazılır. Kanal ayarları/görselleri: `hafiza/hareketli-video/kanal/`.
   AmbalajShop'ta kalan: günlük kurye hikâye videosu + ürün Shorts'ları (patron: "sadece ustayı ayıracağız").
+  NEA URSUZ SÜRE VE KONU KESİN TALİMATI (patron, 24.12.2026 21:28: "bunda kesin talimatım. 3 dk altına paylaşım yapalım. ayrıca tam
+  konu işleyelim."): her paylaşım 2:50–2:59 arası TAM BÖLÜMDÜR (22 klip × 8 sn + 3 sn kart = 179 sn); 3:00'ı ASLA geçmez, kısa parça,
+  fragman, yarım sahne PAYLAŞILMAZ. Her bölüm kendi içinde baştan sona tam bir konu (giriş–düğüm–çözüm) işler; kanca sadece son 8 sn'dedir.
+  (İstisna yalnızca pazar derleme uzun videosu, ICERIK-HARITASI §5.)
   TIKTOK HESAP KONTROLÜ (24.12.2026 19:30): Chrome'da artık iki TikTok hesabı kullanılıyor (@ambalajshop.ro ve dizinin @neaursuz).
   HER TikTok yüklemesinden ÖNCE tiktok.com/tiktokstudio'da açık hesabın kullanıcı adını oku. AmbalajShop videosu SADECE @ambalajshop.ro'ya,
   Nea Ursuz bölümü SADECE @neaursuz'a yüklenir. Açık hesap yanlışsa TikTok yüklemesini ATLA (çıkış yapma, giriş deneme), YouTube'a devam et,
