@@ -175,3 +175,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-24 | Ai supă în meniu și la pachet? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/bol-supa-carton-kraft-16-oz-cu-capac-etans-kh2VY |  | https://youtube.com/shorts/YE98d5Cv2XM |
 | 2026-12-24 | Cum pregătești comenzile pentru la pachet? \| Cutie Paste Natur cu Fereastra \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutie-paste-naturala-cu-fereastra-pentru-servire-2sjAi |  | https://youtube.com/shorts/UBKLzErSOXE |
 | 2026-12-24 | Comenzi la pachet și nicio cutie? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutie-paste-naturala-cu-fereastra-pentru-servire-2sjAi?utm_source=shorts&utm_campaign=hikaye |  | https://youtube.com/shorts/jqdA3F6rMvA |
+| 2026-12-24 | Nea Ursuz #0 – Faceți cunoștință cu Nea Ursuz #Shorts | nea-ursuz/S1B00?utm_campaign=hikaye |  | https://youtube.com/shorts/hkjGf_PJYTo |
