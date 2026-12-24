@@ -48,6 +48,7 @@ Patron kararları (24.12.2026, sırayla):
   ÇİZGİ (Toplum Bilimci vetosu): Nea Ursuz DOLANDIRICI DEĞİL — işinin ustası, sadece abartmayı ve pazarlığı seven
   tiyatrocu bir sanayici; asla fazla para alıp kaçmaz, kimseyi kandırmaz. Ustalar/tamirciler mesleği aşağılanmaz.
   Fiyatlar RAKAMSIZ şakadır ("costă cât o cafea", "mult… foarte mult") — gerçek fiyat, ekonomi şikâyeti yok.
+- HİKÂYE BANKASI: hafiza/hareketli-video/HIKAYE-BANKASI.md — her servis bölümü bankadan bir "müşterinin günü" alır; banka ChatGPT fikirleriyle çoğaltılır (süzülerek). Her bölüm kendi içinde TAM konu.
 - ARABALAR: markasız, logosuz, plakasız/okunamaz plaka; tanınır marka tasarımı (ör. belirgin bir yerli model) YOK —
   "generic unbranded old car".
 - TÜYO (servis bölümlerinde): genel, doğru, zararsız araç bakımı bilgisi (kışın lastik basıncını kontrol et, cam suyunu
