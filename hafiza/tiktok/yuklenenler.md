@@ -80,3 +80,4 @@
 | 2026-12-23 | Cauți cupe transparente pentru desert? \| Cupă pentru Desert Arissa , 230 cc \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cupa-desert-arissa-120-ml-transparenta-AY4uF | https://youtube.com/shorts/DzIFq-rfTOA |
 | 2026-12-23 | Ai stropi pe blatul de lucru? \| Fiore Prosop Bucătărie 2buc 2straturi \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/pahare-bucatarie-2-straturi-a30Le | https://youtube.com/shorts/opV5JrumdGQ |
 | 2026-12-24 | Cu ce ambalezi covrigii la pachet? \| Pungi din Hârtie pentru Covrigi \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/pungi-din-hartie-pentru-covrigi-mici-mari-eco-recycle-5-kgset-4inyi | https://youtube.com/shorts/K2C12uIBFiw |
+| 2026-12-24 | Cum pregătești supa pentru livrare? \| Bol Supă Carton \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/bol-supa-carton-14-oz-cu-capac-colorat-GtNf0 | https://youtube.com/shorts/dhSwL4O0X8c |
