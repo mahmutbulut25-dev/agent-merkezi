@@ -150,7 +150,7 @@ sevimli, herkesin bir haklı tarafı var.
 | 18–20 | 136–160 | 3. PERDE — ÇÖZÜM | Birlikte çözerler; sıcak an; Nea Ursuz tüyoyu carnețel'e yazar, "Nea Ursuz a zis!" |
 | 21 | 160–168 | YARININ KANCASI | Kapı/telefon/haber: yarının sorusu. |
 | kart | 168–171 | DİZİ KARTI | "Nea Ursuz · Episodul următor: <başlık>" |
-Kurallar: her klipte tek ana eylem + tek kamera hareketi, ≤ 2 kısa replik; aynı mekânda en fazla 3 klip art arda (sonra
+Kurallar: her bölümde 1–2 adet 4 sn'lik sessiz ORTAM ARA PLANI (B-roll: kar, sokak kedisi, alet, kahve fincanı — YONETMEN-NOTLARI referans); her klipte tek ana eylem + tek kamera hareketi, ≤ 2 kısa replik; aynı mekânda en fazla 3 klip art arda (sonra
 mekân/plan değişir); bölümde en az 2 mekân; en az 3 karakter. Altyazı = Romence replik (≤ ~40 karakter).
 Tüyo anında: "📒 Sfatul lui Nea Ursuz: …". Romence: araclar/ro_kalite.py --lt.
 TÜYO KURALI: genel, doğru, zararsız gündelik bilgi. Sağlık/ilaç/elektrik/gaz/finans/hukuk tavsiyesi YOK. Ürün iddiası YOK.

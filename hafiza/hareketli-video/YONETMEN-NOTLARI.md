@@ -17,6 +17,24 @@ Gerçek dünya + gerçek insanlar; sadece Nea Ursuz ve Luca stilize CG. Uygulama
 5. GÜNCEL (18:30, patron "başladığın hikâyeyi şimdi bitir"): S1B01 stil v1 ile bitirilir (o akşamki klipler geçerli, eksikler
    25.12 sabahı aynı stille). Stil v2, S1B02 "Ucenicul" — servis dünyasına geçiş — ile başlar; stil testi S1B02'den önce yapılır.
 
+## REFERANS: "Ne Koydun Be Usta — Sanayi İşleri Part 46" (patronun örneği, 24.12; 2:54, ~62 bin beğeni)
+Yönetmen izlemesi — alınacaklar:
+- SÜRE 2:54 → bizim 3 dk Shorts kararıyla aynı. Başlıkta seri numarası ("Part 46") → bizde "Nea Ursuz #n".
+- GÖRÜNTÜ: dünya tamamen fotogerçekçi (ıslak sanayi sokağı, gerçek tamirhane, lift, alet duvarı); ana ikili gerçek dokulu ama
+  ABARTILI ORANLI karakterler (büyük kafa/burun/bıyık) — "realistic caricature"; müşteriler tamamen gerçekçi. → Bizim stil v2
+  bununla aynı fikir: Nea Ursuz + Luca stilize ama gerçek ışık/doku; diğerleri gerçek. Nea Ursuz'un TASARIMI değişmez, sadece
+  ışık, cilt/kumaş dokusu gerçek sahneye oturur.
+- YAPI: müşteri gelir → çırak karşılar → "usta nerede?" → usta sakin ve otoriter girer → fiyat/pazarlık → çırak işi karıştırır →
+  usta çayla/kahveyle son sözü söyler. Konuşmalar kısa, tek cümle, çok yakın plan.
+- ARA PLANLAR (B-roll): sanayi hayatından sessiz kısa planlar (sokakta dolaşan bir tavuk, ıslak zemin, bot, alet) espri
+  aralarında nefes ve "gerçek yer" hissi veriyor. → BİZDE: her bölümde 1–2 adet 4 sn'lik sessiz ortam planı (kedi, kar, çay/kahve
+  fincanı, alet, sokak). Kredi az yer, ritim kazandırır.
+- PLAN DİLİ: çoğunlukla yakın ve göğüs plan, iki kişilik planda iki yüz aynı karede; ustaya hafif alttan "otorite" açısı.
+- ALTYAZI: alt-orta (kadrajın ~%65'i), beyaz kalın, anahtar kelime SARI. → Kurgu aracına eklenecek (şimdilik üst bant).
+- ALINMAYACAKLAR: gerçek tabela/dükkân adları ve araç logoları görünüyor (bizde YASAK); çay bardağı vb. Türk kültürü
+  işaretleri (bizde Romen: cană de cafea/ceai); "zengin müşteri" tipi — bizde kimse zenginliği/yoksulluğu üzerinden alay konusu
+  olmaz (iyi giyimli müşteri olabilir, şaka karakterinden gelir).
+
 ## Hikâye omurgası (her bölüm bu 5 soruya EVET demeli, yoksa çekilmez)
 1. Nea Ursuz'un bu bölümde NE İSTEDİĞİ ilk 5 sn'de belli mi? (asansörle çıkmak, salatayı yetiştirmek, müzik bulmak…)
 2. Önünde somut, görünür bir ENGEL var mı? (bozuk asansör, dağ gibi patates, sadece haber çeken radyo…)
