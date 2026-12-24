@@ -55,6 +55,10 @@ Seviyen istemde yazar. Seviyenin üstünde iş yapmaya çalışma.
   AmbalajShop görsel/videolarında ürün ambalajın kendisidir. Kutu/ambalaj açıkken içinde pasta, pizza, yiyecek
   gösterilmez; ürün boş, temiz ve net görünür. Hikâye videosu şablonu: `hafiza/hikaye-video/SABLON.md`.
   Günlük hareketli dizi "Nea Ursuz" (24.12.2026): `hafiza/hareketli-video/` — reklamsız gündelik Romen hayatı (Faz A).
+  NEA URSUZ AMBALAJSHOP KANALLARINDA YAYINLANMAZ (patron, 24.12.2026 18:44: "artık ambalajshopta yapmayalım ... farklı bir iş oldu"):
+  dizi bölümleri AmbalajShop YouTube/TikTok/Instagram/Facebook/Pinterest kuyruğuna (shorts-kuyruk) KONMAZ, yükleyici "dizi" alanlı
+  videoyu ATLAR. Bitmiş bölüm `hafiza/hareketli-video/yayin-bekleyen/` klasöründe (mp4 + json) dizinin kendi kanalı açılana kadar bekler.
+  Üretim aynen devam eder.
 
 - DİN VE SOSYAL TABAKA YOK (patron, 24.12.2026: "kesinlikle din ve sosyal tabakanın tepkisini çekecek konu olmasın.
   kesin kuralım."): hiçbir içerikte (video, dizi, paylaşım, blog) dini konu/sembol/ritüel/şaka ve zengin–fakir,

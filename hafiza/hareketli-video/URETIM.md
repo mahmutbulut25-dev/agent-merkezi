@@ -1,5 +1,7 @@
 # NEA URSUZ — ÜRETİM HATTI (yapım şirketi düzeni)
 
+> ⚠️ 24.12.2026 18:44 patron kararı: dizi AmbalajShop kanallarında YAYINLANMAZ. Bitmiş bölüm shorts-kuyruk yerine `hafiza/hareketli-video/yayin-bekleyen/` klasörüne konur (CLAUDE.md).
+
 Patron (24.12.2026): "gerçek bir prodüksiyon şirketi gibi bu işi ciddiye alalım" · "ambalajshop altında çalışsın,
 izlenmelere göre profesyonelliğe geçeriz." → Bölümler AmbalajShop'un mevcut kanallarında yayınlanır (YouTube
 "ambalajshop shop", TikTok @ambalajshop.ro, AmbalajShop Facebook + Instagram). Ayrı kanal açılmaz.
