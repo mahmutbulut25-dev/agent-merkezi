@@ -49,3 +49,4 @@ Patron: "canlı insanlara bulaşmadan internet mecrasında herşeyi yapabilirsin
 - Yayından sonra "Bu gönderiyi profilinizde paylaşın" penceresi çıkar → "Şimdi değil" (kişisel profil YASAK).
 - X'te yayından sonra "Terms of Service güncellemesi" bildirimi çıktı; dokunulmadı (patron isterse kendisi kapatır).
 - 23.12.2026: X'te yayından sonra "Unlock more on X" (graduated access) bilgi penceresi çıktı; gönderi yayımlandı, pencereye dokunulmadı.
+- 24.12.2026: LinkedIn'de yayından sonra "profilinde paylaş" penceresi çıkmadı; gönderi adresi data-urn'den (urn:li:activity) alındı. X'te yayından sonra yine graduated-access sayfasına yönlendirdi, gönderi yayımlandı.
