@@ -77,7 +77,7 @@ kışlık turşu/zacuscă kavanozları · "pachetul de acasă" (anneden/bunicada
 görüntülü konuşma · maç akşamı · tramvay/otobüs · kar küreme · yaz sıcağında balkon · mici ve grătar (1 Mai) ·
 mărțișor (1 Mart), Dragobete, 8 Martie çiçekleri (halk/aile gelenekleri; dini öğe yok) · deniz (mare) ve dağ (munte) tatili hazırlığı · okul açılışı ·
 blok toplantısı.
-KAÇIN: siyaset, din şakası (gelenekler sadece sıcak ve saygılı), etnik/bölgesel şaka ve kalıp yargı (Olteni,
+KAÇIN: siyaset, HER TÜRLÜ dini konu (yukarıdaki KESİN KURAL), sosyal tabaka karşılaştırması, etnik/bölgesel şaka ve kalıp yargı (Olteni,
 Moldoveni, Romi vb. ASLA), alkol vurgusu, para/ekonomi şikâyeti, gerçek kişi/ünlü/dükkân/marka, aşağılayıcı mizah,
 çocuk, hastalık, kaza/yaralanma. Türk kültürüne ait görünen mekân/yemek yok.
 DİL: Repliklerde kısa, doğal, günlük Romence; deyimler doğru olmalı (araclar/ro_kalite.py --lt). Emin olunmayan deyim
