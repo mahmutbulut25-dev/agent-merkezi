@@ -113,6 +113,9 @@ kullanılmaz. Gerçek bir ünlüye/çizgi film karakterine benzeyen tasarım kul
 characters" yaz).
 
 ## 3. KÜLTÜR PUSULASI — "bizden biri" hissi
+BAŞKA KANALLARDAN KOPYA YOK: referans videolardan (ör. Ne Koydun Be Usta) sadece genel biçim alınır (süre, plan dili, usta-çırak
+ikilisi); onların bölüm hikâyeleri, espri ve replikleri uyarlanmaz/çevrilmez. Başkasının videosu indirilmez, başka bir yapay
+zekâya yüklenmez. Bütün hikâyeler bizim (hikâye bankası + ChatGPT'nin özgün fikirleri).
 KESİN KURAL — DİN VE SOSYAL TABAKA (patron, 24.12.2026: "kesinlikle din ve sosyal tabakanın tepkisini çekecek konu olmasın. kesin kuralım."):
 - DİN: dini konu, sembol, ritüel, din adamı, kilise/ibadet sahnesi, dua, dini tartışma veya şaka ASLA. Bayramlar sadece
   aile/komşuluk sıcaklığı olarak geçer (selamlaşma "Crăciun fericit!", "La mulți ani!", aile yemeği, hediye); dini öğe yok.
