@@ -26,6 +26,8 @@ Amaç: hiçbir Google hesabı kısıtlanmasın, askıya alınmasın, şüpheli i
 6. Uyarı görürsen ANINDA o hesabı bırak: "olağandışı etkinlik", "doğrulama gerekli", "sınır aşıldı", "hesap kısıtlandı",
    politika ihlali, CAPTCHA. Tıklama, doğrulama yapma; o hesabı 7 gün KULLANMA (HESAPLAR tablosuna "dinlenmede: <tarih>"),
    raporun en üstüne ⚠️ yaz. Diğer hesaplarla devam et.
+   UYARI SAYILMAZ (yönetmen, 24.12.2026): kredi bitince çıkan normal "out of credits / upgrade / daha fazla kredi al" bandı.
+   Bu bir satış teklifidir, hesap uyarısı değildir: TIKLAMA, o hesabı o gün bırak, ERTESİ GÜN normal kullan (dinlendirme yok).
 7. İçerik politikası: Flow'un reddettiği bir prompt üst üste denenmez; 1 kez sadeleştir (ünlü/marka çağrışımı çıkar),
    yine reddederse o sahne yönetmenle yeniden yazılır. Reddedilen içerik zorlanmaz (hesabı riske atar).
 8. Hesap ayarlarına (profil, ödeme, güvenlik, Google One, abonelik) ASLA girilmez.
@@ -35,7 +37,7 @@ Amaç: hiçbir Google hesabı kısıtlanmasın, askıya alınmasın, şüpheli i
 | # | Hesap | Not | Karakterler bu hesapta kayıtlı mı | Ses (Algenib/Achird) seçilebiliyor mu |
 |---|---|---|---|---|
 | 1 | matiskutu@gmail.com | ANA hesap; Nea Ursuz + Mesterul Luca burada kayıtlı | evet | evet |
-| 2 | office@ambalajshop.ro | DİNLENMEDE: 24.12 → 31.12 (kredi bitince 'upgrade' bandı çıktı; kural) · proje "Dec 24 - 16:12" | evet: Nea Ursuz (Algenib custom) | evet (Nea Ursuz) |
+| 2 | office@ambalajshop.ro | AKTİF (24.12 'upgrade' bandı = kredi bitti, uyarı DEĞİL; yönetmen dinlendirmeyi kaldırdı, 25.12'den normal) · proje "Dec 24 - 16:12" | evet: Nea Ursuz (Algenib custom) | evet (Nea Ursuz) |
 | 3 | novapakro@gmail.com | ⚠️ günlük ilk 20 kredi AmbalajShop kurye hikâye videosuna ayrılır (09:53 görevi; office dinlenmedeyken); dizi kalanı kullanır | ilk kullanımda kur | ilk kullanımda kontrol et |
 | 4 | emmarromania@gmail.com | | ilk kullanımda kur | ilk kullanımda kontrol et |
 | 5 | (bulunacak) | Chrome profillerinde oturumu AÇIK başka bir Google hesabı (Flow avatar menüsünde "oturum kapatıldı" yazmayan). Bulununca adını buraya yaz. | — | — |
