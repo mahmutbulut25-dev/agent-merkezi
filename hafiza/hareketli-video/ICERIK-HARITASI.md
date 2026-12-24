@@ -98,74 +98,81 @@ tamamlanır; her bölümde en az iki kuşak/katman karşılaşır (komedi oradan
 Yeni karakter girerken: önce resmi (karakterler/), bu tabloya satır. Hiçbir katman alay konusu yapılmaz; herkes
 sevimli, herkesin bir haklı tarafı var.
 
-## 4. BÖLÜM KALIBI (her bölüm — 4–5 klip × 8 sn = 32–40 sn + 3 sn dizi kartı; Shorts'ta en çok izlenen aralık 30–50 sn)
-| Zaman | Vuruş | İçerik |
-|---|---|---|
-| 0–3 sn | KANCA | Ortadan başla: Nea Ursuz yakın plan, şaşırtıcı an/soru ("Măi să fie! …?"). Dünkü kancanın devamı. |
-| 3–8 sn | DURUM | Tanıdık gündelik durum (asansör bozuk, kar yağdı, Lili kapıyı çaldı…). |
-| 8–16 sn | KARIŞIKLIK | Nea Ursuz kendi bildiği yoldan çözer; zararsız, komik şekilde ters gider. |
-| 16–24 sn | ÇÖZÜM + TÜYO | Biri (Lili/Luca) ya da bazen Nea Ursuz'un kendisi doğru yolu bulur; tek, doğru, genel hayat tüyosu. |
-| 24–30 sn | GÜLME + DEFTER | Nea Ursuz tüyoyu carnețel'e yazar, kendine güler, "Nea Ursuz a zis!" |
-| 30–32 sn | YARININ KANCASI | Kapı çalar / telefon / biri bir haber verir: "Mâine…?" |
-| 32–35 sn | DİZİ KARTI | "Nea Ursuz · Episodul următor: <yarının başlığı>" (URETIM.md). |
-Altyazı = konuşulan Romence (kısa, ≤ ~40 karakter). Tüyo anında: "📒 Sfatul lui Nea Ursuz: …".
-TÜYO KURALI: genel, doğru, zararsız gündelik bilgi (düzen, tasarruf etmeden önce düşünmek, saklama, hazırlık,
-komşuluk). Sağlık/ilaç/elektrik/gaz/finans/hukuk tavsiyesi YOK. Ürün iddiası YOK. Emin olunamayan tüyo kullanılmaz.
+## 4. BÖLÜM KALIBI — 3 DAKİKALIK BÖLÜM (patron 24.12.2026: "çok kısa, en az short için 3 dk olsun" · "her gün 3 dk")
+21 klip × 8 sn = 168 sn + 3 sn dizi kartı = ~171 sn (YouTube Shorts sınırı 180 sn; araç 179 sn'yi aşınca durdurur).
+3 dakikada izleyiciyi tutmak için yapı 4 perde + her ~30 sn'de bir "yeniden kanca":
+| Klip | Zaman | Perde | İçerik |
+|---|---|---|---|
+| 1 | 0–8 | KANCA | Ortadan başla: Nea Ursuz yakın plan, şaşırtıcı an + soru. Dünkü kancanın cevabı başlar. |
+| 2–4 | 8–32 | 1. PERDE — DURUM | Hedef belli olur (ne istiyor), engel görünür, yan karakter girer. 32. sn'de 1. yeniden kanca (küçük sürpriz). |
+| 5–10 | 32–80 | 2a — KARIŞIKLIK | Nea Ursuz kendi usulüyle dener; her denemede iş büyür (üç vuruş kuralı). Bir kitle katmanından komşu dahil olur. 64. sn'de 2. yeniden kanca. |
+| 11 | 80–88 | ORTA NOKTA | Beklenmedik dönüş (yeni bilgi / kendi hatasının ortaya çıkması / birinin fikri). |
+| 12–17 | 88–136 | 2b — TIRMANMA | Herkes işe karışır, en komik dağınıklık; 112. sn'de 3. yeniden kanca; en kötü an (hedef kaybolacak gibi). |
+| 18–20 | 136–160 | 3. PERDE — ÇÖZÜM | Birlikte çözerler; sıcak an; Nea Ursuz tüyoyu carnețel'e yazar, "Nea Ursuz a zis!" |
+| 21 | 160–168 | YARININ KANCASI | Kapı/telefon/haber: yarının sorusu. |
+| kart | 168–171 | DİZİ KARTI | "Nea Ursuz · Episodul următor: <başlık>" |
+Kurallar: her klipte tek ana eylem + tek kamera hareketi, ≤ 2 kısa replik; aynı mekânda en fazla 3 klip art arda (sonra
+mekân/plan değişir); bölümde en az 2 mekân; en az 3 karakter. Altyazı = Romence replik (≤ ~40 karakter).
+Tüyo anında: "📒 Sfatul lui Nea Ursuz: …". Romence: araclar/ro_kalite.py --lt.
+TÜYO KURALI: genel, doğru, zararsız gündelik bilgi. Sağlık/ilaç/elektrik/gaz/finans/hukuk tavsiyesi YOK. Ürün iddiası YOK.
 
-## 5. YAYIN DÜZENİ (az ve öz) — süreler
-Patron "4 veya 5 dk olabilir" dedi. YouTube Shorts en fazla 3 dk; Shorts'ta en çok izlenenler 30–60 sn aralığında.
-Bu yüzden iki biçim:
-- GÜNLÜK BÖLÜM (Shorts/Reels/TikTok): 35–50 sn, 4–5 klip. Pazartesi–Cuma (+ pilot). Hafta = 1 hikâye yayı.
-- PAZAR FİLMİ (normal YouTube videosu + Facebook video + TikTok): 4–5 dk. Haftanın 5 bölümü + yeni bağlantı/ek sahneler
-  (6–8 klip) tek film olarak; başında 10 sn "Săptămâna asta în bloc…" girişi. Pazar 1'den itibaren (3.01.2027).
-- Cumartesi: "Carnețelul lui Nea Ursuz" — 2 klip (16 sn): haftanın tüyoları, komik özet.
-- Bölüm başarısız olursa dizi ATLAMAZ: ertesi gün aynı bölüm yapılır; takvim bir gün kayar.
-- Başlık: "Nea Ursuz #<n> – <Romence başlık> #Shorts" (film: "Nea Ursuz – Săptămâna <n>: <yay adı>").
-  Açıklama: 1 cümle özet + "Voi ce ați fi făcut?" + "#NeaUrsuz #viațadebloc #România" + "Animație realizată cu
-  inteligență artificială." (Faz A: link ve marka yok.)
+## 5. YAYIN DÜZENİ — her gün 1 bölüm (3 dk)
+- Her gün (7/7) 1 bölüm, ~171 sn, Shorts/Reels/TikTok. Hafta = 7 bölümlük 1 hikâye yayı; 7. bölüm yayı kapatır,
+  haftanın büyük kancasını atar. (Cumartesi özeti ve pazar filmi bu düzende YOK.)
+- Gün içinde bitmeyen bölüm ertesi gün tamamlanır, sonra yayınlanır; eksik bölüm asla yayınlanmaz; dizi atlamaz.
+- Başlık: "Nea Ursuz #<n> – <Romence başlık> #Shorts". Açıklama: 1 cümle özet + "Voi ce ați fi făcut?" +
+  "#NeaUrsuz #viațadebloc #România" + "Animație realizată cu inteligență artificială." (Faz A: link ve marka yok.)
 
 YAYIN TAKVİMİ (üretim görevi bu tarihleri izler):
 | Tarih | Kod | Bölüm |
 |---|---|---|
-| Perşembe 24.12 (Ajun, akşam) | S1B00 | Pilot "Faceți cunoștință cu Nea Ursuz" |
-| 25–27.12 | — | Crăciun tatili, üretim yok (pilot başarısızsa 25.12'de yeniden) |
-| Pzt 28.12 | S1B01 | Liftul |
-| Salı 29.12 | S1B02 | Salata de boeuf |
-| Çarş 30.12 | S1B03 | DJ Ursuz |
-| Perş 31.12 | S1B04 | Regulamentul |
-| Cuma 1.01 | S1B05 | La mulți ani! |
-| Cmt 2.01 | S1C1 | Carnețelul |
-| Paz 3.01 | S1F1 | Film: Revelionul din bloc (4–5 dk) |
-Sonraki haftalar aynı düzen (Pzt–Cuma bölüm, Cmt özet, Paz film).
+| Perş 24.12 (akşam) | S1B00 | Pilot "Faceți cunoștință cu Nea Ursuz" (36 sn tanıtım — 3 dk kararından önce çekildi) |
+| Cuma 25.12 | S1B01 | Crăciun în bloc |
+| Cmt 26.12 | S1B02 | Liftul |
+| Paz 27.12 | S1B03 | Salata de boeuf |
+| Pzt 28.12 | S1B04 | DJ Ursuz |
+| Salı 29.12 | S1B05 | Regulamentul |
+| Çarş 30.12 | S1B06 | Repetiția |
+| Perş 31.12 | S1B07 | Cheile (Revelion pe scară) |
+| Cuma 1.01 → | S1B08… | HAFTA 2 "Zăpada" |
 
 ## 6. SEZON HARİTASI (gerçek takvimle)
 
-### SEZON 1 — "Iarna în bloc" (Kış blokta) — 25.12.2026 → 22.01.2027
-PİLOT (Perşembe 24.12 akşamı, Ajunul Crăciunului) — #0 "Faceți cunoștință cu Nea Ursuz": asansör bozuk, Nea Ursuz merdivende kendini izleyiciye tanıtır ("Mă cheamă Ursuz, dar numai pe nume!"), kapıda Tanti Lili cozonacla "Crăciun fericit!", aşağıda Luca pizzacıyı kapatıyor. Tüyo: bayramda komşunun kapısını çal. Kanca: "Luni: Revelionul din bloc!" → bolumler/S1-H1.md
+### SEZON 1 — "Iarna în bloc" (Kış blokta) — 24.12.2026 → 21.01.2027
+PİLOT S1B00 (Perş 24.12 akşamı) — 36 sn tanıtım: asansör bozuk, Nea Ursuz merdivende kendini tanıtır, Lili cozonacla
+kapıda, Luca: "Revelionul în bloc!" → bolumler/S1-H1.md
 
-HAFTA 1 (28.12–1.01) "Revelionul din bloc" → tam senaryo: bolumler/S1-H1.md
-- #1 "Liftul" — asansör yine bozuk; Nea Ursuz 4. kata kocaman bir torbayla çıkar; Lili kapıda: blokta Revelion yemeği. Kanca: "Tu aduci… salata de boeuf?!"
-- #2 "Salata de boeuf" — Nea Ursuz tarifi "kendi usulüyle" yapar, mutfak savaş alanı. Tüyo: önce malzemeleri hazırla, sonra başla. Kanca: Luca arar: "Unchiule, avem o problemă cu muzica…"
-- #3 "DJ Ursuz" — eski radyosuyla parti müziği kurmaya çalışır, torun görüntülü arayıp telefonu öğretir. Tüyo: yeni bir şeyi önce sakin bir anda dene. Kanca: Domnul Vasile: "Avem regulament!"
-- #4 "Regulamentul" — yönetici gürültü kuralı listesi getirir; Nea Ursuz pazarlık eder. Tüyo: komşuya önceden haber vermek her şeyi çözer. Kanca: saat 23:50, Nea Ursuz anahtarı içeride bırakıp kapıyı çekmiş: "Cheile!"
-- #5 "La mulți ani!" — gece yarısı herkes merdiven boşluğunda kutlar; Nea Ursuz'un şakası tutar. Haftanın kancası: 1 Ocak sabahı kapıda kocaman kar.
-- C1 "Carnețelul" (cumartesi)
+HAFTA 1 (25–31.12) "Revelionul din bloc" — 7 bölüm × 3 dk → bolumler/S1-H1.md (perde perde vuruş planı)
+Haftanın kurulum→ödemeleri: (a) Revelion blokta yapılacak (#1 kurulur → #7 ödenir); (b) yedek anahtar (#5 kurulur → #7);
+(c) Ioana gelemeyecek mi? (#1 kurulur → #7 sürpriz: kapıda) ; (d) Domnul Vasile'nin kuralları (#4 → #5 → #7 o da dans eder).
+- #1 "Crăciun în bloc" — Ioana (yurt dışında) gelemiyor; Nea Ursuz evde yalnız kalacak sanılır; komşular tek tek mutfağına
+  dolar (Lili, genç aile Mihai & Andreea, öğrenci Radu); sıcak sofra. Tüyo: bayramda komşunun kapısını çal. Kanca: Lili:
+  "Și Revelionul îl facem tot aici, în bloc!"
+- #2 "Liftul" — asansör bozuk, Revelion alışverişi 4. kata; her katta bir komşuyla mini sahne; liste unutulmuş. Tüyo: önce
+  liste. Kanca: "Tu aduci salata de boeuf!"
+- #3 "Salata de boeuf" — mutfak savaşı; Radu "internet tarifi"yle yardım eder; Lili kurtarır. Tüyo: önce hazırla, sonra karıştır.
+  Kanca: Luca: "Avem o problemă cu muzica!"
+- #4 "DJ Ursuz" — eski radyo vs Radu'nun hoparlörü; Ioana görüntülü öğretir; nesiller dansı. Tüyo: yeni şeyi acele etmeden öğren.
+  Kanca: Domnul Vasile: "Avem regulament!"
+- #5 "Regulamentul" — gürültü kuralı; Nea Ursuz kapı kapı dolaşıp herkesi davet eder; Lili yedek anahtar ister: "Eu nu uit
+  niciodată cheile!" Tüyo: komşularla önceden konuş. Kanca: Vasile: "Bine… dar doar până la unu!"
+- #6 "Repetiția" — merdiven boşluğunu süsleme (ışık zinciri, kâğıt süs), genç aile ve Cristina (evden çalışan) katılır,
+  prova kaosu. Tüyo: işi paylaşınca biter. Kanca: 31 Aralık sabahı Ioana'dan mesaj: "Bunicule, am o surpriză…"
+- #7 "Cheile" — 23:50 anahtar içeride kalır; Revelion merdivende; gece yarısı kapı açılır: Ioana gelmiş (yedek anahtar
+  Lili'de!). "La mulți ani!" Tüyo: yedek anahtar güvendiğin komşuda. Kanca: 1 Ocak sabahı kapıda kar duvarı.
 
-HAFTA 2 (4–8.01) "Zăpada" (Kar)
+HAFTA 2 (1–7.01) "Zăpada" (Kar) — 7 bölüm; aşağıdaki fikirler 3 dk perde yapısına göre genişletilir
 - #6 "Lopata" — kar küreme yarışı, Nea Ursuz eski kürekle. Tüyo: kar yağarken azar azar temizle, birikmesini bekleme.
 - #7 "Mașina din zăpadă" — komşunun arabası kar altında kaybolur (markasız). Kanca: "Cine a făcut omul de zăpadă cu căciula mea?"
 - #8 "Omul de zăpadă" — kasketinin peşinde dedektif Nea Ursuz.
 - #9 "Ciorba de iarnă" — Lili'yle ciorbă yarışması (smântână tartışması).
 - #10 "Pachetul de acasă" — köyden (ţară) gelen yemek paketi Luca'ya; Nea Ursuz kavanozları paylaştırır. Kanca: "Vine inspecția de la… nepoata mea!"
-- C2
 
-HAFTA 3 (11–15.01) "Nepoata vine în vizită" (yeğenin kızı yetişkin, 25'lerinde, şehir dışından — çocuk değil)
+HAFTA 3 (8–14.01) "Nepoata vine în vizită" (yeğenin kızı yetişkin, 25'lerinde, şehir dışından — çocuk değil)
 - #11–15: telefon/uygulama öğrenme komedisi, birlikte pazar alışverişi, Nea Ursuz'un "eski" yemeği vs. yeni moda yemek, veda. Ambalaj doğal anı: Luca'dan paket pizza (kutu kapalı).
-- C3
 
-HAFTA 4 (18–22.01) "Ședința de bloc" (Blok toplantısı)
+HAFTA 4 (15–21.01) "Ședința de bloc" (Blok toplantısı)
 - #16–20: Domnul Vasile toplantı yapar; asansör tamiri için oylama; Nea Ursuz "kampanya" yürütür; final: asansör çalışır… 1 gün. Sezon kancası: "Primăvara vine cu… surprize."
-- C4 "Carnețelul — ediția de sezon"
 
 ### SEZON 2 — "Primăvara pe scară" (25.01 → Mart): Dragobete (24.02), mărțișor (1.03), 8 Martie, bahar temizliği,
 balkon bahçesi, pazar (piață) sezonu açılışı.

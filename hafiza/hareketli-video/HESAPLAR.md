@@ -7,6 +7,30 @@ yeter; 5 hesap = yedek + yeniden çekim payı. Para HİÇBİR ZAMAN harcanmaz: e
 "satın al", ücretli plan penceresi çıkarsa o hesapta DUR, sıradakine geç. Kendi ücretsiz sınırının dışına çıkmaya
 çalışılmaz (yeni hesap açılmaz, sınır aşma denemesi yapılmaz).
 
+## GÜNLÜK İHTİYAÇ (patron 24.12.2026: "her gün 3 dk")
+Bölüm = 21 klip × 10 = 210 kredi + yeniden çekim payı ≈ 40 → günde ≈ 250 kredi = 5 hesabın tamamı. Hesap başına
+günde en fazla 4–5 klip (40–50 kredi). Bir hesabın kredisi bitince ona dokunulmaz, sıradakine geçilir.
+Gün içinde 21 klip tamamlanamazsa (hesap açık değil, ses yok, kredi yetmedi): çekilen iyi klipler saklanır, bölüm
+ertesi gün tamamlanıp yayınlanır (eksik bölüm ASLA yayınlanmaz; takvim kayar).
+
+## HESAP GÜVENLİĞİ — ÇOK TİTİZ (patron, 24.12.2026: "hesapta bozukluk olmaması için çok titiz ol")
+Amaç: hiçbir Google hesabı kısıtlanmasın, askıya alınmasın, şüpheli işaretlenmesin.
+1. Her hesap SADECE kendi ücretsiz günlük kredisini kullanır; sınır aşma, kredi "toplama", hile denemesi YOK.
+2. Hesaplar arasında gidip gelme yok: bir hesapta işini bitir (4–5 klip), sonra sıradakine geç. Günde en fazla 1 kez
+   hesap değiştir (hesap başına tek oturum bloğu).
+3. Hesap değiştirme SADECE avatar menüsünden, zaten AÇIK oturuma geçerek. Çıkış yapma (sign out) YOK, yeniden giriş YOK,
+   şifre/kod YOK, "hesap ekle" YOK. Oturumu kapalı hesap o gün atlanır, raporda tek satır.
+4. İnsan hızında çalış: üretimler arasında bekle (en az 20–30 sn), aynı anda birden fazla üretim başlatma, aynı promptu
+   art arda 3'ten fazla deneme, Flow'u yeniden yükleme döngüsüne sokma.
+5. Her hesapta TEK proje ("Nea Ursuz – <hesap>"); gereksiz proje/karakter açma yok, silme yok.
+6. Uyarı görürsen ANINDA o hesabı bırak: "olağandışı etkinlik", "doğrulama gerekli", "sınır aşıldı", "hesap kısıtlandı",
+   politika ihlali, CAPTCHA. Tıklama, doğrulama yapma; o hesabı 7 gün KULLANMA (HESAPLAR tablosuna "dinlenmede: <tarih>"),
+   raporun en üstüne ⚠️ yaz. Diğer hesaplarla devam et.
+7. İçerik politikası: Flow'un reddettiği bir prompt üst üste denenmez; 1 kez sadeleştir (ünlü/marka çağrışımı çıkar),
+   yine reddederse o sahne yönetmenle yeniden yazılır. Reddedilen içerik zorlanmaz (hesabı riske atar).
+8. Hesap ayarlarına (profil, ödeme, güvenlik, Google One, abonelik) ASLA girilmez.
+9. kredi-gunlugu.md'ye her hesap için: başta kredi, kullanılan, kalan, uyarı var/yok.
+
 ## Hesap sırası (üretim görevi bu sırayla dener)
 | # | Hesap | Not | Karakterler bu hesapta kayıtlı mı | Ses (Algenib/Achird) seçilebiliyor mu |
 |---|---|---|---|---|

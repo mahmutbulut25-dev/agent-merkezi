@@ -34,7 +34,7 @@ Her gün 6 masa sırayla çalışır. Bir masa geçmezse bölüm bir sonraki mas
   no logos, no brand names, all packaging plain and empty".
 - Kare kontrolü: Nea Ursuz'un yüzü/bıyığı/kasketi referansla aynı mı? Yazı/logo var mı? Değilse yeniden üret (en fazla 2).
 
-## 3. ÇEKİM MASASI (Veo)
+## 3. ÇEKİM MASASI (Veo) — 21 klip/gün; hesap başına 4–5 klip; HESAPLAR.md "HESAP GÜVENLİĞİ" harfiyen
 - HESAPLAR.md sırasıyla hesap seç; Veo 3.1 Lite · Kareler · 9:16 · x1 (10 kredi). Kredi defterine yaz.
 - Prompt: İngilizce sahne tarifi + tırnak içinde Romence replik + konuşanın adı + "Lips perfectly synced. Natural human
   pace, no fast motion. No text on screen, no logos." Konuşan karakter, hesabın o karakter kaydıyla (sesiyle) verilir.
@@ -51,12 +51,12 @@ Ret → agents/dizi-ekibi/EKIP.md "SORUN ÇÖZME MERDİVENİ" (6 basamak, kredi 
 yayınlanmaz; gün içinde bitmezse iyi klipler saklanır, ertesi gün kaldığı yerden devam edilir (dizi atlamaz), ⚠️ rapor.
 
 ## 5. KURGU MASASI
-- python3 araclar/hikaye_video.py --ses-profili k1.mp4 k2.mp4 k3.mp4 k4.mp4 → konuşma aralıklarını bul.
-- plan.json: 0'dan 32 sn'ye BOŞLUKSUZ aralıklar, altyazı = replik (≤ ~40 karakter), tüyo anında "📒 Sfatul lui Nea Ursuz: …".
-- python3 araclar/hikaye_video.py --klipler k1.mp4 k2.mp4 k3.mp4 k4.mp4 --plan plan.json --tema nea-ursuz \
+- python3 araclar/hikaye_video.py --ses-profili k01.mp4 … k21.mp4 → konuşma aralıklarını bul.
+- plan.json: 0'dan 168 sn'ye (21 klip) BOŞLUKSUZ aralıklar, altyazı = replik (≤ ~40 karakter), tüyo anında "📒 Sfatul lui Nea Ursuz: …".
+- python3 araclar/hikaye_video.py --klipler k01.mp4 … k21.mp4 --plan plan.json --tema nea-ursuz \
     --dizi-kart "Episodul următor:|<yarının başlığı>" --cikti nea-ursuz-<kod>.mp4
   (Faz A: --son-kart KULLANILMAZ; ekranda marka yerine "Nea Ursuz" etiketi çıkar. --tema nea-ursuz = dizinin sabit müziği.)
-- Çıktıdan 1, 5, 10, 15, 20, 25, 30, 34. sn karelerini al ve BAK (altyazı okunuyor mu, kesik var mı); ffprobe ile görüntü
+- Çıktıdan her 5 sn'de bir kare al (3 dk bölümde ~34 kare; kontak sayfası gibi ızgara yap) ve BAK (altyazı okunuyor mu, kesik var mı); ffprobe ile görüntü
   ve ses süresi eşit mi.
 
 ## 6. YAYIN MASASI
