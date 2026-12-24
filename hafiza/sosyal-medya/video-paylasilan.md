@@ -203,3 +203,4 @@
 | 2026-12-24 | ferroshop | ferroshop:https://ferroshop.ro/urun/ulei-parfumat-dorinta-10-ml:2026-12-24 | ✓ 1171062735850994 | ✓ 18198245569406580 |
 | 2026-12-24 | ferroshop | ferroshop:https://ferroshop.ro/urun/felicitari-cu-plic-cu-mesaje-din-litere-baloane-15-115-cm-4-modele-asortate-pachet-60-bucati:2026-12-24 | ✓ 4774892136170109 | ✓ 18373095658301641 |
 | 2026-12-24 | ambalajshop | https://youtube.com/shorts/K2C12uIBFiw | ✓ 2328755401243324 | ✓ 17971837941236774 |
+| 2026-12-24 | ambalajshop | https://youtube.com/shorts/dhSwL4O0X8c | ✓ 2508320013029781 | ✓ 18135676376483504 |
