@@ -150,7 +150,7 @@ Yeni karakter girerken: önce resmi (karakterler/), bu tabloya satır. Hiçbir k
 sevimli, herkesin bir haklı tarafı var.
 
 ## 4. BÖLÜM KALIBI — 3 DAKİKALIK BÖLÜM (patron 24.12.2026: "çok kısa, en az short için 3 dk olsun" · "her gün 3 dk")
-21 klip × 8 sn = 168 sn + 3 sn dizi kartı = ~171 sn (YouTube Shorts sınırı 180 sn; araç 179 sn'yi aşınca durdurur).
+22 klip × 8 sn = 176 sn + 3 sn dizi kartı = 179 sn ≈ 3 dk (patron 24.12 21:16: "en az 3 dk olması lazım"; YouTube Shorts üst sınırı 180 sn, araç 179 sn'yi aşınca durdurur → 22 klip = tam sınır). Ek klip: sahne arası nefes/B-roll (blok avlusu, merdivende komşular, servis önü) veya bir tepki planı; replikli olması şart değil.
 3 dakikada izleyiciyi tutmak için yapı 4 perde + her ~30 sn'de bir "yeniden kanca":
 | Klip | Zaman | Perde | İçerik |
 |---|---|---|---|
@@ -161,14 +161,14 @@ sevimli, herkesin bir haklı tarafı var.
 | 12–17 | 88–136 | 2b — TIRMANMA | Herkes işe karışır, en komik dağınıklık; 112. sn'de 3. yeniden kanca; en kötü an (hedef kaybolacak gibi). |
 | 18–20 | 136–160 | 3. PERDE — ÇÖZÜM | Birlikte çözerler; sıcak an; Nea Ursuz tüyoyu carnețel'e yazar, "Nea Ursuz a zis!" |
 | 21 | 160–168 | YARININ KANCASI | Kapı/telefon/haber: yarının sorusu. |
-| kart | 168–171 | DİZİ KARTI | "Nea Ursuz · Episodul următor: <başlık>" |
+| kart | 176–179 | DİZİ KARTI | "Nea Ursuz · Episodul următor: <başlık>" |
 Kurallar: her bölümde 1–2 adet 4 sn'lik sessiz ORTAM ARA PLANI (B-roll: kar, sokak kedisi, alet, kahve fincanı — YONETMEN-NOTLARI referans); her klipte tek ana eylem + tek kamera hareketi, ≤ 2 kısa replik; aynı mekânda en fazla 3 klip art arda (sonra
 mekân/plan değişir); bölümde en az 2 mekân; en az 3 karakter. Altyazı = Romence replik (≤ ~40 karakter).
 Tüyo anında: "📒 Sfatul lui Nea Ursuz: …". Romence: araclar/ro_kalite.py --lt.
 TÜYO KURALI: genel, doğru, zararsız gündelik bilgi. Sağlık/ilaç/elektrik/gaz/finans/hukuk tavsiyesi YOK. Ürün iddiası YOK.
 
 ## 5. YAYIN DÜZENİ — her gün 1 bölüm (3 dk)
-- Her gün (7/7) 1 bölüm, ~171 sn, Shorts/Reels/TikTok. Hafta = 7 bölümlük 1 hikâye yayı; 7. bölüm yayı kapatır,
+- Her gün (7/7) 1 bölüm, 179 sn (≈3 dk), Shorts/Reels/TikTok. Hafta = 7 bölümlük 1 hikâye yayı; 7. bölüm yayı kapatır,
   haftanın büyük kancasını atar.
 - PAZAR UZUN VİDEO — haftanın bütün bölümleri tek videoda (patron 24.12.2026: "bunu biz 8 dk yapalım" · "bölümleri toplar
   uzun video yapabiliriz"): her pazar o haftanın 7 bölümü (~2:50 × 7 ≈ 20 dk) arka arkaya tek uzun video. Bölümler arası

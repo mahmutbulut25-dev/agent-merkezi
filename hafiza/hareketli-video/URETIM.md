@@ -56,7 +56,7 @@ yayınlanmaz; gün içinde bitmezse iyi klipler saklanır, ertesi gün kaldığ�
 
 ## 5. KURGU MASASI
 - python3 araclar/hikaye_video.py --ses-profili k01.mp4 … k21.mp4 → konuşma aralıklarını bul.
-- plan.json: 0'dan 168 sn'ye (21 klip) BOŞLUKSUZ aralıklar, altyazı = replik (≤ ~40 karakter), tüyo anında "📒 Sfatul lui Nea Ursuz: …".
+- plan.json: 0'dan 176 sn'ye (22 klip; 24.12 21:16 patron: en az 3 dk) BOŞLUKSUZ aralıklar, altyazı = replik (≤ ~40 karakter), tüyo anında "📒 Sfatul lui Nea Ursuz: …".
 - python3 araclar/hikaye_video.py --klipler k01.mp4 … k21.mp4 --plan plan.json --tema nea-ursuz \
     --dizi-kart "Episodul următor:|<yarının başlığı>" --cikti nea-ursuz-<kod>.mp4
   (Faz A: --son-kart KULLANILMAZ; ekranda marka yerine "Nea Ursuz" etiketi çıkar. --tema nea-ursuz = dizinin sabit müziği.)
