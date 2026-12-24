@@ -55,3 +55,5 @@ paylasilanlar.md: | tarih | grup | ürün | fiyat yazıldı mı | durum (yayınd
   değilse o görsel kullanılmaz (yanlış fiyat paylaşılmaz) — o gün sadece fiyatı tutan görsel + hesaplayıcı (görselde fiyat yok) paylaşılır.
 - (23.12) Gönderiden ~10 dk sonra /my_posted_content, /my_pending_content ve /my_removed_content kontrol et: kaldırılan gönderi akışta görünmeye devam edebilir.
 - (23.12) Yerel PNG görsel: /mnt/user-data/outputs/ altına kopyala, diyalogdaki input[type=file]'ı find ile bul, file_upload ile ekle (çalıştı).
+- (24.12) Fiyatı güncel feed'i tutan sayfa görselleri: Pungă Kraft Natur cu mâner plat (105,70 lei, 1024×1536) ve Suport 2 pahare (48,21 lei). Diğer ızgara görselleri eski fiyatlı. Görsel ızgarası ambalajshop.ro/photos_by; fotoğraf görüntüleyicide ArrowRight sonraki görsele geçer.
+- (24.12) Uzun bekleme sırasında Chrome sekme grubu kapanabiliyor: tabs_context_mcp(createIfEmpty) ile yeni sekme al (sessionStorage görselleri kaybolur — önce gönderilecek görselleri kullan).
