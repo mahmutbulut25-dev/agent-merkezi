@@ -1,1 +1,33 @@
-{"_durum": "İŞLENDİ 2026-12-23: taslak bırakıldı (etiket yazıları görselde bozuluyor). Tekrar işleme."}
+{
+  "gorsel_istemi": "Create a vertical 4:5 promotional social media ad for emmar.ro. Use the FIRST image only as the brand style reference (logo exactly as shown, colors, typography, ad style). The SECOND image is the real product photo: keep the stainless steel linear shower drain EXACTLY as it is (same shape, grate pattern, colour, siphon and legs as visible); do not redraw or restyle it. Layout: thin blue frame around the whole ad; logo top-left; a blue ribbon with 'Instalații sanitare' and below it a large bold title 'Rigola din inox' with a smaller line 'Stylish 700x70'; the drain as the large hero against a softly blurred bathroom renovation background; in the bottom-right corner a rounded-square inset photo with a thin blue border showing the same drain installed level in a tiled shower floor (no text, no people); a bold promotional price badge reading 'Doar' '313,99 RON' 'TVA inclus'; a row of three small icons with short texts 'Scurgere 35 l/min', 'Picioarele sunt reglabile', 'Facturare pentru firme'; a blue pill button 'Comandă Acum' 'pe emmar.ro'. Use exactly these Romanian texts with correct diacritics and nothing else.",
+  "baslik": "Emmar · Paslanmaz duş kanalı 700x70",
+  "ozet": "Banyo tadilatı yapan ustalar için 'nasıl seçilir' açısı; etiketsiz ürün olduğu için görselde bozulma riski düşük. Kaynak: https://emmar.ro/produs/rigola-din-inox-stylish-700x70-3958",
+  "icerik": "📝 PAYLAȘIM (RO)\n🚿 Alegi o rigolă de duș? Verifică întâi lungimea și racordul.\nRigola din inox Stylish 700x70, din seria cu dimensiuni între 400 mm și 900 mm. Evacuare orizontală Ø40, cu adaptor Ø40/Ø50 pentru conectare la scurgere.\n✅ Capacitate de drenaj 35 l/min\n✅ Picioarele sunt reglabile pe înălțime\n✅ Sistem cu bile contra mirosului\n✅ 313,99 RON, TVA inclus\n🛒 Comandă pe Emmar.ro, link în bio.\nSalvează postarea pentru următoarea renovare.\n#instalatii #sanitare #renovare #meserias #bricolaj\n\n🇹🇷 ÇEVİRİ\nDuş kanalı mı seçiyorsun? Önce uzunluğu ve bağlantıyı kontrol et. Paslanmaz Stylish 700x70; seride 400–900 mm ölçüler var. Yatay tahliye Ø40, gidere bağlantı için Ø40/Ø50 adaptör. 35 l/dk drenaj, yüksekliği ayarlanan ayaklar, kokuya karşı bilyalı sistem, 313,99 RON KDV dahil. Emmar.ro'dan sipariş ver. Sonraki tadilat için kaydet.\n\n📋 ÜRÜN BİLGİSİ (TR)\nDuş süzgeç kanalı, paslanmaz çelik gövde ve kapak, 700x70. 35 l/dk, yatay çıkış Ø40, adaptör Ø40/Ø50, ayarlı ayak, su yalıtım membranı, kapak sökme kancası. Kurulum yüksekliği: doğrulanamadı.\n\n🎨 GÖRSEL: çerçeveli reklam, köşede duş zeminine monte hali.\n\n🔍 GÖRSEL YAZILARI\nInstalații sanitare = Sıhhi tesisat · Rigola din inox Stylish 700x70 = paslanmaz duş kanalı · Doar 313,99 RON, TVA inclus · Scurgere 35 l/min = dakikada 35 l tahliye · Picioarele sunt reglabile = ayaklar ayarlanır · Facturare pentru firme = firmalara fatura · Comandă Acum pe emmar.ro\n\n🖼 Referans: https://emmar.ro/medya/tenants/4/magazalar/5/urunler/3958_IMG_0941_5b912f4c0ea48.webp",
+  "foto_url": "https://agent-merkezi-kapi.novapakro.workers.dev/gorsel/aac997709f4f9cd06bd9e3101fbb2c62.jpg",
+  "eylem": {
+    "tur": "meta_paylas",
+    "marka": "emmar",
+    "platformlar": [
+      "facebook",
+      "instagram"
+    ],
+    "metin": "🚿 Alegi o rigolă de duș? Verifică întâi lungimea și racordul.\nRigola din inox Stylish 700x70, din seria cu dimensiuni între 400 mm și 900 mm. Evacuare orizontală Ø40, cu adaptor Ø40/Ø50 pentru conectare la scurgere.\n✅ Capacitate de drenaj 35 l/min\n✅ Picioarele sunt reglabile pe înălțime\n✅ Sistem cu bile contra mirosului\n✅ 313,99 RON, TVA inclus\n🛒 Comandă pe Emmar.ro, link în bio.\nSalvează postarea pentru următoarea renovare.\n#instalatii #sanitare #renovare #meserias #bricolaj",
+    "foto_url": "https://agent-merkezi-kapi.novapakro.workers.dev/gorsel/aac997709f4f9cd06bd9e3101fbb2c62.jpg",
+    "urun_link": "https://emmar.ro/produs/rigola-din-inox-stylish-700x70-3958",
+    "gorsel_yazilari": [
+      "Instalații sanitare",
+      "Rigola din inox",
+      "Stylish 700x70",
+      "Doar",
+      "313,99 RON",
+      "TVA inclus",
+      "Scurgere 35 l/min",
+      "Picioarele sunt reglabile",
+      "Facturare pentru firme",
+      "Comandă Acum",
+      "pe emmar.ro"
+    ],
+    "urun_foto": "https://emmar.ro/medya/tenants/4/magazalar/5/urunler/3958_IMG_0941_5b912f4c0ea48.webp"
+  },
+  "_neden": "görsel [emmar]: süre=155sn deneme=2 gecti=False atlandi=None sorunlar=['Ana üründe ızgaranın sol ucundaki kazıma logo ve yazı gerçek fotoğraftakiyle aynı değil: amblem yuvarlak ve farklı şekilde, yanındaki küçük yazı bozuk ve uydurma harfler gibi görünüyor']"
+}

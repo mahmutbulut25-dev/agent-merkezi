@@ -1,0 +1,24 @@
+{
+  "zaman": "2026-12-24 08:56",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 87,
+  "rapor": "Bugün 3 taslak hazır, her markaya bir tane. Otomatik kontrolden ve görsel denetiminden geçenler Facebook ve Instagram'da yayınlanacak.\n\n🥡 AmbalajShop: düz saplı natur kraft kağıt poşet, 250'lik set, 105,70 RON'dan başlayan fiyatla (ürün vitrini)\n🚿 Emmar: paslanmaz duş kanalı 700x70, 313,99 RON (\"nasıl seçilir\" açısı)\n🎉 Ferroshop: kalp piñata 36 cm, 69,99 RON (parti fikri)\n\nÜrün bilgileri sadece katalog verisinden alındı. Canlı sitelere dokunmama kuralı gereği ürün sayfaları ayrıca açılmadı.\n\nDüzeltme klasöründeki iki eski kayıt dünden işlenmiş durumdaydı; yeni bir işlem gerekmedi.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Kraft kağıt poşet, düz saplı → ambalajshop: Facebook ✓ (gönderi 721940204339192_122193939224974055), Instagram ✓ (gönderi 18219712714368140)",
+    "Ferroshop · Kalp piñata, 36 cm → ferroshop: Facebook ✓ (gönderi 1381610295044464_122122035423541729), Instagram ✓ (gönderi 18649390360010947)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=176sn deneme=2 gecti=True atlandi=None sorunlar=[]",
+    "görsel [emmar]: süre=155sn deneme=2 gecti=False atlandi=None sorunlar=['Ana üründe ızgaranın sol ucundaki kazıma logo ve yazı gerçek fotoğraftakiyle aynı değil: amblem yuvarlak ve farklı şekilde, yanındaki küçük yazı bozuk ve uydurma harfler gibi görünüyor']",
+    "Emmar · Paslanmaz duş kanalı 700x70 → patrona sorulmadı, duzeltilecek/ klasörüne kondu",
+    "görsel [ferroshop]: süre=145sn deneme=2 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
