@@ -5,6 +5,18 @@ Dizinin yönetmeni Claude'dur (patronla konuşan oturum). Bu dosya yönetmenin b
 Yönetmen alt ajanı bu dosyaya göre karar verir. Yönetmen her bölümü yayından sonra izler, notunu buraya "## Bölüm notları"
 altına yazar; sonraki bölümler bu notlara uyar.
 
+## GÖRSEL STİL v2 — YÖNETMEN KARARI (24.12 18:25) — ICERIK-HARITASI §2
+Gerçek dünya + gerçek insanlar; sadece Nea Ursuz ve Luca stilize CG. Uygulama:
+1. HAZIRLIK'ta önce STİL TESTİ (0 kredi, Nano Banana): photoreal 4. kat sahanlığı + Nea Ursuz (stilize) + gerçekçi Tanti Lili
+   aynı karede. Kontrol: Nea Ursuz "yapıştırılmış" gibi değil, aynı ışıkta ve gölgede mi? Lili gerçek ve doğal mı, ünlü birine
+   benziyor mu? Yönetmen alt ajanı onaylamadan bölüm çekilmez. Onaylanan kare = mekanlar/sahanlik-4-gercek.png.
+2. Her gerçek karakter için TEK yüz referansı (karakterler/<ad>-gercek.png); kıyafet sabit; her karede bu resim malzeme olarak.
+3. Gerçek insanlarda parmak/yüz bozulması daha çok göze batar → FİZİK VE ANATOMİ kuralı iki kat sıkı; yakın planda eller
+   kadraj dışında tutulabilir.
+4. Gerçek insan sahnelerinde "photorealistic fictional person, not resembling any real or famous person" ŞART.
+5. S1B01 için 24.12 akşamı stil v1 (çizgi) ile çekilmiş klipler KULLANILMAZ; S1B01 25.12'de stil v2 ile baştan çekilir
+   (kredi-gunlugu'ndaki o akşamki "YARIM" satırı geçersizdir).
+
 ## Hikâye omurgası (her bölüm bu 5 soruya EVET demeli, yoksa çekilmez)
 1. Nea Ursuz'un bu bölümde NE İSTEDİĞİ ilk 5 sn'de belli mi? (asansörle çıkmak, salatayı yetiştirmek, müzik bulmak…)
 2. Önünde somut, görünür bir ENGEL var mı? (bozuk asansör, dağ gibi patates, sadece haber çeken radyo…)

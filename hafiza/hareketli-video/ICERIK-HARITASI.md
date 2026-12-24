@@ -30,11 +30,22 @@ Patron kararları (24.12.2026, sırayla):
 
 ## 1. DÜNYA (değişmez)
 Bükreş'te sıradan bir mahalle (cartier): 4 katlı eski bir blok, önünde bank ve ağaç, köşede küçük bir pazar,
-blokun altında yeğen Luca'nın küçük pizzacısı. %70 gerçekçi, %30 karikatür; sıcak, doğal ışık; mevsim gerçek
+blokun altında yeğen Luca'nın küçük pizzacısı. FOTOGERÇEKÇİ ortam (GÖRSEL STİL v2, aşağıda); sıcak, doğal ışık; mevsim gerçek
 takvime uyar (kışta kar/soğuk, yazın sıcak). Tabelalarda, kıyafetlerde, kutularda YAZI ve LOGO YOK; marka araba,
 marka ürün, gerçek kişi, gerçek dükkân yok.
 
 ## 2. KARAKTERLER
+GÖRSEL STİL v2 (patron, 24.12.2026 18:18: "yan karakterler gerçek insan görseli olsun. ortamların görselleri de gerçek olsun ...
+sadece Nea ve yanındaki yeğeni pizzacı olan karikatürize olabilir. ama diğerleri gerçeğe yakın olsun") — S1B01'den itibaren:
+- ORTAM: fotogerçekçi (gerçek bir Bükreş bloğu, gerçek ışık, gerçek dokular) — "photorealistic live-action look".
+- NEA URSUZ + LUCA: aynı stilize 3D karakterler (yüz, bıyık, kasket, ses DEĞİŞMEZ), ama gerçek dünyaya oturtulmuş:
+  gerçek ışık, gölge, yansıma, kumaş dokusu — "stylized CG character integrated into a live-action photographic scene,
+  matching real lighting and shadows" (Paddington / Roger Rabbit tarzı karışık çekim).
+- DİĞER HERKES (Tanti Lili, Ioana, Mihai, Andreea, Radu, Cristina, Domnul Vasile, Andrei): gerçeğe yakın, KURGUSAL insanlar
+  — "photorealistic fictional person, not resembling any real or famous person". Gerçek bir kişiye/ünlüye benzeyen yüz
+  YASAK; yüz referans resmi karakterler/<ad>-gercek.png ile sabitlenir ve bir daha değişmez.
+- Yayında "Değiştirilmiş veya yapay içerik" = EVET (YouTube), TikTok AI etiketi AÇIK (zaten öyle).
+
 
 NEA URSUZ — başrol. GÖRÜNÜM VE SES ASLA DEĞİŞMEZ (Flow: matiskutu → "Nea Ursuz"; ses "Algenib" + kayıtlı ses tarifi;
 referans resim: karakterler/nea-ursuz.png).
@@ -49,7 +60,7 @@ referans resim: karakterler/nea-ursuz.png).
   ("Închide geamul, trage curentul!").
 - Kıyafet: kışın kasket + yelek + kalın hırka; yazın kasket + kısa kollu gömlek; pizzacıda önlük. Yüz/bıyık/ses sabit.
 
-TANTI LILI — kapı komşusu (palier vecina), 60'larında, enerjik, her şeyi bilen, sıcak. Nea Ursuz'la tatlı atışma
+TANTI LILI — kapı komşusu (palier vecina), 60'larında, enerjik, her şeyi bilen, sıcak. Stil v2'de GERÇEK İNSAN; pilottaki görünüşüyle aynı kimlik: kısa gri saç, gözlük, bordo örgü hırka, önlük. Nea Ursuz'la tatlı atışma
 (romantik DEĞİL; mahalle dostluğu). Sarmale'si meşhur. İlk bölümde resmi üretilip karakterler/tanti-lili.png olur.
 
 LUCA — 35, Nea Ursuz'un yeğeni, blokun altındaki pizzacının ustası. Sakin, sabırlı, mantığın sesi.

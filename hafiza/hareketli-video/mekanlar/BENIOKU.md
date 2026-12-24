@@ -14,7 +14,7 @@ karesi seçilip buraya konur; sonraki bütün bölümlerde o mekânın her kares
 Yeni mekân: önce kare üretilir, onaylanır, bu tabloya eklenir.
 
 ## Görsel dil (her klipte aynı)
-- Stil: sıcak sinematik 3D animasyon, %70 gerçekçi %30 karikatür, dikey 9:16.
+- Stil v2 (S1B01+): FOTOGERÇEKÇİ mekân (gerçek film çekimi görünümü); Nea Ursuz ve Luca stilize CG karakter olarak gerçek ışıkla sahneye oturur; diğer herkes gerçekçi kurgusal insan. Dikey 9:16. Mekân referans resimleri stil v2 ile YENİDEN üretilir (*-gercek.png); pilot (v1) resimleri arşivdir.
 - Lens hissi 35–50 mm; yakın planlarda sığ alan derinliği. Kamera göz hizasında; komik tepki planlarında hafif alt açı YOK, düz.
 - Kamera hareketleri yavaş ve tek: yavaş dolly-in, yavaş pan, el kamerası değil. Hızlı kesme/zoom yok.
 - Renk: iç mekân sıcak (amber), pencere/koridor ışığı soğuk mavi; gece sahnelerinde sıcak ampul + mavi pencere.
