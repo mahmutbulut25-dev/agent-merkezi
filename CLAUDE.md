@@ -56,6 +56,10 @@ Seviyen istemde yazar. Seviyenin üstünde iş yapmaya çalışma.
   gösterilmez; ürün boş, temiz ve net görünür. Hikâye videosu şablonu: `hafiza/hikaye-video/SABLON.md`.
   Günlük hareketli dizi "Nea Ursuz" (24.12.2026): `hafiza/hareketli-video/` — reklamsız gündelik Romen hayatı (Faz A).
 
+- DİN VE SOSYAL TABAKA YOK (patron, 24.12.2026: "kesinlikle din ve sosyal tabakanın tepkisini çekecek konu olmasın.
+  kesin kuralım."): hiçbir içerikte (video, dizi, paylaşım, blog) dini konu/sembol/ritüel/şaka ve zengin–fakir,
+  köylü–şehirli, meslek, gelir, aksan, müzik zevki üzerinden karşılaştırma veya alay olmaz. Bayram selamı serbest.
+
 - GERÇEK KİŞİLERLE TEMAS YOK (patron, 19.12.2026: "canlı insanlara bulaşmadan", "gazetecilere yani gerçek insanlara mesaj veya
   email gönderme"): gazeteci, blog sahibi, firma veya kullanıcıya DM/e-posta/bağlantı isteği/yorum cevabı gönderilmez. Sadece kendi
   hesaplarımızda yayın, form/kayıt (patron onayıyla) yapılır.

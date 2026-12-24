@@ -55,8 +55,9 @@ Ret sebebi: hedef/engel yok, kanca zayıf, plan tekdüze, süreklilik hatası, �
 Soru: "Bükreş'te bir blokta yaşayan sıradan bir Romen bunu izleyince 'aynen bizim blok, aynen benim dayım' der mi?"
 - Gerçeklik: durum Romanya'da gerçekten yaşanıyor mu (gelenek, takvim, ev hayatı, nesiller arası ilişki)?
 - Mizah türü: Romen mizahının sevdiği öz-ironi, sıcak takılma, absürt gündelik durum; aşağılama ve kalıp yargı YOK.
+- VETO: ICERIK-HARITASI §3 "KESİN KURAL — DİN VE SOSYAL TABAKA" ihlali görürse bölüm ÇEKİLMEZ (tartışmasız).
 - Hassasiyet: ICERIK-HARITASI §3 KAÇIN listesi (siyaset, din alayı, etnik/bölgesel şaka, alkol, para şikâyeti,
-  çocuk, hastalık). Gelenekler (Crăciun, Revelion, Bobotează, Paște, mărțișor) saygıyla ve sıcak.
+  çocuk, hastalık). Bayramlar sadece aile/komşuluk sıcaklığı olarak; dini öğe, ritüel, kilise YOK.
 - Kapsayıcılık: kadın karakterler akıllı ve etkin; yaşlılar alay konusu değil, sevilen; gençler saygılı.
 - Türk kültürüne ait görünen mekân/yemek/hitap yok.
 - Haftalık: yorumları (sadece OKUR, cevap yazmaz) ve olcum.md'yi okuyup "izleyici neye güldü/neye kızdı" notu yazar.

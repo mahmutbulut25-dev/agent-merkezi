@@ -65,11 +65,17 @@ kullanılmaz. Gerçek bir ünlüye/çizgi film karakterine benzeyen tasarım kul
 characters" yaz).
 
 ## 3. KÜLTÜR PUSULASI — "bizden biri" hissi
+KESİN KURAL — DİN VE SOSYAL TABAKA (patron, 24.12.2026: "kesinlikle din ve sosyal tabakanın tepkisini çekecek konu olmasın. kesin kuralım."):
+- DİN: dini konu, sembol, ritüel, din adamı, kilise/ibadet sahnesi, dua, dini tartışma veya şaka ASLA. Bayramlar sadece
+  aile/komşuluk sıcaklığı olarak geçer (selamlaşma "Crăciun fericit!", "La mulți ani!", aile yemeği, hediye); dini öğe yok.
+- SOSYAL TABAKA: zengin–fakir, köylü–şehirli, eğitimli–eğitimsiz, meslek, gelir, yaşanan semt, müzik zevki (ör. manele),
+  aksan/şive üzerinden hiçbir karşılaştırma, aşağılama, gülme konusu ASLA. Yoksulluk, borç, işsizlik konu edilmez.
+- Şüpheli her konu ÇEKİLMEZ: Toplum Bilimci bu kuralı veto yetkisiyle uygular; emin olunamayan sahne çıkarılır.
 KULLAN (tanıdık, sevilen Romen gündelik hayatı): blok hayatı ve komşuluk · bozuk asansör · cereyan korkusu ·
 pazar günü sarmale/ciorbă (ve "smântână mı?" tartışması) · pazarda (piață) sebze-meyve seçmek, pazarlık ·
 kışlık turşu/zacuscă kavanozları · "pachetul de acasă" (anneden/bunicadan gelen yemek paketi) · telefonda torunla
 görüntülü konuşma · maç akşamı · tramvay/otobüs · kar küreme · yaz sıcağında balkon · mici ve grătar (1 Mai) ·
-mărțișor (1 Mart), Dragobete, 8 Martie çiçekleri · deniz (mare) ve dağ (munte) tatili hazırlığı · okul açılışı ·
+mărțișor (1 Mart), Dragobete, 8 Martie çiçekleri (halk/aile gelenekleri; dini öğe yok) · deniz (mare) ve dağ (munte) tatili hazırlığı · okul açılışı ·
 blok toplantısı.
 KAÇIN: siyaset, din şakası (gelenekler sadece sıcak ve saygılı), etnik/bölgesel şaka ve kalıp yargı (Olteni,
 Moldoveni, Romi vb. ASLA), alkol vurgusu, para/ekonomi şikâyeti, gerçek kişi/ünlü/dükkân/marka, aşağılayıcı mizah,
@@ -163,7 +169,7 @@ HAFTA 4 (18–22.01) "Ședința de bloc" (Blok toplantısı)
 
 ### SEZON 2 — "Primăvara pe scară" (25.01 → Mart): Dragobete (24.02), mărțișor (1.03), 8 Martie, bahar temizliği,
 balkon bahçesi, pazar (piață) sezonu açılışı.
-### SEZON 3 — "Paștele și grătarul" (Nisan–Mayıs): Paşte hazırlığı (saygılı, gelenek), 1 Mai mici, park pikniği.
+### SEZON 3 — "Primăvara la grătar" (Nisan–Mayıs): bahar temizliği, 1 Mai mici/grătar, park pikniği, balkon bahçesi (dini bayram konusu YOK).
 ### SEZON 4 — "Vara la mare / la munte" (Haziran–Ağustos).
 Her sezonun tam bölüm listesi, sezon bitmeden 2 hafta önce bu dosyaya yazılır.
 
