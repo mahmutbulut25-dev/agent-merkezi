@@ -73,7 +73,7 @@ yayınlanmaz; gün içinde bitmezse iyi klipler saklanır, ertesi gün kaldığ�
 ## 7. ÖLÇÜM MASASI (pazar)
 ICERIK-HARITASI.md §7. olcum.md'ye yaz; en çok/en az izlenen bölümün nedeni tek satır.
 
-## 8. PAZAR FİLMİ (4–5 dk)
+## 8. PAZAR UZUN FİLMİ (8 dk — ICERIK-HARITASI §5; bu bölümdeki 4–5 dk ifadeleri 8 dk olarak okunur)
 Haftanın 5 bölümünün ham klipleri (dizi kartları hariç) + Senaristin yazdığı 6–8 yeni klip (giriş "Săptămâna asta în
 bloc…", bölümler arası bağlantılar, uzatılmış final) → python3 araclar/hikaye_video.py --klipler <hepsi sırayla>
 --plan film-plan.json --tema nea-ursuz --dizi-kart "Săptămâna viitoare:|<yay adı>". (Okuyucu kareleri sırayla okur;
