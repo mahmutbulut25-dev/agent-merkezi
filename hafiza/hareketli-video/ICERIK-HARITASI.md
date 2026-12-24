@@ -33,7 +33,7 @@ Patron kararları (24.12.2026, sırayla):
 ## fiyat verir, yardımcısı saf ... işi bozar ucuz fiyat verir. örnek: usta burada senin dediğin kadar arıza yok, bir ufak
 ## tamiratla hallolur gibi" · 18:23: "usta yeğenine bazen araba geldiğinde işte geliyor kira parası gibi sanayici takılmaları yapar")
 - "SERVICE-UL LUI NEA URSUZ": Bükreş'in kenarında bir sanayi bölgesinde (zona industrială) küçük, eski ama düzenli bir oto
-  tamirhanesi. Lift, alet duvarı, eski radyo, çay ocağı, kışın soba. TABELA YAZISIZ. Yan kapıda Luca'nın küçük pizzacısı
+  tamirhanesi. Lift, alet duvarı, eski radyo, çay ocağı, kışın soba. Tabela: BİZİM UYDURDUĞUMUZ "SERVICE AUTO NEA URSUZ" (mekanlar/TABELALAR). Yan kapıda Luca'nın küçük pizzacısı
   (öğle yemeğini sanayiye o getirir — kapalı, yazısız kutular).
 - İKİ DÜNYA: gündüz SERVİS (iş komedisi, her bölüm yeni müşteri = yeni kitle katmanı), akşam BLOK (ev, Tanti Lili, komşular,
   Revelion gibi uzun hikâye ipleri). Haftanın büyük yayı ikisini birbirine bağlar.
@@ -50,14 +50,17 @@ Patron kararları (24.12.2026, sırayla):
   Fiyatlar RAKAMSIZ şakadır ("costă cât o cafea", "mult… foarte mult") — gerçek fiyat, ekonomi şikâyeti yok.
 - HİKÂYE BANKASI: hafiza/hareketli-video/HIKAYE-BANKASI.md — her servis bölümü bankadan bir "müşterinin günü" alır; banka ChatGPT fikirleriyle çoğaltılır (süzülerek). Her bölüm kendi içinde TAM konu.
 - ARABALAR: markasız, logosuz, plakasız/okunamaz plaka; tanınır marka tasarımı (ör. belirgin bir yerli model) YOK —
-  "generic unbranded old car".
+  "generic unbranded old car". ARABA ŞAKALARI SERBEST (patron 24.12: "arabalar üzerinden dalga olabilir"): şaka ARABANIN
+  KENDİSİNDEN gelir — kurgusal arabaların huyları (öksüren motor, kendi kendine açılan bagaj, "eski dost" gibi konuşulan kasa,
+  her kasiste çalan korna, isim takılan arabalar: "Bătrâna", "Rachetă"). Gerçek bir marka/model ADI veya tanınır tasarımı
+  üzerinden şaka YOK; araba sahibinin parası/statüsü üzerinden alay YOK (sosyal tabaka kuralı).
 - TÜYO (servis bölümlerinde): genel, doğru, zararsız araç bakımı bilgisi (kışın lastik basıncını kontrol et, cam suyunu
   antifrizli doldur, garip bir ses duyunca ustaya göster…). Güvenliği riske atacak "kendin yap" tamiri ÖNERİLMEZ.
 
 ## 1. DÜNYA (değişmez)
 Bükreş'te sıradan bir mahalle (cartier): 4 katlı eski bir blok, önünde bank ve ağaç, köşede küçük bir pazar,
 blokun altında yeğen Luca'nın küçük pizzacısı. FOTOGERÇEKÇİ ortam (GÖRSEL STİL v2, aşağıda); sıcak, doğal ışık; mevsim gerçek
-takvime uyar (kışta kar/soğuk, yazın sıcak). Tabelalarda, kıyafetlerde, kutularda YAZI ve LOGO YOK; marka araba,
+takvime uyar (kışta kar/soğuk, yazın sıcak). Tabelalar SADECE bizim uydurduğumuz kurgusal adlar (mekanlar/BENIOKU.md → TABELALAR; patron 24.12: "tabelaları biz uyduracağız ... her şey hayal ürünü olacak"); gerçek firma/marka adı, gerçek logo YOK; kıyafetlerde ve kutularda yazı/logo YOK; marka araba,
 marka ürün, gerçek kişi, gerçek dükkân yok.
 
 ## 2. KARAKTERLER

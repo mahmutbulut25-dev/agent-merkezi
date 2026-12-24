@@ -11,7 +11,7 @@ karesi seçilip buraya konur; sonraki bütün bölümlerde o mekânın her kares
 | Nea Ursuz'un mutfağı | mutfak-ursuz.png | küçük, 80'ler dolapları (krem), pencerede saksı, masada çiçekli muşamba, duvarda eski radyo rafı |
 | Luca'nın pizzacısı (blokun altı) | pizzeria-luca.png | taş fırın arkada, ahşap tezgâh, arka rafta düz/yazısız kutular, sıcak sarı ışık, tabela YAZISIZ |
 | SERVICE-UL LUI NEA URSUZ (sanayi) | service-auto-gercek.png | eski ama düzenli küçük tamirhane: tek araç lifti, arka duvarda alet panosu, köşede eski radyo ve çay ocağı, kışın küçük soba, sürgülü garaj kapısı; tabela/afiş/marka YOK; dışarıda sanayi sokağı (gri, karlı) |
-| Luca'nın pizzacısı (servisin yanı) | pizzeria-luca-gercek.png | küçük, taş fırın, tezgâh, düz yazısız kutular; tabela YAZISIZ |
+| Luca'nın pizzacısı (servisin yanı) | pizzeria-luca-gercek.png | küçük, taş fırın, tezgâh, düz yazısız kutular; tabela: "PIZZERIA LA LUCA" (TABELALAR) |
 | Blokun önü | blok-onu.png | 4 katlı eski blok, önünde bank ve bir ağaç, kışın kar |
 Yeni mekân: önce kare üretilir, onaylanır, bu tabloya eklenir.
 
@@ -21,3 +21,21 @@ Yeni mekân: önce kare üretilir, onaylanır, bu tabloya eklenir.
 - Kamera hareketleri yavaş ve tek: yavaş dolly-in, yavaş pan, el kamerası değil. Hızlı kesme/zoom yok.
 - Renk: iç mekân sıcak (amber), pencere/koridor ışığı soğuk mavi; gece sahnelerinde sıcak ampul + mavi pencere.
 - Ekran yönü: Nea Ursuz çoğunlukla KADRAJIN SOLUNDA, karşısındaki kişi SAĞDA (180° kuralı). Değişirse yönetmen yazar.
+
+## TABELALAR — hepsi kurgusal, bizim (patron, 24.12.2026: "burada tabelaları biz uyduracağız ... gerçekten almayacağız tabi.
+## bizim dükkânın tabelasını biz hazırlayacağız. her şey hayal ürünü olacak")
+| Mekân | Tabela metni (BİREBİR) | Görünüm |
+|---|---|---|
+| Nea Ursuz'un servisi | SERVICE AUTO NEA URSUZ | eski emaye levha, koyu yeşil zemin, krem harfler, köşesinde küçük bir İngiliz anahtarı çizimi; hafif paslı |
+| Luca'nın pizzacısı | PIZZERIA LA LUCA | ahşap levha, kırmızı-krem harfler, küçük pizza çizimi |
+| Sanayi komşusu 1 | VULCANIZARE ROATA VESELĂ | sarı zemin, siyah harfler, lastik çizimi |
+| Sanayi komşusu 2 | PIESE AUTO ȘURUBEL | mavi zemin, beyaz harfler |
+| Sanayi komşusu 3 | SPĂLĂTORIE AUTO BALONAȘ | beyaz zemin, mavi harfler, köpük baloncukları |
+KURALLAR:
+1. Sadece bu listedeki metinler kullanılır; yeni tabela gerekirse önce buraya eklenir. Gerçek bir firmaya, markaya, ünlüye
+   benzeyen ad YOK; yeni ad eklemeden önce web'de "<ad> București" araması yapılır, aynı adla gerçek bir işletme çıkarsa ad değişir.
+2. Tabelanın görüntüsü önce RESİM olarak (Nano Banana) üretilir; harfler BİREBİR doğru mu (ș, ț, ă dahil) yakınlaştırılıp kontrol
+   edilir; doğru olan kare mekân referansı olur (mekanlar/service-auto-gercek.png vb.). Yanlış harfli tabela = RET.
+3. Videoda yazı hareket edince bozulabilir: tabelalı planlarda kamera sabit veya çok yavaş; tabela kadrajda küçük/arka planda.
+   Veo'nun kendi kendine eklediği her yazı (altyazı, yeni tabela) yine RET.
+4. AmbalajShop adı/logosu tabelalarda Faz A'da YOK.
