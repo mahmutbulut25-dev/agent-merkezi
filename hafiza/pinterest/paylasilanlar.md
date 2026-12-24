@@ -157,3 +157,12 @@ Kalan pastane ürünü: platforma-tort-argintie-20x30 (ZJuH4).
 | 2026-12-24 | 🎬 Ai comenzi de salate la pachet? Bol Salată Carton AmbalajShop.ro | https://ambalajshop.ro/urun/bol-salata-550-ml-carton-fresh-salad-bEpit | Shorts videosu (video pin, AI etiketli) | Take-away |
 | 2026-12-24 | 🎬 Ai supă în meniu și la pachet? AmbalajShop.ro | https://ambalajshop.ro/urun/bol-supa-carton-kraft-16-oz-cu-capac-etans-kh2VY | Shorts videosu (video pin, AI etiketli) | Take-away |
 | 2026-12-24 | 🎬 Cum pregătești comenzile pentru la pachet? Cutie Paste Natur cu Fereastra AmbalajShop.ro | https://ambalajshop.ro/urun/cutie-paste-naturala-cu-fereastra-pentru-servire-2sjAi | Shorts videosu (video pin, AI etiketli) | Take-away |
+| 2026-12-24 | Ce pungă sau sacoșă din hârtie alegi? Ghid complet pentru take-away | https://horecalazi.wordpress.com/2026/12/23/ghid-complet-pungi-si-sacose-din-hartie-tipuri-manere-pentru-alimente-si-take-away/ | punga-hartie-naturala-plata-P55uQ ürün fotoğrafı (boş kraft mânerli pungă, vPGqTTz3QyH3rGdv9R37; doğrudan görsel URL'si, AI kapalı) | Ghiduri HoReCa |
+| 2026-12-24 | Ce înseamnă codurile K2–K35 la cutiile de cofetărie? Ce mărime alegi | https://sfaturideambalare.tumblr.com/post/836856842300817408 | cutie-patiserie-alba-k2-dimensiuni-standard-dXIpK ürün fotoğrafı (boş beyaz açık patiserie kutusu, 4J3k1qiKA8Rhe5I37owb; doğrudan görsel URL'si, AI kapalı) | Cofetării |
+| 2026-12-24 | Ai torturi dreptunghiulare de livrat? Platformă argintie pentru tort, 1,2 cm | https://ambalajshop.ro/urun/platforma-tort-argintie-20x30-cm-x-12-cm-ZJuH4 | aynı sayfa (ürün fotoğrafı, boş gümüş dikdörtgen platform yığını, 7ibNMIqkVA5Gh7JBYREw; doğrudan görsel URL'si, AI kapalı) | Cofetării |
+
+Not (24.12.2026): PIZZA kümesi tükendi → blog pinleri PUNGI ana rehberi (WP 23.12) + PASTANE (Tumblr K2–K35, 24.12); ürün pini PASTANE ZJuH4 (son kalan pastane ürünü).
+Henüz pinlenmemiş yayımlanmış yazılar: Blogger ciorbă bol (24.12), Tumblr cutii noodle 16/26 oz (836867866056916992), WP simboluri ambalaje (24.12),
+Blogger pungi 5 kg, Tumblr pungi cu fereastră pâine (836766239965773824), Tumblr tăvi aluminiu chec/cozonac (836675710696521728), Tumblr sos CUPS (836596221802168320),
+Blogger disc auriu tort, Blogger pahare plastic reci, Blogger pahare șampanie/vin, Blogger pai, Blogger prosop rolă, WP forme de copt, WP farfurii, WP sac menajer, WP folie.
+Kullanılmamış boş ürün görselleri: K2 kahverengi (63lAu). Tp6Jh aslında tacâmuri poşeti (pungi için uygun değil).
