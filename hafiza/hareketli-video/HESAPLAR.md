@@ -40,6 +40,7 @@ Amaç: hiçbir Google hesabı kısıtlanmasın, askıya alınmasın, şüpheli i
 | 2 | office@ambalajshop.ro | AKTİF (24.12 'upgrade' bandı = kredi bitti, uyarı DEĞİL; yönetmen dinlendirmeyi kaldırdı, 25.12'den normal) · proje "Dec 24 - 16:12" | evet: Nea Ursuz (Algenib custom) | evet (Nea Ursuz) |
 | 3 | novapakro@gmail.com | ⚠️ DİNLENMEDE: 31.12.2026'ye kadar (24.12 22:15 Nano Banana resim üretiminde "Kullanım sınırınıza ulaştınız" = sınır uyarısı; ~16 resim/gün çok fazla). Normalde: günlük ilk 20 kredi AmbalajShop kurye videosuna ayrılır; dinlenmedeyken kurye videosu sıradaki dinlenmeyen hesabı kullanır | evet: proje "Nea Ursuz – novapakro" (/u/2/): Nea Ursuz (Algenib özel), Tanti Lili (Gacrux özel), Radu (Puck özel) | evet |
 | 4 | emmarromania@gmail.com | AKTİF · yenilenme 20:39 · proje "Nea Ursuz – emmar" (/u/3/) | evet: Nea Ursuz, Tanti Lili, Ioana, Radu, Andreea (özel sesler, SESLER.md) | evet |
+| 6 | parmatisro@gmail.com | patron 24.12 22:20 verdi ("parmatisro diye mail var gir eksik kalanı yap"); Flow ilk kurulumu yapıldı 22:21, 50 kredi, yenilenme 22:21; adres https://flow.google.com/?authuser=parmatisro@gmail.com | ilk kullanımda kur | ilk kullanımda kontrol et |
 | 5 | mahmutbulut25@gmail.com | AKTİF · yenilenme 21:08 · proje "Nea Ursuz – mahmutbulut25" (/u/1/) (patron 24.12 19:41 onayı) | evet: Nea Ursuz, Tanti Lili, Radu | evet |
 
 ## İlk kullanımda hesap kurulumu (her hesap 1 kez)
