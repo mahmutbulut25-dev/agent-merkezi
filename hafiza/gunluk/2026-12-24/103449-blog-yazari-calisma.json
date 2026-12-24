@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-24 10:34",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 208,
+  "rapor": "Editörün bulduğu üç dilbilgisi hatasını Emmar kalorifer yazısında (WordPress) düzelttim; yazı onay klasöründe aynı dosya adıyla duruyor.\n\n✏️ \"Lasă deschiși\" → \"Lasă deschise\" (iki vana açık bırakılır)\n✏️ \"din elemente\" → \"din elemenți\" (petek dilimleri)\n✏️ \"în elemente\" → \"în elemenți\"\n\nBaşka dosyaya ve yazının geri kalanına dokunmadım; yalnızca öğrenme notlarıma bu dil kuralını ekledim.",
+  "onaylar": [],
+  "eylemler": [
+    "Emmar · Tumblr · PEXAL için TH sıkma çenesi: 16, 20 mi 26 mm mi → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/836869847086399488 · Telegram'a duyuruldu https://t.me/emmar_ro/38",
+    "Emmar · WordPress · Kalorifer havası alma ve pürjör seçimi → WordPress.com (emmar): yayınlandı https://baiesibucatarie.wordpress.com/2026/12/24/cum-aerisesti-caloriferul-si-ce-aerisitor-alegi-manual-sau-automat/ · Telegram'a duyuruldu https://t.me/emmar_ro/39"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: emmar-tumblr-bacuri-th-pexal.json: blog yazısı çok kısa (268 kelime; en az 300 kelime)",
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
