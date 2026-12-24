@@ -29,3 +29,13 @@
 - Resim indirme: düzenleyicide sağ üst indirme simgesi → "1K Original size" (ücretsiz; 2K/4K'ya dokunma) → Mac ~/Downloads'a <Başlık>_<id>.jpg iner, device_bash ile mv nu-... yap.
 - Yan karakteri stil tutarlı üretmek: mevcut bir v1 karakter resmini ekle + "Use the reference ONLY for the art style: draw a completely different original character". Ioana/Andreea aynı yüz şablonundan çıktı → saç/kıyafetle ayır.
 - Kare yüklenirken "+" tıklamak bazen eski bir varlığı açıyor; sayfa tam yüklenince (5 sn) tıkla.
+
+## 2026-12-24 gece — Nea Ursuz S1B01 (emmar, mahmutbulut25, novapakro; zamanlanmış görev)
+- Yeni Flow arayüzü: proje içinde sağdaki ajan paneli kapatılır (sağ üst panel simgesi) → alt bestecide yıldız düğmesi "Flow ajanını etkinleştir" KAPALI = elle mod. Ayar çipi: Resim/Video, Kareler/İçerik öğeleri, 9:16, Veo 3.1 Lite, x1 (10 kredi).
+- Karakter: araç çubuğu "Karakterler" → Yeni karakter → Yükle (dosya girişini HTMLInputElement.click yakalama ile bul) → ilk yüklemede "kullanım hakları" onayı → ad (kalem) → Ses seçin.
+- Konuşan karakter: prompt kutusuna "@" yaz → seçicide ara → "İsteme ekle" = çip (sesi taşır). Başlangıç karesi: "Başlat" → resim seç → "İsteme ekle".
+- Klip indirme: kliple açılan düzenleyicide tek <video> → fetch → blob → a[download]. Resim önizlemesi: img[alt="Kullanıcının resmini gösteren kutu"] (288x512); en yenisini getBoundingClientRect().top ile sırala (DOM sırası güncellenmeyebilir). Aynı adla ikinci indirme "ad (1).jpg" olur.
+- İÇ MEKÂNDA KAR ÇÖZÜMÜ: "static locked-off camera" + "the air inside the room is perfectly clear: no floating particles, no dust, no snowflakes" → K7b temiz. "snow" kelimesini iç mekân promptunda olumlu kullanma.
+- AKSESUAR KAYMASI: Veo iki kadınlı planda gözlüğü yanlış kişiye taşıyabiliyor (K5: Andreea'ya gözlük) → "Andreea never wears glasses" + "no accessories appearing or disappearing".
+- "Üçüncü taraf içerik" reddi (K12) kareden geliyor gibi: aynı sahneyi onaylı başka kareden (K11b) türetilmiş yeni kareyle dene; kredi düşmez.
+- ⚠️ Nano Banana günlük sınırı: novapakro'da ~16 resimden sonra "Kullanım sınırınıza ulaştınız" → hesap dinlenmede. Hesap başına günde ≤ 8 resim.

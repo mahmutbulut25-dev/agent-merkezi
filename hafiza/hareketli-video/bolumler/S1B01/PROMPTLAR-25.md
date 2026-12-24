@@ -19,3 +19,4 @@ K16 ✅, K17 ✅ ("shoulders never overlap, small gap"), K19 ✅ (kalem defterin
 K18 DÜZELT: aynı uzun birleşik masa + Lili'nin terracotta kabı masada.
 K22 DÜZELT (yönetmen): kurguda yeri K8 ile K9 arası (NU cozonacı bulur → komşular gizlice çıkar → Radu kapıya gelir); Mihai elinde sadece küçük beyaz bebek telsizi (folyolu tabak YOK); Radu sandalye DEĞİL kapalı düz baskısız pizza kutusunu iki eliyle düz tutar; kamera "slowly backs up the stairs ahead of them"; "only these three adults", Radu "20-year-old university student, light stubble".
 K21 kare yok: Luca görüntülü arama (pizza önlüğü) — yarın üret (luca.png referans, Mesterul Luca/Achird sesi matiskutu'da kayıtlı).
+> 22:10 NOT: Yönetmen (canlı oturum) YENİ FİNAL yazdı (CEKIM-LISTESI.md "YENİ FİNAL — K16–K19") → yukarıdaki K16/K17/K18/K19 kare kararları ESKİ senaryoya aitti. kare-k16…k19.png YENİ senaryoya göre yeniden üretilir (aşağıya bak). K22 yeri: K7 ile K8 arası (CEKIM-LISTESI güncel).

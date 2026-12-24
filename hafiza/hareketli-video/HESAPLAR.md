@@ -38,9 +38,9 @@ Amaç: hiçbir Google hesabı kısıtlanmasın, askıya alınmasın, şüpheli i
 |---|---|---|---|---|
 | 1 | matiskutu@gmail.com | ANA hesap; Nea Ursuz + Mesterul Luca burada kayıtlı | evet | evet |
 | 2 | office@ambalajshop.ro | AKTİF (24.12 'upgrade' bandı = kredi bitti, uyarı DEĞİL; yönetmen dinlendirmeyi kaldırdı, 25.12'den normal) · proje "Dec 24 - 16:12" | evet: Nea Ursuz (Algenib custom) | evet (Nea Ursuz) |
-| 3 | novapakro@gmail.com | ⚠️ günlük ilk 20 kredi AmbalajShop kurye hikâye videosuna ayrılır (09:53 görevi; office dinlenmedeyken); dizi kalanı kullanır | ilk kullanımda kur | ilk kullanımda kontrol et |
-| 4 | emmarromania@gmail.com | | ilk kullanımda kur | ilk kullanımda kontrol et |
-| 5 | mahmutbulut25@gmail.com | patron 24.12 19:41 onayladı ("emmar ve novapak, mahmutbulut25 kullan"); Flow ilk kurulumu yapıldı, 50 kredi, yenilenme 19:42 | ilk kullanımda kur | ilk kullanımda kontrol et |
+| 3 | novapakro@gmail.com | ⚠️ DİNLENMEDE: 31.12.2026'ye kadar (24.12 22:15 Nano Banana resim üretiminde "Kullanım sınırınıza ulaştınız" = sınır uyarısı; ~16 resim/gün çok fazla). Normalde: günlük ilk 20 kredi AmbalajShop kurye videosuna ayrılır; dinlenmedeyken kurye videosu sıradaki dinlenmeyen hesabı kullanır | evet: proje "Nea Ursuz – novapakro" (/u/2/): Nea Ursuz (Algenib özel), Tanti Lili (Gacrux özel), Radu (Puck özel) | evet |
+| 4 | emmarromania@gmail.com | AKTİF · yenilenme 20:39 · proje "Nea Ursuz – emmar" (/u/3/) | evet: Nea Ursuz, Tanti Lili, Ioana, Radu, Andreea (özel sesler, SESLER.md) | evet |
+| 5 | mahmutbulut25@gmail.com | AKTİF · yenilenme 21:08 · proje "Nea Ursuz – mahmutbulut25" (/u/1/) (patron 24.12 19:41 onayı) | evet: Nea Ursuz, Tanti Lili, Radu | evet |
 
 ## İlk kullanımda hesap kurulumu (her hesap 1 kez)
 1. flow.google.com → yeni proje "Nea Ursuz – karakterler".
@@ -75,3 +75,9 @@ Açılınca sağ üst avatarı tıklayıp kredi satırını oku ("X Google Flow 
 HER HESABIN YENİLENME SAATİ FARKLI: matiskutu 10:38, novapakro 22:48 (24.12 gözlem) — kredi-gunlugu.md'ye yaz, gece yenilenen hesabı gece kullan.
 emmarromania (/u/3/): Flow ilk kurulumu yapıldı 24.12 19:41 (patron onayıyla), 50 kredi, yenilenme 19:41. mahmutbulut25 (/u/1/): aynı, 50 kredi, yenilenme 19:42.
   https://flow.google.com/?authuser=mahmutbulut25@gmail.com (→ /u/1/)
+
+## RESİM (Nano Banana) SINIRI — 24.12 gece dersi
+novapakro'da bir oturumda ~16 Nano Banana resmi (kare + düzenleme) sonrası "Kullanım sınırınıza ulaştınız. Lütfen daha sonra…" çıktı
+→ HESAP GÜVENLİĞİ #6 gereği hesap 7 gün dinlenmede. KURAL: hesap başına günde EN FAZLA 8 resim üretimi; kareleri çekimin yapılacağı
+hesaplara paylaştır (her hesap kendi 4–5 klibinin karesini üretir). Kareler ayrıca 288x512 önizleme olarak depoda (bolumler/<kod>/kare-*.png)
+→ başka hesapta "Yükle" ile yüklenip başlangıç karesi yapılabilir (K7 bu yolla mahmutbulut25'te sorunsuz çekildi).
