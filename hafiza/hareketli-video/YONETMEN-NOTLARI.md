@@ -105,3 +105,10 @@ yazı/logo · dolu ambalaj · din/sosyal tabaka konusu · bir katmanla alay · "
   aynı vuruş: yalnız masa + radyoyla konuşma.
 - 24.12 19:20 kontak-2 (yönetmen alt ajanı): Ioana, Radu, Andreea, Mihai v1 referansları + K2/K5/K6 kareleri ONAY (K6 korkuluk-el riski düzenlemeyle giderildi).
   Ioana ve Andreea aynı yüz şablonu → saç (koyu düz / açık kahve at kuyruğu) ve kazak (gri / hardal) her promptta yazılır.
+
+## PİLOT → 1. BÖLÜM BAĞLANTISI (yönetmen, 24.12.2026 21:00 — patron: "videonun 2. kısmını çok iyi bağla", pilot TikTok'ta tuttu)
+- 1. bölüm pilotun ERTESİ GÜNÜDÜR (Ajun → Crăciun). Açıklamanın ilk cümlesi bunu söyler: "A doua zi după Ajun, Nea Ursuz pune masa pentru doi…"
+- Pilotun kancası (Luca: "Revelionul în bloc!") HAFTA 1 B-plotudur ve #7 "Cheile" (31.12) bölümünde blokta Revelion ile ÖDENİR — unutulmaz.
+- 1. bölümün sonu iki kancayı taşır: sıcak final (K18–K20, herkes Nea Ursuz'un sofrasında, Ioana görüntülü güler) + K21 Luca'nın
+  ikinci büyük haberi ("Gata cu pizza! De mâine sunt ucenicul tău la service!") → kart "Episodul următor: Ucenicul".
+- İzleyici her bölümde bir öncekini hatırlamalı: ilk 3 sn'de önceki bölümden tek tanıdık unsur (cozonac tabağı, bozuk asansör, Luca'nın sesi).
