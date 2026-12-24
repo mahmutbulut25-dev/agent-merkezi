@@ -53,6 +53,7 @@ Karar kaydı olmayanlar: Emmar ana sayfa + Ferroshop ana sayfa title/meta/H1 (24
 | T20 (22.12) | ambalajshop ahşap cozonac tepsileri: "Mic" 190×120×60 mm, "Mare" 185×105×65 mm → küçük olan büyükten geniş; URL'ler 32x32 cm ve 100x50 cm diyor → ölçüler elde kontrol. | ambalajshop | kayıt (yanlış ölçü şüphesi) | ☐ |
 | T21 (23.12) | ambalajshop "Pungi din Hârtie cu Fereastră" (/urun/pungi-cu-fereastra-din-hartie-kraft-100-buc-ZByQl): URL "100 buc" ↔ başlık "1000 buc/set"; ölçülerde "cm" yok; çift başlık. Öneri: "Pungi hârtie cu fereastră pentru pâine, 8 dimensiuni, 1000 buc". | ambalajshop | kayıt (26. sıradaki kelime) | ☐ |
 | T22 (23.12) | emmar oda termostatları: programsız model programlıdan pahalı (cu fir 113,99 ↔ 106,99; fără fir 207,99 ↔ 206,99 RON) → fiyat girişi kontrol. TA-WT11 WiFi'siz modelde "Distanta WiFi 120m" yazıyor (RF olmalı, doğrulanamadı); TA-WT11W GTIN yok; mekanik EVP-XF685 açıklaması kalıp. | emmar | kayıt (fiyat/veri şüphesi) | ☐ |
+| T23 (24.12) | ambalajshop "Cutii din Carton pentru Felie de Tort, 12 × 16 × 7,5 cm – 50 buc/set" (/urun/cutii-felie-tort-30x30-cm-100-buc-LgMwO): URL "30x30 cm, 100 buc" ↔ başlık ve açıklama 12 × 16 × 7,5 cm / 50 buc → URL düzelt + 301. K2–K35 kutularında çift başlık ve setteki yaklaşık adet yok. | ambalajshop | kayıt | ☐ |
 
 ## Onay bekletilen (kural nedeniyle yazılmadı, uygulama açılınca sırayla)
 - 08.12 Ferroshop "Racorduri flexibile pentru apă" (site-duzeltmeleri 07.12 metni hazır)

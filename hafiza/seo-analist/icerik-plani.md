@@ -43,7 +43,12 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - NOT: 25.11'de yayımlanan "Pahare de carton pentru cafea: ce mărime alegi" yazısına (ghidulambalajelor) iç bağlantı ver; tekrar etme.
 - Bağlantı: sonda TEK → pahare kategori sayfası (feed).
 
-## [ ] Ghid complet: pungi și sacoșe din hârtie — tipuri, mânere, pentru alimente și take-away — ambalajshop — 2026-12-18 (ANA REHBER 5/5, küme PUNGI)
+> 24.12: 5 ANA REHBER tamam. AmbalajShop'ta SIRADAKİ brief: "Ambalaje pentru supă și ciorbă la livrare" (28.11, aşağıda).
+> Kelimeler: caserola ciorba 210, caserole pentru ciorba 170, boluri supa 480, bol supa 210 (Semrush PT 23.12: biz ilk 100'de yok; evamar
+> 2./1., e-ambalaj 4./1. ). Yeni öneriler: caserole ciorba cu capac / plastic / carton / unica folosinta. Başlıkta "caserolă pentru ciorbă"
+> geçsin; WP caserole ana rehberine (21.12) ve Tumblr "Capacul bolului de supă" yazısına iç bağ.
+
+## [x yayında 23.12 WP: https://horecalazi.wordpress.com/2026/12/23/ghid-complet-pungi-si-sacose-din-hartie-tipuri-manere-pentru-alimente-si-take-away/] Ghid complet: pungi și sacoșe din hârtie — tipuri, mânere, pentru alimente și take-away — ambalajshop — 2026-12-18 (ANA REHBER 5/5, küme PUNGI)
 - Kelimeler: pungi hartie (1.600), pungi de hartie (880), pungi de hartie cu maner (390), pungi de hartie ieftine (260), pungi albe hartie (170), pungi hartie cu fereastra (140), pungi biodegradabile (260; GSC'de 739 gösterim, 66. sıra)
 - İlk 2 cümle: take-away ve market için kulplu kraft/beyaz kâğıt çanta, fırın ve kuru gıda için kulpsuz/pencereli kâğıt poşet kullanılır.
 - İskelet: H2 Tipuri: cu mâner răsucit / plat / fără mâner / cu fereastră · H2 Kraft sau albe · H2 Pungi biodegradabile — ce înseamnă (resmî tanım, kaynaklı) · H2 Mărimi (feed) · H2 Întrebări frecvente

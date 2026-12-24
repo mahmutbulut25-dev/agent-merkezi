@@ -75,4 +75,7 @@ GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5 ◐ · 6 ◐ (hazırlık) · 
 ## 2026-12-23 — Madde 5/9: 3 rehber (ilk cümle net cevap + tablo + SSS)
 - Karşılanan sorular: "ce pungă pentru baghetă", "termostat cu fir sau fără fir", "ce inscripție din baloane aleg". 3 iç bağ (kraft poşet, calorifer vanası, lateks balon).
 - AEO 23.12: ambalajshop 59/70 (+1), emmar 54/70, ferroshop 58/70. Emmar feronerie/index.md 51.305 token, hâlâ sınırın üstünde (T18).
+## 2026-12-24 — Madde 5/9: 3 rehber (ilk cümle net cevap + tablo + SSS)
+- Karşılanan sorular: "ce înseamnă K2/K8/K35 la cutii", "ce vas de expansiune să aleg", "câte baloane inimă îmi trebuie". 6 iç bağ mevcut blog yazılarımıza.
+- AEO 24.12: ambalajshop 59/70, emmar 54/70, ferroshop 58/70 (değişmedi); T18 açık.
 (eski) Sıradaki: madde 6 (SSS sayfası) — onaylanan kategori SSS'lerini tek sayfada toplamak. (kategori rehber + SSS; tort ve personalizate onayları buna da sayılır; sırada Ferroshop "Sisteme fixare").

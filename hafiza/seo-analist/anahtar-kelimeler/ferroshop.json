@@ -1511,8 +1511,8 @@
 "arcada baloane pret": {
 "kelime": "arcada baloane pret",
 "ilk": "2026-12-01",
-"son": "2026-12-04",
-"gorulme": 4,
+"son": "2026-12-24",
+"gorulme": 5,
 "niyet": [
 "satin_alma"
 ],
@@ -1743,8 +1743,8 @@
 "arcada baloane ieftine": {
 "kelime": "arcada baloane ieftine",
 "ilk": "2026-12-01",
-"son": "2026-12-04",
-"gorulme": 4,
+"son": "2026-12-24",
+"gorulme": 5,
 "niyet": [
 "satin_alma"
 ],
@@ -7803,5 +7803,786 @@
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
+},
+"decoratiuni ziua indragostitilor": {
+"kelime": "decoratiuni ziua indragostitilor",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane inima": {
+"kelime": "baloane inima",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane inima jumbo": {
+"kelime": "baloane inima jumbo",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane inima cu heliu": {
+"kelime": "baloane inima cu heliu",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane inima rosii": {
+"kelime": "baloane inima rosii",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane inima folie": {
+"kelime": "baloane inima folie",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane inima roz": {
+"kelime": "baloane inima roz",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane inima albe": {
+"kelime": "baloane inima albe",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane inima latex": {
+"kelime": "baloane inima latex",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane inima pepco": {
+"kelime": "baloane inima pepco",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane inima mici": {
+"kelime": "baloane inima mici",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baby shower": {
+"kelime": "baby shower",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baby shower ce inseamna": {
+"kelime": "baby shower ce inseamna",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower idei": {
+"kelime": "baby shower idei",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower party": {
+"kelime": "baby shower party",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower meaning": {
+"kelime": "baby shower meaning",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower traducere": {
+"kelime": "baby shower traducere",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower decor": {
+"kelime": "baby shower decor",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower boy": {
+"kelime": "baby shower boy",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower girl": {
+"kelime": "baby shower girl",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower baiat": {
+"kelime": "baby shower baiat",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower pretzel rods": {
+"kelime": "baby shower pretzel rods",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower pretzels": {
+"kelime": "baby shower pretzels",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower pretzel ideas": {
+"kelime": "baby shower pretzel ideas",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower pretzel rods recipe": {
+"kelime": "baby shower pretzel rods recipe",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower pret": {
+"kelime": "baby shower pret",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baby shower pretzel pacifiers": {
+"kelime": "baby shower pretzel pacifiers",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower pretzel sticks": {
+"kelime": "baby shower pretzel sticks",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower pretoria": {
+"kelime": "baby shower pretoria",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower pretzel molds": {
+"kelime": "baby shower pretzel molds",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower pretzels favors": {
+"kelime": "baby shower pretzels favors",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower gross cake": {
+"kelime": "baby shower gross cake",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower venues grosse pointe": {
+"kelime": "baby shower venues grosse pointe",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower online": {
+"kelime": "baby shower online",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baby shower online invitations": {
+"kelime": "baby shower online invitations",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower online invitations free": {
+"kelime": "baby shower online invitations free",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower online ideas": {
+"kelime": "baby shower online ideas",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower online games": {
+"kelime": "baby shower online games",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower online rsvp": {
+"kelime": "baby shower online rsvp",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower online invitations and rsvp": {
+"kelime": "baby shower online invitations and rsvp",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower online invitation card maker": {
+"kelime": "baby shower online invitation card maker",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower online invitation maker": {
+"kelime": "baby shower online invitation maker",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower online gift registry": {
+"kelime": "baby shower online gift registry",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower bucuresti": {
+"kelime": "baby shower bucuresti",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"locatii baby shower bucuresti": {
+"kelime": "locatii baby shower bucuresti",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baby shower chicco bucuresti": {
+"kelime": "baby shower chicco bucuresti",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"gender reveal baby shower bucuresti": {
+"kelime": "gender reveal baby shower bucuresti",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"arcada baloane": {
+"kelime": "arcada baloane",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"arcada baloane jumbo": {
+"kelime": "arcada baloane jumbo",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"arcada baloane botez": {
+"kelime": "arcada baloane botez",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"arcada baloane 18 ani": {
+"kelime": "arcada baloane 18 ani",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"arcada baloane majorat": {
+"kelime": "arcada baloane majorat",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"arcada baloane fara suport": {
+"kelime": "arcada baloane fara suport",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"arcada baloane botez baiat": {
+"kelime": "arcada baloane botez baiat",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"arcada baloane 18 ani fete": {
+"kelime": "arcada baloane 18 ani fete",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"arcada baloane emag": {
+"kelime": "arcada baloane emag",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"arcada baloane botez fata": {
+"kelime": "arcada baloane botez fata",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"arcada baloane botez pret": {
+"kelime": "arcada baloane botez pret",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"arcada baloane majorat pret": {
+"kelime": "arcada baloane majorat pret",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"arcada baloane nunta pret": {
+"kelime": "arcada baloane nunta pret",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"arcada baloane 18 ani pret": {
+"kelime": "arcada baloane 18 ani pret",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"arcada baloane pentru majorat": {
+"kelime": "arcada baloane pentru majorat",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"arcada baloane pentru botez": {
+"kelime": "arcada baloane pentru botez",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"arcada baloane pentru nunta": {
+"kelime": "arcada baloane pentru nunta",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"arcada pentru baloane": {
+"kelime": "arcada pentru baloane",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"arcada pentru baloane jumbo": {
+"kelime": "arcada pentru baloane jumbo",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"arcada pentru baloane emag": {
+"kelime": "arcada pentru baloane emag",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"arcada plastic pentru baloane": {
+"kelime": "arcada plastic pentru baloane",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"arcada metalica pentru baloane": {
+"kelime": "arcada metalica pentru baloane",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"arcada cerc pentru baloane": {
+"kelime": "arcada cerc pentru baloane",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"suport arcada pentru baloane": {
+"kelime": "suport arcada pentru baloane",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
 }
 }

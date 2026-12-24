@@ -1,27 +1,31 @@
 {
   "aciklama": "SEO Uzmanı'nın yarın için önerdiği arama önerisi tohumları. 12.12.2026'dan beri araclar/seo_anahtar.py bu dosyayı OKUYOR: marka listesi en önde taranır (yazıldıktan sonra 3 gün geçerli), 'kullanma' listesi taranmaz. Her gün 'yazildi' tarihini güncelle. 11.12'den beri: emmar = tesisat/hırdavat, ferroshop = parti/doğum günü/hediye (21.12'den beri Noel/yılbaşı YOK).",
-  "tarih_icin": "2026-12-24",
-  "yazildi": "2026-12-23",
+  "tarih_icin": "2026-12-25",
+  "yazildi": "2026-12-24",
   "ambalajshop": [
-    "pungi cu fereastra",
-    "pungi patiserie",
-    "cutii cofetarie",
-    "caserole ciorba"
+    "bol supa carton",
+    "cutii macarons",
+    "cutii briose",
+    "sosiere"
   ],
   "emmar": [
-    "pompa recirculare",
-    "vas expansiune",
-    "consola raft",
-    "termostat centrala"
+    "presostat hidrofor",
+    "aerisitor automat",
+    "supapa siguranta centrala",
+    "pistol silicon"
   ],
   "ferroshop": [
-    "decoratiuni ziua indragostitilor",
-    "baloane inima",
-    "baby shower",
-    "arcada baloane"
+    "baloane te iubesc",
+    "pungi cadou inimioare",
+    "forma tort inima",
+    "baloane majorat"
   ],
   "kullanma": {
     "ambalajshop": [
+      "pungi cu fereastra",
+      "pungi patiserie",
+      "cutii cofetarie",
+      "caserole ciorba",
       "pahare bere",
       "platou cu capac",
       "forme copt aluminiu",
@@ -56,6 +60,10 @@
       "cutii tort"
     ],
     "emmar": [
+      "pompa recirculare",
+      "vas expansiune",
+      "consola raft",
+      "termostat centrala",
       "cap termostatic calorifer",
       "colier teava",
       "consola calorifer",
@@ -86,6 +94,10 @@
       "teava ppr"
     ],
     "ferroshop": [
+      "decoratiuni ziua indragostitilor",
+      "baloane inima",
+      "baby shower",
+      "arcada baloane",
       "decoratiuni petrecere",
       "fata de masa petrecere",
       "pinata",
@@ -118,8 +130,8 @@
     ]
   },
   "neden": {
-    "ambalajshop": "PAHARE ana rehberi yayında → sıra PUNGI (5/5): pungi cu fereastra (26. sıra), pungi patiserie; e-ambalaj hedefleri: cutii cofetarie, caserole ciorba",
-    "emmar": "23.12 termostat işlendi → ısıtma kümesinin devamı (pompa recirculare, vas expansiune, termostat centrala) + çok modelli consola raft",
-    "ferroshop": "23.12 harf balon işlendi → 14 ve 24 Şubat sezonuna 7–9 hafta: ziua indragostitilor, baloane inima; ayrıca baby shower, arcada baloane"
+    "ambalajshop": "5 ana rehber tamam → destek yazıları: çorba kabı (bol supa carton), pastane (macarons, briose), sosiere (47–48. sıra)",
+    "emmar": "24.12 vas expansiune işlendi → aynı kümenin parçaları (presostat, aerisitor, supapa) + pistol silicon (Semrush'ta 36. sıra: pistol tub silicon)",
+    "ferroshop": "24.12 kalp balon işlendi → 14/24 Şubat devamı (te iubesc, pungi inimioare, forma tort inima) + baloane majorat"
   }
 }

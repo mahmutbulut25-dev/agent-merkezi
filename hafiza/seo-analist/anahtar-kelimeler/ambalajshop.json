@@ -2937,8 +2937,8 @@
 "caserole pentru ciorba": {
 "kelime": "caserole pentru ciorba",
 "ilk": "2026-11-28",
-"son": "2026-12-01",
-"gorulme": 4,
+"son": "2026-12-24",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -3862,8 +3862,8 @@
 "caserole unica folosinta pentru ciorba": {
 "kelime": "caserole unica folosinta pentru ciorba",
 "ilk": "2026-12-05",
-"son": "2026-12-20",
-"gorulme": 5,
+"son": "2026-12-24",
+"gorulme": 6,
 "niyet": [
 "genel"
 ],
@@ -4361,8 +4361,8 @@
 "pungi hartie pentru patiserie": {
 "kelime": "pungi hartie pentru patiserie",
 "ilk": "2026-12-07",
-"son": "2026-12-21",
-"gorulme": 5,
+"son": "2026-12-24",
+"gorulme": 6,
 "niyet": [
 "genel"
 ],
@@ -6124,8 +6124,8 @@
 "caserole cu capac pentru ciorba": {
 "kelime": "caserole cu capac pentru ciorba",
 "ilk": "2026-12-18",
-"son": "2026-12-18",
-"gorulme": 1,
+"son": "2026-12-24",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -8503,6 +8503,479 @@
 "kelime": "pahare de unica folosinta cu capac pentru cafea",
 "ilk": "2026-12-23",
 "son": "2026-12-23",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cu fereastra": {
+"kelime": "pungi cu fereastra",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pungi cu fereastra hartie": {
+"kelime": "pungi cu fereastra hartie",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pungi cu fereastra transparenta": {
+"kelime": "pungi cu fereastra transparenta",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou cu fereastra": {
+"kelime": "pungi cadou cu fereastra",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi kraft cu fereastra": {
+"kelime": "pungi kraft cu fereastra",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi carton cu fereastra": {
+"kelime": "pungi carton cu fereastra",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi paine cu fereastra": {
+"kelime": "pungi paine cu fereastra",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi aluminiu cu fereastra": {
+"kelime": "pungi aluminiu cu fereastra",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi albe cu fereastra": {
+"kelime": "pungi albe cu fereastra",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi ziplock cu fereastra": {
+"kelime": "pungi ziplock cu fereastra",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi de hartie cu fereastra pentru paine": {
+"kelime": "pungi de hartie cu fereastra pentru paine",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi patiserie": {
+"kelime": "pungi patiserie",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi patiserie metro": {
+"kelime": "pungi patiserie metro",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi patiserie jumbo": {
+"kelime": "pungi patiserie jumbo",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi patiserie celofan": {
+"kelime": "pungi patiserie celofan",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi patiserie auchan": {
+"kelime": "pungi patiserie auchan",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi patiserie personalizate": {
+"kelime": "pungi patiserie personalizate",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi patiserie bopp": {
+"kelime": "pungi patiserie bopp",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi patiserie hartie": {
+"kelime": "pungi patiserie hartie",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi patiserie carrefour": {
+"kelime": "pungi patiserie carrefour",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi patiserie kaufland": {
+"kelime": "pungi patiserie kaufland",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi pentru patiserie": {
+"kelime": "pungi pentru patiserie",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii cofetarie": {
+"kelime": "cutii cofetarie",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii cofetarie ro": {
+"kelime": "cutii cofetarie ro",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii cofetarie personalizate": {
+"kelime": "cutii cofetarie personalizate",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii cofetarie patiserie": {
+"kelime": "cutii cofetarie patiserie",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii cofetarie cu fereastra": {
+"kelime": "cutii cofetarie cu fereastra",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii cofetarie cluj": {
+"kelime": "cutii cofetarie cluj",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii cofetarie apaca": {
+"kelime": "cutii cofetarie apaca",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii cofetarie fotografii": {
+"kelime": "cutii cofetărie fotografii",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii cofetarie de la proprietar": {
+"kelime": "cutii cofetărie de la proprietar",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii carton cofetarie": {
+"kelime": "cutii carton cofetarie",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii pentru cofetarie": {
+"kelime": "cutii pentru cofetarie",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"caserole ciorba cu capac": {
+"kelime": "caserole ciorba cu capac",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole ciorba": {
+"kelime": "caserole ciorba",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole ciorba unica folosinta": {
+"kelime": "caserole ciorba unica folosinta",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole ciorba metro": {
+"kelime": "caserole ciorba metro",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole ciorba plastic": {
+"kelime": "caserole ciorba plastic",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole ciorba selgros": {
+"kelime": "caserole ciorba selgros",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole sticla ciorba": {
+"kelime": "caserole sticla ciorba",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole carton ciorba": {
+"kelime": "caserole carton ciorba",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole sticla pentru ciorba": {
+"kelime": "caserole sticla pentru ciorba",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole plastic pentru ciorba": {
+"kelime": "caserole plastic pentru ciorba",
+"ilk": "2026-12-24",
+"son": "2026-12-24",
 "gorulme": 1,
 "niyet": [
 "genel"

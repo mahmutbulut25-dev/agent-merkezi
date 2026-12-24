@@ -275,3 +275,17 @@ Kazanmak için: hacim (cc) + ölçü tablosu + set adedi olan tek sayfa. Alümin
 Görülen: ağırlıkla Hornbach set sayfaları (Ferro, Giacomini, Danfoss, Heimeier), 1 Dedeman kit, 1 eMAG, Caleffi PDF. "Tur mu retur mu, hangi set" Romence rehberi görülmedi.
 Bizde: manuel set, 5 termostatik set (beyaz, siyah, eurocon, cuplare rapidă, în linie), tekli tur/retur, 2 cap.
 Kazanmak için: tur/retur farkını ilk cümlede söyleyen, filet (FI/FE) ve colțar/linie ayrımlı rehber (Tumblr 22.12).
+
+## 2026-12-24 — "cutii cofetărie patiserie carton K2 K4 K6 K8 K10 dimensiuni set 10 kg" (ambalajshop)
+Görülen: Shein, eMAG (Megacart 100'lük), Dedeman kategori, Skroutz (Yunanistan, 10 kg satış), Action. K kodlarını açıklayan Romence sayfa görülmedi.
+Bizde: K2–K35, 8 ölçü, beyaz ve „Patisserie” baskılı, 10 kg/set. Semrush PT 23.12 "cutii cofetarie": biz 48, e-ambalaj 3, evamar 4, profipacking 9.
+Kazanmak için: kod → ölçü tablosu + "neden kiloyla satılır" cevabı (Tumblr 24.12) + pastane ana rehberine iç bağ.
+
+## 2026-12-24 — "vas de expansiune pentru centrală cum alegi câți litri" (emmar)
+Görülen: çoğu Hornbach ürün sayfası, Altex kategori, eMAG; rehber olarak Hornbach "rolul vaselor de expansiune" ve bir Agerpres yazısı → tam boşluk değil.
+Bizde: ısıtma 8–80 L, sıhhi 8–24 L, hidrofor 24–150 L.
+Kazanmak için: üç devreyi ayıran tablo + fiziksel ölçüler (Tumblr 24.12). "%10 kuralı" kaynakla doğrulanamadı, yazılmadı.
+
+## 2026-12-24 — "baloane inimă latex roșii 30 cm câte baloane" (ferroshop)
+Görülen: eMAG ürün sayfaları, Shein, Action; "kaç balon lazım" rehberi görülmedi.
+Kazanmak için: yer → adet tablosu (Tumblr 24.12) + ocakta sezon yazısı (brief 23.12).
