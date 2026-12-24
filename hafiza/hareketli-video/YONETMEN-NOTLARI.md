@@ -26,8 +26,28 @@ altına yazar; sonraki bölümler bu notlara uyar.
 - Replik ≤ 2 kısa cümle/klip. Söylenemeyecek kadar uzun replik = bozuk dudak senkronu = ret.
 - Oyunculuk: abartı yok, "normal insan gibi anı yaşasınlar" (patron). Hızlı hareket yok.
 
+## FİZİK VE ANATOMİ — PARMAKLAR VE SERT CİSİMLER (patron, 24.12.2026: "karakterlerin parmakları ve sert cisimlerin
+## içinden geçmesin buna dikkat et bu önemli")
+Yapay zekâ videosunun en çok ele veren hataları bunlardır; izleyicinin güvenini ilk saniyede kırar.
+ÖNLEME (senaryo + çekim listesi + prompt):
+- Elle yapılan işleri SADE tut: tek el, tek nesne, basit hareket (tutmak, uzatmak, göstermek, yazmak). Parmakların iç içe
+  geçtiği karmaşık işler (düğüm atmak, ip sarmak, kalabalık tabağı taşımak, iki kişinin aynı nesneyi tutması) YAZILMAZ.
+- Büyük nesneyi kapıdan/korkuluktan/merdivenden GEÇİRME sahnesi yazılmaz (masa kapıya sıkışır vb.): model nesneyi duvarın
+  içinden geçirir. Aynı komedi "açılmayan katlanır masa", "düşen kasket", "tepki yüzü" ile kurulur.
+- Karakter korkuluğa/kapıya/masaya YASLANIR ama içinden geçmez: promptta konum net yazılır ("standing in front of the railing,
+  hands resting ON TOP of the railing"). Karakterler arasında boşluk bırakılır; sarılma ve el sıkışma kısa ve tek plan.
+- Her promptta: "natural anatomy, exactly five fingers on each hand, hands interact realistically with objects, solid
+  objects never pass through each other, no clipping, no morphing objects, consistent object shapes".
+- Elle tutulan nesne klip boyunca AYNI kalır (tabak, defter, telefon değişmez, kaybolmaz, çoğalmaz).
+KONTROL (Kalite Şefi + yönetmen):
+- El ve temas anlarında 0,5 sn aralıklı kare alınır, eller YAKINLAŞTIRILIP bakılır (kırpılmış büyütme).
+- RET: altı/dört parmak, erimiş/birleşik parmak, nesne elin içinden geçiyor, karakter kapı/korkuluk/masa/duvar içinden
+  geçiyor, nesne şekil değiştiriyor/kayboluyor/çoğalıyor, iki karakterin gövdesi iç içe giriyor. Yarım saniyelik bile olsa RET.
+- Çözüm SORUN ÇÖZME MERDİVENİ ile: önce eylemi sadeleştir (ör. masa taşımak yerine masa açmak), plan ölçeğini değiştir
+  (eller kadraj dışında kalsın: yakın yüz planı), sonra yeniden çek.
+
 ## Yönetmenin RET listesi (tartışmasız)
-Hedefsiz bölüm · zayıf kanca · tekdüze plan · süreklilik hatası (kıyafet/eşya/ışık/konum) · karakter yüzü/sesi farklı ·
+Bozuk parmak/el · cismin içinden geçme (clipping) · şekil değiştiren nesne · Hedefsiz bölüm · zayıf kanca · tekdüze plan · süreklilik hatası (kıyafet/eşya/ışık/konum) · karakter yüzü/sesi farklı ·
 yazı/logo · dolu ambalaj · din/sosyal tabaka konusu · bir katmanla alay · "çeviri kokan" Romence.
 
 ## Bölüm notları (yönetmen her bölümü izledikten sonra yazar)

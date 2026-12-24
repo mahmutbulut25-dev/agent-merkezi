@@ -42,7 +42,9 @@ Her gün 6 masa sırayla çalışır. Bir masa geçmezse bölüm bir sonraki mas
   yaz, başlangıç karesini teslim/sorunsuz bir kareden türet (hikaye-video/notlar.md 24.12).
 
 ## 4. KALİTE MASASI (yayından önce, her klip; bitmiş bölüm ayrıca bağımsız KALİTE ŞEFİ alt ajanına gösterilir)
-Her klipten 1 sn aralıklı kareler + sesi kontrol et. RET sebepleri:
+Her klipten 1 sn aralıklı kareler (el/temas anlarında 0,5 sn + ellerin büyütülmüş kırpıntısı) + sesi kontrol et. RET sebepleri:
+- Bozuk parmak/el (altı/dört parmak, erimiş parmak), cismin içinden geçme (kapı, korkuluk, masa, duvar, başka karakter),
+  şekil değiştiren/kaybolan/çoğalan nesne (YONETMEN-NOTLARI "FİZİK VE ANATOMİ").
 - Nea Ursuz (veya diğer kalıcı karakter) referanstan farklı yüz/saç/bıyık/kıyafet; ses farklı.
 - Ekranda yazı, logo, marka, okunur tabela. Açık ambalajın içinde yiyecek.
 - Bozuk el/yüz, ani hızlı hareket, kopuk ses, replik söylenmemiş ya da yanlış söylenmiş.
