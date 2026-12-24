@@ -94,3 +94,4 @@
 | 2026-12-24 | Faci brioșe pentru o petrecere acasă? \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/set-6-forme-din-silicon-pentru-briose-rotunde-gri-5-5-25-cm-pachet-12-seturi-72-buc |  | https://youtube.com/shorts/RT9KbX70F_8 |
 | 2026-12-24 | ATLANDI (YouTube taslak/gizli bırakıldı): ürün kutusunda başka firma markası "Sunjoy" görünüyor — CLAUDE.md logo kuralı | https://ferroshop.ro/urun/set-12-markere-permanente-culoare-albastru-135-cm | | |
 | 2026-12-24 | ATLANDI (YouTube yüklenmedi): ürün etiketinde başka firma markası "Aroma Land" görünüyor — CLAUDE.md logo kuralı | https://ferroshop.ro/urun/ulei-parfumat-dorinta-10-ml | | |
+| 2026-12-24 | Ai cadoul, dar îți lipsește felicitarea? \| Felicitări cu plic \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/felicitari-cu-plic-cu-mesaje-din-litere-baloane-15-115-cm-4-modele-asortate-pachet-60-bucati |  | https://youtube.com/shorts/1D2RJmcNdn0 |
