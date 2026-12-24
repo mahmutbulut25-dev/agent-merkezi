@@ -57,8 +57,13 @@ Seviyen istemde yazar. Seviyenin üstünde iş yapmaya çalışma.
   Günlük hareketli dizi "Nea Ursuz" (24.12.2026): `hafiza/hareketli-video/` — reklamsız gündelik Romen hayatı (Faz A).
   NEA URSUZ AMBALAJSHOP KANALLARINDA YAYINLANMAZ (patron, 24.12.2026 18:44: "artık ambalajshopta yapmayalım ... farklı bir iş oldu"):
   dizi bölümleri AmbalajShop YouTube/TikTok/Instagram/Facebook/Pinterest kuyruğuna (shorts-kuyruk) KONMAZ, yükleyici "dizi" alanlı
-  videoyu ATLAR. Bitmiş bölüm `hafiza/hareketli-video/yayin-bekleyen/` klasöründe (mp4 + json) dizinin kendi kanalı açılana kadar bekler.
-  Üretim aynen devam eder.
+  videoyu ATLAR. Bitmiş bölüm dizinin kendi kanalına yüklenir (aşağıda).
+  Üretim aynen devam eder. DİZİNİN KENDİ KANALI (24.12.2026): YouTube "Nea Ursuz" @neaursuz (UCnJrEvuk5Qq3NXmpjxAKJVA,
+  matiskutu@gmail.com altında marka kanalı). Biten bölümü üretim görevi tarayıcıdan YouTube Studio ile bu kanala yükler
+  (studio.youtube.com/channel/UCnJrEvuk5Qq3NXmpjxAKJVA/videos/upload?d=ud&authuser=matiskutu@gmail.com; başlık/açıklama URETIM.md
+  biçimi; "Hayır, çocuklara özel değil"; yapay zekâ sorusu = Evet; Herkese açık; "Tanıt/Promote" ASLA). Dosya 3,8 MB'tan büyükse
+  önce 720x1280 küçült. Adres `hafiza/hareketli-video/yuklenenler.md`'ye yazılır. Kanal ayarları/görselleri: `hafiza/hareketli-video/kanal/`.
+  AmbalajShop'ta kalan: günlük kurye hikâye videosu + ürün Shorts'ları (patron: "sadece ustayı ayıracağız").
 
 - DİN VE SOSYAL TABAKA YOK (patron, 24.12.2026: "kesinlikle din ve sosyal tabakanın tepkisini çekecek konu olmasın.
   kesin kuralım."): hiçbir içerikte (video, dizi, paylaşım, blog) dini konu/sembol/ritüel/şaka ve zengin–fakir,
