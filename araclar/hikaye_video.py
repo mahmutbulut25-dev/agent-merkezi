@@ -46,20 +46,49 @@ def kareler(yol: str):
     return out, fps
 
 
+class KlipOkuyucu:
+    """Klipleri sırayla, kare kare okur (bütün kareleri belleğe almaz: 4–40 klipte de az bellek)."""
+
+    def __init__(self, klipler: list[str], baslar: list[float]):
+        self.klipler, self.baslar = klipler, baslar
+        self.aktif, self.cap, self.fps, self.idx, self.son = -1, None, 24.0, -1, None
+
+    def _ac(self, k: int):
+        if self.cap is not None:
+            self.cap.release()
+        self.cap = cv2.VideoCapture(self.klipler[k])
+        self.fps = self.cap.get(cv2.CAP_PROP_FPS) or 24
+        self.aktif, self.idx, self.son = k, -1, None
+
+    def kare(self, g: float) -> np.ndarray:
+        k = max(i for i, b in enumerate(self.baslar) if b <= g + 1e-6)
+        hedef = int((g - self.baslar[k]) * self.fps)
+        if k != self.aktif or hedef < self.idx:
+            self._ac(k)
+        while self.idx < hedef:
+            ok, f = self.cap.read()
+            if not ok:
+                break
+            self.idx += 1
+            self.son = f
+        if self.son is None:  # klip bitti / okunamadı: son kareyi koru
+            ok, f = self.cap.read()
+            self.son = f if ok else np.zeros((sv.H, sv.W, 3), np.uint8)
+            self.idx = max(self.idx, 0)
+        return cv2.resize(cv2.cvtColor(self.son, cv2.COLOR_BGR2RGB), (sv.W, sv.H), interpolation=cv2.INTER_CUBIC)
+
+
 class VideoKaynak:
-    """Sahnenin zemini tek parça video: parçalar [(global_baslangic, kareler, fps, ofset)]."""
+    """Sahnenin zemini tek parça video (KlipOkuyucu'dan)."""
 
     surekli = True  # shorts_video: sahne geçişinde kaydırma (whip) yapılmaz
 
-    def __init__(self, parcalar, sahne_bas):
-        self.parcalar, self.bas = parcalar, sahne_bas
+    def __init__(self, okuyucu: KlipOkuyucu, sahne_bas: float):
+        self.ok, self.bas = okuyucu, sahne_bas
         self.karart = sv._karartma(sv.H)
 
     def kare(self, t, sure):
-        g = self.bas + t
-        bas, kar, fps, ofs = [p for p in self.parcalar if p[0] <= g + 1e-6][-1]
-        i = min(int((g - bas + ofs) * fps), len(kar) - 1)
-        return np.clip(kar[i].astype(np.float32) * self.karart, 0, 255).astype(np.uint8)
+        return np.clip(self.ok.kare(self.bas + t).astype(np.float32) * self.karart, 0, 255).astype(np.uint8)
 
 
 def ses_profili(yol: str) -> str:
@@ -152,12 +181,8 @@ def birlestir(klipler: list[str], plan: list, son_kart: str | None, son_kart_bas
     kart = cikti + ".kart.mp4"
     baslar, klip_toplam = klip_baslangiclari(klipler)
     plan_kontrol(plan, klip_toplam)
-    parcalar = []
-    ilk = None
-    for b, k in zip(baslar, klipler):
-        kar, fps = kareler(k)
-        ilk = ilk if ilk is not None else kar[0]
-        parcalar.append((b, kar, fps, 0.0))
+    okuyucu = KlipOkuyucu(klipler, baslar)
+    ilk = KlipOkuyucu(klipler, baslar).kare(0.0)
     toplam = klip_toplam + SON_KART_SURE
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                           "-s", f"{sv.W}x{sv.H}", "-r", str(sv.FPS), "-i", "-", "-c:v", "libx264", "-preset",
@@ -166,7 +191,7 @@ def birlestir(klipler: list[str], plan: list, son_kart: str | None, son_kart_bas
         etiket = "AmbalajShop.ro" if son_kart else dizi_adi.title()  # Faz A dizi: ekranda marka yok, dizi adı var
         s = sv.Sahne("tam", Image.fromarray(ilk), metin, sure=bit - bas, marka_ad=etiket)
         sv.sahne_hazirla(s)
-        s.canli = VideoKaynak(parcalar, bas)
+        s.canli = VideoKaynak(okuyucu, bas)
         for k in range(round(bit * sv.FPS) - round(bas * sv.FPS)):
             t = k / sv.FPS
             p.stdin.write(sv.kare_ciz(s, t, bas + t, toplam).tobytes())

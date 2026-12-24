@@ -4,6 +4,9 @@ Patron (24.12.2026): "gerçek bir prodüksiyon şirketi gibi bu işi ciddiye ala
 izlenmelere göre profesyonelliğe geçeriz." → Bölümler AmbalajShop'un mevcut kanallarında yayınlanır (YouTube
 "ambalajshop shop", TikTok @ambalajshop.ro, AmbalajShop Facebook + Instagram). Ayrı kanal açılmaz.
 
+Ekip ve roller: agents/dizi-ekibi/EKIP.md (Yapımcı, Senarist, Yönetmen, Toplum Bilimci, Dil Editörü, Görüntü
+Yönetmeni, Kurgucu/Ses, Kalite Şefi, Analist + ChatGPT ortak yazar + Google çekim). İnceleme rolleri bağımsız alt ajan.
+
 Her gün 6 masa sırayla çalışır. Bir masa geçmezse bölüm bir sonraki masaya GEÇMEZ.
 
 ## 1. YAZI MASASI (senarist)
@@ -18,6 +21,9 @@ Her gün 6 masa sırayla çalışır. Bir masa geçmezse bölüm bir sonraki mas
   [ ] Tüyo genel, doğru, zararsız; sağlık/elektrik/gaz/finans/hukuk tavsiyesi yok.
   [ ] Faz A: reklam repliği, ürün adı, link, fiyat YOK. Ambalaj görünüyorsa BOŞ, yazısız, logosuz.
   [ ] Her klipte en fazla ~2 kısa replik (8 sn'ye sığar). Romence: python3 araclar/ro_kalite.py --dosya <replikler> --lt.
+- Sonra (EKIP.md sırası): ChatGPT ortak yazar (oturum varsa) → bağımsız alt ajanlar: YÖNETMEN (çekim listesi + plan
+  ölçeği + kamera + süreklilik) ve TOPLUM BİLİMCİ + DİL EDİTÖRÜ. Hepsi ONAY verene kadar (en fazla 2 tur) çekime geçilmez.
+  Yönetmenin çekim listesi senaryo dosyasına "ÇEKİM LİSTESİ" olarak eklenir.
 
 ## 2. HAZIRLIK MASASI (karakter + başlangıç kareleri)
 - karakterler/*.png referanslarını kullan. Karakter ilk kez giriyorsa önce resmini üret, karakterler/'e koy (BENIOKU.md).
@@ -33,7 +39,7 @@ Her gün 6 masa sırayla çalışır. Bir masa geçmezse bölüm bir sonraki mas
 - Flow "üçüncü taraf içerik" hatası verirse: promptta ünlü/çizgi film çağrışımı yapan kelimeyi çıkar, "original characters"
   yaz, başlangıç karesini teslim/sorunsuz bir kareden türet (hikaye-video/notlar.md 24.12).
 
-## 4. KALİTE MASASI (yayından önce, her klip)
+## 4. KALİTE MASASI (yayından önce, her klip; bitmiş bölüm ayrıca bağımsız KALİTE ŞEFİ alt ajanına gösterilir)
 Her klipten 1 sn aralıklı kareler + sesi kontrol et. RET sebepleri:
 - Nea Ursuz (veya diğer kalıcı karakter) referanstan farklı yüz/saç/bıyık/kıyafet; ses farklı.
 - Ekranda yazı, logo, marka, okunur tabela. Açık ambalajın içinde yiyecek.
@@ -62,5 +68,25 @@ Ret → aynı klip 1 kez yeniden çekilir. Yine ret → bölüm bugün YAYINLANM
 ## 7. ÖLÇÜM MASASI (pazar)
 ICERIK-HARITASI.md §7. olcum.md'ye yaz; en çok/en az izlenen bölümün nedeni tek satır.
 
+## 8. PAZAR FİLMİ (4–5 dk)
+Haftanın 5 bölümünün ham klipleri (dizi kartları hariç) + Senaristin yazdığı 6–8 yeni klip (giriş "Săptămâna asta în
+bloc…", bölümler arası bağlantılar, uzatılmış final) → python3 araclar/hikaye_video.py --klipler <hepsi sırayla>
+--plan film-plan.json --tema nea-ursuz --dizi-kart "Săptămâna viitoare:|<yay adı>". (Okuyucu kareleri sırayla okur;
+40 klipte de bellek sorunu yok.) Kuyruğa "film": true ile konur; yükleme görevi YouTube'a normal video olarak yükler
+(3 dk'yı geçen dikey video Shorts sayılmaz), TikTok'a da.
+
+## 9. SİNEMA VE KISA VİDEO ZANAATI (her masa uyar)
+- İlk 1 sn: hareket + yüz + soru. Logo/intro/siyah ekranla başlanmaz. İlk kare = küçük resim.
+- 2–3 sn kuralı: her 2–3 sn'de bir şey değişir (plan, ifade, yeni bilgi, ses vuruşu). Ölü an kırpılır.
+- Hedef–engel–dönüş: her bölümde karakterin küçük bir hedefi, komik engeli, sıcak çözümü var.
+- Plan dili: yakın (duygu) · orta (ilişki) · geniş (mekân). 180° kuralı, bakış yönü ve süreklilik korunur.
+- Komedi: üç vuruş, espriden önce duraklama, espriden sonra tepki planı, karakterden doğan şaka.
+- Ses: konuşma her şeyden önce net; müzik konuşmanın altında; espriden önce kısa sessizlik; ortam sesi gerçek.
+- Altyazı: kısa, okunur, konuşmayla eş zamanlı, üst güvenli alanda (alttaki uygulama düğmelerine çarpmaz).
+- Sessiz izlenebilirlik: ses kapalıyken de hikâye anlaşılmalı (çoğu kişi sessiz başlar).
+- Tekrar izleme: final kancası ve dizi kartı merak bırakır; seri numarası başlıkta.
+- Tutarlılık = güven: aynı yüz, aynı ses, aynı müzik, aynı açılış/kapanış sözü, aynı saat civarında yayın.
+- Ölç ve öğren: her pazar en çok tutan unsuru (kanca türü, plan, şaka türü) bir sonraki haftada artır.
+
 ## Kod (bölüm kodu)
-S1B00 = sezon 1 pilot, S1B01…S1B20 bölümler, S1C1…S1C4 cumartesi özetleri. Başlıktaki #n = S1B numarası (pilot #0).
+S1B00 = sezon 1 pilot, S1B01…S1B20 bölümler, S1C1…S1C4 cumartesi özetleri, S1F1…S1F4 pazar filmleri. Başlıktaki #n = S1B numarası (pilot #0).

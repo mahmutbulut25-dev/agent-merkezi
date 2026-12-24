@@ -8,6 +8,8 @@ Patron kararları (24.12.2026, sırayla):
 - "gerçek bir prodüksiyon şirketi gibi bu işi ciddiye alalım. onun için bunu büyüttükten sonra reklamda veririz."
 - "ambalajshop altında çalışsın izlenmelere göre profesyonelliğe geçeriz." → bölümler AmbalajShop'un mevcut kanallarında; ayrı kanal yok.
 - "hareketli videoyu 5 tane mail üzerinden ilerletelim sonra baktık ki tuttu hemen ücretli versiyona geçeriz." → HESAPLAR.md
+- "ilk üretime bugün şimdi başlayalım. ortalama hikayelerimiz shortta en çok izlenecek şekilde olsun. 4 veya 5 dk olabilir" · "bütün sinema ve kısa video oluşturucular neye dikkat ediyorsa biz de ona dikkat edeceğiz" · "iyi bir yönetmen, hikâyeci, toplum bilimci olacak" → ekip: agents/dizi-ekibi/EKIP.md
+- "tek benim dediklerime bakma her toplumun katmanına hitap etmesi için de hikaye oluşturabiliriz. baktık ki günlük 4 veya 5 milyon izleniyor, daha ciddi harcamalar da yaparız." → §3b
 Üretim hattı ve kontrol listeleri: URETIM.md. Bölüm senaryoları: bolumler/.
 
 ÖNCELİK SIRASI (her bölüm bu sırayla kontrol edilir):
@@ -75,7 +77,22 @@ Moldoveni, Romi vb. ASLA), alkol vurgusu, para/ekonomi şikâyeti, gerçek kişi
 DİL: Repliklerde kısa, doğal, günlük Romence; deyimler doğru olmalı (araclar/ro_kalite.py --lt). Emin olunmayan deyim
 kullanılmaz. Türkçeden çeviri kokan cümle kurulmaz.
 
-## 4. BÖLÜM KALIBI (her bölüm — 4 klip × 8 sn = 32 sn + 3 sn dizi kartı)
+## 3b. KİTLE KATMANLARI (her katmandan biri kendini görsün)
+Nea Ursuz merkezdir; blokta her katmandan bir komşu yaşar. Her hafta yayı bir katmanı öne çıkarır, 4 haftada döngü
+tamamlanır; her bölümde en az iki kuşak/katman karşılaşır (komedi oradan doğar).
+| Katman | Temsilcisi (blokta) | Tipik konular |
+|---|---|---|
+| Emekliler | Nea Ursuz, Tanti Lili | asansör, pazar, sağlıklı yaşam DEĞİL (sağlık yok) → komşuluk, gelenek, torun |
+| Küçük esnaf / HoReCa (müşterimiz) | Luca (pizzacı) | yoğun akşam, zor müşteri, tedarik, işi büyütme |
+| Genç aile | Mihai & Andreea + bebek arabası (bebek görünmez/arka planda) | uykusuzluk, kreş sırası, aile ziyareti |
+| Gençler / öğrenci | Radu (2. kattaki öğrenci kiracı) | sınav, telefon, kira, mutfak bilmemek |
+| Ofis çalışanı / evden çalışan | Cristina (online toplantılar) | toplantıda komşu gürültüsü, kahve, trafik |
+| Yurt dışındaki Romenler (diaspora) | Ioana (yurt dışında çalışıyor, bayramda gelir) | eve dönüş, valiz, "pachetul de acasă", özlem |
+| Kurum / kural | Domnul Vasile (yönetici) | toplantı, aidat değil → kurallar, duyurular |
+Yeni karakter girerken: önce resmi (karakterler/), bu tabloya satır. Hiçbir katman alay konusu yapılmaz; herkes
+sevimli, herkesin bir haklı tarafı var.
+
+## 4. BÖLÜM KALIBI (her bölüm — 4–5 klip × 8 sn = 32–40 sn + 3 sn dizi kartı; Shorts'ta en çok izlenen aralık 30–50 sn)
 | Zaman | Vuruş | İçerik |
 |---|---|---|
 | 0–3 sn | KANCA | Ortadan başla: Nea Ursuz yakın plan, şaşırtıcı an/soru ("Măi să fie! …?"). Dünkü kancanın devamı. |
@@ -89,18 +106,36 @@ Altyazı = konuşulan Romence (kısa, ≤ ~40 karakter). Tüyo anında: "📒 Sf
 TÜYO KURALI: genel, doğru, zararsız gündelik bilgi (düzen, tasarruf etmeden önce düşünmek, saklama, hazırlık,
 komşuluk). Sağlık/ilaç/elektrik/gaz/finans/hukuk tavsiyesi YOK. Ürün iddiası YOK. Emin olunamayan tüyo kullanılmaz.
 
-## 5. YAYIN DÜZENİ (az ve öz)
-- Pazartesi–Cuma: 1 bölüm/gün. Hafta = 1 hikâye yayı (5 bölüm); cuma yayı kapatır ve haftanın büyük kancasını atar.
-- Cumartesi: "Carnețelul lui Nea Ursuz" — 2 klip (16 sn): haftanın 5 tüyosunu komik özetle okur.
-- Pazar: üretim yok; eksik bölüm varsa tamamlanır; haftalık ölçüm (7).
-- Bölüm başarısız olursa dizi ATLAMAZ: ertesi gün aynı bölüm yapılır.
-- Başlık: "Nea Ursuz #<n> – <Romence başlık> #Shorts". Açıklama: 1 cümle özet + "Voi ce ați fi făcut?" +
-  "#NeaUrsuz #viațadebloc #România" + "Animație realizată cu inteligență artificială." (Faz A: link ve marka yok.)
+## 5. YAYIN DÜZENİ (az ve öz) — süreler
+Patron "4 veya 5 dk olabilir" dedi. YouTube Shorts en fazla 3 dk; Shorts'ta en çok izlenenler 30–60 sn aralığında.
+Bu yüzden iki biçim:
+- GÜNLÜK BÖLÜM (Shorts/Reels/TikTok): 35–50 sn, 4–5 klip. Pazartesi–Cuma (+ pilot). Hafta = 1 hikâye yayı.
+- PAZAR FİLMİ (normal YouTube videosu + Facebook video + TikTok): 4–5 dk. Haftanın 5 bölümü + yeni bağlantı/ek sahneler
+  (6–8 klip) tek film olarak; başında 10 sn "Săptămâna asta în bloc…" girişi. Pazar 1'den itibaren (3.01.2027).
+- Cumartesi: "Carnețelul lui Nea Ursuz" — 2 klip (16 sn): haftanın tüyoları, komik özet.
+- Bölüm başarısız olursa dizi ATLAMAZ: ertesi gün aynı bölüm yapılır; takvim bir gün kayar.
+- Başlık: "Nea Ursuz #<n> – <Romence başlık> #Shorts" (film: "Nea Ursuz – Săptămâna <n>: <yay adı>").
+  Açıklama: 1 cümle özet + "Voi ce ați fi făcut?" + "#NeaUrsuz #viațadebloc #România" + "Animație realizată cu
+  inteligență artificială." (Faz A: link ve marka yok.)
+
+YAYIN TAKVİMİ (üretim görevi bu tarihleri izler):
+| Tarih | Kod | Bölüm |
+|---|---|---|
+| Perşembe 24.12 (Ajun, akşam) | S1B00 | Pilot "Faceți cunoștință cu Nea Ursuz" |
+| 25–27.12 | — | Crăciun tatili, üretim yok (pilot başarısızsa 25.12'de yeniden) |
+| Pzt 28.12 | S1B01 | Liftul |
+| Salı 29.12 | S1B02 | Salata de boeuf |
+| Çarş 30.12 | S1B03 | DJ Ursuz |
+| Perş 31.12 | S1B04 | Regulamentul |
+| Cuma 1.01 | S1B05 | La mulți ani! |
+| Cmt 2.01 | S1C1 | Carnețelul |
+| Paz 3.01 | S1F1 | Film: Revelionul din bloc (4–5 dk) |
+Sonraki haftalar aynı düzen (Pzt–Cuma bölüm, Cmt özet, Paz film).
 
 ## 6. SEZON HARİTASI (gerçek takvimle)
 
 ### SEZON 1 — "Iarna în bloc" (Kış blokta) — 25.12.2026 → 22.01.2027
-PİLOT (Cuma 25.12, Crăciun) — #0 "Faceți cunoștință cu Nea Ursuz": asansör bozuk, Nea Ursuz merdivende kendini izleyiciye tanıtır ("Mă cheamă Ursuz, dar numai pe nume!"), kapıda Tanti Lili cozonacla "Crăciun fericit!", aşağıda Luca pizzacıyı kapatıyor. Tüyo: bayramda komşunun kapısını çal. Kanca: "Luni: Revelionul din bloc!" → bolumler/S1-H1.md
+PİLOT (Perşembe 24.12 akşamı, Ajunul Crăciunului) — #0 "Faceți cunoștință cu Nea Ursuz": asansör bozuk, Nea Ursuz merdivende kendini izleyiciye tanıtır ("Mă cheamă Ursuz, dar numai pe nume!"), kapıda Tanti Lili cozonacla "Crăciun fericit!", aşağıda Luca pizzacıyı kapatıyor. Tüyo: bayramda komşunun kapısını çal. Kanca: "Luni: Revelionul din bloc!" → bolumler/S1-H1.md
 
 HAFTA 1 (28.12–1.01) "Revelionul din bloc" → tam senaryo: bolumler/S1-H1.md
 - #1 "Liftul" — asansör yine bozuk; Nea Ursuz 4. kata kocaman bir torbayla çıkar; Lili kapıda: blokta Revelion yemeği. Kanca: "Tu aduci… salata de boeuf?!"
@@ -135,6 +170,7 @@ Her sezonun tam bölüm listesi, sezon bitmeden 2 hafta önce bu dosyaya yazıl�
 ## 7. ÖLÇÜM VE "TUTTU MU" KARARI
 Her pazar: YouTube Studio (bölümlerin olduğu kanal) — son 7 günün bölümleri: görüntülenme, ortalama izlenme %, abone
 artışı; Meta Business Suite'te aynı Reels'in erişimi; TikTok görüntülenme. Kayıt: olcum.md.
+Hedef (patron): günlük milyonlarca izlenme; o seviyeye gelince "daha ciddi harcamalar" patron kararıyla.
 EŞİK (raporda patrona tek satır; karar patronun): 2 hafta üst üste bölüm başına ortalama ≥ 300 görüntülenme VE
 ortalama izlenme ≥ %60 → "Faz B (sponsor) ve ücretli üretim için hazır" önerisi. Para harcama/abonelik Claude
 tarafından ASLA yapılmaz.
