@@ -36,7 +36,7 @@ Amaç: hiçbir Google hesabı kısıtlanmasın, askıya alınmasın, şüpheli i
 |---|---|---|---|---|
 | 1 | matiskutu@gmail.com | ANA hesap; Nea Ursuz + Mesterul Luca burada kayıtlı | evet | evet |
 | 2 | office@ambalajshop.ro | DİNLENMEDE: 24.12 → 31.12 (kredi bitince 'upgrade' bandı çıktı; kural) · proje "Dec 24 - 16:12" | evet: Nea Ursuz (Algenib custom) | evet (Nea Ursuz) |
-| 3 | novapakro@gmail.com | | ilk kullanımda kur | ilk kullanımda kontrol et |
+| 3 | novapakro@gmail.com | ⚠️ günlük ilk 20 kredi AmbalajShop kurye hikâye videosuna ayrılır (09:53 görevi; office dinlenmedeyken); dizi kalanı kullanır | ilk kullanımda kur | ilk kullanımda kontrol et |
 | 4 | emmarromania@gmail.com | | ilk kullanımda kur | ilk kullanımda kontrol et |
 | 5 | (bulunacak) | Chrome profillerinde oturumu AÇIK başka bir Google hesabı (Flow avatar menüsünde "oturum kapatıldı" yazmayan). Bulununca adını buraya yaz. | — | — |
 

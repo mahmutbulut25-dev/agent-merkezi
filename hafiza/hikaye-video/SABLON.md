@@ -1,9 +1,9 @@
 # AmbalajShop Hikâye Videosu — Şablon v1 (patron onaylı, 17.12.2026)
 
-> **24.12.2026 PATRON KARARI:** Günlük kurye hikâye videosu bırakıldı; yerine her gün 1 bölüm **"Nea Ursuz" dizisi**
-> çekilir → `hafiza/hareketli-video/` (ICERIK-HARITASI.md, URETIM.md, HESAPLAR.md). Bu dosyadaki kural 1 (ambalaj boş),
-> 5, 6, 7, 9 ve "Teknik" bölümü dizi için de geçerlidir. Kural 2–4 (AmbalajShop tavsiyesi, kurye kalıbı, 5. sn'de marka)
-> dizinin Faz A'sında UYGULANMAZ (patron: "herşey ambalaj değil ... önce romenler kendinden biri gibi hissetsin").
+> **24.12.2026 18:48 PATRON KARARI (güncel):** Günlük kurye hikâye videosu AmbalajShop için DEVAM EDER (patron: "bu video
+> yapmıştın bu devam etsin", "ambalajshop için"). "Nea Ursuz" dizisi AYRI bir iştir, kendi kanalında yayınlanır
+> (`hafiza/hareketli-video/`), AmbalajShop'a yüklenmez. Kurye videosu kredisi: novapakro@gmail.com hesabının günlük ilk 20 kredisi
+> (2 klip) bu videoya ayrılır (HESAPLAR.md); dizi o hesabın kalan kredisini kullanır. O hesap dinlenmedeyse sıradaki dinlenmeyen hesap.
 
 Günde 1 adet, sadece AmbalajShop. Diğer 6 Shorts üretimi aynen devam eder; hikâye videosu bunlara EK'tir.
 Araç: Google Flow (flow.google.com), ücretsiz günlük 50 kredi. Resim (Nano Banana) = 0 kredi,
