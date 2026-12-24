@@ -62,7 +62,7 @@ marka ürün, gerçek kişi, gerçek dükkân yok.
 
 ## 2. KARAKTERLER
 GÖRSEL STİL v2 (patron, 24.12.2026 18:18: "yan karakterler gerçek insan görseli olsun. ortamların görselleri de gerçek olsun ...
-sadece Nea ve yanındaki yeğeni pizzacı olan karikatürize olabilir. ama diğerleri gerçeğe yakın olsun") — S1B01'den itibaren:
+sadece Nea ve yanındaki yeğeni pizzacı olan karikatürize olabilir. ama diğerleri gerçeğe yakın olsun") — S1B02'den itibaren (S1B01 pilotla aynı v1 stilde biter):
 - ORTAM: fotogerçekçi (gerçek bir Bükreş bloğu, gerçek ışık, gerçek dokular) — "photorealistic live-action look".
 - NEA URSUZ + LUCA: aynı stilize 3D karakterler (yüz, bıyık, kasket, ses DEĞİŞMEZ), ama gerçek dünyaya oturtulmuş:
   gerçek ışık, gölge, yansıma, kumaş dokusu — "stylized CG character integrated into a live-action photographic scene,

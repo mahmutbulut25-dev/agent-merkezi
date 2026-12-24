@@ -14,8 +14,8 @@ Gerçek dünya + gerçek insanlar; sadece Nea Ursuz ve Luca stilize CG. Uygulama
 3. Gerçek insanlarda parmak/yüz bozulması daha çok göze batar → FİZİK VE ANATOMİ kuralı iki kat sıkı; yakın planda eller
    kadraj dışında tutulabilir.
 4. Gerçek insan sahnelerinde "photorealistic fictional person, not resembling any real or famous person" ŞART.
-5. S1B01 için 24.12 akşamı stil v1 (çizgi) ile çekilmiş klipler KULLANILMAZ; S1B01 25.12'de stil v2 ile baştan çekilir
-   (kredi-gunlugu'ndaki o akşamki "YARIM" satırı geçersizdir).
+5. GÜNCEL (18:30, patron "başladığın hikâyeyi şimdi bitir"): S1B01 stil v1 ile bitirilir (o akşamki klipler geçerli, eksikler
+   25.12 sabahı aynı stille). Stil v2, S1B02 "Ucenicul" — servis dünyasına geçiş — ile başlar; stil testi S1B02'den önce yapılır.
 
 ## Hikâye omurgası (her bölüm bu 5 soruya EVET demeli, yoksa çekilmez)
 1. Nea Ursuz'un bu bölümde NE İSTEDİĞİ ilk 5 sn'de belli mi? (asansörle çıkmak, salatayı yetiştirmek, müzik bulmak…)
