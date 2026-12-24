@@ -2,7 +2,7 @@
 
 > **24.12.2026 18:48 PATRON KARARI (güncel):** Günlük kurye hikâye videosu AmbalajShop için DEVAM EDER (patron: "bu video
 > yapmıştın bu devam etsin", "ambalajshop için"). "Nea Ursuz" dizisi AYRI bir iştir, kendi kanalında yayınlanır
-> (`hafiza/hareketli-video/`), AmbalajShop'a yüklenmez. Kurye videosu kredisi: novapakro@gmail.com hesabının günlük ilk 20 kredisi
+> (`hafiza/hareketli-video/`), AmbalajShop'a yüklenmez. Kurye videosu kredisi (24.12 23:32 güncel): office@ambalajshop.ro hesabının günlük ilk 20 kredisi (novapakro Flow'da kullanılmaz)
 > (2 klip) bu videoya ayrılır (HESAPLAR.md); dizi o hesabın kalan kredisini kullanır. O hesap dinlenmedeyse sıradaki dinlenmeyen hesap.
 
 Günde 1 adet, sadece AmbalajShop. Diğer 6 Shorts üretimi aynen devam eder; hikâye videosu bunlara EK'tir.
