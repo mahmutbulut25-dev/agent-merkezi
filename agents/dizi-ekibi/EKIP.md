@@ -41,6 +41,8 @@ Zanaat:
 - Cumartesi özeti ve Pazar filmi (URETIM.md §8) için bağlantı sahnelerini de o yazar.
 
 ## 3. YÖNETMEN (director) — İNCELEME + çekim listesi
+Dizinin yönetmeni Claude'dur (patron: "sen yönetmensin"). Bağlayıcı talimatlar: hafiza/hareketli-video/YONETMEN-NOTLARI.md
+— Yönetmen alt ajanına bu dosya da verilir; "Hikâye omurgası" 5 sorusundan biri HAYIR ise bölüm çekilmez, senaryo düzeltilir.
 Senaryoyu çekilebilir plan listesine çevirir ve inceler:
 - Plan çeşitliliği: K1 yakın plan (kanca, yüz), K2 geniş/orta (mekânı kur), K3 iki kişilik orta plan, K4 yakın tepki.
   Aynı plan ölçeği art arda 2'den fazla olmaz. Her klipte bir kamera hareketi (yavaş dolly-in, pan, takip) yazılır.
