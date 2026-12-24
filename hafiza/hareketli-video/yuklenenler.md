@@ -1,4 +1,5 @@
 # Nea Ursuz — kendi kanalına yüklenenler
-| tarih | bölüm | YouTube (@neaursuz) | not |
+| tarih | bölüm | YouTube (@neaursuz) | not / TikTok (@neaursuz) |
 |---|---|---|---|
 | 2026-12-24 | S1B00 pilot "Faceți cunoștință cu Nea Ursuz" | https://youtube.com/shorts/hPjlDJea-MA | AmbalajShop YouTube'daki kopyası silindi; AmbalajShop TikTok kopyası (7722903389775990039) web'den silinemiyor ("ticari içerik" etiketi) → patron uygulamadan silecek |
+| 2026-12-24 | S1B00 pilot (TikTok) | — | TikTok @neaursuz: https://www.tiktok.com/@neaursuz/video/7722923754761866518 (AI etiketi açık, Herkes) |
