@@ -83,3 +83,4 @@
 | 2026-12-24 | Cum pregătești supa pentru livrare? \| Bol Supă Carton \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/bol-supa-carton-14-oz-cu-capac-colorat-GtNf0 | https://youtube.com/shorts/dhSwL4O0X8c |
 | 2026-12-24 | Pregătești frigărui și îți trebuie bețe? \| Bețe pentru Frigărui din Bambus \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/bete-frigarui-din-bambus-150-bucati-5upDK | https://youtube.com/shorts/VnST__f5-Q4 |
 | 2026-12-24 | Ai comenzi de salate la pachet? \| Bol Salată Carton \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/bol-salata-550-ml-carton-fresh-salad-bEpit | https://youtube.com/shorts/Rj-uYGdjDHE |
+| 2026-12-24 | Ai supă în meniu și la pachet? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/bol-supa-carton-kraft-16-oz-cu-capac-etans-kh2VY | https://youtube.com/shorts/YE98d5Cv2XM |
