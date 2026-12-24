@@ -5,38 +5,38 @@
 ## Categorii
 
 - [Feronerie](https://ghid-instalatii-scule.pages.dev/feronerie/): 372 produse
-- [Accesorii instalatii termice](https://ghid-instalatii-scule.pages.dev/accesorii-instalatii-termice/): 231 produse
+- [Accesorii instalatii termice](https://ghid-instalatii-scule.pages.dev/accesorii-instalatii-termice/): 229 produse
 - [Unelte zidarie si zugravit](https://ghid-instalatii-scule.pages.dev/unelte-zidarie-si-zugravit/): 139 produse
 - [Sisteme fixare](https://ghid-instalatii-scule.pages.dev/sisteme-fixare/): 131 produse
 - [Baterii sanitare](https://ghid-instalatii-scule.pages.dev/baterii-sanitare/): 130 produse
-- [Fiting alama](https://ghid-instalatii-scule.pages.dev/fiting-alama/): 122 produse
+- [Fiting alama](https://ghid-instalatii-scule.pages.dev/fiting-alama/): 123 produse
 - [Scule electrice si accesorii](https://ghid-instalatii-scule.pages.dev/scule-electrice-si-accesorii/): 115 produse
 - [Elemente asamblare lemn](https://ghid-instalatii-scule.pages.dev/elemente-asamblare-lemn/): 99 produse
 - [Teava si fiting PPR](https://ghid-instalatii-scule.pages.dev/teava-si-fiting-ppr/): 99 produse
 - [Racorduri flexibile pentru apa](https://ghid-instalatii-scule.pages.dev/racorduri-flexibile-pentru-apa/): 90 produse
-- [Accesorii instalatii](https://ghid-instalatii-scule.pages.dev/accesorii-instalatii/): 87 produse
-- [Robineti apa](https://ghid-instalatii-scule.pages.dev/robineti-apa/): 85 produse
+- [Accesorii instalatii](https://ghid-instalatii-scule.pages.dev/accesorii-instalatii/): 85 produse
+- [Robineti apa](https://ghid-instalatii-scule.pages.dev/robineti-apa/): 84 produse
 - [Accesorii Baie](https://ghid-instalatii-scule.pages.dev/accesorii-baie/): 78 produse
-- [Sifoane si rigole](https://ghid-instalatii-scule.pages.dev/sifoane-si-rigole/): 67 produse
+- [Sifoane si rigole](https://ghid-instalatii-scule.pages.dev/sifoane-si-rigole/): 64 produse
 - [Pompe hidrofoare si accesorii](https://ghid-instalatii-scule.pages.dev/pompe-hidrofoare-si-accesorii/): 63 produse
-- [Accesorii sanitare](https://ghid-instalatii-scule.pages.dev/accesorii-sanitare/): 61 produse
 - [Accesorii gradina](https://ghid-instalatii-scule.pages.dev/accesorii-gradina/): 59 produse
 - [Accesorii și piese pentru instalații sanitare](https://ghid-instalatii-scule.pages.dev/accesorii-si-piese-pentru-instalatii-sanitare/): 59 produse
+- [Accesorii sanitare](https://ghid-instalatii-scule.pages.dev/accesorii-sanitare/): 58 produse
 - [Fiting negru](https://ghid-instalatii-scule.pages.dev/fiting-negru/): 50 produse
 - [Teava pex al pex si fitinguri detasabile](https://ghid-instalatii-scule.pages.dev/teava-pex-al-pex-si-fitinguri-detasabile/): 42 produse
 - [Accesorii si robineti gaz](https://ghid-instalatii-scule.pages.dev/accesorii-si-robineti-gaz/): 40 produse
 - [Fiting cupru](https://ghid-instalatii-scule.pages.dev/fiting-cupru/): 40 produse
 - [Fiting pentru teava PEHD](https://ghid-instalatii-scule.pages.dev/fiting-pentru-teava-pehd/): 36 produse
-- [Capace WC și accesorii de baie](https://ghid-instalatii-scule.pages.dev/capace-wc-si-accesorii-de-baie/): 33 produse
+- [Capace WC și accesorii de baie](https://ghid-instalatii-scule.pages.dev/capace-wc-si-accesorii-de-baie/): 35 produse
 - [Fiting presare](https://ghid-instalatii-scule.pages.dev/fiting-presare/): 33 produse
 - [Filtre apa](https://ghid-instalatii-scule.pages.dev/filtre-apa/): 29 produse
 - [Fiting GEBO](https://ghid-instalatii-scule.pages.dev/fiting-gebo/): 21 produse
-- [Fiting pex al pex fix](https://ghid-instalatii-scule.pages.dev/fiting-pex-al-pex-fix/): 21 produse
+- [Fiting pex al pex fix](https://ghid-instalatii-scule.pages.dev/fiting-pex-al-pex-fix/): 20 produse
 - [Baterii sanitare pentru baie și bucătărie](https://ghid-instalatii-scule.pages.dev/baterii-sanitare-pentru-baie-si-bucatarie/): 18 produse
 - [Robineti trecere](https://ghid-instalatii-scule.pages.dev/robineti-trecere/): 17 produse
 - [Rame aerisire si usite vizitare](https://ghid-instalatii-scule.pages.dev/rame-aerisire-si-usite-vizitare/): 16 produse
 - [Unelte de masura si trasare](https://ghid-instalatii-scule.pages.dev/unelte-de-masura-si-trasare/): 16 produse
-- [Fiting alama pentru teava cupru](https://ghid-instalatii-scule.pages.dev/fiting-alama-pentru-teava-cupru/): 13 produse
+- [Fiting alama pentru teava cupru](https://ghid-instalatii-scule.pages.dev/fiting-alama-pentru-teava-cupru/): 14 produse
 - [Garnituri](https://ghid-instalatii-scule.pages.dev/garnituri/): 12 produse
 - [Baterii sanitare gama 600](https://ghid-instalatii-scule.pages.dev/baterii-sanitare-gama-600/): 11 produse
 - [Scule de mână](https://ghid-instalatii-scule.pages.dev/scule-de-mana/): 11 produse
@@ -58,6 +58,9 @@
 
 ## Ghiduri
 
+- [Cum aerisești caloriferul și ce aerisitor alegi: manual sau automat?](https://baiesibucatarie.wordpress.com/2026/12/24/cum-aerisesti-caloriferul-si-ce-aerisitor-alegi-manual-sau-automat/)
+- [Bacuri TH pentru PEX-AL-PEX: 16, 20 sau 26 mm?](https://sfatul-instalatorului.tumblr.com/post/836869847086399488)
+- [Vas de expansiune: cum deosebești modelul de încălzire, cel sanitar și cel de hidrofor](https://sfatul-instalatorului.tumblr.com/post/836856843700731904)
 - [Trusă de sudură PPR: 20–32 mm sau 20–63 mm?](https://sfatul-instalatorului.tumblr.com/post/836779232911900672)
 - [Hidrofor pentru casă: cum alegi după adâncimea apei, debit și vas de 24 sau 50 L?](https://ghid-instalatii.blogspot.com/2026/12/hidrofor-pentru-casa-cum-alegi-dupa.html)
 - [Termostat de ambient cu fir sau fără fir: când merită programarea pe 7 zile și WiFi?](https://sfatul-instalatorului.tumblr.com/post/836766241140211712)
@@ -85,9 +88,6 @@
 - [Pompă de recirculare nouă: ce racorduri verifici înainte să o montezi?](https://sfatul-instalatorului.tumblr.com/post/835334704634953728)
 - [Rigolă de duș: ce lungime alegi (400–900 mm) și cum diferă modelele clasic, Stylish și placabil?](https://baiesibucatarie.wordpress.com/2026/12/04/rigola-de-dus-ce-lungime-alegi-400-900-mm-si-cum-difera-modelele-clasic-stylish-si-placabil/)
 - [Termostat de imersie: ce înseamnă teacă de 10 cm, IP40 și 0–90°C?](https://sfatul-instalatorului.tumblr.com/post/834970252134825984)
-- [Furtun de evacuare pentru mașina de spălat: extensibil 1–3 m sau fix de 2 m?](https://sfatul-instalatorului.tumblr.com/post/834879576432918528)
-- [Robinet de grădină (dublu serviciu): cu bilă, cu ventil sau cu cartuș ceramic? Cum alegi](https://ghid-instalatii.blogspot.com/2026/12/robinet-de-gradina-dublu-serviciu-cu.html)
-- [Racord flexibil din inox pentru boiler sau centrală: ce verifici înainte să-l alegi?](https://sfatul-instalatorului.tumblr.com/post/834517289718136832)
 
 ## Optional
 
