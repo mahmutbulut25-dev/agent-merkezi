@@ -13,3 +13,12 @@
 - Klip 1 iki kez "Üçüncü taraf içerik sağlayıcıların menfaatleri nedeniyle..." hatası verdi (kredi düşmedi). Sorun resmindeki aşçı (kıvırcık saç + aşçı şapkası + bakır tencereli bistro) büyük ihtimalle bilinen bir animasyon karakterine benzetildi.
 - Çözüm: sorun resmini, klip 2'de sorunsuz geçen teslimat resmini referans vererek "kurye ve koliyi kaldır, aynı aşçı, yanına arkadaş" diye düzenlettim; arkadaş kadın (yeşil hırka). Bu resimle klip 1 geçti. Bundan sonra: önce teslimat resmini üret, sorun resmini ondan türet; promptta "Pixar" yazma, "original characters" yaz.
 - Nano Banana 3 resimleri (x2, 4 kez) bu sefer kredi düşürmedi; 2 başarılı video = 20 kredi.
+
+## 2026-12-24 akşam — Nea Ursuz S1B01 (office hesabı)
+- Konuşmalı klip yöntemi: Video → Frames (Kareler), 9:16, Veo 3.1 Lite x1. Promptta "@" yazınca varlık seçici açılır → "Nea Ursuz"
+  karakterini (Algenib custom sesi) prompta çip olarak ekle; Start'a başlangıç karesini koy. Ses karakterden gelir.
+- Nano Banana 3, x1 = 0 kredi (6 resim, kredi düşmedi).
+- K7 ("radyo kısık enstrümantal müzik çalıyor" + oturan yalnız adam karesi) 2 kez "third-party content providers" hatası (kredi
+  düşmedi). Müzik çalma tarifi yazma; kare değiştir.
+- İndirme: düzenleyici sayfasında tek <video> var; fetch → blob → a[download]. Kare indirmede küçük resim 288×512 geliyor (kontak
+  için yeterli).

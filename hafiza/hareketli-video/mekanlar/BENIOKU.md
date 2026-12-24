@@ -6,9 +6,9 @@ karesi seçilip buraya konur; sonraki bütün bölümlerde o mekânın her kares
 
 | Mekân | Dosya | Sabitler (değişmez) |
 |---|---|---|
-| Blok merdiven boşluğu (zemin kat, asansör kapısı) | merdiven-zemin.png | eski gri-bej taş basamaklar, yeşil boyalı demir korkuluk, eski asansör kapısı (yazısız), solda yazısız posta kutuları; kışın soğuk beyaz-mavi koridor ışığı |
-| 4. kat sahanlığı | sahanlik-4.png | iki yeşil kapı karşılıklı: SOLDA Nea Ursuz, SAĞDA Tanti Lili; kapı önünde paspas; tavanda tek sıcak ampul |
-| Nea Ursuz'un mutfağı | mutfak-ursuz.png | küçük, 80'ler dolapları (krem), pencerede saksı, masada çiçekli muşamba, duvarda eski radyo rafı |
+| Blok merdiven boşluğu (zemin kat, asansör kapısı) | merdiven-zemin.png (pilot K1 karesi) | eski gri-bej taş basamaklar, yeşil boyalı demir korkuluk, eski asansör kapısı (yazısız), solda yazısız posta kutuları; kışın soğuk beyaz-mavi koridor ışığı |
+| 4. kat sahanlığı | sahanlik-4.png (pilot K2 karesi; sağda Lili) | iki yeşil kapı karşılıklı: SOLDA Nea Ursuz, SAĞDA Tanti Lili; kapı önünde paspas; tavanda tek sıcak ampul |
+| Nea Ursuz'un mutfağı | mutfak-ursuz.png (S1B01 K7 karesi, yönetmen onaylı 24.12) | küçük, 80'ler dolapları (krem), pencerede saksı, masada çiçekli muşamba, duvarda eski radyo rafı |
 | (ESKİ — pilot) Luca'nın pizzacısı (blokun altı; artık YOK) | pizzeria-luca.png | taş fırın arkada, ahşap tezgâh, arka rafta düz/yazısız kutular, sıcak sarı ışık, tabela YAZISIZ |
 | SERVICE-UL LUI NEA URSUZ (sanayi) | service-auto-gercek.png | eski ama düzenli küçük tamirhane: tek araç lifti, arka duvarda alet panosu, köşede eski radyo ve çay ocağı, kışın küçük soba, sürgülü garaj kapısı; tabela/afiş/marka YOK; dışarıda sanayi sokağı (gri, karlı) |
 | Blokun önü | blok-onu.png | 4 katlı eski blok, önünde bank ve bir ağaç, kışın kar |
@@ -37,3 +37,12 @@ KURALLAR:
 3. Videoda yazı hareket edince bozulabilir: tabelalı planlarda kamera sabit veya çok yavaş; tabela kadrajda küçük/arka planda.
    Veo'nun kendi kendine eklediği her yazı (altyazı, yeni tabela) yine RET.
 4. AmbalajShop adı/logosu tabelalarda Faz A'da YOK.
+
+## Kameraman ipuçları (24.12 S1B01)
+- Mutfak kareleri: önce geniş mekân karesi (K7) üret, sonraki yakın planları "same kitchen and lighting as the reference image"
+  + o kare + Nea Ursuz karakteri referansıyla türet → 4 karede mekân/ışık birebir tuttu.
+- Kıyafet tarifi daima "brown knitted vest over a plaid shirt" (hırka YAZMA; referansta yok).
+- Gülen yüz zor çıkıyor (karakter tasarımı huysuz): önce kareyi üret, sonra "Edit the reference image… change only his facial
+  expression" ile ifadeyi düzelt (0 kredi).
+- İÇ MEKÂNDA KAR: "winter evening/snowy window" yazınca Veo kar tanelerini odanın İÇİNE de yağdırabiliyor (K19 RET). Her iç
+  mekân promptuna: "indoors, no snow or particles inside the room, snow only visible outside through the window glass".

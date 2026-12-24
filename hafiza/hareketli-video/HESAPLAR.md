@@ -35,7 +35,7 @@ Amaç: hiçbir Google hesabı kısıtlanmasın, askıya alınmasın, şüpheli i
 | # | Hesap | Not | Karakterler bu hesapta kayıtlı mı | Ses (Algenib/Achird) seçilebiliyor mu |
 |---|---|---|---|---|
 | 1 | matiskutu@gmail.com | ANA hesap; Nea Ursuz + Mesterul Luca burada kayıtlı | evet | evet |
-| 2 | office@ambalajshop.ro | | ilk kullanımda kur | ilk kullanımda kontrol et |
+| 2 | office@ambalajshop.ro | DİNLENMEDE: 24.12 → 31.12 (kredi bitince 'upgrade' bandı çıktı; kural) · proje "Dec 24 - 16:12" | evet: Nea Ursuz (Algenib custom) | evet (Nea Ursuz) |
 | 3 | novapakro@gmail.com | | ilk kullanımda kur | ilk kullanımda kontrol et |
 | 4 | emmarromania@gmail.com | | ilk kullanımda kur | ilk kullanımda kontrol et |
 | 5 | (bulunacak) | Chrome profillerinde oturumu AÇIK başka bir Google hesabı (Flow avatar menüsünde "oturum kapatıldı" yazmayan). Bulununca adını buraya yaz. | — | — |
@@ -56,3 +56,9 @@ kredi-gunlugu.md: "| tarih | hesap | başta kredi | harcanan | kalan | not |" �
 ## "Tuttu" → ücretli
 Eşik ICERIK-HARITASI.md §7'de. Eşik tutunca raporda patrona tek satır: "Nea Ursuz eşiği geçti (rakamlar). Ücretli
 Flow/Veo planına geçmek istersen hazır." Satın alma/abonelik patronun kendisi tarafından yapılır.
+
+## Hesap değiştirme notu (24.12 akşam)
+Flow avatar menüsündeki "Switch" bağlantısı doğrudan accounts.google.com hesap seçme ekranını açıyor; bu ekranda işlem
+yapmak kurala göre YASAK. Bu yüzden Flow içinden başka hesaba geçilemiyor. Uygulanabilir yol: her hesabın ayrı Chrome
+profili (her profilde Claude uzantısı bağlı) → list_connected_browsers'ta ayrı tarayıcı olarak görünür, select_browser ile
+seçilir. 24.12 akşamı sadece 1 tarayıcı bağlıydı (office@ambalajshop.ro açık).

@@ -96,3 +96,10 @@ yazı/logo · dolu ambalaj · din/sosyal tabaka konusu · bir katmanla alay · "
 - YENİ KURAL: Veo, replik tırnak içinde verilince ekrana kendi altyazısını BİNDİREBİLİYOR (bu sefer "…ín bloc?!" yanlış
   harfle çıktı). Her promptun sonuna: "IMPORTANT: absolutely no subtitles, no captions, no on-screen text of any kind".
   Kalite kontrolde alt bölgede yazı aranır; çıkarsa klip yeniden çekilir (son çare: yazı bölgesi piksel onarımıyla silinir).
+
+### S1B01 — çekim notları 24.12 akşam (yarım; 3/21 klip)
+- Senaryo 2 tur inceleme: K1 hedef ("Vine Ioana…"), Ioana kendi odasında konuşur (telefon ekranında değil), K6 korkuluk yerine
+  ara sahanlık, kalabalık ≤3 kişi, K13 düğmeye dokunulmaz (masa kesmede açılır), K14 "Exact!" sözsüz.
+- K1 ✅ K3 ✅ K20 ✅. K19 ❌ RET: mutfağın içinde kar yağıyor (YENİ KURAL: iç mekân promptlarına "no snow inside the room").
+- K7 ❌ üretilemedi (third-party içerik reddi ×2): yeniden yaz — başlangıç karesi K1/K3'ten türetilsin, "müzik çalıyor" yazılmasın;
+  aynı vuruş: yalnız masa + radyoyla konuşma.
