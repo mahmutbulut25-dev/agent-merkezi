@@ -79,3 +79,4 @@
 | 2026-12-23 | Cu ce ștergi blatul din bucătărie? \| Prosop din hârtie, 75 m / 100 m \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/prosop-de-hartie-profesional-pentru-uz-comercial-dS5Ki | https://youtube.com/shorts/9yd-RK2iKp0 |
 | 2026-12-23 | Cauți cupe transparente pentru desert? \| Cupă pentru Desert Arissa , 230 cc \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cupa-desert-arissa-120-ml-transparenta-AY4uF | https://youtube.com/shorts/DzIFq-rfTOA |
 | 2026-12-23 | Ai stropi pe blatul de lucru? \| Fiore Prosop Bucătărie 2buc 2straturi \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/pahare-bucatarie-2-straturi-a30Le | https://youtube.com/shorts/opV5JrumdGQ |
+| 2026-12-24 | Cu ce ambalezi covrigii la pachet? \| Pungi din Hârtie pentru Covrigi \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/pungi-din-hartie-pentru-covrigi-mici-mari-eco-recycle-5-kgset-4inyi | https://youtube.com/shorts/K2C12uIBFiw |
