@@ -34,3 +34,11 @@ burgundy cable-knit cardigan, cream blouse, beige apron, not resembling any real
 
 ## DİĞERLERİ
 İlk girdikleri bölümde tarif burada yazılır (aynı biçim: yaş, yüz, saç, kıyafet, tavır) ve resmi karakterler/<ad>-gercek.png.
+
+## S1B01 (stil v1) YAN KARAKTERLER — 24.12 akşam üretildi, referans resimleri karakterler/<ad>.png (DEĞİŞMEZ)
+- TANTI LILI (v1): karakterler/tanti-lili.png — "grey curly bob, round glasses, burgundy cable-knit cardigan, cream blouse, beige apron, dark skirt, felt slippers".
+- IOANA (v1): karakterler/ioana.png — "Romanian young woman about 25, slim, shoulder-length straight dark brown hair, warm brown eyes, plain grey knitted sweater, dark blue jeans, white sneakers, small silver stud earrings".
+- RADU (v1): karakterler/radu.png — "20-year-old Romanian university student, lanky, messy short dark brown hair, light stubble, plain dark-green hoodie with no print, plain black over-ear headphones around his neck, grey sweatpants, dark sneakers".
+- ANDREEA (v1): karakterler/andreea.png — "Romanian woman about 30, young mother, wavy light-brown hair in a loose low ponytail, hazel eyes, plain mustard-yellow knitted sweater, dark grey trousers, beige house slippers".
+- MIHAI (v1): karakterler/mihai.png — "Romanian man about 32, young father, sturdy, short neat black hair, short trimmed dark beard, plain navy-blue knitted sweater, dark jeans, grey house slippers".
+(S1B02+ stil v2'de gerçekçi hâlleri ayrıca <ad>-gercek.png olarak üretilir.)

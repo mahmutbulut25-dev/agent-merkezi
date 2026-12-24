@@ -22,3 +22,10 @@
   düşmedi). Müzik çalma tarifi yazma; kare değiştir.
 - İndirme: düzenleyici sayfasında tek <video> var; fetch → blob → a[download]. Kare indirmede küçük resim 288×512 geliyor (kontak
   için yeterli).
+
+## 2026-12-24 19:10 — Flow hazırlık (0 kredi)
+- Kredi 0 iken de Nano Banana 3 x1 resim ve "Edit" düzenlemesi çalışıyor (0 kredi). Kredisiz günde HAZIRLIK masası (karakter + başlangıç kareleri) yapılır.
+- Yükleme: HTMLInputElement.prototype.click yakala → "Upload media"ya tıkla → find ile file input → file_upload'a Mac yolu DEĞİL, device_stage_files ile alınmış /mnt/user-data/uploads/Downloads/<ad> yolunu ver (Mac yolu reddediliyor).
+- Resim indirme: düzenleyicide sağ üst indirme simgesi → "1K Original size" (ücretsiz; 2K/4K'ya dokunma) → Mac ~/Downloads'a <Başlık>_<id>.jpg iner, device_bash ile mv nu-... yap.
+- Yan karakteri stil tutarlı üretmek: mevcut bir v1 karakter resmini ekle + "Use the reference ONLY for the art style: draw a completely different original character". Ioana/Andreea aynı yüz şablonundan çıktı → saç/kıyafetle ayır.
+- Kare yüklenirken "+" tıklamak bazen eski bir varlığı açıyor; sayfa tam yüklenince (5 sn) tıkla.

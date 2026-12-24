@@ -11,6 +11,9 @@ karesi seçilip buraya konur; sonraki bütün bölümlerde o mekânın her kares
 | Nea Ursuz'un mutfağı | mutfak-ursuz.png (S1B01 K7 karesi, yönetmen onaylı 24.12) | küçük, 80'ler dolapları (krem), pencerede saksı, masada çiçekli muşamba, duvarda eski radyo rafı |
 | (ESKİ — pilot) Luca'nın pizzacısı (blokun altı; artık YOK) | pizzeria-luca.png | taş fırın arkada, ahşap tezgâh, arka rafta düz/yazısız kutular, sıcak sarı ışık, tabela YAZISIZ |
 | SERVICE-UL LUI NEA URSUZ (sanayi) | service-auto-gercek.png | eski ama düzenli küçük tamirhane: tek araç lifti, arka duvarda alet panosu, köşede eski radyo ve çay ocağı, kışın küçük soba, sürgülü garaj kapısı; tabela/afiş/marka YOK; dışarıda sanayi sokağı (gri, karlı) |
+| 3. kat sahanlığı (Andreea & Mihai) | ../bolumler/S1B01/kare-k05.png (yönetmen onaylı 24.12) | açık gri daire kapısı SAĞDA, solda yeşil demir korkuluk, bej dökük sıva + adaçayı yeşili alt duvar, mozaik taş zemin, kapıdan sıcak ışık + merdivenden soğuk ışık |
+| Merdiven ara sahanlığı | ../bolumler/S1B01/kare-k06.png (onaylı) | yukarı çıkan gri-bej taş basamaklar ve yeşil korkuluk ARKADA, küçük pencere soğuk mavi; karakterler korkuluğun ÖNÜNDE, arada boşluk |
+| Ioana'nın odası (yurt dışı, kiralık) | ../bolumler/S1B01/kare-k02.png (onaylı) | sade küçük oda, yatak kenarı, sağda sıcak komodin lambası, solda gece penceresi (bulanık şehir ışıkları, tabela yok) |
 | Blokun önü | blok-onu.png | 4 katlı eski blok, önünde bank ve bir ağaç, kışın kar |
 Yeni mekân: önce kare üretilir, onaylanır, bu tabloya eklenir.
 

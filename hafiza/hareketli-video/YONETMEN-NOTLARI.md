@@ -103,3 +103,5 @@ yazı/logo · dolu ambalaj · din/sosyal tabaka konusu · bir katmanla alay · "
 - K1 ✅ K3 ✅ K20 ✅. K19 ❌ RET: mutfağın içinde kar yağıyor (YENİ KURAL: iç mekân promptlarına "no snow inside the room").
 - K7 ❌ üretilemedi (third-party içerik reddi ×2): yeniden yaz — başlangıç karesi K1/K3'ten türetilsin, "müzik çalıyor" yazılmasın;
   aynı vuruş: yalnız masa + radyoyla konuşma.
+- 24.12 19:20 kontak-2 (yönetmen alt ajanı): Ioana, Radu, Andreea, Mihai v1 referansları + K2/K5/K6 kareleri ONAY (K6 korkuluk-el riski düzenlemeyle giderildi).
+  Ioana ve Andreea aynı yüz şablonu → saç (koyu düz / açık kahve at kuyruğu) ve kazak (gri / hardal) her promptta yazılır.

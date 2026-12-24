@@ -1,5 +1,12 @@
 > NOT (24.12 akşam birleştirme): K21 ve dizi kartı GÜNCEL hâli bolumler/S1-H1.md #1 K21 satırıdır (Luca görüntülü arar: "Gata cu pizza! De mâine sunt ucenicul tău la service!" · NU: "Tu? Ucenic? La mine?!"; kart "Episodul următor: Ucenicul"). Aşağıdaki K21 (Lili/asansör) GEÇERSİZ.
 
+> YÖNETMEN KONTAK ONAYI (24.12 19:20, kontak-2.jpg): K2, K5, K6 (düzeltilmiş) + 4 yeni karakter ONAY. Çekim notları:
+> - K2/K16: "she lifts her eyes to the phone screen as she speaks" + "plain generic phone, no logo on the back".
+> - K5: bebek arabası KATLI DEĞİL, AÇIK ve BOŞ (kabul): "the empty stroller stays parked and motionless, nobody in it, no baby visible".
+> - K6: "Radu's hands stay in front of his own body, never above or touching the railing; the railing stays behind him with a clear gap".
+> - Radu her promptta "20-year-old university student, light stubble". Andreea her promptta "light-brown hair in a ponytail, mustard sweater"
+>   (Ioana ile aynı yüz şablonu → saç/kazakla ayrılır); Ioana hep koyu, omuz boyu düz saç, gri kazak.
+
 ## SABİT PROMPT EKLERİ (her klibe)
 ÖN EK: "Original characters, same faces as references, warm cinematic 3D animation, 70% realistic 30% cartoon,
 vertical 9:16, 35-50 mm lens feel, eye-level camera, natural human pace, winter evening."
