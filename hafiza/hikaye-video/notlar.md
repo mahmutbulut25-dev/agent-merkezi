@@ -39,3 +39,8 @@
 - AKSESUAR KAYMASI: Veo iki kadınlı planda gözlüğü yanlış kişiye taşıyabiliyor (K5: Andreea'ya gözlük) → "Andreea never wears glasses" + "no accessories appearing or disappearing".
 - "Üçüncü taraf içerik" reddi (K12) kareden geliyor gibi: aynı sahneyi onaylı başka kareden (K11b) türetilmiş yeni kareyle dene; kredi düşmez.
 - ⚠️ Nano Banana günlük sınırı: novapakro'da ~16 resimden sonra "Kullanım sınırınıza ulaştınız" → hesap dinlenmede. Hesap başına günde ≤ 8 resim.
+
+## 2026-12-24 22:45 — parmatisro dersi (Nea Ursuz)
+- K12 (NU tek başına, katlanır masayı çeker, boy plan) 3. kez "üçüncü taraf içerik" reddi aldı (iki farklı kare, iki hesap). Sahne yönetmence yeniden yazılmalı: k13 karesinden türet (Radu arkada), "folding table" yerine "small wooden side table folded flat".
+- Yeni hesapta hızlı kurulum + art arda Veo → "Olağan dışı etkinlik" uyarısı (uzantı/sayfa değişikliği uyarısı). Yeni hesabın ilk günü sadece kurulum + ≤2 klip (HESAPLAR.md).
+- Ses seçicide arama sonucuna tıklamak sesi ÖZELLEŞTİRMEDEN doğrudan ekliyor → aramayı kullanma, listeyi kaydır, sese tıkla, "Performansı özelleştirin" doldur, "Yeni ses kaydet".

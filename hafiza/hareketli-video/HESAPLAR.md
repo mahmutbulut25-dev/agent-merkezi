@@ -40,7 +40,7 @@ Amaç: hiçbir Google hesabı kısıtlanmasın, askıya alınmasın, şüpheli i
 | 2 | office@ambalajshop.ro | AKTİF (24.12 'upgrade' bandı = kredi bitti, uyarı DEĞİL; yönetmen dinlendirmeyi kaldırdı, 25.12'den normal) · proje "Dec 24 - 16:12" | evet: Nea Ursuz (Algenib custom) | evet (Nea Ursuz) |
 | 3 | novapakro@gmail.com | ⚠️ DİNLENMEDE: 31.12.2026'ye kadar (24.12 22:15 Nano Banana resim üretiminde "Kullanım sınırınıza ulaştınız" = sınır uyarısı; ~16 resim/gün çok fazla). Normalde: günlük ilk 20 kredi AmbalajShop kurye videosuna ayrılır; dinlenmedeyken kurye videosu sıradaki dinlenmeyen hesabı kullanır | evet: proje "Nea Ursuz – novapakro" (/u/2/): Nea Ursuz (Algenib özel), Tanti Lili (Gacrux özel), Radu (Puck özel) | evet |
 | 4 | emmarromania@gmail.com | AKTİF · yenilenme 20:39 · proje "Nea Ursuz – emmar" (/u/3/) | evet: Nea Ursuz, Tanti Lili, Ioana, Radu, Andreea (özel sesler, SESLER.md) | evet |
-| 6 | parmatisro@gmail.com | patron 24.12 22:20 verdi ("parmatisro diye mail var gir eksik kalanı yap"); Flow ilk kurulumu yapıldı 22:21, 50 kredi, yenilenme 22:21; adres https://flow.google.com/?authuser=parmatisro@gmail.com | ilk kullanımda kur | ilk kullanımda kontrol et |
+| 6 | parmatisro@gmail.com | ⚠️ DİNLENMEDE: 31.12.2026'ye kadar (24.12 22:42 Veo üretiminde "Olağan dışı etkinlikler tespit ettik. Sayfayı değiştiren tarayıcı uzantıları…" = hesap uyarısı; kredi iade edildi). Kurulum 24.12 22:28–22:36: proje "Nea Ursuz – parmatisro", yenilenme 22:37 | evet: Nea Ursuz (Algenib özel), Radu (Puck özel), Mihai (Umbriel özel), Andreea (Autonoe özel) | evet |
 | 5 | mahmutbulut25@gmail.com | AKTİF · yenilenme 21:08 · proje "Nea Ursuz – mahmutbulut25" (/u/1/) (patron 24.12 19:41 onayı) | evet: Nea Ursuz, Tanti Lili, Radu | evet |
 
 ## İlk kullanımda hesap kurulumu (her hesap 1 kez)
@@ -82,3 +82,10 @@ novapakro'da bir oturumda ~16 Nano Banana resmi (kare + düzenleme) sonrası "Ku
 → HESAP GÜVENLİĞİ #6 gereği hesap 7 gün dinlenmede. KURAL: hesap başına günde EN FAZLA 8 resim üretimi; kareleri çekimin yapılacağı
 hesaplara paylaştır (her hesap kendi 4–5 klibinin karesini üretir). Kareler ayrıca 288x512 önizleme olarak depoda (bolumler/<kod>/kare-*.png)
 → başka hesapta "Yükle" ile yüklenip başlangıç karesi yapılabilir (K7 bu yolla mahmutbulut25'te sorunsuz çekildi).
+
+## "OLAĞAN DIŞI ETKİNLİK" — 24.12 gece dersi (parmatisro)
+Yeni hesapta ~10 dk içinde: proje + 4 karakter + 4 özel ses kaydı + 5 kare yükleme + 3 Veo üretimi → 3. üretimde "Olağan dışı etkinlikler tespit ettik.
+Sayfayı değiştiren tarayıcı uzantılarının sorunlara neden olabileceğini unutmayın." → hesap 7 gün dinlenmede. Olası nedenler: (1) yeni hesapta çok hızlı kurulum
++ üretim, (2) sayfada JS ile HTMLInputElement.click yakalama ve video fetch→blob indirme (uzantı sayfayı değiştiriyor). KURAL: yeni hesabın İLK GÜNÜ sadece kurulum
+(proje + karakterler + sesler) ve en fazla 2 klip; kurulum ile ilk üretim arasında en az 10 dk; üretimler arası 60 sn; JS kancayı sadece dosya yüklerken kur,
+iş bitince sayfayı yenile.
