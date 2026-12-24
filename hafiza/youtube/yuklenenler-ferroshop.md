@@ -90,3 +90,4 @@
 | 2026-12-24 | Care cadou e pentru cine? \| Set 12 markere permanente, culoare albastru \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/set-12-markere-permanente-culoare-albastru-135-cm |  | FB+IG: ✓ 29797715839889346 |
 | 2026-12-24 | Cauți un mic cadou parfumat? \| Ulei parfumat „Dorință”, 10 ml \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/ulei-parfumat-dorinta-10-ml |  | FB+IG: ✓ 1171062735850994 |
 | 2026-12-24 | Ai cadoul, dar îți lipsește felicitarea? \| Felicitări cu plic \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/felicitari-cu-plic-cu-mesaje-din-litere-baloane-15-115-cm-4-modele-asortate-pachet-60-bucati |  | FB+IG: ✓ 4774892136170109 |
+| 2026-12-24 | Pregătești mai multe aniversări rotunde? \| Baloane folie cifra „0”, aurii \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/balon-folie-cifra-0-auriu-70-cm-pachet-12-bucati |  | https://youtube.com/shorts/pO91iliJBVk |
