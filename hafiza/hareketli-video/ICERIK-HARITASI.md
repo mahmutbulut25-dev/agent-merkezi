@@ -158,12 +158,13 @@ TÜYO KURALI: genel, doğru, zararsız gündelik bilgi. Sağlık/ilaç/elektrik/
 ## 5. YAYIN DÜZENİ — her gün 1 bölüm (3 dk)
 - Her gün (7/7) 1 bölüm, ~171 sn, Shorts/Reels/TikTok. Hafta = 7 bölümlük 1 hikâye yayı; 7. bölüm yayı kapatır,
   haftanın büyük kancasını atar.
-- PAZAR UZUN FİLMİ — 8 dk (patron 24.12.2026 16:46: "bence çok keyifli bunu biz 8 dk yapalım insanlar bunu izler"):
-  her pazar, o haftanın bölümlerinden kurgulanmış ~8 dakikalık tek parça hikâye (normal YouTube videosu + Facebook +
-  TikTok; Shorts değil). YENİ KREDİ GEREKMEZ: haftanın çekilmiş kliplerinden en güçlü ~58 klip seçilir, yay baştan sona
-  tek film gibi akar (tekrarlar ve dizi kartları çıkar), başa 1 yeni giriş klibi, sona "Săptămâna viitoare" kartı.
-  Araç: UZUN_VIDEO=1 python3 araclar/hikaye_video.py --klipler … --plan film-plan.json --tema nea-ursuz --dizi-kart …
-  Uzun video Shorts'tan çok daha yüksek reklam geliri getirir. İlk film: Pazar 3.01.2027 (H1 "Revelionul din bloc").
+- PAZAR UZUN VİDEO — haftanın bütün bölümleri tek videoda (patron 24.12.2026: "bunu biz 8 dk yapalım" · "bölümleri toplar
+  uzun video yapabiliriz"): her pazar o haftanın 7 bölümü (~2:50 × 7 ≈ 20 dk) arka arkaya tek uzun video. Bölümler arası
+  "Episodul următor" kartları çıkarılır, yerine 2 sn'lik bölüm başlığı ("Nea Ursuz #2 – Ucenicul"); başta 10 sn'lik "Săptămâna
+  asta…" girişi, sonda "Săptămâna viitoare" kartı. YENİ KREDİ GEREKMEZ. Normal YouTube videosu (8 dk'yı geçtiği için ara reklam
+  yerleştirilebilir — para kazanma açılınca) + Facebook video. Bölüm sınırlarında YouTube "bölümler" (chapters) için açıklamaya
+  zaman damgaları yazılır (00:00 Intro, 00:10 #1 …). İlk uzun video: Pazar 3.01.2027 (H1 "Revelionul din bloc").
+  Araç: UZUN_VIDEO=1 python3 araclar/hikaye_video.py --klipler <haftanın 147 klibi sırayla> --plan hafta-plan.json --tema nea-ursuz --dizi-kart "Săptămâna viitoare:|<yay>"
 - Günlük bölümün 8 dk olması (günde ~60 klip ≈ 600 kredi) ücretsiz 5 hesapla mümkün değil (günde ~250 kredi); ücretli
   plana geçilirse (patron kararı) günlük bölüm 8 dk'ya çıkarılır.
 - Gün içinde bitmeyen bölüm ertesi gün tamamlanır, sonra yayınlanır; eksik bölüm asla yayınlanmaz; dizi atlamaz.
@@ -182,7 +183,7 @@ YAYIN TAKVİMİ (üretim görevi bu tarihleri izler):
 | Çarş 30.12 | S1B06 | Repetiția |
 | Perş 31.12 | S1B07 | Cheile (Revelion pe scară) |
 | Cuma 1.01 → | S1B08… | HAFTA 2 "Zăpada" |
-| Paz 3.01 | S1F1 | Uzun film 8 dk: "Revelionul din bloc" (H1 kliplerinden; kredi yok) — günlük bölüm de çekilir |
+| Paz 3.01 | S1F1 | Uzun video ~20 dk: H1 "Revelionul din bloc" 7 bölümün birleşimi (kredi yok) — günlük bölüm de çekilir |
 
 ## 6. SEZON HARİTASI (gerçek takvimle)
 
