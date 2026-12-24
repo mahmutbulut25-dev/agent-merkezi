@@ -64,3 +64,13 @@ Flow avatar menüsündeki "Switch" bağlantısı doğrudan accounts.google.com h
 yapmak kurala göre YASAK. Bu yüzden Flow içinden başka hesaba geçilemiyor. Uygulanabilir yol: her hesabın ayrı Chrome
 profili (her profilde Claude uzantısı bağlı) → list_connected_browsers'ta ayrı tarayıcı olarak görünür, select_browser ile
 seçilir. 24.12 akşamı sadece 1 tarayıcı bağlıydı (office@ambalajshop.ro açık).
+
+## HESAP DEĞİŞTİRME YÖNTEMİ (yönetmen, 24.12.2026 19:40 — denendi, çalışıyor)
+Avatar menüsünde hesap görünmese de Chrome'da oturumu açık hesaplara ADRESLE geçilir (AccountChooser'a GİRİLMEZ):
+  https://flow.google.com/?authuser=matiskutu@gmail.com   (→ /u/4/)
+  https://flow.google.com/?authuser=novapakro@gmail.com   (→ /u/2/)
+  https://flow.google.com/?authuser=emmarromania@gmail.com (→ /u/3/)
+  https://flow.google.com/?authuser=office@ambalajshop.ro
+Açılınca sağ üst avatarı tıklayıp kredi satırını oku ("X Google Flow kredisi · Krediler her gün HH:MM itibarıyla yenilenir").
+HER HESABIN YENİLENME SAATİ FARKLI: matiskutu 10:38, novapakro 22:48 (24.12 gözlem) — kredi-gunlugu.md'ye yaz, gece yenilenen hesabı gece kullan.
+emmarromania: Flow ilk kullanım ekranı (tanıtım + gizlilik şartları) henüz kabul edilmedi (patron onayı bekliyor, 24.12).
