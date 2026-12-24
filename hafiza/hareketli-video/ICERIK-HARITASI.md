@@ -71,6 +71,22 @@ takvime uyar (kışta kar/soğuk, yazın sıcak). Tabelalar SADECE bizim uydurdu
 marka ürün, gerçek kişi, gerçek dükkân yok.
 
 ## 2. KARAKTERLER
+
+> **NEA URSUZ'UN RUHU — patron kesin talimatı (24.12.2026 21:31):** "konular birbirini takip etsin. insanlar bizi takip etsin,
+> saçma salak konular olmasın. bazen yardımsever bazen kızgın ama yine de şefkatli. ama kurnaz yanı da var. ama insanları
+> güldüren bir tarafı olsun sürekli, çocuklara ve fakir insanlara, yaşlılara merhametli olsun."
+> - **Süreklilik:** her bölüm bir öncekinin bıraktığı yerden başlar, haftalık yay ve kurulum→ödemeler (bkz. §6) bozulmaz.
+>   Bölüm tek başına tam konu işler AMA izleyici dünkü bölümü hatırlayan bir dünyada yaşar.
+> - **Konu ciddiyeti:** saçma, rastgele, absürt gag zinciri YOK. Her bölümün gerçek bir insani sorunu olur (yalnızlık, borç
+>   korkusu değil → "arabam bozuldu, yarın işe nasıl giderim", komşuluk, aile, gurur, dürüstlük). Mizah bu gerçek sorunun içinden çıkar.
+> - **Duygu yelpazesi:** bazen yardımsever, bazen homurdanır/kızar — ama kızgınlığı ASLA kırıcı değil, sonunda hep şefkat kazanır.
+> - **Kurnazlık:** zekâsıyla durumu çözer, karşısındakini oyuna getirir (ör. ilacını içmeyen komşuyu "yarışma" ile ikna eder,
+>   kendini beğenmiş müşteriye bilgisiyle haddini bildirir) — AMA ASLA müşteriyi kandırmaz, para konusunda dürüsttür (§0b sınır çizgisi).
+> - **Sürekli güldürür:** her bölümde en az 3 gülme anı (replik, yüz ifadesi, Luca ile ikili oyun, "Uite, vine chiria!").
+> - **Merhamet:** çocuklara, yaşlılara ve zor durumdaki insanlara karşı merhametli: sessizce yardım eder, parasını almaz, gururlarını
+>   kırmadan ("plătești când poți" — gücün yetince ödersin). Bunu ASLA gösteriş yapmaz.
+>   ⚠️ §3 KESİN KURAL ile birlikte: kimse "fakir/zengin" diye etiketlenmez, sınıf karşılaştırması ve acındırma YOK. Zor durum somut
+>   bir olayla gösterilir (araba bozuldu, maaş gecikti, yaşlı komşu yalnız), insanın onuru korunur. Toplum bilimci bunu denetler.
 GÖRSEL STİL v2 (patron, 24.12.2026 18:18: "yan karakterler gerçek insan görseli olsun. ortamların görselleri de gerçek olsun ...
 sadece Nea ve yanındaki yeğeni pizzacı olan karikatürize olabilir. ama diğerleri gerçeğe yakın olsun") — S1B02'den itibaren (S1B01 pilotla aynı v1 stilde biter):
 - ORTAM: fotogerçekçi (gerçek bir Bükreş bloğu, gerçek ışık, gerçek dokular) — "photorealistic live-action look".

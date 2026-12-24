@@ -112,3 +112,11 @@ yazı/logo · dolu ambalaj · din/sosyal tabaka konusu · bir katmanla alay · "
 - 1. bölümün sonu iki kancayı taşır: sıcak final (K18–K20, herkes Nea Ursuz'un sofrasında, Ioana görüntülü güler) + K21 Luca'nın
   ikinci büyük haberi ("Gata cu pizza! De mâine sunt ucenicul tău la service!") → kart "Episodul următor: Ucenicul".
 - İzleyici her bölümde bir öncekini hatırlamalı: ilk 3 sn'de önceki bölümden tek tanıdık unsur (cozonac tabağı, bozuk asansör, Luca'nın sesi).
+
+## KARAKTER RUHU KONTROLÜ (24.12.2026 21:31, patron) — her senaryo 5 soruya ek olarak bunlardan geçer
+1. Dünkü bölümle bağ var mı (ilk 3 sn tanıdık unsur + süren yay)?
+2. Gerçek bir insani sorun var mı (saçma/rastgele değil)?
+3. Nea Ursuz'un en az iki yüzü görünüyor mu: homurtu/kızgınlık → şefkat; ya da kurnazlık → iyilik?
+4. En az 3 gülme anı var mı?
+5. Bir çocuğa, yaşlıya ya da zor durumdakine merhamet anı var mı (gösterişsiz, onur korunarak, etiketlemeden)?
+Biri "hayır" ise senaryo çekime GİRMEZ, senaristle yeniden yazılır.
