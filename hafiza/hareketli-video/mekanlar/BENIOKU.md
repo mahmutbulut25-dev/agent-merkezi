@@ -9,9 +9,8 @@ karesi seçilip buraya konur; sonraki bütün bölümlerde o mekânın her kares
 | Blok merdiven boşluğu (zemin kat, asansör kapısı) | merdiven-zemin.png | eski gri-bej taş basamaklar, yeşil boyalı demir korkuluk, eski asansör kapısı (yazısız), solda yazısız posta kutuları; kışın soğuk beyaz-mavi koridor ışığı |
 | 4. kat sahanlığı | sahanlik-4.png | iki yeşil kapı karşılıklı: SOLDA Nea Ursuz, SAĞDA Tanti Lili; kapı önünde paspas; tavanda tek sıcak ampul |
 | Nea Ursuz'un mutfağı | mutfak-ursuz.png | küçük, 80'ler dolapları (krem), pencerede saksı, masada çiçekli muşamba, duvarda eski radyo rafı |
-| Luca'nın pizzacısı (blokun altı) | pizzeria-luca.png | taş fırın arkada, ahşap tezgâh, arka rafta düz/yazısız kutular, sıcak sarı ışık, tabela YAZISIZ |
+| (ESKİ — pilot) Luca'nın pizzacısı (blokun altı; artık YOK) | pizzeria-luca.png | taş fırın arkada, ahşap tezgâh, arka rafta düz/yazısız kutular, sıcak sarı ışık, tabela YAZISIZ |
 | SERVICE-UL LUI NEA URSUZ (sanayi) | service-auto-gercek.png | eski ama düzenli küçük tamirhane: tek araç lifti, arka duvarda alet panosu, köşede eski radyo ve çay ocağı, kışın küçük soba, sürgülü garaj kapısı; tabela/afiş/marka YOK; dışarıda sanayi sokağı (gri, karlı) |
-| Luca'nın pizzacısı (servisin yanı) | pizzeria-luca-gercek.png | küçük, taş fırın, tezgâh, düz yazısız kutular; tabela: "PIZZERIA LA LUCA" (TABELALAR) |
 | Blokun önü | blok-onu.png | 4 katlı eski blok, önünde bank ve bir ağaç, kışın kar |
 Yeni mekân: önce kare üretilir, onaylanır, bu tabloya eklenir.
 
@@ -27,7 +26,6 @@ Yeni mekân: önce kare üretilir, onaylanır, bu tabloya eklenir.
 | Mekân | Tabela metni (BİREBİR) | Görünüm |
 |---|---|---|
 | Nea Ursuz'un servisi | SERVICE AUTO NEA URSUZ | eski emaye levha, koyu yeşil zemin, krem harfler, köşesinde küçük bir İngiliz anahtarı çizimi; hafif paslı |
-| Luca'nın pizzacısı | PIZZERIA LA LUCA | ahşap levha, kırmızı-krem harfler, küçük pizza çizimi |
 | Sanayi komşusu 1 | VULCANIZARE ROATA VESELĂ | sarı zemin, siyah harfler, lastik çizimi |
 | Sanayi komşusu 2 | PIESE AUTO ȘURUBEL | mavi zemin, beyaz harfler |
 | Sanayi komşusu 3 | SPĂLĂTORIE AUTO BALONAȘ | beyaz zemin, mavi harfler, köpük baloncukları |

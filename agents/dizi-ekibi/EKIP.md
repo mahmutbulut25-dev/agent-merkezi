@@ -58,7 +58,7 @@ Ret sebebi: hedef/engel yok, kanca zayıf, plan tekdüze, süreklilik hatası, �
 Soru: "Bükreş'te bir blokta yaşayan sıradan bir Romen bunu izleyince 'aynen bizim blok, aynen benim dayım' der mi?"
 - Gerçeklik: durum Romanya'da gerçekten yaşanıyor mu (gelenek, takvim, ev hayatı, nesiller arası ilişki)?
 - Mizah türü: Romen mizahının sevdiği öz-ironi, sıcak takılma, absürt gündelik durum; aşağılama ve kalıp yargı YOK.
-- SERVİS ÇİZGİSİ: Nea Ursuz dolandırıcı gibi görünürse, tamirciler/ustalar aşağılanırsa, Fănel aptal/engelli gibi gösterilirse VETO (§0b).
+- SERVİS ÇİZGİSİ: Nea Ursuz dolandırıcı gibi görünürse, tamirciler/ustalar aşağılanırsa, Luca aptal/engelli gibi gösterilirse VETO (§0b).
 - VETO: ICERIK-HARITASI §3 "KESİN KURAL — DİN VE SOSYAL TABAKA" ihlali görürse bölüm ÇEKİLMEZ (tartışmasız).
 - Hassasiyet: ICERIK-HARITASI §3 KAÇIN listesi (siyaset, din alayı, etnik/bölgesel şaka, alkol, para şikâyeti,
   çocuk, hastalık). Bayramlar sadece aile/komşuluk sıcaklığı olarak; dini öğe, ritüel, kilise YOK.
