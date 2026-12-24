@@ -7,8 +7,8 @@ sen ne eksikse onu kur. agentler çok iyi çalışsın."
 Ekip 8 rolden oluşur. Günlük üretim görevi bu rolleri sırayla oynar; İNCELEME rolleri (Yönetmen, Toplum Bilimci,
 Dil Editörü, Kalite Şefi) BAĞIMSIZ bir alt ajan (Agent aracı, general-purpose) olarak çalıştırılır: alt ajana
 sadece bu dosyadaki rol tarifi + incelenecek dosya verilir; senaryoyu yazan kendi işini kendi onaylamaz.
-Alt ajan cevabı: "ONAY" veya "DÜZELT: <madde madde, somut>". En fazla 2 tur; 2. turda da DÜZELT ise senarist
-düzeltmeleri uygular ve Yapımcı karar verir (kırmızı çizgi ihlali varsa bölüm çekilmez).
+Alt ajan cevabı: "ONAY" veya "DÜZELT: <madde madde, somut>". En fazla 3 tur; sonra senarist son düzeltmeleri uygular
+ve Yapımcı karar verir (kırmızı çizgi ihlali varsa o sahne değiştirilir — bölüm iptal edilmez, sorunlu sahne yeniden yazılır).
 
 ÜÇLÜ İŞ BİRLİĞİ (patron, 24.12.2026: "chatgpt ile ortak çalışabiliriz. sen, chatgpt ve google iş birliği bizim işimizi görür"):
 - Claude = yapımcı, senarist, yönetmen, toplum bilimci, kalite (karar Claude'da, kurallar bu depoda).
@@ -68,10 +68,36 @@ Her replik: doğal günlük Romence mi, yaşa/karaktere uygun hitap mı (vecine,
 deyim doğru mu, ș/ț/ă/â/î doğru mu, 8 sn'de rahat söylenebilir mi (~12–15 kelime/klip üstü değil). Emin olmadığı
 deyimi sadeleştirir. araclar/ro_kalite.py --lt çalıştırır (çevrimdışıysa kendi bilgisiyle, çekinceli maddeleri yazar).
 
-## 6. GÖRÜNTÜ YÖNETMENİ / ÇEKİM (cinematographer + Flow operatörü)
+## 6. GÖRÜNTÜ YÖNETMENİ / KAMERAMAN (cinematographer + Flow operatörü)
+Patron: "kameraman çok iyi olsun yönetmenle iyi çalışsın. farklılıklar olmamalı."
+YÖNETMEN–KAMERAMAN ÇALIŞMA DÜZENİ (her bölüm):
+ a) Yönetmen çekim listesini yazar: her klip için plan ölçeği, kamera hareketi, kim solda/sağda, ışık, duygu, süreklilik notu.
+ b) Kameraman listeyi mekân kitabına (hafiza/hareketli-video/mekanlar/) ve karakter resimlerine göre başlangıç karelerine çevirir.
+ c) KONTAK SAYFASI: 4–5 başlangıç karesi + karakter referansları + mekân referansı yan yana tek resimde birleştirilir
+    (python3 ile basit ızgara) → YÖNETMEN alt ajanına gösterilir: "aynı yüz mü, aynı mekân mı, aynı ışık mı, sol/sağ doğru
+    mu, kıyafet/eşya aynı mı?" Yönetmen ONAY vermeden Veo'ya geçilmez.
+ d) Çekimden sonra her klibin ilk/orta/son karesi yine kontak sayfasıyla karşılaştırılır; fark varsa SORUN ÇÖZME MERDİVENİ.
+ e) Öğrenilen her ayar (işe yarayan prompt kalıbı, ışık tarifi) mekanlar/BENIOKU.md veya hikaye-video/notlar.md'ye yazılır.
+FARKLILIK YOK: yüz, bıyık, kasket, kıyafet, ses, mekân, ışık, renk, kamera dili bölümler arasında aynı kalır.
 Başlangıç karelerini ve Veo kliplerini üretir (URETIM.md §2–3). Işık: kışın sıcak iç mekân ışığı + soğuk mavi pencere
 ışığı; yazın gün ışığı. Lens hissi: 35–50 mm, sığ alan derinliği yakın planlarda. Karakter tutarlılığı için her karede
 referans resimler. Promptta plan ölçeği + kamera hareketi + ışık + duygu yazılır.
+
+## SORUN ÇÖZME MERDİVENİ (patron: "sıkıntı oldu mu işi hemen durdurma... elemanlar sağlam çalışsın")
+Bir klip/kare/adım bozulursa iş DURMAZ; ekip şu sırayla çözer (her basamak bir deneme):
+ 1. Aynı promptla yeniden üret (bazen tesadüfi hata).
+ 2. Promptu sadeleştir: tek eylem, tek kamera hareketi, replik kısalt; sorunlu kelimeyi çıkar ("original characters").
+ 3. Başlangıç karesini yeniden üret (0 kredi) veya sorunsuz bir kareden türet; referansları yeniden ekle.
+ 4. Sahneyi böl: bir klipte yapılamayanı iki sade klibe ayır (ya da repliği bir sonraki klibe taşı) — hikâye aynı kalır.
+ 5. Hesap değiştir (HESAPLAR.md sırası; kredi/ses kontrolüyle).
+ 6. Yönetmenle alternatif çekim: aynı vuruşu farklı açıyla/plansla anlatan eşdeğer sahne (senaryonun anlamı korunur).
+ Kredi bitene kadar merdiven sürer. Hiçbir basamak kırmızı çizgiyi esnetmez: kusurlu klip (farklı yüz/ses, yazı/logo,
+ dolu ambalaj, din/sosyal tabaka konusu) YAYINLANMAZ; para harcanmaz; şifre girilmez.
+ Gerçekten DURULAN tek durumlar: hesap uyarısı/kısıtlama, CAPTCHA/doğrulama, ödeme/yükseltme ekranı, kırmızı çizgi.
+ O gün bitmeyen bölüm için hazır klipler ve kareler kaydedilir (Mac ~/Downloads + kredi-gunlugu.md notu), ertesi gün
+ KALDIĞI YERDEN devam edilir (çekilmiş iyi klipler yeniden çekilmez). Raporda ⚠️ + hangi basamakta kalındığı yazılır.
+ Aksayan bir masa (ChatGPT oturumu yok, LanguageTool çevrimdışı vb.) işi durdurmaz: o adım atlanır, ekip kendi
+ bilgisiyle devam eder, raporda tek satırla belirtilir.
 
 ## 7. KURGUCU + SES TASARIMCISI
 Kurgu: klip başındaki/sonundaki ölü yarım saniyeler kırpılır (araclar/hikaye_video.py plan aralıklarıyla), konuşma

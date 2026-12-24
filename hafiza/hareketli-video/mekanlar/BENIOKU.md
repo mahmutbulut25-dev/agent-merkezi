@@ -1,0 +1,21 @@
+# MEKÂN KİTABI (görsel süreklilik) — kameraman + yönetmen birlikte tutar
+
+Patron (24.12.2026): "kameraman çok iyi olsun yönetmenle iyi çalışsın. farklılıklar olmamalı."
+Her sabit mekânın TEK onaylı referans resmi burada durur ve bir daha değişmez. Mekân ilk kez çekilirken en iyi başlangıç
+karesi seçilip buraya konur; sonraki bütün bölümlerde o mekânın her karesi bu resimle yan yana karşılaştırılır.
+
+| Mekân | Dosya | Sabitler (değişmez) |
+|---|---|---|
+| Blok merdiven boşluğu (zemin kat, asansör kapısı) | merdiven-zemin.png | eski gri-bej taş basamaklar, yeşil boyalı demir korkuluk, eski asansör kapısı (yazısız), solda yazısız posta kutuları; kışın soğuk beyaz-mavi koridor ışığı |
+| 4. kat sahanlığı | sahanlik-4.png | iki yeşil kapı karşılıklı: SOLDA Nea Ursuz, SAĞDA Tanti Lili; kapı önünde paspas; tavanda tek sıcak ampul |
+| Nea Ursuz'un mutfağı | mutfak-ursuz.png | küçük, 80'ler dolapları (krem), pencerede saksı, masada çiçekli muşamba, duvarda eski radyo rafı |
+| Luca'nın pizzacısı (blokun altı) | pizzeria-luca.png | taş fırın arkada, ahşap tezgâh, arka rafta düz/yazısız kutular, sıcak sarı ışık, tabela YAZISIZ |
+| Blokun önü | blok-onu.png | 4 katlı eski blok, önünde bank ve bir ağaç, kışın kar |
+Yeni mekân: önce kare üretilir, onaylanır, bu tabloya eklenir.
+
+## Görsel dil (her klipte aynı)
+- Stil: sıcak sinematik 3D animasyon, %70 gerçekçi %30 karikatür, dikey 9:16.
+- Lens hissi 35–50 mm; yakın planlarda sığ alan derinliği. Kamera göz hizasında; komik tepki planlarında hafif alt açı YOK, düz.
+- Kamera hareketleri yavaş ve tek: yavaş dolly-in, yavaş pan, el kamerası değil. Hızlı kesme/zoom yok.
+- Renk: iç mekân sıcak (amber), pencere/koridor ışığı soğuk mavi; gece sahnelerinde sıcak ampul + mavi pencere.
+- Ekran yönü: Nea Ursuz çoğunlukla KADRAJIN SOLUNDA, karşısındaki kişi SAĞDA (180° kuralı). Değişirse yönetmen yazar.

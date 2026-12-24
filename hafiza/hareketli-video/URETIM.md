@@ -25,7 +25,9 @@ Her gün 6 masa sırayla çalışır. Bir masa geçmezse bölüm bir sonraki mas
   ölçeği + kamera + süreklilik) ve TOPLUM BİLİMCİ + DİL EDİTÖRÜ. Hepsi ONAY verene kadar (en fazla 2 tur) çekime geçilmez.
   Yönetmenin çekim listesi senaryo dosyasına "ÇEKİM LİSTESİ" olarak eklenir.
 
-## 2. HAZIRLIK MASASI (karakter + başlangıç kareleri)
+## 2. HAZIRLIK MASASI (karakter + mekân + başlangıç kareleri) — kameraman + yönetmen
+- Mekân kitabı: hafiza/hareketli-video/mekanlar/ (referans resim + sabitler). Mekân resmi yoksa ilk çekimde üretilip konur.
+- Kontak sayfası + yönetmen onayı (EKIP.md §6 c) olmadan Veo'ya geçilmez.
 - karakterler/*.png referanslarını kullan. Karakter ilk kez giriyorsa önce resmini üret, karakterler/'e koy (BENIOKU.md).
 - Her klip için Nano Banana ile 9:16 başlangıç karesi: sahnedeki karakterlerin referans resmi malzeme olarak eklenir
   (sahne resmini referans ekleme — model kopyalıyor). Prompta: "original characters, same face as reference, no text,
@@ -45,7 +47,8 @@ Her klipten 1 sn aralıklı kareler + sesi kontrol et. RET sebepleri:
 - Ekranda yazı, logo, marka, okunur tabela. Açık ambalajın içinde yiyecek.
 - Bozuk el/yüz, ani hızlı hareket, kopuk ses, replik söylenmemiş ya da yanlış söylenmiş.
 - Romen kültürüne aykırı/rahatsız edici görüntü, Türk kültürüne ait görünen mekân/yemek.
-Ret → aynı klip 1 kez yeniden çekilir. Yine ret → bölüm bugün YAYINLANMAZ, yarın aynı bölüm (dizi atlamaz), ⚠️ rapor.
+Ret → agents/dizi-ekibi/EKIP.md "SORUN ÇÖZME MERDİVENİ" (6 basamak, kredi bitene kadar). İş durmaz. Kusurlu klip asla
+yayınlanmaz; gün içinde bitmezse iyi klipler saklanır, ertesi gün kaldığı yerden devam edilir (dizi atlamaz), ⚠️ rapor.
 
 ## 5. KURGU MASASI
 - python3 araclar/hikaye_video.py --ses-profili k1.mp4 k2.mp4 k3.mp4 k4.mp4 → konuşma aralıklarını bul.
