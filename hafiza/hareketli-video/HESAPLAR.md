@@ -40,7 +40,7 @@ Amaç: hiçbir Google hesabı kısıtlanmasın, askıya alınmasın, şüpheli i
 | 2 | office@ambalajshop.ro | AKTİF (24.12 'upgrade' bandı = kredi bitti, uyarı DEĞİL; yönetmen dinlendirmeyi kaldırdı, 25.12'den normal) · proje "Dec 24 - 16:12" | evet: Nea Ursuz (Algenib custom) | evet (Nea Ursuz) |
 | 3 | novapakro@gmail.com | ⚠️ günlük ilk 20 kredi AmbalajShop kurye hikâye videosuna ayrılır (09:53 görevi; office dinlenmedeyken); dizi kalanı kullanır | ilk kullanımda kur | ilk kullanımda kontrol et |
 | 4 | emmarromania@gmail.com | | ilk kullanımda kur | ilk kullanımda kontrol et |
-| 5 | (bulunacak) | Chrome profillerinde oturumu AÇIK başka bir Google hesabı (Flow avatar menüsünde "oturum kapatıldı" yazmayan). Bulununca adını buraya yaz. | — | — |
+| 5 | mahmutbulut25@gmail.com | patron 24.12 19:41 onayladı ("emmar ve novapak, mahmutbulut25 kullan"); Flow ilk kurulumu yapıldı, 50 kredi, yenilenme 19:42 | ilk kullanımda kur | ilk kullanımda kontrol et |
 
 ## İlk kullanımda hesap kurulumu (her hesap 1 kez)
 1. flow.google.com → yeni proje "Nea Ursuz – karakterler".
@@ -73,4 +73,5 @@ Avatar menüsünde hesap görünmese de Chrome'da oturumu açık hesaplara ADRES
   https://flow.google.com/?authuser=office@ambalajshop.ro
 Açılınca sağ üst avatarı tıklayıp kredi satırını oku ("X Google Flow kredisi · Krediler her gün HH:MM itibarıyla yenilenir").
 HER HESABIN YENİLENME SAATİ FARKLI: matiskutu 10:38, novapakro 22:48 (24.12 gözlem) — kredi-gunlugu.md'ye yaz, gece yenilenen hesabı gece kullan.
-emmarromania: Flow ilk kullanım ekranı (tanıtım + gizlilik şartları) henüz kabul edilmedi (patron onayı bekliyor, 24.12).
+emmarromania (/u/3/): Flow ilk kurulumu yapıldı 24.12 19:41 (patron onayıyla), 50 kredi, yenilenme 19:41. mahmutbulut25 (/u/1/): aynı, 50 kredi, yenilenme 19:42.
+  https://flow.google.com/?authuser=mahmutbulut25@gmail.com (→ /u/1/)
