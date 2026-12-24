@@ -200,10 +200,10 @@ PİLOT S1B00 (Perş 24.12 akşamı) — 36 sn tanıtım: asansör bozuk, Nea Urs
 kapıda, Luca: "Revelionul în bloc!" → bolumler/S1-H1.md
 
 HAFTA 1 (25–31.12) "Revelionul din bloc" — 7 bölüm × 3 dk. A-plot: servis (her gün bir müşteri); B-plot: blokta Revelion
-hazırlığı; final #7'de birleşir. Kurulum→ödeme: yedek anahtar (#5→#7), Ioana gelecek mi (#1→#7), Luca'in dürüstlüğü (#2→#7:
+hazırlığı; final #7'de birleşir. Kurulum→ödeme: yedek anahtar (#5→#7), Ioana gelecek mi (#1→#7), Luca'nın dürüstlüğü (#2→#7:
 sanayide herkes "dürüst servis" diye Nea Ursuz'a gelir), "Uite, vine chiria!" (her bölüm).
 - #1 "Crăciun în bloc" (25.12) — tam senaryo S1-H1.md (blok, sıcak Noel sofrası); kanca: Luca: "Gata cu pizza! De mâine sunt ucenicul tău la service!"
-- #2 "Ucenicul" (26.12) — Luca'in ilk günü. Müşteri: Domnul Vasile, eski arabası "korkunç bir ses" çıkarıyor. NU: "Ooo, e grav!"
+- #2 "Ucenicul" (26.12) — Luca'nın ilk günü. Müşteri: Domnul Vasile, eski arabası "korkunç bir ses" çıkarıyor. NU: "Ooo, e grav!"
   Luca: altına sıkışmış bir naylon poşet! Tüyo: garip bir ses duyunca önce bir ustaya göster. B: Lili "Tu aduci salata de boeuf!"
 - #3 "Mașina de familie" (27.12) — genç aile Mihai & Andreea: bebek arabası bagaja sığmıyor, "bagaj bozuk" sanıyorlar; Nea
   Ursuz bagajı büyütmeyi(!) teklif eder; Luca katlama düğmesini gösterir. Tüyo: kışın lastik basıncını kontrol et.
