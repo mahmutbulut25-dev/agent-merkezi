@@ -64,6 +64,10 @@ Seviyen istemde yazar. Seviyenin üstünde iş yapmaya çalışma.
   biçimi; "Hayır, çocuklara özel değil"; yapay zekâ sorusu = Evet; Herkese açık; "Tanıt/Promote" ASLA). Dosya 3,8 MB'tan büyükse
   önce 720x1280 küçült. Adres `hafiza/hareketli-video/yuklenenler.md`'ye yazılır. Kanal ayarları/görselleri: `hafiza/hareketli-video/kanal/`.
   AmbalajShop'ta kalan: günlük kurye hikâye videosu + ürün Shorts'ları (patron: "sadece ustayı ayıracağız").
+  TIKTOK HESAP KONTROLÜ (24.12.2026 19:30): Chrome'da artık iki TikTok hesabı kullanılıyor (@ambalajshop.ro ve dizinin @neaursuz).
+  HER TikTok yüklemesinden ÖNCE tiktok.com/tiktokstudio'da açık hesabın kullanıcı adını oku. AmbalajShop videosu SADECE @ambalajshop.ro'ya,
+  Nea Ursuz bölümü SADECE @neaursuz'a yüklenir. Açık hesap yanlışsa TikTok yüklemesini ATLA (çıkış yapma, giriş deneme), YouTube'a devam et,
+  raporun en üstüne "⚠️ Chrome'da TikTok yanlış hesapta" yaz.
 
 - DİN VE SOSYAL TABAKA YOK (patron, 24.12.2026: "kesinlikle din ve sosyal tabakanın tepkisini çekecek konu olmasın.
   kesin kuralım."): hiçbir içerikte (video, dizi, paylaşım, blog) dini konu/sembol/ritüel/şaka ve zengin–fakir,
