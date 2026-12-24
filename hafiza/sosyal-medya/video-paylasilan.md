@@ -197,3 +197,8 @@
 | 2026-12-23 | ambalajshop | https://youtube.com/shorts/9yd-RK2iKp0 | ✓ 4179633142338413 | ✓ 18021457130971706 |
 | 2026-12-23 | ambalajshop | https://youtube.com/shorts/DzIFq-rfTOA | ✓ 1201174562277533 | ✓ 18122047367043511 |
 | 2026-12-23 | ambalajshop | https://youtube.com/shorts/opV5JrumdGQ | ✓ 1699336131987602 | ✓ 18137199046913950 |
+| 2026-12-24 | ferroshop | ferroshop:https://ferroshop.ro/urun/balon-folie-cifra-0-auriu-70-cm-pachet-12-bucati:2026-12-24 | ✓ 1582633257062303 | ✓ 18135131530830174 |
+| 2026-12-24 | ferroshop | ferroshop:https://ferroshop.ro/urun/set-6-forme-din-silicon-pentru-briose-rotunde-gri-5-5-25-cm-pachet-12-seturi-72-buc:2026-12-24 | ✓ 1168876869401313 | ✗ Instagram videosu zamanında hazırlanmadı |
+| 2026-12-24 | ferroshop | ferroshop:https://ferroshop.ro/urun/set-12-markere-permanente-culoare-albastru-135-cm:2026-12-24 | ✓ 29797715839889346 | ✓ 18111734267340912 |
+| 2026-12-24 | ferroshop | ferroshop:https://ferroshop.ro/urun/ulei-parfumat-dorinta-10-ml:2026-12-24 | ✓ 1171062735850994 | ✓ 18198245569406580 |
+| 2026-12-24 | ferroshop | ferroshop:https://ferroshop.ro/urun/felicitari-cu-plic-cu-mesaje-din-litere-baloane-15-115-cm-4-modele-asortate-pachet-60-bucati:2026-12-24 | ✓ 4774892136170109 | ✓ 18373095658301641 |
