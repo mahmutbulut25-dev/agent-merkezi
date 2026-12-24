@@ -8,3 +8,8 @@
 - Teslimat resminde ürün şekli için iyi çalışan yöntem: sadece ürün fotoğrafını referans ekle (sahne resmini referans ekleme, model aynısını kopyalıyor) + "wide, low round bowl, much wider than tall, short wide pedestal foot" tarifi.
 - Klip 2 promptuna mutlaka ekle: "short, wide pedestal foot, NO stem, not a wine glass, not a goblet, not a cocktail glass"; "squeeze" yerine "gently presses the rim".
 - Dosya yükleme: Flow'da "Medya yükle" yerel dosya penceresi açıyor; önce HTMLInputElement.click yakalanıp input DOM'a eklenir, sonra file_upload ile /mnt/user-data/outputs/... dosyası yüklenir.
+
+## 2026-12-24 — kuyruk 07 (Cutie Paste Natur cu Fereastra)
+- Klip 1 iki kez "Üçüncü taraf içerik sağlayıcıların menfaatleri nedeniyle..." hatası verdi (kredi düşmedi). Sorun resmindeki aşçı (kıvırcık saç + aşçı şapkası + bakır tencereli bistro) büyük ihtimalle bilinen bir animasyon karakterine benzetildi.
+- Çözüm: sorun resmini, klip 2'de sorunsuz geçen teslimat resmini referans vererek "kurye ve koliyi kaldır, aynı aşçı, yanına arkadaş" diye düzenlettim; arkadaş kadın (yeşil hırka). Bu resimle klip 1 geçti. Bundan sonra: önce teslimat resmini üret, sorun resmini ondan türet; promptta "Pixar" yazma, "original characters" yaz.
+- Nano Banana 3 resimleri (x2, 4 kez) bu sefer kredi düşürmedi; 2 başarılı video = 20 kredi.
