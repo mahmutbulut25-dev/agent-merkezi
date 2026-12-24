@@ -1,12 +1,15 @@
-"""AmbalajShop hikâye videosu: 2 Veo klibi (8'er sn, Google Flow) + altyazı + gerçek ürün son kartı → tek Shorts.
+"""Hareketli hikâye videosu: N Veo klibi (8'er sn, Google Flow) + altyazı + gerçek ürün son kartı → tek Shorts.
 
 Kullanım:
-  python3 araclar/hikaye_video.py --ses-profili klip1.mp4 klip2.mp4
+  python3 araclar/hikaye_video.py --ses-profili klip1.mp4 klip2.mp4 ...
       → her klibin 0,1 sn'lik ses yoğunluğunu yazar (konuşma aralıklarını bulup altyazı zamanlamak için)
-  python3 araclar/hikaye_video.py --klip1 k1.mp4 --klip2 k2.mp4 --plan plan.json \
-      --son-kart <günün kuyruk mp4'ü> [--son-kart-bas 16.27] --cikti hikaye.mp4
+  python3 araclar/hikaye_video.py --klipler k1.mp4 k2.mp4 k3.mp4 --plan plan.json \
+      --son-kart <günün kuyruk mp4'ü> [--son-kart-bas 16.27] [--tema nea-ursuz] --cikti hikaye.mp4
+  (eski biçim --klip1 k1 --klip2 k2 de çalışır)
 
-plan.json: [[bas, bit, "Romence altyazı"], ...]  (0–16 sn arası, klip1 = 0–8, klip2 = 8–16)
+plan.json: [[bas, bit, "Romence altyazı"], ...] — 0'dan klip toplam süresine kadar BOŞLUKSUZ.
+Klip başlangıçları gerçek klip sürelerinden hesaplanır (8 sn'lik kliplerde 0, 8, 16, 24...).
+--tema: serinin sabit müziği (aynı tohum → her bölümde aynı melodi), konuşma varken kendiliğinden kısılır.
 Son kart: kuyruktaki ürün videosunun son ~4 sn'si (gerçek ürün fotoğrafı + logo + ambalajshop.ro).
 --son-kart-bas verilmezse son 4,16 sn alınır.
 Şablon ve kurallar: hafiza/hikaye-video/SABLON.md
@@ -16,6 +19,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import random
 import subprocess
 import sys
 
@@ -72,18 +76,95 @@ def sure(yol: str) -> float:
                                 capture_output=True, text=True).stdout.strip())
 
 
-def birlestir(k1: str, k2: str, plan: list, son_kart: str, son_kart_bas: float | None, cikti: str) -> None:
+def klip_baslangiclari(klipler: list[str]) -> tuple[list[float], float]:
+    bas, t = [], 0.0
+    for k in klipler:
+        bas.append(round(t, 3))
+        t += sure(k)
+    return bas, round(t, 3)
+
+
+def plan_kontrol(plan: list, toplam: float) -> None:
+    """Aralıklar 0'dan başlayıp boşluksuz/çakışmasız toplam süreye kadar gitmeli (yoksa görüntü kısalır, ses kayar)."""
+    if not plan:
+        raise SystemExit("plan boş")
+    t = 0.0
+    for bas, bit, _ in plan:
+        if abs(bas - t) > 0.05 or bit <= bas:
+            raise SystemExit(f"plan aralığı hatalı: {bas}-{bit} (beklenen başlangıç {t:.2f})")
+        t = bit
+    if abs(t - toplam) > 0.3:
+        raise SystemExit(f"plan {t:.2f} sn'de bitiyor, klipler {toplam:.2f} sn")
+
+
+def tema_muzik(sure_sn: float, tema: str, yol: str) -> str:
+    """Serinin kendi müziği: sabit tohumla sentezlenir (telifsiz, her bölümde aynı)."""
+    import wave
+    m = sv.muzik(sure_sn, random.Random(tema))
+    m = m / (np.abs(m).max() + 1e-9) * 0.9
+    pcm = (np.clip(m, -1, 1) * 32767).astype(np.int16)
+    with wave.open(yol, "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(sv.SR)
+        w.writeframes(pcm.tobytes())
+    return yol
+
+
+def dizi_karti(baslik: str, alt: str, yol: str) -> str:
+    """Faz A bitiş kartı: reklamsız dizi kartı (koyu sıcak zemin, dizi adı, yarının bölümü)."""
+    from PIL import ImageDraw
+    W, H = sv.W, sv.H
+    y = np.linspace(0, 1, H)[:, None]
+    ust, alt_renk = np.array([58, 32, 24]), np.array([20, 12, 10])
+    zemin = (ust * (1 - y) + alt_renk * y)[:, None, :].repeat(W, axis=1).astype(np.uint8).reshape(H, W, 3)
+    im = Image.fromarray(zemin)
+    d = ImageDraw.Draw(im)
+
+    def ortala(metin, boyut, yy, renk, kalin=True):
+        f = sv.font(boyut, kalin)
+        satirlar, satir = [], ""
+        for k in metin.split():
+            deneme = (satir + " " + k).strip()
+            if d.textlength(deneme, font=f) > W * 0.84 and satir:
+                satirlar.append(satir)
+                satir = k
+            else:
+                satir = deneme
+        satirlar.append(satir)
+        for i, s_ in enumerate(satirlar):
+            d.text(((W - d.textlength(s_, font=f)) / 2, yy + i * boyut * 1.25), s_, font=f, fill=renk)
+        return yy + len(satirlar) * boyut * 1.25
+
+    yy = ortala(baslik, int(W * 0.11), H * 0.38, (255, 214, 120))
+    d.line([(W * 0.3, yy + 30), (W * 0.7, yy + 30)], fill=(255, 214, 120), width=4)
+    yy += 70
+    for i, parca in enumerate(p.strip() for p in alt.split("|")):  # "Episodul următor:|Salata de boeuf"
+        yy = ortala(parca, int(W * (0.05 if i == 0 else 0.07)), yy, (245, 238, 228) if i == 0 else (255, 255, 255),
+                    kalin=i > 0) + 10
+    im.save(yol)
+    return yol
+
+
+def birlestir(klipler: list[str], plan: list, son_kart: str | None, son_kart_bas: float | None, cikti: str,
+              tema: str | None = None, dizi_kart: str | None = None, dizi_adi: str = "NEA URSUZ") -> None:
     gecici = cikti + ".goruntu.mp4"
     kart = cikti + ".kart.mp4"
-    a1, f1 = kareler(k1)
-    a2, f2 = kareler(k2)
-    parcalar = [(0.0, a1, f1, 0.0), (8.0, a2, f2, 0.0)]
-    toplam = 16.0 + SON_KART_SURE
+    baslar, klip_toplam = klip_baslangiclari(klipler)
+    plan_kontrol(plan, klip_toplam)
+    parcalar = []
+    ilk = None
+    for b, k in zip(baslar, klipler):
+        kar, fps = kareler(k)
+        ilk = ilk if ilk is not None else kar[0]
+        parcalar.append((b, kar, fps, 0.0))
+    toplam = klip_toplam + SON_KART_SURE
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                           "-s", f"{sv.W}x{sv.H}", "-r", str(sv.FPS), "-i", "-", "-c:v", "libx264", "-preset",
                           "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", gecici], stdin=subprocess.PIPE)
     for bas, bit, metin in plan:
-        s = sv.Sahne("tam", Image.fromarray(a1[0]), metin, sure=bit - bas, marka_ad="AmbalajShop.ro")
+        etiket = "AmbalajShop.ro" if son_kart else dizi_adi.title()  # Faz A dizi: ekranda marka yok, dizi adı var
+        s = sv.Sahne("tam", Image.fromarray(ilk), metin, sure=bit - bas, marka_ad=etiket)
         sv.sahne_hazirla(s)
         s.canli = VideoKaynak(parcalar, bas)
         for k in range(round(bit * sv.FPS) - round(bas * sv.FPS)):
@@ -91,30 +172,55 @@ def birlestir(k1: str, k2: str, plan: list, son_kart: str, son_kart_bas: float |
             p.stdin.write(sv.kare_ciz(s, t, bas + t, toplam).tobytes())
     p.stdin.close()
     p.wait()
-    bas = son_kart_bas if son_kart_bas is not None else max(0.0, sure(son_kart) - SON_KART_SURE)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(bas), "-i", son_kart, "-t", str(SON_KART_SURE), "-an",
-                    "-vf", f"scale={sv.W}:{sv.H}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
-                    "-r", str(sv.FPS), "-pix_fmt", "yuv420p", kart], check=True)
+    if son_kart:
+        bas = son_kart_bas if son_kart_bas is not None else max(0.0, sure(son_kart) - SON_KART_SURE)
+        giris = ["-ss", str(bas), "-i", son_kart]
+    else:
+        png = dizi_karti(dizi_adi, dizi_kart or "", cikti + ".kart.png")
+        giris = ["-loop", "1", "-i", png]
+    subprocess.run(["ffmpeg", "-v", "error", "-y", *giris, "-t", str(SON_KART_SURE), "-an",
+                    "-vf", f"scale={sv.W}:{sv.H},fade=t=in:st=0:d=0.3", "-c:v", "libx264", "-preset", "veryfast",
+                    "-crf", "19", "-r", str(sv.FPS), "-pix_fmt", "yuv420p", kart], check=True)
     zil = ("aevalsrc=0.35*sin(2*PI*1046.5*t)*exp(-3*t)+0.25*sin(2*PI*1568*t)*exp(-3*(t-0.15))*gt(t\\,0.15)"
            ":s=48000:c=stereo")
-    fc = ("[0:v][1:v]concat=n=2:v=1:a=0[v];"
-          "[2:a]aresample=48000,aformat=channel_layouts=stereo[a1];"
-          "[3:a]aresample=48000,aformat=channel_layouts=stereo[a2];"
-          "[4:a]aformat=channel_layouts=stereo[a3];"
-          "[a1][a2][a3]concat=n=3:v=0:a=1,loudnorm=I=-14:TP=-1.5[a]")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", gecici, "-i", kart, "-i", k1, "-i", k2,
-                    "-f", "lavfi", "-t", str(SON_KART_SURE), "-i", zil, "-filter_complex", fc,
+    n = len(klipler)
+    girdiler = ["-i", gecici, "-i", kart]
+    for k in klipler:
+        girdiler += ["-i", k]
+    girdiler += ["-f", "lavfi", "-t", str(SON_KART_SURE), "-i", zil]
+    zil_i = 2 + n
+    fc = "[0:v][1:v]concat=n=2:v=1:a=0[v];"
+    for i in range(n):
+        fc += f"[{2 + i}:a]aresample=48000,aformat=channel_layouts=stereo[a{i}];"
+    fc += f"[{zil_i}:a]aformat=channel_layouts=stereo[az];"
+    fc += "".join(f"[a{i}]" for i in range(n)) + "[az]" + f"concat=n={n + 1}:v=0:a=1[konusma];"
+    muz = None
+    if tema:
+        muz = tema_muzik(toplam, tema, cikti + ".tema.wav")
+        girdiler += ["-i", muz]
+        fc += ("[konusma]asplit=2[k1][kyan];"
+               f"[{zil_i + 1}:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.22[m];"
+               "[m][kyan]sidechaincompress=threshold=0.03:ratio=10:attack=15:release=350[md];"
+               "[k1][md]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]")
+    else:
+        fc += "[konusma]loudnorm=I=-14:TP=-1.5[a]"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", *girdiler, "-filter_complex", fc,
                     "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
                     "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", cikti], check=True)
-    for f in (gecici, kart):
-        os.remove(f)
+    for f in (gecici, kart, muz, cikti + ".kart.png"):
+        if f and os.path.exists(f):
+            os.remove(f)
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--ses-profili", nargs="+")
+    ap.add_argument("--klipler", nargs="+")
     ap.add_argument("--klip1")
     ap.add_argument("--klip2")
+    ap.add_argument("--tema", help="seri müziği tohumu, ör. nea-ursuz")
+    ap.add_argument("--dizi-kart", help="ürün kartı yerine reklamsız dizi kartı alt yazısı, ör. 'Episodul următor: Liftul'")
+    ap.add_argument("--dizi-adi", default="NEA URSUZ")
     ap.add_argument("--plan")
     ap.add_argument("--son-kart")
     ap.add_argument("--son-kart-bas", type=float)
@@ -125,7 +231,10 @@ def main() -> int:
             print(y, ses_profili(y))
         return 0
     plan = json.load(open(a.plan, encoding="utf-8"))
-    birlestir(a.klip1, a.klip2, plan, a.son_kart, a.son_kart_bas, a.cikti)
+    klipler = a.klipler or [k for k in (a.klip1, a.klip2) if k]
+    if not a.son_kart and not a.dizi_kart:
+        ap.error("--son-kart veya --dizi-kart gerekli")
+    birlestir(klipler, plan, a.son_kart, a.son_kart_bas, a.cikti, a.tema, a.dizi_kart, a.dizi_adi)
     print(a.cikti, f"{sure(a.cikti):.2f} sn")
     return 0
 

@@ -1,5 +1,9 @@
 # Video Üretici (Shorts) — eğitim
 
+> **24.12.2026 PATRON KARARI — AZ VE ÖZ:** "az ve öz video olsun. hareketli videoya öncelik verelim." Ürün Shorts'u
+> her marka için günde 6'dan **2'ye** indi (config/markalar.json youtube.gunluk = 2; sadece en iyi 2 ürün). Hareketli
+> video önceliği: AmbalajShop'ta günlük "Nea Ursuz" dizisi (hafiza/hareketli-video/).
+
 > **21.12.2026 PATRON KARARI — YILBAŞI/NOEL GÜNDEMDEN ÇIKTI:** "ferro için yılbaşı artık bitti, bundan sonraki paylaşımlar parti kutlama ve yaş günleri için olsun. yılbaşını gündemden düşürüyoruz." FerroShop'ta bundan sonra TÜM paylaşım, video, blog ve LinkedIn/X içerikleri: PARTİ, KUTLAMA, DOĞUM GÜNÜ (balon cifra/litera, lumânări tort, coif, ghirlandă, decor tort, pungi/cutii cadou, masa de petrecere, botez/aniversare). Crăciun/Revelion/brad/glob/Moș/beteală/instalație ürün ve konuları KULLANILMAZ (config: ferroshop.sezon_disi_kelimeler, ürün seçiminde otomatik çıkar). Görsel sahne: doğum günü masası, balonlu salon, çocuk/yetişkin parti — Noel ağacı/kar YOK. Bu not, dosyadaki eski Noel ifadelerinin önüne geçer.
 
 Bu bir Claude ajanı değil, takvim kancasıdır. Kapı (Cloudflare) her gece 03:00'te bu "agent"ı başlatır; aynı olay

@@ -54,6 +54,7 @@ Seviyen istemde yazar. Seviyenin üstünde iş yapmaya çalışma.
 - AMBALAJ BOŞ GÖSTERİLİR (patron, 17.12.2026: "biz pasta değil kutu satıyoruz, bunu hiçbir zaman atlama"):
   AmbalajShop görsel/videolarında ürün ambalajın kendisidir. Kutu/ambalaj açıkken içinde pasta, pizza, yiyecek
   gösterilmez; ürün boş, temiz ve net görünür. Hikâye videosu şablonu: `hafiza/hikaye-video/SABLON.md`.
+  Günlük hareketli dizi "Nea Ursuz" (24.12.2026): `hafiza/hareketli-video/` — reklamsız gündelik Romen hayatı (Faz A).
 
 - GERÇEK KİŞİLERLE TEMAS YOK (patron, 19.12.2026: "canlı insanlara bulaşmadan", "gazetecilere yani gerçek insanlara mesaj veya
   email gönderme"): gazeteci, blog sahibi, firma veya kullanıcıya DM/e-posta/bağlantı isteği/yorum cevabı gönderilmez. Sadece kendi

@@ -70,3 +70,16 @@ def test_ferroshop_sezon_disi():
     assert x("Instalație luminoasă LED 10 m") and x("Set", "Brazi artificiali și accesorii")
     assert not x("Balon folie cifra 5 auriu") and not x("Lumânări tort Happy Birthday") and not x("Vază frumoasă")
     assert not x("Coif petrecere") and not x("Pungă cadou trenuleț")
+
+
+def test_hikaye_video_plan_ve_dizi_karti(tmp_path):
+    import hikaye_video as hv
+    import pytest
+    hv.plan_kontrol([[0, 3, "a"], [3, 8, "b"], [8, 16, "c"]], 16.0)
+    with pytest.raises(SystemExit):
+        hv.plan_kontrol([[0, 3, "a"], [4, 16, "b"]], 16.0)
+    with pytest.raises(SystemExit):
+        hv.plan_kontrol([[0, 3, "a"], [3, 10, "b"]], 16.0)
+    yol = hv.dizi_karti("NEA URSUZ", "Episodul următor:|Liftul", str(tmp_path / "k.png"))
+    from PIL import Image
+    assert Image.open(yol).size == (hv.sv.W, hv.sv.H)
