@@ -34,7 +34,7 @@ Her gün 6 masa sırayla çalışır. Bir masa geçmezse bölüm bir sonraki mas
   no logos, no brand names, all packaging plain and empty".
 - Kare kontrolü: Nea Ursuz'un yüzü/bıyığı/kasketi referansla aynı mı? Yazı/logo var mı? Değilse yeniden üret (en fazla 2).
 
-## 3. ÇEKİM MASASI (Veo) — 21 klip/gün; hesap başına 4–5 klip; HESAPLAR.md "HESAP GÜVENLİĞİ" harfiyen
+## 3. ÇEKİM MASASI (Veo) — her prompt = STİL BLOĞU + sahnedeki karakterlerin bloğu (karakterler/KARAKTER-PROMPTLARI.md, birebir) + sahne tarifi + replik — 21 klip/gün; hesap başına 4–5 klip; HESAPLAR.md "HESAP GÜVENLİĞİ" harfiyen
 - HESAPLAR.md sırasıyla hesap seç; Veo 3.1 Lite · Kareler · 9:16 · x1 (10 kredi). Kredi defterine yaz.
 - Prompt: İngilizce sahne tarifi + tırnak içinde Romence replik + konuşanın adı + "Lips perfectly synced. Natural human
   pace, no fast motion. No text on screen, no logos." Konuşan karakter, hesabın o karakter kaydıyla (sesiyle) verilir.

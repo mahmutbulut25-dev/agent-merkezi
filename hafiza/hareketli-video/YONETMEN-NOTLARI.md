@@ -31,6 +31,7 @@ Yönetmen izlemesi — alınacaklar:
   fincanı, alet, sokak). Kredi az yer, ritim kazandırır.
 - PLAN DİLİ: çoğunlukla yakın ve göğüs plan, iki kişilik planda iki yüz aynı karede; ustaya hafif alttan "otorite" açısı.
 - ALTYAZI: alt-orta (kadrajın ~%65'i), beyaz kalın, anahtar kelime SARI. → Kurgu aracına eklenecek (şimdilik üst bant).
+- KOPYA YOK: o kanalın bölüm hikâyeleri/espri/replikleri uyarlanmaz veya çevrilmez; video indirilmez, başka bir yapay zekâya yüklenmez.
 - ALINMAYACAKLAR: gerçek tabela/dükkân adları ve araç logoları görünüyor (bizde YASAK); çay bardağı vb. Türk kültürü
   işaretleri (bizde Romen: cană de cafea/ceai); "zengin müşteri" tipi — bizde kimse zenginliği/yoksulluğu üzerinden alay konusu
   olmaz (iyi giyimli müşteri olabilir, şaka karakterinden gelir).
