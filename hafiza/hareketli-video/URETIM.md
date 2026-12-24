@@ -97,3 +97,9 @@ bloc…", bölümler arası bağlantılar, uzatılmış final) → python3 aracl
 
 ## Kod (bölüm kodu)
 S1B00 = sezon 1 pilot, S1B01…S1B20 bölümler, S1C1…S1C4 cumartesi özetleri, S1F1…S1F4 pazar filmleri. Başlıktaki #n = S1B numarası (pilot #0).
+
+## ALTYAZI KONTROLÜ (patron kesin talimatı 24.12.2026 22:36 — "hepsinde altyazı eksiksiz")
+1. Her klip için: ffmpeg -i klip.mp4 -af silencedetect=noise=-28dB:d=0.3 -f null - → konuşma aralıkları.
+2. plan.json'daki altyazı aralıkları bu konuşma aralıklarının HEPSİNİ kapsamalı (boşluk yok). Kapsamıyorsa altyazıyı böl/uzat.
+3. Altyazı metni videodaki sözle aynı olmalı; Veo kelimeyi değiştirdiyse altyazı videoya göre düzeltilir.
+4. Kurgudan sonra 1 sn aralıklı karelerde altyazının okunabilirliği (taşma, kesilme) kontrol edilir. Eksik → yayın YOK.

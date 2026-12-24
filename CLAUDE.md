@@ -73,6 +73,12 @@ Seviyen istemde yazar. Seviyenin üstünde iş yapmaya çalışma.
   Nea Ursuz bölümü SADECE @neaursuz'a yüklenir. Açık hesap yanlışsa TikTok yüklemesini ATLA (çıkış yapma, giriş deneme), YouTube'a devam et,
   raporun en üstüne "⚠️ Chrome'da TikTok yanlış hesapta" yaz.
 
+- ALTYAZI EKSİKSİZ (patron, 24.12.2026 22:36: "hepsinde altyazı eksiksiz olması lazım bunuda kayıt et"): yayınlanan HER videoda
+  (Nea Ursuz bölümleri, AmbalajShop kurye hikâye videosu, ürün Shorts'ları, inceleme için patrona gönderilen kurgular dahil)
+  konuşulan her cümlenin Romence altyazısı vardır; konuşma olup altyazısı olmayan tek bir an bile olmaz. Altyazı videoda gerçekten
+  söylenen sözle aynı olur (senaryoyla farklıysa videodaki söz esas alınır). Kalite masası yayından önce sesli bölümlerin hepsinin
+  altyazıyla kaplandığını kontrol eder (ffmpeg silencedetect ile konuşma aralıkları ↔ plan.json); eksik varsa video YAYINLANMAZ.
+
 - DİN VE SOSYAL TABAKA YOK (patron, 24.12.2026: "kesinlikle din ve sosyal tabakanın tepkisini çekecek konu olmasın.
   kesin kuralım."): hiçbir içerikte (video, dizi, paylaşım, blog) dini konu/sembol/ritüel/şaka ve zengin–fakir,
   köylü–şehirli, meslek, gelir, aksan, müzik zevki üzerinden karşılaştırma veya alay olmaz. Bayram selamı serbest.
