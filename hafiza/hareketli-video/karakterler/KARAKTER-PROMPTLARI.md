@@ -42,3 +42,6 @@ burgundy cable-knit cardigan, cream blouse, beige apron, not resembling any real
 - ANDREEA (v1): karakterler/andreea.png — "Romanian woman about 30, young mother, wavy light-brown hair in a loose low ponytail, hazel eyes, plain mustard-yellow knitted sweater, dark grey trousers, beige house slippers".
 - MIHAI (v1): karakterler/mihai.png — "Romanian man about 32, young father, sturdy, short neat black hair, short trimmed dark beard, plain navy-blue knitted sweater, dark jeans, grey house slippers".
 (S1B02+ stil v2'de gerçekçi hâlleri ayrıca <ad>-gercek.png olarak üretilir.)
+
+## Aksesuar sabitleri (24.12.2026 21:55, yönetmen — patron gözlük kopukluğunu yakaladı)
+- Tanti Lili: always thin round glasses. · Andreea: NO glasses ever ("no glasses"). · Ioana: no glasses. · Radu: dark green hoodie, headphones around neck. · Mihai: navy sweater, short beard.

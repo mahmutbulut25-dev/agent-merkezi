@@ -109,7 +109,14 @@ Veo: Medium two-shot at the kitchen table: Nea Ursuz seated on the left, Tanti L
 
 Dizi kartı (3 sn): "Nea Ursuz · Episodul următor: Liftul"
 
-## K22 EK SAHNE (yönetmen, 24.12.2026 21:16 — patron: "en az 3 dk") → K10 ile K11 arasına girer (kurguda sıra: … K10, K22, K11 …)
+## K22 EK SAHNE (yönetmen, 24.12.2026 21:16 — patron: "en az 3 dk") → GÜNCEL YER (21:55, patron "yerde cozonac var birden pizzacı çıkıyor"): K7 ile K8 ARASINA girer (kurguda sıra: … K7, K22, K8, K9 …). Böylece izleyici komşuların yemeklerle sessizce çıktığını GÖRÜR, sonra kapıdaki cozonac ve Radu mantıklı olur.
 K22 · Merdiven boşluğu (3.→4. kat) · GENİŞ (WS) · çok yavaş yukarı tilt · Sol→sağ: Andreea ve Mihai kapalı bir tencere ve kapalı bir tabakla merdiven çıkar, arkalarından Radu katlanır sandalye taşır · Işık: soğuk merdiven ışığı + yukarıdan sıcak kapı ışığı · Duygu: neşeli telaş, mahalle dayanışması · konuşma: ANDREEA (yarı fısıltı, gülerek): "Încet, să nu ne audă!" (Yavaş, duymasın!)
 Veo: Wide shot in the stairwell of the same old apartment block, between the third and fourth floor, evening. Andreea and Mihai (young couple, warm sweaters) carry a lidded pot and a covered plate up the stairs, smiling; behind them Radu (student, hoodie) carries a folded wooden chair. Hands hold the objects firmly by their handles, nothing passes through the railing or the walls. Slow upward tilt following them. Cool stairwell light, warm light spilling from an open door above. Andreea whispers, laughing: "Încet, să nu ne audă!" IMPORTANT: absolutely no subtitles, no captions, no on-screen text of any kind.
 Plan: K10 sonrası 8 sn eklenir; bölüm toplamı 22 × 8 + 3 = 179 sn.
+
+## SÜREKLİLİK DÜZELTMELERİ (yönetmen, 24.12.2026 21:55 — patron: "kadında gözlük çıkıyor birden ... düzelt", "yönetmen olarak bunları atlama")
+- K5: nu-S1B01-k05.mp4 RET — Andreea sahnenin ortasında birden GÖZLÜK takıyor. KULLAN: k05b (Andreea gözlüksüz, baştan sona).
+- KARAKTER AKSESUARLARI SABİT: Lili = HER ZAMAN ince gözlük · Andreea = ASLA gözlük yok · Ioana = gözlük yok · Radu = boynunda kulaklık, yeşil kapüşonlu.
+  Her Veo promptunda yaz: Andreea "no glasses", Lili "thin round glasses". Kalite masası her klipte 0,5 sn aralıklı karelerde aksesuar kontrolü yapar.
+- K8/K9 mantığı: K22 önce gelir (komşular yemek taşıyor); K9'da Radu'nun kutusu K6'daki "Am… o pizza de ieri?" repliğine bağlanır — altyazı ŞART.
+- İnceleme kurguları da ALTYAZILI gönderilir (patron altyazısız ham kurguyu anlamıyor).
