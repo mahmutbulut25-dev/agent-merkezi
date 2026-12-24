@@ -155,3 +155,4 @@ Kalan pastane ürünü: platforma-tort-argintie-20x30 (ZJuH4).
 | 2026-12-24 | 🎬 Cum pregătești supa pentru livrare? Bol Supă Carton AmbalajShop.ro | https://ambalajshop.ro/urun/bol-supa-carton-14-oz-cu-capac-colorat-GtNf0 | Shorts videosu (video pin, AI etiketli) | Take-away |
 | 2026-12-24 | 🎬 Pregătești frigărui și îți trebuie bețe? Bețe pentru Frigărui din Bambus AmbalajShop.ro | https://ambalajshop.ro/urun/bete-frigarui-din-bambus-150-bucati-5upDK | Shorts videosu (video pin, AI etiketli) | Ghiduri |
 | 2026-12-24 | 🎬 Ai comenzi de salate la pachet? Bol Salată Carton AmbalajShop.ro | https://ambalajshop.ro/urun/bol-salata-550-ml-carton-fresh-salad-bEpit | Shorts videosu (video pin, AI etiketli) | Take-away |
+| 2026-12-24 | 🎬 Ai supă în meniu și la pachet? AmbalajShop.ro | https://ambalajshop.ro/urun/bol-supa-carton-kraft-16-oz-cu-capac-etans-kh2VY | Shorts videosu (video pin, AI etiketli) | Take-away |
