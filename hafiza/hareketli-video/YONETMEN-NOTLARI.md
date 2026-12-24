@@ -51,3 +51,12 @@ Bozuk parmak/el · cismin içinden geçme (clipping) · şekil değiştiren nesn
 yazı/logo · dolu ambalaj · din/sosyal tabaka konusu · bir katmanla alay · "çeviri kokan" Romence.
 
 ## Bölüm notları (yönetmen her bölümü izledikten sonra yazar)
+
+### S1B00 (pilot) — yönetmen izlemesi 24.12 16:30
+- K2 ✅ (Lili cozonacla, Nea Ursuz merdivenden; sol/sağ doğru, eller doğal). K3 ✅ (defter + göz kırpma; kalem ve defter tutarlı).
+- K4 ❌ RET — FİZİK: 4,5–8 sn arası Nea Ursuz'un gövdesi demir korkuluğun İÇİNDEN geçiyor, ahşap tırabzan kayboluyor.
+  Yeniden çekim tarifi: kamera 4. kat sahanlığında, Nea Ursuz korkuluğun YANINDA durur (korkuluk gövdesinin önünden
+  geçmez), bir eli tırabzanın ÜSTÜNDE, omzunun üstünden aşağı bakar; aşağıdan Luca'nın sesi gelir (Luca ayrı, alt planda
+  tek başına). Yakın plan yüz + şaşkınlık. Prompt: "standing beside the railing, one hand resting on top of the wooden
+  handrail, the railing never overlaps or passes through his body, solid objects never pass through each other".
+- Kural: aşağıdan yukarı korkuluk üstünden eğilme planı bir daha yazılmaz.
