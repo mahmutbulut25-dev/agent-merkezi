@@ -8,3 +8,14 @@ K4 (@Tanti Lili, kare-k04): MS, Lili sağdaki kendi kapısında; "She slowly tur
 K5 (@Tanti Lili + @Andreea, kare-k05): MWS 3. kat; Lili solda, Andreea kapıda sağda, Mihai arkada boş AÇIK bebek arabasının yanında ("the empty stroller stays parked and motionless, nobody in it, no baby visible"). Replik: Lili "Avem o misiune: Crăciun la nea Ursuz!" · Andreea "Venim! Aducem friptură!"
 K6 (@Tanti Lili + @Radu, kare-k06): MS iki kişi ara sahanlık; "Radu's hands stay in front of his own body, never above or touching the railing; the railing stays behind him with a clear gap". Replik: Lili "Radu! Urcă la nea Ursuz și adu ce ai!" · Radu "Am… o pizza de ieri?"
 K7 (@Nea Ursuz, kare-k07): WS mutfak, yalnız; "He sits still at the left side of the table, looks up at the old radio on the shelf, speaks softly to it, a gentle half-smile. Very slow dolly-in. Plates and cups stay exactly the same. Radio dial plain, no numbers or text." Müzik tarifi YOK. Replik: "Ei, radioule, Luca e la ai lui… rămânem noi doi."
+
+## 24.12 gece — durum ve yönetmen kontak kararları (kontak-3…6)
+Çekilen (Mac ~/Downloads): k02, k04 (6,6 sn'den sonra kes), k05 RET (Andreea'da 4. sn'den sonra gözlük beliriyor → KULLANMA) → k05b ✅, k06, k07 RET (iç mekânda kar) → k07b ✅ (statik kamera + "air perfectly clear"), k08, k09, k10, k11.
+K12: ilk kare "üçüncü taraf içerik" reddi aldı (kredi düşmedi) → kare-k12.png YENİ kare (K11b'den türetildi). Tek el masada, tek çekiş.
+K13 ✅ kare: Radu'nun parmağı havada sabit, tahtaya dokunmaz; düğmeyi replik anlatır.
+K14 yeni kare (kare-k14.png): arkadaki birleşik masa Nano Banana'da net çıkmadı → K14 promptunda masa ANILMAZ (göğüs plan diyalog), açık masa ödemesi K15'te.
+K15 ✅ düzeltildi (22:40): kare-k15.png = iki masa uç uca birleşik (Nano Banana edit). Yönetmen son bakışı yarın.
+K16 ✅, K17 ✅ ("shoulders never overlap, small gap"), K19 ✅ (kalem defterin kapağından geçmez, arka plan bulanık).
+K18 DÜZELT: aynı uzun birleşik masa + Lili'nin terracotta kabı masada.
+K22 DÜZELT (yönetmen): kurguda yeri K8 ile K9 arası (NU cozonacı bulur → komşular gizlice çıkar → Radu kapıya gelir); Mihai elinde sadece küçük beyaz bebek telsizi (folyolu tabak YOK); Radu sandalye DEĞİL kapalı düz baskısız pizza kutusunu iki eliyle düz tutar; kamera "slowly backs up the stairs ahead of them"; "only these three adults", Radu "20-year-old university student, light stubble".
+K21 kare yok: Luca görüntülü arama (pizza önlüğü) — yarın üret (luca.png referans, Mesterul Luca/Achird sesi matiskutu'da kayıtlı).
