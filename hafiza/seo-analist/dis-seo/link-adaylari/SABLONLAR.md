@@ -118,3 +118,22 @@ Big Cartel (Gold, ücretsiz): mağaza adı "AmbalajShop.ro"; SATIŞ AÇILMAZ, ö
  fiyat alanı zorunluysa site ATLANIR (fiyat uydurma yok).
 lnk.bio / Taplink / Milkshake: bio = 5) bölümündeki bio; link: https://ambalajshop.ro + mevcut resmi sosyal hesaplar. Ücretli plan, satış kartı KULLANILMAZ.
  Linktree/Beacons ile birlikte aynı anda en fazla 2 link-in-bio profil.
+
+## 14) RO B2B ilan/stok borsaları, ilan siteleri, AB ambalaj RFQ pazaryerleri, marka profili — eklendi 24.12.2026
+Kullanan: stocuri.com, b2bsales.ro, bursadestocuri.ro, bizzlink.ro, publi24.ro, vindeorice.ro, quiq.ro, packmarketplace.com, packwow.com, globy.com, brandfetch.com.
+KURAL: alıcı mesajlarına / RFQ'lara / tekliflere CEVAP = gerçek kişi teması → Claude YAZMAZ, sadece profil + ilan. Fiyat alanı zorunluysa ve "la cerere/negociabil" yoksa site ATLANIR.
+Her sitede FARKLI başlık seç (aynı metin kopyalanmaz). Görsel: ambalaj BOŞ, başka firma logosu YOK, baskı alanı boş/"LOGO".
+Firma profili (RO): 1) kısa + uzun açıklama. Firma türü: "Distribuitor / Comerciant" (ASLA "Producător"). Bölge: Ilfov / București; teslimat: toată România.
+İlan başlıkları (RO, birini seç):
+ - "Ambalaje de unică folosință pentru HoReCa – livrare în toată România" (TR: HoReCa için tek kullanımlık ambalaj – tüm Romanya'ya teslimat)
+ - "Cutii pizza, pahare de carton și caserole pentru restaurante și cafenele" (TR: Restoran ve kafeler için pizza kutuları, karton bardaklar ve kaplar)
+ - "Ambalaje pentru cofetării și patiserii – comenzi online" (TR: Pastane ve fırınlar için ambalaj – online sipariş)
+İlan metni (RO):
+AmbalajShop.ro oferă ambalaje de unică folosință pentru HoReCa: cutii pizza și burger, pahare de carton, caserole din plastic, carton și aluminiu, ambalaje pentru cofetării, pungi de hârtie și ambalaje personalizate cu logo. Prețurile și stocul actual sunt pe ambalajshop.ro. Livrare în toată România; comenzile primite până la ora 10:00 (luni–vineri) pleacă în aceeași zi. NOVAPAK AMBALAJE S.R.L., Voluntari, Ilfov.
+TR: AmbalajShop.ro HoReCa için tek kullanımlık ambalaj sunar: pizza ve burger kutuları, karton bardaklar, plastik/karton/alüminyum kaplar, pastane ambalajları, kâğıt poşetler ve logolu ambalajlar. Güncel fiyat ve stok ambalajshop.ro'da. Tüm Romanya'ya teslimat; hafta içi 10:00'a kadar gelen siparişler aynı gün çıkar.
+Kategori: Ambalaje / Ambalaje alimentare / HoReCa (dotări) / Alimentație → ambalaje. bizzlink: CPV "Ambalaje" grubu (doğru kodu sitede seç; uydurma), il Ilfov.
+AB pazaryerleri (packmarketplace, packwow, globy): 3) EN kısa/uzun açıklama; Business Type "Packaging" + "Distributor/Wholesaler"; ülke Romania; sertifika (ISO/FSC/HACCP) YOKSA boş bırak — uydurma yok.
+Brandfetch: kayıt office@ambalajshop.ro; sadece KENDİ logomuz, renklerimiz; açıklama = 3) EN kısa açıklama; linkler: https://ambalajshop.ro + resmi sosyal hesaplar.
+cauta.ro / kompas.ro / bartera.ro: 1) bölümü (firma rehberi); telefon/çalışma saati DOĞRULANAMADI → boş.
+Raindrop / Flipboard / Padlet: koleksiyon adı "Ghid ambalaje HoReCa – AmbalajShop.ro"; içerik = blog ağımızdaki ve ambalajshop.ro'daki kendi rehber sayfalarımız (5–10 link), her birine 1 cümle özgün açıklama.
+Genially / Prezi / Piktochart / Simplebooklet / archive.org: 13) bölümündeki katalog/rehber kuralı (fiyat YOK, özgün içerik, 1–3 link).
