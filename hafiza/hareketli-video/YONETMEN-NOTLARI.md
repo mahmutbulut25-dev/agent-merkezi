@@ -60,3 +60,8 @@ yazı/logo · dolu ambalaj · din/sosyal tabaka konusu · bir katmanla alay · "
   tek başına). Yakın plan yüz + şaşkınlık. Prompt: "standing beside the railing, one hand resting on top of the wooden
   handrail, the railing never overlaps or passes through his body, solid objects never pass through each other".
 - Kural: aşağıdan yukarı korkuluk üstünden eğilme planı bir daha yazılmaz.
+- S1B00 SONUÇ (16:45): K4 yönetmence yeniden kuruldu — orijinal K4'ün ilk 2,4 sn'si (Luca aşağıdan sesleniyor) + yeni yakın plan
+  (Nea Ursuz korkuluğa dokunmadan döner, "Revelion… în bloc?!"). Pilot 35 sn, kuyruk 08.
+- YENİ KURAL: Veo, replik tırnak içinde verilince ekrana kendi altyazısını BİNDİREBİLİYOR (bu sefer "…ín bloc?!" yanlış
+  harfle çıktı). Her promptun sonuna: "IMPORTANT: absolutely no subtitles, no captions, no on-screen text of any kind".
+  Kalite kontrolde alt bölgede yazı aranır; çıkarsa klip yeniden çekilir (son çare: yazı bölgesi piksel onarımıyla silinir).
