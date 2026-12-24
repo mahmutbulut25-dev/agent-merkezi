@@ -28,6 +28,31 @@ Patron kararları (24.12.2026, sırayla):
   bölümlerin en fazla 1/5'inde doğal ürün yerleştirme (Luca kutuları AmbalajShop'tan getirtir), bitişte kısa sponsor kartı.
 - FAZ B'ye geçiş bu dosyaya "FAZ B BAŞLADI: <tarih>" satırı yazılınca olur. Yazılmadıkça her bölüm Faz A'dır.
 
+## 0b. SERVİS — DİZİNİN İŞ MEKÂNI (patron, 24.12.2026 18:22: "karakterin bir tamir dükkanı olabilir. o zaman hikâye çok
+## genişler. oto tamirci dükkanımız olsun. yerimiz sanayide olsun. tamire gelenler üzerinden şakalar yaparız. usta pahalı
+## fiyat verir, yardımcısı saf ... işi bozar ucuz fiyat verir. örnek: usta burada senin dediğin kadar arıza yok, bir ufak
+## tamiratla hallolur gibi" · 18:23: "usta yeğenine bazen araba geldiğinde işte geliyor kira parası gibi sanayici takılmaları yapar")
+- "SERVICE-UL LUI NEA URSUZ": Bükreş'in kenarında bir sanayi bölgesinde (zona industrială) küçük, eski ama düzenli bir oto
+  tamirhanesi. Lift, alet duvarı, eski radyo, çay ocağı, kışın soba. TABELA YAZISIZ. Yan kapıda Luca'nın küçük pizzacısı
+  (öğle yemeğini sanayiye o getirir — kapalı, yazısız kutular).
+- İKİ DÜNYA: gündüz SERVİS (iş komedisi, her bölüm yeni müşteri = yeni kitle katmanı), akşam BLOK (ev, Tanti Lili, komşular,
+  Revelion gibi uzun hikâye ipleri). Haftanın büyük yayı ikisini birbirine bağlar.
+- KOMEDİ MOTORU (her servis bölümünde):
+  1. Araba girer → Nea Ursuz ellerini ovuşturur: "Uite, vine chiria!" (İşte kira parası geliyor!) — sabit sanayi takılması
+     (Luca'ya ya da Fănel'e göz kırparak).
+  2. Müşteri arızayı anlatır → Nea Ursuz tiyatro yapar: "Ooo… asta e grav! Multă muncă!" (Ooo… bu ciddi! Çok iş var!)
+  3. Fănel kaputu açar, saf saf gerçeği söyler: "Nea Ursuz, nu-i mare lucru… se rezolvă dintr-o mică reparație!"
+     (Ursuz amca, büyük bir şey yok… ufak bir tamirle hallolur!)
+  4. Nea Ursuz'un yüzü (en komik tepki planı) → müşteri sevinir → Nea Ursuz kendini toparlar, sonunda güler.
+  5. Bölüm sonu SICAK: müşteri dürüstlükleri için teşekkür eder, Nea Ursuz Fănel'le içten içe gurur duyar.
+  ÇİZGİ (Toplum Bilimci vetosu): Nea Ursuz DOLANDIRICI DEĞİL — işinin ustası, sadece abartmayı ve pazarlığı seven
+  tiyatrocu bir sanayici; asla fazla para alıp kaçmaz, kimseyi kandırmaz. Ustalar/tamirciler mesleği aşağılanmaz.
+  Fiyatlar RAKAMSIZ şakadır ("costă cât o cafea", "mult… foarte mult") — gerçek fiyat, ekonomi şikâyeti yok.
+- ARABALAR: markasız, logosuz, plakasız/okunamaz plaka; tanınır marka tasarımı (ör. belirgin bir yerli model) YOK —
+  "generic unbranded old car".
+- TÜYO (servis bölümlerinde): genel, doğru, zararsız araç bakımı bilgisi (kışın lastik basıncını kontrol et, cam suyunu
+  antifrizli doldur, garip bir ses duyunca ustaya göster…). Güvenliği riske atacak "kendin yap" tamiri ÖNERİLMEZ.
+
 ## 1. DÜNYA (değişmez)
 Bükreş'te sıradan bir mahalle (cartier): 4 katlı eski bir blok, önünde bank ve ağaç, köşede küçük bir pazar,
 blokun altında yeğen Luca'nın küçük pizzacısı. FOTOGERÇEKÇİ ortam (GÖRSEL STİL v2, aşağıda); sıcak, doğal ışık; mevsim gerçek
@@ -49,7 +74,7 @@ sadece Nea ve yanındaki yeğeni pizzacı olan karikatürize olabilir. ama diğe
 
 NEA URSUZ — başrol. GÖRÜNÜM VE SES ASLA DEĞİŞMEZ (Flow: matiskutu → "Nea Ursuz"; ses "Algenib" + kayıtlı ses tarifi;
 referans resim: karakterler/nea-ursuz.png).
-- 65'lerinde emekli, blokun 4. katında oturuyor (asansör hep bozuk — sabit şaka).
+- 65'lerinde, 40 yıllık oto tamircisi; sanayide kendi servisi var (§0b). Blokun 4. katında oturuyor (asansör hep bozuk — sabit şaka).
 - Adı "ursuz" ama NEŞELİ: homurdanarak başlar, hep gülerek biter. Kendi şakası: "Mă cheamă Ursuz, dar numai pe nume!"
 - Eski usulcü ama meraklı; her işe burnunu sokar, kendini her konuda usta sanır, yanılınca kendine ilk o güler.
   Kaba değil, kızgın değil, kimseyi aşağılamaz. Mahallenin sevilen amcası.
@@ -63,7 +88,9 @@ referans resim: karakterler/nea-ursuz.png).
 TANTI LILI — kapı komşusu (palier vecina), 60'larında, enerjik, her şeyi bilen, sıcak. Stil v2'de GERÇEK İNSAN; pilottaki görünüşüyle aynı kimlik: kısa gri saç, gözlük, bordo örgü hırka, önlük. Nea Ursuz'la tatlı atışma
 (romantik DEĞİL; mahalle dostluğu). Sarmale'si meşhur. İlk bölümde resmi üretilip karakterler/tanti-lili.png olur.
 
-LUCA — 35, Nea Ursuz'un yeğeni, blokun altındaki pizzacının ustası. Sakin, sabırlı, mantığın sesi.
+LUCA — 35, Nea Ursuz'un yeğeni, servisin yanındaki küçük pizzacının ustası (sanayinin öğle yemeği ondan). Sakin, sabırlı, mantığın sesi. Nea Ursuz'un "Uite, vine chiria!" takılmalarının ilk hedefi.
+
+FĂNEL — 22, servisin yeni ÇIRAĞI (ucenic). GERÇEK İNSAN (stil v2). Saf, aşırı dürüst, her şeyi harfiyen anlayan, çok iyi kalpli; ARIZAYI GERÇEKTEN ANLAR ve dürüstçe söyler. Aptal DEĞİL (zekâ/engellilik üzerinden şaka YASAK): komikliği masumiyetinden ve dürüstlüğünden gelir. Mavi iş tulumu, yağ lekeli, bere. Resmi ilk girişte → karakterler/fanel-gercek.png.
 (Flow: matiskutu → "Mesterul Luca"; ses "Achird"; karakterler/luca.png.)
 
 DOMNUL VASILE — blok yöneticisi (administratorul), 50'lerinde, hep elinde dosya, kuralcı ama iyi kalpli.
@@ -162,26 +189,26 @@ YAYIN TAKVİMİ (üretim görevi bu tarihleri izler):
 PİLOT S1B00 (Perş 24.12 akşamı) — 36 sn tanıtım: asansör bozuk, Nea Ursuz merdivende kendini tanıtır, Lili cozonacla
 kapıda, Luca: "Revelionul în bloc!" → bolumler/S1-H1.md
 
-HAFTA 1 (25–31.12) "Revelionul din bloc" — 7 bölüm × 3 dk → bolumler/S1-H1.md (perde perde vuruş planı)
-Haftanın kurulum→ödemeleri: (a) Revelion blokta yapılacak (#1 kurulur → #7 ödenir); (b) yedek anahtar (#5 kurulur → #7);
-(c) Ioana gelemeyecek mi? (#1 kurulur → #7 sürpriz: kapıda) ; (d) Domnul Vasile'nin kuralları (#4 → #5 → #7 o da dans eder).
-- #1 "Crăciun în bloc" — Ioana (yurt dışında) gelemiyor; Nea Ursuz evde yalnız kalacak sanılır; komşular tek tek mutfağına
-  dolar (Lili, genç aile Mihai & Andreea, öğrenci Radu); sıcak sofra. Tüyo: bayramda komşunun kapısını çal. Kanca: Lili:
-  "Și Revelionul îl facem tot aici, în bloc!"
-- #2 "Liftul" — asansör bozuk, Revelion alışverişi 4. kata; her katta bir komşuyla mini sahne; liste unutulmuş. Tüyo: önce
-  liste. Kanca: "Tu aduci salata de boeuf!"
-- #3 "Salata de boeuf" — mutfak savaşı; Radu "internet tarifi"yle yardım eder; Lili kurtarır. Tüyo: önce hazırla, sonra karıştır.
-  Kanca: Luca: "Avem o problemă cu muzica!"
-- #4 "DJ Ursuz" — eski radyo vs Radu'nun hoparlörü; Ioana görüntülü öğretir; nesiller dansı. Tüyo: yeni şeyi acele etmeden öğren.
-  Kanca: Domnul Vasile: "Avem regulament!"
-- #5 "Regulamentul" — gürültü kuralı; Nea Ursuz kapı kapı dolaşıp herkesi davet eder; Lili yedek anahtar ister: "Eu nu uit
-  niciodată cheile!" Tüyo: komşularla önceden konuş. Kanca: Vasile: "Bine… dar doar până la unu!"
-- #6 "Repetiția" — merdiven boşluğunu süsleme (ışık zinciri, kâğıt süs), genç aile ve Cristina (evden çalışan) katılır,
-  prova kaosu. Tüyo: işi paylaşınca biter. Kanca: 31 Aralık sabahı Ioana'dan mesaj: "Bunicule, am o surpriză…"
-- #7 "Cheile" — 23:50 anahtar içeride kalır; Revelion merdivende; gece yarısı kapı açılır: Ioana gelmiş (yedek anahtar
-  Lili'de!). "La mulți ani!" Tüyo: yedek anahtar güvendiğin komşuda. Kanca: 1 Ocak sabahı kapıda kar duvarı.
+HAFTA 1 (25–31.12) "Revelionul din bloc" — 7 bölüm × 3 dk. A-plot: servis (her gün bir müşteri); B-plot: blokta Revelion
+hazırlığı; final #7'de birleşir. Kurulum→ödeme: yedek anahtar (#5→#7), Ioana gelecek mi (#1→#7), Fănel'in dürüstlüğü (#2→#7:
+sanayide herkes "dürüst servis" diye Nea Ursuz'a gelir), "Uite, vine chiria!" (her bölüm).
+- #1 "Crăciun în bloc" (25.12) — tam senaryo S1-H1.md (blok, sıcak Noel sofrası); kanca: Luca: "Mâine vine un ucenic nou la service!"
+- #2 "Ucenicul" (26.12) — Fănel'in ilk günü. Müşteri: Domnul Vasile, eski arabası "korkunç bir ses" çıkarıyor. NU: "Ooo, e grav!"
+  Fănel: altına sıkışmış bir naylon poşet! Tüyo: garip bir ses duyunca önce bir ustaya göster. B: Lili "Tu aduci salata de boeuf!"
+- #3 "Mașina de familie" (27.12) — genç aile Mihai & Andreea: bebek arabası bagaja sığmıyor, "bagaj bozuk" sanıyorlar; Nea
+  Ursuz bagajı büyütmeyi(!) teklif eder; Fănel katlama düğmesini gösterir. Tüyo: kışın lastik basıncını kontrol et.
+  B: salata de boeuf mutfak savaşı (akşam, blokta).
+- #4 "Studentul" (28.12) — Radu'nun eski arabası çalışmıyor; Nea Ursuz "motor gitti" der; Fănel: yakıt bitmiş. Radu telefondaki
+  "yapay zekâ ustası"yla kıyaslar → nesiller komedisi. Tüyo: kışın deponu yarının altına düşürme. B: Luca'nın parti müziği sorunu.
+- #5 "Regulamentul" (29.12) — B öne çıkar: Domnul Vasile blokta gürültü kuralı; Nea Ursuz kapı kapı davet; Lili yedek anahtar
+  ister, NU: "Eu nu uit niciodată cheile!" (KURULUM). A: Cristina online toplantıdayken arabası serviste — kamera açık kalır.
+- #6 "Ziua cea mai aglomerată" (30.12) — herkes tatilden önce arabasını yetiştirmek istiyor; servis kaosu; Fănel her
+  müşteriye dürüst fiyat → kuyruk büyür; Nea Ursuz önce panik, sonra gurur. Tüyo: yola çıkmadan farları ve silecekleri kontrol et.
+  Kanca: Ioana'dan mesaj: "Bunicule, am o surpriză…"
+- #7 "Cheile" (31.12) — 23:50 anahtar içeride; Revelion merdivende; Fănel de gelir; 00:00 Ioana kapıda (yedek anahtar Lili'de!).
+  Tüyo: yedek anahtar güvendiğin komşuda. Kanca: 1 Ocak sabahı servisin önünde kar duvarı ve bir araba: "Uite, vine chiria… și zăpada!"
 
-HAFTA 2 (1–7.01) "Zăpada" (Kar) — 7 bölüm; aşağıdaki fikirler 3 dk perde yapısına göre genişletilir
+HAFTA 2 (1–7.01) "Zăpada" (Kar) — 7 bölüm; kar = serviste akü, buzlu cam, lastik zinciri müşterileri; aşağıdaki fikirler servis + blok yapısına uyarlanır
 - #6 "Lopata" — kar küreme yarışı, Nea Ursuz eski kürekle. Tüyo: kar yağarken azar azar temizle, birikmesini bekleme.
 - #7 "Mașina din zăpadă" — komşunun arabası kar altında kaybolur (markasız). Kanca: "Cine a făcut omul de zăpadă cu căciula mea?"
 - #8 "Omul de zăpadă" — kasketinin peşinde dedektif Nea Ursuz.

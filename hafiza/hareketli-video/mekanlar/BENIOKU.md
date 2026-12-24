@@ -10,6 +10,8 @@ karesi seçilip buraya konur; sonraki bütün bölümlerde o mekânın her kares
 | 4. kat sahanlığı | sahanlik-4.png | iki yeşil kapı karşılıklı: SOLDA Nea Ursuz, SAĞDA Tanti Lili; kapı önünde paspas; tavanda tek sıcak ampul |
 | Nea Ursuz'un mutfağı | mutfak-ursuz.png | küçük, 80'ler dolapları (krem), pencerede saksı, masada çiçekli muşamba, duvarda eski radyo rafı |
 | Luca'nın pizzacısı (blokun altı) | pizzeria-luca.png | taş fırın arkada, ahşap tezgâh, arka rafta düz/yazısız kutular, sıcak sarı ışık, tabela YAZISIZ |
+| SERVICE-UL LUI NEA URSUZ (sanayi) | service-auto-gercek.png | eski ama düzenli küçük tamirhane: tek araç lifti, arka duvarda alet panosu, köşede eski radyo ve çay ocağı, kışın küçük soba, sürgülü garaj kapısı; tabela/afiş/marka YOK; dışarıda sanayi sokağı (gri, karlı) |
+| Luca'nın pizzacısı (servisin yanı) | pizzeria-luca-gercek.png | küçük, taş fırın, tezgâh, düz yazısız kutular; tabela YAZISIZ |
 | Blokun önü | blok-onu.png | 4 katlı eski blok, önünde bank ve bir ağaç, kışın kar |
 Yeni mekân: önce kare üretilir, onaylanır, bu tabloya eklenir.
 
