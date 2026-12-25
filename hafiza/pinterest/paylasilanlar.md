@@ -167,3 +167,13 @@ Blogger pungi 5 kg, Tumblr pungi cu fereastră pâine (836766239965773824), Tumb
 Blogger disc auriu tort, Blogger pahare plastic reci, Blogger pahare șampanie/vin, Blogger pai, Blogger prosop rolă, WP forme de copt, WP farfurii, WP sac menajer, WP folie.
 Kullanılmamış boş ürün görselleri: K2 kahverengi (63lAu). Tp6Jh aslında tacâmuri poşeti (pungi için uygun değil).
 | 2026-12-24 | 🎬 Comenzi la pachet și nicio cutie? AmbalajShop.ro | https://ambalajshop.ro/urun/cutie-paste-naturala-cu-fereastra-pentru-servire-2sjAi?utm_source=shorts&utm_campaign=hikaye | Shorts videosu (video pin, AI etiketli) | Take-away |
+| 2026-12-25 | Câte macarons încap într-o cutie de 15 sau 28 cm? Calcul simplu | https://sfaturideambalare.tumblr.com/post/836947430120554496 | cutii-macarons-aurii-10-buc-B60Z6 ürün fotoğrafı (boş altın pencereli macaron kutusu, Ezt6vC1UhOk9XTlsj4of; doğrudan görsel URL'si, AI kapalı) | Cofetării |
+| 2026-12-25 | Cutii pentru brioșe: de 2, 4 sau 6 bucăți? Ce alegi pentru comenzi | https://ghidulambalajelor.blogspot.com/2026/12/briose-si-cupcakes-la-comanda-cate.html | cutii-pentru-briose-2-bucati-Ugh6W ürün fotoğrafı (boş açık 6 gözlü pencereli brioșe kutusu, Yk9nu9kQZRn7B8qrvNqz; doğrudan görsel URL'si, AI kapalı) | Cofetării |
+| 2026-12-25 | Ce pui sub tort la livrare? Tăviță rotundă din carton alb, 23, 26 sau 32 cm | https://ambalajshop.ro/urun/tava-rotunda-din-carton-pentru-tort-22-cm-PFTK6 | aynı sayfa (ürün fotoğrafı, boş beyaz ondüleli karton tăviță, bVVPwOA80IbC4rRLKjYK; doğrudan görsel URL'si, AI kapalı) | Cofetării |
+
+Not (25.12.2026): PASTANE haftası (ana rehber 20.12'de zaten pinli) → blog pinleri bugünkü PASTANE destekleri: Tumblr makaron (836947430120554496) + Blogger brioșe (25.12); ürün pini PFTK6.
+Uyarı: yatay görseller (örn. macarons albe nu2XdhUADnNsIvFS1l3C, 1600x1033) Pinterest "Siteden kaydet"te reddediliyor; kare (1:1) ürün görseli seç.
+Henüz pinlenmemiş yayımlanmış yazılar: Tumblr pasta dantel (836958569606889472, 25.12), Blogger ciorbă bol (24.12), Tumblr cutii noodle (836867866056916992), WP simboluri ambalaje (24.12),
+Blogger tăvițe TUK kraft, Blogger cupe desert, Blogger pungi 5 kg, Tumblr pungi cu fereastră pâine (836766239965773824), Tumblr tăvi aluminiu chec/cozonac (836675710696521728), Tumblr sos CUPS (836596221802168320),
+Blogger disc auriu tort, Blogger pahare plastic reci, Blogger pahare șampanie/vin, Blogger pai, Blogger prosop rolă, WP forme de copt, WP farfurii, WP sac menajer, WP folie.
+Kalan pastane ürünleri: cutii-macarons-negre hQ5eE, tavite aurii plastifiate H4e4d, tavite cu dungi DtSE6, dantela gB0sG/Ubqlv, cutii patiserie cu fereastră C6Iky.
