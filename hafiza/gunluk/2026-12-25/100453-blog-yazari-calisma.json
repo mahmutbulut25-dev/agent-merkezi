@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-25 10:04",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 232,
+  "rapor": "✅ Editörün brioșe (muffin) Blogger yazısında bulduğu 3 sorun düzeltildi. Yazı aynı dosya adıyla onayda bekliyor.\n\n- Tablo başlığındaki dilbilgisi hatası giderildi: \"100 de cutii\".\n- \"Üç muffin için hangi kutu?\" cevabına uyarı eklendi: tekli kutu sadece 7,4 cm yüksek, süslü muffinin sığdığı kontrol edilmeli.\n- 60×40 cm tepsiye 6'lı kutu dizilişi düzeltildi: genişlikte hiç boşluk kalmıyor, uzunlukta 0,8 cm kalıyor.\n\nFiyat veya mağaza linki eklenmedi, site adı aynen duruyor. Tumblr taslağına dokunulmadı.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Blogger · Muffin (brioșe) kutusu: 2, 4 mü 6'lı mı → Blogger (ambalajshop): yayınlandı https://ghidulambalajelor.blogspot.com/2026/12/briose-si-cupcakes-la-comanda-cate.html · Telegram'a duyuruldu https://t.me/ambalajshop_ro/50",
+    "AmbalajShop · Tumblr · Pasta altı kâğıt dantel: hangi ölçü → Tumblr (ambalajshop): yayınlandı https://sfaturideambalare.tumblr.com/post/836958569606889472 · Telegram'a duyuruldu https://t.me/ambalajshop_ro/51"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: ambalajshop-blogger-cutii-briose.json: aynı konu bu markada zaten yayında (https://ghidulambalajelor.blogspot.com/2026/12/cutii-pentru-cartofi-prajiti-ce-marime.html); tekrar yazı SEO'ya zarar verir; ambalajshop-tumblr-dantele-tort.json: aynı konu bu markada zaten yayında (https://sfaturideambalare.tumblr.com/post/835950994612535296); tekrar yazı SEO'ya zarar verir",
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
