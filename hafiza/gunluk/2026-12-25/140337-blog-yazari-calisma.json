@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-25 14:03",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop-2",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 152,
+  "rapor": "✏️ Kapaklı catering tabağı yazısındaki (AmbalajShop, WordPress) üç editör notu düzeltildi.\n\n- Giriş artık başlıktaki soruyu cevaplıyor: 5 × 4 cm'lik parçadan 350'ye yaklaşık 23, 450'ye 34, 550 × 360'a 54, siyah 550 × 378'e 57 adet sığar. Bunlar ölçüden hesaplanan tahminler.\n- Okura iç çalışma notu gibi görünen ifadeler \"Ce verifici\" bölümünden ve sorular kısmından çıkarıldı.\n- \"Gamda dört oval tabak var\" ifadesi \"İşte dört oval model\" anlamına gelecek şekilde değiştirildi.\n- Onay dosyasındaki Romence giriş ve Türkçe çevirisi de güncellendi. Diğer dosyalara dokunulmadı.\n\nFiyat ya da mağaza linki eklenmedi, AmbalajShop.ro düz metin olarak duruyor. Komut çalıştırma izni verilmediği için kelime sayısını yeniden sayamadım; yapılan değişiklikler küçük.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · WordPress · Kapaklı catering tabağı: hangi boy, kaç parça alır → WordPress.com (ambalajshop): yayınlandı https://horecalazi.wordpress.com/2026/12/25/platou-cu-capac-pentru-catering-ce-marime-alegi-si-cate-piese-incap/ · Telegram duyurusu atlandı (günlük sınır)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
