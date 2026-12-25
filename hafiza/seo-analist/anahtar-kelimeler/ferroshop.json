@@ -1798,8 +1798,8 @@
 "baloane pentru majorat": {
 "kelime": "baloane pentru majorat",
 "ilk": "2026-12-01",
-"son": "2026-12-04",
-"gorulme": 4,
+"son": "2026-12-25",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -8368,8 +8368,8 @@
 "arcada baloane majorat": {
 "kelime": "arcada baloane majorat",
 "ilk": "2026-12-24",
-"son": "2026-12-24",
-"gorulme": 1,
+"son": "2026-12-25",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -8445,8 +8445,8 @@
 "arcada baloane majorat pret": {
 "kelime": "arcada baloane majorat pret",
 "ilk": "2026-12-24",
-"son": "2026-12-24",
-"gorulme": 1,
+"son": "2026-12-25",
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
@@ -8478,8 +8478,8 @@
 "arcada baloane pentru majorat": {
 "kelime": "arcada baloane pentru majorat",
 "ilk": "2026-12-24",
-"son": "2026-12-24",
-"gorulme": 1,
+"son": "2026-12-25",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -8584,5 +8584,258 @@
 ],
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
+},
+"baloane te iubesc": {
+"kelime": "baloane te iubesc",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane te iubesc jumbo": {
+"kelime": "baloane te iubesc jumbo",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"forma tort inima": {
+"kelime": "forma tort inima",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"forma tort inima jumbo": {
+"kelime": "forma tort inima jumbo",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"forma tort inima pepco": {
+"kelime": "forma tort inima pepco",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"forma tort inima silicon": {
+"kelime": "forma tort inima silicon",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"forma tort detasabila inima": {
+"kelime": "forma tort detasabila inima",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"forma pentru tort inima": {
+"kelime": "forma pentru tort inima",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"tort in forma de inima pentru sot": {
+"kelime": "tort in forma de inima pentru sot",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"tort in forma de inima pentru barbati": {
+"kelime": "tort in forma de inima pentru barbati",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"tort in forma de inima pentru mama": {
+"kelime": "tort in forma de inima pentru mama",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"tort in forma de inima bucuresti": {
+"kelime": "tort in forma de inima bucuresti",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane majorat": {
+"kelime": "baloane majorat",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane majorat baieti": {
+"kelime": "baloane majorat baieti",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane majorat 18": {
+"kelime": "baloane majorat 18",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane majorat fete": {
+"kelime": "baloane majorat fete",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane majorat jumbo": {
+"kelime": "baloane majorat jumbo",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane majorat emag": {
+"kelime": "baloane majorat emag",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"baloane majorat roz": {
+"kelime": "baloane majorat roz",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decor baloane majorat": {
+"kelime": "decor baloane majorat",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"arcada baloane majorat baieti": {
+"kelime": "arcada baloane majorat baieti",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"aranjament baloane majorat pret": {
+"kelime": "aranjament baloane majorat pret",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"aranjamente cu baloane pentru majorat": {
+"kelime": "aranjamente cu baloane pentru majorat",
+"ilk": "2026-12-25",
+"son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
 }
 }

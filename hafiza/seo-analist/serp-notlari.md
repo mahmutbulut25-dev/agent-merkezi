@@ -289,3 +289,15 @@ Kazanmak için: üç devreyi ayıran tablo + fiziksel ölçüler (Tumblr 24.12).
 ## 2026-12-24 — "baloane inimă latex roșii 30 cm câte baloane" (ferroshop)
 Görülen: eMAG ürün sayfaları, Shein, Action; "kaç balon lazım" rehberi görülmedi.
 Kazanmak için: yer → adet tablosu (Tumblr 24.12) + ocakta sezon yazısı (brief 23.12).
+
+## 2026-12-25 — "cutii macarons carton cu fereastra 50 buc pret" (ambalajshop)
+Görülen: Shein, Walmart, CSJ Emballages (Fransa), Faire, eBay. Romen sayfa görülmedi (arama aracı ABD'den); Semrush 20.12'de e-ambalaj 5., biz 37. → gerçek rakip var.
+Kazanmak için: "kaç makaron sığar" tablosu + ölçü + 50 adet bilgisi. Dış yol: Tumblr 25.12 + pastane ana rehberine iç bağ.
+
+## 2026-12-25 — "presostat hidrofor mecanic sau electronic cum alegi" (emmar)
+Görülen: Hornbach iki rehber (reglare / cum funcționează) + ürünler, bzi.ro yazısı, Dedeman ve depozit-online PDF kılavuzları, eMAG. Rehber VAR, tam boşluk değil.
+Kazanmak için: modelleri güç/amper/IP ile karşılaştıran tablo + "1,4–2,8 bar ne demek" cevabı (Tumblr 25.12).
+
+## 2026-12-25 — "baloane majorat 18 ani set decor" (ferroshop)
+Görülen: eMAG, Shein, Action, Trendyol, financiarul.ro sponsorlu yazılar. Davetli sayısına göre set hesabı veren sayfa görülmedi.
+Kazanmak için: 20 davetli tablosu + iki tema (Tumblr 25.12).

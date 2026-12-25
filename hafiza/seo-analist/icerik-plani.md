@@ -177,7 +177,18 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - SSS önerileri: Ce țeavă PPR se folosește la apă caldă? / Țeava PPR cu aluminiu trebuie frezată? / Pot folosi țeavă PPR la calorifere? / Ce diferență este între PPR cu fibră și PPR cu aluminiu? / Ce diametru de țeavă PPR folosesc în apartament? (cevap genel: 20 mm dağıtım, 25 mm ana hat — üretici kaynağıyla teyit edilmezse bu soruyu ÇIKAR)
 - Yayın yeri: dış blog ghid-instalatii.blogspot.com (emmar.ro/blog kurulana kadar). robinet de colț (baiesibucatarie.wordpress.com) yazısıyla seri.
 
-## [ ] Ambalaje pentru supă și ciorbă la livrare: bol cu capac sau bol termosudabil? — ambalajshop — 2026-11-28
+## [ ] Cutii pentru brioșe și cupcakes: 2, 4 sau 6 locuri, ce mărime alegi — ambalajshop — 2026-12-25 (PASTANE haftası destek yazısı; ambalaj-101 #64)
+- Ana kelime / yan kelimeler: cutii briose (90/ay, e-ambalaj 7. — Semrush 20.12), cutii pentru briose, cutii 4 briose, cutii 6 briose, cutii carton briose
+- Okuyucu: pastane, kafe, evden sipariş alan pastacı; muffin/cupcake'in taşınırken devrilmesi sorunu.
+- İlk 2 cümle: "Alegi cutia după câte brioșe vinzi de obicei la o comandă: 2, 4 sau 6. Toate cele trei mărimi au 9 cm înălțime, inserție cu locașuri și fereastră pe capac, deci brioșa cu tot cu cremă trebuie să fie mai joasă de 9 cm." (TR: Kutuyu sipariş başına adede göre seç; üçü de 9 cm yükseklikte, yuvalı ve pencereli; kremayla birlikte 9 cm'den alçak olmalı.)
+- İskelet: H2 Răspunsul scurt (tablo) · H2 Cum măsori brioșa cu cremă · H2 De ce contează inserția · H2 Câte seturi pentru o comandă de 60 de brioșe (hesap: 6'lık 10 kutu, 4'lük 15, 2'lik 30) · H2 Cum transporți cutiile · H2 Întrebări frecvente
+- Doğrulanmış bilgiler (katalog 25.12): 2 loc. 9,5 × 18 × 9 cm · 4 loc. 18 × 18 × 9 cm · 6 loc. 20 × 29,6 × 9 cm; carton, fereastră pe capac, inserție cu locașuri, 100 buc/set. Kaynak: ambalajshop.ro/urun/cutii-pentru-briose-2-bucati-Ugh6W. Yuva çapı ve insert'in ayrı/dahil montajı doğrulanamadı → yazma. Blogda fiyat ve mağaza linki yok; görselde kutu BOŞ.
+- İç bağ: WP pastane ana rehberi (20.12); Tumblr K2–K35 (24.12).
+- SSS: Pot folosi cutia fără inserție? (doğrulanamadı → "verifică pe pagina produsului") · Ce înălțime are cutia? · Cutia are fereastră?
+- Yayın yeri: Blogger (ghidulambalajelor.blogspot.com).
+- Geçen haftanın dersi: yayındaki başlıkları önce tara; ilk 2 cümle net cevap + tablo.
+
+## [x yayında 24.12 Blogger: https://ghidulambalajelor.blogspot.com/2026/12/caserola-pentru-ciorba-la-livrare-bol.html] Ambalaje pentru supă și ciorbă la livrare: bol cu capac sau bol termosudabil? — ambalajshop — 2026-11-28
 (RAKİP BOŞLUĞU #13 — genel aramada sadece pazar yerleri; GEO test sorusu "ce caserolă e bună pentru supă la livrare" ile aynı)
 - Ana kelime / yan kelimeler: caserole pentru ciorba / boluri supa cu capac, bol supa unica folosinta, ambalaje supa livrare, bol termosudabil, caserole supa la pachet
 - Arama niyeti ve okuyucu: ciorbă/supă satan restoran, cantină, catering, "meniul zilei" yapan bistro; paket serviste sıvı dökülmesi ve doğru hacim sorunu. Bilgi niyeti.

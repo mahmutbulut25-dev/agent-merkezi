@@ -78,4 +78,7 @@ GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5 ◐ · 6 ◐ (hazırlık) · 
 ## 2026-12-24 — Madde 5/9: 3 rehber (ilk cümle net cevap + tablo + SSS)
 - Karşılanan sorular: "ce înseamnă K2/K8/K35 la cutii", "ce vas de expansiune să aleg", "câte baloane inimă îmi trebuie". 6 iç bağ mevcut blog yazılarımıza.
 - AEO 24.12: ambalajshop 59/70, emmar 54/70, ferroshop 58/70 (değişmedi); T18 açık.
+## 2026-12-25 — Madde 5/9: 3 rehber (ilk cümle net cevap + tablo + SSS)
+- Karşılanan sorular: "câți macarons încap într-o cutie", "ce înseamnă 1,4–2,8 bar la presostat", "câte seturi pentru un majorat cu 20 de invitați". 6 iç bağ mevcut blog yazılarımıza.
+- AEO 25.12: ambalajshop 59/70, emmar 54/70, ferroshop 58/70 (değişmedi); emmar feronerie/index.md 51.305 token, T18 açık.
 (eski) Sıradaki: madde 6 (SSS sayfası) — onaylanan kategori SSS'lerini tek sayfada toplamak. (kategori rehber + SSS; tort ve personalizate onayları buna da sayılır; sırada Ferroshop "Sisteme fixare").
