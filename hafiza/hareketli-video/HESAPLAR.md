@@ -98,3 +98,8 @@ Sebep: aynı Chrome'dan kısa sürede çok hesap + çok resim/klip üretimi. Pat
 3. Günlük üst sınır: hesap başına en fazla 4 klip + 6 resim. Üretimler arası en az 60 sn. Aynı gün en fazla 4 hesap.
 4. Aynı promptu "üçüncü taraf içerik" reddinden sonra İKİNCİ kez deneme — sahne yönetmenle yeniden yazılır (K12 3 kez reddedildi = risk sinyali).
 5. Yeni hesap EKLENMEZ. Kredi yetmezse bölüm ertesi güne kalır; patron isterse ücretli tek hesaba geçilir (karar patronun).
+
+## 25.12.2026 sabah durumu (zamanlanmış görev)
+Bağlı tek Chrome'da Flow oturumları: /u/0 = parmatisro@gmail.com (dinlenmede — kullanılmaz), /u/1 = office@ambalajshop.ro. Diğer hesaplar (matiskutu, emmar,
+mahmutbulut25, novapakro) bu Chrome'da oturum açık DEĞİL; ?authuser=<mail> adresi varsayılan hesaba (/u/0) düşüyor. ⚠️ Bu yüzden ?authuser ile açtıktan sonra
+HER ZAMAN avatar menüsünden e-postayı oku; yanlış hesapta (özellikle dinlenmedeki parmatisro'da) hiçbir üretim başlatma. /u/N numaraları oturum sırasına göre değişir.

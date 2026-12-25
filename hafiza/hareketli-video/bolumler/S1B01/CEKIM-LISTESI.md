@@ -142,3 +142,30 @@ Veo: Close-up of Nea Ursuz seated at the table, chest-up, framed left, the warm 
 
 KURGU SIRASI (güncel, 22 klip): K1 K2 K3 K4 K5(b) K6 K7(b) K22 K8 K9 K10 K11 K12 K13 K14 K15 K16 K17 K18 K19 K20 K21 + kart "Episodul următor:|Ucenicul".
 K18'de kurguda hafif beyaz parlama geçişi (hayal girişi) ve K19 başında geri dönüş.
+
+## 25.12.2026 YÖNETMEN — KALAN 9 KLİBİN PLANI (13/22 hazır; k13 ses kontrolü ONAY)
+> k13 ✅ (25.12 kurgu kontrolü): konuşma 0,3–2,3 sn, dudaklar Radu'da; Nea Ursuz'un ağzı replik boyunca kapalı → KULLAN.
+> 25.12 sabahı Chrome'da yalnız parmatisro (dinlenmede) ve office (0 kredi) oturumu açıktı → bugün çekim yapılamadı.
+> Hazır: k01, k02, k03, k04, k05b, k06, k07b, k08, k09, k10, k11, k13, k20. KALAN: K12, K14, K15, K16, K17, K18, K19, K21, K22.
+
+K12 (YENİDEN YAZILDI — 3 "üçüncü taraf" reddinden sonra eski kare ve tarif BIRAKILDI; HESAPLAR yönetmen kararı #4)
+· Mutfak (dolap önü) · ORTA (MS) · statik · Sol: NU elleri belinde · Sağ: kapalı katlanır masa duvara yaslı · Arka sağ, pencere yanında: Radu (elleri kapüşonlu cebinde, izler, gülümser) · Duygu: inat, öz-ironi
+Başlangıç karesi: kare-k13.png'den Nano Banana edit — "same kitchen, same characters; Radu stands one step further back by the window with both hands in his hoodie pocket, not pointing; Nea Ursuz has both hands on his hips glaring at the folded table".
+Konuşan: NU — "Masa asta e mai încăpățânată ca mine!"
+Veo: Medium shot in the same warm kitchen beside the cream cabinets. A plain wooden folding table stands upright against the wall, completely closed. Nea Ursuz on the left keeps both hands on his hips and glares at it with self-ironic frustration, slightly out of breath, as if after a long struggle with it, then shakes his head with a small grin as he speaks; his cap stays straight. In the background on the RIGHT, one step back by the window, Radu (20-year-old university student, light stubble, plain dark-green hoodie, plain headphones around his neck) watches with both hands in his hoodie pocket, amused; Radu keeps his mouth closed, only Nea Ursuz speaks. Nobody touches the table; it keeps exactly the same shape.
+
+K15 (KONUŞAN DEĞİŞTİ: Mihai'nin kayıtlı sesi yalnız dinlenmedeki parmatisro'da → replik ANDREEA'ya; Mihai sözsüz, monitör zaten masada)
+Konuşan (yönetmen 25.12, 8 sn'ye sığsın): NU — "Un radio nou?" · ANDREEA — "E pentru bebe! Doarme dincolo." (Yeni radyo mu? — Bebek için! Öbür odada uyuyor.)
+Başlangıç karesi: kare-k15b.jpg (onaylı). Promptta Andreea "no glasses, light-brown hair in a low ponytail, mustard sweater". Veo ek: "the small white baby monitor already stands on the table; Mihai stands with his hands at his sides and only smiles with his mouth closed; Andreea on the right speaks." Eski K15 Veo cümlesindeki "Mihai … places a small plain white audio baby monitor … with one hand and lets go" ÇIKARILIR (yerine: "Mihai in his navy sweater stands in the centre with his hands at his sides"); kurgu notundaki "zil" SİLİNDİ; 3. yeniden kanca = Nea Ursuz'un monitöre kuşkulu eğilişi.
+
+K21 (Luca görüntülü arama — yönetmen 25.12: 8 sn'ye sığan kısaltılmış metin; S1-H1 #1 K21 ve ICERIK §6 #1 eşitlendi)
+· Mutfak (masa) · YAKIN (CU) · statik → son 2 sn NU yüzünde · Sol: NU, telefon tek elde, arkası kameraya · Duygu: neşe → komik şaşkınlık (abartısız)
+Konuşan: LUCA (telefonun hoparlöründen, kadraj dışı) — "Gata cu pizza! De mâine sunt ucenicul tău!" · NU — "Ucenic?!" (Pizza bitti! Yarından itibaren çırağınım! — Çırak mı?!)
+Başlangıç karesi: kare-k20 ışığında yeni kare (Nano Banana): NU masada, telefonu göğüs hizasında, hafif kadraj sağında tutar, telefonun ARKASI kameraya (ekran görünmez, logo yok), telefon yüzünü kapatmaz.
+Veo: Close-up of Nea Ursuz seated at the kitchen table in the same warm amber light, holding a plain generic smartphone with no logo in one hand at chest height, slightly to frame right, its back to the camera; the phone never covers his face. He listens with his lips closed while Luca's cheerful voice sounds slightly tinny from the phone speaker: "Gata cu pizza! De mâine sunt ucenicul tău!" Then his eyes go wide in comic disbelief and he says: "Ucenic?!" The last two seconds hold on his astonished face. Indoors, no snow or particles inside the room.
+Kurgu: telefon zil/titreşim sesi K20 sonu–K21 başına bindirilir. Sorun olursa (MERDİVEN 2): promptu sadeleştir (Luca'nın ağzı hiç görünmez, NU repliği tek kelime); yine olmazsa MERDİVEN 6 yönetmenle yeni çekim.
+Kayıt notu: S1B01'de K11–K21 arka arkaya mutfakta (kural en fazla 3) — çekilmiş klipler yüzünden düzeltilemez; S1B02'de tekrarlanmadı.
+
+KALAN KARELER (Nano Banana, hesap başına ≤6 resim): K12 (k13'ten edit), K17 (k16v2'DEN türet: aynı masa, cozonac, kapaklı tencere, terracotta kap, kapalı pizza kutusu, kupalar; kamera masanın ucundaki BOŞ sandalyeye yaklaşır), K18 (K17 karesinden: aynı sandalyede Ioana, rüya ışığı), K21 (yeni), K19 (kare-k19n.jpg — yeni finale uygun mu kontrol: Lili'nin eli omzunda; değilse edit), K14 (kare-k14b), K22 (kare-k22c onaylı), K16 (kare-k16v2 onaylı).
+HESAP DAĞILIMI (ses kayıtlarına göre): matiskutu (NU + Luca) → K21, K12, K16, K17 · emmar (NU, Lili, Ioana, Radu, Andreea) → K14, K15, K18, K22 · mahmutbulut25 (NU, Lili, Radu) → K19 + yeniden çekim payı. office: kurye videosu önceliği; Nea Ursuz için yalnız NU konuşan klip.
+KURGU SIRASI (değişmedi): K1 K2 K3 K4 K5b K6 K7b K22 K8 K9 K10 K11 K12 K13 K14 K15 K16 K17 K18 K19 K20 K21 + kart "Episodul următor:|Ucenicul".

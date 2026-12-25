@@ -204,12 +204,13 @@ YAYIN TAKVİMİ (üretim görevi bu tarihleri izler):
 |---|---|---|
 | Perş 24.12 (akşam) | S1B00 | Pilot "Faceți cunoștință cu Nea Ursuz" (36 sn tanıtım — 3 dk kararından önce çekildi) |
 | Cuma 25.12 | S1B01 | Crăciun în bloc |
-| Cmt 26.12 | S1B02 | Liftul |
-| Paz 27.12 | S1B03 | Salata de boeuf |
-| Pzt 28.12 | S1B04 | DJ Ursuz |
+| Cmt 26.12 | S1B02 | Ucenicul (§6 #2; senaryo bolumler/S1B02/SENARYO.md) |
+| Paz 27.12 | S1B03 | Mașina de familie (B: salata de boeuf) |
+| Pzt 28.12 | S1B04 | Studentul |
 | Salı 29.12 | S1B05 | Regulamentul |
-| Çarş 30.12 | S1B06 | Repetiția |
+| Çarş 30.12 | S1B06 | Ziua cea mai aglomerată |
 | Perş 31.12 | S1B07 | Cheile (Revelion pe scară) |
+> 25.12 Yapımcı: tablo §6 servis yapısına eşitlendi (eski: Liftul / Salata de boeuf / DJ Ursuz / Repetiția). S1B01 25.12'de bitmedi → takvim KAYAR (dizi atlamaz): her bölüm bir öncekinin yayınlandığı günün ertesi.
 | Cuma 1.01 → | S1B08… | HAFTA 2 "Zăpada" |
 | Paz 3.01 | S1F1 | Uzun video ~20 dk: H1 "Revelionul din bloc" 7 bölümün birleşimi (kredi yok) — günlük bölüm de çekilir |
 
@@ -222,7 +223,7 @@ kapıda, Luca: "Revelionul în bloc!" → bolumler/S1-H1.md
 HAFTA 1 (25–31.12) "Revelionul din bloc" — 7 bölüm × 3 dk. A-plot: servis (her gün bir müşteri); B-plot: blokta Revelion
 hazırlığı; final #7'de birleşir. Kurulum→ödeme: yedek anahtar (#5→#7), Ioana gelecek mi (#1→#7), Luca'nın dürüstlüğü (#2→#7:
 sanayide herkes "dürüst servis" diye Nea Ursuz'a gelir), "Uite, vine chiria!" (her bölüm).
-- #1 "Crăciun în bloc" (25.12) — tam senaryo S1-H1.md (blok, sıcak Noel sofrası); kanca: Luca: "Gata cu pizza! De mâine sunt ucenicul tău la service!"
+- #1 "Crăciun în bloc" (25.12) — tam senaryo S1-H1.md (blok, sıcak Noel sofrası); kanca: Luca (telefondan): "Gata cu pizza! De mâine sunt ucenicul tău!" · NU: "Ucenic?!"
 - #2 "Ucenicul" (26.12) — Luca'nın ilk günü. Müşteri: Domnul Vasile, eski arabası "korkunç bir ses" çıkarıyor. NU: "Ooo, e grav!"
   Luca: altına sıkışmış bir naylon poşet! Tüyo: garip bir ses duyunca önce bir ustaya göster. B: Lili "Tu aduci salata de boeuf!"
 - #3 "Mașina de familie" (27.12) — genç aile Mihai & Andreea: bebek arabası bagaja sığmıyor, "bagaj bozuk" sanıyorlar; Nea
