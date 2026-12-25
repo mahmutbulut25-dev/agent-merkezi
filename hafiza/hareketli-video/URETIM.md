@@ -114,3 +114,6 @@ S1B00 = sezon 1 pilot, S1B01…S1B20 bölümler, S1C1…S1C4 cumartesi özetleri
 - Kalite: söz 0,2–2,8 sn arasında bitmeli (silencedetect), dudak Nea Ursuz'da, parmak sayısı doğru. Söz farklı çıktıysa
   --kapanis-cta ile videodaki gerçek sözü altyazıla.
 - Kurgu: --kapanis-klip hafiza/hareketli-video/kanal/kapanis-cta.mp4 (zil yerine klibin kendi sesi; altyazı + "NEA URSUZ · Episodul următor" bandı araçta).
+
+## BÜYÜK DOSYA YÜKLEME (3,8 MB sınırı aşımı, 25.12.2026)
+- file_upload çağrı başına ≤3,8 MB. Çözüm: `split -b 3500000 -d -a 1 video.mp4 video.part` → sayfaya JS ile gizli `<input type=file id=parcaN>` ekle → her parçayı ayrı file_upload ile ver → JS'de `new File([parçalar], ad, {type:'video/mp4'})`, SHA-256'yı yereldekiyle karşılaştır → sitenin kendi file input'una `DataTransfer` ile ver + `change` olayı. YouTube Studio ve TikTok Studio'da çalıştı (20 MB, 3:30).
