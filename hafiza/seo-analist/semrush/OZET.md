@@ -85,3 +85,17 @@ ferroshop.ro 11 kelime, trafik ~4, bağlantı yok (yeni site).
 - Backlink: bize 125 alan (değişmedi), yeni/kayıp yok.
 - Blok 9: emmar.ro 24 kelime / trafik 0 (en yakın rakipler balon-parti siteleri); ferroshop.ro 13 kelime / 4 trafik (burghiu pentru inox 3.). Ayrıntı 2026-12-23/blok9-*.
 - Kapanan bloklar: 7 (AI Competitor/Prompt Research ücretli "Semrush One" istiyor), 8 (Topic Research Romanya'yı desteklemiyor).
+
+### 25.12.2026 (Semrush; Position Tracking canlı 23.12 → 25.12; 24.12 çalışmadı)
+- Hedef kelimeler — biz | e-ambalaj (PT 23→25): ambalaj 36→18 (!) | 1 · cutii pizza 29→45 (!) | 21→23 · cutii tort 41→42 | 28→24 · cutie tort 38→39 | 32→33 · cutii pentru tort 41→43 | 26→24 ·
+  pungi hartie yok | 3 · pungi de hartie yok | 1 · caserole unica folosinta yok | 1 · tavite cozonac yok | yok (profipacking yeni 12., evamar 6→19) · bete frigarui yok | 19→20 · boluri supa yok | 4 ·
+  platou cu capac yok | 2→1 · pahare bere yok | yok · ambalaje cofetarie 57→56 | 1→4 · caserole plastic 42→44 | 21→23 · sosiere 48 | 2→1 · cutii burger 2→37 (!) | 2→3.
+- Bizde: yükselen ambalaj 36→18 (9,9K/ay), discuri tort 39→38, cutii popcorn 29→28. Düşen: cutii burger 2→37 (en iyi kelimemizdi), cutii pizza 29→45, cutii cozonac 29→33, caserole oua 32→35, cutii pizza personalizate 36→39, cutii cu fereastra 41→44.
+- Rakip hareketleri: profipacking cutii cozonac 17→1; e-ambalaj pungi celofan 9→1, cupe inghetata 4→1, cutii cofetarie 3→1, caserole prajituri 3→1, pungi cadou craciun 16→31, "pahare unica folosinta" 38→yok;
+  evamar cutii popcorn 10→18, tavite cozonac 6→19; sanito caserole mancare 19→7, pahare din carton 30→14; snick tacamuri unica folosinta 1→10, ambalaj 16→23.
+- Görünürlük (PT 25.12): e-ambalaj %23,11 (23.12: 18,08), evamar %17,65 (16,37), profipacking %13,46 (10,67), snick %4,84 (4,32), sanito %1,32 (1,10), biz %0,49 (0,85) — cutii burger/cutii pizza düşüşü yüzünden.
+- Organic (veri 24.12): biz 142 kelime (23.12: 134) / 49 trafik. Yeni: pahare plastic transparente 19. (ürün sayfası), chese prajituri 32., dispenser hartie 49. (390/ay), servetele dispenser 48., prosoape hartie rola 55.
+  e-ambalaj 1,3K kelime / 7,9K trafik; yeni inghetata pahar 1., pahare inghetata carton 4., suport tort carton 24.; kayıp boluri ciorba 10., cofetari 49.
+- Backlink: bize 125 alan (değişmedi), yeni 5 (4 .shop spam + shaormap.ro), kayıp 0. e-ambalaj 397 (değişmedi; yeni olarak sadece backlink-store.shop spam). profipacking 522 (+4; gotech.world AS 28 yeni, moscowtimes.top/incisiv.tv kayıp).
+- Blok 10 (2'nin tekrarı): 20.12 → 24.12 arası rakip organik sıralar neredeyse sabit (e-ambalaj 3, profipacking 5 değişim). profipacking /cutii-pentru-tort-si-prajituri hâlâ 681 trafik (-876 aylık), ana sayfa +1,5K.
+  profipacking'in yeni blog yazısı "pungi de vidat — tipuri, utilizări, ghid" 33 trafikle girdi (AI Overview'da alıntı).
