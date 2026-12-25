@@ -1,0 +1,6 @@
+- Meta title: Robinet de exterior anti-îngheț: alegere și iarnă
+- Meta description: Cum alegi un robinet de grădină anti-îngheț de 1/2", 3/4" sau 1", ce înseamnă PN16 și cum golești traseul înainte de ger.
+- Slug: robinet-de-exterior-anti-inghet-cum-alegi-si-pregatesti-de-iarna
+- Yayın yeri: Blogger (Emmar)
+- Tam metin: calisma/cikti/onaylar/emmar-blogger-robinet-anti-inghet.json (eylem.metin)
+- Kaynak: katalog-emmar.json ER-RA12 / ER-RA11 (3/4" ER-RA34 yalnız varyant adı), RB-RA34D. 9% genleşme, diş çapları, montaj/kışlama adımları genel bilgi.

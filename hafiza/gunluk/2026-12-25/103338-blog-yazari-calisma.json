@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-25 10:33",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 140,
+  "rapor": "✅ Emmar Tumblr yazısı (karışım grubu / grup de amestec) uzatıldı ve onay klasöründe.\n\n• Eklenenler: iki model arasında seçim için 3 soru, 2 sık sorulan soru (kaloriferde de olur mu, kendim takabilir miyim) ve tesisatçıya danışmadan önce hazırlanacaklar.\n• Uzunluk: eski hali 298 kelimeydi, yenisi tahminen 470 civarı (alt sınır 300). Komut izni verilmediği için otomatik sayım yapamadım.\n• Fiyat ve mağaza linki eklemedim, Emmar.ro düz metin olarak duruyor.\n• Diğer dosyalara dokunmadım.",
+  "onaylar": [],
+  "eylemler": [
+    "Emmar · Blogger · Dışarıda donmaya karşı bahçe musluğu seçimi → Blogger (emmar): yayınlandı https://ghid-instalatii.blogspot.com/2026/12/robinet-de-exterior-anti-inghet-cum-il.html · Telegram'a duyuruldu https://t.me/emmar_ro/41",
+    "Emmar · Tumblr · Yerden ısıtma karışım grubu: hava atıcılı mı debi vanalı mı → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/836960379135541248 · Telegram'a duyuruldu https://t.me/emmar_ro/42"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: emmar-tumblr-grup-de-amestec.json: blog yazısı çok kısa (298 kelime; en az 300 kelime)"
+  ],
+  "gorsel": []
+}
