@@ -142,7 +142,7 @@ def tema_muzik(sure_sn: float, tema: str, yol: str) -> str:
     return yol
 
 
-def dizi_karti(baslik: str, alt: str, yol: str) -> str:
+def dizi_karti(baslik: str, alt: str, yol: str, cta: str | None = None) -> str:
     """Faz A bitiş kartı: reklamsız dizi kartı (koyu sıcak zemin, dizi adı, yarının bölümü)."""
     from PIL import ImageDraw
     W, H = sv.W, sv.H
@@ -173,12 +173,38 @@ def dizi_karti(baslik: str, alt: str, yol: str) -> str:
     for i, parca in enumerate(p.strip() for p in alt.split("|")):  # "Episodul următor:|Salata de boeuf"
         yy = ortala(parca, int(W * (0.05 if i == 0 else 0.07)), yy, (245, 238, 228) if i == 0 else (255, 255, 255),
                     kalin=i > 0) + 10
+    if cta:  # patron 25.12.2026: her videonun sonunda abone ol / paylaş çağrısı
+        ortala(cta, int(W * 0.055), H * 0.74, (255, 214, 120))
+    im.save(yol)
+    return yol
+
+
+KAPANIS_CTA = "Abonează-te și dă mai departe!"
+
+
+def kapanis_katmani(cta: str, alt: str, yol: str) -> str:
+    """Kapanış klibinin (Nea Ursuz abone/paylaş çağrısı) üstüne: üstte CTA altyazısı, altta dizi kartı bandı."""
+    from PIL import ImageDraw
+    W, H = sv.W, sv.H
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    f = sv.font(int(W * 0.05), True)
+    tw = d.textlength(cta, font=f)
+    x, y = (W - tw) / 2, H * 0.08
+    d.rounded_rectangle([x - 30, y - 18, x + tw + 30, y + W * 0.05 * 1.35], 22, fill=(20, 12, 10, 200))
+    d.text((x, y), cta, font=f, fill=(255, 255, 255))
+    d.rectangle([0, H * 0.80, W, H], fill=(30, 18, 14, 225))
+    fb, fa = sv.font(int(W * 0.075), True), sv.font(int(W * 0.045), False)
+    d.text(((W - d.textlength("NEA URSUZ", font=fb)) / 2, H * 0.825), "NEA URSUZ", font=fb, fill=(255, 214, 120))
+    alt_metin = " ".join(p.strip() for p in alt.split("|"))
+    d.text(((W - d.textlength(alt_metin, font=fa)) / 2, H * 0.905), alt_metin, font=fa, fill=(245, 238, 228))
     im.save(yol)
     return yol
 
 
 def birlestir(klipler: list[str], plan: list, son_kart: str | None, son_kart_bas: float | None, cikti: str,
-              tema: str | None = None, dizi_kart: str | None = None, dizi_adi: str = "NEA URSUZ") -> None:
+              tema: str | None = None, dizi_kart: str | None = None, dizi_adi: str = "NEA URSUZ",
+              kapanis_klip: str | None = None, kapanis_cta: str = "") -> None:
     gecici = cikti + ".goruntu.mp4"
     kart = cikti + ".kart.mp4"
     baslar, klip_toplam = klip_baslangiclari(klipler)
@@ -206,24 +232,33 @@ def birlestir(klipler: list[str], plan: list, son_kart: str | None, son_kart_bas
     if son_kart:
         bas = son_kart_bas if son_kart_bas is not None else max(0.0, sure(son_kart) - SON_KART_SURE)
         giris = ["-ss", str(bas), "-i", son_kart]
+    elif kapanis_klip:
+        png = kapanis_katmani(kapanis_cta or KAPANIS_CTA, dizi_kart or "", cikti + ".kart.png")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", kapanis_klip, "-i", png, "-t", str(kart_sure), "-an",
+                        "-filter_complex", f"[0:v]scale={sv.W}:{sv.H},setsar=1[b];[b][1:v]overlay=0:0,format=yuv420p",
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-r", str(sv.FPS), kart], check=True)
     else:
-        png = dizi_karti(dizi_adi, dizi_kart or "", cikti + ".kart.png")
+        png = dizi_karti(dizi_adi, dizi_kart or "", cikti + ".kart.png", cta=KAPANIS_CTA)
         giris = ["-loop", "1", "-i", png]
-    subprocess.run(["ffmpeg", "-v", "error", "-y", *giris, "-t", str(kart_sure), "-an",
-                    "-vf", f"scale={sv.W}:{sv.H},fade=t=in:st=0:d=0.3", "-c:v", "libx264", "-preset", "veryfast",
-                    "-crf", "19", "-r", str(sv.FPS), "-pix_fmt", "yuv420p", kart], check=True)
+    if son_kart or not kapanis_klip:
+        subprocess.run(["ffmpeg", "-v", "error", "-y", *giris, "-t", str(kart_sure), "-an",
+                        "-vf", f"scale={sv.W}:{sv.H},fade=t=in:st=0:d=0.3", "-c:v", "libx264", "-preset",
+                        "veryfast", "-crf", "19", "-r", str(sv.FPS), "-pix_fmt", "yuv420p", kart], check=True)
     zil = ("aevalsrc=0.35*sin(2*PI*1046.5*t)*exp(-3*t)+0.25*sin(2*PI*1568*t)*exp(-3*(t-0.15))*gt(t\\,0.15)"
            ":s=48000:c=stereo")
     n = len(klipler)
     girdiler = ["-i", gecici, "-i", kart]
     for k in klipler:
         girdiler += ["-i", k]
-    girdiler += ["-f", "lavfi", "-t", str(kart_sure), "-i", zil]
+    if kapanis_klip and not son_kart:  # kapanışta zil yerine Nea Ursuz'un kendi sesi
+        girdiler += ["-t", str(kart_sure), "-i", kapanis_klip]
+    else:
+        girdiler += ["-f", "lavfi", "-t", str(kart_sure), "-i", zil]
     zil_i = 2 + n
     fc = "[0:v][1:v]concat=n=2:v=1:a=0[v];"
     for i in range(n):
         fc += f"[{2 + i}:a]aresample=48000,aformat=channel_layouts=stereo[a{i}];"
-    fc += f"[{zil_i}:a]aformat=channel_layouts=stereo[az];"
+    fc += f"[{zil_i}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{kart_sure},apad=whole_dur={kart_sure}[az];"
     fc += "".join(f"[a{i}]" for i in range(n)) + "[az]" + f"concat=n={n + 1}:v=0:a=1[konusma];"
     muz = None
     if tema:
@@ -252,6 +287,8 @@ def main() -> int:
     ap.add_argument("--tema", help="seri müziği tohumu, ör. nea-ursuz")
     ap.add_argument("--dizi-kart", help="ürün kartı yerine reklamsız dizi kartı alt yazısı, ör. 'Episodul următor: Liftul'")
     ap.add_argument("--dizi-adi", default="NEA URSUZ")
+    ap.add_argument("--kapanis-klip", help="dizi kapanışı: Nea Ursuz'un abone/paylaş çağrısı klibi (ilk 3 sn kullanılır)")
+    ap.add_argument("--kapanis-cta", default="", help="kapanış klibinde söylenen sözün altyazısı")
     ap.add_argument("--plan")
     ap.add_argument("--son-kart")
     ap.add_argument("--son-kart-bas", type=float)
@@ -265,7 +302,8 @@ def main() -> int:
     klipler = a.klipler or [k for k in (a.klip1, a.klip2) if k]
     if not a.son_kart and not a.dizi_kart:
         ap.error("--son-kart veya --dizi-kart gerekli")
-    birlestir(klipler, plan, a.son_kart, a.son_kart_bas, a.cikti, a.tema, a.dizi_kart, a.dizi_adi)
+    birlestir(klipler, plan, a.son_kart, a.son_kart_bas, a.cikti, a.tema, a.dizi_kart, a.dizi_adi,
+              a.kapanis_klip, a.kapanis_cta)
     print(a.cikti, f"{sure(a.cikti):.2f} sn")
     return 0
 

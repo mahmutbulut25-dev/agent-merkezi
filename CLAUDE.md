@@ -79,6 +79,13 @@ Seviyen istemde yazar. Seviyenin üstünde iş yapmaya çalışma.
   söylenen sözle aynı olur (senaryoyla farklıysa videodaki söz esas alınır). Kalite masası yayından önce sesli bölümlerin hepsinin
   altyazıyla kaplandığını kontrol eder (ffmpeg silencedetect ile konuşma aralıkları ↔ plan.json); eksik varsa video YAYINLANMAZ.
 
+- KAPANIŞTA ABONE/PAYLAŞ ÇAĞRISI (patron, 25.12.2026 21:15: "bütün videoların sonuna kayıt edin yada paylaşın gibi birşey olsun
+  en azından yayılalım. bunu amca istesin"): her Nea Ursuz bölümünün son 3 sn'si = KAPANIŞ KLİBİ: Nea Ursuz kameraya bakıp kendi
+  sesiyle "Abonează-te și dă mai departe!" der (altyazılı), altta "NEA URSUZ · Episodul următor: …" bandı. Klip bir kez üretilir,
+  her bölümde aynı kullanılır: `hafiza/hareketli-video/kanal/kapanis-cta.mp4` (tarif: URETIM.md "KAPANIŞ KLİBİ"). Kurgu:
+  `hikaye_video.py ... --dizi-kart "Episodul următor:|<başlık>" --kapanis-klip hafiza/hareketli-video/kanal/kapanis-cta.mp4`.
+  Süre değişmez (22×8 + 3 = 179 sn). Klip henüz yoksa dizi kartında yazılı çağrı çıkar (araç kendiliğinden ekler).
+
 - DİN VE SOSYAL TABAKA YOK (patron, 24.12.2026: "kesinlikle din ve sosyal tabakanın tepkisini çekecek konu olmasın.
   kesin kuralım."): hiçbir içerikte (video, dizi, paylaşım, blog) dini konu/sembol/ritüel/şaka ve zengin–fakir,
   köylü–şehirli, meslek, gelir, aksan, müzik zevki üzerinden karşılaştırma veya alay olmaz. Bayram selamı serbest.

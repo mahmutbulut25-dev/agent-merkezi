@@ -103,3 +103,14 @@ S1B00 = sezon 1 pilot, S1B01…S1B20 bölümler, S1C1…S1C4 cumartesi özetleri
 2. plan.json'daki altyazı aralıkları bu konuşma aralıklarının HEPSİNİ kapsamalı (boşluk yok). Kapsamıyorsa altyazıyı böl/uzat.
 3. Altyazı metni videodaki sözle aynı olmalı; Veo kelimeyi değiştirdiyse altyazı videoya göre düzeltilir.
 4. Kurgudan sonra 1 sn aralıklı karelerde altyazının okunabilirliği (taşma, kesilme) kontrol edilir. Eksik → yayın YOK.
+
+
+## KAPANIŞ KLİBİ — ABONE/PAYLAŞ ÇAĞRISI (patron 25.12.2026: "bunu amca istesin")
+- Dosya: hafiza/hareketli-video/kanal/kapanis-cta.mp4 (bir kez üretilir, BÜTÜN bölümlerde aynı; ilk 3 sn kullanılır).
+- Üretim: 1 Veo klibi (10 kredi), Nea Ursuz'un kayıtlı sesi (Algenib) olan hesapta, başlangıç karesi = kanal/avatar.jpg pozu (mutfak, sıcak amber ışık).
+- Veo: "Close-up of Nea Ursuz in his warm kitchen, looking straight into the camera. In the first two seconds he raises one finger
+  playfully and says clearly in Romanian: 'Abonează-te și dă mai departe!' then gives a cheeky wink and a warm smile. Calm natural
+  movement, no text, no logos, hands with five normal fingers, nothing passes through objects."
+- Kalite: söz 0,2–2,8 sn arasında bitmeli (silencedetect), dudak Nea Ursuz'da, parmak sayısı doğru. Söz farklı çıktıysa
+  --kapanis-cta ile videodaki gerçek sözü altyazıla.
+- Kurgu: --kapanis-klip hafiza/hareketli-video/kanal/kapanis-cta.mp4 (zil yerine klibin kendi sesi; altyazı + "NEA URSUZ · Episodul următor" bandı araçta).
