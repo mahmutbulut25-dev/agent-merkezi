@@ -211,7 +211,7 @@ def birlestir(klipler: list[str], plan: list, son_kart: str | None, son_kart_bas
     plan_kontrol(plan, klip_toplam)
     okuyucu = KlipOkuyucu(klipler, baslar)
     ilk = KlipOkuyucu(klipler, baslar).kare(0.0)
-    kart_sure = SON_KART_SURE if son_kart else DIZI_KART_SURE
+    kart_sure = SON_KART_SURE if son_kart else float(os.environ.get("KART_SURE", DIZI_KART_SURE))
     toplam = klip_toplam + kart_sure
     if toplam > SHORTS_SINIR and not os.environ.get("UZUN_VIDEO"):
         raise SystemExit(f"toplam {toplam:.1f} sn > {SHORTS_SINIR} sn: Shorts sınırı aşılır (klip çıkar ya da kırp; "
