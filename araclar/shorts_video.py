@@ -92,6 +92,7 @@ class Sahne:
     _cap: object | None = None
     _son_kare: np.ndarray | None = None
     canli: object | None = None     # hazır video zemin (hikaye_video.VideoKaynak); yoksa klasik yakınlaşma
+    altyazi: str = ""               # seslendirmenin BİREBİR altyazısı (patron 24.12.2026: "altyazı eksiksiz")
 
 
 def _zemin_marka() -> np.ndarray:
@@ -218,6 +219,17 @@ def _blok(metin: str, boyut: int, y: int, t0: float, renk=BEYAZ, kutu=None, geni
             for i, sat in enumerate(textwrap.wrap(metin, genislik, break_on_hyphens=False)[:3])]
 
 
+def _altyazi(metin: str, y: int) -> list[Yazi]:
+    """Seslendirme altyazısı: beyaz yazı, yarı saydam siyah şerit, en fazla 3 satır, sahne başından itibaren görünür."""
+    metin = _bolunmez(metin.strip())
+    satirlar = textwrap.wrap(metin, 30, break_on_hyphens=False)
+    boyut = 46 if len(satirlar) <= 3 else 40
+    if len(satirlar) > 3:
+        satirlar = textwrap.wrap(metin, 36, break_on_hyphens=False)
+    return [Yazi(yazi_resmi(sat, boyut, renk=BEYAZ, kutu=(0, 0, 0, 170)), (W // 2, y + i * int(boyut * 1.32)), 0.0)
+            for i, sat in enumerate(satirlar[:4])]
+
+
 def _logo_rozeti(logo: Image.Image, en: int = 560) -> np.ndarray:
     """Logoyu beyaz, yuvarlak köşeli, gölgeli bir rozet içine koyar (logo beyaz zemine göre tasarlanmış)."""
     lg = logo.convert("RGBA")
@@ -246,6 +258,8 @@ def sahne_hazirla(s: Sahne) -> Sahne:
         s.yazilar += ad
         s.yazilar.append(Yazi(yazi_resmi(s.alt or "ambalajshop.ro", 60, renk=LACIVERT, kutu=SARI + (255,)),
                               (W // 2, 1470 + len(ad) * 75 + 85), 0.7))
+        if s.altyazi:  # logo ile ürün kartı arasındaki boşluk
+            s.yazilar += _altyazi(s.altyazi, 395)
         return s
     if s.tur == "tam":
         s.zemin = _zemin_tam(s.foto)
@@ -255,8 +269,10 @@ def sahne_hazirla(s: Sahne) -> Sahne:
             s.yazilar = _blok(s.baslik, 68, 230, 0.10, kutu=(16, 28, 48, 190))   # koyu şerit: her zemin üstünde okunur
         if s.alt:
             kutu = SARI + (255,) if "." in s.alt and " " not in s.alt else (16, 28, 48, 200)
-            s.yazilar += _blok(s.alt, 52, 1420, 0.35, renk=LACIVERT if kutu[:3] == SARI else BEYAZ,
-                               kutu=kutu, genislik=28)
+            s.yazilar += _blok(s.alt, 52, 1250 if s.altyazi else 1420, 0.35,
+                               renk=LACIVERT if kutu[:3] == SARI else BEYAZ, kutu=kutu, genislik=28)
+        if s.altyazi:  # alt güvenli bölge (Shorts arayüzünün üstünde)
+            s.yazilar += _altyazi(s.altyazi, 1400)
         s.yazilar.append(Yazi(yazi_resmi(s.marka_ad, 34, renk=SARI, golge=True), (W // 2, 120), 0.0))
         return s
     if s.tur in ("kanca", "cagri"):

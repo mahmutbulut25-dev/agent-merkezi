@@ -372,10 +372,11 @@ def hikaye_sahneleri(u: dict, fotolar: list, soru: str, son_yazi: str, gecici: P
             gorsel.save(gecici.parent / f"sahne-{i + 1}.jpg", quality=85)
         if kaynak == "final":  # ürünün GERÇEK fotoğrafı, tamamı görünür + logo
             sahneler.append(sv.Sahne("final", fotolar[0], ust, alt=alt, sure=max(sure, 3.2), ses=ses, logo=logo,
-                                     marka_ad=MB["ad"]))
+                                     marka_ad=MB["ad"], altyazi=ses_metni.replace(alanlar["site_okunus"], alanlar["site"]) if ses is not None else ""))
             continue
         sahneler.append(sv.Sahne("tam", gorsel if gorsel is not None else fotolar[0], ust, alt=alt, vurgu=vurgu,
-                                 sure=sure, ses=ses, marka_ad=MB["ad"]))
+                                 sure=sure, ses=ses, marka_ad=MB["ad"],
+                                 altyazi=ses_metni.replace(alanlar["site_okunus"], alanlar["site"]) if ses is not None else ""))
     bilgi = {"tur": tur, "kaynaklar": [h[4] for h in ham], "seslendirme": ses_var, "blog_uyumlu": bilgi_blog,
              "yazilar": yazilar, "sesler": sesler, "soru": soru,
              "yapay_zeka": any(h[4] == "chatgpt" for h in ham)}

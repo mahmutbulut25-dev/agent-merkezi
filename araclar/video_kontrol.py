@@ -51,6 +51,9 @@ KONTROL LİSTESİ — her maddeyi tek tek değerlendir:
    yazı, kesilmiş başlık var mı?
 7. BAŞLIK/AÇIKLAMA: Ürünle tutarlı, doğru ve yanıltıcı olmayan bir metin mi? Bağlantı ürün sayfası mı?
    (Bağlantı sitenin kendi ürün feed'inden gelir; adres yolunun /urun/ veya /produs/ olması sorun DEĞİLDİR.)
+7b. ALTYAZI: Her sahnenin altında o sahnenin Romence seslendirmesi altyazı olarak (beyaz yazı, koyu şerit) görünüyor mu?
+   Altyazı seslendirme metniyle aynı olmalı; üstteki başlık/alt yazıların seslendirmeyle AYNI olması GEREKMEZ (onlar başlıktır).
+   Seslendirmesi olan bir sahnede altyazı yoksa veya altyazı başka bir şey söylüyorsa KALDI.
 8. İZLENEBİLİRLİK: İlk saniye merak uyandırıyor mu? 1-10 puan ver.
 
 SADECE şu JSON ile cevap ver:
