@@ -103,3 +103,6 @@ Sebep: aynı Chrome'dan kısa sürede çok hesap + çok resim/klip üretimi. Pat
 Bağlı tek Chrome'da Flow oturumları: /u/0 = parmatisro@gmail.com (dinlenmede — kullanılmaz), /u/1 = office@ambalajshop.ro. Diğer hesaplar (matiskutu, emmar,
 mahmutbulut25, novapakro) bu Chrome'da oturum açık DEĞİL; ?authuser=<mail> adresi varsayılan hesaba (/u/0) düşüyor. ⚠️ Bu yüzden ?authuser ile açtıktan sonra
 HER ZAMAN avatar menüsünden e-postayı oku; yanlış hesapta (özellikle dinlenmedeki parmatisro'da) hiçbir üretim başlatma. /u/N numaraları oturum sırasına göre değişir.
+
+## 25.12.2026 akşam durumu
+Chrome'da açık oturumlar: matiskutu (/u/2, yenilenme 10:38), mahmutbulut25 (/u/3, yenilenme 21:13), emmar (/u/5, yenilenme 20:54), ayrıca office ve parmatisro. ?authuser=<mail> doğru hesaba yönlendirdi (avatar e-postası kontrol edildi). Üç hesapta hiçbir uyarı yok. matiskutu ve emmar'da 5'er klip çekildi (görev talimatı: hesap başına 4–5), üretimler arası ≥60 sn, aynı anda tek üretim.

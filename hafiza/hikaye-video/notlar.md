@@ -50,3 +50,10 @@
 - Kuyrukta ürün videosu olmayınca SABLON kural 9a (gerçek ürün fotoğrafı = o ürün videosunun son kartı) ve 16–20 sn son kartı (hikaye_video.py --son-kart) sağlanamıyor; ürün görselleri sadece canlı sitede (istek yasak). Bu yüzden Flow'a hiç girilmedi, kredi harcanmadı.
 - Ayrıca bu çalışmada Mac ~/Downloads klasörü göreve bağlı görünmedi (connectedFolders boş); erişim isteği bilgisayarda onay bekliyor. Klasör yokken klip indirme/aktarma yapılamaz → üretime başlamadan önce get_device_info ile klasörü kontrol et.
 - Kural: kuyrukta AmbalajShop videosu yoksa o gün kurye videosu yapılmaz; office hesabının ayrılan 20 kredisi dizinin kullanımına kalır.
+- 25.12 (S1B01 bitişi) — öğrenilenler:
+  - Telefondan konuşan kadraj dışı karakter (Luca) için yüzü görünen planda Veo sözü görünen kişinin ağzına koyuyor (2 kez). ÇÖZÜM: konuşan telefondayken kamera dinleyenin ARKASINDA (omuz üstü, telefon kulakta, yüz görünmez); tepki için ayrı yüz planı.
+  - Promptta "dreamlike / golden glow / bloom" → Veo odaya süzülen çiçek + parçacık ekliyor (K18 RET). Hayal sahnesinde bu kelimeleri KULLANMA; "air perfectly clear, no floating objects, no sparkles, no magical effects" yaz, ışığı başlangıç karesinde ver.
+  - Düşük çözünürlüklü (288x512) kareyi Nano Banana'da "recreate this exact image in high resolution… change nothing" ile 756x1344'e çıkar (0 kredi), sonra Veo'ya ver.
+  - Gemini'ye dosya yüklemek ilk seferde kullanım şartı onayı istiyor → onaysız kabul edilmez; ses dinleme bu yüzden yok, konuşmacı tespiti ses enerjisi + 0,25 sn ağız kırpıntısı + perde (Hz) karşılaştırmasıyla yapılır (Nea Ursuz ≈125–145 Hz, Luca/heyecanlı ses ≈235–240 Hz).
+  - Shorts yükleme: Chrome file_upload en fazla 10 MB → 176 sn bölüm 720x1280, iki geçişli 360k video + 64k ses ≈ 9,3 MB.
+  - Hesaplar 25.12 akşamı Chrome'da açık: matiskutu /u/2, mahmutbulut25 /u/3, emmar /u/5 (numaralar değişebilir; her zaman avatar e-postası kontrol).
