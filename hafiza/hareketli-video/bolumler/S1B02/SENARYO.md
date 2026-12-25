@@ -135,3 +135,22 @@ matiskutu (Luca + Vasile kaydı burada): K2, K3, K6, K7, K10, K11, K13, K14, K16
 Yalnız Nea Ursuz konuşan: K1, K4, K12, K15, K19, K21 → Nea Ursuz kayıtlı herhangi bir hesap (emmar, mahmutbulut25, office).
 Lili: K8, K22 → emmar / mahmutbulut25. Sessiz ara planlar: K5, K9, K17 → herhangi bir hesap.
 Hızlandırma: emmar/mahmutbulut25'e Luca (luca.png + Achird) karakteri eklenirse matiskutu darboğazı kalkar (HESAPLAR kurulum adımı; o hesabın günlük sınırları içinde).
+
+
+## YÖNETMEN EK KARARLARI (26.12.2026 00:50 — patron: "yarın grafikler, konu ve hikaye çok güzel olsun. 3 dk olsun, çok iyi çalış. ve insanlar kesinlikle izlesin")
+1. SÜRE: kapanış = KAPANIŞ KLİBİ (hafiza/hareketli-video/kanal/kapanis-cta.mp4, KART_SURE=4.6). Toplam ≤179 sn için sessiz ara planlar
+   K5, K9, K17 kurguda 6,5 sn'ye kısaltılır (22×8 − 4,5 + 4,6 = 176,1 sn ≈ 2:56). Dizi kartı yazısı: "Episodul următor:|Mașina de familie".
+2. GÖRSEL KALİTE (patronun 1 numaralı isteği): her klip için önce Nano Banana başlangıç karesi (0 kredi) → KONTAK SAYFASI → yönetmen onayı → sonra Veo.
+   Ret ölçütleri (biri bile varsa klip kullanılmaz): iç mekânda kar/parçacık/süzülen nesne, bozuk parmak, nesne içinden geçme, karakter
+   kıyafet/aksesuar değişimi (Lili gözlüklü; Luca mavi tulum+bere; Vasile dikdörtgen gözlük+bordo atkı), okunur yazı/logo/marka/plaka,
+   replik yanlış ağızdan, sahne başında/sonunda fazladan konuşma, yüz bozulması, ani ışık değişimi.
+3. İLK 3 SANİYE (izlenmenin anahtarı): K1 ilk karede Nea Ursuz yüz yakın + hareket (kollar kavuşturulmuş, kapıya döner) + ilk söz 0,3 sn'de.
+   Dünkü bölümü izlemeyen de anlamalı: K1 sözü "Măi să fie! Unde-i ucenicul meu?" yeterli. Küçük resim = K1 karesi (yüz, ifade net).
+4. RİTİM: hiçbir planda 2 sn'den uzun ölü an yok (K12'deki yarım saniyelik sessizlik bilinçli, kalsın). Gülme anları: K3, K7, K12, K15, K18, K22.
+5. ALTYAZI: plan.json videodaki GERÇEK söze göre (silencedetect + ses profili); tek bir sözü eksik bırakma; fısıltılar dahil.
+6. DARBOĞAZ ÇÖZÜMÜ: matiskutu'da Luca+Vasile var (11 klip). Hazırlıkta emmar ve mahmutbulut25 projelerine Luca (luca.png + Achird) ve
+   Vasile (vasile-gercek.png + Charon tarifi) karakterlerini EKLE (resim 0 kredi) → konuşmalı klipler hesaplara dağılır.
+7. YAYIN: patron 25.12 21:29 kuralı — bitmiş bölüm ÖNCE patrona (Mac ~/Downloads/nu-S1B02-final.mp4 + Türkçe altyazılı inceleme kopyası
+   nu-S1B02-TR.mp4) bırakılır; patron onayı gelmeden YouTube/TikTok'a YÜKLENMEZ.
+8. KREDİ GERÇEĞİ: 22 klip + ~4 yeniden çekim ≈ 260 kredi; günlük ücretsiz kredi ≈ matiskutu 50 + office 50 + emmar 50 + mahmutbulut25 50.
+   Bölüm bir günde bitmezse iyi klipleri sakla, YARIM satırı yaz, ertesi gün kaldığı yerden devam et (kalite > hız). Hesap başına ≤5 klip.
