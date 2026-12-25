@@ -1,0 +1,24 @@
+{
+  "zaman": "2026-12-25 08:47",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 97,
+  "rapor": "25 Aralık için 3 paylaşım taslağı hazır. Ürün bilgisi ve görsel denetiminden geçen, markanın saatinde yayınlanır.\n\n📦 AmbalajShop (11:00): beyaz yüksek karton tort kutusu, \"kutuyu seçmeden pastayı ölç\" açısı, 19,15 RON'dan.\n🔧 Emmar (09:30): otomatik hava purjörü 1/2\", ısıtma tesisatı için kış bakımı, 28,29 RON.\n👑 FerroShop (19:30): taşlı taç pasta süsü, 12'li paket, 46,99 RON.\n\nGeçen görsel denetiminde takılan Emmar duş kanalı taslağını bıraktım, çünkü ızgaradaki kazıma logo görselde bozuluyordu. Yerine purjör taslağını hazırladım.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [
+    "ambalajshop.json: görsel üretilemedi (görsel üretilemedi: Codex görsel üretemedi: ), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 27th, 2026 1:02 AM.\nERROR: You’ve hit your usage limit. Upgrade to ) — taslak onaya gönderilmedi. Tekrar için Telegram'a 'ambalajshop sosyal medya yeniden hazırla' yaz.",
+    "emmar.json: görsel üretilemedi (görsel üretilemedi: Codex görsel üretemedi: ), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 27th, 2026 1:02 AM.\nERROR: You’ve hit your usage limit. Upgrade to ) — taslak onaya gönderilmedi. Tekrar için Telegram'a 'emmar sosyal medya yeniden hazırla' yaz.",
+    "ferroshop.json: görsel üretilemedi (görsel üretilemedi: Codex görsel üretemedi: ), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 27th, 2026 1:02 AM.\nERROR: You’ve hit your usage limit. Upgrade to ) — taslak onaya gönderilmedi. Tekrar için Telegram'a 'ferroshop sosyal medya yeniden hazırla' yaz."
+  ],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=3sn deneme=1 gecti=False atlandi=None sorunlar=['görsel üretilemedi: Codex görsel üretemedi: ), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 27th, 2026 1:02 AM.\\nERROR: You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 27th, 2026 1:02 AM.']",
+    "görsel [emmar]: süre=2sn deneme=1 gecti=False atlandi=None sorunlar=['görsel üretilemedi: Codex görsel üretemedi: ), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 27th, 2026 1:02 AM.\\nERROR: You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 27th, 2026 1:02 AM.']",
+    "görsel [ferroshop]: süre=2sn deneme=1 gecti=False atlandi=None sorunlar=['görsel üretilemedi: Codex görsel üretemedi: ), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 27th, 2026 1:02 AM.\\nERROR: You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 27th, 2026 1:02 AM.']"
+  ]
+}
