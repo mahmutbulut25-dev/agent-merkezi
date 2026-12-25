@@ -44,3 +44,9 @@
 - K12 (NU tek başına, katlanır masayı çeker, boy plan) 3. kez "üçüncü taraf içerik" reddi aldı (iki farklı kare, iki hesap). Sahne yönetmence yeniden yazılmalı: k13 karesinden türet (Radu arkada), "folding table" yerine "small wooden side table folded flat".
 - Yeni hesapta hızlı kurulum + art arda Veo → "Olağan dışı etkinlik" uyarısı (uzantı/sayfa değişikliği uyarısı). Yeni hesabın ilk günü sadece kurulum + ≤2 klip (HESAPLAR.md).
 - Ses seçicide arama sonucuna tıklamak sesi ÖZELLEŞTİRMEDEN doğrudan ekliyor → aramayı kullanma, listeyi kaydır, sese tıkla, "Performansı özelleştirin" doldur, "Yeni ses kaydet".
+
+## 2026-12-25 — kurye videosu ÜRETİLMEDİ (0 kredi)
+- Günün AmbalajShop kuyruğu (kuyruk.json tarih 2026-12-25) "videolar": [] — 6 ürün videosunun hepsi kalite masasında reddedilmiş (kaşık seti, burger menü kutusu, popcorn kutusu, alüminyum brioşa kabı, siyah PP caserola, BOPP poşet).
+- Kuyrukta ürün videosu olmayınca SABLON kural 9a (gerçek ürün fotoğrafı = o ürün videosunun son kartı) ve 16–20 sn son kartı (hikaye_video.py --son-kart) sağlanamıyor; ürün görselleri sadece canlı sitede (istek yasak). Bu yüzden Flow'a hiç girilmedi, kredi harcanmadı.
+- Ayrıca bu çalışmada Mac ~/Downloads klasörü göreve bağlı görünmedi (connectedFolders boş); erişim isteği bilgisayarda onay bekliyor. Klasör yokken klip indirme/aktarma yapılamaz → üretime başlamadan önce get_device_info ile klasörü kontrol et.
+- Kural: kuyrukta AmbalajShop videosu yoksa o gün kurye videosu yapılmaz; office hesabının ayrılan 20 kredisi dizinin kullanımına kalır.
