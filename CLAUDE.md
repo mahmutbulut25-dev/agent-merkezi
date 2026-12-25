@@ -86,6 +86,12 @@ Seviyen istemde yazar. Seviyenin üstünde iş yapmaya çalışma.
   `hikaye_video.py ... --dizi-kart "Episodul următor:|<başlık>" --kapanis-klip hafiza/hareketli-video/kanal/kapanis-cta.mp4`.
   Süre değişmez (22×8 + 3 = 179 sn). Klip henüz yoksa dizi kartında yazılı çağrı çıkar (araç kendiliğinden ekler).
 
+- NEA URSUZ SABİT SANAYİ KOMŞULARI (patron, 26.12.2026 00:55: "sabit komşular sürekli olsun unutma"): Nea Costel (lokantacı),
+  Sandu (kaportacı), Doamna Elena (oto elektrikçi) dizinin KALICI karakterleridir; her bölümde en az biri görünür, yüzleri, kıyafetleri,
+  sesleri ve tekrarlayan sözleri hiç değişmez (karakterler/KARAKTER-PROMPTLARI.md "SANAYİ KOMŞULARI"). Nea Ursuz arabaya gerçek bir
+  usta gibi bakar (parça adları doğru), hareketli ve komiktir. İzleyici çekilişi: hafiza/hareketli-video/CEKILIS.md.
+  Patronun dizi önerileri yönetmen kararıyla uygulanır (patron: "bunlar benim önerim, yönetmen karar versin").
+
 - DİN VE SOSYAL TABAKA YOK (patron, 24.12.2026: "kesinlikle din ve sosyal tabakanın tepkisini çekecek konu olmasın.
   kesin kuralım."): hiçbir içerikte (video, dizi, paylaşım, blog) dini konu/sembol/ritüel/şaka ve zengin–fakir,
   köylü–şehirli, meslek, gelir, aksan, müzik zevki üzerinden karşılaştırma veya alay olmaz. Bayram selamı serbest.
