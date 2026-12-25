@@ -165,3 +165,7 @@ Hızlandırma: emmar/mahmutbulut25'e Luca (luca.png + Achird) karakteri eklenirs
 - Mekân dizilimi artık 9A 10A 11A 12A (4 iç plan art arda, ama MWS→MS→CU→CU çeşitli ölçek — yönetmen onayı).
 - Sessiz ara plan kalmadı → süre için kurguda söz bittikten sonraki boş kuyruklardan kısalt (K2 yürüyüş, K13, K20), toplam ≤179 sn.
 - Usta bilgisi doğru: susturucu (tobă) vurarak dinlenir, rulman tekerlek sallanarak, balata (plăcuțe) jant arasından bakılarak kontrol edilir; ses gerçekten alta sıkışmış poşetten.
+
+## ÇEKİLİŞ (patron 26.12 00:55) — bu bölümden itibaren
+- Kapanış: hafiza/hareketli-video/CEKILIS.md "KAPANIŞ ÇEKİLİŞ KLİBİ" (yoksa önce onu üret, 1 klip; olmazsa standart kapanis-cta.mp4).
+- YouTube/TikTok açıklamasının sonuna CEKILIS.md'deki RO kural metni eklenir.
