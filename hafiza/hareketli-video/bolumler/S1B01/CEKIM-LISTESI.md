@@ -169,3 +169,8 @@ Kayıt notu: S1B01'de K11–K21 arka arkaya mutfakta (kural en fazla 3) — çek
 KALAN KARELER (Nano Banana, hesap başına ≤6 resim): K12 (k13'ten edit), K17 (k16v2'DEN türet: aynı masa, cozonac, kapaklı tencere, terracotta kap, kapalı pizza kutusu, kupalar; kamera masanın ucundaki BOŞ sandalyeye yaklaşır), K18 (K17 karesinden: aynı sandalyede Ioana, rüya ışığı), K21 (yeni), K19 (kare-k19n.jpg — yeni finale uygun mu kontrol: Lili'nin eli omzunda; değilse edit), K14 (kare-k14b), K22 (kare-k22c onaylı), K16 (kare-k16v2 onaylı).
 HESAP DAĞILIMI (ses kayıtlarına göre): matiskutu (NU + Luca) → K21, K12, K16, K17 · emmar (NU, Lili, Ioana, Radu, Andreea) → K14, K15, K18, K22 · mahmutbulut25 (NU, Lili, Radu) → K19 + yeniden çekim payı. office: kurye videosu önceliği; Nea Ursuz için yalnız NU konuşan klip.
 KURGU SIRASI (değişmedi): K1 K2 K3 K4 K5b K6 K7b K22 K8 K9 K10 K11 K12 K13 K14 K15 K16 K17 K18 K19 K20 K21 + kart "Episodul următor:|Ucenicul".
+
+## BİRLEŞİK UZUN VİDEO (patron 25.12.2026 21:27: "bütün bölümleri birleştir sonra paylaşım yapalım. apartmana girişten sonuna kadar")
+- S1B00 pilot (asansör bozuk, apartman girişi; 0–32 sn, pilotun kendi "Episodul următor" kartı ATILIR) + S1B01 tam bölüm (22 klip) + KAPANIŞ KLİBİ (abone/paylaş).
+- Süre ~3:31 → Shorts değil, normal dikey video (ICERIK-HARITASI §5 derleme istisnası). YouTube @neaursuz + TikTok @neaursuz. Tam altyazı.
+- S1B01'in 22 klibi tamamlanınca yapılır. Başlık önerisi: "Nea Ursuz – De la liftul stricat la Crăciun în bloc (Episoadele 0–1)".
