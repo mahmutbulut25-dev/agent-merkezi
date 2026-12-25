@@ -32,6 +32,32 @@ Ses: Flow "Achird" + "Romanian man about 35, native Romanian accent, friendly, c
 "TANTI LILI: a photorealistic fictional Romanian woman about 62, short grey bob haircut, round glasses, warm lively face,
 burgundy cable-knit cardigan, cream blouse, beige apron, not resembling any real person. Energetic, motherly, quick-witted."
 
+## SANAYİ KOMŞULARI — SABİT KARAKTERLER (patron 26.12.2026 00:53: "standart karşı komşuları olsun. sürekli aynı karakterler.
+## lokantacı, kaportacı ve elektrikçi dükkanlarının sahipleri olsun") — S1B02'den itibaren her bölümde aynı yüz, kıyafet, ses
+Kural: komşular Nea Ursuz'la DOSTÇA takılır; hiçbir meslek, gelir, aksan alay konusu olmaz (CLAUDE.md din/sosyal tabaka kuralı).
+Tabelalar KADRAJA ALINMAZ ya da okunmaz. Resimler: karakterler/costel-gercek.png, sandu-gercek.png, elena-gercek.png (ilk girişte üret, DEĞİŞMEZ).
+
+### NEA COSTEL — lokantacı (karşıdaki küçük lokanta)
+"NEA COSTEL: a photorealistic fictional Romanian man about 58, big and round, bald head with a short grey fringe, thick
+black-grey moustache, rosy cheeks, white cook's jacket with rolled sleeves, long white apron, often holding a wooden ladle,
+not resembling any real person. Jovial, loud warm laugh, generous."
+Tekrarlayan söz/gag: "Mâncarea rezolvă tot!" (Yemek her şeyi çözer!) — her sorunda bir kase çorba önerir.
+Ses: "Fenrir özel" — "Romanian man about 58, native Romanian accent, booming, jovial, hearty laugh, generous".
+
+### SANDU — kaportacı (yan dükkân)
+"SANDU: a photorealistic fictional Romanian man about 45, tall and lean, short dark hair greying at the temples, neat stubble,
+light-grey work overalls with fine dust, clear safety glasses pushed up on his forehead, a sanding block in one hand,
+not resembling any real person. Perfectionist, deadpan humour, Nea Ursuz's friendly rival."
+Tekrarlayan söz/gag: "La mine strălucește!" (Bende pırıl pırıl olur!) — Nea Ursuz'la dostça rekabet.
+Ses: "Orus özel" — "Romanian man about 45, native Romanian accent, dry, deadpan, teasing but friendly".
+
+### DOAMNA ELENA — oto elektrikçi (karşı dükkân)
+"DOAMNA ELENA: a photorealistic fictional Romanian woman about 38, dark hair in a low ponytail, practical dark-green work
+jacket with many pockets, small LED headlamp on her forehead, a plain yellow multimeter without brand clipped to her belt,
+not resembling any real person. Calm, precise, clever, solves problems in one sentence."
+Tekrarlayan söz/gag: herkes tartışırken sakince tek cümleyle çözer: "E de la contact." / "E o siguranță." (Kontaktan. / Sigortadan.)
+Ses: "Kore özel" — "Romanian woman about 38, native Romanian accent, calm, precise, confident, warm dry humour".
+
 ## DİĞERLERİ
 İlk girdikleri bölümde tarif burada yazılır (aynı biçim: yaş, yüz, saç, kıyafet, tavır) ve resmi karakterler/<ad>-gercek.png.
 

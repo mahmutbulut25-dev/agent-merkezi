@@ -1,4 +1,4 @@
-# S1B02 "Ucenicul" — senaryo + çekim listesi (v3, 25.12.2026 — 2 tur inceleme: YÖNETMEN ONAY, TOPLUM BİLİMCİ + DİL EDİTÖRÜ ONAY; din/sosyal tabaka vetosu YOK)
+# S1B02 "Ucenicul" — senaryo + çekim listesi (v4 26.12 00:55: patron "arabaya gerçekten baksın, parçaları bilerek incelesin, kahvesini yudumlasın, hareketli ve komik olsun; sanayide sabit komşular: lokantacı, kaportacı, elektrikçi" → K5, K9, K10, K12, K17 yenilendi · v3, 25.12.2026 — 2 tur inceleme: YÖNETMEN ONAY, TOPLUM BİLİMCİ + DİL EDİTÖRÜ ONAY; din/sosyal tabaka vetosu YOK)
 
 Yayın: S1B01 bittikten sonraki ilk gün (takvim kayar). Stil v2 (fotogerçekçi ortam; Nea Ursuz + Luca stilize CG; diğerleri gerçekçi).
 Süre: 22 klip × 8 sn + 3 sn kart = 179 sn. Kart: "Episodul următor:|Mașina de familie" (ICERIK §6 #3; salata de boeuf o bölümün B-plotu).
@@ -58,8 +58,9 @@ K4 · A · YAKIN (CU) · statik · 1. YENİDEN KANCA (~32 sn)
 NU — "Auzi? Uite, vine chiria!" (Duydun mu? İşte kira parası geliyor!)
 Veo: Close-up of Nea Ursuz in the workshop, hands out of frame. From outside comes a loud, terrible flapping, rattling, scraping engine noise. He turns toward the garage door, his eyes light up, and he gives one slow sly wink toward frame right as he speaks.
 
-K5 · C · GENİŞ (WS) · statik · ARA PLAN (replik yok)
-Veo: Wide shot of the snowy concrete yard in front of the open garage door. A small old generic unbranded hatchback with faded light-blue paint, no logos or badges, licence plate blurred and unreadable, slowly rolls into the yard making a loud flapping, rattling, scraping noise and stops. A man is visible behind the windscreen. No dialogue. Cold winter daylight.
+K5 · C · GENİŞ (WS) · statik · SANAYİ KOMŞULARI İLK GİRİŞ · GÜLME (K4'teki "chiria" sözünün yankısı)
+COSTEL — "Ursuz! Ți-a venit chiria!" (Ursuz! Kiran geldi!)
+Veo: Wide shot of the snowy concrete yard in front of the open garage door. The same small old generic unbranded hatchback (faded light-blue paint, no logos or badges, licence plate blurred and unreadable) slowly rolls in making a loud flapping, rattling, scraping noise and stops. Across the yard three neighbours lean out of their workshop doorways (no readable signs): on the LEFT Nea Costel in his white cook's jacket holding a wooden ladle, in the CENTER Sandu in grey dusty overalls with safety glasses on his forehead, on the RIGHT Doamna Elena in a dark-green work jacket with a small headlamp. Nea Costel cups one hand to his mouth and shouts cheerfully; Sandu and Doamna Elena keep their mouths closed and grin.
 
 K6 · C · ORTA (MS) · yavaş dolly-in · Sağ: Domnul Vasile, arabanın yanında ayakta (kapı KAPALI)
 VASILE — "Domnule Ursuz, mâine plec cu mama la Brașov!" (Bay Ursuz, yarın annemle Brașov'a gidiyorum!)
@@ -73,20 +74,21 @@ K8 · D · ORTA (MS) · statik · Sağ: Lili kendi kapısında · B-PLOT ARA PLA
 LILI — "Salata de boeuf… o face vecinul!" (Salata de boeuf'u… komşu yapacak!)
 Veo: Medium shot on the fourth-floor landing at midday: Tanti Lili (thin round glasses) stands in her own half-open green door on the RIGHT, one hand resting flat and still on the door edge, looks toward the closed green door on the LEFT and says it with a sly, playful smile.
 
-K9 · A · ORTA-GENİŞ (MWS) · çok yavaş yukarı tilt · ARA PLAN (B-roll, replik yok)
-Veo: Medium-wide shot inside the workshop: the same faded light-blue unbranded hatchback is already raised on a two-post lift and stays completely still. In the foreground on a small iron stove, a plain metal coffee pot gently steams; only the steam moves. Very slow upward tilt. No people in focus, no dialogue.
+K9 · A · ORTA-GENİŞ (MWS) · yavaş takip (dolly) · USTALIK 1 — Nea Ursuz gerçekten inceler
+NU — "Toba… e întreagă." (Egzoz susturucusu… sağlam.)
+Veo: Medium-wide shot inside the workshop: the same faded light-blue unbranded hatchback is raised on a two-post lift and stays completely still. Nea Ursuz walks slowly under the car holding a small white coffee cup in his left hand; he takes a slow sip, then knocks twice on the exhaust muffler with the knuckles of his right hand, listens with narrowed eyes and speaks like an expert. The cup keeps the same shape; his hand does not pass through the car.
 
-K10 · A · ORTA (MS) · statik · Luca kaldırılmış arabanın altında, el feneriyle
-LUCA — "Ca la pizza: întâi asculți, apoi te uiți…" (Pizzadaki gibi: önce dinlersin, sonra bakarsın…)
-Veo: Medium shot under the raised hatchback: Luca stands beneath the car, holding a small flashlight in one hand pointed up at the underside, head tilted, listening carefully. The flashlight keeps the same shape; his hand does not touch the car.
+K10 · A · ORTA İKİLİ (MS 2-shot) · statik · USTALIK 2 + GÜLME · Sol: NU (kahve elinde) · Sağ: Luca (el feneriyle)
+NU — "Rulmentul, bun. Plăcuțele, bune…" · LUCA — "Ca la pizza: întâi asculți, apoi te uiți!" (Rulman iyi. Balatalar iyi… — Pizzadaki gibi: önce dinlersin, sonra bakarsın!)
+Veo: Medium two-shot under the raised hatchback: Nea Ursuz on the LEFT holds the front wheel with his right hand and gently rocks it to check the wheel bearing, then peers through the wheel at the brake pads, coffee cup steady in his left hand; Luca on the RIGHT points a small flashlight at the underside, head tilted, listening. Nea Ursuz lists the parts with expert calm, then Luca adds his line proudly. Hands stay natural; nothing passes through the wheel.
 
 K11 · A · YAKIN (CU) · çok hafif itme · ORTA NOKTA / DÖNÜŞ
 LUCA — "Unchiule… e o pungă!" (Amca… bu bir poşet!)
 Veo: Close-up of Luca under the raised car, the flashlight beam on the underside where a plain white plastic bag with no print hangs caught, barely moving. His eyebrows rise in innocent surprise and he calls out toward frame left.
 
-K12 · C (kapı ağzı, arkada karlı avlu) · YAKIN (CU) · statik · Sol: NU · 3. GÜLME (tepki planı — kesme!)
+K12 · A · YAKIN (CU) · statik · Sol: NU · 3. GÜLME (kahve yudumu ortasında şok — kesme!)
 NU — "O… pungă?!" (Bir… poşet mi?!)
-Veo: Close-up of Nea Ursuz standing in the open garage doorway, snowy yard softly blurred behind him. He turns to look into the workshop (toward frame right); his theatrical seriousness collapses, his moustache twitches, his eyes widen slowly in comic disbelief, a half-second of silence before he speaks.
+Veo: Close-up of Nea Ursuz inside the workshop, mid-sip from his small white coffee cup. He freezes, lowers the cup slowly, his theatrical seriousness collapses, his moustache twitches and his eyes widen in comic disbelief; a half-second of silence, a tiny comic cough, then he speaks toward frame right. No spilled liquid, the cup keeps its shape.
 
 K13 · A · ORTA (MS) · statik · Luca, indirilmiş arabanın yanında
 LUCA — "Atât a fost. Nu-i mare lucru!" (Hepsi bu kadardı. Büyük bir şey değil!)
@@ -104,8 +106,9 @@ K16 · C · ORTA İKİLİ (MS 2-shot) · yavaş itme · Sol: NU · Sağ: Vasile 
 VASILE — "Cât vă dau?" · NU — "Nimic. Drum bun la Brașov!" (Ne kadar vereyim? — Hiçbir şey. Brașov'a iyi yolculuklar!)
 Veo: Medium two-shot in the garage doorway: Domnul Vasile on the right keeps both hands on his folder and asks; Nea Ursuz on the left gently raises one open palm and shakes his head with a warm, quiet smile. No money visible. Clear space between them.
 
-K17 · A (içeriden açık kapıya doğru) · GENİŞ (WS) · statik · ARA PLAN (replik yok)
-Veo: Wide shot from inside the workshop toward the open garage door: Nea Ursuz on the LEFT and Luca on the RIGHT stand in the doorway side by side with space between them, backs to the camera; outside in the snowy yard the same faded light-blue unbranded hatchback drives slowly away, now completely quiet, leaving soft tyre tracks. No dialogue.
+K17 · C · GENİŞ (WS) · statik · SANAYİ KOMŞULARI TAKILMA · GÜLME
+SANDU — "Ursuz, ai rămas fără chirie!" (Ursuz, kirasız kaldın!)
+Veo: Wide shot of the snowy yard: the same faded light-blue unbranded hatchback drives slowly away, now completely quiet, leaving soft tyre tracks. Nea Ursuz (LEFT) and Luca (RIGHT) stand in their garage doorway with space between them. Across the yard Sandu leans in his own doorway with his sanding block and calls out with a deadpan teasing smile; next to him Nea Costel laughs silently and raises his wooden ladle. Nea Ursuz keeps his mouth closed and waves him off with one hand.
 
 K18 · A · ORTA İKİLİ (MS 2-shot) · statik · Sol: NU · Sağ: Luca · GÜLME
 LUCA — "Unchiule… ți-am stricat afacerea?" · NU — "Din contră!" (Amca… işini mi bozdum? — Tam tersi!)
@@ -154,3 +157,11 @@ Hızlandırma: emmar/mahmutbulut25'e Luca (luca.png + Achird) karakteri eklenirs
    nu-S1B02-TR.mp4) bırakılır; patron onayı gelmeden YouTube/TikTok'a YÜKLENMEZ.
 8. KREDİ GERÇEĞİ: 22 klip + ~4 yeniden çekim ≈ 260 kredi; günlük ücretsiz kredi ≈ matiskutu 50 + office 50 + emmar 50 + mahmutbulut25 50.
    Bölüm bir günde bitmezse iyi klipleri sakla, YARIM satırı yaz, ertesi gün kaldığı yerden devam et (kalite > hız). Hesap başına ≤5 klip.
+
+## v4 EK NOTLAR (26.12.2026 00:55)
+- Yeni sabit karakterler ilk kez bu bölümde: Nea Costel (K5 konuşur, K17 sessiz), Sandu (K5 sessiz, K17 konuşur), Doamna Elena (K5 sessiz cameo).
+  Tarif + ses: karakterler/KARAKTER-PROMPTLARI.md "SANAYİ KOMŞULARI". HAZIRLIK'ta resimleri (0 kredi) + sesleri kur; konuşan hesapta çip olarak ekle.
+- Kahve fincanı (küçük beyaz, yazısız) K9–K12 arası Nea Ursuz'un SOL elinde, sürekli aynı. K12'de dökülme YOK.
+- Mekân dizilimi artık 9A 10A 11A 12A (4 iç plan art arda, ama MWS→MS→CU→CU çeşitli ölçek — yönetmen onayı).
+- Sessiz ara plan kalmadı → süre için kurguda söz bittikten sonraki boş kuyruklardan kısalt (K2 yürüyüş, K13, K20), toplam ≤179 sn.
+- Usta bilgisi doğru: susturucu (tobă) vurarak dinlenir, rulman tekerlek sallanarak, balata (plăcuțe) jant arasından bakılarak kontrol edilir; ses gerçekten alta sıkışmış poşetten.

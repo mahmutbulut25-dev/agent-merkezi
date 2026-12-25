@@ -72,6 +72,13 @@ marka ürün, gerçek kişi, gerçek dükkân yok.
 
 ## 2. KARAKTERLER
 
+> **SANAYİ KOMŞULARI (patron 26.12.2026 00:53, sabit):** Nea Costel (karşıdaki lokanta), Sandu (yan dükkân kaportacı), Doamna Elena
+> (karşı dükkân oto elektrikçi). Her bölümde en az biri görünür; tarifler/sesler karakterler/KARAKTER-PROMPTLARI.md + SESLER.md.
+> Rolleri: Costel = sıcaklık ve yemek ("Mâncarea rezolvă tot!"), Sandu = dostça rakip ("La mine strălucește!"), Elena = akıl, tek cümlede çözer.
+> Ustalık kuralı (patron: "arabaya baksın gerçekten parçaları bilerek incelesin"): Nea Ursuz arabaya GERÇEK bir usta gibi bakar —
+> parçaların adını doğru söyler (tobă, bucșe, plăcuțe, rulment, curea), sırayla kontrol eder, kahvesini yudumlarken hareketlidir.
+> Bilgi doğru olmalı; komiklik bilgiden değil tavırdan gelir.
+
 > **NEA URSUZ'UN RUHU — patron kesin talimatı (24.12.2026 21:31):** "konular birbirini takip etsin. insanlar bizi takip etsin,
 > saçma salak konular olmasın. bazen yardımsever bazen kızgın ama yine de şefkatli. ama kurnaz yanı da var. ama insanları
 > güldüren bir tarafı olsun sürekli, çocuklara ve fakir insanlara, yaşlılara merhametli olsun."

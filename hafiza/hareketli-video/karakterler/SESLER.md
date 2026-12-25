@@ -8,6 +8,9 @@
 | Domnul Vasile | (ilk girişte) | Romanian man about 55, native Romanian accent, formal, slightly pompous, good-hearted |
 | Radu | Puck + özel tarif ("Puck özel") | Romanian young man about 20, native Romanian accent, casual, cheeky, friendly student |
 | Andreea | Autonoe + özel tarif ("Autonoe özel") | Romanian woman about 30, native Romanian accent, friendly, bright, enthusiastic young mother |
+| Nea Costel (lokantacı) | Fenrir + özel tarif ("Fenrir özel") | Romanian man about 58, native Romanian accent, booming, jovial, hearty laugh, generous |
+| Sandu (kaportacı) | Orus + özel tarif ("Orus özel") | Romanian man about 45, native Romanian accent, dry, deadpan, teasing but friendly |
+| Doamna Elena (oto elektrikçi) | Kore + özel tarif ("Kore özel") | Romanian woman about 38, native Romanian accent, calm, precise, confident, warm dry humour |
 | Mihai | (henüz konuşmadı — ilk replikte: Umbriel + özel tarif) | Romanian man about 32, native Romanian accent, easy-going, warm young father |
 
 KURULUM (24.12 gece, emmar/mahmutbulut25/novapakro): karakter sayfası → Ses seçin → ara (ör. "Gacrux") → "Performansı özelleştirin"e tarifi yaz →
