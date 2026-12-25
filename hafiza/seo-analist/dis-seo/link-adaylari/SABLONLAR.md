@@ -137,3 +137,8 @@ Brandfetch: kayıt office@ambalajshop.ro; sadece KENDİ logomuz, renklerimiz; a�
 cauta.ro / kompas.ro / bartera.ro: 1) bölümü (firma rehberi); telefon/çalışma saati DOĞRULANAMADI → boş.
 Raindrop / Flipboard / Padlet: koleksiyon adı "Ghid ambalaje HoReCa – AmbalajShop.ro"; içerik = blog ağımızdaki ve ambalajshop.ro'daki kendi rehber sayfalarımız (5–10 link), her birine 1 cümle özgün açıklama.
 Genially / Prezi / Piktochart / Simplebooklet / archive.org: 13) bölümündeki katalog/rehber kuralı (fiyat YOK, özgün içerik, 1–3 link).
+
+## 15) AB plastik/ambalaj sektör rehberleri (plastech.pl Business Start, plasteurope.com basic entry) — eklendi 25.12.2026
+Kullan: 3) EN kısa/uzun açıklama (plastech "detailed description" 100–1890 karakter → 3) EN uzun açıklama yeter). Firma türü: "Distributor / Trader / Online shop" (ASLA "Manufacturer").
+Ülke: Romania; vergi no: CUI RO50775666 (0) Sabit bilgiler); şehir Voluntari, Ilfov. Plastech kategori (Start'ta 1 adet): "Products » Packaging » Small packaging » Disposable crockery".
+Plus/Premium paketleri ve plasteurope "premium supplier – link exchange" (sitemize link koymak = canlı siteye dokunmak) SEÇİLMEZ. Logo: sadece KENDİ logomuz. Sertifika/çalışan/ciro alanları DOĞRULANAMADI → boş.
