@@ -1,0 +1,23 @@
+{
+  "zaman": "2026-12-25 11:21",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 305,
+  "rapor": "Editörün işaretlediği iki yazım hatası/tutarsızlık düzeltildi; yazılar yeniden onaya hazır.\n\n• Blogger (Sevgililer Günü ve Dragobete dekoru): giriş netleştirildi. Artık 24 Şubat'ta yalnız folyo yazının tekrar kullanılacağı, lateks balonların yenileneceği yazıyor. Türkçe çeviri ve özet de buna göre güncellendi.\n• WordPress (doğum günü balon aranjmanı): „repet-o” → „repetă-o” yapıldı.\n\nDiğer dosyalara dokunulmadı; fiyat veya mağaza linki eklenmedi.",
+  "onaylar": [],
+  "eylemler": [
+    "FerroShop · Blogger · Sevgililer Günü ve Dragobete için evde dekor (düzeltildi) → Blogger (ferroshop): yayınlandı https://ideidecadouri-ro.blogspot.com/2026/12/decor-de-ziua-indragostitilor-si.html · Telegram'a duyuruldu https://t.me/ferroshop_ro/47",
+    "FerroShop · Tumblr · Pasta mumu boyu: 6, 8, 14 mü 19 cm mi? → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/836963364322328576 · Telegram'a duyuruldu https://t.me/ferroshop_ro/48",
+    "FerroShop · WordPress · Doğum günü balon aranjmanı: hangi set, kaç set → WordPress.com (ferroshop): yayınlandı https://petreceresidecor.wordpress.com/2026/12/25/seturi-de-baloane-cu-suport-cifra-sau-mesaj-cum-compui-un-aranjament-aniversar/ · Telegram duyurusu atlandı (günlük sınır)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: ferroshop-tumblr-lumanari-tort-lungime.json: aynı konu bu markada zaten yayında (https://petreceresidecor.wordpress.com/2026/12/16/planseta-din-carton-pentru-tort-ce-marime-alegi-dupa-tortul-pe-care-il-faci/); tekrar yazı SEO'ya zarar verir; ferroshop-wordpress-aranjament-baloane-zi-de-nastere.json: aynı konu bu markada zaten yayında (https://ideidecadouri-ro.blogspot.com/2026/12/coifuri-de-petrecere-pentru-o-zi-de.html); tekrar yazı SEO'ya zarar verir",
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
