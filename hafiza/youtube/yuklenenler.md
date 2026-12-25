@@ -176,3 +176,9 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-24 | Cum pregătești comenzile pentru la pachet? \| Cutie Paste Natur cu Fereastra \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutie-paste-naturala-cu-fereastra-pentru-servire-2sjAi |  | https://youtube.com/shorts/UBKLzErSOXE |
 | 2026-12-24 | Comenzi la pachet și nicio cutie? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutie-paste-naturala-cu-fereastra-pentru-servire-2sjAi?utm_source=shorts&utm_campaign=hikaye |  | https://youtube.com/shorts/jqdA3F6rMvA |
 | 2026-12-24 | Nea Ursuz #0 – Faceți cunoștință cu Nea Ursuz #Shorts | nea-ursuz/S1B00?utm_campaign=hikaye |  | https://youtube.com/shorts/hkjGf_PJYTo |
+| 2026-12-25 | REDDEDİLDİ: sahne/kanca çelişkisi, ürün ölçek hatası | https://ambalajshop.ro/urun/set-100-linguri-lemn-cu-servieta-pentru-servire-profesionala-kS6ZU | | |
+| 2026-12-25 | REDDEDİLDİ: altyazı eksik/sözle uyuşmuyor | https://ambalajshop.ro/urun/cutie-meniu-burger-natural-1-bucata-Ny1BE | | |
+| 2026-12-25 | REDDEDİLDİ: altyazı eksik/sözle uyuşmuyor | https://ambalajshop.ro/urun/cutie-popcorn-mare-pentru-servicii-de-catering-zmttW | | |
+| 2026-12-25 | REDDEDİLDİ: altyazı eksik, varyant karışıklığı | https://ambalajshop.ro/urun/caserola-aluminiu-135-ml-model-briosa-211-g-HLICs | | |
+| 2026-12-25 | REDDEDİLDİ: altyazı sözle uyuşmuyor | https://ambalajshop.ro/urun/caserola-din-pp-negru-pentru-servicii-de-catering-KJPli | | |
+| 2026-12-25 | REDDEDİLDİ: yazı çakışması, altyazı eksik | https://ambalajshop.ro/urun/pungi-bopp-20-mic-pentru-ambalare-profesionala-rapida-5GL0P | | |
