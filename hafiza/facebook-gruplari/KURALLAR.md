@@ -57,3 +57,4 @@ paylasilanlar.md: | tarih | grup | ürün | fiyat yazıldı mı | durum (yayınd
 - (23.12) Yerel PNG görsel: /mnt/user-data/outputs/ altına kopyala, diyalogdaki input[type=file]'ı find ile bul, file_upload ile ekle (çalıştı).
 - (24.12) Fiyatı güncel feed'i tutan sayfa görselleri: Pungă Kraft Natur cu mâner plat (105,70 lei, 1024×1536) ve Suport 2 pahare (48,21 lei). Diğer ızgara görselleri eski fiyatlı. Görsel ızgarası ambalajshop.ro/photos_by; fotoğraf görüntüleyicide ArrowRight sonraki görsele geçer.
 - (24.12) Uzun bekleme sırasında Chrome sekme grubu kapanabiliyor: tabs_context_mcp(createIfEmpty) ile yeni sekme al (sessionStorage görselleri kaybolur — önce gönderilecek görselleri kullan).
+- (25.12) Tatil günlerinde (25–26.12, 1.1 vb.) 'pleacă în aceeași zi' mesajı yanıltıcı olabilir → 'Livrare în toată România' / 'Fără comandă minimă' kullanıldı. file_upload için diyalog input'una JS ile aria-label ver, find ile ref al.

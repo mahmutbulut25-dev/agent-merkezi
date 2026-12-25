@@ -18,3 +18,7 @@
 | 2026-12-24 15:23 | Outlet HoReCa - România (outlethoreca, A) | Suport din carton pentru 2 pahare, 100 buc (48,21 lei) | evet | yayında | facebook.com/groups/outlethoreca/posts/28772487802425326 |
 | 2026-12-24 15:33 | HoReCa Providers (680928095405569, A) | CALCULATOR (#t=restaurant) | hayır (kuralı gereği) | yayında | facebook.com/groups/680928095405569/posts/4138755126289498 |
 | 2026-12-24 15:44 | Echipamente restaurante/brutărie/fast-food (1182074732849535, A) | CALCULATOR (#t=burger) | hayır (kuralı gereği) | yayında | facebook.com/groups/1182074732849535/posts/1835766740813661 |
+| 2026-12-25 11:56 | Echipamente restaurante/brutărie/fast-food (1182074732849535, A) | Pungă hârtie kraft natur cu mâner plat, 250 buc (22×10×28 105,70 / 28×17×29 130,36 / 32×16×35 160,12 lei) | evet | yayında | facebook.com/groups/1182074732849535/posts/1836675720722763 |
+| 2026-12-25 12:05 | HoReCa Providers (680928095405569, A) | Suport din carton pentru 2 pahare, 100 buc (48,21 lei) | evet | yayında | facebook.com/groups/680928095405569/posts/4139979706167040 |
+| 2026-12-25 12:15 | Outlet Horeca (585156396101336, A) | CALCULATOR (#t=cafenea) | hayır (kuralı gereği) | yayında | facebook.com/groups/585156396101336/posts/1846628273287469 |
+| 2026-12-25 12:25 | Outlet HoReCa - România (outlethoreca, A) | CALCULATOR (#t=pizzerie) | hayır (kuralı gereği) | yayında | facebook.com/groups/outlethoreca/posts/28781778541496252 |
