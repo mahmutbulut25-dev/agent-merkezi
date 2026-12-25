@@ -72,6 +72,10 @@ Seviyen istemde yazar. Seviyenin üstünde iş yapmaya çalışma.
   HER TikTok yüklemesinden ÖNCE tiktok.com/tiktokstudio'da açık hesabın kullanıcı adını oku. AmbalajShop videosu SADECE @ambalajshop.ro'ya,
   Nea Ursuz bölümü SADECE @neaursuz'a yüklenir. Açık hesap yanlışsa TikTok yüklemesini ATLA (çıkış yapma, giriş deneme), YouTube'a devam et,
   raporun en üstüne "⚠️ Chrome'da TikTok yanlış hesapta" yaz.
+  KALICI DÜZEN (26.12.2026 01:20, kontrol edildi): Chrome = @ambalajshop.ro (sabit; Chrome'da TikTok'tan ÇIKIŞ YAPMA, hesap değiştirme —
+  TikTok web'de hesap değiştirme menüsü yok). @neaursuz = Claude uygulamasının YERLEŞİK TARAYICISI (mcp__remote-devices__Claude_Browser__*);
+  orada "Google ile devam et" açılır penceresi yalnız patronun kendi tıklamasıyla açılabildiği için ilk girişi patron bir kez yapar, sonra
+  oturum kalıcıdır. Nea Ursuz TikTok yüklemesi: önce yerleşik tarayıcıda passport/web/account/info ile kullanıcı adı = neaursuz doğrula.
 
 - ALTYAZI EKSİKSİZ (patron, 24.12.2026 22:36: "hepsinde altyazı eksiksiz olması lazım bunuda kayıt et"): yayınlanan HER videoda
   (Nea Ursuz bölümleri, AmbalajShop kurye hikâye videosu, ürün Shorts'ları, inceleme için patrona gönderilen kurgular dahil)
