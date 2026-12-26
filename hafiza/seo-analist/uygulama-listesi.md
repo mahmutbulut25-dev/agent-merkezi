@@ -57,6 +57,7 @@ Karar kaydı olmayanlar: Emmar ana sayfa + Ferroshop ana sayfa title/meta/H1 (24
 | T24 (25.12) | ⚠️ emmar emniyet ventilleri: 2,5 bar (8643) ve 3 bar (7512) ürünlerinin açıklaması "Presiune 6 bar" diyor; 2964 başlığında basınç yok, ürün kodu "/3", açıklama 6 bar. Metin de bozuk ("3 din din alamă. alamă"). Basınç değeri güvenlik bilgisidir → ürün üstündeki değerle düzelt. | emmar | kayıt (yanlış güvenlik bilgisi) — önce bu | ☐ |
 | T25 (25.12) | ambalajshop makaron kutuları: URL "aurii-10-buc" ve "negre-100-buc" ↔ ikisi de 50 buc/set; negre "Cutii pentru prăjituri", albe/aurii "Ambalaje cofetărie patiserie" kategorisinde → aynı kategori + 301. | ambalajshop | kayıt (37. sıradaki kelime) | ☐ |
 | T26 (25.12) | emmar "XX Presostat cu olandez" (5650): başlıkta "XX" kalıntısı, teknik veri yok; 1/4" mekanik presostatlarda (3105, 3106) basınç aralığı yazmıyor. | emmar | kayıt | ☐ |
+| T27 (26.12) | emmar çekvalfler: 2985 başlığında iki ölçü birden ("1.1/4\"(ventil alama) 3/4\""), açıklama 1-1/4 diyor, ana varyant 3/4"; 9075 açıklaması boş, GTIN yok; 1" ve 2" ürünlerde inç işareti yok ("Supapa de sens 1"); 2979 ve 2982'de tip (arc/clapetă) yazmıyor. Reductor 7268 başlığı da iki ölçülü ("G 3/4 1/2\""). | emmar | kayıt (yanlış ölçü siparişi riski) | ☐ |
 
 ## Onay bekletilen (kural nedeniyle yazılmadı, uygulama açılınca sırayla)
 - 08.12 Ferroshop "Racorduri flexibile pentru apă" (site-duzeltmeleri 07.12 metni hazır)

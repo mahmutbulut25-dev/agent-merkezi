@@ -1094,8 +1094,8 @@
 "cutii bomboane pret": {
 "kelime": "cutii bomboane pret",
 "ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
+"son": "2026-12-26",
+"gorulme": 6,
 "niyet": [
 "satin_alma"
 ],
@@ -1369,8 +1369,8 @@
 "cutii bomboane ieftine": {
 "kelime": "cutii bomboane ieftine",
 "ilk": "2026-11-25",
-"son": "2026-11-28",
-"gorulme": 5,
+"son": "2026-12-26",
+"gorulme": 6,
 "niyet": [
 "satin_alma"
 ],
@@ -9389,5 +9389,654 @@
 ],
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
+},
+"cutii bomboane": {
+"kelime": "cutii bomboane",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii bomboane cadou": {
+"kelime": "cutii bomboane cadou",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii bomboane kaufland": {
+"kelime": "cutii bomboane kaufland",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii bomboane craciun": {
+"kelime": "cutii bomboane craciun",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii bomboane penny": {
+"kelime": "cutii bomboane penny",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii bomboane carrefour": {
+"kelime": "cutii bomboane carrefour",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii bomboane leonidas": {
+"kelime": "cutii bomboane leonidas",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii bomboane lidl": {
+"kelime": "cutii bomboane lidl",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii bomboane roshen": {
+"kelime": "cutii bomboane roshen",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii bomboane lidl pret": {
+"kelime": "cutii bomboane lidl pret",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii cu bomboane ieftine": {
+"kelime": "cutii cu bomboane ieftine",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii pentru bomboane": {
+"kelime": "cutii pentru bomboane",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii pentru bomboane ciocolata": {
+"kelime": "cutii pentru bomboane ciocolata",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii pentru bomboane marturii": {
+"kelime": "cutii pentru bomboane marturii",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii mici pentru bomboane": {
+"kelime": "cutii mici pentru bomboane",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii carton pentru bomboane": {
+"kelime": "cutii carton pentru bomboane",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii bomboane personalizate": {
+"kelime": "cutii bomboane personalizate",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii felie tort personalizate": {
+"kelime": "cutii felie tort personalizate",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii felie tort": {
+"kelime": "cutii felie tort",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii felie tort jumbo": {
+"kelime": "cutii felie tort jumbo",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii felie tort paw patrol": {
+"kelime": "cutii felie tort paw patrol",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii felie tort spiderman": {
+"kelime": "cutii felie tort spiderman",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii felie tort emag": {
+"kelime": "cutii felie tort emag",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii felie tort carton": {
+"kelime": "cutii felie tort carton",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii felie tort baieti": {
+"kelime": "cutii felie tort baieti",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"set cutii felie tort": {
+"kelime": "set cutii felie tort",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii cadou felie tort": {
+"kelime": "cutii cadou felie tort",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii pentru felie de tort": {
+"kelime": "cutii pentru felie de tort",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"discuri tort": {
+"kelime": "discuri tort",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"discuri tort groase": {
+"kelime": "discuri tort groase",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"discuri tort mdf": {
+"kelime": "discuri tort mdf",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"discuri tort jumbo": {
+"kelime": "discuri tort jumbo",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"discuri tort 30 cm": {
+"kelime": "discuri tort 30 cm",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"discuri tort albe": {
+"kelime": "discuri tort albe",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"discuri tort personalizate": {
+"kelime": "discuri tort personalizate",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"discuri tort dreptunghiular": {
+"kelime": "discuri tort dreptunghiular",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"discuri tort 3 mm": {
+"kelime": "discuri tort 3 mm",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"discuri tort ieftine": {
+"kelime": "discuri tort ieftine",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"discuri pentru tort": {
+"kelime": "discuri pentru tort",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"discuri aurii pentru tort": {
+"kelime": "discuri aurii pentru tort",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"discuri carton pentru tort": {
+"kelime": "discuri carton pentru tort",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"discuri groase pentru tort": {
+"kelime": "discuri groase pentru tort",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii si discuri pentru tort": {
+"kelime": "cutii si discuri pentru tort",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"macheta tort": {
+"kelime": "macheta tort",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"macheta tort nunta": {
+"kelime": "macheta tort nunta",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"macheta tort polistiren": {
+"kelime": "macheta tort polistiren",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"macheta tort jumbo": {
+"kelime": "macheta tort jumbo",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"macheta tort copii": {
+"kelime": "macheta tort copii",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"macheta tort botez": {
+"kelime": "macheta tort botez",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"macheta tort majorat": {
+"kelime": "macheta tort majorat",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"macheta tort majorat baieti": {
+"kelime": "macheta tort majorat baieti",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"macheta tort decorata": {
+"kelime": "macheta tort decorata",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"macheta tort dulciuri": {
+"kelime": "macheta tort dulciuri",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"macheta tort pret": {
+"kelime": "macheta tort pret",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"macheta tort nunta pret": {
+"kelime": "macheta tort nunta pret",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"macheta tort pentru poze": {
+"kelime": "macheta tort pentru poze",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"macheta pentru tort": {
+"kelime": "macheta pentru tort",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"macheta pentru tort din dulciuri": {
+"kelime": "macheta pentru tort din dulciuri",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ce inseamna macheta tort": {
+"kelime": "ce inseamna macheta tort",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
 }
 }

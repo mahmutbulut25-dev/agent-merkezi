@@ -1,27 +1,31 @@
 {
   "aciklama": "SEO Uzmanı'nın yarın için önerdiği arama önerisi tohumları. 12.12.2026'dan beri araclar/seo_anahtar.py bu dosyayı OKUYOR: marka listesi en önde taranır (yazıldıktan sonra 3 gün geçerli), 'kullanma' listesi taranmaz. Her gün 'yazildi' tarihini güncelle. 11.12'den beri: emmar = tesisat/hırdavat, ferroshop = parti/doğum günü/hediye (21.12'den beri Noel/yılbaşı YOK).",
-  "tarih_icin": "2026-12-26",
-  "yazildi": "2026-12-25",
+  "tarih_icin": "2026-12-27",
+  "yazildi": "2026-12-26",
   "ambalajshop": [
-    "cutii bomboane",
-    "cutii felie tort",
-    "discuri tort",
-    "macheta tort"
+    "monoportii tort",
+    "chese prajituri",
+    "cutii fursecuri",
+    "cutii cu fereastra"
   ],
   "emmar": [
-    "supapa de sens",
-    "reductor presiune apa",
-    "manometru apa",
-    "silicon sanitar"
+    "sorb pompa",
+    "filtru apa",
+    "teflon instalatii",
+    "furtun gradina"
   ],
   "ferroshop": [
-    "servetele petrecere",
-    "paie hartie",
-    "decoratiuni 1 an",
-    "trompete petrecere"
+    "baloane cu suport",
+    "pungi cadou copii",
+    "forma tort",
+    "cutii cadou"
   ],
   "kullanma": {
     "ambalajshop": [
+      "cutii bomboane",
+      "cutii felie tort",
+      "discuri tort",
+      "macheta tort",
       "bol supa carton",
       "cutii macarons",
       "cutii briose",
@@ -64,6 +68,10 @@
       "cutii tort"
     ],
     "emmar": [
+      "supapa de sens",
+      "reductor presiune apa",
+      "manometru apa",
+      "silicon sanitar",
       "presostat hidrofor",
       "aerisitor automat",
       "supapa siguranta centrala",
@@ -102,6 +110,10 @@
       "teava ppr"
     ],
     "ferroshop": [
+      "servetele petrecere",
+      "paie hartie",
+      "decoratiuni 1 an",
+      "trompete petrecere",
       "baloane te iubesc",
       "pungi cadou inimioare",
       "forma tort inima",
@@ -142,8 +154,8 @@
     ]
   },
   "neden": {
-    "ambalajshop": "PASTANE haftası (25–31.12): makaron ve brioșe işlendi → bomboane, felie tort, disc ve macheta tort",
-    "emmar": "25.12 presostat işlendi → su basıncı kümesinin devamı (supapa de sens, reductor, manometru) + silicon sanitar",
-    "ferroshop": "25.12 majorat işlendi → parti masası (servetele, paie, trompete) + 1 yaş"
+    "ambalajshop": "PASTANE haftası (25–31.12): felie tort işlendi → monoporții (390/ay), chese, fursecuri, pencereli kutu",
+    "emmar": "26.12 supapă de sens işlendi → aspirație/pompa tarafı (sorb, filtru) + sızdırmazlık + bahçe",
+    "ferroshop": "26.12 1 yaş işlendi → balon seti, çocuk hediye poşeti, kutu, tort kalıbı"
   }
 }

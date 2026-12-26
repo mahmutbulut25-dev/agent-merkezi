@@ -127,6 +127,10 @@ Not: listedeki 1–3 numaralar geçen haftadan devam ediyor çünkü onaylı met
 - 25.12 yeni #71: cutii macarons (ambalajshop, 260/ay) | e-ambalaj 5. (/produs/cutii-albe-cu-fereastra-pentru-macarons/, Semrush 20.12) | aramada Shein/yabancı, 25.12 | biz 37. (albe ürün sayfası); 15 ve 28 cm, 3 renk, 50 buc | Tumblr (25.12, sığma tablosu) + zenginleştirme; pastane rehberine iç bağ | ◐
 - 25.12 yeni #72: presostat hidrofor / mecanic / electronic (emmar, 20 öneri) | Hornbach (/proiecte/reglare-presostat-hidrofor…, /proiecte/presostat-hidrofor-cum-functioneaza…) | 25.12; rehber VAR | 7 model; GSC (emmar) yok | Tumblr (25.12, model tablosu) + zenginleştirme; hidrofor rehberine iç bağ | ◐
 - 25.12 yeni #73: baloane majorat (ferroshop) | eMAG, Shein, Action, Trendyol | set hesabı rehberi görülmedi, 25.12 | 18 yazılı ~15 ürün, başlıkta "majorat" kelimesi yalnızca ghirlandă'da | Tumblr (25.12) + zenginleştirme | ◐
+- 26.12 yeni #74: discuri tort (ambalajshop, 260/ay) | profipacking 1. (/discuri-carton), e-ambalaj 18. (Semrush PT 25.12) | biz 38. (/kategori/discuri-girasole-platforme-tort) | Blogger yazıları var (11.12 disk; planșă); destek: dilim kutusu Tumblr 26.12 | ◐
+- 26.12 yeni #75: supapa de sens (emmar) | eMAG, Trendyol, Hornbach | karşılaştırma rehberi görülmedi, 26.12 | klapeli, yaylı ve sorblu modeller | Tumblr (26.12) + zenginleştirme; reductor brief'i | ◐
+- 26.12 yeni #76: decoratiuni 1 an (ferroshop) | yabancı + sponsorlu yazılar, 26.12 | "cifra 1" ürünleri | Tumblr (26.12) + zenginleştirme | ◐
+- 26.12 UYARI: Semrush PT 23→25.12 cutii burger 2→37 (evamar 1., e-ambalaj 3.), cutii pizza 29→45 (evamar 1.). Neden bilinmiyor; sonraki çekimde sürerse pazartesi saldırı listesinin 1. maddesi.
 
 ## Haftanın saldırı listesi — 21.12–27.12.2026 (en değerli 5) — kazanma yolu = blog ağı + rehber sitesi
 1. cutii pizza 32x32 (GSC 19,1, 361 gösterim) + cutii pizza (31,9, 624) — PIZZA ana rehber WP'de (18.12) → dizine girmesi + destek yazılarından iç bağ. Hedef: 32x32 ilk 10.

@@ -2464,8 +2464,8 @@
 "decoratiuni petrecere 1 an": {
 "kelime": "decoratiuni petrecere 1 an",
 "ilk": "2026-12-03",
-"son": "2026-12-23",
-"gorulme": 5,
+"son": "2026-12-26",
+"gorulme": 6,
 "niyet": [
 "genel"
 ],
@@ -8831,6 +8831,237 @@
 "kelime": "aranjamente cu baloane pentru majorat",
 "ilk": "2026-12-25",
 "son": "2026-12-25",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"servetele petrecere": {
+"kelime": "servetele petrecere",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"servetele petrecere copii": {
+"kelime": "servetele petrecere copii",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"servetele petrecere jumbo": {
+"kelime": "servetele petrecere jumbo",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"paie hartie": {
+"kelime": "paie hartie",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"paie hartie bauturi": {
+"kelime": "paie hartie bauturi",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"paie hartie colorate": {
+"kelime": "paie hartie colorate",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"paie hartie jumbo": {
+"kelime": "paie hartie jumbo",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"paie hartie ambalate individual": {
+"kelime": "paie hartie ambalate individual",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"paie din hartie": {
+"kelime": "paie din hartie",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni 1 an": {
+"kelime": "decoratiuni 1 an",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni 1 an baiat": {
+"kelime": "decoratiuni 1 an baiat",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni 1 an fetita": {
+"kelime": "decoratiuni 1 an fetita",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni 1 an jumbo": {
+"kelime": "decoratiuni 1 an jumbo",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni aniversare 1 an": {
+"kelime": "decoratiuni aniversare 1 an",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni bebe 1 an": {
+"kelime": "decoratiuni bebe 1 an",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni tort 1 an": {
+"kelime": "decoratiuni tort 1 an",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"decoratiuni tort 1 an baiat": {
+"kelime": "decoratiuni tort 1 an baiat",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni tort 1 an fete": {
+"kelime": "decoratiuni tort 1 an fete",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni pentru 1 an": {
+"kelime": "decoratiuni pentru 1 an",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"trompete petrecere": {
+"kelime": "trompete petrecere",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"trompete petrecere copii": {
+"kelime": "trompete petrecere copii",
+"ilk": "2026-12-26",
+"son": "2026-12-26",
 "gorulme": 1,
 "niyet": [
 "genel"

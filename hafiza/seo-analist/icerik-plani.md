@@ -55,7 +55,7 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - Bağlantı: sonda TEK → pungi/sacoșe kategori sayfası (feed).
 - SIRADAKİ ANA REHBER (23.12 notu): iç bağ → Tumblr "Pungi cu fereastră pentru pâine și patiserie" (23.12, yayınlandıysa) ve "Pungă de hârtie kraft cu mâner plat" (sfaturideambalare.tumblr.com/post/834965585858281472). "Punga hartie cu fereastra" Semrush'ta 26. sıradayız → pencereli poşete ayrı H2 ver. Mâner răsucit ve beyaz kulplu ürün doğrulanamadı → ürün iddiası yok.
 
-## [ ] Decor de Ziua Îndrăgostiților și Dragobete acasă: baloane, lumânări și pungi cadou — ferroshop — 2026-12-23 (SEZON: ocak ortasında yayında olsun; 14.02 ve 24.02)
+## [x yayında 25.12 Blogger: https://ideidecadouri-ro.blogspot.com/2026/12/decor-de-ziua-indragostitilor-si.html] Decor de Ziua Îndrăgostiților și Dragobete acasă: baloane, lumânări și pungi cadou — ferroshop — 2026-12-23 (SEZON: ocak ortasında yayında olsun; 14.02 ve 24.02)
 - Ana kelime / yan kelimeler: decoratiuni ziua indragostitilor, baloane te iubesc, decor dragobete, idei surpriza acasa (hacim ölçülemedi; 24.12 tohumlarıyla doğrulanacak, öneri gelmezse başlığı ona göre daralt)
 - Okuyucu: evde sürpriz hazırlayan çift; küçük organizatör, party/hediye dükkânı (paketler 12'li).
 - İlk 2 cümle: "Pentru un decor de Ziua Îndrăgostiților acasă ajung trei lucruri: o inscripție din baloane, câteva baloane inimă și un detaliu pe masă, cum ar fi o lumânare „Love”. Le poți refolosi pe 24 februarie, de Dragobete, dacă păstrezi inscripția întreagă." (TR: Üç şey yeter: harf balon yazısı, birkaç kalp balon, masada küçük bir detay; Dragobete'de tekrar kullanılır.)
@@ -177,7 +177,18 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - SSS önerileri: Ce țeavă PPR se folosește la apă caldă? / Țeava PPR cu aluminiu trebuie frezată? / Pot folosi țeavă PPR la calorifere? / Ce diferență este între PPR cu fibră și PPR cu aluminiu? / Ce diametru de țeavă PPR folosesc în apartament? (cevap genel: 20 mm dağıtım, 25 mm ana hat — üretici kaynağıyla teyit edilmezse bu soruyu ÇIKAR)
 - Yayın yeri: dış blog ghid-instalatii.blogspot.com (emmar.ro/blog kurulana kadar). robinet de colț (baiesibucatarie.wordpress.com) yazısıyla seri.
 
-## [ ] Cutii pentru brioșe și cupcakes: 2, 4 sau 6 locuri, ce mărime alegi — ambalajshop — 2026-12-25 (PASTANE haftası destek yazısı; ambalaj-101 #64)
+## [ ] Reductor de presiune pentru apă: când îți trebuie și ce model alegi, simplu sau cu manometru? — emmar — 2026-12-26
+- Ana kelime / yan kelimeler: reductor presiune apa (hacim ölçülmedi; 13 arama önerisi), reductor presiune apa 1/2, 3/4, 1 tol, reductor de presiune pentru apă, manometru apa
+- Okuyucu: ev sahibi / tesisatçı; şebeke basıncı yüksek, musluk ve boyler ventili damlatıyor.
+- İlk 2 cümle: "Un reductor de presiune îți trebuie când presiunea apei la intrarea în casă este mai mare decât cea admisă de boiler, centrală sau baterii. Măsoară întâi presiunea cu un manometru, apoi alege reductorul după filetul conductei." (TR: Giriş basıncı cihazların izin verdiğinden yüksekse gerekir; önce manometreyle ölç, sonra diş ölçüsüne göre seç.)
+- İskelet: H2 Răspunsul scurt · H2 Semne că presiunea este prea mare · H2 Cum măsori presiunea · H2 Tabel: modele și dimensiuni · H2 Cu sau fără manometru · H2 Ce înseamnă PN16 și PN25 · H2 Unde se montează · H2 Întrebări frecvente
+- Doğrulanmış bilgiler (katalog 26.12): simplu 1/2", 3/4" · FF PN16 1/2", 3/4" · FF PN25 1/2", 1", 1-1/4", 1-1/2" · cu manometru 1/2", 3/4", 1" · 2" (PN yazmıyor) · manometru 6 ve 10 bar. Ayar aralığı, çıkış basıncı, sıcaklık doğrulanamadı → sayı yazma, "verifică fișa produsului". Fiyat ve mağaza linki yok.
+- İç bağ: Tumblr presostat (25.12); Tumblr supapă de sens (26.12, yayınlandıysa); Tumblr vas de expansiune (24.12).
+- SSS: Reductorul are nevoie de manometru? · Unde îl montez? · Reductorul înlocuiește supapa de siguranță? (hayır)
+- Yayın yeri: Blogger (ghid-instalatii.blogspot.com) veya WordPress (baiesibucatarie), biri.
+- Geçen haftanın dersi: yayındaki başlıkları önce tara; ilk 2 cümle net cevap + tablo.
+
+## [x yayında 25.12 Blogger: https://ghidulambalajelor.blogspot.com/2026/12/briose-si-cupcakes-la-comanda-cate.html] Cutii pentru brioșe și cupcakes: 2, 4 sau 6 locuri, ce mărime alegi — ambalajshop — 2026-12-25 (PASTANE haftası destek yazısı; ambalaj-101 #64)
 - Ana kelime / yan kelimeler: cutii briose (90/ay, e-ambalaj 7. — Semrush 20.12), cutii pentru briose, cutii 4 briose, cutii 6 briose, cutii carton briose
 - Okuyucu: pastane, kafe, evden sipariş alan pastacı; muffin/cupcake'in taşınırken devrilmesi sorunu.
 - İlk 2 cümle: "Alegi cutia după câte brioșe vinzi de obicei la o comandă: 2, 4 sau 6. Toate cele trei mărimi au 9 cm înălțime, inserție cu locașuri și fereastră pe capac, deci brioșa cu tot cu cremă trebuie să fie mai joasă de 9 cm." (TR: Kutuyu sipariş başına adede göre seç; üçü de 9 cm yükseklikte, yuvalı ve pencereli; kremayla birlikte 9 cm'den alçak olmalı.)

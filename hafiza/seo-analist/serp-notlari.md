@@ -301,3 +301,14 @@ Kazanmak için: modelleri güç/amper/IP ile karşılaştıran tablo + "1,4–2,
 ## 2026-12-25 — "baloane majorat 18 ani set decor" (ferroshop)
 Görülen: eMAG, Shein, Action, Trendyol, financiarul.ro sponsorlu yazılar. Davetli sayısına göre set hesabı veren sayfa görülmedi.
 Kazanmak için: 20 davetli tablosu + iki tema (Tumblr 25.12).
+
+## 2026-12-26 — "planșă tort dreptunghiulară carton auriu" (ambalajshop)
+Görülen: eMAG, price.ro, çoğu yabancı mağaza (arama aracı ABD'den). Semrush PT 25.12 "discuri tort": profipacking 1., e-ambalaj 18., biz 38. Konu Blogger'da iki yazımızla var → yeni yazı açılmadı, dilim kutusuna geçildi ("felie de tort" için ayrı arama yapılmadı).
+
+## 2026-12-26 — "supapă de sens cu clapetă sau cu arc" (emmar)
+Görülen: eMAG, Trendyol, Hornbach ürünleri, Dedeman/Romstal/Caleffi PDF'leri, antena3 sponsorlu yazı. İki tipi karşılaştıran Romence rehber görülmedi.
+Kazanmak için: tip + ölçü + montaj yeri tablosu, boyler uyarısı (Tumblr 26.12).
+
+## 2026-12-26 — "decorațiuni aniversare 1 an" (ferroshop)
+Görülen: çoğu yabancı fikir yazısı, financiarul.ro ve antena3 sponsorlu yazılar, Sezamo ürünü. Set hesabı veren Romence sayfa görülmedi.
+Kazanmak için: kız/erkek/nötr tablosu + 20 davetli hesabı + güvenlik notu (Tumblr 26.12).
