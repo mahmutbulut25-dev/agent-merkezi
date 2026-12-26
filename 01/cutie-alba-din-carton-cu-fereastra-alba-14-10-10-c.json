@@ -1,0 +1,47 @@
+{
+ "baslik": "Cum pui la pachet fursecurile din vitrină? | AmbalajShop.ro #Shorts",
+ "aciklama": "Cutie Albă din Carton cu Fereastră\n\nDetalii produs: https://ambalajshop.ro/urun/cutie-alba-cu-fereastra-pentru-pachete-premium-cegJk\n\nAmbalajShop.ro – ambalaje pentru HoReCa în România.\n\n#Shorts #ambalaje #horeca",
+ "urun_link": "https://ambalajshop.ro/urun/cutie-alba-cu-fereastra-pentru-pachete-premium-cegJk",
+ "blog": "",
+ "dosya": "cutie-alba-din-carton-cu-fereastra-alba-14-10-10-c.mp4",
+ "marka": "ambalajshop",
+ "yapay_zeka": true,
+ "bilgi": {
+  "tur": "implicit",
+  "kaynaklar": [
+   "chatgpt",
+   "chatgpt",
+   "chatgpt",
+   "final"
+  ],
+  "seslendirme": true,
+  "blog_uyumlu": true,
+  "yazilar": [
+   "Cum pui la pachet fursecurile din vitrină?",
+   "Uite produsul / Cutie Albă din Carton cu Fereastră",
+   "Pentru prăjituri și fursecuri",
+   "Cutie Albă din Carton cu Fereastră / ambalajshop.ro"
+  ],
+  "sesler": [
+   "Cum pui la pachet fursecurile din vitrină?",
+   "Uite o variantă: Cutie Albă din Carton cu Fereastră.",
+   "Pentru prăjituri, fursecuri și torturi mici.",
+   "Găsești toate detaliile pe ambalajshop punct ro."
+  ],
+  "soru": "Cum pui la pachet fursecurile din vitrină?",
+  "yapay_zeka": true
+ },
+ "kontrol": {
+  "gecti": true,
+  "puan": 7,
+  "sorunlar": [
+   "Küçük: ürün adındaki 14 × 10 × 10 cm ölçüsü, sitedeki fotoğraftaki kare ve basık kutuyla uyuşmuyor gibi görünüyor. Videoda ölçü geçmiyor.",
+   "Küçük: seslendirmedeki \"torturi mici\" kullanımı ürün adında yok, siteden doğrulanamadı."
+  ],
+  "oneriler": [
+   "Yazılımcı listesinde ürünün ölçüsü ile fotoğrafının uyumu kontrol edilsin.",
+   "Sitede küçük pasta kullanımı yazmıyorsa sonraki videolarda \"torturi mici\" ifadesi çıkarılsın."
+  ]
+ },
+ "yayinla": true
+}
