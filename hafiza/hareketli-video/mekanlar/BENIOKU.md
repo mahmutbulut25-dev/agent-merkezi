@@ -10,7 +10,7 @@ karesi seçilip buraya konur; sonraki bütün bölümlerde o mekânın her kares
 | 4. kat sahanlığı | sahanlik-4.png (pilot K2 karesi; sağda Lili) | iki yeşil kapı karşılıklı: SOLDA Nea Ursuz, SAĞDA Tanti Lili; kapı önünde paspas; tavanda tek sıcak ampul |
 | Nea Ursuz'un mutfağı | mutfak-ursuz.png (S1B01 K7 karesi, yönetmen onaylı 24.12) | küçük, 80'ler dolapları (krem), pencerede saksı, masada çiçekli muşamba, duvarda eski radyo rafı |
 | (ESKİ — pilot) Luca'nın pizzacısı (blokun altı; artık YOK) | pizzeria-luca.png | taş fırın arkada, ahşap tezgâh, arka rafta düz/yazısız kutular, sıcak sarı ışık, tabela YAZISIZ |
-| SERVICE-UL LUI NEA URSUZ (sanayi) | service-auto-gercek.png | eski ama düzenli küçük tamirhane: tek araç lifti, arka duvarda alet panosu, köşede eski radyo ve çay ocağı, kışın küçük soba, sürgülü garaj kapısı; tabela/afiş/marka YOK; dışarıda sanayi sokağı (gri, karlı) |
+| SERVICE-UL LUI NEA URSUZ (sanayi) | service-auto-gercek.png (S1B02 K3 karesi, yönetmen onaylı 26.12; sobanın üstündeki harfler rötuşla silindi) | eski ama düzenli küçük tamirhane: tek araç lifti, arka duvarda alet panosu, köşede eski radyo ve çay ocağı, kışın küçük soba, sürgülü garaj kapısı; tabela/afiş/marka YOK; dışarıda sanayi sokağı (gri, karlı) |
 | 3. kat sahanlığı (Andreea & Mihai) | ../bolumler/S1B01/kare-k05.png (yönetmen onaylı 24.12) | açık gri daire kapısı SAĞDA, solda yeşil demir korkuluk, bej dökük sıva + adaçayı yeşili alt duvar, mozaik taş zemin, kapıdan sıcak ışık + merdivenden soğuk ışık |
 | Merdiven ara sahanlığı | ../bolumler/S1B01/kare-k06.png (onaylı) | yukarı çıkan gri-bej taş basamaklar ve yeşil korkuluk ARKADA, küçük pencere soğuk mavi; karakterler korkuluğun ÖNÜNDE, arada boşluk |
 | Ioana'nın odası (yurt dışı, kiralık) | ../bolumler/S1B01/kare-k02.png (onaylı) | sade küçük oda, yatak kenarı, sağda sıcak komodin lambası, solda gece penceresi (bulanık şehir ışıkları, tabela yok) |
@@ -49,3 +49,9 @@ KURALLAR:
   expression" ile ifadeyi düzelt (0 kredi).
 - İÇ MEKÂNDA KAR: "winter evening/snowy window" yazınca Veo kar tanelerini odanın İÇİNE de yağdırabiliyor (K19 RET). Her iç
   mekân promptuna: "indoors, no snow or particles inside the room, snow only visible outside through the window glass".
+
+## Servis iç mekânı tarifi (26.12, k03 karesinden — başka hesapta yeniden üretirken BİREBİR yaz)
+"small old car repair workshop with bare grey concrete walls with water stains, grey pipes along the ceiling, a pegboard tool wall with wrenches,
+screwdrivers and pliers on the left above a wooden workbench with a vice, a small black cast-iron wood stove with a rusty stovepipe and a warm fire
+in the center back (plain cast iron, no lettering), a grey roll-up garage door on the right half open to a snowy grey industrial street, worn concrete
+floor, one blue two-post car lift". Işık: soğuk gün ışığı kapıdan + sobanın sıcak ışığı.

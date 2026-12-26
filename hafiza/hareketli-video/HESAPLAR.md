@@ -36,7 +36,7 @@ Amaç: hiçbir Google hesabı kısıtlanmasın, askıya alınmasın, şüpheli i
 ## Hesap sırası (üretim görevi bu sırayla dener)
 | # | Hesap | Not | Karakterler bu hesapta kayıtlı mı | Ses (Algenib/Achird) seçilebiliyor mu |
 |---|---|---|---|---|
-| 1 | matiskutu@gmail.com | ANA hesap; Nea Ursuz + Mesterul Luca burada kayıtlı | evet | evet |
+| 1 | matiskutu@gmail.com | ⚠️ DİNLENMEDE: 02.01.2027'ye kadar (26.12 12:03 Veo K10 üretiminde "Olağan dışı etkinlikler tespit ettik. Sayfayı değiştiren tarayıcı uzantıları…" = hesap uyarısı; kredi iade). ANA hesap; Nea Ursuz + Mesterul Luca burada kayıtlı | evet | evet |
 | 2 | office@ambalajshop.ro | ⚠️ DİNLENMEDE: 02.01.2027'ye kadar (26.12 09:55 kurye videosu Veo üretiminde "We noticed some unusual activity. Note that browser extensions that modify the page may cause issues" = hesap uyarısı; aynı sayfada dosya yüklemek için HTMLInputElement.click JS kancası kurulmuştu). Kurye videosu bu sürede sıradaki dinlenmeyen hesabı kullanır. Eski not: kurye videosu kredisi (günlük ilk 20) artık BU hesaptan (24.12 23:32) (24.12 'upgrade' bandı = kredi bitti, uyarı DEĞİL; yönetmen dinlendirmeyi kaldırdı, 25.12'den normal) · proje "Dec 24 - 16:12" | evet: Nea Ursuz (Algenib custom) | evet (Nea Ursuz) |
 | 3 | novapakro@gmail.com | ⚠️ DİNLENMEDE: 31.12.2026'ye kadar (24.12 22:15 Nano Banana resim üretiminde "Kullanım sınırınıza ulaştınız" = sınır uyarısı; ~16 resim/gün çok fazla). Normalde: günlük ilk 20 kredi AmbalajShop kurye videosuna ayrılır; dinlenmedeyken kurye videosu sıradaki dinlenmeyen hesabı kullanır | evet: proje "Nea Ursuz – novapakro" (/u/2/): Nea Ursuz (Algenib özel), Tanti Lili (Gacrux özel), Radu (Puck özel) | evet |
 | 4 | emmarromania@gmail.com | AKTİF · yenilenme 20:39 · proje "Nea Ursuz – emmar" (/u/3/) | evet: Nea Ursuz, Tanti Lili, Ioana, Radu, Andreea (özel sesler, SESLER.md) | evet |
@@ -112,3 +112,14 @@ Akış: proje açıldı → JS kanca (HTMLInputElement.click) + ürün fotoğraf
 → ilk Veo üretiminde "We noticed some unusual activity…" (≈10 dk içinde). parmatisro (24.12) ile AYNI desen: aynı sayfa oturumunda JS kanca + dosya yükleme
 + Veo. KURAL (yönetmen): JS kanca ile dosya yüklendiyse sayfayı YENİDEN YÜKLEMEDEN Veo başlatma; mümkünse hiç yükleme yapma (ürün şeklini prompta yaz,
 SABLON 9b) ya da yükleme ile Veo arasında en az 10 dk + sayfa yenileme. Aynı gün başka hesaba geçilmedi (aynı Chrome'da art arda ikinci hesap işaretlenmesin).
+
+## ⚠️ 26.12.2026 DERSİ — matiskutu "olağan dışı etkinlik" (2. vaka, aynı tetik)
+Sıra: K11 Veo üretimi (sorunsuz) → video JS fetch→blob ile indirildi → JS ile HTMLInputElement.prototype.click kancası kuruldu, 2 kare
+"Medya yükle" ile yüklendi → İLK sonraki Veo üretimi (K10) "Olağan dışı etkinlikler tespit ettik. Sayfayı değiştiren tarayıcı uzantıları…" ile
+reddedildi (kredi iade). parmatisro (24.12) ile birebir aynı desen: sayfaya JS kancası + yükleme → hemen ardından Veo reddi.
+YÖNETMEN KARARI (kesin, 26.12):
+1. Flow sayfalarında javascript_tool KULLANILMAZ (kanca yok, fetch→blob indirme yok, DOM okuma yok). Gerekirse sadece ekran görüntüsü + tıklama.
+2. Dosya YÜKLEME YOK: başlangıç kareleri her hesapta o hesabın kendi Nano Banana'sıyla üretilir (günde ≤6). Karakter de hesapta
+   metinden üretilen resimle kurulur (dosya yüklemeden).
+3. İndirme SADECE Flow'un kendi indirme düğmesiyle (video/resim sayfasındaki ⬇ simgesi).
+4. Uyarı alan hesap 7 gün dinlenir; aynı gün başka hesaba geçmeden önce en az 10 dk ara verilir.
