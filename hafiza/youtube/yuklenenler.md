@@ -182,3 +182,9 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-25 | REDDEDİLDİ: altyazı eksik, varyant karışıklığı | https://ambalajshop.ro/urun/caserola-aluminiu-135-ml-model-briosa-211-g-HLICs | | |
 | 2026-12-25 | REDDEDİLDİ: altyazı sözle uyuşmuyor | https://ambalajshop.ro/urun/caserola-din-pp-negru-pentru-servicii-de-catering-KJPli | | |
 | 2026-12-25 | REDDEDİLDİ: yazı çakışması, altyazı eksik | https://ambalajshop.ro/urun/pungi-bopp-20-mic-pentru-ambalare-profesionala-rapida-5GL0P | | |
+| 2026-12-26 | Cauți forme pentru copt și pachet? \| Forma Copt Aluminiu 813 / 108l \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/caserola-din-aluminiu-108l-pentru-productie-horeca-a6Y2K |  | https://youtube.com/shorts/KRdRyDIBK10 |
+| 2026-12-26 | REDDEDİLDİ: yazı kabı kapatıyor, hacim çelişkili (325l) | https://ambalajshop.ro/urun/caserola-aluminiu-680-ml-cu-2-compartimente-RbJiW | | |
+| 2026-12-26 | REDDEDİLDİ: yazı kâseyi kapatıyor, katalog adı okunuyor | https://ambalajshop.ro/urun/bol-supa-pp-360-ml-negru-cutie-450-buc-rUMA3 | | |
+| 2026-12-26 | REDDEDİLDİ: 100l litre gibi okunuyor, yanıltıcı | https://ambalajshop.ro/urun/caserola-din-aluminiu-100l-pentru-productie-horeca-iAqS2 | | |
+| 2026-12-26 | REDDEDİLDİ: ürün adı kesik (Capac Vândut) | https://ambalajshop.ro/urun/bol-supa-sigilabil-pp-negru-560-ml-W3BSw | | |
+| 2026-12-26 | REDDEDİLDİ: fiziksel olarak mantıksız sahne | https://ambalajshop.ro/urun/caserola-din-aluminiu-120g-110g-pentru-servicii-de-catering-eVJCO | | |
