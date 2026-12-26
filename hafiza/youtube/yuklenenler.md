@@ -188,3 +188,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-26 | REDDEDİLDİ: 100l litre gibi okunuyor, yanıltıcı | https://ambalajshop.ro/urun/caserola-din-aluminiu-100l-pentru-productie-horeca-iAqS2 | | |
 | 2026-12-26 | REDDEDİLDİ: ürün adı kesik (Capac Vândut) | https://ambalajshop.ro/urun/bol-supa-sigilabil-pp-negru-560-ml-W3BSw | | |
 | 2026-12-26 | REDDEDİLDİ: fiziksel olarak mantıksız sahne | https://ambalajshop.ro/urun/caserola-din-aluminiu-120g-110g-pentru-servicii-de-catering-eVJCO | | |
+| 2026-12-26 | Cum pui la pachet fursecurile din vitrină? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutie-alba-cu-fereastra-pentru-pachete-premium-cegJk |  | https://youtube.com/shorts/sfmGw20TtQE |
