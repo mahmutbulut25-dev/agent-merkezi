@@ -99,3 +99,17 @@ ferroshop.ro 11 kelime, trafik ~4, bağlantı yok (yeni site).
 - Backlink: bize 125 alan (değişmedi), yeni 5 (4 .shop spam + shaormap.ro), kayıp 0. e-ambalaj 397 (değişmedi; yeni olarak sadece backlink-store.shop spam). profipacking 522 (+4; gotech.world AS 28 yeni, moscowtimes.top/incisiv.tv kayıp).
 - Blok 10 (2'nin tekrarı): 20.12 → 24.12 arası rakip organik sıralar neredeyse sabit (e-ambalaj 3, profipacking 5 değişim). profipacking /cutii-pentru-tort-si-prajituri hâlâ 681 trafik (-876 aylık), ana sayfa +1,5K.
   profipacking'in yeni blog yazısı "pungi de vidat — tipuri, utilizări, ghid" 33 trafikle girdi (AI Overview'da alıntı).
+
+### 26.12.2026 (Semrush; Position Tracking canlı 25.12 → 26.12)
+- Hedef kelimeler — biz | e-ambalaj (PT 25→26): ambalaj 18 | 1 · cutii pizza 45 | 23 · cutii tort 42→43 | 24→25 · cutie tort 39 | 33 · cutii pentru tort 43→46 | 24→27 ·
+  pungi hartie yok | 3→22 (!) · pungi de hartie yok | 1 · caserole unica folosinta yok | 1 · tavite cozonac yok | yok (profipacking 12→11, evamar 19→21) · bete frigarui yok | 20→21 ·
+  boluri supa yok | 4→7 · platou cu capac yok | 1 · pahare bere yok | yok · ambalaje cofetarie 56 | 4→2 · caserole plastic 44→45 | 23→24 · sosiere 48 | 1 · cutii burger 37 | 3.
+- Bizde: küçük düşüşler (cutii pentru tort 43→46, discuri tort 38→39, cutii popcorn 28→29, caserole plastic 44→45); tek yükselen cutii pizza personalizate 39→38. cutii burger 37'de kaldı (25.12 öncesi 2.).
+- Rakip hareketleri: e-ambalaj pungi hartie 3→22 (1,6K/ay — kâğıt poşette ilk 3'te açık kaldı: sadece pungi de hartie 1. sürüyor), pahare plastic 24→14, ambalaje carton 16→23, bol salata 1→3;
+  evamar pungi 23→yok, cutii popcorn 18→10, pahare hartie 26→14; profipacking pahare shot 9→18, ambalaje din carton 16→10; snick tacamuri unica folosinta 10→1, caserole plastic unica folosinta 13→3, caserole plastic 5→18.
+- Görünürlük (PT 26.12): e-ambalaj %21,35 (-1,76), evamar %16,24 (-1,41), profipacking %12,95 (-0,51), snick %6,27 (+1,43), sanito %1,30, biz %0,49 (değişmedi).
+- Organic (veri 25.12): biz 146 kelime (24.12: 142) / 49 trafik; yeni "caserole negre" 24./37./43. (3 ürün sayfası). e-ambalaj 1,3K / 7,9K, 17 değişim (yeni caserole negre 4., hartie de impachetat cadouri 40.).
+- Rakip bulguları: evamar sitesini Shopify tipi adreslere (/collections/, /products/, /blogs/) taşıyor — eski /categorie/ sayfaları trafik kaybediyor (/categorie/pahare/ -287).
+  profipacking "platouri prajituri" (590/ay) ürün sayfasında 1. sırayı kaybetti → kategori 12. (fırsat: bizde platou kategorisi varsa).
+- Backlink: bize 125 alan (değişmedi), yeni = aynı 4 .shop spam + shaormap.ro, kayıp 0. e-ambalaj 397 / profipacking 522 değişmedi; evamar 454 (yeni a1.ro 60, manager.ro 45, actualitati-* ağı binlerce link);
+  sanito 958 (-2; depozitalimente.ro onu bıraktı — bize bağlı olan alan). Aynı .shop spam ağı 5 siteye de bağlanıyor.
