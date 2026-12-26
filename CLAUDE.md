@@ -98,6 +98,16 @@ Seviyen istemde yazar. Seviyenin üstünde iş yapmaya çalışma.
   usta gibi bakar (parça adları doğru), hareketli ve komiktir. İzleyici çekilişi: hafiza/hareketli-video/CEKILIS.md.
   Patronun dizi önerileri yönetmen kararıyla uygulanır (patron: "bunlar benim önerim, yönetmen karar versin").
 
+- DİYEZ (HASHTAG) HER PAYLAŞIMDA (patron, 26.12.2026 21:50: "en çok izlenme getirecek diyezleri eklemeyi unutma. bu çok önemli.
+  her sosyal medyada bunu yap"): her platformda, her paylaşımda o platformun sınırı içinde en geniş kitleli, konuyla İLGİLİ Romence
+  diyezler kullanılır (alakasız popüler diyez = spam, KULLANILMAZ). Sınırlar: Instagram EN FAZLA 5 (Aralık 2025'ten beri sert sınır;
+  fazlası paylaşımı bozar); YouTube açıklamada 8–12 (15'i geçerse YouTube HEPSİNİ yok sayar; ilk 3'ü başlığın üstünde görünür, en
+  güçlüleri başa); TikTok 5–8; Facebook 3–5; Pinterest 0 (anahtar kelime metinde). Sıra: 1) marka/dizi diyezi, 2) geniş tür, 3) ülke,
+  4) konu. Nea Ursuz hazır setleri — YouTube: #NeaUrsuz #animatie #umor #desenanimat #comedie #romania #romanesc #amuzant #funny
+  #animation (+ bölüm konusu, ör. #craciun); TikTok: #NeaUrsuz #animatie #umor #romania #amuzant #fyp #pentrutine (+ konu);
+  Instagram (tam 5): #NeaUrsuz #animatie #umor #romania + 1 konu; Facebook: #NeaUrsuz #animatie #umor #romania.
+  Ürün Shorts'larında araclar/shorts_uret.py marka etiketi + ürün türü etiketi koyar (Instagram'a giden metin 5'i geçmez).
+
 - DİN VE SOSYAL TABAKA YOK (patron, 24.12.2026: "kesinlikle din ve sosyal tabakanın tepkisini çekecek konu olmasın.
   kesin kuralım."): hiçbir içerikte (video, dizi, paylaşım, blog) dini konu/sembol/ritüel/şaka ve zengin–fakir,
   köylü–şehirli, meslek, gelir, aksan, müzik zevki üzerinden karşılaştırma veya alay olmaz. Bayram selamı serbest.

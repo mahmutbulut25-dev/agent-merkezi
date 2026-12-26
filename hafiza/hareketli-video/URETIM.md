@@ -66,9 +66,9 @@ yayınlanmaz; gün içinde bitmezse iyi klipler saklanır, ertesi gün kaldığ�
 ## 6. YAYIN MASASI
 - shorts-kuyruk dalında sıradaki boş klasör (07, 08…): nea-ursuz-<kod>.mp4 + aynı adlı .json. JSON:
   {"klasor", "mp4", "dosya", "baslik": "Nea Ursuz #<n> – <başlık> #Shorts", "aciklama": "<1 cümle Romence özet>\n\nVoi ce
-  ați fi făcut?\n\n#NeaUrsuz #viațadebloc #România #Shorts\nAnimație realizată cu inteligență artificială.",
+  ați fi făcut?\n\n#NeaUrsuz #animatie #umor #desenanimat #comedie #romania #romanesc #amuzant #funny #animation #<konu> #Shorts\nAnimație realizată cu inteligență artificială.",
   "urun_link": "nea-ursuz/<kod>?utm_campaign=hikaye", "blog": "", "puan": 9, "hikaye": true, "yapay_zeka": true,
-  "dizi": "nea-ursuz", "bolum": "<kod>"}. kuyruk.json "videolar" sonuna da ekle. Commit + push (force YOK).
+  "dizi": "nea-ursuz", "bolum": "<kod>"}. DİYEZ: CLAUDE.md "DİYEZ (HASHTAG)" — TikTok/Instagram/Facebook metninde o platformun setini kullan (Instagram en fazla 5). kuyruk.json "videolar" sonuna da ekle. Commit + push (force YOK).
 - Saatlik yükleme görevi "dizi" alanlı videoyu YouTube + TikTok'a koyar (Pinterest'e koymaz), FB + IG'yi GitHub koyar.
 - Kayıt: yapilanlar.md satırı.
 
