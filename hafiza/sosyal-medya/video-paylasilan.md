@@ -210,3 +210,4 @@
 | 2026-12-24 | ambalajshop | https://youtube.com/shorts/UBKLzErSOXE | ✓ 2679043579191059 | ✓ 18006342201030938 |
 | 2026-12-24 | ambalajshop | https://youtube.com/shorts/jqdA3F6rMvA | ✓ 1180255498233851 | ✓ 18102174497445943 |
 | 2026-12-24 | ambalajshop | https://youtube.com/shorts/hkjGf_PJYTo | ✓ 4725793004343897 | ✓ 17987519340148342 |
+| 2026-12-26 | ferroshop | ferroshop:https://ferroshop.ro/urun/balon-folie-cifra-1-auriu-70-cm-pachet-12-bucati:2026-12-26 | ✓ 1666425384675491 | ✓ 18108200975542475 |
