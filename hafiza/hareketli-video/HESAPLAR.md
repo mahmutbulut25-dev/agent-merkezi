@@ -119,7 +119,11 @@ Sıra: K11 Veo üretimi (sorunsuz) → video JS fetch→blob ile indirildi → J
 reddedildi (kredi iade). parmatisro (24.12) ile birebir aynı desen: sayfaya JS kancası + yükleme → hemen ardından Veo reddi.
 YÖNETMEN KARARI (kesin, 26.12):
 1. Flow sayfalarında javascript_tool KULLANILMAZ (kanca yok, fetch→blob indirme yok, DOM okuma yok). Gerekirse sadece ekran görüntüsü + tıklama.
-2. Dosya YÜKLEME YOK: başlangıç kareleri her hesapta o hesabın kendi Nano Banana'sıyla üretilir (günde ≤6). Karakter de hesapta
-   metinden üretilen resimle kurulur (dosya yüklemeden).
+2. Dosya yükleme son çare: önce başlangıç karesi o hesabın kendi Nano Banana'sıyla üretilir (günde ≤6). Yükleme ŞARTSA
+   (ör. Luca referansı, başka hesapta onaylanmış kare): AYRI bir sayfa yüklemesinde yap (kanca → yükle → kancayı kaldır), sonra sayfayı
+   YENİLE ve en az 10 dk hiçbir Veo üretimi başlatma. Kanca kurulmuş bir sayfa oturumunda ASLA Veo başlatılmaz.
+5. AYNI CHROME'DA EŞZAMANLI GÖREV: 26.12 sabah kurye görevi (office) ile bu görev (matiskutu) aynı Chrome'da aynı dakikalarda Flow'da çalıştı;
+   ikisi de 15 dk arayla işaretlendi. Flow görevlerinin saatleri ÇAKIŞMAMALI (kurye 09:53 ile Nea Ursuz 10:41 → biri bitmeden öteki Flow'a girmez:
+   açılışta Flow sekmesi açık başka görev/oturum varsa 20 dk bekle).
 3. İndirme SADECE Flow'un kendi indirme düğmesiyle (video/resim sayfasındaki ⬇ simgesi).
 4. Uyarı alan hesap 7 gün dinlenir; aynı gün başka hesaba geçmeden önce en az 10 dk ara verilir.
