@@ -304,6 +304,9 @@ def temiz_ad(baslik: str, n: int = 70) -> str:
     kelime sınırında keser; sonda / , - veya yarım ölçü/bağlaç kalmaz. Kısaysa olduğu gibi kalır
     (ör. "pentru 10, 12 sau 15 Ouă" bölünmez — kontrol ajanı yakalamıştı)."""
     b = re.split(r"\s[—–-]\s", baslik)[0].strip()
+    # model kodları "325l", "680/325l", "100L" litre gibi okunuyor (kontrol ajanı 26.12): hacim cc/ml ile yazılıysa at
+    if re.search(r"\d\s*(cc|ml)\b", b, re.I):
+        b = re.sub(r"\s*\b\d+\s*/\s*\d+\s*[lL]\b|\s*\b\d+[lL]\b", "", b).strip()
     if len(b) > n:
         parcalar = re.split(r",\s+(?=[^\d\s])", b)
         sec = parcalar[0]
@@ -313,6 +316,8 @@ def temiz_ad(baslik: str, n: int = 70) -> str:
             sec += ", " + p
         b = sec if len(sec) <= n else sec[:n].rsplit(" ", 1)[0]
         b = _sarkani_at(b.rstrip(" ,/-–—;:"))  # sadece KESİLEN adda sarkan ölçü/bağlaç atılır
+        # yarım kalan "Capac Vândut [Separat]" anlamı bozar ("kapak satıldı") → kesilen adda tamamen at
+        b = re.sub(r"[,\s]*\b(cu\s+)?capac(ul)?(\s+v[âa]ndut)?(\s+separat)?\s*$", "", b, flags=re.I)
     return b.rstrip(" ,/-–—;:")
 
 

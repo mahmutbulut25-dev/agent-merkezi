@@ -271,6 +271,11 @@ def sahne_hazirla(s: Sahne) -> Sahne:
         elif s.baslik:
             s.yazilar = _blok(s.baslik, 68, 230, 0.10, kutu=(16, 28, 48, 190))   # koyu şerit: her zemin üstünde okunur
         alt_son = 0
+        if s.alt and s.altyazi:  # altyazı ürün adını zaten söylüyorsa aynı ad iki kez yazılmasın (kontrol ajanı 26.12)
+            kel = [w.strip(",.;:!?()").lower() for w in s.alt.split() if len(w.strip(",.;:!?()")) > 2]
+            alty = s.altyazi.lower()
+            if kel and sum(w in alty for w in kel) / len(kel) >= 0.6:
+                s.alt = ""
         if s.alt:
             kutu = SARI + (255,) if "." in s.alt and " " not in s.alt else (16, 28, 48, 200)
             ab = _blok(s.alt, 52, 1150 if s.altyazi else 1420, 0.35,
