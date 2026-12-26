@@ -216,3 +216,4 @@
 | 2026-12-26 | ferroshop | ferroshop:https://ferroshop.ro/urun/confetti-rotunde-pentru-baloane-si-decor-culori-asortate-pachet-12-bucati-12-pungi:2026-12-26 | ✓ 1744871147150749 | ✓ 18065439887802380 |
 | 2026-12-26 | ferroshop | ferroshop:https://ferroshop.ro/urun/panglica-pentru-baloane-si-cadouri-albastru-regal-5-mm-91-m-pachet-6-role:2026-12-26 | ✓ 2018346202905900 | ✓ 18025063682736314 |
 | 2026-12-26 | ambalajshop | https://youtube.com/shorts/KRdRyDIBK10 | ✓ 4734616783453255 | ✓ 18086460422559627 |
+| 2026-12-26 | ambalajshop | https://youtube.com/shorts/sfmGw20TtQE | ✓ 1753099822846507 | ✓ 18425794519093613 |
