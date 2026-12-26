@@ -213,3 +213,5 @@
 | 2026-12-26 | ferroshop | ferroshop:https://ferroshop.ro/urun/balon-folie-cifra-1-auriu-70-cm-pachet-12-bucati:2026-12-26 | ✓ 1666425384675491 | ✓ 18108200975542475 |
 | 2026-12-26 | emmar | emmar:https://emmar.ro/produs/rezervor-wc-expertracord-flexibil-apa-7840:2026-12-26 | ✓ 4959131984373118 | ✓ 17891724870691618 |
 | 2026-12-26 | emmar | emmar:https://emmar.ro/produs/baterie-dus-finisaj-crom-4600:2026-12-26 | ✓ 1678384433288865 | ✓ 17921769993493817 |
+| 2026-12-26 | ferroshop | ferroshop:https://ferroshop.ro/urun/confetti-rotunde-pentru-baloane-si-decor-culori-asortate-pachet-12-bucati-12-pungi:2026-12-26 | ✓ 1744871147150749 | ✓ 18065439887802380 |
+| 2026-12-26 | ferroshop | ferroshop:https://ferroshop.ro/urun/panglica-pentru-baloane-si-cadouri-albastru-regal-5-mm-91-m-pachet-6-role:2026-12-26 | ✓ 2018346202905900 | ✓ 18025063682736314 |
