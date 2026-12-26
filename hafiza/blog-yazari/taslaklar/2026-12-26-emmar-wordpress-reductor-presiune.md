@@ -1,0 +1,7 @@
+- Meta title: Reductor de presiune apă: când și ce model alegi
+- Meta description: Când îți trebuie un reductor de presiune, cum măsori presiunea și ce alegi: 1/2"–2", PN16/PN25, cu sau fără manometru.
+- Slug: reductor-de-presiune-apa-cand-iti-trebuie-ce-model-alegi
+- Yayın yeri: WordPress (Emmar)
+- Tam metin: calisma/cikti/onaylar/emmar-wordpress-reductor-presiune.json (eylem.metin)
+- Aynı gün Tumblr: câlți + pastă (calisma/cikti/onaylar/emmar-tumblr-calti-pasta-filet.json)
+- Kaynak: katalog-emmar.json (RB-NRP*, manometre, ELT-CNP5, NFG-PSC460); montaj sırası üretici şeması genel bilgisi; EN 1567 standart adı (WebSearch). 5 bar eşiği doğrulanamadı → yazılmadı.

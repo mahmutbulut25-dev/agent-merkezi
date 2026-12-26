@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-26 10:34",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 206,
+  "rapor": "Editörün istediği 4 düzeltmeyi Emmar WordPress yazısına (su basınç düşürücü) yaptım. Yazı onaylar klasöründe aynı adla duruyor.\n\n- Tablo başlığı \"Când îl alegi\" oldu.\n- \"Montajdan sonra ne kontrol edilir\" bölümündeki dilbilgisi hatası giderildi (\"din care reductorul…\").\n- Tablonun son satırı yalnızca \"Reductor de 2\"\" oldu. Tablonun altına \"PN belirtilmeyen modellerde ürün sayfasını kontrol et\" anlamında bir cümle eklendi.\n- \"Unde găsești\" paragrafındaki bozuk ifade \"Mai multe detalii în ghidul nostru din categoria Accesorii instalații\" olarak düzeltildi.\n\nFiyat, mağaza linki ve marka adının yazılışı değişmedi. Diğer dosyalara dokunmadım.",
+  "onaylar": [],
+  "eylemler": [
+    "Emmar · Tumblr · Kenevir lifi ve macunla diş sızdırmazlığı → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/837051018865999872 · Telegram'a duyuruldu https://t.me/emmar_ro/44",
+    "Emmar · WordPress · Su basınç düşürücü ne zaman gerekir → WordPress.com (emmar): yayınlandı https://baiesibucatarie.wordpress.com/2026/12/26/reductor-de-presiune-pentru-apa-cand-iti-trebuie-si-ce-model-alegi-simplu-sau-cu-manometru/ · Telegram'a duyuruldu https://t.me/emmar_ro/45"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
