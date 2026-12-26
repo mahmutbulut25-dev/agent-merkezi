@@ -188,3 +188,4 @@ Blogger pungi 5 kg (98C4n görseli artık kullanıldı), Tumblr pungi cu fereast
 Kalan pastane ürünleri: cutii-macarons-negre hQ5eE, tavite aurii plastifiate H4e4d, tavite cu dungi DtSE6, dantela gB0sG/Ubqlv, cutii patiserie cu toartă h2ABk. 1–7.01 CASEROLE haftası.
 | 2026-12-26 | 🎬 Cauți forme pentru copt și pachet? Forma Copt Aluminiu 813 / 108l AmbalajShop.ro | https://ambalajshop.ro/urun/caserola-din-aluminiu-108l-pentru-productie-horeca-a6Y2K | Shorts videosu (video pin, AI etiketli) | Caserole take-away |
 | 2026-12-26 | 🎬 Cauți forme pentru copt și pachet? Forma Copt Aluminiu 813 / 108l AmbalajShop.ro | https://ambalajshop.ro/urun/caserola-din-aluminiu-108l-pentru-productie-horeca-a6Y2K | Shorts videosu (video pin, AI etiketli) | Take-away |
+| 2026-12-26 | 🎬 Cum pui la pachet fursecurile din vitrină? AmbalajShop.ro | https://ambalajshop.ro/urun/cutie-alba-cu-fereastra-pentru-pachete-premium-cegJk | Shorts videosu (video pin, AI etiketli) | Cofetării |
