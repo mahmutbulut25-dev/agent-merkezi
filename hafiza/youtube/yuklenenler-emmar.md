@@ -141,3 +141,5 @@
 | 2026-12-23 | Unde punem rola de hârtie igienică? \| Suport hartie igienica Germania alb \| Emmar.ro #Shorts | https://emmar.ro/produs/suport-hartie-igienica-germania-alb-5261 |  | https://youtube.com/shorts/2072MFj9ELo |
 | 2026-12-23 | Ai de montat o poartă metalică? \| Balama sudabila 20x85mm \| Emmar.ro #Shorts | https://emmar.ro/produs/balama-sudabila-20x85mm-4281 |  | https://youtube.com/shorts/JkVoxtTA_7w |
 | 2026-12-23 | Montezi o baterie și cauți racorduri? \| Emmar.ro #Shorts | https://emmar.ro/produs/racord-flexibil-monocomanda-din-inox-12-60cm-2bucset-3414 |  | https://youtube.com/shorts/a4FU5uXvIHw |
+| 2026-12-26 | Ai de montat un rezervor WC? \| Rezervor WC Expert+racord flexibil apa \| Emmar.ro #Shorts | https://emmar.ro/produs/rezervor-wc-expertracord-flexibil-apa-7840 |  | FB+IG: ✓ 4959131984373118 |
+| 2026-12-26 | Clientul cere o baterie de duș? \| Baterie dus finisaj CROM \| Emmar.ro #Shorts | https://emmar.ro/produs/baterie-dus-finisaj-crom-4600 |  | FB+IG: ✓ 1678384433288865 |
