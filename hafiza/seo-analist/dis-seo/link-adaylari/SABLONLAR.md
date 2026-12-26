@@ -142,3 +142,18 @@ Genially / Prezi / Piktochart / Simplebooklet / archive.org: 13) bölümündeki 
 Kullan: 3) EN kısa/uzun açıklama (plastech "detailed description" 100–1890 karakter → 3) EN uzun açıklama yeter). Firma türü: "Distributor / Trader / Online shop" (ASLA "Manufacturer").
 Ülke: Romania; vergi no: CUI RO50775666 (0) Sabit bilgiler); şehir Voluntari, Ilfov. Plastech kategori (Start'ta 1 adet): "Products » Packaging » Small packaging » Disposable crockery".
 Plus/Premium paketleri ve plasteurope "premium supplier – link exchange" (sitemize link koymak = canlı siteye dokunmak) SEÇİLMEZ. Logo: sadece KENDİ logomuz. Sertifika/çalışan/ciro alanları DOĞRULANAMADI → boş.
+
+## 16) 3D model, görsel koleksiyon, RO tarif topluluğu, firma yorum ve RFQ platformları — eklendi 26.12.2026
+Kullanan: sketchfab.com, 3dwarehouse.sketchup.com, are.na, tastelist.ro, culinarium.app, verifeedo.ro, e-trust.ro, markonex.ai, findinfood.com, eu-distributors.com,
+smallbusinessineurope.com, fnbdaily.net, director-afaceri.ro, topx.ro.
+- 3D (Sketchfab Basic, 3D Warehouse): sadece sitede satılan ürünlerin BOŞ, logosuz modelleri (baskı alanı boş veya "LOGO"); ölçü sadece ürün sayfasında yazıyorsa.
+  Model adı (RO) örnek: "Cutie pizza din carton – model 3D" (TR: Karton pizza kutusu – 3D model). Açıklama = 5) bio + https://ambalajshop.ro. Ücretli plan/Pro SEÇİLMEZ.
+- are.na: kanal adı "Ambalaje HoReCa – AmbalajShop.ro"; bloklar = 14) Raindrop/Padlet kuralı (kendi rehber sayfalarımız, 5–10 link). Ücretsiz sınır 200 blok.
+- tastelist.ro / culinarium.app: 12) Bucataras kuralı — firma tanıtımı DEĞİL; özgün, pratik tarif/servis ipucu; sadece en sonda tek cümle
+  "Ambalaje pentru cofetării și patiserii: ambalajshop.ro" (TR: Pastane ambalajları: ambalajshop.ro). Ambalaj fotoğrafı BOŞ; başka firma logosu YOK.
+- verifeedo.ro / e-trust.ro: 4) yorum siteleri kuralı — profil açıklaması = 1) kısa açıklama; yorum daveti sadece gerçek müşteriye platformun kendi aracıyla; sahte yorum YOK;
+  yorumlara CEVAP = gerçek kişi teması → Claude yazmaz. e-trust: ücretli plan SEÇİLMEZ, sadece "Revendică gratuit".
+- markonex.ai / findinfood.com / eu-distributors.com: 14) kuralı — profil = 1) veya 3) EN açıklama; firma türü "Distribuitor / Distributor" (ASLA "Producător");
+  RFQ/teklif/mesaj CEVABI = gerçek kişi teması → Claude yazmaz. Markonex Basic dışında plan seçilmez.
+- smallbusinessineurope.com / fnbdaily.net / director-afaceri.ro / topx.ro: 1) firma rehberi şablonu (fnbdaily ve smallbusinessineurope için 3) EN). Kategori: E-Commerce /
+  Packaging / "Tipografii Industriale și Ambalaje". director-afaceri "VIP prin Barter" (link takası = canlı siteye link koymak) SEÇİLMEZ. Telefon zorunluysa ATLA.
