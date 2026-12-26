@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-26 10:04",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 232,
+  "rapor": "Editörün işaretlediği iki taslağı aynı dosya adıyla düzelttim; onay klasöründe duruyorlar.\n\n✅ Blogger (gogoşeri ambalajı): yarım kalan hesap cümlesi tamamlandı. Önce 20 kutu tartılıp ağırlık 20'ye bölünüyor. Sonra 10 kg bu kutu ağırlığına bölünerek setteki yaklaşık kutu sayısı bulunuyor.\n\n✅ Tumblr (dondurma kâsesi): tablodaki \"Nerede deneyebilirsin\" başlığı \"Hangi porsiyon için\" oldu. Tablo altındaki cümle de buna göre güncellendi.\n\nBaşka dosyaya dokunmadım. Komut çalıştırma izni verilmediği için kelime sayısını yeniden ölçemedim. Değişiklik metni kısaltmadı, birkaç kelime uzattı.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Blogger · Gogoșeri için ambalaj seçimi → Blogger (ambalajshop): yayınlandı https://ghidulambalajelor.blogspot.com/2026/12/ce-ambalaje-iti-trebuie-pentru-o.html · Telegram'a duyuruldu https://t.me/ambalajshop_ro/53"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": [
+    "AmbalajShop · Tumblr · Dondurma kâsesi 4, 5, 6 veya 8 oz → patrona sorulmadı, duzeltilecek/ klasörüne kondu"
+  ]
+}
