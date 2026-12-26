@@ -98,3 +98,4 @@
 | 2026-12-26 | Pregătești o petrecere de un an? \| Baloane folie cifra „1”, aurii \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/balon-folie-cifra-1-auriu-70-cm-pachet-12-bucati |  | FB+IG: ✓ 1666425384675491 |
 | 2026-12-26 | Pregătești o petrecere și vrei culoare? \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/confetti-rotunde-pentru-baloane-si-decor-culori-asortate-pachet-12-bucati-12-pungi |  | FB+IG: ✓ 1744871147150749 |
 | 2026-12-26 | Cu ce legi baloanele pentru petrecere? \| Panglică pentru baloane și cadouri \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/panglica-pentru-baloane-si-cadouri-albastru-regal-5-mm-91-m-pachet-6-role |  | FB+IG: ✓ 2018346202905900 |
+| 2026-12-26 | Pregătești o petrecere și vrei culoare? \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/confetti-rotunde-pentru-baloane-si-decor-culori-asortate-pachet-12-bucati-12-pungi |  | https://youtube.com/shorts/T-z5gQs8LKI |
