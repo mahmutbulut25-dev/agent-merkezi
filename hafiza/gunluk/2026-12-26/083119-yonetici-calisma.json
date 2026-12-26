@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-26 08:31",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "brifing",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 30,
+  "rapor": "⚠️ 3 konu var (26.12 Cumartesi). Siteler sağlıklı, onay bekleyen iş yok.\n\n⚠️ Sosyal medya: 25.12'nin 3 taslağı (AmbalajShop, Emmar, FerroShop) onaya da yayına da gitmedi. ChatGPT görsel üretim hakkı dolmuş. Hata kaydına göre hak 27.12 gecesi yenileniyor, bugünkü 08:45 çalışması da büyük olasılıkla görsel üretemez. Agent'ın \"yayınlanacak\" raporu yanlıştı; bu bildirim hatası yönetim sohbetinde düzeltilmeli.\n⚠️ SEO (Semrush, 23→25.12): \"cutii burger\" 2→37, \"cutii pizza\" 29→45; \"ambalaj\" 36→18. Düşüşün nedeni belli değil, sürerse SEO Uzmanı pazartesi ilk sıraya alacak.\n⚠️ Emmar ürün kayıtları: emniyet ventillerinde yanlış basınç, çekvalflerde karışık ölçü var. İkisi de yazılımcı listesinde açık.\n\nDün ve bu sabah:\n• Blog (25.12): 8 yazı yayınlandı.\n• SEO (bugün): 3 Tumblr yazısı yayınlandı, her markaya 1.\n• Rakip Takip (25.12): rapor yerine yalnız \"şimdi yazıyorum\" cümlesi kaydedilmiş; yönetim sohbetinde düzeltilmeli.\n• Video: gece üretimi 03:00'te başlatıldı, sonucu günlükte yok.\n• Site Sağlığı: son 3 kontrol temiz.\n\nBugün: 08:45 sosyal medya • 10:00, 10:30, 11:15, 14:00 blog • 19:30 site kontrolü",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
