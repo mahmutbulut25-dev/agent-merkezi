@@ -19,7 +19,11 @@
 - Hesap açıldı (e-posta matiskutu@gmail.com; şifre ve doğrulama kodunu patron girdi). Profesyonel hesap → İçerik Üretici, kategori "Reels videosu içerik üreticisi".
 - Biyografi (131/150): "Bombăne, dar le rezolvă pe toate! 🔧 Episod nou zilnic. Animație AI. Scrie «DA» și numele tău la comentarii: poate intri în serial!"
   "Yapay zeka tarafından oluşturulan profil" etiketi AÇIK.
-- Oturum: Claude uygulamasının yerleşik tarayıcısında. Yerleşik tarayıcıda dosya yükleme aracı yok ve instagram.com dış kaynaktan fetch'e izin vermiyor (CSP)
+- Oturum (26.12 20:10 güncel): patron @neaursuz'u Chrome'a da ekledi → Chrome Instagram'da hesaplar arası geçiş şifresiz. Profil resmi (kanal/avatar.jpg) yüklendi. Ayrıca yerleşik tarayıcıda da açık.
+- Eski not: oturum Claude uygulamasının yerleşik tarayıcısında. Yerleşik tarayıcıda dosya yükleme aracı yok ve instagram.com dış kaynaktan fetch'e izin vermiyor (CSP)
   → profil resmi ve Reels yüklemesi için hesabın Chrome'a da eklenmesi gerekir (Chrome Instagram → "Geçiş yap" → @neaursuz girişi, patron bir kez).
   Sonra Chrome'da hesaplar arası geçiş şifresiz olur; yükleme mcp__claude-in-chrome__file_upload ile.
 - Instagram'da 3 dk'yı aşan Reels yeni kitleye önerilmez → buraya sadece ≤2:59 bölümler.
+
+- Reels yükleme yöntemi (Chrome): "Gönderi" → input[accept*=video] ; 25 MB dosya URETIM.md BÜYÜK DOSYA YÜKLEME ile (parçala → DataTransfer). Kırp: "Orijinal". Açıklama satır sonu: shift+Return. "AI etiketi ekle" AÇ. Paylaş.
+- Her yeni bölüm (patron onayından sonra) YouTube + TikTok + Instagram @neaursuz.

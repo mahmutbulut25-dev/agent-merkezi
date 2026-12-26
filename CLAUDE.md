@@ -76,6 +76,8 @@ Seviyen istemde yazar. Seviyenin üstünde iş yapmaya çalışma.
   TikTok web'de hesap değiştirme menüsü yok). @neaursuz = Claude uygulamasının YERLEŞİK TARAYICISI (mcp__remote-devices__Claude_Browser__*);
   orada "Google ile devam et" açılır penceresi yalnız patronun kendi tıklamasıyla açılabildiği için ilk girişi patron bir kez yapar, sonra
   oturum kalıcıdır. Nea Ursuz TikTok yüklemesi: önce yerleşik tarayıcıda passport/web/account/info ile kullanıcı adı = neaursuz doğrula.
+  INSTAGRAM @neaursuz (26.12.2026): dizi bölümleri (≤2:59) patron onayından sonra Instagram Reels olarak da paylaşılır (Chrome, hesap geçişi
+  şifresiz; AmbalajShop Instagram'ına ASLA). Yöntem: hafiza/hareketli-video/kanal/BENIOKU.md "INSTAGRAM".
 
 - ALTYAZI EKSİKSİZ (patron, 24.12.2026 22:36: "hepsinde altyazı eksiksiz olması lazım bunuda kayıt et"): yayınlanan HER videoda
   (Nea Ursuz bölümleri, AmbalajShop kurye hikâye videosu, ürün Shorts'ları, inceleme için patrona gönderilen kurgular dahil)
