@@ -14,3 +14,12 @@
   ⚠️ Yeni hesapta gönderi gizliliği varsayılan "Sadece ben" geliyor → yükledikten sonra Gönderiler listesinde "Herkes" yap.
 - Açıklama: Romence özet + "Voi ce ați fi făcut?" + "Animație realizată cu inteligență artificială." + #NeaUrsuz #animatie #umor #romania
 - Yükleme öncesi CLAUDE.md "TIKTOK HESAP KONTROLÜ" kuralı.
+
+## INSTAGRAM @neaursuz (26.12.2026, patron: "hemen aç ve paylaş", "profesyonel hesap yap")
+- Hesap açıldı (e-posta matiskutu@gmail.com; şifre ve doğrulama kodunu patron girdi). Profesyonel hesap → İçerik Üretici, kategori "Reels videosu içerik üreticisi".
+- Biyografi (131/150): "Bombăne, dar le rezolvă pe toate! 🔧 Episod nou zilnic. Animație AI. Scrie «DA» și numele tău la comentarii: poate intri în serial!"
+  "Yapay zeka tarafından oluşturulan profil" etiketi AÇIK.
+- Oturum: Claude uygulamasının yerleşik tarayıcısında. Yerleşik tarayıcıda dosya yükleme aracı yok ve instagram.com dış kaynaktan fetch'e izin vermiyor (CSP)
+  → profil resmi ve Reels yüklemesi için hesabın Chrome'a da eklenmesi gerekir (Chrome Instagram → "Geçiş yap" → @neaursuz girişi, patron bir kez).
+  Sonra Chrome'da hesaplar arası geçiş şifresiz olur; yükleme mcp__claude-in-chrome__file_upload ile.
+- Instagram'da 3 dk'yı aşan Reels yeni kitleye önerilmez → buraya sadece ≤2:59 bölümler.
