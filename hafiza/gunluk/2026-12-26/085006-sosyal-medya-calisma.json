@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-26 08:50",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 49,
+  "rapor": "Bugün cumartesi, yalnız FerroShop için 1 taslak hazırladım. Ürün kontrolü ve görsel denetiminden geçerse 19:30'da Facebook ve Instagram'da yayınlanacak.\n\n🎉 ferroshop: gökkuşağı çizgili masa örtüsü, 12'li paket, 46,99 RON (KDV dahil). Doğum günü/parti masası için, toptan ve perakende mesajıyla.\n\n📌 AmbalajShop ve Emmar hafta sonu paylaşım yapmadığı için onlara taslak hazırlamadım.",
+  "onaylar": [],
+  "eylemler": [
+    "Ferroshop · Gökkuşağı çizgili masa örtüsü, 12'li paket → ferroshop: Facebook ✓ (gönderi 1381610295044464_122122481829541729), Instagram ✓ (gönderi 18122175137140151)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ferroshop]: süre=193sn deneme=2 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
