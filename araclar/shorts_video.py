@@ -219,12 +219,12 @@ def _blok(metin: str, boyut: int, y: int, t0: float, renk=BEYAZ, kutu=None, geni
             for i, sat in enumerate(textwrap.wrap(metin, genislik, break_on_hyphens=False)[:3])]
 
 
-def _altyazi(metin: str, y: int) -> list[Yazi]:
+def _altyazi(metin: str, y: int, kucuk: bool = False) -> list[Yazi]:
     """Seslendirme altyazısı: beyaz yazı, yarı saydam siyah şerit, en fazla 3 satır, sahne başından itibaren görünür."""
     metin = _bolunmez(metin.strip())
     satirlar = textwrap.wrap(metin, 30, break_on_hyphens=False)
-    boyut = 46 if len(satirlar) <= 3 else 40
-    if len(satirlar) > 3:
+    boyut = 40 if kucuk else (46 if len(satirlar) <= 3 else 40)
+    if len(satirlar) > 3 or kucuk:
         satirlar = textwrap.wrap(metin, 36, break_on_hyphens=False)
     return [Yazi(yazi_resmi(sat, boyut, renk=BEYAZ, kutu=(0, 0, 0, 170)), (W // 2, y + i * int(boyut * 1.32)), 0.0)
             for i, sat in enumerate(satirlar[:4])]
@@ -258,21 +258,27 @@ def sahne_hazirla(s: Sahne) -> Sahne:
         s.yazilar += ad
         s.yazilar.append(Yazi(yazi_resmi(s.alt or "ambalajshop.ro", 60, renk=LACIVERT, kutu=SARI + (255,)),
                               (W // 2, 1470 + len(ad) * 75 + 85), 0.7))
-        if s.altyazi:  # logo ile ürün kartı arasındaki boşluk
-            s.yazilar += _altyazi(s.altyazi, 395)
+        if s.altyazi:  # logo ile ürün kartı arasındaki boşluk; kart küçülür ki çakışma olmasın
+            logo_alt = 250 + s.yazilar[0].dizi.shape[0] // 2
+            alt_y = logo_alt + 50
+            s.yazilar += _altyazi(s.altyazi, alt_y, kucuk=True)
+            s.kart = _kart(s.foto, 680, 680)
         return s
     if s.tur == "tam":
         s.zemin = _zemin_tam(s.foto)
         if s.vurgu or s.baslik.endswith("?"):  # kanca: üstte dev, kelime kelime
-            s.yazilar = _satirlar_kelime_kelime(s.baslik, 92, W - 140, 330, 0.02, 0.09, s.vurgu)
+            s.yazilar = _satirlar_kelime_kelime(s.baslik, 92, W - 140, 370, 0.02, 0.09, s.vurgu)
         elif s.baslik:
             s.yazilar = _blok(s.baslik, 68, 230, 0.10, kutu=(16, 28, 48, 190))   # koyu şerit: her zemin üstünde okunur
+        alt_son = 0
         if s.alt:
             kutu = SARI + (255,) if "." in s.alt and " " not in s.alt else (16, 28, 48, 200)
-            s.yazilar += _blok(s.alt, 52, 1250 if s.altyazi else 1420, 0.35,
-                               renk=LACIVERT if kutu[:3] == SARI else BEYAZ, kutu=kutu, genislik=28)
-        if s.altyazi:  # alt güvenli bölge (Shorts arayüzünün üstünde)
-            s.yazilar += _altyazi(s.altyazi, 1400)
+            ab = _blok(s.alt, 52, 1150 if s.altyazi else 1420, 0.35,
+                       renk=LACIVERT if kutu[:3] == SARI else BEYAZ, kutu=kutu, genislik=28)
+            s.yazilar += ab
+            alt_son = max(y.merkez[1] + y.dizi.shape[0] // 2 for y in ab) if ab else 0
+        if s.altyazi:  # alt yazı bloğunun ALTINDA, Shorts arayüzünün üstünde; asla üst üste binmez
+            s.yazilar += _altyazi(s.altyazi, max(1400, alt_son + 60))
         s.yazilar.append(Yazi(yazi_resmi(s.marka_ad, 34, renk=SARI, golge=True), (W // 2, 120), 0.0))
         return s
     if s.tur in ("kanca", "cagri"):
@@ -334,7 +340,7 @@ def kare_ciz(s: Sahne, t: float, t_toplam: float, toplam: float) -> np.ndarray:
     if s.kart is not None:
         giris = _ease_back(t / 0.42)
         olcek = (0.78 + 0.22 * giris) * (1 + 0.025 * t)
-        kart_y = 930 if s.tur == "final" else 960
+        kart_y = (1010 if s.altyazi else 930) if s.tur == "final" else 960
         _yapistir(kare, s.kart, W / 2, kart_y + (1 - min(t / 0.42, 1)) * 120, olcek, min(1.0, t / 0.15))
     for y in s.yazilar:
         dt = t - y.baslangic
