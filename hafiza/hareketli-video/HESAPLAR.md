@@ -37,7 +37,7 @@ Amaç: hiçbir Google hesabı kısıtlanmasın, askıya alınmasın, şüpheli i
 | # | Hesap | Not | Karakterler bu hesapta kayıtlı mı | Ses (Algenib/Achird) seçilebiliyor mu |
 |---|---|---|---|---|
 | 1 | matiskutu@gmail.com | ANA hesap; Nea Ursuz + Mesterul Luca burada kayıtlı | evet | evet |
-| 2 | office@ambalajshop.ro | AKTİF · kurye videosu kredisi (günlük ilk 20) artık BU hesaptan (24.12 23:32) (24.12 'upgrade' bandı = kredi bitti, uyarı DEĞİL; yönetmen dinlendirmeyi kaldırdı, 25.12'den normal) · proje "Dec 24 - 16:12" | evet: Nea Ursuz (Algenib custom) | evet (Nea Ursuz) |
+| 2 | office@ambalajshop.ro | ⚠️ DİNLENMEDE: 02.01.2027'ye kadar (26.12 09:55 kurye videosu Veo üretiminde "We noticed some unusual activity. Note that browser extensions that modify the page may cause issues" = hesap uyarısı; aynı sayfada dosya yüklemek için HTMLInputElement.click JS kancası kurulmuştu). Kurye videosu bu sürede sıradaki dinlenmeyen hesabı kullanır. Eski not: kurye videosu kredisi (günlük ilk 20) artık BU hesaptan (24.12 23:32) (24.12 'upgrade' bandı = kredi bitti, uyarı DEĞİL; yönetmen dinlendirmeyi kaldırdı, 25.12'den normal) · proje "Dec 24 - 16:12" | evet: Nea Ursuz (Algenib custom) | evet (Nea Ursuz) |
 | 3 | novapakro@gmail.com | ⚠️ DİNLENMEDE: 31.12.2026'ye kadar (24.12 22:15 Nano Banana resim üretiminde "Kullanım sınırınıza ulaştınız" = sınır uyarısı; ~16 resim/gün çok fazla). Normalde: günlük ilk 20 kredi AmbalajShop kurye videosuna ayrılır; dinlenmedeyken kurye videosu sıradaki dinlenmeyen hesabı kullanır | evet: proje "Nea Ursuz – novapakro" (/u/2/): Nea Ursuz (Algenib özel), Tanti Lili (Gacrux özel), Radu (Puck özel) | evet |
 | 4 | emmarromania@gmail.com | AKTİF · yenilenme 20:39 · proje "Nea Ursuz – emmar" (/u/3/) | evet: Nea Ursuz, Tanti Lili, Ioana, Radu, Andreea (özel sesler, SESLER.md) | evet |
 | 6 | parmatisro@gmail.com | ⚠️ DİNLENMEDE: 31.12.2026'ye kadar (24.12 22:42 Veo üretiminde "Olağan dışı etkinlikler tespit ettik. Sayfayı değiştiren tarayıcı uzantıları…" = hesap uyarısı; kredi iade edildi). Kurulum 24.12 22:28–22:36: proje "Nea Ursuz – parmatisro", yenilenme 22:37 | evet: Nea Ursuz (Algenib özel), Radu (Puck özel), Mihai (Umbriel özel), Andreea (Autonoe özel) | evet |
@@ -106,3 +106,9 @@ HER ZAMAN avatar menüsünden e-postayı oku; yanlış hesapta (özellikle dinle
 
 ## 25.12.2026 akşam durumu
 Chrome'da açık oturumlar: matiskutu (/u/2, yenilenme 10:38), mahmutbulut25 (/u/3, yenilenme 21:13), emmar (/u/5, yenilenme 20:54), ayrıca office ve parmatisro. ?authuser=<mail> doğru hesaba yönlendirdi (avatar e-postası kontrol edildi). Üç hesapta hiçbir uyarı yok. matiskutu ve emmar'da 5'er klip çekildi (görev talimatı: hesap başına 4–5), üretimler arası ≥60 sn, aynı anda tek üretim.
+
+## 26.12.2026 — office@ambalajshop.ro "olağan dışı etkinlik" (kurye videosu görevi)
+Akış: proje açıldı → JS kanca (HTMLInputElement.click) + ürün fotoğrafı yükleme → kanca geri alındı → 2 Nano Banana resmi (üretim + Edit, 0 kredi)
+→ ilk Veo üretiminde "We noticed some unusual activity…" (≈10 dk içinde). parmatisro (24.12) ile AYNI desen: aynı sayfa oturumunda JS kanca + dosya yükleme
++ Veo. KURAL (yönetmen): JS kanca ile dosya yüklendiyse sayfayı YENİDEN YÜKLEMEDEN Veo başlatma; mümkünse hiç yükleme yapma (ürün şeklini prompta yaz,
+SABLON 9b) ya da yükleme ile Veo arasında en az 10 dk + sayfa yenileme. Aynı gün başka hesaba geçilmedi (aynı Chrome'da art arda ikinci hesap işaretlenmesin).

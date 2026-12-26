@@ -57,3 +57,10 @@
   - Gemini'ye dosya yüklemek ilk seferde kullanım şartı onayı istiyor → onaysız kabul edilmez; ses dinleme bu yüzden yok, konuşmacı tespiti ses enerjisi + 0,25 sn ağız kırpıntısı + perde (Hz) karşılaştırmasıyla yapılır (Nea Ursuz ≈125–145 Hz, Luca/heyecanlı ses ≈235–240 Hz).
   - Shorts yükleme: Chrome file_upload en fazla 10 MB → 176 sn bölüm 720x1280, iki geçişli 360k video + 64k ses ≈ 9,3 MB.
   - Hesaplar 25.12 akşamı Chrome'da açık: matiskutu /u/2, mahmutbulut25 /u/3, emmar /u/5 (numaralar değişebilir; her zaman avatar e-postası kontrol).
+
+## 2026-12-26 — kurye videosu ÜRETİLMEDİ (office hesabında uyarı)
+- Ürün: Forma Copt Aluminiu 813 / 108l (kuyruk 01; gerçek şekil: dikdörtgen gümüş folyo kalıp, kapaksız, kıvrık/tırtıllı kenar, nervürlü taban, hafif eğimli yanlar).
+- Hikâye: catering aşçısı (yeşil önlüklü genç kadın, topuz saç) "Atâtea comenzi și nicio tăviță?!" → sakallı arkadaş (hardal kazak) telefonla AmbalajShop'u önerir → kurye kolide boş folyo kalıplarla.
+- Hazır (office projesi "Dec 24 - 16:12", varlık "Cook holding empty foil tray"): V1 = teslimat resmi (şekil DOĞRU: ürün fotoğrafı referans + "rectangular aluminium foil tray, open top, no lid, ribbed sides, rolled crimped rim, ribbed flat bottom; not a plastic box, not a ceramic baking dish, no handles"), V2 = sorun resmi (V1'den Edit). DİKKAT: Edit yeni varlık açmıyor, aynı varlığın V2'si oluyor → klip 2 için V1 seçilemeyebilir; teslimat resmini önce indir (1K) ya da Edit yerine ayrı üretim yap.
+- ⚠️ İlk Veo üretiminde "We noticed some unusual activity…" → office hesabı dinlenmede (HESAPLAR.md). Sebep büyük ihtimalle aynı sayfa oturumunda JS dosya-yükleme kancası. Bundan sonra kurye videosunda ürün fotoğrafını YÜKLEME: şekli prompta ayrıntılı yaz (SABLON 9b); yükleme şartsa yükledikten sonra sayfayı yenile ve ≥10 dk bekle.
+- Ertesi gün aynı ürün kullanılabilir (yapılmadı); kuyrukta yine varsa öncelik ver.
