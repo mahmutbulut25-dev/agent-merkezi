@@ -157,3 +157,18 @@ smallbusinessineurope.com, fnbdaily.net, director-afaceri.ro, topx.ro.
   RFQ/teklif/mesaj CEVABI = gerçek kişi teması → Claude yazmaz. Markonex Basic dışında plan seçilmez.
 - smallbusinessineurope.com / fnbdaily.net / director-afaceri.ro / topx.ro: 1) firma rehberi şablonu (fnbdaily ve smallbusinessineurope için 3) EN). Kategori: E-Commerce /
   Packaging / "Tipografii Industriale și Ambalaje". director-afaceri "VIP prin Barter" (link takası = canlı siteye link koymak) SEÇİLMEZ. Telefon zorunluysa ATLA.
+
+## 17) Fiyat karşılaştırma feed'i, Türkçe Romanya-Türk firma rehberleri, B2B ilan, GitHub kurum profili — eklendi 27.12.2026
+Kullanan: infocompanies.com, pretai.ro, globaldeal.app, cityindex.ro, turk5.com, b2b.agentieonline.ro, firmeindex.ro, github.com.
+- infocompanies.com / cityindex.ro / firmeindex.ro / globaldeal.app: 1) firma rehberi şablonu (globaldeal için 3) EN). infocompanies kategori: "Alimentatie – Echipamente & Ambalaje".
+  SADECE ücretsiz paket (infocompanies "Free" = insertcfree.php; "Gratuit" yazan Silver butonuna BASMA). cityindex sahiplenme yönetici telefonu isterse ATLA.
+- pretai.ro: başvuru = mevcut ürün feed'i (config/markalar.json → ambalajshop urun_feed) + kısa mesaj; affiliate programına KATILMA (komisyon yasak).
+  Mesaj (RO): Bună ziua, vă rugăm să adăugați magazinul AmbalajShop.ro (ambalaje de unică folosință pentru HoReCa, livrare în toată România) în PrețAI. Feed produse: <urun_feed adresi>. Mulțumim, echipa AmbalajShop.ro.
+  TR: Merhaba, AmbalajShop.ro mağazasını (HoReCa için tek kullanımlık ambalaj, tüm Romanya'ya teslimat) PrețAI'ye eklemenizi rica ederiz. Ürün feed'i: <adres>. Teşekkürler, AmbalajShop.ro ekibi.
+- turk5.com (Türkçe rehber; Romanya'daki Türk firmaları): kategori "Ambalaj / E-ticaret"; şehir Bükreş–Voluntari (Ilfov).
+  Açıklama (TR): AmbalajShop.ro, Romanya'da HoReCa için tek kullanımlık ambalaj satan online mağazadır: pizza ve burger kutuları, karton kahve bardakları, plastik/karton/alüminyum kaplar, ahşap çatal-bıçak, pastane ambalajları, kâğıt poşet ve çantalar, logolu ambalajlar. Tüm Romanya'ya teslimat; hafta içi saat 10:00'a kadar gelen siparişler aynı gün çıkar. NOVAPAK AMBALAJE S.R.L., Voluntari, Ilfov. Site: https://ambalajshop.ro
+  (RO karşılığı = 1) uzun açıklama.) Fotoğraf/logo: sadece KENDİ logomuz; çalışan sayısı, kuruluş yılı DOĞRULANAMADI → boş.
+- b2b.agentieonline.ro: ilan = gerçek bir ürün grubu tanıtımı (ör. "Cutii pizza din carton – livrare în toată România"), metin 2) HoReCa açıklaması; fiyat/stok YAZILMAZ
+  (sitede değişir); iletişim = sadece website. Gelen talep/mesajlara CEVAP = gerçek kişi teması → Claude yazmaz.
+- github.com kurum profili: ad "AmbalajShop.ro", açıklama (RO) = 1) kısa açıklama, URL https://ambalajshop.ro; tek herkese açık depo (ör. "ghid-ambalaje-horeca":
+  kendi rehber metinlerimizin Markdown kopyası). Kod, şifre, jeton, iç dosya YÜKLENMEZ; agent-merkezi deposu ASLA açık yapılmaz.
