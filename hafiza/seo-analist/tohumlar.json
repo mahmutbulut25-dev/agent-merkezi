@@ -1,27 +1,31 @@
 {
   "aciklama": "SEO Uzmanı'nın yarın için önerdiği arama önerisi tohumları. 12.12.2026'dan beri araclar/seo_anahtar.py bu dosyayı OKUYOR: marka listesi en önde taranır (yazıldıktan sonra 3 gün geçerli), 'kullanma' listesi taranmaz. Her gün 'yazildi' tarihini güncelle. 11.12'den beri: emmar = tesisat/hırdavat, ferroshop = parti/doğum günü/hediye (21.12'den beri Noel/yılbaşı YOK).",
-  "tarih_icin": "2026-12-27",
-  "yazildi": "2026-12-26",
+  "tarih_icin": "2026-12-28",
+  "yazildi": "2026-12-27",
   "ambalajshop": [
-    "monoportii tort",
-    "chese prajituri",
-    "cutii fursecuri",
-    "cutii cu fereastra"
+    "caserole negre",
+    "platouri prajituri",
+    "cutii marturii",
+    "caserole compartimentate"
   ],
   "emmar": [
-    "sorb pompa",
-    "filtru apa",
-    "teflon instalatii",
-    "furtun gradina"
+    "furtun aspiratie pompa",
+    "filtru centrala termica",
+    "cartus filtru apa",
+    "flotor rezervor apa"
   ],
   "ferroshop": [
-    "baloane cu suport",
-    "pungi cadou copii",
-    "forma tort",
-    "cutii cadou"
+    "decor tort copii",
+    "baloane animale",
+    "banner aniversare",
+    "pahare petrecere"
   ],
   "kullanma": {
     "ambalajshop": [
+      "monoportii tort",
+      "chese prajituri",
+      "cutii fursecuri",
+      "cutii cu fereastra",
       "cutii bomboane",
       "cutii felie tort",
       "discuri tort",
@@ -68,6 +72,10 @@
       "cutii tort"
     ],
     "emmar": [
+      "sorb pompa",
+      "filtru apa",
+      "teflon instalatii",
+      "furtun gradina",
       "supapa de sens",
       "reductor presiune apa",
       "manometru apa",
@@ -110,6 +118,10 @@
       "teava ppr"
     ],
     "ferroshop": [
+      "baloane cu suport",
+      "pungi cadou copii",
+      "forma tort",
+      "cutii cadou",
       "servetele petrecere",
       "paie hartie",
       "decoratiuni 1 an",
@@ -154,8 +166,8 @@
     ]
   },
   "neden": {
-    "ambalajshop": "PASTANE haftası (25–31.12): felie tort işlendi → monoporții (390/ay), chese, fursecuri, pencereli kutu",
-    "emmar": "26.12 supapă de sens işlendi → aspirație/pompa tarafı (sorb, filtru) + sızdırmazlık + bahçe",
-    "ferroshop": "26.12 1 yaş işlendi → balon seti, çocuk hediye poşeti, kutu, tort kalıbı"
+    "ambalajshop": "27.12 monoporții işlendi → siyah kap (KD 3, 24. sıra), platou prăjituri (590/ay), mărturii (390/ay), CASEROLE haftası hazırlığı (1–7.01)",
+    "emmar": "27.12 sorb işlendi → su filtresi (zirve ocak ve mart), emiş hortumu, depo şamandırası",
+    "ferroshop": "27.12 çocuk poşeti işlendi → çocuk partisi: tort süsü, hayvan balon, afiş, bardak"
   }
 }

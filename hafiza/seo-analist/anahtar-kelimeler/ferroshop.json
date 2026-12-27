@@ -938,8 +938,8 @@
 "pungi cadou copii": {
 "kelime": "pungi cadou copii",
 "ilk": "2026-11-29",
-"son": "2026-12-17",
-"gorulme": 7,
+"son": "2026-12-27",
+"gorulme": 8,
 "niyet": [
 "genel"
 ],
@@ -1070,8 +1070,8 @@
 "pungi cadou pentru copii": {
 "kelime": "pungi cadou pentru copii",
 "ilk": "2026-11-29",
-"son": "2026-12-17",
-"gorulme": 7,
+"son": "2026-12-27",
+"gorulme": 8,
 "niyet": [
 "genel"
 ],
@@ -8610,8 +8610,8 @@
 "forma tort inima": {
 "kelime": "forma tort inima",
 "ilk": "2026-12-25",
-"son": "2026-12-25",
-"gorulme": 1,
+"son": "2026-12-27",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -8665,8 +8665,8 @@
 "forma pentru tort inima": {
 "kelime": "forma pentru tort inima",
 "ilk": "2026-12-25",
-"son": "2026-12-25",
-"gorulme": 1,
+"son": "2026-12-27",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -9068,5 +9068,654 @@
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
+},
+"baloane cu suport": {
+"kelime": "baloane cu suport",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane cu suport jumbo": {
+"kelime": "baloane cu suport jumbo",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"arcada baloane cu suport": {
+"kelime": "arcada baloane cu suport",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane cifre cu suport": {
+"kelime": "baloane cifre cu suport",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"set baloane cu suport": {
+"kelime": "set baloane cu suport",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane suport": {
+"kelime": "baloane suport",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"suport baloane cu heliu": {
+"kelime": "suport baloane cu heliu",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"suport pentru baloane cu heliu": {
+"kelime": "suport pentru baloane cu heliu",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou copii craciun": {
+"kelime": "pungi cadou copii craciun",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou copii gradinita": {
+"kelime": "pungi cadou copii gradinita",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou copii plastic": {
+"kelime": "pungi cadou copii plastic",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou copii ieftine": {
+"kelime": "pungi cadou copii ieftine",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou copii jumbo": {
+"kelime": "pungi cadou copii jumbo",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi cadou copii emag": {
+"kelime": "pungi cadou copii emag",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"set pungi cadou copii": {
+"kelime": "set pungi cadou copii",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pungi mici cadou copii": {
+"kelime": "pungi mici cadou copii",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"forma tort": {
+"kelime": "forma tort",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"forma tort detasabila": {
+"kelime": "forma tort detasabila",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"forma tort pepco": {
+"kelime": "forma tort pepco",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"forma tort detasabila pepco": {
+"kelime": "forma tort detasabila pepco",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"forma tort dreptunghiulara": {
+"kelime": "forma tort dreptunghiulara",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"forma tort 20 cm": {
+"kelime": "forma tort 20 cm",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"forma tort 18 cm": {
+"kelime": "forma tort 18 cm",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"forma tort reglabila": {
+"kelime": "forma tort reglabila",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"forma tort silicon": {
+"kelime": "forma tort silicon",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"forma pentru tort": {
+"kelime": "forma pentru tort",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"forma pentru tort detasabila": {
+"kelime": "forma pentru tort detasabila",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"forma pentru tort inalt": {
+"kelime": "forma pentru tort inalt",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"forma pentru tort pepco": {
+"kelime": "forma pentru tort pepco",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"forma reglabila pentru tort": {
+"kelime": "forma reglabila pentru tort",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"forma silicon pentru tort": {
+"kelime": "forma silicon pentru tort",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"forma rotunda pentru tort": {
+"kelime": "forma rotunda pentru tort",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"forma patrata pentru tort": {
+"kelime": "forma patrata pentru tort",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"forma de copt pentru tort": {
+"kelime": "forma de copt pentru tort",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii cadou craciun": {
+"kelime": "cutii cadou craciun",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii cadou": {
+"kelime": "cutii cadou",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii cadou pepco": {
+"kelime": "cutii cadou pepco",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii cadou jumbo": {
+"kelime": "cutii cadou jumbo",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii cadouri": {
+"kelime": "cutii cadouri",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii cadou craciun jumbo": {
+"kelime": "cutii cadou craciun jumbo",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii cadouri craciun": {
+"kelime": "cutii cadouri craciun",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii cadou personalizate": {
+"kelime": "cutii cadou personalizate",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii cadou copii": {
+"kelime": "cutii cadou copii",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii cadou craciun cu produse": {
+"kelime": "cutii cadou craciun cu produse",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii cadou pret": {
+"kelime": "cutii cadou pret",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii cadou en-gros": {
+"kelime": "cutii cadou en-gros",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii cadou bazarul online": {
+"kelime": "cutii cadou bazarul online",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii cadou ieftine": {
+"kelime": "cutii cadou ieftine",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii cadou craciun ieftine": {
+"kelime": "cutii cadou craciun ieftine",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii cadou pentru craciun": {
+"kelime": "cutii cadou pentru craciun",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii cadou pentru nasi": {
+"kelime": "cutii cadou pentru nasi",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii cadou pentru copii": {
+"kelime": "cutii cadou pentru copii",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii cadou pentru barbati": {
+"kelime": "cutii cadou pentru barbati",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii cadou pentru bijuterii": {
+"kelime": "cutii cadou pentru bijuterii",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii cadou pentru brad": {
+"kelime": "cutii cadou pentru brad",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii cadou pentru bebelusi": {
+"kelime": "cutii cadou pentru bebelusi",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii cadou pentru vin": {
+"kelime": "cutii cadou pentru vin",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii cadou pentru femei": {
+"kelime": "cutii cadou pentru femei",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii pentru cadou": {
+"kelime": "cutii pentru cadou",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
 }
 }

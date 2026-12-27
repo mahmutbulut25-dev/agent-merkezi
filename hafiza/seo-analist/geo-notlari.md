@@ -84,4 +84,7 @@ GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5 ◐ · 6 ◐ (hazırlık) · 
 ## 2026-12-26 — Madde 5/9: 3 rehber (ilk cümle net cevap + tablo + SSS)
 - Karşılanan sorular: "ce felie de tort intră în cutie", "ce rol are supapa de sens", "ce decor pentru 1 an". 6 iç bağ mevcut blog yazılarımıza.
 - AEO 26.12: ambalajshop 59/70, emmar 54/70, ferroshop 58/70 (değişmedi); T18 açık.
+## 2026-12-27 — Madde 5/9: 3 rehber (ilk cümle net cevap + tablo + SSS)
+- Karşılanan sorular: "ce suport pentru monoporții", "sorb simplu sau cu supapă", "câte pungi cadou pentru 20 de copii". 7 iç bağ mevcut blog yazılarımıza.
+- AEO 27.12: ambalajshop 59/70, emmar 54/70, ferroshop 58/70 (değişmedi); T18 açık. Semrush panosu 26.12: AI Visibility 20 (-1), anılma 8 (+1).
 (eski) Sıradaki: madde 6 (SSS sayfası) — onaylanan kategori SSS'lerini tek sayfada toplamak. (kategori rehber + SSS; tort ve personalizate onayları buna da sayılır; sırada Ferroshop "Sisteme fixare").

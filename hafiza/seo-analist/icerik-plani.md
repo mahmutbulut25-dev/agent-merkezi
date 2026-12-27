@@ -177,7 +177,18 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - SSS önerileri: Ce țeavă PPR se folosește la apă caldă? / Țeava PPR cu aluminiu trebuie frezată? / Pot folosi țeavă PPR la calorifere? / Ce diferență este între PPR cu fibră și PPR cu aluminiu? / Ce diametru de țeavă PPR folosesc în apartament? (cevap genel: 20 mm dağıtım, 25 mm ana hat — üretici kaynağıyla teyit edilmezse bu soruyu ÇIKAR)
 - Yayın yeri: dış blog ghid-instalatii.blogspot.com (emmar.ro/blog kurulana kadar). robinet de colț (baiesibucatarie.wordpress.com) yazısıyla seri.
 
-## [ ] Reductor de presiune pentru apă: când îți trebuie și ce model alegi, simplu sau cu manometru? — emmar — 2026-12-26
+## [ ] Caserole negre: cu capac inclus, termosudabile sau compartimentate? — ambalajshop — 2026-12-27 (HIZLI KAZANÇ)
+- Ana kelime / yan kelimeler: caserole negre (30/ay, KD 3 — Semrush 26.12; biz 24., 37., 43. üç ürün sayfasıyla; e-ambalaj 4., snick 5., evamar 17.), caserole negre cu capac, caserole termosudabile (70/ay), caserole compartimentate (260/ay)
+- Okuyucu: paket servis yapan restoran, catering, kantin; siyah kapta kapaklı mı, folyo mühürlü mü, bölmeli mi alacağına karar veriyor.
+- İlk 2 cümle: "Caserolele negre se aleg după închidere: cu capac transparent, dacă ambalezi manual, sau termosudabile, dacă ai mașină de sigilat cu folie. Pentru meniuri cu garnitură iei modelul cu 2 sau 3 compartimente." (TR: Siyah kap kapanışa göre seçilir: elle paketliyorsan şeffaf kapaklı, mühürleme makinen varsa termosudabil; garnitürlü menüde 2–3 bölmeli.)
+- İskelet: H2 Răspunsul scurt · H2 Tabel: model, dimensiuni, închidere, buc/set · H2 Capac sau folie termosudată · H2 Când alegi compartimente · H2 Câte seturi pentru 100 de porții pe zi · H2 Întrebări frecvente
+- Doğrulanmış bilgiler (katalog 27.12): PP negru cu capac transparent 500 cc 173×115×41 ve 650 cc 173×115×53 mm, 50 buc · termosudabile PP 187×137×37/50/65 mm, 528 buc · 187×137×36 mm, 1 veya 2 bölme, 50 buc, capac separat · 227×178 mm, 1/2/3 bölme, 40 veya 50 mm, 50 buc, capac separat · meniu combi 240×210×40 mm, 1/2/3 bölme, şeffaf kapaklı, 100 buc · Euro Box 500–2000 cc, 50 buc, capac separat. Mikrodalga, sıcaklık, "etanș" doğrulanamadı → yazma. Fiyat ve mağaza linki yok; kap BOŞ gösterilir.
+- İç bağ: WP caserole ana rehberi (21.12); Blogger çorba kabı (24.12); sonda düz metin ambalajshop.ro.
+- SSS: Capacul este inclus? · Ce înseamnă termosudabil? · Pot folosi caserola termosudabilă fără mașină? (modeline göre kapak ayrı satılıyorsa evet)
+- Yayın yeri: Blogger (ghidulambalajelor.blogspot.com).
+- Geçen haftanın dersi: yayındaki başlıkları önce tara (PP capac yazısı 25.11+ var: pătrate/dreptunghiulare); burada renk + kapanış açısı.
+
+## [x yayında 26.12 WP: https://baiesibucatarie.wordpress.com/2026/12/26/reductor-de-presiune-pentru-apa-cand-iti-trebuie-si-ce-model-alegi-simplu-sau-cu-manometru/] Reductor de presiune pentru apă: când îți trebuie și ce model alegi, simplu sau cu manometru? — emmar — 2026-12-26
 - Ana kelime / yan kelimeler: reductor presiune apa (hacim ölçülmedi; 13 arama önerisi), reductor presiune apa 1/2, 3/4, 1 tol, reductor de presiune pentru apă, manometru apa
 - Okuyucu: ev sahibi / tesisatçı; şebeke basıncı yüksek, musluk ve boyler ventili damlatıyor.
 - İlk 2 cümle: "Un reductor de presiune îți trebuie când presiunea apei la intrarea în casă este mai mare decât cea admisă de boiler, centrală sau baterii. Măsoară întâi presiunea cu un manometru, apoi alege reductorul după filetul conductei." (TR: Giriş basıncı cihazların izin verdiğinden yüksekse gerekir; önce manometreyle ölç, sonra diş ölçüsüne göre seç.)

@@ -131,6 +131,11 @@ Not: listedeki 1–3 numaralar geçen haftadan devam ediyor çünkü onaylı met
 - 26.12 yeni #75: supapa de sens (emmar) | eMAG, Trendyol, Hornbach | karşılaştırma rehberi görülmedi, 26.12 | klapeli, yaylı ve sorblu modeller | Tumblr (26.12) + zenginleştirme; reductor brief'i | ◐
 - 26.12 yeni #76: decoratiuni 1 an (ferroshop) | yabancı + sponsorlu yazılar, 26.12 | "cifra 1" ürünleri | Tumblr (26.12) + zenginleştirme | ◐
 - 26.12 UYARI: Semrush PT 23→25.12 cutii burger 2→37 (evamar 1., e-ambalaj 3.), cutii pizza 29→45 (evamar 1.). Neden bilinmiyor; sonraki çekimde sürerse pazartesi saldırı listesinin 1. maddesi.
+- 27.12 yeni #77: monoportii tort (ambalajshop, 390/ay) | profipacking 5. (Semrush PT 26.12); diğer rakipler ilk 100'de yok | aramada yalnız yabancı altlık sayfaları, Romen satıcı görülmedi, 27.12 | biz ilk 100'de yok; 6 altlık ölçüsü, 200 buc; niyet karışık (hazır pasta arayan çok) | Tumblr (27.12, ölçü tablosu) + zenginleştirme + T28 | ◐
+- 27.12 yeni #78: caserole negre (ambalajshop, 30/ay, KD 3) | e-ambalaj 4., snick 5., evamar 17. (Semrush 25.12) | SERP bakılmadı | biz 24./37./43. (3 ürün sayfası) → en yakın hızlı kazanç | Blogger brief'i 27.12 + T29 | ◐
+- 27.12 yeni #79: sorb pompa / apa / 1 tol / 2 toli (emmar, 12 öneri) | Dedeman (Gardena 1"), Hornbach supape | seçim rehberi görülmedi, 27.12 | 4 ürün ailesi 3/4–2" | Tumblr (27.12) + zenginleştirme | ◐
+- 27.12 yeni #80: pungi cadou copii / gradinita (ferroshop, 10 öneri) | Action ürün sayfaları, IKEA, eMAG | adet hesabı rehberi görülmedi, 27.12 | 12'li paketler, 5+ ölçü | Tumblr (27.12) + zenginleştirme | ◐
+- 27.12 UYARI TEYİDİ: Semrush PT 26.12'de cutii burger 37 ve cutii pizza 45'te kaldı (25.12 ile aynı) → düşüş ölçüm hatası gibi durmuyor. Aynı gün Organic Research "cutii pizza"yı 10. gösteriyor → iki araç çelişkili, gerçek sıra GSC gelmeden doğrulanamadı. Pazartesi listesinin 1. maddesi.
 
 ## Haftanın saldırı listesi — 21.12–27.12.2026 (en değerli 5) — kazanma yolu = blog ağı + rehber sitesi
 1. cutii pizza 32x32 (GSC 19,1, 361 gösterim) + cutii pizza (31,9, 624) — PIZZA ana rehber WP'de (18.12) → dizine girmesi + destek yazılarından iç bağ. Hedef: 32x32 ilk 10.

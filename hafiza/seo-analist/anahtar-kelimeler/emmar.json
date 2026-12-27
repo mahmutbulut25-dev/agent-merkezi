@@ -14667,5 +14667,1018 @@
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
+},
+"sorb pompa apa": {
+"kelime": "sorb pompa apa",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sorb pompa ulei": {
+"kelime": "sorb pompa ulei",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sorb pompa": {
+"kelime": "sorb pompa",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sorb pompa benzina": {
+"kelime": "sorb pompa benzina",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sorb pompa apa 1 tol": {
+"kelime": "sorb pompa apa 1 tol",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sorb pompa apa 2 toli": {
+"kelime": "sorb pompa apa 2 toli",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sorb pompa apa 3 toli": {
+"kelime": "sorb pompa apa 3 toli",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sorb pompa ulei u445": {
+"kelime": "sorb pompa ulei u445",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sorb pompa ulei u650": {
+"kelime": "sorb pompa ulei u650",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sorb pompa ulei infundat": {
+"kelime": "sorb pompa ulei infundat",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sorb pentru pompa de apa": {
+"kelime": "sorb pentru pompa de apa",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sorb pentru pompa": {
+"kelime": "sorb pentru pompa",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru apa": {
+"kelime": "filtru apa",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"filtru apa potabila": {
+"kelime": "filtru apa potabila",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru apa robinet": {
+"kelime": "filtru apa robinet",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"filtru apa robinet dedeman": {
+"kelime": "filtru apa robinet dedeman",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"filtru apa dedeman": {
+"kelime": "filtru apa dedeman",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"filtru apa philips": {
+"kelime": "filtru apa philips",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru aparat cafea philips": {
+"kelime": "filtru aparat cafea philips",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru apa aquaphor": {
+"kelime": "filtru apa aquaphor",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru apa delonghi": {
+"kelime": "filtru apa delonghi",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru apa chiuveta": {
+"kelime": "filtru apa chiuveta",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru apa pret": {
+"kelime": "filtru apa pret",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"zepter filtru apa pret": {
+"kelime": "zepter filtru apa pret",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru apa kangen pret": {
+"kelime": "filtru apa kangen pret",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru apa nobel pret": {
+"kelime": "filtru apa nobel pret",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru apa dedeman pret": {
+"kelime": "filtru apa dedeman pret",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"filtru de apa pret md": {
+"kelime": "filtru de apa pret md",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"filtru apa amway pret": {
+"kelime": "filtru apa amway pret",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"aquator filtru apa pret": {
+"kelime": "aquator filtru apa pret",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru apa espring pret": {
+"kelime": "filtru apa espring pret",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru apa brita pret": {
+"kelime": "filtru apa brita pret",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru apa grosier": {
+"kelime": "filtru apa grosier",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru apa grosier dedeman": {
+"kelime": "filtru apa grosier dedeman",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cel mai bun filtru apa robinet": {
+"kelime": "cel mai bun filtru apa robinet",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cel mai bun filtru apa robinet dedeman": {
+"kelime": "cel mai bun filtru apa robinet dedeman",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cel mai bun filtru apa potabila": {
+"kelime": "cel mai bun filtru apa potabila",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cel mai bun filtru apa": {
+"kelime": "cel mai bun filtru apa",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cel mai bun filtru apa robinet emag": {
+"kelime": "cel mai bun filtru apa robinet emag",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cel mai bun filtru apa chiuveta": {
+"kelime": "cel mai bun filtru apa chiuveta",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cel mai bun filtru apa robinet forum": {
+"kelime": "cel mai bun filtru apa robinet forum",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cel mai bun filtru de apa potabila forum": {
+"kelime": "cel mai bun filtru de apa potabila forum",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cel mai bun filtru de apa cu osmoza inversa": {
+"kelime": "cel mai bun filtru de apa cu osmoza inversa",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cel mai bun filtru de apa alcalina": {
+"kelime": "cel mai bun filtru de apa alcalina",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru apa pentru centrala termica": {
+"kelime": "filtru apa pentru centrala termica",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru apa pentru calcar": {
+"kelime": "filtru apa pentru calcar",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru apa pentru chiuveta": {
+"kelime": "filtru apa pentru chiuveta",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru apa pentru robinet": {
+"kelime": "filtru apa pentru robinet",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"filtru apa pentru espressor philips": {
+"kelime": "filtru apa pentru espressor philips",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru apa pentru masina de spalat rufe": {
+"kelime": "filtru apa pentru masina de spalat rufe",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru apa pentru nisip": {
+"kelime": "filtru apa pentru nisip",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru apa pentru hidrofor": {
+"kelime": "filtru apa pentru hidrofor",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"filtru apa pentru centrala": {
+"kelime": "filtru apa pentru centrala",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"filtru apa pentru chiuveta multifunctionala": {
+"kelime": "filtru apa pentru chiuveta multifunctionala",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ce filtru de apa imi recomandati": {
+"kelime": "ce filtru de apa imi recomandati",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma",
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru apa bucuresti": {
+"kelime": "filtru apa bucuresti",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"teflon instalatii": {
+"kelime": "teflon instalatii",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"teflon instalatii sanitare": {
+"kelime": "teflon instalatii sanitare",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"fir teflon instalatii": {
+"kelime": "fir teflon instalatii",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"banda teflon instalatii": {
+"kelime": "banda teflon instalatii",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"banda teflon instalatii sanitare": {
+"kelime": "banda teflon instalatii sanitare",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"teflon pentru instalatii": {
+"kelime": "teflon pentru instalatii",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun gradina": {
+"kelime": "furtun gradina",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun gradina dedeman": {
+"kelime": "furtun gradina dedeman",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun gradina leroy merlin": {
+"kelime": "furtun gradina leroy merlin",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun gradina 3 4 dedeman": {
+"kelime": "furtun gradina 3 4 dedeman",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun gradina brico depot": {
+"kelime": "furtun gradina brico depot",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun gradina 1 tol": {
+"kelime": "furtun gradina 1 tol",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun gradina extensibil": {
+"kelime": "furtun gradina extensibil",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun gradina 3/4": {
+"kelime": "furtun gradina 3/4",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun gradina 50 m": {
+"kelime": "furtun gradina 50 m",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun gradina cu tambur": {
+"kelime": "furtun gradina cu tambur",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun gradina pret": {
+"kelime": "furtun gradina pret",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun gradina pret metru": {
+"kelime": "furtun gradina pret metru",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun gradina lidl pret": {
+"kelime": "furtun gradina lidl pret",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun gradina dedeman pret": {
+"kelime": "furtun gradina dedeman pret",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun pentru udat gradina pret dedeman": {
+"kelime": "furtun pentru udat gradina pret dedeman",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun gradina 3 4 pret": {
+"kelime": "furtun gradina 3 4 pret",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun pentru udat gradina pret": {
+"kelime": "furtun pentru udat gradina pret",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pret furtun gradina leroy merlin": {
+"kelime": "pret furtun gradina leroy merlin",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun gradina gros": {
+"kelime": "furtun gradina gros",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cel mai bun furtun gradina": {
+"kelime": "cel mai bun furtun gradina",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun pentru gradina": {
+"kelime": "furtun pentru gradina",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun pentru gradina dedeman": {
+"kelime": "furtun pentru gradina dedeman",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun pentru gradina de udat": {
+"kelime": "furtun pentru grădină de udat",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun pentru gradina ieftin": {
+"kelime": "furtun pentru gradina ieftin",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun pentru gradina 3 4": {
+"kelime": "furtun pentru gradina 3 4",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun pentru gradina 50 m": {
+"kelime": "furtun pentru grădină 50 m",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun pentru gradina 1 2": {
+"kelime": "furtun pentru gradina 1 2",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun pentru gradina md": {
+"kelime": "furtun pentru gradina md",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun pentru gradina de un tol": {
+"kelime": "furtun pentru grădină de un țol",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun de gradina pentru apa": {
+"kelime": "furtun de gradina pentru apa",
+"ilk": "2026-12-27",
+"son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
 }
 }

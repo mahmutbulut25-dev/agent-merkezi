@@ -312,3 +312,15 @@ Kazanmak için: tip + ölçü + montaj yeri tablosu, boyler uyarısı (Tumblr 26
 ## 2026-12-26 — "decorațiuni aniversare 1 an" (ferroshop)
 Görülen: çoğu yabancı fikir yazısı, financiarul.ro ve antena3 sponsorlu yazılar, Sezamo ürünü. Set hesabı veren Romence sayfa görülmedi.
 Kazanmak için: kız/erkek/nötr tablosu + 20 davetli hesabı + güvenlik notu (Tumblr 26.12).
+
+## 2026-12-27 — "suport monoporții tort carton auriu cu mâner" (ambalajshop)
+Görülen: Fransız ve ABD ambalajcıları (meilleurduchef, csj-emballages, imperialdade), ilgisiz Action/eMAG. Romen satıcı görülmedi (arama aracı ABD'den). Semrush PT 26.12 "monoportii tort": profipacking 5., biz yok.
+Kazanmak için: şekil + ölçü + tatlı tabanı tablosu, davetli hesabı (Tumblr 27.12). "chese prăjituri" araması: eMAG, Shein; ecler yazımız zaten var.
+
+## 2026-12-27 — "sorb pompă apă 1 țol cu supapă de sens" (emmar)
+Görülen: Dedeman (Gardena), Hornbach supape, Trendyol, eMAG. Seçim rehberi görülmedi.
+Kazanmak için: tip + ölçü tablosu, montaj adımları, "pompa neden emişi kaybediyor" cevabı (Tumblr 27.12).
+
+## 2026-12-27 — "pungi cadou copii grădiniță zi de naștere" (ferroshop)
+Görülen: neredeyse tamamı Action ürün sayfaları, IKEA, eMAG. "baloane cu suport" araması: Walmart, eMAG, antena3 sponsorlu; konu bizde yayında.
+Kazanmak için: çocuk sayısı → paket tablosu + ölçü → içerik tablosu (Tumblr 27.12).

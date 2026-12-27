@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-27 07:08",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 259,
+  "rapor": "📊 SEO günlük rapor, 27 Aralık: 3 rehber yazısı gönderime hazır, 1 yazı planı Blog Yazarı'na gitti.\n\n⚠️ AmbalajShop'ta \"cutii burger\" 37., \"cutii pizza\" 45. sırada kaldı (Semrush, 26.12). 25 Aralık'ta görülen düşüş sürüyor, nedeni belli değil. Semrush'ın başka bir raporu pizzayı 10. gösteriyor. Elimizdeki Search Console verisi 17 Aralık'tan kaldığı için gerçek sıra doğrulanamadı.\n\n📦 AmbalajShop (195 yeni aramanın 44'ü)\n• \"ambalaj\" 18. sırada, değişmedi. \"cutii tort\" 42'den 43'e indi.\n• Hızlı fırsat: \"caserole negre\" (siyah kap). Rekabeti düşük, 24. sıradayız; ayda 30 arama. Yazı planı hazır.\n• Bugünkü rehber: tek kişilik pasta altlığı seçimi. \"monoportii tort\" ayda 390 kez aranıyor, ilk 100'de yokuz.\n\n🔧 Emmar (92 yeni arama)\n• Bugünkü rehber: su pompası süzgeci (sorb) seçimi ve montajı.\n• Sıradaki konu su filtresi; aramalar ocak ve martta zirve yapıyor.\n\n🎈 FerroShop (59 yeni arama)\n• Bugünkü rehber: anaokulu doğum günü için kaç hediye poşeti, hangi boy.\n\nBugünün 3 işi\n1. Çalıştırıcı: 3 rehberi Tumblr'da yayınlar. Otomatik ön kontrolü çalıştıramadım, kuralları elle karşılaştırdım.\n2. Blog Yazarı: \"caserole negre\" yazısı.\n3. Yazılımcı listesine 2 kayıt: altlık başlıklarındaki yazım hatası ve siyah kapta birbiriyle yarışan 3 ürün sayfası.\n\n🤖 Rehber sitelerin yapay zekâ okunabilirlik puanı aynı: AmbalajShop 59, Emmar 54, FerroShop 58 (70 üzerinden).",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop Tumblr rehberi (PASTANE haftası desteği): monoporsiyon pasta altlıkları, hangi şekil ve ölçü. Hedef kelime: monoportii tort (390/ay, Semrush; biz ilk 100'de yokuz, profipacking 5.). Fiyat ve mağaza linki yok. → Tumblr (ambalajshop): yayınlandı https://sfaturideambalare.tumblr.com/post/837128658594496512 · Telegram'a duyuruldu https://t.me/ambalajshop_ro/55",
+    "Emmar Tumblr rehberi: pompa sorbu (dip klapesi/süzgeç) seçimi. Hedef: sorb pompa apa, 1 tol, 2 toli (bugün 12 öneri). Fiyat ve mağaza linki yok. → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/837128659779371008 · Telegram'a duyuruldu https://t.me/emmar_ro/46",
+    "FerroShop Tumblr rehberi (doğum günü): çocuk partisi/anaokulu için hediye poşeti sayısı ve ölçüsü. Hedef: pungi cadou copii, gradinita, mici (bugün 10 öneri). Fiyat ve mağaza linki yok. → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/837128661059698688 · Telegram'a duyuruldu https://t.me/ferroshop_ro/52"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
