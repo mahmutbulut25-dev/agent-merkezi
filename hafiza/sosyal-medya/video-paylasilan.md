@@ -221,3 +221,4 @@
 | 2026-12-27 | emmar | emmar:https://emmar.ro/produs/temporizator-mecanic-2-ore-8801:2026-12-27 | ✓ 2275980483792082 | ✓ 17914373016436815 |
 | 2026-12-27 | ferroshop | ferroshop:https://ferroshop.ro/urun/punga-cadou-din-hartie-kraft-cu-inscriptia-happy-birthday-baloane-si-tort-nuante-pastel-21-15-8-cm-pachet-12-bucati-4-modele-asortate:2026-12-27 | ✓ 1769462028219823 | ✓ 17962797675324390 |
 | 2026-12-27 | ferroshop | ferroshop:https://ferroshop.ro/urun/tava-ovala-de-copt-otel-neagra-30-215-5-cm-pachet-6-bucati:2026-12-27 | ✓ 1171218325267926 | ✓ 18138568165664188 |
+| 2026-12-27 | ambalajshop | https://youtube.com/shorts/S0TCF6km6SA | ✓ 1535304131888603 | ✓ 17920228983666229 |
