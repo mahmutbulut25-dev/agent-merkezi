@@ -1,0 +1,18 @@
+{
+  "zaman": "2026-12-27 08:31",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "brifing",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 39,
+  "rapor": "⚠️ 2 konu var (27.12 Pazar). Siteler sağlıklı, onay bekleyen iş yok.\n\n⚠️ SEO (Semrush, 26.12): \"cutii burger\" 37., \"cutii pizza\" 45. sırada; düşüş sürüyor, nedeni belli değil. Başka bir Semrush raporu pizzayı 10. gösteriyor, gerçek sıra doğrulanamadı. SEO Uzmanı izleyecek.\n⚠️ Rakip Takip: 25.12 raporu kaydedilmemişti. Yeniden hazırlanması için tetik dosyası yazdım.\n\nDün (26.12):\n• Sosyal Medya: FerroShop masa örtüsü Facebook ve Instagram'da yayında; görsel üretimi yine çalışıyor.\n• Blog: 7 yazı yayında (AmbalajShop 3, Emmar 2, FerroShop 2).\n• Nea Ursuz: Instagram'da paylaşımlar yapıldı. Kayıtta 3:30'luk birleşik video da var; yeni bölümlerde dizi ekibi 3 dk sınırına uymalı.\n• Site Sağlığı: akşam ve bu sabahki kontrol temiz.\n\nBu sabah: SEO 3 Tumblr rehberi yayınladı. Shorts kayıtlarında Emmar ve FerroShop'un 27.12 paylaşımları var, AmbalajShop'unki henüz görünmüyor.\n\nBugün: blog 10:00, 10:30, 11:15, 14:00 • site kontrolü 19:30 • pazar olduğu için sosyal medya paylaşımı yok\nYarın 09:00: haftalık karne",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [
+    "Rakip Takip (rakip-raporu · 25.12 çalışmasında rapor yerine yalnız 'şimdi yazıyorum' cümlesi kaydedilmiş. Raporu yeniden hazırla ve son cevabında raporun tamamını ver.)"
+  ],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
