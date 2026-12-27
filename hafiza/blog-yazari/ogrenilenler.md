@@ -1,4 +1,5 @@
 # Öğrenilenler
+- 27.12.2026 FerroShop (blog-ferroshop): WordPress fundal foto (perdele + ghirlande) + Tumblr lumânare „?”. Bash reddedildi, kelime elle tahmin (~1100 / ~330). Sıradaki uzun yazı Blogger. Adaylar: piñata 11.12'de yazılmış (tekrar yazma), trompete, fagure ghirlandă tek başına (WP ile yakın, dikkat). duzeltilecek/ferroshop-* 'DUZELTILDI', işlem yok.
 - 27.12.2026 Emmar (blog-emmar): Blogger gaz/CO dedektörü + Tumblr butelie de egalizare sunuldu (kelime elle tahmin ~1150 / ~300; Bekçi 900/300 altında sayarsa bölüm ekle). Sıradaki uzun yazı WordPress. Adaylar: freză PPR, lacăt 20–75 mm, vas de expansiune 36 L (yayında benzeri var, dikkat). Resmî IGSU sayfası bulunamadı.
 - 27.12.2026 DÜZELTME TURU 2 (termosigilare): „mașina, rama și caserola au aceeași dimensiune” yanlıştı. Ölçü eşleşmesi sadece rama ↔ kap; makine rameyi kabul etmeli. Uyum cümlesinde her parçanın kuralını ayrı yaz.
 - 27.12.2026 DÜZELTME TURU (AmbalajShop): Tumblr popcorn kutusu, patates kızartması kutusu yazısıyla „aynı konu” sayıldı („Cutii ... ce mărime” kalıbı). Aynı başlık kalıbıyla kutu boyu yazma. Yerine bonetă/șorț yazısı sunuldu (aynı onay dosya adı, kelime elle tahmin ~350).

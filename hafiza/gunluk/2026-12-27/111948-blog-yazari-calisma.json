@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-27 11:19",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 222,
+  "rapor": "✅ Editörün işaret ettiği sorunları iki FerroShop taslağında düzelttim; dosya adları aynı kaldı.\n\n⚠️ Editör notu fotoğraf fonu yazısının ilk maddesinde yarıda kesilmiş geldi. Görünen kısmı düzelttim, varsa sonraki maddeler bana ulaşmadı.\n\n🎂 Tumblr, soru işareti mumu:\n- İmzanın yanına \"Actualizat: 27 decembrie 2026\" eklendi.\n- \"Tort de rezervă\" başlığı \"Vârstă necunoscută\" (yaş bilinmiyor) oldu.\n- Altın mum artık koyu, örneğin çikolatalı, kremada en iyi görünür diyor.\n\n🎉 WordPress, fotoğraf fonu:\n- Giriş düzeltildi: 2 m için 2 perde yeter (uç uca 200 cm, hafif bindirmeyle 190 cm), 3 perde yaklaşık 2,8 m kaplar.\n- Onaydaki Romence özet ve Türkçe çeviri de buna göre güncellendi.",
+  "onaylar": [],
+  "eylemler": [
+    "FerroShop · Tumblr · Pastada soru işareti mumu ne zaman kullanılır → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/837144467712753664 · Telegram'a duyuruldu https://t.me/ferroshop_ro/53",
+    "FerroShop · WordPress · Aniversarede fotoğraf fonu: kaç püsküllü perde, hangi girlant → WordPress.com (ferroshop): yayınlandı https://petreceresidecor.wordpress.com/2026/12/27/fundal-foto-pentru-o-aniversare-acasa-cate-perdele-cu-franjuri-si-ce-ghirlanda-alegi/ · Telegram'a duyuruldu https://t.me/ferroshop_ro/54"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
