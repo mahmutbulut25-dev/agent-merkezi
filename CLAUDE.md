@@ -98,6 +98,12 @@ Seviyen istemde yazar. Seviyenin üstünde iş yapmaya çalışma.
   usta gibi bakar (parça adları doğru), hareketli ve komiktir. İzleyici çekilişi: hafiza/hareketli-video/CEKILIS.md.
   Patronun dizi önerileri yönetmen kararıyla uygulanır (patron: "bunlar benim önerim, yönetmen karar versin").
 
+- VİDEO İŞLERİ AYRI (patron, 27.12.2026: "ayırabilir misin ... karışmasın birbirine"): 3 video işi vardır — Nea Ursuz dizisi,
+  AmbalajShop kurye hikâye videosu, ürün Shorts'ları. Her video görevi önce `hafiza/VIDEO-HARITASI.md`'yi okur: hangi işin hangi
+  kanala, hangi Flow hesabına, hangi saate ve hangi dosya ön ekine (nu- / ks- / sh-) ait olduğu oradadır. Bir iş başka işin Flow
+  hesabını veya kredisini ASLA kullanmaz (kurye: office + parmatisro; Nea Ursuz: matiskutu + emmar + mahmutbulut25). Görev istemi
+  "sıradaki dinlenmeyen hesap" dese bile başka işin hesabına geçilmez; kendi hesapları dinlenmedeyse o gün üretim yapılmaz.
+
 - DİYEZ (HASHTAG) HER PAYLAŞIMDA (patron, 26.12.2026 21:50: "en çok izlenme getirecek diyezleri eklemeyi unutma. bu çok önemli.
   her sosyal medyada bunu yap"): her platformda, her paylaşımda o platformun sınırı içinde en geniş kitleli, konuyla İLGİLİ Romence
   diyezler kullanılır (alakasız popüler diyez = spam, KULLANILMAZ). Sınırlar: Instagram EN FAZLA 5 (Aralık 2025'ten beri sert sınır;

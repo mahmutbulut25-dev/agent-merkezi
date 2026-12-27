@@ -132,3 +132,8 @@ YÖNETMEN KARARI (kesin, 26.12):
 Flow'a dosya yükleme artık sürükle-bırak ile (notlar.md 27.12). Kanca/JS yok. Yine de yüklemeden sonra sayfa yenilenir ve ≥10 dk sonra Veo başlatılır (bugün iki hesapta da uyarı çıkmadı).
 
 - 27.12.2026 13:40: Luca sesi emmar ve mahmutbulut25 projelerinde "Sadachbia özel" yapıldı (karakter sayfası → Kaldır → Ses seçin → Sadachbia → Performansı özelleştirin → Yeni ses kaydet → Karaktere ekle; kredi harcamaz). matiskutu dinlenmeden dönünce (02.01) aynısı yapılacak.
+
+## İŞ AYRIMI (27.12.2026, patron: "karışmasın birbirine") — hafiza/VIDEO-HARITASI.md
+- Nea Ursuz: matiskutu, emmarromania, mahmutbulut25 (yalnız bu iş).
+- Kurye hikâye videosu: office@ambalajshop.ro (ana, 02.01'den), parmatisro (yedek, 31.12'den, günde ≤2 klip) (yalnız bu iş).
+- novapakro: Flow'da KULLANILMAZ. Kendi hesapları dinlenmedeyse o iş o gün üretim yapmaz; diğer işin hesabına geçilmez.
