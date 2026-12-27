@@ -39,7 +39,7 @@ Amaç: hiçbir Google hesabı kısıtlanmasın, askıya alınmasın, şüpheli i
 | 1 | matiskutu@gmail.com | ⚠️ DİNLENMEDE: 02.01.2027'ye kadar (26.12 12:03 Veo K10 üretiminde "Olağan dışı etkinlikler tespit ettik. Sayfayı değiştiren tarayıcı uzantıları…" = hesap uyarısı; kredi iade). ANA hesap; Nea Ursuz + Mesterul Luca burada kayıtlı | evet | evet |
 | 2 | office@ambalajshop.ro | ⚠️ DİNLENMEDE: 02.01.2027'ye kadar (26.12 09:55 kurye videosu Veo üretiminde "We noticed some unusual activity. Note that browser extensions that modify the page may cause issues" = hesap uyarısı; aynı sayfada dosya yüklemek için HTMLInputElement.click JS kancası kurulmuştu). Kurye videosu bu sürede sıradaki dinlenmeyen hesabı kullanır. Eski not: kurye videosu kredisi (günlük ilk 20) artık BU hesaptan (24.12 23:32) (24.12 'upgrade' bandı = kredi bitti, uyarı DEĞİL; yönetmen dinlendirmeyi kaldırdı, 25.12'den normal) · proje "Dec 24 - 16:12" | evet: Nea Ursuz (Algenib custom) | evet (Nea Ursuz) |
 | 3 | novapakro@gmail.com | ⚠️ DİNLENMEDE: 31.12.2026'ye kadar (24.12 22:15 Nano Banana resim üretiminde "Kullanım sınırınıza ulaştınız" = sınır uyarısı; ~16 resim/gün çok fazla). Normalde: günlük ilk 20 kredi AmbalajShop kurye videosuna ayrılır; dinlenmedeyken kurye videosu sıradaki dinlenmeyen hesabı kullanır | evet: proje "Nea Ursuz – novapakro" (/u/2/): Nea Ursuz (Algenib özel), Tanti Lili (Gacrux özel), Radu (Puck özel) | evet |
-| 4 | emmarromania@gmail.com | AKTİF · yenilenme 20:54 · proje "Nea Ursuz – emmar" (/u/5/) | evet: Nea Ursuz, Tanti Lili, Ioana, Radu, Andreea, Mesterul Luca (27.12; ses 27.12 13:40 "Sadachbia özel"e çevrildi) (özel sesler, SESLER.md) | evet |
+| 4 | emmarromania@gmail.com | ⚠️ DİNLENMEDE: 03.01.2027'ye kadar (27.12 22:27 K3 Veo üretiminde "Olağan dışı etkinlikler tespit ettik…"; o gün hesabın 5. klibiydi + aynı gün Flow sayfasında erişilebilirlik okuması [find/get_page_text] yapılmıştı) · eski: yenilenme 20:54 · proje "Nea Ursuz – emmar" (/u/5/) | evet: Nea Ursuz, Tanti Lili, Ioana, Radu, Andreea, Mesterul Luca (27.12; ses 27.12 13:40 "Sadachbia özel"e çevrildi) (özel sesler, SESLER.md) | evet |
 | 6 | parmatisro@gmail.com | ⚠️ DİNLENMEDE: 31.12.2026'ye kadar (24.12 22:42 Veo üretiminde "Olağan dışı etkinlikler tespit ettik. Sayfayı değiştiren tarayıcı uzantıları…" = hesap uyarısı; kredi iade edildi). Kurulum 24.12 22:28–22:36: proje "Nea Ursuz – parmatisro", yenilenme 22:37 | evet: Nea Ursuz (Algenib özel), Radu (Puck özel), Mihai (Umbriel özel), Andreea (Autonoe özel) | evet |
 | 5 | mahmutbulut25@gmail.com | AKTİF · yenilenme 21:13 · proje "Nea Ursuz – mahmutbulut25" (/u/3/) (patron 24.12 19:41 onayı) | evet: Nea Ursuz, Tanti Lili, Radu, Mesterul Luca (27.12; ses 27.12 13:40 "Sadachbia özel"e çevrildi), Domnul Vasile (27.12, Charon özel) | evet |
 
@@ -137,3 +137,10 @@ Flow'a dosya yükleme artık sürükle-bırak ile (notlar.md 27.12). Kanca/JS yo
 - Nea Ursuz: matiskutu, emmarromania, mahmutbulut25 (yalnız bu iş).
 - Kurye hikâye videosu: office@ambalajshop.ro (ana, 02.01'den), parmatisro (yedek, 31.12'den, günde ≤2 klip) (yalnız bu iş).
 - novapakro: Flow'da KULLANILMAZ. Kendi hesapları dinlenmedeyse o iş o gün üretim yapmaz; diğer işin hesabına geçilmez.
+
+## ⚠️ 27.12.2026 22:27 DERSİ — emmar "olağan dışı etkinlik" (4. vaka)
+- emmar o gün 5. klibini üretiyordu (11:30 K3 + akşam K10, K18, K20 + 22:27 K3) → günlük 4 klip sınırı AŞILDI (sabah önceki günün kalan kredisiyle
+  çekilen klip de o günün sayısına girer). Ayrıca aynı gün Flow sayfalarında find / get_page_text (erişilebilirlik ağacı okuma) kullanıldı.
+- KURAL: (1) "günde ≤4 klip" TAKVİM GÜNÜ başına sayılır, hangi krediyle çekildiği fark etmez — kredi-gunlugu'ndan o günün klip sayısını topla.
+  (2) Flow sayfalarında find, get_page_text, read_page da KULLANILMAZ; yalnız ekran görüntüsü + zoom + tıklama/yazma.
+  (3) Uyarı sonrası aynı gün aynı Chrome'da başka Flow hesabına GEÇİLMEZ.

@@ -6,7 +6,7 @@ Her video görevi işe başlamadan ÖNCE bu dosyayı okur. Çelişkide CLAUDE.md
   (Claude yerleşik tarayıcısı) · Instagram @neaursuz (Chrome, hesap geçişi).
 - Üretim: Google Flow / Veo 3.1 Lite. Günde 1 bölüm, 2:50–2:59 tam konu. Kurallar ve dosyalar: hafiza/hareketli-video/.
 - YAYIN: bitmiş bölüm ÖNCE patrona (Türkçe altyazılı inceleme + Romence yayın kopyası); patron onayı olmadan YAYIN YOK.
-- Flow hesapları (yalnız bu iş): matiskutu@gmail.com, emmarromania@gmail.com, mahmutbulut25@gmail.com.
+- Flow hesapları (yalnız bu iş): matiskutu@gmail.com (02.01'e kadar dinlenmede), emmarromania@gmail.com (03.01'e kadar dinlenmede), mahmutbulut25@gmail.com (tek aktif hesap 28.12–01.01).
 - Saatler: hazırlık (resim, 0 kredi) 10:41 · çekim akşam (emmar 20:54, mahmutbulut25 21:13 kredi yenilenmesinden sonra).
 - Dosya ön eki: nu-  (ör. nu-S1B02-k03.mp4, nu-S1B02-final.mp4, nu-S1B02-TR.mp4). Depo: hafiza/hareketli-video/.
 
