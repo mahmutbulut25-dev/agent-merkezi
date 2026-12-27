@@ -70,9 +70,9 @@ K7 · C · ORTA İKİLİ (MS 2-shot) · statik · Sol: NU · Sağ: Vasile · 2. 
 VASILE — "Face un zgomot groaznic!" · NU — "Ooo… sună grav! Ucenicule, la treabă!" (Korkunç bir ses çıkarıyor! — Ooo… kötü sesler geliyor! Çırak, iş başına!)
 Veo: Medium two-shot in the yard, the hatchback behind them. Nea Ursuz on the left, Domnul Vasile on the right holding his folder with both hands, clear space between them. Vasile complains anxiously; Nea Ursuz puts one hand on his chin with theatrical seriousness, then calls toward frame left over his shoulder.
 
-K8 · D · ORTA (MS) · statik · Sağ: Lili kendi kapısında · B-PLOT ARA PLANI · 2. YENİDEN KANCA (~64 sn)
-LILI — "Salata de boeuf… o face vecinul!" (Salata de boeuf'u… komşu yapacak!)
-Veo: Medium shot on the fourth-floor landing at midday: Tanti Lili (thin round glasses) stands in her own half-open green door on the RIGHT, one hand resting flat and still on the door edge, looks toward the closed green door on the LEFT and says it with a sly, playful smile.
+K8 · C→A (kapı ağzı, içeriden dışarı) · ORTA İKİLİ (MS 2-shot) · statik · Sol: NU (kahve SAĞ elinde) · Sağ: Vasile · arkada Luca arabayı yavaşça içeri sürer (sessiz) · GÜLME · 2. YENİDEN KANCA (~64 sn)
+VASILE — "E pe mâini bune?" · NU (göğsüne vurarak) — "Pe cele mai bune!" (Emin ellerde mi? — En iyilerinde!)
+Veo: Medium two-shot just inside the open garage door, camera inside looking out to the snowy yard. Nea Ursuz on the LEFT holding his small plain white coffee cup in his right hand, Domnul Vasile on the RIGHT holding his plain brown folder with both hands. Behind them, through the door, Luca slowly drives the same faded light-blue unbranded hatchback toward the workshop (car moves slowly and straight, no logos, plate unreadable). Vasile asks nervously; Nea Ursuz proudly taps his own chest once with his free hand and answers. Only Vasile and Nea Ursuz speak; Luca keeps his mouth closed. No falling snow under the roof.
 
 K9 · A · ORTA-GENİŞ (MWS) · yavaş takip (dolly) · USTALIK 1 — Nea Ursuz gerçekten inceler
 NU — "Toba… e întreagă." (Egzoz susturucusu… sağlam.)
@@ -127,16 +127,16 @@ NU — "Sfatul zilei: zgomot ciudat? Du mașina la mecanic!" · NU (göz kırpar
 Kurgu altyazısı = söz BİREBİR; 📒 kartı: "📒 Sfatul lui Nea Ursuz: zgomot ciudat? Du mașina la mecanic."
 Veo: Close-up of Nea Ursuz in the workshop at dusk, warm lamp light, his small worn notebook held still at chest height with its cover toward the camera (pages never visible). He says the advice, then lifts his eyes to the camera and gives a slow, cheeky wink. No writing motion; notebook keeps the same shape.
 
-K22 · D (akşam) · ORTA İKİLİ (MS 2-shot) → NU'ya yavaş dolly-in · Sol: NU · Sağ: Lili · YARININ KANCASI
-LILI — "Vecine, tu aduci salata de boeuf!" · NU — "Eu?! Salată?!" (Komşu, salata de boeuf'u sen getiriyorsun! — Ben mi?! Salata mı?!)
-Veo: Medium two-shot on the fourth-floor landing in the evening: Nea Ursuz on the LEFT at his green door, without his work apron, tired after work; Tanti Lili (thin round glasses) on the RIGHT at her own green door, announcing cheerfully. The camera slowly dollies in toward Nea Ursuz; his face freezes in comic horror, eyebrows high. The last two seconds hold on his face.
+K22 · C (akşam, avlu, sarı lamba ışığı) · ORTA İKİLİ (MS 2-shot) → NU'ya yavaş dolly-in · Sol: NU (önlüksüz, paltolu) · Sağ: Nea Costel (beyaz aşçı ceketi, tahta kepçe) · arkada Luca kepengi indirir (sessiz) · SICAK KAPANIŞ + GÜLME
+COSTEL — "Primul client al ucenicului? Asta se sărbătorește!" · NU — "Măi să fie… bine, dar plătește ucenicul!" (Çırağın ilk müşterisi mi? Bu kutlanır! — Vay be… peki, ama hesabı çırak öder!)
+Veo: Medium two-shot in the snowy concrete yard in front of the workshop in the evening, warm yellow light from a lamp above the door, snow lying still on the ground (nothing falling). Nea Ursuz on the LEFT in his winter coat and flat cap, Nea Costel on the RIGHT in his white cook's jacket holding a wooden ladle, inviting cheerfully. Behind them Luca slowly pulls down the grey roll-up door. The camera slowly dollies in toward Nea Ursuz; he sighs, his moustache twitches into a reluctant smile and he answers with a cheeky glance toward Luca. Only Costel and Nea Ursuz speak; Luca keeps his mouth closed.
 
 Dizi kartı (3 sn): "Nea Ursuz · Episodul următor: Mașina de familie"
 
 ## HESAP/SES PLANI (yönetmen 2. tur)
 matiskutu (Luca + Vasile kaydı burada): K2, K3, K6, K7, K10, K11, K13, K14, K16, K18, K20 (11 klip → günde ≤4).
 Yalnız Nea Ursuz konuşan: K1, K4, K12, K15, K19, K21 → Nea Ursuz kayıtlı herhangi bir hesap (emmar, mahmutbulut25, office).
-Lili: K8, K22 → emmar / mahmutbulut25. Sessiz ara planlar: K5, K9, K17 → herhangi bir hesap.
+K8 (NU + Vasile) → mahmutbulut25 (Vasile orada kayıtlı) · K22 (NU + Costel) → emmar (komşular kurulumu orada). Sessiz ara planlar: K5, K9, K17 → herhangi bir hesap.
 Hızlandırma: emmar/mahmutbulut25'e Luca (luca.png + Achird) karakteri eklenirse matiskutu darboğazı kalkar (HESAPLAR kurulum adımı; o hesabın günlük sınırları içinde).
 
 
@@ -169,3 +169,13 @@ Hızlandırma: emmar/mahmutbulut25'e Luca (luca.png + Achird) karakteri eklenirs
 ## ÇEKİLİŞ (patron 26.12 00:55) — bu bölümden itibaren
 - Kapanış: hafiza/hareketli-video/CEKILIS.md "KAPANIŞ ÇEKİLİŞ KLİBİ" (yoksa önce onu üret, 1 klip; olmazsa standart kapanis-cta.mp4).
 - YouTube/TikTok açıklamasının sonuna CEKILIS.md'deki RO kural metni eklenir.
+
+## v5 YÖNETMEN KARARI (27.12.2026 13:30 — patron: "konu bütünlüğü olsun. saçma bir şekilde konudan konuya atlama, yönetmen olarak konu bütünlüğüne bak. ve bir hikaye olsun")
+- Lili / salata de boeuf B-plotu (eski K8 ve K22, blok sahanlığı "D") bu bölümden ÇIKARILDI: bölümün ortasında servisten bloğa atlamak
+  hikâyeyi böldü. Salata konusu S1B03 "Mașina de familie"nin kendi B-plotu olarak orada baştan kurulur.
+- Bölüm artık TEK OLAY, TEK MEKÂN (servis + önündeki avlu), TEK GÜN: sabah çırak gelir → bozuk araba → usta abartır, işi çırağa verir →
+  çırak poşeti bulur → para alınmaz → komşular takılır → "servise hoş geldin" → akşam tüyo → Costel kutlamaya çağırır.
+- Yeni K8: kapı ağzında Vasile "Emin ellerde mi?" — NU "En iyilerinde!" (K9'da kendisi incelemeye koşar, K11'de çırak bulur: ironi).
+- Yeni K22: akşam avluda Nea Costel "Çırağın ilk müşterisi mi? Bu kutlanır!" — NU "Vay be… peki, ama hesabı çırak öder!"
+  (K1'in "Măi să fie" sözüyle döngü kapanır; sabit komşu kapanışta da var.) Kanca: dizi kartı "Episodul următor: Mașina de familie".
+- Mekân kuralı istisnası: 5C 6C 7C 8C(kapı ağzı) art arda — konu bütünlüğü çeşitlilikten önce (yönetmen).
