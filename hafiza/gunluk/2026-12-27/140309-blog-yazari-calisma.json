@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-27 14:03",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop-2",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 132,
+  "rapor": "✅ Editörün işaret ettiği cümle \"Siyah yemek kapları\" WordPress taslağında düzeltildi.\n\n• Tablodan önceki cümleden \"polipropilen (PP)\" ifadesi çıkarıldı. \"Termosudabilă adâncă\" (derin, folyoyla kapanan) modelin katalog açıklamasında malzeme yazmıyor.\n• Romence yeni cümle: \"Tabelul de mai jos adună caserolele negre pentru mâncare, cu datele din fișele de produs.\"\n• Türkçesi: \"Aşağıdaki tablo, ürün sayfalarındaki bilgilerle siyah yemek kaplarını bir araya getiriyor.\"\n• Metnin kalanına ve diğer dosyalara dokunulmadı; dosya aynı adla onay klasöründe.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · WordPress · Siyah yemek kapları: kapaklı mı, folyoyla kapanan mı, bölmeli mi? → WordPress.com (ambalajshop): yayınlandı https://horecalazi.wordpress.com/2026/12/27/caserole-negre-pentru-livrare-cu-capac-termosudabile-sau-compartimentate/ · Telegram'a duyuruldu https://t.me/ambalajshop_ro/57"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
