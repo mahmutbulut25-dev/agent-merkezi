@@ -69,6 +69,20 @@ K18 (emmar, kare "Two men in workshop" = k18e): K18 promptu (yukarıda).
 K20 (emmar, kare "Modify character appearance in s…" = k20b): ÖN + "Medium two-shot in the garage doorway in soft late-afternoon light, exactly as the start frame, static camera. Nea Ursuz on the LEFT breaks into a proud warm smile, raises his LEFT hand up and rests it briefly and gently on top of Luca's right shoulder, on the overalls strap (the hand stays on top of the fabric, no clipping), then lowers it, and says warmly in Romanian: "Bine ai venit la service, ucenicule!" Luca on the RIGHT beams with happiness and keeps his mouth closed; only Nea Ursuz speaks, nobody else talks. No snow or particles under the roof, snow only outside." + SON.
 K14 (mahmutbulut25, @Domnul Vasile + @Mesterul Luca, kare "Luca and Vasile in workshop"): ÖN + "Medium two-shot in the open garage doorway, exactly as the start frame, static camera. Domnul Vasile on the RIGHT keeps holding his folder still against his chest with both hands and asks hopefully in Romanian: "Deci… nu-i grav?!" Then he keeps his mouth closed, his worried face turning into relief. Luca on the LEFT answers with a warm, honest smile in Romanian: "Deloc! Costă cât o cafea." Vasile speaks first, then Luca; each keeps his mouth closed while the other speaks; nobody else talks. No handshake. No snow or particles under the roof; snow only outside in the yard. Nobody else is in the frame." + SON.
 
+### AKŞAM EKİ (patron 27.12 13:35: "tamam bitir 3 dk keyifle izlenecek tam konu olsun") — Luca SESİ YENİ: "Sadachbia özel" (iki hesapta da ayarlı)
+- emmar 4. klip: K3 YENİDEN (kare "k03e" emmar'da hazır; @Nea Ursuz + @Mesterul Luca; NU — "Aici nu facem pizza!" · LUCA — "Dar motorul e ca un cuptor!"). Eski nu-S1B02-k03.mp4 eski sesle → KULLANILMAZ.
+- mahmutbulut25 (K14'ten sonra): K6 YENİDEN (kare "Man holding folder in yard"; promptun sonuna "Nobody else is in the frame, the frame edges stay empty.") ve
+  K11 YENİDEN (Mac ~/Downloads/nu-S1B02-kare-k11.jpg sürükle-bırakla yükle, ≥10 dk sonra Veo; @Mesterul Luca; LUCA — "Unchiule… e o pungă!"). Hesap başına ≤4 klip.
+- Bu akşam toplam 7 klip (emmar K10 K18 K20 K3 · mahmutbulut25 K14 K6 K11). Resim üretimi bu akşam YOK (iki hesapta da bugünkü 6/6 kullanıldı).
+
+## 28.12 TAM PLAN (bölümü bitirme) — SENARYO v5 (Lili YOK)
+SABAH (10:41 günlük görev, HAZIRLIK, 0 kredi — resim ≤6/hesap):
+- emmar: Nea Costel, Sandu, Doamna Elena karakterleri (resim 3 + sesler KARAKTER-PROMPTLARI "SANAYİ KOMŞULARI") + kareler K5 (geniş avlu, 3 komşu kapılarında) + K22 (v5: akşam avlu, NU paltolu + Costel) + K2 (Luca karlı sokakta) = 6 resim. K17 ayrı kare İSTEMEZ: K5 karesiyle başlar (aynı avlu, süreklilik).
+- mahmutbulut25: kareler K7, K13, K16 (aşağıdaki ret notlarına göre) + K8 (v5: kapı ağzı, NU solda kahveli, Vasile sağda, arkada Luca arabayı içeri sürer) = 4 resim (+2 yedek).
+AKŞAM (krediler emmar 20:54, mahmutbulut25 21:13): emmar K2, K5, K17, K22 · mahmutbulut25 K7, K8, K13, K16 → 22/22.
+SONRA AYNI GECE: kurgu (KART_SURE=4.6, --dizi-kart "Episodul următor:|Mașina de familie", --kapanis-klip kanal/kapanis-cta.mp4, ≤179 sn, sıra SENARYO v5) +
+bağımsız KALİTE ŞEFİ → Mac ~/Downloads/nu-S1B02-final.mp4 (Romence altyazı) + nu-S1B02-TR.mp4 (Türkçe altyazı) → patrona gönder, ONAYSIZ YAYIN YOK.
+
 ## 28.12 YENİDEN ÜRETİLECEK KARELER (yönetmen ret notları)
 K7 (mahmutbulut25): NU kıyafeti K16/K18'deki gibi ÖRGÜ yelek, defter yok; sağ el çenede, sol kol gevşek; Vasile ve arka plan "Two men standing in yard" ile aynı.
 K13 (mahmutbulut25): araba yandan/arka 3/4, ızgara ve plaka KADRAJ DIŞI, k10e'deki aynı araba (yuvarlak farlı); poşet K11'deki gibi küçük, buruşuk, yarı saydam, BOŞ, sağ elde tek sapından sarkar.
