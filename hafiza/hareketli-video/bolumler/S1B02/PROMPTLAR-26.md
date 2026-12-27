@@ -57,3 +57,22 @@ RIGHT answers with an innocent hopeful smile in Romanian: "Dar motorul e ca un c
 - Fener Luca'nın sağ elinde (K10, K11).
 - K03 ve K18 aynı açı (kapı tarafı, lift görünmüyor); K10–K13 lift tarafı. K17'de araba gider → K18'de liftte araba yok = tutarlı.
 - K03 soba üstündeki dökme harfler rötuşla silindi; o mekânda yeniden üretilen her karede sobaya "plain cast iron, no lettering" yaz, yakınlaştırıp bak.
+
+## 27.12 ÇALIŞMASI (sabah)
+Kurulum: mahmutbulut25 → Mesterul Luca (Achird özel) + Domnul Vasile (Charon özel); emmar → Mesterul Luca (Achird özel). Luca resmi = karakterler/luca-servis-sayfa.png.
+Klipler: K6 (mahmutbulut25, @Domnul Vasile, kare "Man holding folder in yard") → ⚠️ kenarda yabancı kişi, 28.12 yeniden: aynı prompt + "Nobody else is in the frame, no other people or body parts at the edges of the frame."
+K3 (emmar, @Nea Ursuz + @Mesterul Luca, kare k03e) ✅ — K03 promptu (yukarıda) aynen + başta "[NU] and [Luca] are the two men in the start frame (Nea Ursuz on the LEFT, Luca on the RIGHT)."
+
+## AKŞAM PLANI (27.12 ~21:20) — promptlar hazır
+K10 (emmar, kare "Characters inspecting car in wor…" = k10e): K10 promptu (yukarıda) + "The small notebook in his apron pocket stays plain, no lettering." Sonra x260,y840,w64,h60 bölgesini kare kare kontrol et.
+K18 (emmar, kare "Two men in workshop" = k18e): K18 promptu (yukarıda).
+K20 (emmar, kare "Modify character appearance in s…" = k20b): ÖN + "Medium two-shot in the garage doorway in soft late-afternoon light, exactly as the start frame, static camera. Nea Ursuz on the LEFT breaks into a proud warm smile, raises his LEFT hand up and rests it briefly and gently on top of Luca's right shoulder, on the overalls strap (the hand stays on top of the fabric, no clipping), then lowers it, and says warmly in Romanian: "Bine ai venit la service, ucenicule!" Luca on the RIGHT beams with happiness and keeps his mouth closed; only Nea Ursuz speaks, nobody else talks. No snow or particles under the roof, snow only outside." + SON.
+K14 (mahmutbulut25, @Domnul Vasile + @Mesterul Luca, kare "Luca and Vasile in workshop"): ÖN + "Medium two-shot in the open garage doorway, exactly as the start frame, static camera. Domnul Vasile on the RIGHT keeps holding his folder still against his chest with both hands and asks hopefully in Romanian: "Deci… nu-i grav?!" Then he keeps his mouth closed, his worried face turning into relief. Luca on the LEFT answers with a warm, honest smile in Romanian: "Deloc! Costă cât o cafea." Vasile speaks first, then Luca; each keeps his mouth closed while the other speaks; nobody else talks. No handshake. No snow or particles under the roof; snow only outside in the yard. Nobody else is in the frame." + SON.
+
+## 28.12 YENİDEN ÜRETİLECEK KARELER (yönetmen ret notları)
+K7 (mahmutbulut25): NU kıyafeti K16/K18'deki gibi ÖRGÜ yelek, defter yok; sağ el çenede, sol kol gevşek; Vasile ve arka plan "Two men standing in yard" ile aynı.
+K13 (mahmutbulut25): araba yandan/arka 3/4, ızgara ve plaka KADRAJ DIŞI, k10e'deki aynı araba (yuvarlak farlı); poşet K11'deki gibi küçük, buruşuk, yarı saydam, BOŞ, sağ elde tek sapından sarkar.
+K16 (mahmutbulut25): başta NU'nun elleri iki yanda, ağzı kapalı, sıcak gülümseme; Veo'da Vasile sorduktan sonra NU avucunu Vasile'ye dönük, parmaklar yukarı ("gerek yok") kaldırır, başını sallar.
+K2 (emmar): Luca CEKETSİZ (mavi tulum + bej tişört + bere), gri sıvalı alçak atölyeler + kepenkler (tuğla/direk YOK), Luca kadraj yüksekliğinin ~%50'si, park etmiş araba yok.
+K5, K17 (emmar): önce komşular (Costel, Sandu, Elena) karakter resimleri + sesleri (KARAKTER-PROMPTLARI "SANAYİ KOMŞULARI").
+K8, K22 (emmar): Lili v2 (gerçekçi) + 4. kat sahanlığı; emmar'da S1B01'den "Woman standing in apar…" sahanlık karesi var (v1 çizgi film Lili — stil v2 ile karar yönetmenin).

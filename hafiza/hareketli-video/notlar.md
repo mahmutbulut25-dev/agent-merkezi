@@ -8,3 +8,12 @@
 - Veo, elde tutulan nesneyi klibin sonunda ÇOĞALTABİLİYOR (k11 7,5 sn'de ikinci fener) → son 1 sn'ye mutlaka bak, gerekirse kurguda kes.
 - Bu ortamda konuşmayı yazıya döken araç yok (Hugging Face model indirme engelli) → söz kontrolü silencedetect + ağız açıklığı kareleriyle yapılır.
 - ⚠️ "Olağan dışı etkinlik": JS kanca + yükleme yapılan sayfa oturumunda Veo başlatma; aynı Chrome'da iki Flow görevi aynı anda çalışmasın (HESAPLAR.md 26.12 dersi).
+
+## 27.12.2026
+- ✅ JS'SİZ DOSYA YÜKLEME BULUNDU: Flow sayfasında javascript_tool hiç kullanılmadan, yüklenecek resim ayrı bir sekmede (claude.ai artifact sayfası "Referans resmi", hash ile resim seçilir, iframe tam ekran yapılır) gösterilir → computer screenshot → mcp__claude-in-chrome__upload_image ile Flow kitaplık ızgarasına (Tüm medya görünümü, ~800,220) SÜRÜKLE-BIRAK. Flow bunu normal yükleme gibi alır. Karakter sayfasında bırakma ÇALIŞMAZ; önce kitaplığa bırak, sonra karakterde "Projeden ekle".
+  Sınır: yüklenen resim ekran görüntüsü boyutunda (dikey kare ≈394x700) → doğrudan başlangıç karesi YAPILMAZ (bulanık); sadece referans olarak kullanılır, karenin kendisi o hesabın Nano Banana'sıyla "Recreate the first reference image…" diye yeniden üretilir (k03e, k18e, k10e onaylı karelere çok yakın çıktı).
+- Luca karakter resmi = 3'lü sayfa (karakterler/luca-servis-sayfa.png: boy + 2 yüz) → tutarlılık iyi.
+- Flow prompt kutusunda "@" yazınca içerik öğesi menüsü açılır; karakter seçilince çip metnin içine girer ("[Nea Ursuz] and [Mesterul Luca] are the two men…").
+- Nano Banana avlu/arka plan karelerinde kendiliğinden okunur plaka ve araba rozeti üretiyor (k13 "G 87822") → arabayı yandan/arkadan çek, ızgara ve plaka kadraj dışı.
+- Veo kadraj kenarına yabancı kişi sokabiliyor (k06: solda gri saçlı biri) → promptta "Nobody else is in the frame, no other people at the edges".
+- Kişi başı resim sınırı (6) çabuk doluyor: hazırlık günü karakter + 5 kare = 6. Ret çıkan kareler ertesi güne kalır.
