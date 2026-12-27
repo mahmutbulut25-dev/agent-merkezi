@@ -217,3 +217,5 @@
 | 2026-12-26 | ferroshop | ferroshop:https://ferroshop.ro/urun/panglica-pentru-baloane-si-cadouri-albastru-regal-5-mm-91-m-pachet-6-role:2026-12-26 | ✓ 2018346202905900 | ✓ 18025063682736314 |
 | 2026-12-26 | ambalajshop | https://youtube.com/shorts/KRdRyDIBK10 | ✓ 4734616783453255 | ✓ 18086460422559627 |
 | 2026-12-26 | ambalajshop | https://youtube.com/shorts/sfmGw20TtQE | ✓ 1753099822846507 | ✓ 18425794519093613 |
+| 2026-12-27 | emmar | emmar:https://emmar.ro/produs/vas-expansiune-orizontal-150l-3097:2026-12-27 | ✓ 1906487440375645 | ✓ 18143054389643515 |
+| 2026-12-27 | emmar | emmar:https://emmar.ro/produs/temporizator-mecanic-2-ore-8801:2026-12-27 | ✓ 2275980483792082 | ✓ 17914373016436815 |

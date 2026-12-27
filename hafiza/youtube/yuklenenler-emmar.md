@@ -143,3 +143,5 @@
 | 2026-12-23 | Montezi o baterie și cauți racorduri? \| Emmar.ro #Shorts | https://emmar.ro/produs/racord-flexibil-monocomanda-din-inox-12-60cm-2bucset-3414 |  | https://youtube.com/shorts/a4FU5uXvIHw |
 | 2026-12-26 | Ai de montat un rezervor WC? \| Rezervor WC Expert+racord flexibil apa \| Emmar.ro #Shorts | https://emmar.ro/produs/rezervor-wc-expertracord-flexibil-apa-7840 |  | FB+IG: ✓ 4959131984373118 |
 | 2026-12-26 | Clientul cere o baterie de duș? \| Baterie dus finisaj CROM \| Emmar.ro #Shorts | https://emmar.ro/produs/baterie-dus-finisaj-crom-4600 |  | FB+IG: ✓ 1678384433288865 |
+| 2026-12-27 | Client cu hidrofor? Ce vas recomanzi? \| Vas expansiune orizontal 150L \| Emmar.ro #Shorts | https://emmar.ro/produs/vas-expansiune-orizontal-150l-3097 |  | FB+IG: ✓ 1906487440375645 |
+| 2026-12-27 | Uzi grădina și stai cu ceasul? \| Temporizator mecanic 2 ore \| Emmar.ro #Shorts | https://emmar.ro/produs/temporizator-mecanic-2-ore-8801 |  | FB+IG: ✓ 2275980483792082 |
