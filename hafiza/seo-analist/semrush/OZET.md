@@ -113,3 +113,18 @@ ferroshop.ro 11 kelime, trafik ~4, bağlantı yok (yeni site).
   profipacking "platouri prajituri" (590/ay) ürün sayfasında 1. sırayı kaybetti → kategori 12. (fırsat: bizde platou kategorisi varsa).
 - Backlink: bize 125 alan (değişmedi), yeni = aynı 4 .shop spam + shaormap.ro, kayıp 0. e-ambalaj 397 / profipacking 522 değişmedi; evamar 454 (yeni a1.ro 60, manager.ro 45, actualitati-* ağı binlerce link);
   sanito 958 (-2; depozitalimente.ro onu bıraktı — bize bağlı olan alan). Aynı .shop spam ağı 5 siteye de bağlanıyor.
+
+### 27.12.2026 (Semrush; Position Tracking canlı 26.12 → 27.12)
+- Hedef kelimeler — biz | e-ambalaj (PT 26→27): ambalaj 18→9 (!) | 1 · cutii pizza 45→46 | 23→24 · cutii tort 43 | 25 · cutie tort 39→40 | 33→34 · cutii pentru tort 46→45 | 27→26 ·
+  pungi hartie yok | 22 · pungi de hartie yok | 1 · caserole unica folosinta yok | 1 · tavite cozonac yok | yok (profipacking 11→12, evamar 21→yok) · bete frigarui yok | 21 ·
+  boluri supa yok | 7 · platou cu capac yok | 1→2 · pahare bere yok | yok (e-ambalaj OR'da da kaybetti, 390/ay boş) · ambalaje cofetarie 56 | 2 · caserole plastic 45 | 24 · sosiere 48 | 1 · cutii burger 37→1 (!) | 3→1.
+- Bizde: ambalaj 18→9 (9,9K/ay — ilk kez ilk 10), cutii burger 37→1 geri döndü (aynı gün e-ambalaj, evamar ve snick de "1" görünüyor → muhtemelen SERP özelliği/ürün kutusu sayımı; organik 1. sıra doğrulanamadı).
+  Düşen: cutii pizza 32 32→56, caserole oua 35→yok, cutii cofetarie 48→yok, cutii pizza 45→46, caserole plastic cu capac 36→37.
+- Görünürlük (PT 27.12): biz %1,55 (+1,06; 26.12: 0,49 — en yüksek değerimiz), e-ambalaj %19,15 (-2,20), evamar %15,53 (-0,71), profipacking %11,82 (-1,13), snick %6,20 (-0,07), sanito %1,33 (+0,03).
+- Rakip hareketleri: e-ambalaj cutii prajituri 6→14 (1,3K/ay), ambalaje din carton 17→27, pahare hartie 17→yok, cupe inghetata 1→3, bol supa 1→3, caserole pentru prajituri 9→4;
+  profipacking pahare shot 18→9, platou tort 10→14, monoportii tort 5→8, cutii cu fereastra 5→8; evamar ambalaj 26→31, caserole de unica folosinta 8→5; sanito caserole mancare 7→19.
+- Organic (veri 26.12): biz 155 kelime (25.12: 146) / 49 trafik; 8 değişim, hepsi YENİ: tacamuri unica folosinta 48. (210/ay), cutii cu geam 35./47., cupe plastic desert 35., servetele albastre 44.,
+  ambalaje plastic cu capac 37. — ama bu kelimede 3 sayfamız yarışıyor (/caserole-plastic 37., /capace-plastic 37→53, /cu-capac-separat 61.).
+  e-ambalaj 1,3K / 7,9K, 61 değişim: "pahare bere" 2. KAYIP (-50 trafik), YENİ pahare tiramisu 1., monoportii prajituri 11., pahare carton 8 oz 36.; cupe plastic desert 9→2, cutii prajituri personalizate 11→2.
+- Backlink: bize 125 alan, yeni/kayıp değişmedi. e-ambalaj yeni 18 / kayıp 36 (aynı). profipacking yeni 24 (+1: pixelsi.shop spam) / kayıp 17.
+- Rakip bulguları: profipacking "monoportii prajituri" 1. sırayı kaybetti (ürün → kategori 9.); rakipler ürün sayfasından kategori sayfasına kayıyor. evamar Shopify taşımasında "fifo" blogu yeni adresle 4.

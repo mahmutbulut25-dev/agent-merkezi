@@ -1,0 +1,43 @@
+# snick-ambalaje.com — PT 26.12 → 27.12.2026 (sadece ilk 100'de olduğu kelimeler; kelime;26;27). Görünürlük %6,20 (-0,07).
+cutii burger;2;1
+ambalaj;23;28
+cutii popcorn;7;7
+punga hartie cu fereastra;8;8
+cutii de pizza;9;9
+tacamuri unica folosinta;1;1
+cutii pizza personalizate;21;21
+discuri tort;16;16
+cutie tort;27;28
+cutii tort;11;11
+cutii cu fereastra;10;10
+caserole aluminiu;9;9
+caserole plastic;18;18
+cutii pentru tort;24;23
+cutii pizza;12;11
+sosiere;16;16
+caserole aluminiu cu capac;10;10
+ambalaje cofetarie;2;2
+cutii pizza 32;14;14
+ambalaje carton;16;16
+ambalaje din carton;22;20
+bete frigarui;14;14
+caserole de unica folosinta;11;10
+caserole pentru prajituri;3;3
+caserole plastic unica folosinta;3;3
+caserole prajituri;1;1
+caserole termosudabile;5;5
+caserole unica folosinta;12;13
+cupe inghetata;1;3
+cutii cofetarie;25;—
+cutii prajituri;14;13
+monoportii tort;—;41
+pahare cafea carton;12;13
+pahare carton cafea;11;11
+pahare de unica folosinta;24;25
+pahare plastic;20;20
+pahare plastic cu capac;9;9
+pahare plastic desert;20;19
+platou cu capac;10;9
+platou tort;25;25
+pungi hartie;35;35
+servetele;42;—
