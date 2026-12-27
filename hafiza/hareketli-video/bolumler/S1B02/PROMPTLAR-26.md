@@ -90,3 +90,7 @@ K16 (mahmutbulut25): başta NU'nun elleri iki yanda, ağzı kapalı, sıcak gül
 K2 (emmar): Luca CEKETSİZ (mavi tulum + bej tişört + bere), gri sıvalı alçak atölyeler + kepenkler (tuğla/direk YOK), Luca kadraj yüksekliğinin ~%50'si, park etmiş araba yok.
 K5, K17 (emmar): önce komşular (Costel, Sandu, Elena) karakter resimleri + sesleri (KARAKTER-PROMPTLARI "SANAYİ KOMŞULARI").
 K8, K22 (emmar): Lili v2 (gerçekçi) + 4. kat sahanlığı; emmar'da S1B01'den "Woman standing in apar…" sahanlık karesi var (v1 çizgi film Lili — stil v2 ile karar yönetmenin).
+
+### 27.12 AKŞAM SONUCU (21:40)
+K10 koşullu (0–5,95 sn + J-cut), K20 koşullu (ses uzun), K18 RET (tişört kolunda yırtık), K14 RET (Luca beresiz). 28.12 ekleri kredi-gunlugu YARIM satırında.
+Ders: Veo, elde tutulan nesneyi indirirken ÜÇÜNCÜ EL üretebiliyor (k10 6,0 sn) → "keeps holding the flashlight in the same right hand until the end" ekle. Elin örttüğü giysi bölgesi açılınca Veo yırtık uyduruyor (k18) → "clothes stay intact".
