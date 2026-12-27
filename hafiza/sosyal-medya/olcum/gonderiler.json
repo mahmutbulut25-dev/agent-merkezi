@@ -1,5 +1,5 @@
 {
-  "olcum": "2026-12-26T03:05+00:00",
+  "olcum": "2026-12-27T02:38+00:00",
   "uyarilar": [
     "Instagram istatistik izni yok (instagram_manage_insights); beğeni ve yorumla ölçülüyor"
   ],
@@ -7,16 +7,324 @@
     {
       "platform": "instagram",
       "tur": "video",
-      "id": "17921769993493817",
-      "zaman": "2026-12-26T02:28:33+0000",
-      "adres": "https://www.instagram.com/reel/DhZR5t3BKoJ/",
+      "id": "18138568165664188",
+      "zaman": "2026-12-27T01:59:50+0000",
+      "adres": "https://www.instagram.com/reel/DhbzaUhzGp-/",
+      "izlenme": null,
+      "begeni": 0,
+      "yorum": 0,
+      "marka": "ferroshop",
+      "urun": "https://ferroshop.ro/urun/tava-ovala-de-copt-otel-neagra-30-215-5-cm-pachet-6-bucati",
+      "kanca": "Vin musafiri și ai puține tăvi? | Tavă ovală de copt, oțel, neagră | FerroShop.ro",
+      "puan": null
+    },
+    {
+      "platform": "facebook",
+      "tur": "video",
+      "id": "1171218325267926",
+      "zaman": "2026-12-27T01:58:52+0000",
+      "adres": "https://www.facebook.com/reel/1171218325267926/",
+      "izlenme": 0,
+      "begeni": 0,
+      "yorum": 0,
+      "marka": "ferroshop",
+      "urun": "https://ferroshop.ro/urun/tava-ovala-de-copt-otel-neagra-30-215-5-cm-pachet-6-bucati",
+      "kanca": "Vin musafiri și ai puține tăvi? | Tavă ovală de copt, oțel, neagră | FerroShop.ro",
+      "puan": null
+    },
+    {
+      "platform": "instagram",
+      "tur": "video",
+      "id": "17962797675324390",
+      "zaman": "2026-12-27T01:58:44+0000",
+      "adres": "https://www.instagram.com/reel/DhbzST6zv3T/",
+      "izlenme": null,
+      "begeni": 0,
+      "yorum": 0,
+      "marka": "ferroshop",
+      "urun": "https://ferroshop.ro/urun/punga-cadou-din-hartie-kraft-cu-inscriptia-happy-birthday-baloane-si-tort-nuante-pastel-21-15-8-cm-pachet-12-bucati-4-modele-asortate",
+      "kanca": "Cum împachetezi un cadou de ziua cuiva? | FerroShop.ro",
+      "puan": null
+    },
+    {
+      "platform": "facebook",
+      "tur": "video",
+      "id": "1769462028219823",
+      "zaman": "2026-12-27T01:57:49+0000",
+      "adres": "https://www.facebook.com/reel/1769462028219823/",
+      "izlenme": 0,
+      "begeni": 0,
+      "yorum": 0,
+      "marka": "ferroshop",
+      "urun": "https://ferroshop.ro/urun/punga-cadou-din-hartie-kraft-cu-inscriptia-happy-birthday-baloane-si-tort-nuante-pastel-21-15-8-cm-pachet-12-bucati-4-modele-asortate",
+      "kanca": "Cum împachetezi un cadou de ziua cuiva? | FerroShop.ro",
+      "puan": null
+    },
+    {
+      "platform": "instagram",
+      "tur": "video",
+      "id": "17914373016436815",
+      "zaman": "2026-12-27T01:29:05+0000",
+      "adres": "https://www.instagram.com/reel/Dhbv5MVTLxc/",
       "izlenme": null,
       "begeni": 0,
       "yorum": 0,
       "marka": "emmar",
+      "urun": "https://emmar.ro/produs/temporizator-mecanic-2-ore-8801",
+      "kanca": "Uzi grădina și stai cu ceasul? | Temporizator mecanic 2 ore | Emmar.ro",
+      "puan": null
+    },
+    {
+      "platform": "facebook",
+      "tur": "video",
+      "id": "2275980483792082",
+      "zaman": "2026-12-27T01:28:12+0000",
+      "adres": "https://www.facebook.com/reel/2275980483792082/",
+      "izlenme": 0,
+      "begeni": 0,
+      "yorum": 0,
+      "marka": "emmar",
+      "urun": "https://emmar.ro/produs/temporizator-mecanic-2-ore-8801",
+      "kanca": "Uzi grădina și stai cu ceasul? | Temporizator mecanic 2 ore | Emmar.ro",
+      "puan": null
+    },
+    {
+      "platform": "instagram",
+      "tur": "video",
+      "id": "18143054389643515",
+      "zaman": "2026-12-27T01:28:06+0000",
+      "adres": "https://www.instagram.com/reel/Dhbvx3_Tng8/",
+      "izlenme": null,
+      "begeni": 0,
+      "yorum": 0,
+      "marka": "emmar",
+      "urun": "https://emmar.ro/produs/vas-expansiune-orizontal-150l-3097",
+      "kanca": "Client cu hidrofor? Ce vas recomanzi? | Vas expansiune orizontal 150L | Emmar.ro",
+      "puan": null
+    },
+    {
+      "platform": "facebook",
+      "tur": "video",
+      "id": "1906487440375645",
+      "zaman": "2026-12-27T01:27:12+0000",
+      "adres": "https://www.facebook.com/reel/1906487440375645/",
+      "izlenme": 0,
+      "begeni": 0,
+      "yorum": 0,
+      "marka": "emmar",
+      "urun": "https://emmar.ro/produs/vas-expansiune-orizontal-150l-3097",
+      "kanca": "Client cu hidrofor? Ce vas recomanzi? | Vas expansiune orizontal 150L | Emmar.ro",
+      "puan": null
+    },
+    {
+      "platform": "instagram",
+      "tur": "video",
+      "id": "18425794519093613",
+      "zaman": "2026-12-26T10:53:14+0000",
+      "adres": "https://www.instagram.com/reel/DhaLrMVh2yv/",
+      "izlenme": null,
+      "begeni": 5,
+      "yorum": 0,
+      "marka": "ambalajshop",
+      "urun": "https://ambalajshop.ro/urun/cutie-alba-cu-fereastra-pentru-pachete-premium-cegJk",
+      "kanca": "Cum pui la pachet fursecurile din vitrină? | AmbalajShop.ro",
+      "puan": null
+    },
+    {
+      "platform": "facebook",
+      "tur": "video",
+      "id": "1753099822846507",
+      "zaman": "2026-12-26T10:52:25+0000",
+      "adres": "https://www.facebook.com/reel/1753099822846507/",
+      "izlenme": 0,
+      "begeni": 0,
+      "yorum": 0,
+      "marka": "ambalajshop",
+      "urun": "https://ambalajshop.ro/urun/cutie-alba-cu-fereastra-pentru-pachete-premium-cegJk",
+      "kanca": "Cum pui la pachet fursecurile din vitrină? | AmbalajShop.ro",
+      "puan": null
+    },
+    {
+      "platform": "youtube",
+      "tur": "video",
+      "id": "sfmGw20TtQE",
+      "zaman": "2026-12-26T10:51:49+00:00",
+      "adres": "https://youtube.com/shorts/sfmGw20TtQE",
+      "izlenme": 0,
+      "begeni": 0,
+      "yorum": 0,
+      "marka": "ambalajshop",
+      "urun": "https://ambalajshop.ro/urun/cutie-alba-cu-fereastra-pentru-pachete-premium-cegJk",
+      "kanca": "Cum pui la pachet fursecurile din vitrină? | AmbalajShop.ro #Shorts",
+      "puan": null
+    },
+    {
+      "platform": "youtube",
+      "tur": "video",
+      "id": "EyS925_iALk",
+      "zaman": "2026-12-26T09:48:49+00:00",
+      "adres": "https://youtube.com/shorts/EyS925_iALk",
+      "izlenme": 0,
+      "begeni": 0,
+      "yorum": 0,
+      "marka": "ferroshop",
+      "urun": "https://ferroshop.ro/urun/panglica-pentru-baloane-si-cadouri-albastru-regal-5-mm-91-m-pachet-6-role",
+      "kanca": "Cu ce legi baloanele pentru petrecere? | Panglică pentru baloane și cadouri | FerroShop.ro #Shorts",
+      "puan": null
+    },
+    {
+      "platform": "instagram",
+      "tur": "video",
+      "id": "18086460422559627",
+      "zaman": "2026-12-26T09:48:04+0000",
+      "adres": "https://www.instagram.com/reel/DhaEMtbyC21/",
+      "izlenme": null,
+      "begeni": 1,
+      "yorum": 0,
+      "marka": "ambalajshop",
+      "urun": "https://ambalajshop.ro/urun/caserola-din-aluminiu-108l-pentru-productie-horeca-a6Y2K",
+      "kanca": "Cauți forme pentru copt și pachet? | Forma Copt Aluminiu 813 / 108l | AmbalajShop.ro",
+      "puan": null
+    },
+    {
+      "platform": "youtube",
+      "tur": "video",
+      "id": "T-z5gQs8LKI",
+      "zaman": "2026-12-26T09:47:37+00:00",
+      "adres": "https://youtube.com/shorts/T-z5gQs8LKI",
+      "izlenme": 0,
+      "begeni": 0,
+      "yorum": 0,
+      "marka": "ferroshop",
+      "urun": "https://ferroshop.ro/urun/confetti-rotunde-pentru-baloane-si-decor-culori-asortate-pachet-12-bucati-12-pungi",
+      "kanca": "Pregătești o petrecere și vrei culoare? | FerroShop.ro #Shorts",
+      "puan": null
+    },
+    {
+      "platform": "facebook",
+      "tur": "video",
+      "id": "4734616783453255",
+      "zaman": "2026-12-26T09:47:07+0000",
+      "adres": "https://www.facebook.com/reel/4734616783453255/",
+      "izlenme": 1,
+      "begeni": 0,
+      "yorum": 0,
+      "marka": "ambalajshop",
+      "urun": "https://ambalajshop.ro/urun/caserola-din-aluminiu-108l-pentru-productie-horeca-a6Y2K",
+      "kanca": "Cauți forme pentru copt și pachet? | Forma Copt Aluminiu 813 / 108l | AmbalajShop.ro",
+      "puan": null
+    },
+    {
+      "platform": "youtube",
+      "tur": "video",
+      "id": "KRdRyDIBK10",
+      "zaman": "2026-12-26T09:46:17+00:00",
+      "adres": "https://youtube.com/shorts/KRdRyDIBK10",
+      "izlenme": 0,
+      "begeni": 0,
+      "yorum": 0,
+      "marka": "ambalajshop",
+      "urun": "https://ambalajshop.ro/urun/caserola-din-aluminiu-108l-pentru-productie-horeca-a6Y2K",
+      "kanca": "Cauți forme pentru copt și pachet? | Forma Copt Aluminiu 813 / 108l | AmbalajShop.ro #Shorts",
+      "puan": null
+    },
+    {
+      "platform": "instagram",
+      "tur": "video",
+      "id": "18025063682736314",
+      "zaman": "2026-12-26T07:22:26+0000",
+      "adres": "https://www.instagram.com/reel/DhZziSKJOvB/",
+      "izlenme": null,
+      "begeni": 0,
+      "yorum": 0,
+      "marka": "ferroshop",
+      "urun": "https://ferroshop.ro/urun/panglica-pentru-baloane-si-cadouri-albastru-regal-5-mm-91-m-pachet-6-role",
+      "kanca": "Cu ce legi baloanele pentru petrecere? | Panglică pentru baloane și cadouri | FerroShop.ro",
+      "puan": null
+    },
+    {
+      "platform": "facebook",
+      "tur": "video",
+      "id": "2018346202905900",
+      "zaman": "2026-12-26T07:21:31+0000",
+      "adres": "https://www.facebook.com/reel/2018346202905900/",
+      "izlenme": 0,
+      "begeni": 0,
+      "yorum": 0,
+      "marka": "ferroshop",
+      "urun": "https://ferroshop.ro/urun/panglica-pentru-baloane-si-cadouri-albastru-regal-5-mm-91-m-pachet-6-role",
+      "kanca": "Cu ce legi baloanele pentru petrecere? | Panglică pentru baloane și cadouri | FerroShop.ro",
+      "puan": null
+    },
+    {
+      "platform": "instagram",
+      "tur": "video",
+      "id": "18065439887802380",
+      "zaman": "2026-12-26T07:21:23+0000",
+      "adres": "https://www.instagram.com/reel/DhZzaZ_J278/",
+      "izlenme": null,
+      "begeni": 0,
+      "yorum": 0,
+      "marka": "ferroshop",
+      "urun": "https://ferroshop.ro/urun/confetti-rotunde-pentru-baloane-si-decor-culori-asortate-pachet-12-bucati-12-pungi",
+      "kanca": "Pregătești o petrecere și vrei culoare? | FerroShop.ro",
+      "puan": null
+    },
+    {
+      "platform": "facebook",
+      "tur": "video",
+      "id": "1744871147150749",
+      "zaman": "2026-12-26T07:20:26+0000",
+      "adres": "https://www.facebook.com/reel/1744871147150749/",
+      "izlenme": 0,
+      "begeni": 0,
+      "yorum": 0,
+      "marka": "ferroshop",
+      "urun": "https://ferroshop.ro/urun/confetti-rotunde-pentru-baloane-si-decor-culori-asortate-pachet-12-bucati-12-pungi",
+      "kanca": "Pregătești o petrecere și vrei culoare? | FerroShop.ro",
+      "puan": null
+    },
+    {
+      "platform": "instagram",
+      "tur": "gorsel",
+      "id": "18122175137140151",
+      "zaman": "2026-12-26T06:50:03+0000",
+      "adres": "https://www.instagram.com/p/DhZv3Y6nNLE/",
+      "izlenme": null,
+      "begeni": 0,
+      "yorum": 0,
+      "marka": "ferroshop",
+      "urun": "",
+      "kanca": "Masa de aniversare arată prea simplă? 🎉",
+      "puan": null
+    },
+    {
+      "platform": "facebook",
+      "tur": "gorsel",
+      "id": "1381610295044464_122122481829541729",
+      "zaman": "2026-12-26T06:49:52+0000",
+      "adres": "https://www.facebook.com/122121783183541729/posts/122122481829541729",
+      "izlenme": null,
+      "begeni": 0,
+      "yorum": 0,
+      "marka": "ferroshop",
+      "urun": "",
+      "kanca": "Masa de aniversare arată prea simplă? 🎉",
+      "puan": null
+    },
+    {
+      "platform": "instagram",
+      "tur": "video",
+      "id": "17921769993493817",
+      "zaman": "2026-12-26T02:28:33+0000",
+      "adres": "https://www.instagram.com/reel/DhZR5t3BKoJ/",
+      "izlenme": null,
+      "begeni": 2,
+      "yorum": 0,
+      "marka": "emmar",
       "urun": "https://emmar.ro/produs/baterie-dus-finisaj-crom-4600",
       "kanca": "Clientul cere o baterie de duș? | Baterie dus finisaj CROM | Emmar.ro",
-      "puan": null
+      "puan": 0.747
     },
     {
       "platform": "facebook",
@@ -30,7 +338,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/baterie-dus-finisaj-crom-4600",
       "kanca": "Clientul cere o baterie de duș? | Baterie dus finisaj CROM | Emmar.ro",
-      "puan": null
+      "puan": 0.5
     },
     {
       "platform": "instagram",
@@ -44,7 +352,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/rezervor-wc-expertracord-flexibil-apa-7840",
       "kanca": "Ai de montat un rezervor WC? | Rezervor WC Expert+racord flexibil apa | Emmar.ro",
-      "puan": null
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -58,7 +366,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/rezervor-wc-expertracord-flexibil-apa-7840",
       "kanca": "Ai de montat un rezervor WC? | Rezervor WC Expert+racord flexibil apa | Emmar.ro",
-      "puan": null
+      "puan": 0.5
     },
     {
       "platform": "instagram",
@@ -72,7 +380,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/balon-folie-cifra-1-auriu-70-cm-pachet-12-bucati",
       "kanca": "Pregătești o petrecere de un an? | Baloane folie cifra „1”, aurii | FerroShop.ro",
-      "puan": null
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -86,7 +394,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/balon-folie-cifra-1-auriu-70-cm-pachet-12-bucati",
       "kanca": "Pregătești o petrecere de un an? | Baloane folie cifra „1”, aurii | FerroShop.ro",
-      "puan": null
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -150,13 +458,13 @@
       "id": "jqdA3F6rMvA",
       "zaman": "2026-12-24T13:52:03+00:00",
       "adres": "https://youtube.com/shorts/jqdA3F6rMvA",
-      "izlenme": 0,
+      "izlenme": 1,
       "begeni": 0,
       "yorum": 0,
       "marka": "ambalajshop",
       "urun": "https://ambalajshop.ro/urun/cutie-paste-naturala-cu-fereastra-pentru-servire-2sjAi",
       "kanca": "Comenzi la pachet și nicio cutie? | AmbalajShop.ro #Shorts",
-      "puan": 0.402
+      "puan": 0.625
     },
     {
       "platform": "youtube",
@@ -282,7 +590,7 @@
       "marka": "ambalajshop",
       "urun": "https://ambalajshop.ro/urun/cutie-paste-naturala-cu-fereastra-pentru-servire-2sjAi",
       "kanca": "Cum pregătești comenzile pentru la pachet? | Cutie Paste Natur cu Fereastra | AmbalajShop.ro #Shorts",
-      "puan": 0.402
+      "puan": 0.393
     },
     {
       "platform": "facebook",
@@ -324,7 +632,7 @@
       "marka": "ambalajshop",
       "urun": "https://ambalajshop.ro/urun/bol-supa-carton-kraft-16-oz-cu-capac-etans-kh2VY",
       "kanca": "Ai supă în meniu și la pachet? | AmbalajShop.ro #Shorts",
-      "puan": 0.634
+      "puan": 0.625
     },
     {
       "platform": "facebook",
@@ -352,7 +660,7 @@
       "marka": "ambalajshop",
       "urun": "https://ambalajshop.ro/urun/bol-salata-550-ml-carton-fresh-salad-bEpit",
       "kanca": "Ai comenzi de salate la pachet? | Bol Salată Carton | AmbalajShop.ro #Shorts",
-      "puan": 0.402
+      "puan": 0.393
     },
     {
       "platform": "instagram",
@@ -394,7 +702,7 @@
       "marka": "ambalajshop",
       "urun": "https://ambalajshop.ro/urun/bete-frigarui-din-bambus-150-bucati-5upDK",
       "kanca": "Pregătești frigărui și îți trebuie bețe? | Bețe pentru Frigărui din Bambus | AmbalajShop.ro #Shorts",
-      "puan": 0.402
+      "puan": 0.393
     },
     {
       "platform": "instagram",
@@ -422,7 +730,7 @@
       "marka": "ambalajshop",
       "urun": "https://ambalajshop.ro/urun/bol-supa-carton-14-oz-cu-capac-colorat-GtNf0",
       "kanca": "Cum pregătești supa pentru livrare? | Bol Supă Carton | AmbalajShop.ro #Shorts",
-      "puan": 0.402
+      "puan": 0.393
     },
     {
       "platform": "facebook",
@@ -450,7 +758,7 @@
       "marka": "ambalajshop",
       "urun": "https://ambalajshop.ro/urun/pungi-din-hartie-pentru-covrigi-mici-mari-eco-recycle-5-kgset-4inyi",
       "kanca": "Cu ce ambalezi covrigii la pachet? | Pungi din Hârtie pentru Covrigi | AmbalajShop.ro #Shorts",
-      "puan": 0.402
+      "puan": 0.393
     },
     {
       "platform": "instagram",
@@ -492,7 +800,7 @@
       "marka": "ambalajshop",
       "urun": "",
       "kanca": "🥡 Comanda pleacă din local: în ce pungă o dai clientului?",
-      "puan": 0.196
+      "puan": 0.22
     },
     {
       "platform": "facebook",
@@ -520,7 +828,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/felicitari-cu-plic-cu-mesaje-din-litere-baloane-15-115-cm-4-modele-asortate-pachet-60-bucati",
       "kanca": "Ai cadoul, dar îți lipsește felicitarea? | Felicitări cu plic | FerroShop.ro",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -534,7 +842,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/felicitari-cu-plic-cu-mesaje-din-litere-baloane-15-115-cm-4-modele-asortate-pachet-60-bucati",
       "kanca": "Ai cadoul, dar îți lipsește felicitarea? | Felicitări cu plic | FerroShop.ro",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -548,7 +856,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/ulei-parfumat-dorinta-10-ml",
       "kanca": "Cauți un mic cadou parfumat? | Ulei parfumat „Dorință”, 10 ml | FerroShop.ro",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -562,7 +870,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/ulei-parfumat-dorinta-10-ml",
       "kanca": "Cauți un mic cadou parfumat? | Ulei parfumat „Dorință”, 10 ml | FerroShop.ro",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -576,7 +884,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/set-12-markere-permanente-culoare-albastru-135-cm",
       "kanca": "Care cadou e pentru cine? | Set 12 markere permanente, culoare albastru | FerroShop.ro",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -590,7 +898,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/set-12-markere-permanente-culoare-albastru-135-cm",
       "kanca": "Care cadou e pentru cine? | Set 12 markere permanente, culoare albastru | FerroShop.ro",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "facebook",
@@ -604,7 +912,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/set-6-forme-din-silicon-pentru-briose-rotunde-gri-5-5-25-cm-pachet-12-seturi-72-buc",
       "kanca": "Faci brioșe pentru o petrecere acasă? | FerroShop.ro",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -618,7 +926,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/balon-folie-cifra-0-auriu-70-cm-pachet-12-bucati",
       "kanca": "Pregătești mai multe aniversări rotunde? | Baloane folie cifra „0”, aurii | FerroShop.ro",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -632,7 +940,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/balon-folie-cifra-0-auriu-70-cm-pachet-12-bucati",
       "kanca": "Pregătești mai multe aniversări rotunde? | Baloane folie cifra „0”, aurii | FerroShop.ro",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "youtube",
@@ -640,7 +948,7 @@
       "id": "a4FU5uXvIHw",
       "zaman": "2026-12-23T07:38:38+00:00",
       "adres": "https://youtube.com/shorts/a4FU5uXvIHw",
-      "izlenme": 23,
+      "izlenme": 31,
       "begeni": 1,
       "yorum": 0,
       "marka": "emmar",
@@ -654,13 +962,13 @@
       "id": "JkVoxtTA_7w",
       "zaman": "2026-12-23T07:37:33+00:00",
       "adres": "https://youtube.com/shorts/JkVoxtTA_7w",
-      "izlenme": 13,
+      "izlenme": 23,
       "begeni": 0,
       "yorum": 0,
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/balama-sudabila-20x85mm-4281",
       "kanca": "Ai de montat o poartă metalică? | Balama sudabila 20x85mm | Emmar.ro #Shorts",
-      "puan": 0.548
+      "puan": 0.607
     },
     {
       "platform": "youtube",
@@ -688,7 +996,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/vas-expansiune-orizontal-100l-3096",
       "kanca": "Un client cere vas pentru hidrofor? | Vas expansiune orizontal 100L | Emmar.ro #Shorts",
-      "puan": 0.369
+      "puan": 0.357
     },
     {
       "platform": "instagram",
@@ -752,7 +1060,7 @@
       "id": "CB_zKZmCRlA",
       "zaman": "2026-12-23T07:33:11+00:00",
       "adres": "https://youtube.com/shorts/CB_zKZmCRlA",
-      "izlenme": 36,
+      "izlenme": 40,
       "begeni": 1,
       "yorum": 0,
       "marka": "emmar",
@@ -800,7 +1108,7 @@
       "marka": "ambalajshop",
       "urun": "https://ambalajshop.ro/urun/pahare-bucatarie-2-straturi-a30Le",
       "kanca": "Ai stropi pe blatul de lucru? | Fiore Prosop Bucătărie 2buc 2straturi | AmbalajShop.ro #Shorts",
-      "puan": 0.402
+      "puan": 0.393
     },
     {
       "platform": "facebook",
@@ -828,7 +1136,7 @@
       "marka": "ambalajshop",
       "urun": "https://ambalajshop.ro/urun/cupa-desert-arissa-120-ml-transparenta-AY4uF",
       "kanca": "Cauți cupe transparente pentru desert? | Cupă pentru Desert Arissa , 230 cc | AmbalajShop.ro #Shorts",
-      "puan": 0.402
+      "puan": 0.393
     },
     {
       "platform": "instagram",
@@ -870,7 +1178,7 @@
       "marka": "ambalajshop",
       "urun": "https://ambalajshop.ro/urun/prosop-de-hartie-profesional-pentru-uz-comercial-dS5Ki",
       "kanca": "Cu ce ștergi blatul din bucătărie? | Prosop din hârtie, 75 m / 100 m | AmbalajShop.ro #Shorts",
-      "puan": 0.402
+      "puan": 0.393
     },
     {
       "platform": "instagram",
@@ -898,7 +1206,7 @@
       "marka": "ambalajshop",
       "urun": "https://ambalajshop.ro/urun/prosoape-bucatarie-4-straturi-9Zn2s",
       "kanca": "Stropi pe blatul din bucătărie? | Patrice Prosop Bucătărie 4 Straturi | AmbalajShop.ro #Shorts",
-      "puan": 0.402
+      "puan": 0.393
     },
     {
       "platform": "facebook",
@@ -940,7 +1248,7 @@
       "marka": "ambalajshop",
       "urun": "https://ambalajshop.ro/urun/cutii-patiserie-color-cu-capac-ambalaj-igienic-uxBnt",
       "kanca": "Cum ambalezi prăjiturile pentru acasă? | Cutii Color din Carton cu Capac | AmbalajShop.ro #Shorts",
-      "puan": 0.634
+      "puan": 0.625
     },
     {
       "platform": "facebook",
@@ -968,7 +1276,7 @@
       "marka": "ambalajshop",
       "urun": "https://ambalajshop.ro/urun/pai-din-hartie-albi-drept-pentru-servicii-de-catering-0PraR",
       "kanca": "Ai paie pentru băuturile reci? | Paie Drepte din Hârtie, Albe / Colorate | AmbalajShop.ro #Shorts",
-      "puan": 0.402
+      "puan": 0.393
     },
     {
       "platform": "instagram",
@@ -1010,7 +1318,7 @@
       "marka": "emmar",
       "urun": "",
       "kanca": "Ai un raft de montat?",
-      "puan": 0.481
+      "puan": 0.478
     },
     {
       "platform": "facebook",
@@ -1038,7 +1346,7 @@
       "marka": "ambalajshop",
       "urun": "",
       "kanca": "Două cafele la pachet și doar două mâini? ☕",
-      "puan": 0.196
+      "puan": 0.22
     },
     {
       "platform": "facebook",
@@ -1312,13 +1620,13 @@
       "id": "d50w8AAFL4k",
       "zaman": "2026-12-22T07:35:12+00:00",
       "adres": "https://youtube.com/shorts/d50w8AAFL4k",
-      "izlenme": 6,
+      "izlenme": 9,
       "begeni": 0,
       "yorum": 0,
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/para-dus-5-functii-9171",
       "kanca": "Clientul cere o pară de duș? | Para dus 5 functii | Emmar.ro #Shorts",
-      "puan": 0.369
+      "puan": 0.417
     },
     {
       "platform": "youtube",
@@ -1326,13 +1634,13 @@
       "id": "GypCN8mvPw4",
       "zaman": "2026-12-22T07:34:12+00:00",
       "adres": "https://youtube.com/shorts/GypCN8mvPw4",
-      "izlenme": 18,
+      "izlenme": 20,
       "begeni": 0,
       "yorum": 0,
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/robinet-gaz-12ff-7359",
       "kanca": "Ce robinet pui pe conducta de gaz? | Robinet gaz FF 1/2\" | Emmar.ro #Shorts",
-      "puan": 0.643
+      "puan": 0.571
     },
     {
       "platform": "instagram",
@@ -1368,13 +1676,13 @@
       "id": "aafVM5_bdQQ",
       "zaman": "2026-12-22T07:33:12+00:00",
       "adres": "https://youtube.com/shorts/aafVM5_bdQQ",
-      "izlenme": 9,
+      "izlenme": 14,
       "begeni": 0,
       "yorum": 0,
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/baterie-bucatarie-pipa-flexibila-alb-4593",
       "kanca": "Ți se cere o baterie flexibilă? | Baterie bucatarie pipa flexibila ALB | Emmar.ro #Shorts",
-      "puan": 0.464
+      "puan": 0.524
     },
     {
       "platform": "instagram",
@@ -1396,7 +1704,7 @@
       "id": "kNfu6BMm9Dk",
       "zaman": "2026-12-22T07:32:14+00:00",
       "adres": "https://youtube.com/shorts/kNfu6BMm9Dk",
-      "izlenme": 17,
+      "izlenme": 23,
       "begeni": 0,
       "yorum": 0,
       "marka": "emmar",
@@ -1668,7 +1976,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/baterie-bucatarie-pipa-flexibila-alb-4593",
       "kanca": "Ți se cere o baterie flexibilă? | Baterie bucatarie pipa flexibila ALB | Emmar.ro",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -1802,13 +2110,13 @@
       "id": "oJ0bxcttvKw",
       "zaman": "2026-12-21T07:00:25+00:00",
       "adres": "https://youtube.com/shorts/oJ0bxcttvKw",
-      "izlenme": 2,
+      "izlenme": 3,
       "begeni": 0,
       "yorum": 0,
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/ornamente-din-lemn-pentru-brad-stea-casuta-si-bradut-105-cm-pachet-12-bucati",
       "kanca": "Bradul tău încă arată gol? | Ornamente de Crăciun din lemn, stea | FerroShop.ro #Shorts",
-      "puan": 0.333
+      "puan": 0.361
     },
     {
       "platform": "youtube",
@@ -1830,7 +2138,7 @@
       "id": "pFbA2rv-6xA",
       "zaman": "2026-12-21T06:58:57+00:00",
       "adres": "https://youtube.com/shorts/pFbA2rv-6xA",
-      "izlenme": 40,
+      "izlenme": 41,
       "begeni": 0,
       "yorum": 0,
       "marka": "emmar",
@@ -1844,13 +2152,13 @@
       "id": "95IH3kPxh7Y",
       "zaman": "2026-12-21T06:58:14+00:00",
       "adres": "https://youtube.com/shorts/95IH3kPxh7Y",
-      "izlenme": 12,
+      "izlenme": 13,
       "begeni": 0,
       "yorum": 0,
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/para-dus-trei-functii-buton-onoff-si-reglaj-debit-6595",
       "kanca": "Duș slab, cu apă puțină? | Para dus trei functii buton on/off si reglaj debit | Emmar.ro #Shorts",
-      "puan": 0.512
+      "puan": 0.488
     },
     {
       "platform": "youtube",
@@ -1858,13 +2166,13 @@
       "id": "4QoqLtXlucU",
       "zaman": "2026-12-21T06:57:31+00:00",
       "adres": "https://youtube.com/shorts/4QoqLtXlucU",
-      "izlenme": 7,
+      "izlenme": 10,
       "begeni": 0,
       "yorum": 0,
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/lacat-40mm-4104",
       "kanca": "Ai nevoie de un lacăt pentru ușa de la magazie? | Lacat 40mm | Emmar.ro #Shorts",
-      "puan": 0.417
+      "puan": 0.452
     },
     {
       "platform": "youtube",
@@ -1872,13 +2180,13 @@
       "id": "ognabPPvcgE",
       "zaman": "2026-12-21T06:56:55+00:00",
       "adres": "https://youtube.com/shorts/ognabPPvcgE",
-      "izlenme": 12,
+      "izlenme": 13,
       "begeni": 0,
       "yorum": 0,
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/conector-reparatie-furtun-12-13mm-eco-8734",
       "kanca": "Ți s-a tăiat furtunul din grădină? | Conector reparatie furtun | Emmar.ro #Shorts",
-      "puan": 0.512
+      "puan": 0.488
     },
     {
       "platform": "instagram",
@@ -1900,13 +2208,13 @@
       "id": "eJzUZXyr12k",
       "zaman": "2026-12-21T06:56:17+00:00",
       "adres": "https://youtube.com/shorts/eJzUZXyr12k",
-      "izlenme": 17,
+      "izlenme": 24,
       "begeni": 0,
       "yorum": 0,
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/prescontrol-epc1-3103",
       "kanca": "Pompa de apă pornește și se oprește mereu? | Prescontrol EPC1 | Emmar.ro #Shorts",
-      "puan": 0.607
+      "puan": 0.643
     },
     {
       "platform": "facebook",
@@ -2060,7 +2368,7 @@
       "marka": "emmar",
       "urun": "",
       "kanca": "Montezi sau schimbi un circuit de încălzire?",
-      "puan": 0.481
+      "puan": 0.478
     },
     {
       "platform": "facebook",
@@ -2116,7 +2424,7 @@
       "marka": "ambalajshop",
       "urun": "",
       "kanca": "Servești fish & chips la pachet?",
-      "puan": 0.196
+      "puan": 0.22
     },
     {
       "platform": "facebook",
@@ -2144,7 +2452,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/ornamente-din-lemn-pentru-brad-stea-casuta-si-bradut-105-cm-pachet-12-bucati",
       "kanca": "Bradul tău încă arată gol? | Ornamente de Crăciun din lemn, stea | FerroShop.ro",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -2158,7 +2466,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/ornamente-din-lemn-pentru-brad-stea-casuta-si-bradut-105-cm-pachet-12-bucati",
       "kanca": "Bradul tău încă arată gol? | Ornamente de Crăciun din lemn, stea | FerroShop.ro",
-      "puan": 0.71
+      "puan": 0.711
     },
     {
       "platform": "instagram",
@@ -2172,7 +2480,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/set-12-markere-permanente-culoare-negru-135-cm",
       "kanca": "Cum etichetezi cutiile de cadouri? | Set 12 markere permanente, culoare negru | FerroShop.ro",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -2186,7 +2494,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/set-12-markere-permanente-culoare-negru-135-cm",
       "kanca": "Cum etichetezi cutiile de cadouri? | Set 12 markere permanente, culoare negru | FerroShop.ro",
-      "puan": 0.71
+      "puan": 0.711
     },
     {
       "platform": "instagram",
@@ -2228,7 +2536,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/para-dus-trei-functii-buton-onoff-si-reglaj-debit-6595",
       "kanca": "Duș slab, cu apă puțină? | Para dus trei functii buton on/off si reglaj debit | Emmar.ro",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -2256,7 +2564,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/lacat-40mm-4104",
       "kanca": "Ai nevoie de un lacăt pentru ușa de la magazie? | Lacat 40mm | Emmar.ro",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -2312,7 +2620,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/prescontrol-epc1-3103",
       "kanca": "Pompa de apă pornește și se oprește mereu? | Prescontrol EPC1 | Emmar.ro",
-      "puan": 0.911
+      "puan": 0.913
     },
     {
       "platform": "facebook",
@@ -2676,7 +2984,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/furtun-gradina-12x50m-9080",
       "kanca": "Ți s-a încurcat furtunul în grădină? | Furtun gradina 1/2x50m | Emmar.ro",
-      "puan": 0.911
+      "puan": 0.913
     },
     {
       "platform": "facebook",
@@ -2704,7 +3012,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/anod-magneziu-pentru-boiler-m6200x18mm-9183",
       "kanca": "Ai de întreținut un boiler? | Anod magneziu pentru boiler M6/200x18mm | Emmar.ro",
-      "puan": 0.945
+      "puan": 0.947
     },
     {
       "platform": "facebook",
@@ -2942,7 +3250,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/set-tambur-cu-furtun-10m-si-pulverizator-8-moduri-plus-8722",
       "kanca": "Ți se încurcă furtunul de grădină?",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -2970,7 +3278,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/filtru-cu-autocuratare-1-3124",
       "kanca": "Ai apă cu sedimente în instalație? | Filtru cu autocuratare 1",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -3026,7 +3334,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/distribuitor-inox-izolat-cu-debitmetre-aerisitor-automat-si-robinet-de-golire-4-cai-1x34-8941",
       "kanca": "Cum împarți apa caldă pe mai multe circuite?",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -3048,7 +3356,7 @@
       "id": "H7wRDFXoiIU",
       "zaman": "2026-12-18T08:56:10+00:00",
       "adres": "https://youtube.com/shorts/H7wRDFXoiIU",
-      "izlenme": 173,
+      "izlenme": 175,
       "begeni": 0,
       "yorum": 0,
       "marka": "ferroshop",
@@ -3264,7 +3572,7 @@
       "marka": "emmar",
       "urun": "",
       "kanca": "Cauți un detector de monoxid de carbon pentru perete?",
-      "puan": 0.481
+      "puan": 0.478
     },
     {
       "platform": "facebook",
@@ -3292,7 +3600,7 @@
       "marka": "ambalajshop",
       "urun": "",
       "kanca": "Ce caserolă alegi pentru meniul zilei?",
-      "puan": 0.196
+      "puan": 0.22
     },
     {
       "platform": "facebook",
@@ -3320,7 +3628,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/ghirlanda-de-craciun-cu-5-craciunite-rosii-190-cm-pachet-8-bucati",
       "kanca": "Cum decorezi casa de Crăciun? | Ghirlandă de Crăciun cu 5 crăciunițe roșii",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -3334,7 +3642,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/ghirlanda-de-craciun-cu-5-craciunite-rosii-190-cm-pachet-8-bucati",
       "kanca": "Cum decorezi casa de Crăciun? | Ghirlandă de Crăciun cu 5 crăciunițe roșii",
-      "puan": 0.71
+      "puan": 0.711
     },
     {
       "platform": "instagram",
@@ -3376,7 +3684,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/baterie-cada-3315",
       "kanca": "Ai nevoie de baterie pentru cadă? | Baterie cada",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -3432,7 +3740,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/pattex-pu-universal-pro700-12-9063",
       "kanca": "Ai de lipit sau de etanșat la finisaje? | Pattex pu universal PRO700 12",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -3460,7 +3768,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/baterie-prindere-perete-pipa-lunga-4580",
       "kanca": "Robinetul de perete picură din nou? | Baterie prindere perete pipa lunga",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -3488,7 +3796,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/stut-filetat-2-x300mm-6766",
       "kanca": "Ai de racordat două țevi filetate? | Stut filetat 2 x300mm",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -3740,7 +4048,7 @@
       "marka": "emmar",
       "urun": "",
       "kanca": "Cauți un lacăt de 45 mm?",
-      "puan": 0.481
+      "puan": 0.478
     },
     {
       "platform": "facebook",
@@ -3768,7 +4076,7 @@
       "marka": "ambalajshop",
       "urun": "",
       "kanca": "Cafeaua e gata. Dar cu ce o amesteci?",
-      "puan": 0.964
+      "puan": 0.96
     },
     {
       "platform": "facebook",
@@ -3796,7 +4104,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/lampion-decorativ-rotund-de-agatat-25-cm-culori-asortate-pachet-12-bucati",
       "kanca": "Ai nevoie de decor pentru petrecere? | Lampion decorativ rotund de agățat",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -3810,7 +4118,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/lampion-decorativ-rotund-de-agatat-25-cm-culori-asortate-pachet-12-bucati",
       "kanca": "Ai nevoie de decor pentru petrecere? | Lampion decorativ rotund de agățat",
-      "puan": 0.71
+      "puan": 0.711
     },
     {
       "platform": "instagram",
@@ -3824,7 +4132,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/ghirlanda-de-craciun-cu-ace-de-brad-si-bobite-rosii-17-m-pachet-6-bucati",
       "kanca": "Cum împodobești casa de Crăciun? | Ghirlandă de Crăciun cu ace de brad și bobițe roșii",
-      "puan": 0.898
+      "puan": 0.9
     },
     {
       "platform": "facebook",
@@ -3838,7 +4146,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/ghirlanda-de-craciun-cu-ace-de-brad-si-bobite-rosii-17-m-pachet-6-bucati",
       "kanca": "Cum împodobești casa de Crăciun? | Ghirlandă de Crăciun cu ace de brad și bobițe roșii",
-      "puan": 0.71
+      "puan": 0.711
     },
     {
       "platform": "instagram",
@@ -3852,7 +4160,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/pix-suvenir-brasov-cu-tricolor-din-cristale-si-varf-touch-14-cm-pachet-60-bucati",
       "kanca": "Cauți pixuri pentru o întâlnire de afaceri? | Pix suvenir Brașov",
-      "puan": 0.898
+      "puan": 0.9
     },
     {
       "platform": "facebook",
@@ -3866,7 +4174,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/pix-suvenir-brasov-cu-tricolor-din-cristale-si-varf-touch-14-cm-pachet-60-bucati",
       "kanca": "Cauți pixuri pentru o întâlnire de afaceri? | Pix suvenir Brașov",
-      "puan": 0.71
+      "puan": 0.711
     },
     {
       "platform": "instagram",
@@ -3880,7 +4188,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/cutie-cadou-pliabila-de-craciun-cu-sanie-si-spiridusi-cu-funda-15-15-15-cm-pachet-12-bucati-2-modele-asortate",
       "kanca": "Ai de ambalat cadouri pentru 12 prieteni?",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -3894,7 +4202,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/cutie-cadou-pliabila-de-craciun-cu-sanie-si-spiridusi-cu-funda-15-15-15-cm-pachet-12-bucati-2-modele-asortate",
       "kanca": "Ai de ambalat cadouri pentru 12 prieteni?",
-      "puan": 0.71
+      "puan": 0.711
     },
     {
       "platform": "instagram",
@@ -3908,7 +4216,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/perdea-decorativa-cu-franjuri-din-folie-sampanie-mat-100-200-cm-pachet-12-bucati",
       "kanca": "Ai o petrecere și peretele e gol? | Perdea decorativă cu franjuri din folie",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -3922,7 +4230,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/perdea-decorativa-cu-franjuri-din-folie-sampanie-mat-100-200-cm-pachet-12-bucati",
       "kanca": "Ai o petrecere și peretele e gol? | Perdea decorativă cu franjuri din folie",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -3936,7 +4244,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/punga-cadou-de-craciun-din-hartie-kraft-cu-case-brazi-oameni-de-zapada-si-fulgi-18-10-23-cm-pachet-12-bucati-modele-asortate",
       "kanca": "Cadourile tale arată banal sub brad? | Pungă cadou de Crăciun mică, maro",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -3950,7 +4258,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/punga-cadou-de-craciun-din-hartie-kraft-cu-case-brazi-oameni-de-zapada-si-fulgi-18-10-23-cm-pachet-12-bucati-modele-asortate",
       "kanca": "Cadourile tale arată banal sub brad? | Pungă cadou de Crăciun mică, maro",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -3964,7 +4272,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/niplu-redus-245-2-1-ng-8387",
       "kanca": "Țevile au diametre diferite? | NIPLU REDUS 245 2-1 NG",
-      "puan": 0.911
+      "puan": 0.913
     },
     {
       "platform": "facebook",
@@ -4020,7 +4328,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/tangit-pvc-u-adeziv-tevi-pvc-dur-si-abs-125g-8269",
       "kanca": "Cum lipești țevile din PVC? | Tangit PVC-U adeziv tevi PVC dur si ABS 125G",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -4048,7 +4356,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/coltar-baie-cu-sertar-bleu-5249",
       "kanca": "Ți se strică colțarul de baie? | Coltar baie cu sertar bleu",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -4104,7 +4412,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/pompa-de-circulatie-electronica-258180-8869",
       "kanca": "Caloriferele nu se încălzesc uniform? | Pompa de circulatie electronica 25/8/180",
-      "puan": 0.863
+      "puan": 0.867
     },
     {
       "platform": "facebook",
@@ -4384,7 +4692,7 @@
       "marka": "emmar",
       "urun": "",
       "kanca": "Schimbi bateria de la cadă?",
-      "puan": 0.481
+      "puan": 0.478
     },
     {
       "platform": "facebook",
@@ -4440,7 +4748,7 @@
       "marka": "ambalajshop",
       "urun": "",
       "kanca": "Se apropie Crăciunul, iar comenzile de pizza cresc. Ambalajul poate arăta la fel de festiv ca oferta ta.",
-      "puan": 0.625
+      "puan": 0.64
     },
     {
       "platform": "facebook",
@@ -4468,7 +4776,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/sacosa-cadou-de-craciun-cu-figurina-cu-picioare-atarnate-55-22-cm-pachet-12-bucati-3-modele-asortate",
       "kanca": "Încă nu ai găsit pungile pentru cadouri? | Sacoșă cadou de Crăciun cu figurină cu picioare",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -4482,7 +4790,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/sacosa-cadou-de-craciun-cu-figurina-cu-picioare-atarnate-55-22-cm-pachet-12-bucati-3-modele-asortate",
       "kanca": "Încă nu ai găsit pungile pentru cadouri? | Sacoșă cadou de Crăciun cu figurină cu picioare",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -4496,7 +4804,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/perdea-decorativa-cu-franjuri-din-folie-roz-cu-efect-holografic-100-200-cm-pachet-12-bucati",
       "kanca": "Ai o petrecere și fundalul foto arată banal? | Perdea decorativă cu franjuri din folie",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -4510,7 +4818,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/perdea-decorativa-cu-franjuri-din-folie-roz-cu-efect-holografic-100-200-cm-pachet-12-bucati",
       "kanca": "Ai o petrecere și fundalul foto arată banal? | Perdea decorativă cu franjuri din folie",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -4524,7 +4832,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/punga-cadou-de-craciun-rosie-cu-globuri-clopotei-brad-si-ren-si-inscriptia-merry-christmas-175-8-24-cm-pachet-12-bucati-modele-asortate",
       "kanca": "Ai cadouri de împachetat de Crăciun? | Pungă cadou de Crăciun mică",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -4538,7 +4846,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/punga-cadou-de-craciun-rosie-cu-globuri-clopotei-brad-si-ren-si-inscriptia-merry-christmas-175-8-24-cm-pachet-12-bucati-modele-asortate",
       "kanca": "Ai cadouri de împachetat de Crăciun? | Pungă cadou de Crăciun mică",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -4552,7 +4860,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/balon-folie-cutie-cadou-cu-happy-birthday-albastru-cu-auriu-68-cm-pachet-12-bucati",
       "kanca": "Ai o petrecere de ziua cuiva și nu ai decor? | Balon folie cutie cadou cu „Happy Birthday”",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -4566,7 +4874,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/balon-folie-cutie-cadou-cu-happy-birthday-albastru-cu-auriu-68-cm-pachet-12-bucati",
       "kanca": "Ai o petrecere de ziua cuiva și nu ai decor? | Balon folie cutie cadou cu „Happy Birthday”",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -4580,7 +4888,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/beteala-pentru-brad-auriu-sampanie-14-cm-2-m-pachet-10-bucati",
       "kanca": "Bradul tău arată cam simplu anul acesta? | Beteală pentru bradul de Crăciun",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -4594,7 +4902,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/beteala-pentru-brad-auriu-sampanie-14-cm-2-m-pachet-10-bucati",
       "kanca": "Bradul tău arată cam simplu anul acesta? | Beteală pentru bradul de Crăciun",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -4608,7 +4916,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/set-12-pixuri-cu-gel-cu-capac-07-mm-culoare-albastru",
       "kanca": "Ai nevoie de pixuri pentru birou sau școală?",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -4622,7 +4930,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/set-12-pixuri-cu-gel-cu-capac-07-mm-culoare-albastru",
       "kanca": "Ai nevoie de pixuri pentru birou sau școală?",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -4636,7 +4944,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/filtru-y-1-3000",
       "kanca": "Montezi o instalație sanitară nouă? | Filtru Y 1",
-      "puan": 0.863
+      "puan": 0.867
     },
     {
       "platform": "facebook",
@@ -4720,7 +5028,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/set-detector-gaz-220vac-cu-electrovalva-9-12vcc-34-7306",
       "kanca": "Clientul cere siguranță la instalația de gaz?",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -4776,7 +5084,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/conector-rapid-1213mm-eco-8728",
       "kanca": "Cum prinzi rapid furtunul de grădină? | Conector rapid",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -4832,7 +5140,7 @@
       "marka": "emmar",
       "urun": "",
       "kanca": "Lavoarul are preaplin? Alege ventilul potrivit.",
-      "puan": 0.981
+      "puan": 0.978
     },
     {
       "platform": "instagram",
@@ -4902,7 +5210,7 @@
       "marka": "ambalajshop",
       "urun": "",
       "kanca": "Desertul se vinde și cu ochii. Pune-l într-o cupă transparentă.",
-      "puan": 0.625
+      "puan": 0.64
     },
     {
       "platform": "facebook",
@@ -5056,7 +5364,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/pix-negru-mat-cu-clip-auriu-varf-10-mm-135-cm-pachet-12-bucati",
       "kanca": "Ai nevoie de pixuri pentru birou? | Pix negru mat cu clip auriu, vârf 1,0 mm",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -5070,7 +5378,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/pix-negru-mat-cu-clip-auriu-varf-10-mm-135-cm-pachet-12-bucati",
       "kanca": "Ai nevoie de pixuri pentru birou? | Pix negru mat cu clip auriu, vârf 1,0 mm",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -5084,7 +5392,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/saculet-cadou-de-craciun-cu-spiridus-din-panza-de-sac-18-20-cm-pachet-12-bucati-3-modele-asortate",
       "kanca": "Cum împachetezi cadourile mici de Crăciun? | Săculeț cadou de Crăciun cu spiriduș",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -5098,7 +5406,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/saculet-cadou-de-craciun-cu-spiridus-din-panza-de-sac-18-20-cm-pachet-12-bucati-3-modele-asortate",
       "kanca": "Cum împachetezi cadourile mici de Crăciun? | Săculeț cadou de Crăciun cu spiriduș",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -5112,7 +5420,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/lampion-decorativ-rotund-de-agatat-20-cm-culori-asortate-pachet-12-bucati",
       "kanca": "Pregătești o petrecere și camera arată goală? | Lampion decorativ rotund de agățat",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -5126,7 +5434,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/lampion-decorativ-rotund-de-agatat-20-cm-culori-asortate-pachet-12-bucati",
       "kanca": "Pregătești o petrecere și camera arată goală? | Lampion decorativ rotund de agățat",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -5140,7 +5448,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/baloane-folie-litera-a-argintii-80-cm-pachet-12-bucati-12-litera-a",
       "kanca": "Ai nevoie de decor pentru petrecere? | Baloane folie litera „A”, argintii",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -5154,7 +5462,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/baloane-folie-litera-a-argintii-80-cm-pachet-12-bucati-12-litera-a",
       "kanca": "Ai nevoie de decor pentru petrecere? | Baloane folie litera „A”, argintii",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -5168,7 +5476,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/ulei-esential-eucalyptus-eucalyptus-globulus-10-ml",
       "kanca": "Ți se pare că aerul din casă e prea închis iarna? | Ulei esențial „Eucalyptus”",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -5182,7 +5490,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/ulei-esential-eucalyptus-eucalyptus-globulus-10-ml",
       "kanca": "Ți se pare că aerul din casă e prea închis iarna? | Ulei esențial „Eucalyptus”",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -5196,7 +5504,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/set-120-etichete-tip-felicitare-pentru-cadouri-de-craciun-cu-snur-auriu-65-92-cm-modele-asortate",
       "kanca": "Ai multe cadouri de împachetat? | Set 120 etichete tip felicitare de Crăciun",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -5210,7 +5518,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/set-120-etichete-tip-felicitare-pentru-cadouri-de-craciun-cu-snur-auriu-65-92-cm-modele-asortate",
       "kanca": "Ai multe cadouri de împachetat? | Set 120 etichete tip felicitare de Crăciun",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -5224,7 +5532,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/rezerve-polifosfat-set-6-bucati-6241",
       "kanca": "Calcar în boilerul clientului? | Rezerve polifosfat",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -5280,7 +5588,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/baterie-cada-pipa-lunga-mobila-cu-furtun-dus-class-9099",
       "kanca": "Ai nevoie de baterie pentru cadă? | Baterie cada pipa lunga mobila cu furtun dus Class",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -5308,7 +5616,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/rigola-din-inox-classic-gray-700x70-8095",
       "kanca": "Cauți o rigolă pentru duș? | Rigola din inox CLASSIC GRAY 700x70",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -5336,7 +5644,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/role-porti-culisante-t-45mm-4453",
       "kanca": "Poarta culisantă nu mai merge bine? | Role porti culisante T 45mm",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -5364,7 +5672,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/moment-woodexpress-adeziv-rapid-lemn-250g-8338",
       "kanca": "Ai de lipit o bucată de lemn? | Moment woodexpress adeziv rapid lemn 250g",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -5588,7 +5896,7 @@
       "marka": "ambalajshop",
       "urun": "",
       "kanca": "Cum împachetezi covrigii pentru client?",
-      "puan": 0.196
+      "puan": 0.22
     },
     {
       "platform": "facebook",
@@ -5616,7 +5924,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/ghirlanda-decorativa-cu-cercuri-roz-albe-si-aurii-o-5-cm-3-m-pachet-12-bucati",
       "kanca": "Organizezi o petrecere acasă? | Ghirlandă decorativă cu cercuri roz, albe și aurii",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -5630,7 +5938,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/ghirlanda-decorativa-cu-cercuri-roz-albe-si-aurii-o-5-cm-3-m-pachet-12-bucati",
       "kanca": "Organizezi o petrecere acasă? | Ghirlandă decorativă cu cercuri roz, albe și aurii",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -5644,7 +5952,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/ulei-parfumat-brad-nr-06",
       "kanca": "Vrei miros de brad în casă? | Ulei parfumat „Brad”, nr. 06",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -5658,7 +5966,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/ulei-parfumat-brad-nr-06",
       "kanca": "Vrei miros de brad în casă? | Ulei parfumat „Brad”, nr. 06",
-      "puan": 0.71
+      "puan": 0.711
     },
     {
       "platform": "instagram",
@@ -5672,7 +5980,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/pene-decorative-pentru-baloane-si-decor-culori-asortate-pachet-12-bucati-12-pungi",
       "kanca": "Baloanele tale arată cam simplu? | Pene decorative pentru baloane și decor",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -5686,7 +5994,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/pene-decorative-pentru-baloane-si-decor-culori-asortate-pachet-12-bucati-12-pungi",
       "kanca": "Baloanele tale arată cam simplu? | Pene decorative pentru baloane și decor",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -5700,7 +6008,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/beteala-pentru-brad-verde-14-cm-2-m-pachet-10-bucati",
       "kanca": "Bradul tău încă arată gol? | Beteală pentru bradul de Crăciun, verde",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -5714,7 +6022,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/beteala-pentru-brad-verde-14-cm-2-m-pachet-10-bucati",
       "kanca": "Bradul tău încă arată gol? | Beteală pentru bradul de Crăciun, verde",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -5728,7 +6036,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/decoratiune-pentru-tort-la-multi-ani-rotunda-din-pvc-cu-bucatele-decorative-roz-in-interior-20-cm-pachet-12-bucati",
       "kanca": "Ai o petrecere și tortul arată simplu? | Decorațiune rotundă pentru tort „La Multi Ani”",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -5742,7 +6050,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/decoratiune-pentru-tort-la-multi-ani-rotunda-din-pvc-cu-bucatele-decorative-roz-in-interior-20-cm-pachet-12-bucati",
       "kanca": "Ai o petrecere și tortul arată simplu? | Decorațiune rotundă pentru tort „La Multi Ani”",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -5756,7 +6064,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/pistol-pulverizare-5-moduri-si-flux-reglabil-premium-8892",
       "kanca": "Iar ai uitat de udatul grădinii? | Pistol pulverizare 5 moduri si flux reglabil PREMIUM",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -5896,7 +6204,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/baterie-bucatarie-inox-pipa-flexibila-negru-6750",
       "kanca": "Ai chiuveta lângă geam? | Baterie bucatarie INOX pipa flexibila NEGRU",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -6092,7 +6400,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/pix-cu-coronita-decorativa-varf-10-mm-14-cm-culori-asortate-pachet-12-bucati",
       "kanca": "Ți se termină pixurile la birou? | Pix cu coroniță decorativă, vârf 1,0 mm",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -6106,7 +6414,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/pix-cu-coronita-decorativa-varf-10-mm-14-cm-culori-asortate-pachet-12-bucati",
       "kanca": "Ți se termină pixurile la birou? | Pix cu coroniță decorativă, vârf 1,0 mm",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -6120,7 +6428,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/set-128-etichete-felicitare-de-craciun-pentru-cadouri-cu-snur-auriu-94-67-cm-modele-asortate-1-set",
       "kanca": "Cadourile tale arată la fel de simplu? | Set 128 etichete tip felicitare de Crăciun",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -6134,7 +6442,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/set-128-etichete-felicitare-de-craciun-pentru-cadouri-cu-snur-auriu-94-67-cm-modele-asortate-1-set",
       "kanca": "Cadourile tale arată la fel de simplu? | Set 128 etichete tip felicitare de Crăciun",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -6148,7 +6456,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/punga-cadou-de-craciun-rosie-cu-globuri-si-decoratiuni-de-craciun-18-10-23-cm-pachet-12-bucati-modele-asortate",
       "kanca": "Cadourile tale arată banal în pungi simple? | Pungă cadou de Crăciun mică, roșie",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -6162,7 +6470,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/punga-cadou-de-craciun-rosie-cu-globuri-si-decoratiuni-de-craciun-18-10-23-cm-pachet-12-bucati-modele-asortate",
       "kanca": "Cadourile tale arată banal în pungi simple? | Pungă cadou de Crăciun mică, roșie",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -6176,7 +6484,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/cana-de-craciun-din-ceramica-cu-capac-si-lingurita-320-ml-model-asortat",
       "kanca": "Ți-ai terminat cadourile de Crăciun? | Cană de Crăciun din ceramică cu capac și linguriță",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -6190,7 +6498,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/cana-de-craciun-din-ceramica-cu-capac-si-lingurita-320-ml-model-asortat",
       "kanca": "Ți-ai terminat cadourile de Crăciun? | Cană de Crăciun din ceramică cu capac și linguriță",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -6204,7 +6512,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/set-aranjament-din-baloane-cu-suport-roz-cu-decoratiune-la-multi-ani-36-de-baloane-din-latex",
       "kanca": "Ai o aniversare și nu ai decor? | Set aranjament din baloane cu suport, roz",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -6218,7 +6526,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/set-aranjament-din-baloane-cu-suport-roz-cu-decoratiune-la-multi-ani-36-de-baloane-din-latex",
       "kanca": "Ai o aniversare și nu ai decor? | Set aranjament din baloane cu suport, roz",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -6232,7 +6540,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/pix-cu-trifoi-decorativ-corp-in-degrade-varf-10-mm-142-cm-culori-asortate-pachet-12-bucati",
       "kanca": "Ai nevoie de pixuri frumoase pentru cadouri? | Pix cu trifoi decorativ, corp în degrade",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -6246,7 +6554,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/pix-cu-trifoi-decorativ-corp-in-degrade-varf-10-mm-142-cm-culori-asortate-pachet-12-bucati",
       "kanca": "Ai nevoie de pixuri frumoase pentru cadouri? | Pix cu trifoi decorativ, corp în degrade",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -6344,7 +6652,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/coltar-asamblare-60606020-5329",
       "kanca": "Cum prinzi colțarele fără să se miște? | COLTAR ASAMBLARE 60*60*60*2.0",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -6372,7 +6680,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/moment-woodwaterproof-adeziv-lemn-250g-8336",
       "kanca": "Ai de lipit lemn și nu știi ce adeziv? | Moment woodwaterproof adeziv lemn 250g",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -6400,7 +6708,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/coltar-baie-cu-sertar-verde-5251",
       "kanca": "Baia ta are colțuri nefolosite? | Coltar baie cu sertar verde",
-      "puan": 0.863
+      "puan": 0.867
     },
     {
       "platform": "facebook",
@@ -6820,7 +7128,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/ulei-parfumat-brad-lamaie-scortisoara",
       "kanca": "Vrei miros de brad în casă de Crăciun? | Ulei parfumat „Brad & Lămâie & Scorțișoară”",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -6834,7 +7142,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/ulei-parfumat-brad-lamaie-scortisoara",
       "kanca": "Vrei miros de brad în casă de Crăciun? | Ulei parfumat „Brad & Lămâie & Scorțișoară”",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -6848,7 +7156,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/set-aranjament-din-baloane-negru-cu-auriu-34-de-baloane-din-latex-si-decoratiuni-pachet-6-seturi",
       "kanca": "Ai o petrecere și vrei decor repede? | Set aranjament din baloane negru cu auriu",
-      "puan": 0.969
+      "puan": 0.97
     },
     {
       "platform": "facebook",
@@ -6862,7 +7170,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/set-aranjament-din-baloane-negru-cu-auriu-34-de-baloane-din-latex-si-decoratiuni-pachet-6-seturi",
       "kanca": "Ai o petrecere și vrei decor repede? | Set aranjament din baloane negru cu auriu",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -6876,7 +7184,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/beteala-pentru-brad-aurie-14-cm-2-m-pachet-10-bucati",
       "kanca": "Ți s-a rupt iar beteala de pe brad? | Beteală pentru bradul de Crăciun, aurie",
-      "puan": 0.969
+      "puan": 0.97
     },
     {
       "platform": "facebook",
@@ -6890,7 +7198,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/beteala-pentru-brad-aurie-14-cm-2-m-pachet-10-bucati",
       "kanca": "Ți s-a rupt iar beteala de pe brad? | Beteală pentru bradul de Crăciun, aurie",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -6904,7 +7212,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/saculet-cadou-de-craciun-in-forma-de-ren-cu-aspect-plus-si-snur-de-inchidere-16-23-cm-pachet-12-bucati-culori-asortate",
       "kanca": "Cadourile tale arată banal sub brad? | Săculeț cadou de Crăciun în formă de ren",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -6918,7 +7226,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/saculet-cadou-de-craciun-in-forma-de-ren-cu-aspect-plus-si-snur-de-inchidere-16-23-cm-pachet-12-bucati-culori-asortate",
       "kanca": "Cadourile tale arată banal sub brad? | Săculeț cadou de Crăciun în formă de ren",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -6932,7 +7240,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/punga-cadou-de-craciun-rosie-cu-fulgi-de-zapada-si-inscriptia-merry-christmas-18-10-23-cm-pachet-12-bucati-modele-asortate",
       "kanca": "Ți-ai pregătit cadourile pentru Crăciun? | Pungă cadou de Crăciun mică",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -6946,7 +7254,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/punga-cadou-de-craciun-rosie-cu-fulgi-de-zapada-si-inscriptia-merry-christmas-18-10-23-cm-pachet-12-bucati-modele-asortate",
       "kanca": "Ți-ai pregătit cadourile pentru Crăciun? | Pungă cadou de Crăciun mică",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -6960,7 +7268,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/cana-de-craciun-din-ceramica-cu-capac-420-ml-cu-casute-si-brazi-model-asortat",
       "kanca": "Cafeaua ta se răcește repede iarna? | Cană de Crăciun din ceramică cu capac",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -6974,7 +7282,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/cana-de-craciun-din-ceramica-cu-capac-420-ml-cu-casute-si-brazi-model-asortat",
       "kanca": "Cafeaua ta se răcește repede iarna? | Cană de Crăciun din ceramică cu capac",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -7044,7 +7352,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/set-distribuitor-inox-cu-debitmetre-aerisitor-manual-si-robineti-de-golire-1-14-cai-9042",
       "kanca": "Ai multe circuite de încălzire în pardoseală? | Set distribuitor INOX cu debitmetre",
-      "puan": 0.945
+      "puan": 0.947
     },
     {
       "platform": "facebook",
@@ -7072,7 +7380,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/set-2-role-trafalet-microfibra-100x10x6-plus-8080",
       "kanca": "Ai de zugrăvit pereții și nu ai rolele potrivite?",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -7184,7 +7492,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/coronita-de-craciun-cu-craciunite-rosii-conuri-si-bobite-o-30-cm",
       "kanca": "Ți-ai decorat deja casa pentru Crăciun? | Coroniță de Crăciun cu crăciunițe roșii",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -7198,7 +7506,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/coronita-de-craciun-cu-craciunite-rosii-conuri-si-bobite-o-30-cm",
       "kanca": "Ți-ai decorat deja casa pentru Crăciun? | Coroniță de Crăciun cu crăciunițe roșii",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -7212,7 +7520,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/coronita-de-craciun-din-ramuri-cu-conuri-bobite-rosii-si-globuri-o-25-cm",
       "kanca": "Încă nu ai împodobit ușa pentru Crăciun? | Coroniță de Crăciun din ramuri, cu conuri",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -7226,7 +7534,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/coronita-de-craciun-din-ramuri-cu-conuri-bobite-rosii-si-globuri-o-25-cm",
       "kanca": "Încă nu ai împodobit ușa pentru Crăciun? | Coroniță de Crăciun din ramuri, cu conuri",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -7240,7 +7548,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/beteala-pentru-brad-verde-inchis-cu-varfuri-verde-deschis-14-cm-2-m-pachet-10-bucati",
       "kanca": "Brad gol de Crăciun? Vrei mai multă strălucire? | Beteală pentru bradul de Crăciun",
-      "puan": 0.898
+      "puan": 0.9
     },
     {
       "platform": "facebook",
@@ -7254,7 +7562,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/beteala-pentru-brad-verde-inchis-cu-varfuri-verde-deschis-14-cm-2-m-pachet-10-bucati",
       "kanca": "Brad gol de Crăciun? Vrei mai multă strălucire? | Beteală pentru bradul de Crăciun",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -7268,7 +7576,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/beteala-pentru-brad-albastra-14-cm-2-m-pachet-10-bucati",
       "kanca": "Bradul tău încă arată simplu? | Beteală pentru bradul de Crăciun, albastră",
-      "puan": 0.898
+      "puan": 0.9
     },
     {
       "platform": "facebook",
@@ -7282,7 +7590,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/beteala-pentru-brad-albastra-14-cm-2-m-pachet-10-bucati",
       "kanca": "Bradul tău încă arată simplu? | Beteală pentru bradul de Crăciun, albastră",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -7296,7 +7604,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/beteala-pentru-brad-argintie-14-cm-2-m-pachet-10-bucati",
       "kanca": "Bradul tău încă arată simplu? | Beteală pentru bradul de Crăciun, argintie",
-      "puan": 0.969
+      "puan": 0.97
     },
     {
       "platform": "facebook",
@@ -7310,7 +7618,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/beteala-pentru-brad-argintie-14-cm-2-m-pachet-10-bucati",
       "kanca": "Bradul tău încă arată simplu? | Beteală pentru bradul de Crăciun, argintie",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -7324,7 +7632,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/beteala-pentru-brad-rosie-14-cm-2-m-pachet-10-bucati",
       "kanca": "Bradul tău încă arată gol? | Beteală pentru bradul de Crăciun, roșie",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -7338,7 +7646,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/beteala-pentru-brad-rosie-14-cm-2-m-pachet-10-bucati",
       "kanca": "Bradul tău încă arată gol? | Beteală pentru bradul de Crăciun, roșie",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -7352,7 +7660,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/lacat-30mm-4100",
       "kanca": "Ai nevoie de un lacăt pentru dulap? | Lacat 30mm",
-      "puan": 0.171
+      "puan": 0.173
     },
     {
       "platform": "facebook",
@@ -7380,7 +7688,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/lacat-63mm-4088",
       "kanca": "Încuietoarea ta de dulap e ruptă? | Lacat 63mm",
-      "puan": 0.863
+      "puan": 0.867
     },
     {
       "platform": "facebook",
@@ -7464,7 +7772,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/lacat-38mm-4075",
       "kanca": "Iar ai pierdut cheia de la lacăt? | Lacat 38mm",
-      "puan": 0.979
+      "puan": 0.98
     },
     {
       "platform": "facebook",
@@ -7520,7 +7828,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/balon-folie-in-forma-de-brad-de-craciun-3d-verde-cu-imprimeu-de-craciun-129-179-cm-pachet-8-bucati",
       "kanca": "Încă nu ai împodobit casa pentru Crăciun? | Balon folie în formă de brad de Crăciun 3D",
-      "puan": 0.429
+      "puan": 0.43
     },
     {
       "platform": "facebook",
@@ -7534,7 +7842,7 @@
       "marka": "ferroshop",
       "urun": "https://ferroshop.ro/urun/balon-folie-in-forma-de-brad-de-craciun-3d-verde-cu-imprimeu-de-craciun-129-179-cm-pachet-8-bucati",
       "kanca": "Încă nu ai împodobit casa pentru Crăciun? | Balon folie în formă de brad de Crăciun 3D",
-      "puan": 0.46
+      "puan": 0.461
     },
     {
       "platform": "instagram",
@@ -7548,7 +7856,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/robinet-mini-12-2639",
       "kanca": "Ai nevoie de un robinet într-un loc îngust? | Robinet mini 1/2",
-      "puan": 0.966
+      "puan": 0.967
     },
     {
       "platform": "facebook",
@@ -7576,7 +7884,7 @@
       "marka": "ambalajshop",
       "urun": "",
       "kanca": "Vinzi torturi la comandă? Cutia e primul lucru pe care îl vede clientul.",
-      "puan": 0.625
+      "puan": 0.64
     },
     {
       "platform": "facebook",
@@ -7856,7 +8164,7 @@
       "marka": "emmar",
       "urun": "",
       "kanca": "Fereastra încă n-are lumini de Crăciun?",
-      "puan": 0.481
+      "puan": 0.478
     },
     {
       "platform": "facebook",
@@ -7884,7 +8192,7 @@
       "marka": "ambalajshop",
       "urun": "",
       "kanca": "Macarons-urile se vând și cu ochii. Au nevoie de o cutie în care se văd.",
-      "puan": 0.625
+      "puan": 0.64
     },
     {
       "platform": "facebook",
@@ -7940,7 +8248,7 @@
       "marka": "emmar",
       "urun": "",
       "kanca": "Masa de Crăciun se pune din timp. Ai deja farfuriile de prezentare?",
-      "puan": 0.481
+      "puan": 0.478
     },
     {
       "platform": "facebook",
@@ -7968,7 +8276,7 @@
       "marka": "ambalajshop",
       "urun": "",
       "kanca": "Vinzi prăjituri la bucată? Pune-le pe o tăviță care arată bine.",
-      "puan": 0.893
+      "puan": 0.88
     },
     {
       "platform": "facebook",
@@ -8024,7 +8332,7 @@
       "marka": "emmar",
       "urun": "",
       "kanca": "Vrei să schimbi atmosfera din living fără prea mult efort?",
-      "puan": 0.481
+      "puan": 0.478
     },
     {
       "platform": "facebook",
@@ -8052,7 +8360,7 @@
       "marka": "ambalajshop",
       "urun": "",
       "kanca": "Faci burgeri la pachet? Ambalajul contează la fel de mult ca rețeta.",
-      "puan": 0.964
+      "puan": 0.96
     },
     {
       "platform": "facebook",
@@ -8108,7 +8416,7 @@
       "marka": "emmar",
       "urun": "",
       "kanca": "Mai ai loc de globuri în brad?",
-      "puan": 0.481
+      "puan": 0.478
     },
     {
       "platform": "facebook",
@@ -8136,7 +8444,7 @@
       "marka": "ambalajshop",
       "urun": "",
       "kanca": "Ai torturi de livrat și vrei o cutie care se remarcă?",
-      "puan": 0.625
+      "puan": 0.64
     },
     {
       "platform": "facebook",
@@ -8192,7 +8500,7 @@
       "marka": "emmar",
       "urun": "",
       "kanca": "Mâine e Moș Nicolae. Ai ambalat cadourile?",
-      "puan": 0.481
+      "puan": 0.478
     },
     {
       "platform": "facebook",
@@ -8220,7 +8528,7 @@
       "marka": "emmar",
       "urun": "",
       "kanca": "Un Moș Crăciun în plus lângă brad?",
-      "puan": 0.481
+      "puan": 0.478
     },
     {
       "platform": "facebook",
@@ -8248,7 +8556,7 @@
       "marka": "ambalajshop",
       "urun": "",
       "kanca": "Vinzi prăjituri sau brioșe la bucată? Ai nevoie de o cutie care se vede.",
-      "puan": 0.196
+      "puan": 0.22
     },
     {
       "platform": "facebook",
@@ -8304,7 +8612,7 @@
       "marka": "emmar",
       "urun": "",
       "kanca": "Moș Nicolae se apropie. Ai ambalat deja cadourile?",
-      "puan": 0.481
+      "puan": 0.478
     },
     {
       "platform": "facebook",
@@ -8332,7 +8640,7 @@
       "marka": "ambalajshop",
       "urun": "",
       "kanca": "Comenzi de pizza la pachet? Ai nevoie de cutii la îndemână.",
-      "puan": 0.196
+      "puan": 0.22
     },
     {
       "platform": "facebook",
@@ -8388,7 +8696,7 @@
       "marka": "ambalajshop",
       "urun": "",
       "kanca": "Tapetezi tăvile la fiecare șarjă de coacere?",
-      "puan": 0.625
+      "puan": 0.64
     },
     {
       "platform": "facebook",
@@ -8444,7 +8752,7 @@
       "marka": "emmar",
       "urun": "",
       "kanca": "Se apropie Moș Nicolae, iar casa începe să se simtă a Crăciun.",
-      "puan": 0.481
+      "puan": 0.478
     },
     {
       "platform": "facebook",
@@ -8472,7 +8780,7 @@
       "marka": "ambalajshop",
       "urun": "",
       "kanca": "Livrezi la pachet și vrei tacâmuri la îndemână?",
-      "puan": 0.196
+      "puan": 0.22
     },
     {
       "platform": "facebook",
@@ -8528,7 +8836,7 @@
       "marka": "emmar",
       "urun": "",
       "kanca": "Se apropie Moș Nicolae, iar petrecerea de Crăciun nu e completă fără căciuli pentru toți.",
-      "puan": 0.481
+      "puan": 0.478
     },
     {
       "platform": "facebook",
@@ -8570,7 +8878,7 @@
       "marka": "ambalajshop",
       "urun": "",
       "kanca": "Doner sau kebab la pachet? Ai nevoie de o cutie care se închide simplu.",
-      "puan": 0.625
+      "puan": 0.64
     },
     {
       "platform": "facebook",
@@ -8612,7 +8920,7 @@
       "marka": "emmar",
       "urun": "",
       "kanca": "Se apropie Crăciunul și luminile calde chiar contează.",
-      "puan": 0.481
+      "puan": 0.478
     },
     {
       "platform": "facebook",
@@ -8640,7 +8948,7 @@
       "marka": "emmar",
       "urun": "",
       "kanca": "Se apropie Crăciunul. Ai pregătit luminițele?",
-      "puan": 0.481
+      "puan": 0.478
     },
     {
       "platform": "facebook",
@@ -8668,7 +8976,7 @@
       "marka": "ambalajshop",
       "urun": "",
       "kanca": "Comenzi de mâncare la pachet? Ai nevoie de caserole potrivite.",
-      "puan": 0.625
+      "puan": 0.64
     },
     {
       "platform": "facebook",
@@ -8724,7 +9032,7 @@
       "marka": "emmar",
       "urun": "",
       "kanca": "Vrei să dai bradului un aer diferit în acest Crăciun?",
-      "puan": 0.481
+      "puan": 0.478
     },
     {
       "platform": "facebook",
@@ -8752,7 +9060,7 @@
       "marka": "ambalajshop",
       "urun": "",
       "kanca": "Produsele tale de cofetărie și patiserie merită o cutie cu toartă.",
-      "puan": 0.625
+      "puan": 0.64
     },
     {
       "platform": "facebook",
@@ -8808,7 +9116,7 @@
       "marka": "emmar",
       "urun": "",
       "kanca": "Cadourile de Crăciun sunt gata. Dar ambalajul?",
-      "puan": 0.481
+      "puan": 0.478
     },
     {
       "platform": "facebook",
@@ -8836,7 +9144,7 @@
       "marka": "ambalajshop",
       "urun": "",
       "kanca": "Pizza la pachet are nevoie de o cutie potrivită.",
-      "puan": 0.893
+      "puan": 0.88
     },
     {
       "platform": "facebook",
@@ -8892,7 +9200,7 @@
       "marka": "emmar",
       "urun": "",
       "kanca": "Se apropie sărbătorile. Bradul tău e gata?",
-      "puan": 0.481
+      "puan": 0.478
     },
     {
       "platform": "facebook",
@@ -8920,7 +9228,7 @@
       "marka": "ambalajshop",
       "urun": "",
       "kanca": "Supe și deserturi la pachet: ai și lingura?",
-      "puan": 0.625
+      "puan": 0.64
     },
     {
       "platform": "facebook",
@@ -9018,7 +9326,7 @@
       "marka": "ambalajshop",
       "urun": "https://ambalajshop.ro/urun/pahar-din-carton-coffe-12-oz-50-buc-h8aLD",
       "kanca": "☕ Pahare din carton pentru cafea – 12 oz",
-      "puan": 0.196
+      "puan": 0.22
     },
     {
       "platform": "facebook",
@@ -9074,7 +9382,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/calendar-de-advent-din-lemn-in-forma-de-brad-cu-24-de-sertarase-41-cm",
       "kanca": "🎄✨ Numără zilele până la Crăciun într-un mod special!",
-      "puan": 0.481
+      "puan": 0.478
     },
     {
       "platform": "facebook",
@@ -9102,7 +9410,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/cana-de-craciun-din-ceramica-350-ml-cu-ilustratii-de-craciun-model-asortat",
       "kanca": "🎄☕ Descoperă cana de Crăciun din ceramică, de 350 ml, cu ilustrații festive și modele asortate! 🧸🎁",
-      "puan": 0.481
+      "puan": 0.478
     },
     {
       "platform": "facebook",
@@ -9130,7 +9438,7 @@
       "marka": "ambalajshop",
       "urun": "https://ambalajshop.ro/produs/cutie-pizza-32x32-cm-craciun-natur-100-bucset-K6zlb",
       "kanca": "🍕🎄 Crăciunul vine și în pizzeria ta!",
-      "puan": 0.196
+      "puan": 0.22
     },
     {
       "platform": "facebook",
@@ -9186,7 +9494,7 @@
       "marka": "emmar",
       "urun": "https://emmar.ro/produs/instalatie-luminoasa-pe-fir-de-cupru-50-led-uri-multicolore-5-m-pe-baterii-3-aa-neincluse-pachet-20-bucati",
       "kanca": "🎄✨ Lumini multicolore pentru magia sărbătorilor! 🌈",
-      "puan": 0.481
+      "puan": 0.478
     },
     {
       "platform": "facebook",
@@ -9242,7 +9550,7 @@
       "marka": "ambalajshop",
       "urun": "https://ambalajshop.ro/urun/pahar-din-carton-coffe-8-oz-50-buc-SgQom",
       "kanca": "☕ Cafeaua bună merită un pahar potrivit!",
-      "puan": 0.196
+      "puan": 0.22
     },
     {
       "platform": "facebook",
@@ -9256,230 +9564,6 @@
       "marka": "ambalajshop",
       "urun": "https://ambalajshop.ro/urun/pahar-din-carton-coffe-8-oz-50-buc-SgQom",
       "kanca": "☕ Cafeaua bună merită un pahar potrivit!",
-      "puan": 0.5
-    },
-    {
-      "platform": "instagram",
-      "tur": "gorsel",
-      "id": "18112380806262220",
-      "zaman": "2026-11-11T22:04:21+0000",
-      "adres": "https://www.instagram.com/p/Dfngtm-CkDS/",
-      "izlenme": null,
-      "begeni": 1,
-      "yorum": 0,
-      "marka": "ambalajshop",
-      "urun": "https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-craciun-alba-100-bucset-Gky6Z",
-      "kanca": "🍕🎄 Crăciunul vine și în pizzeria ta!",
-      "puan": 0.625
-    },
-    {
-      "platform": "facebook",
-      "tur": "gorsel",
-      "id": "721940204339192_122188061942974055",
-      "zaman": "2026-11-11T22:03:57+0000",
-      "adres": "https://www.facebook.com/122193792152974055/posts/122188061942974055",
-      "izlenme": null,
-      "begeni": 0,
-      "yorum": 0,
-      "marka": "ambalajshop",
-      "urun": "https://ambalajshop.ro/urun/cutie-pizza-32x32-cm-craciun-alba-100-bucset-Gky6Z",
-      "kanca": "🍕🎄 Crăciunul vine și în pizzeria ta!",
-      "puan": 0.5
-    },
-    {
-      "platform": "instagram",
-      "tur": "gorsel",
-      "id": "18148371898575849",
-      "zaman": "2026-11-11T22:00:24+0000",
-      "adres": "https://www.instagram.com/p/DfngQuuimJx/",
-      "izlenme": null,
-      "begeni": 0,
-      "yorum": 0,
-      "marka": "ferroshop",
-      "urun": "https://ferroshop.ro/urun/set-furtun-20m-cu-3-conectori-si-duza-2-moduri-eco-9085",
-      "kanca": "💦🌿 Pregătește-ți grădina pentru o udare mai ușoară!",
-      "puan": 0.5
-    },
-    {
-      "platform": "facebook",
-      "tur": "gorsel",
-      "id": "1381610295044464_122104742763541729",
-      "zaman": "2026-11-11T22:00:01+0000",
-      "adres": "https://www.facebook.com/122121783183541729/posts/122104742763541729",
-      "izlenme": null,
-      "begeni": 0,
-      "yorum": 0,
-      "marka": "ferroshop",
-      "urun": "https://ferroshop.ro/urun/set-furtun-20m-cu-3-conectori-si-duza-2-moduri-eco-9085",
-      "kanca": "💦🌿 Pregătește-ți grădina pentru o udare mai ușoară!",
-      "puan": 0.5
-    },
-    {
-      "platform": "instagram",
-      "tur": "gorsel",
-      "id": "17892034722622041",
-      "zaman": "2026-11-11T21:55:48+0000",
-      "adres": "https://www.instagram.com/p/DfnfvXbChZM/",
-      "izlenme": null,
-      "begeni": 0,
-      "yorum": 0,
-      "marka": "emmar",
-      "urun": "https://emmar.ro/produs/set-36-globuri-si-ornamente-de-craciun-in-tub-rosu-cu-alb-6-cm",
-      "kanca": "🎄❤️ Pregătește bradul pentru magia Crăciunului!",
-      "puan": 0.481
-    },
-    {
-      "platform": "facebook",
-      "tur": "gorsel",
-      "id": "1294303120443630_122119753083501036",
-      "zaman": "2026-11-11T21:55:27+0000",
-      "adres": "https://www.facebook.com/122130183249501036/posts/122119753083501036",
-      "izlenme": null,
-      "begeni": 0,
-      "yorum": 0,
-      "marka": "emmar",
-      "urun": "https://emmar.ro/produs/set-36-globuri-si-ornamente-de-craciun-in-tub-rosu-cu-alb-6-cm",
-      "kanca": "🎄❤️ Pregătește bradul pentru magia Crăciunului!",
-      "puan": 0.5
-    },
-    {
-      "platform": "instagram",
-      "tur": "gorsel",
-      "id": "18016726778988336",
-      "zaman": "2026-11-11T21:01:46+0000",
-      "adres": "https://www.instagram.com/p/DfnZjqzChfE/",
-      "izlenme": null,
-      "begeni": 1,
-      "yorum": 0,
-      "marka": "ambalajshop",
-      "urun": "https://ambalajshop.ro/urun/hartie-pentru-tava-naturala-30-x-40-cm-6prTB",
-      "kanca": "🍽️ Hârtie alimentară naturală pentru tavă – 30 × 40 cm",
-      "puan": 0.625
-    },
-    {
-      "platform": "facebook",
-      "tur": "gorsel",
-      "id": "721940204339192_122188056824974055",
-      "zaman": "2026-11-11T21:01:25+0000",
-      "adres": "https://www.facebook.com/122193792152974055/posts/122188056824974055",
-      "izlenme": null,
-      "begeni": 0,
-      "yorum": 0,
-      "marka": "ambalajshop",
-      "urun": "https://ambalajshop.ro/urun/hartie-pentru-tava-naturala-30-x-40-cm-6prTB",
-      "kanca": "🍽️ Hârtie alimentară naturală pentru tavă – 30 × 40 cm",
-      "puan": 0.5
-    },
-    {
-      "platform": "facebook",
-      "tur": "gorsel",
-      "id": "1381610295044464_122104703451541729",
-      "zaman": "2026-11-11T20:49:01+0000",
-      "adres": "https://www.facebook.com/122121783183541729/posts/122104703451541729",
-      "izlenme": null,
-      "begeni": 0,
-      "yorum": 0,
-      "marka": "ferroshop",
-      "urun": "https://ferroshop.ro/urun/lacat-25mm-4084",
-      "kanca": "🔒 Lacăt cu cheie – 25 mm 🔑",
-      "puan": 0.5
-    },
-    {
-      "platform": "facebook",
-      "tur": "gorsel",
-      "id": "721940204339192_122188025402974055",
-      "zaman": "2026-11-11T18:01:21+0000",
-      "adres": "https://www.facebook.com/122193792152974055/posts/122188025402974055",
-      "izlenme": null,
-      "begeni": 0,
-      "yorum": 0,
-      "marka": "ambalajshop",
-      "urun": "https://ambalajshop.ro/urun/cutii-servetele-2-straturi-D2VkP",
-      "kanca": "Micas Șervețele Fine Pop-up 2 Straturi 200 Buc",
-      "puan": 0.5
-    },
-    {
-      "platform": "instagram",
-      "tur": "gorsel",
-      "id": "17933833149165711",
-      "zaman": "2026-11-11T18:00:45+0000",
-      "adres": "https://www.instagram.com/p/DfnE2NjCmld/",
-      "izlenme": null,
-      "begeni": 0,
-      "yorum": 0,
-      "marka": "emmar",
-      "urun": "https://emmar.ro/produs/coronita-de-craciun-cu-conuri-de-brad-bobite-albe-si-frunze-verzi-30-cm-pachet-6-bucati",
-      "kanca": "Coroniță de Crăciun cu conuri, bobițe albe și frunze verzi, 30 cm – pachet 6 bucăți",
-      "puan": 0.481
-    },
-    {
-      "platform": "facebook",
-      "tur": "gorsel",
-      "id": "1294303120443630_122119698735501036",
-      "zaman": "2026-11-11T18:00:15+0000",
-      "adres": "https://www.facebook.com/122130183249501036/posts/122119698735501036",
-      "izlenme": null,
-      "begeni": 0,
-      "yorum": 0,
-      "marka": "emmar",
-      "urun": "https://emmar.ro/produs/coronita-de-craciun-cu-conuri-de-brad-bobite-albe-si-frunze-verzi-30-cm-pachet-6-bucati",
-      "kanca": "Coroniță de Crăciun cu conuri, bobițe albe și frunze verzi, 30 cm – pachet 6 bucăți",
-      "puan": 0.5
-    },
-    {
-      "platform": "instagram",
-      "tur": "gorsel",
-      "id": "18105763424530974",
-      "zaman": "2026-11-11T10:59:00+0000",
-      "adres": "https://www.instagram.com/p/DfmUkjsCpXP/",
-      "izlenme": null,
-      "begeni": 0,
-      "yorum": 0,
-      "marka": "ferroshop",
-      "urun": "https://ferroshop.ro/urun/lacat-25mm-4084",
-      "kanca": "Lacat 25mm (GS-MP25)",
-      "puan": 0.5
-    },
-    {
-      "platform": "instagram",
-      "tur": "gorsel",
-      "id": "18131579041817842",
-      "zaman": "2026-11-11T10:58:33+0000",
-      "adres": "https://www.instagram.com/p/DfmUhNZCj9M/",
-      "izlenme": null,
-      "begeni": 0,
-      "yorum": 0,
-      "marka": "emmar",
-      "urun": "https://emmar.ro/produs/coronita-decorativa-de-agatat-cu-mos-craciun-si-bobite-rosii-20-cm-pachet-6-bucati",
-      "kanca": "Coroniță de Crăciun de agățat, cu Moș Crăciun și bobițe roșii, 20 cm – pachet 6 bucăți",
-      "puan": 0.481
-    },
-    {
-      "platform": "instagram",
-      "tur": "gorsel",
-      "id": "18018650234974477",
-      "zaman": "2026-11-11T09:00:32+0000",
-      "adres": "https://www.instagram.com/p/DfmHAwgCpnf/",
-      "izlenme": null,
-      "begeni": 1,
-      "yorum": 0,
-      "marka": "ambalajshop",
-      "urun": "https://ambalajshop.ro/urun/cutii-meniu-personalizate-1hJhR",
-      "kanca": "Cutii Meniu Personalizate — 19×11×7 cm Natur Personalizat (400 buc/set)",
-      "puan": 0.625
-    },
-    {
-      "platform": "facebook",
-      "tur": "gorsel",
-      "id": "721940204339192_122187936686974055",
-      "zaman": "2026-11-11T09:00:08+0000",
-      "adres": "https://www.facebook.com/122193792152974055/posts/122187936686974055",
-      "izlenme": null,
-      "begeni": 0,
-      "yorum": 0,
-      "marka": "ambalajshop",
-      "urun": "https://ambalajshop.ro/urun/cutii-meniu-personalizate-1hJhR",
-      "kanca": "Cutii Meniu Personalizate — 19×11×7 cm Natur Personalizat (400 buc/set)",
       "puan": 0.5
     }
   ]
