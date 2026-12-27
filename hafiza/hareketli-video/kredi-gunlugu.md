@@ -50,3 +50,4 @@ YARIM: S1B02 "Ucenicul" — GÜNCEL (26.12 23:15): hazır 8/22. Mac ~/Downloads 
   k19 = Character_speaking_in_workshop_66d85e50.mp4 · k21 = Character_speaking_in_workshop_6567a40e.mp4.
   KALAN 14: K2, K3, K5, K6, K7, K8, K10, K13, K14, K16, K17, K18, K20, K22 (Luca/Vasile/komşular gerekiyor). Luca sesi yalnız matiskutu'da (02.01'e kadar dinlenmede) →
   emmar/mahmutbulut25'e Luca karakteri kurulmalı (dosya yükleme gerekir: HESAPLAR "YÖNETMEN KARARI" 2. madde). Sıradaki krediler: emmar 27.12 20:54, mahmutbulut25 27.12 21:13.
+| 2026-12-27 10:59 (kurye videosu görevi) | emmarromania (/u/5) + mahmutbulut25 (/u/3) — sadece kredi okundu | 10 / 10 | 0 | 10 / 10 | kurye videosu: üretilmedi, tek hesapta 20 kredi yok (diğer 4 hesap dinlenmede). Hesap uyarısı YOK. JS kullanılmadı. |

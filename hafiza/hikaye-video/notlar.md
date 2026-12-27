@@ -64,3 +64,9 @@
 - Hazır (office projesi "Dec 24 - 16:12", varlık "Cook holding empty foil tray"): V1 = teslimat resmi (şekil DOĞRU: ürün fotoğrafı referans + "rectangular aluminium foil tray, open top, no lid, ribbed sides, rolled crimped rim, ribbed flat bottom; not a plastic box, not a ceramic baking dish, no handles"), V2 = sorun resmi (V1'den Edit). DİKKAT: Edit yeni varlık açmıyor, aynı varlığın V2'si oluyor → klip 2 için V1 seçilemeyebilir; teslimat resmini önce indir (1K) ya da Edit yerine ayrı üretim yap.
 - ⚠️ İlk Veo üretiminde "We noticed some unusual activity…" → office hesabı dinlenmede (HESAPLAR.md). Sebep büyük ihtimalle aynı sayfa oturumunda JS dosya-yükleme kancası. Bundan sonra kurye videosunda ürün fotoğrafını YÜKLEME: şekli prompta ayrıntılı yaz (SABLON 9b); yükleme şartsa yükledikten sonra sayfayı yenile ve ≥10 dk bekle.
 - Ertesi gün aynı ürün kullanılabilir (yapılmadı); kuyrukta yine varsa öncelik ver.
+
+## 2026-12-27 — kurye videosu ÜRETİLMEDİ (20 kredili hesap yok)
+- Kuyruk (tarih 2026-12-27) 2 AmbalajShop ürünü: 01 Forma Copt Aluminiu 201g, 02 Cutie Carton Cozonac cu Fereastră. İkisi de son 7 günde hikâye yapılmadı → yarın kuyrukta varsa öncelik.
+- Hesaplar 10:59 (RO): matiskutu, office (02.01'e kadar), novapakro, parmatisro (31.12'ye kadar) dinlenmede. Aktif ikisi: emmar 10 kredi (yenilenme 20:54), mahmutbulut25 10 kredi (yenilenme 21:13) — günlük kredileri dün gece Nea Ursuz S1B02'ye gitti.
+- Tek hesapta 20 kredi yok; klipleri iki hesaba bölmek (aynı Chrome'da art arda hesap değiştirme) 26.12 işaretlenme desenine benziyor → yapılmadı. Flow'a sadece avatar menüsünden kredi okumak için girildi; JS yok, üretim yok.
+- İpucu: kurye videosu sabah çalışıyor ama aktif hesaplar akşam (20:54/21:13) yenileniyor ve gece dizi tarafından harcanıyor. Dinlenmeler bitene kadar (31.12/02.01) kurye videosu için sabah 20 kredi kalmıyor; ya dizi her hesapta sabaha 20 kredi bırakmalı ya da kurye görevi yenilenmeden sonra (≈21:30 RO) çalışmalı.
