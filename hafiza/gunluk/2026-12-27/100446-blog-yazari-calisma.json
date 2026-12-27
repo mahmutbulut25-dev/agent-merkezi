@@ -1,0 +1,23 @@
+{
+  "zaman": "2026-12-27 10:04",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 235,
+  "rapor": "✍️ Editörün işaretlediği termosigilare (kap folyolama) yazısını aynı dosyada düzelttim.\n\n⚠️ Editör notu yarıda kesik geldi. Yalnız ilk maddeyi görebildim; başka madde ya da dosya varsa onlara dokunmadım.\n\n• İlk cümle: makinenin kapla aynı ölçüde olması gerektiği yanlıştı. Artık çerçeve kapla aynı şekil ve ölçüde, makine de o çerçeveyi kabul etmeli diyor.\n• \"Pe scurt\" (özet) kutusundaki ilgili maddeyi ve onay dosyasındaki Türkçe çeviriyi buna uydurdum.\n• Ek düzeltme: 187 mm kap için rulo başına en fazla kapatma sayısı yaklaşık 1060 değil, 1070.\n\nFiyat, mağaza linki ve site adı biçimi değişmedi. Yazı onay klasöründe.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Blogger · Kap kapatma (folyo yapıştırma): makine, çerçeve ve kap uyumu → Blogger (ambalajshop): yayınlandı https://ghidulambalajelor.blogspot.com/2026/12/termosigilarea-caserolelor-ce-rama-ce.html · Telegram'a duyuruldu https://t.me/ambalajshop_ro/56"
+  ],
+  "tetiklenen": [],
+  "hatalar": [
+    "ambalajshop-tumblr-cutii-popcorn.json: blog yazısı çok kısa (264 kelime; en az 300 kelime)"
+  ],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: ambalajshop-tumblr-cutii-popcorn.json: aynı konu bu markada zaten yayında (https://ghidulambalajelor.blogspot.com/2026/12/cutii-pentru-cartofi-prajiti-ce-marime.html); tekrar yazı SEO'ya zarar verir",
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
