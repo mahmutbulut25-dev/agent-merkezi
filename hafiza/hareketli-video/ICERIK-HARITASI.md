@@ -122,9 +122,9 @@ referans resim: karakterler/nea-ursuz.png).
 TANTI LILI — kapı komşusu (palier vecina), 60'larında, enerjik, her şeyi bilen, sıcak. Stil v2'de GERÇEK İNSAN; pilottaki görünüşüyle aynı kimlik: kısa gri saç, gözlük, bordo örgü hırka, önlük. Nea Ursuz'la tatlı atışma
 (romantik DEĞİL; mahalle dostluğu). Sarmale'si meşhur. İlk bölümde resmi üretilip karakterler/tanti-lili.png olur.
 
-LUCA — 35, Nea Ursuz'un yeğeni; pizzacılığı bırakıp amcasının servisine ÇIRAK oldu (§0c). Stilize (Flow: "Mesterul Luca", ses "Achird" — DEĞİŞMEZ). Sakin, saf, aşırı dürüst, iyi kalpli; arızayı doğru bulur ve dürüstçe söyler. Serviste mavi iş tulumu + bere (pilot/S1B01'de pizzacı önlüğü). "Uite, vine chiria!" takılmalarının hedefi.
+LUCA — 35, Nea Ursuz'un yeğeni; pizzacılığı bırakıp amcasının servisine ÇIRAK oldu (§0c). Stilize (Flow: "Mesterul Luca", ses 27.12'den itibaren "Sadachbia özel" (genç, dolgun, enerjik; patron isteği) — bundan sonra DEĞİŞMEZ). Sakin, saf, aşırı dürüst, iyi kalpli; arızayı doğru bulur ve dürüstçe söyler. Serviste mavi iş tulumu + bere (pilot/S1B01'de pizzacı önlüğü). "Uite, vine chiria!" takılmalarının hedefi.
 
-(Flow: matiskutu → "Mesterul Luca"; ses "Achird"; karakterler/luca.png.)
+(Flow: matiskutu → "Mesterul Luca"; ses "Sadachbia özel" (27.12); karakterler/luca.png.)
 
 DOMNUL VASILE — blok yöneticisi (administratorul), 50'lerinde, hep elinde dosya, kuralcı ama iyi kalpli.
 Gerektiğinde girer; resmi ilk girişinde sabitlenir.

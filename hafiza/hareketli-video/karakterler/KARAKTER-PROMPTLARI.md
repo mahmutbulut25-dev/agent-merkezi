@@ -26,7 +26,7 @@ sulky but lovable, never angry".
 "LUCA: a stylized Romanian man about 35, Nea Ursuz's nephew, slim, short dark hair, short dark beard, kind calm eyes, gentle
 innocent smile. At the service: blue mechanic overalls with oil stains over a white t-shirt, dark knitted beanie. (Pilot and
 episode 1 only: dark red pizza apron over a white t-shirt.) Calm, naive, extremely honest, speaks simply."
-Ses: Flow "Achird" + "Romanian man about 35, native Romanian accent, friendly, calm, warm, natural pace".
+Ses (27.12.2026'dan itibaren): Flow "Sadachbia özel" = Sadachbia + "Romanian young man about 25, native Romanian accent, strong full deep voice, energetic and confident, cheerful, clear natural pace". (Eski Achird sesi kullanılmaz.)
 
 ## TANTI LILI (S1B02+ gerçekçi)
 "TANTI LILI: a photorealistic fictional Romanian woman about 62, short grey bob haircut, round glasses, warm lively face,

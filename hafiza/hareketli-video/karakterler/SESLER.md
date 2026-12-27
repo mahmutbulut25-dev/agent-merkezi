@@ -2,7 +2,7 @@
 | Karakter | Flow sesi | Ses tarifi |
 |---|---|---|
 | Nea Ursuz | Algenib | Romanian grandfather about 65, native Romanian accent, warm gravelly voice, funny grumpy grumbling, sulky but lovable, never angry |
-| Mesterul Luca | Achird | Romanian pizza maker about 35, native Romanian accent, friendly, calm, warm, natural pace |
+| Mesterul Luca | Sadachbia + özel tarif ("Sadachbia özel") — 27.12.2026 patron: "çırağın sesi biraz daha büyük sesi olsun yani genç delikanlı sesi" (önceki Achird özel KULLANILMAZ) | Romanian young man about 25, native Romanian accent, strong full deep voice, energetic and confident, cheerful, clear natural pace |
 | Tanti Lili | Gacrux + özel tarif ("Gacrux özel") | Romanian woman about 60, native Romanian accent, cheerful, quick, warm, motherly |
 | Ioana | Vindemiatrix + özel tarif ("Vindemiatrix özel"); tarif sonuna ", soft and emotional" | Romanian young woman about 25, native Romanian accent, patient, kind, bright |
 | Domnul Vasile | Charon + özel tarif ("Charon özel", 27.12 mahmutbulut25) | Romanian man about 55, native Romanian accent, formal, slightly pompous, good-hearted |

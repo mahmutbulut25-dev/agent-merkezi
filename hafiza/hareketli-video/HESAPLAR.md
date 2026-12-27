@@ -39,9 +39,9 @@ Amaç: hiçbir Google hesabı kısıtlanmasın, askıya alınmasın, şüpheli i
 | 1 | matiskutu@gmail.com | ⚠️ DİNLENMEDE: 02.01.2027'ye kadar (26.12 12:03 Veo K10 üretiminde "Olağan dışı etkinlikler tespit ettik. Sayfayı değiştiren tarayıcı uzantıları…" = hesap uyarısı; kredi iade). ANA hesap; Nea Ursuz + Mesterul Luca burada kayıtlı | evet | evet |
 | 2 | office@ambalajshop.ro | ⚠️ DİNLENMEDE: 02.01.2027'ye kadar (26.12 09:55 kurye videosu Veo üretiminde "We noticed some unusual activity. Note that browser extensions that modify the page may cause issues" = hesap uyarısı; aynı sayfada dosya yüklemek için HTMLInputElement.click JS kancası kurulmuştu). Kurye videosu bu sürede sıradaki dinlenmeyen hesabı kullanır. Eski not: kurye videosu kredisi (günlük ilk 20) artık BU hesaptan (24.12 23:32) (24.12 'upgrade' bandı = kredi bitti, uyarı DEĞİL; yönetmen dinlendirmeyi kaldırdı, 25.12'den normal) · proje "Dec 24 - 16:12" | evet: Nea Ursuz (Algenib custom) | evet (Nea Ursuz) |
 | 3 | novapakro@gmail.com | ⚠️ DİNLENMEDE: 31.12.2026'ye kadar (24.12 22:15 Nano Banana resim üretiminde "Kullanım sınırınıza ulaştınız" = sınır uyarısı; ~16 resim/gün çok fazla). Normalde: günlük ilk 20 kredi AmbalajShop kurye videosuna ayrılır; dinlenmedeyken kurye videosu sıradaki dinlenmeyen hesabı kullanır | evet: proje "Nea Ursuz – novapakro" (/u/2/): Nea Ursuz (Algenib özel), Tanti Lili (Gacrux özel), Radu (Puck özel) | evet |
-| 4 | emmarromania@gmail.com | AKTİF · yenilenme 20:54 · proje "Nea Ursuz – emmar" (/u/5/) | evet: Nea Ursuz, Tanti Lili, Ioana, Radu, Andreea, Mesterul Luca (27.12, Achird özel) (özel sesler, SESLER.md) | evet |
+| 4 | emmarromania@gmail.com | AKTİF · yenilenme 20:54 · proje "Nea Ursuz – emmar" (/u/5/) | evet: Nea Ursuz, Tanti Lili, Ioana, Radu, Andreea, Mesterul Luca (27.12; ses 27.12 13:40 "Sadachbia özel"e çevrildi) (özel sesler, SESLER.md) | evet |
 | 6 | parmatisro@gmail.com | ⚠️ DİNLENMEDE: 31.12.2026'ye kadar (24.12 22:42 Veo üretiminde "Olağan dışı etkinlikler tespit ettik. Sayfayı değiştiren tarayıcı uzantıları…" = hesap uyarısı; kredi iade edildi). Kurulum 24.12 22:28–22:36: proje "Nea Ursuz – parmatisro", yenilenme 22:37 | evet: Nea Ursuz (Algenib özel), Radu (Puck özel), Mihai (Umbriel özel), Andreea (Autonoe özel) | evet |
-| 5 | mahmutbulut25@gmail.com | AKTİF · yenilenme 21:13 · proje "Nea Ursuz – mahmutbulut25" (/u/3/) (patron 24.12 19:41 onayı) | evet: Nea Ursuz, Tanti Lili, Radu, Mesterul Luca (27.12, Achird özel), Domnul Vasile (27.12, Charon özel) | evet |
+| 5 | mahmutbulut25@gmail.com | AKTİF · yenilenme 21:13 · proje "Nea Ursuz – mahmutbulut25" (/u/3/) (patron 24.12 19:41 onayı) | evet: Nea Ursuz, Tanti Lili, Radu, Mesterul Luca (27.12; ses 27.12 13:40 "Sadachbia özel"e çevrildi), Domnul Vasile (27.12, Charon özel) | evet |
 
 ## İlk kullanımda hesap kurulumu (her hesap 1 kez)
 1. flow.google.com → yeni proje "Nea Ursuz – karakterler".
@@ -130,3 +130,5 @@ YÖNETMEN KARARI (kesin, 26.12):
 
 ## 27.12.2026 — JS'siz yükleme
 Flow'a dosya yükleme artık sürükle-bırak ile (notlar.md 27.12). Kanca/JS yok. Yine de yüklemeden sonra sayfa yenilenir ve ≥10 dk sonra Veo başlatılır (bugün iki hesapta da uyarı çıkmadı).
+
+- 27.12.2026 13:40: Luca sesi emmar ve mahmutbulut25 projelerinde "Sadachbia özel" yapıldı (karakter sayfası → Kaldır → Ses seçin → Sadachbia → Performansı özelleştirin → Yeni ses kaydet → Karaktere ekle; kredi harcamaz). matiskutu dinlenmeden dönünce (02.01) aynısı yapılacak.
