@@ -146,3 +146,4 @@
 | 2026-12-27 | Client cu hidrofor? Ce vas recomanzi? \| Vas expansiune orizontal 150L \| Emmar.ro #Shorts | https://emmar.ro/produs/vas-expansiune-orizontal-150l-3097 |  | FB+IG: ✓ 1906487440375645 |
 | 2026-12-27 | Uzi grădina și stai cu ceasul? \| Temporizator mecanic 2 ore \| Emmar.ro #Shorts | https://emmar.ro/produs/temporizator-mecanic-2-ore-8801 |  | FB+IG: ✓ 2275980483792082 |
 | 2026-12-27 | Client cu hidrofor? Ce vas recomanzi? \| Vas expansiune orizontal 150L \| Emmar.ro #Shorts | https://emmar.ro/produs/vas-expansiune-orizontal-150l-3097 |  | https://youtube.com/shorts/a3qyUpDkct4 |
+| 2026-12-27 | Uzi grădina și stai cu ceasul? \| Temporizator mecanic 2 ore \| Emmar.ro #Shorts | https://emmar.ro/produs/temporizator-mecanic-2-ore-8801 |  | https://youtube.com/shorts/UEFrHOzAGO8 |
