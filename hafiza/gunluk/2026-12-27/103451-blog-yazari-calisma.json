@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-27 10:34",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 226,
+  "rapor": "✅ Editörün Emmar Blogger yazısında (gaz ve karbonmonoksit dedektörü) bulduğu iki sorunu düzelttim. Yazı onay klasöründe, aynı dosya adıyla.\n\n- Giriş: ilk 2 cümle artık iki cihazın da yerini söylüyor. Gaz dedektörünün sensörü doğalgazda tavana, LPG'de yere yakın takılıyor. CO dedektörü yakıt yakan cihaz olan her odaya, kılavuzdaki yüksekliğe konuyor.\n- Model tablosu: \"adında geçmiyor\" gibi duran ifadenin yerine \"elektrovanalı set olarak satılmıyor\" yazdım (iki modelde).\n- Onay dosyasındaki Romence giriş ve Türkçe çevirisi de buna göre güncellendi.\n\nDiğer dosyalara dokunmadım. Fiyat veya mağaza linki eklemedim.",
+  "onaylar": [],
+  "eylemler": [
+    "Emmar · Tumblr · Denge tüpü (hidrolik ayırıcı) nedir, hangisi → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/837141649051238400 · Telegram'a duyuruldu https://t.me/emmar_ro/47"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": [
+    "Emmar · Blogger · Gaz ve karbonmonoksit dedektörü nereye takılır → patrona sorulmadı, duzeltilecek/ klasörüne kondu"
+  ]
+}
