@@ -106,3 +106,4 @@
 | 2026-12-27 | Vin musafiri și ai puține tăvi? \| Tavă ovală de copt, oțel, neagră \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/tava-ovala-de-copt-otel-neagra-30-215-5-cm-pachet-6-bucati |  | https://youtube.com/shorts/KYALVbaNKnw |
 | 2026-12-28 | Faci mai multe checuri pentru musafiri? \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/forma-dreptunghiulara-pentru-chec-si-paine-otel-30-115-67-cm-pachet-6-bucati |  | FB+IG: ✓ 1205618631972634 |
 | 2026-12-28 | Pregătești o petrecere de 2 ani? \| Baloane folie cifra „2”, aurii \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/balon-folie-cifra-2-auriu-70-cm-pachet-12-bucati |  | FB+IG: ✓ 4603380559902192 |
+| 2026-12-28 | Faci mai multe checuri pentru musafiri? \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/forma-dreptunghiulara-pentru-chec-si-paine-otel-30-115-67-cm-pachet-6-bucati |  | https://youtube.com/shorts/L_YV3mTGTqo |
