@@ -1,26 +1,26 @@
 [
   {
     "adres": "https://ghidulambalajelor.blogspot.com",
-    "robots_durum": 200,
+    "robots_durum": 404,
     "engellenen_botlar": [],
-    "site_haritalari": [
-      "https://ghidulambalajelor.blogspot.com/sitemap.xml"
-    ],
+    "site_haritalari": [],
     "ana_sayfa": {
-      "Googlebot": 200,
-      "Bingbot": 200,
-      "OAI-SearchBot": 200,
-      "GPTBot": 200,
-      "PerplexityBot": 200,
+      "Googlebot": 429,
+      "Bingbot": 429,
+      "OAI-SearchBot": 429,
+      "GPTBot": 429,
+      "PerplexityBot": 429,
       "ClaudeBot": 200
     },
     "noindex": false,
     "site_haritasi": {
       "adres": "https://ghidulambalajelor.blogspot.com/sitemap.xml",
       "durum": 200,
-      "adres_sayisi": 17
+      "adres_sayisi": 25
     },
-    "sorunlar": [],
+    "sorunlar": [
+      "açılmıyor: Googlebot=429, Bingbot=429, OAI-SearchBot=429, GPTBot=429, PerplexityBot=429"
+    ],
     "marka": "ambalajshop",
     "kanal": "blogger"
   },
@@ -85,16 +85,14 @@
   },
   {
     "adres": "https://ghid-instalatii.blogspot.com",
-    "robots_durum": 200,
+    "robots_durum": 404,
     "engellenen_botlar": [],
-    "site_haritalari": [
-      "https://ghid-instalatii.blogspot.com/sitemap.xml"
-    ],
+    "site_haritalari": [],
     "ana_sayfa": {
-      "Googlebot": 200,
-      "Bingbot": 200,
-      "OAI-SearchBot": 200,
-      "GPTBot": 200,
+      "Googlebot": 429,
+      "Bingbot": 429,
+      "OAI-SearchBot": 429,
+      "GPTBot": 429,
       "PerplexityBot": 200,
       "ClaudeBot": 200
     },
@@ -102,9 +100,11 @@
     "site_haritasi": {
       "adres": "https://ghid-instalatii.blogspot.com/sitemap.xml",
       "durum": 200,
-      "adres_sayisi": 11
+      "adres_sayisi": 14
     },
-    "sorunlar": [],
+    "sorunlar": [
+      "açılmıyor: Googlebot=429, Bingbot=429, OAI-SearchBot=429, GPTBot=429"
+    ],
     "marka": "emmar",
     "kanal": "blogger"
   },
@@ -173,20 +173,22 @@
     "engellenen_botlar": [],
     "site_haritalari": [],
     "ana_sayfa": {
-      "Googlebot": 200,
+      "Googlebot": 429,
       "Bingbot": 200,
       "OAI-SearchBot": 200,
       "GPTBot": 200,
-      "PerplexityBot": 200,
-      "ClaudeBot": 200
+      "PerplexityBot": 429,
+      "ClaudeBot": 429
     },
     "noindex": false,
     "site_haritasi": {
       "adres": "https://ideidecadouri-ro.blogspot.com/sitemap.xml",
       "durum": 200,
-      "adres_sayisi": 15
+      "adres_sayisi": 19
     },
-    "sorunlar": [],
+    "sorunlar": [
+      "açılmıyor: Googlebot=429, PerplexityBot=429, ClaudeBot=429"
+    ],
     "marka": "ferroshop",
     "kanal": "blogger"
   },

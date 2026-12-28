@@ -2,22 +2,21 @@
  {
   "marka": "ambalajshop",
   "site": "https://ambalajshop.ro",
-  "robots_durum": 403,
-  "notlar": [
-   "robots.txt açılmadı (403)"
-  ],
+  "robots_durum": 200,
   "engellenen_botlar": [],
   "ozel_kurali_olan_botlar": [],
-  "site_haritalari": [],
+  "site_haritalari": [
+   "https://ambalajshop.ro/sitemap.xml"
+  ],
   "cloudflare_yonetimli": false,
   "content_signal": [],
-  "llms_txt": false,
+  "llms_txt": true,
   "ana_sayfa": {
    "adres": "https://ambalajshop.ro/",
    "botlar": {
     "Tarayıcı": 403,
     "Googlebot": 403,
-    "Bingbot": 403,
+    "Bingbot": 200,
     "OAI-SearchBot": 403,
     "ChatGPT-User": 403,
     "GPTBot": 403,
@@ -38,11 +37,11 @@
    "hreflang": []
   },
   "urun_sayfasi": {
-   "adres": "https://ambalajshop.ro/urun/cutii-cartofi-prajiti-3vLJD?v=129480",
+   "adres": "https://ambalajshop.ro/urun/balsam-concentrat-parfum-mango-200-ml-80-spalari-e0Ecp",
    "botlar": {
     "Tarayıcı": 403,
     "Googlebot": 403,
-    "Bingbot": 403,
+    "Bingbot": 200,
     "OAI-SearchBot": 403,
     "ChatGPT-User": 403,
     "GPTBot": 403,
@@ -65,17 +64,16 @@
   "site_haritasi": [
    {
     "adres": "https://ambalajshop.ro/sitemap.xml",
-    "durum": 403,
-    "adres_sayisi": 0,
+    "durum": 200,
+    "adres_sayisi": 706,
     "alt_harita": false
    }
   ],
   "sorunlar": [],
   "uyarilar": [
-   "ana sayfa: bulut sunucularından gelen istekler engelli (normal tarayıcı dahil: Tarayıcı=403, Googlebot=403, Bingbot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403) — gerçek AI botlarının durumu Cloudflare panelinden doğrulanmalı",
-   "ürün sayfası: bulut sunucularından gelen istekler engelli (normal tarayıcı dahil: Tarayıcı=403, Googlebot=403, Bingbot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403) — gerçek AI botlarının durumu Cloudflare panelinden doğrulanmalı",
-   "ürün sayfası okunamadığı için yapılandırılmış veri test EDİLEMEDİ",
-   "site haritası bulut adresinden açılmadı"
+   "ana sayfa: bulut sunucularından gelen istekler engelli (normal tarayıcı dahil: Tarayıcı=403, Googlebot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403) — gerçek AI botlarının durumu Cloudflare panelinden doğrulanmalı",
+   "ürün sayfası: bulut sunucularından gelen istekler engelli (normal tarayıcı dahil: Tarayıcı=403, Googlebot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403) — gerçek AI botlarının durumu Cloudflare panelinden doğrulanmalı",
+   "ürün sayfası okunamadığı için yapılandırılmış veri test EDİLEMEDİ"
   ]
  },
  {
@@ -108,13 +106,13 @@
   ],
   "cloudflare_yonetimli": false,
   "content_signal": [],
-  "llms_txt": false,
+  "llms_txt": true,
   "ana_sayfa": {
    "adres": "https://emmar.ro/",
    "botlar": {
     "Tarayıcı": 403,
     "Googlebot": 403,
-    "Bingbot": 403,
+    "Bingbot": 200,
     "OAI-SearchBot": 403,
     "ChatGPT-User": 403,
     "GPTBot": 403,
@@ -139,7 +137,7 @@
    "botlar": {
     "Tarayıcı": 403,
     "Googlebot": 403,
-    "Bingbot": 403,
+    "Bingbot": 200,
     "OAI-SearchBot": 403,
     "ChatGPT-User": 403,
     "GPTBot": 403,
@@ -163,16 +161,15 @@
    {
     "adres": "https://emmar.ro/sitemap.xml",
     "durum": 200,
-    "adres_sayisi": 2656,
+    "adres_sayisi": 2676,
     "alt_harita": false
    }
   ],
   "sorunlar": [],
   "uyarilar": [
-   "ana sayfa: bulut sunucularından gelen istekler engelli (normal tarayıcı dahil: Tarayıcı=403, Googlebot=403, Bingbot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403) — gerçek AI botlarının durumu Cloudflare panelinden doğrulanmalı",
-   "ürün sayfası: bulut sunucularından gelen istekler engelli (normal tarayıcı dahil: Tarayıcı=403, Googlebot=403, Bingbot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403) — gerçek AI botlarının durumu Cloudflare panelinden doğrulanmalı",
-   "ürün sayfası okunamadığı için yapılandırılmış veri test EDİLEMEDİ",
-   "llms.txt yok (Google kullanmıyor; diğer AI servisleri için zararsız ek)"
+   "ana sayfa: bulut sunucularından gelen istekler engelli (normal tarayıcı dahil: Tarayıcı=403, Googlebot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403) — gerçek AI botlarının durumu Cloudflare panelinden doğrulanmalı",
+   "ürün sayfası: bulut sunucularından gelen istekler engelli (normal tarayıcı dahil: Tarayıcı=403, Googlebot=403, OAI-SearchBot=403, ChatGPT-User=403, GPTBot=403, Claude-SearchBot=403, ClaudeBot=403, PerplexityBot=403) — gerçek AI botlarının durumu Cloudflare panelinden doğrulanmalı",
+   "ürün sayfası okunamadığı için yapılandırılmış veri test EDİLEMEDİ"
   ]
  },
  {
