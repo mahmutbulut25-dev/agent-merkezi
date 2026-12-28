@@ -14,46 +14,84 @@
    "varyant": "Albă 26,5 × 26,5 × 25 cm – 1 Buc",
    "fiyat": "19.15 RON",
    "bizim_aciklama": "Cutii albe înalte din carton pentru tort, cu capac separat. 6 dimensiuni, de la 26,5 × 26,5 × 25 cm la 50,5 × 50,5 × 50 cm, vândute la bucată.",
-   "eslesme": "muhtemel",
+   "eslesme": "kesin-kod",
    "stil": {
+    "Cod Produs": "CTA26.5",
     "baslik": "CUTIE TORT ALBA 26.5X26.5X25CM",
-    "url": "https://www.stilambalaj.ro/product/cutie-tort-alba-26-5x26-5x25cm/"
-   }
+    "Dimensiune produs": "26.5X26.5X25CM",
+    "url": "https://www.stilambalaj.ro/product/cutie-tort-alba-26-5x26-5x25cm/#CTA26.5"
+   },
+   "adet_durum": "stil-adet-yazmiyor"
   },
   {
    "item_id": "CT130.5",
    "varyant": "Albă 30,5 × 30,5 × 30 cm – 1 Buc",
    "fiyat": "23.99 RON",
    "bizim_aciklama": "Cutii albe înalte din carton pentru tort, cu capac separat. 6 dimensiuni, de la 26,5 × 26,5 × 25 cm la 50,5 × 50,5 × 50 cm, vândute la bucată.",
-   "eslesme": "zayif"
+   "eslesme": "kesin-kod",
+   "stil": {
+    "Cod Produs": "CT130.5",
+    "baslik": "CUTIE TORT ALBA 30.5X30.5X30CM",
+    "Dimensiune produs": "30.5X30.5X30CM",
+    "url": "https://www.stilambalaj.ro/product/cutie-tort-alba-26-5x26-5x25cm/#CT130.5"
+   },
+   "adet_durum": "stil-adet-yazmiyor"
   },
   {
    "item_id": "CTA36.5",
    "varyant": "Albă 36,5 × 36,5 × 30 cm – 1 Buc",
    "fiyat": "24.22 RON",
    "bizim_aciklama": "Cutii albe înalte din carton pentru tort, cu capac separat. 6 dimensiuni, de la 26,5 × 26,5 × 25 cm la 50,5 × 50,5 × 50 cm, vândute la bucată.",
-   "eslesme": "zayif"
+   "eslesme": "kesin-kod",
+   "stil": {
+    "Cod Produs": "CTA36.5",
+    "baslik": "CUTIE TORT ALBA 36.5X36.5X30CM",
+    "Dimensiune produs": "36.5X36.5X30CM",
+    "url": "https://www.stilambalaj.ro/product/cutie-tort-alba-26-5x26-5x25cm/#CTA36.5"
+   },
+   "adet_durum": "stil-adet-yazmiyor"
   },
   {
    "item_id": "CTA40.5",
    "varyant": "Albă 40,5 × 40,5 × 40 cm – 1 Buc",
    "fiyat": "45.57 RON",
    "bizim_aciklama": "Cutii albe înalte din carton pentru tort, cu capac separat. 6 dimensiuni, de la 26,5 × 26,5 × 25 cm la 50,5 × 50,5 × 50 cm, vândute la bucată.",
-   "eslesme": "zayif"
+   "eslesme": "kesin-kod",
+   "stil": {
+    "Cod Produs": "CTA40.5",
+    "baslik": "CUTIE TORT ALBA 40.5X40.5X40CM",
+    "Dimensiune produs": "40.5X40.5X40CM",
+    "url": "https://www.stilambalaj.ro/product/cutie-tort-alba-26-5x26-5x25cm/#CTA40.5"
+   },
+   "adet_durum": "stil-adet-yazmiyor"
   },
   {
    "item_id": "CTA60.5",
    "varyant": "Albă 40,5 × 60,5 × 28,5 cm – 1 Buc",
    "fiyat": "34.89 RON",
    "bizim_aciklama": "Cutii albe înalte din carton pentru tort, cu capac separat. 6 dimensiuni, de la 26,5 × 26,5 × 25 cm la 50,5 × 50,5 × 50 cm, vândute la bucată.",
-   "eslesme": "zayif"
+   "eslesme": "kesin-kod",
+   "stil": {
+    "Cod Produs": "CTA60.5",
+    "baslik": "CUTIE TORT ALBA 40.5X60.5X28.5CM",
+    "Dimensiune produs": "40.5X60.5X28.5CM",
+    "url": "https://www.stilambalaj.ro/product/cutie-tort-alba-26-5x26-5x25cm/#CTA60.5"
+   },
+   "adet_durum": "stil-adet-yazmiyor"
   },
   {
    "item_id": "CTA50.5",
    "varyant": "Albă 50,5 × 50,5 × 50 cm – 1 Buc",
    "fiyat": "62.03 RON",
    "bizim_aciklama": "Cutii albe înalte din carton pentru tort, cu capac separat. 6 dimensiuni, de la 26,5 × 26,5 × 25 cm la 50,5 × 50,5 × 50 cm, vândute la bucată.",
-   "eslesme": "zayif"
+   "eslesme": "kesin-kod",
+   "stil": {
+    "Cod Produs": "CTA50.5",
+    "baslik": "CUTIE TORT ALBA 50.5X50.5X50CM",
+    "Dimensiune produs": "50.5X50.5X50CM",
+    "url": "https://www.stilambalaj.ro/product/cutie-tort-alba-26-5x26-5x25cm/#CTA50.5"
+   },
+   "adet_durum": "stil-adet-yazmiyor"
   }
  ],
  "bilinmeyenler": [

@@ -52,6 +52,7 @@ for f in F:
             if ok: rec["adet_durum"] = "ayni"
             elif kat: rec["adet_durum"] = f"tutarli ({bizim // sset} set)"
             elif sbax and not sset and bizim < sbax: rec["adet_durum"] = "bax bolunerek satiliyor"
+            elif not (sset or sbax): rec["adet_durum"] = "stil-adet-yazmiyor"
             else: rec["celiski"] = f"adet: bizde {bizim}, Stil set {sset} / bax {sbax} ({s.get('Ambalare') or '-'} · {s.get('Baxare') or '-'})"
     out.append(rec)
 with open(K / "hafiza/urun-muhendisi/eslesme.jsonl", "w") as fh:

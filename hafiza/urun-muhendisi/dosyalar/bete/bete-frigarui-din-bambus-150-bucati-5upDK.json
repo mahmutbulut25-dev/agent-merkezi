@@ -12,25 +12,42 @@
    "varyant": "Bete Frigarui 150mm / 500 Buc",
    "fiyat": "8.39 RON",
    "bizim_aciklama": "Bețe pentru frigărui din bambus, 500 buc/pachet, lungimi de 150, 200 sau 250 mm.",
-   "eslesme": "muhtemel",
+   "eslesme": "kesin-kod",
    "stil": {
+    "Cod Produs": "BF150",
     "baslik": "BETE FRIGARUI 150MM",
-    "url": "https://www.stilambalaj.ro/product/bete-frigarui-150/"
-   }
+    "Dimensiune produs": "150 mm",
+    "url": "https://www.stilambalaj.ro/product/bete-frigarui-150/#BF150"
+   },
+   "adet_durum": "stil-adet-yazmiyor"
   },
   {
    "item_id": "BF200",
    "varyant": "Bete Frigarui 200mm / 500 Buc",
    "fiyat": "10.52 RON",
    "bizim_aciklama": "Bețe pentru frigărui din bambus, 500 buc/pachet, lungimi de 150, 200 sau 250 mm.",
-   "eslesme": "zayif"
+   "eslesme": "kesin-kod",
+   "stil": {
+    "Cod Produs": "BF200",
+    "baslik": "BETE FRIGARUI 200MM",
+    "Dimensiune produs": "200 mm",
+    "url": "https://www.stilambalaj.ro/product/bete-frigarui-150/#BF200"
+   },
+   "adet_durum": "stil-adet-yazmiyor"
   },
   {
    "item_id": "BF250",
    "varyant": "Bete Frigarui 250mm / 500 Buc",
    "fiyat": "11.96 RON",
    "bizim_aciklama": "Bețe pentru frigărui din bambus, 500 buc/pachet, lungimi de 150, 200 sau 250 mm.",
-   "eslesme": "zayif"
+   "eslesme": "kesin-kod",
+   "stil": {
+    "Cod Produs": "BF250",
+    "baslik": "BETE FRIGARUI 250MM",
+    "Dimensiune produs": "250 mm",
+    "url": "https://www.stilambalaj.ro/product/bete-frigarui-150/#BF250"
+   },
+   "adet_durum": "stil-adet-yazmiyor"
   }
  ],
  "bilinmeyenler": [

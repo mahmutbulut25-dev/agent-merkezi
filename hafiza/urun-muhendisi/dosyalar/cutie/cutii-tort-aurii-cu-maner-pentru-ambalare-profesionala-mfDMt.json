@@ -14,44 +14,56 @@
    "varyant": "19x19x13 CM 25 Buc",
    "fiyat": "58.64 RON",
    "bizim_aciklama": "Cutii pătrate aurii pentru tort, cu mâner rotund. 4 dimensiuni, înălțime 13 cm, 25 buc/set.",
-   "eslesme": "muhtemel",
+   "eslesme": "kesin-kod",
    "stil": {
-    "baslik": "CUTII TORT AURII SQUARE 19X19X13 CM",
-    "url": "https://www.stilambalaj.ro/product/cutii-tort-aurii-square-19x19x13-cm/"
-   }
+    "Cod Produs": "CT191913PHAU",
+    "baslik": "CUTII TORT AURII PIE HANDLE 19X19X13 CM",
+    "Dimensiune produs": "19X19X13 CM",
+    "url": "https://www.stilambalaj.ro/product/cutii-tort-aurii-pie-handle-21x21x13-cm/#CT191913PHAU"
+   },
+   "adet_durum": "stil-adet-yazmiyor"
   },
   {
    "item_id": "CT212113PHAU",
    "varyant": "21x21x13 CM 25 Buc",
    "fiyat": "65.20 RON",
    "bizim_aciklama": "Cutii pătrate aurii pentru tort, cu mâner rotund. 4 dimensiuni, înălțime 13 cm, 25 buc/set.",
-   "eslesme": "muhtemel",
+   "eslesme": "kesin-kod",
    "stil": {
+    "Cod Produs": "CT212113PHAU",
     "baslik": "CUTII TORT AURII PIE HANDLE 21X21X13 CM",
-    "url": "https://www.stilambalaj.ro/product/cutii-tort-aurii-pie-handle-21x21x13-cm/"
-   }
+    "Dimensiune produs": "21X21X13 CM",
+    "url": "https://www.stilambalaj.ro/product/cutii-tort-aurii-pie-handle-21x21x13-cm/#CT212113PHAU"
+   },
+   "adet_durum": "stil-adet-yazmiyor"
   },
   {
    "item_id": "CT252513HAU",
    "varyant": "25x25x13 CM 25 Buc",
    "fiyat": "76.75 RON",
    "bizim_aciklama": "Cutii pătrate aurii pentru tort, cu mâner rotund. 4 dimensiuni, înălțime 13 cm, 25 buc/set.",
-   "eslesme": "muhtemel",
+   "eslesme": "kesin-kod",
    "stil": {
-    "Cod Produs": "CTURB1",
-    "baslik": "CUTII TORT 1 URBAN 25X25X13CM",
-    "Dimensiune produs": "25X25X13CM",
-    "Culoare": "Alb /Negru",
-    "Baxare": "25 BUC./Bax",
-    "url": "https://www.stilambalaj.ro/product/cutii-tort-1-urban-25x25x13cm/"
-   }
+    "Cod Produs": "CT252513HAU",
+    "baslik": "CUTII TORT AURII PIE HANDLE 25X25X13 CM",
+    "Dimensiune produs": "25X25X13 CM",
+    "url": "https://www.stilambalaj.ro/product/cutii-tort-aurii-pie-handle-21x21x13-cm/#CT252513HAU"
+   },
+   "adet_durum": "stil-adet-yazmiyor"
   },
   {
    "item_id": "CT282813PHAU",
    "varyant": "28x28x13 CM 25 Buc",
    "fiyat": "85.03 RON",
    "bizim_aciklama": "Cutii pătrate aurii pentru tort, cu mâner rotund. 4 dimensiuni, înălțime 13 cm, 25 buc/set.",
-   "eslesme": "zayif"
+   "eslesme": "kesin-kod",
+   "stil": {
+    "Cod Produs": "CT282813PHAU",
+    "baslik": "CUTII TORT AURII PIE HANDLE 28X28X13 CM",
+    "Dimensiune produs": "28X28X13 CM",
+    "url": "https://www.stilambalaj.ro/product/cutii-tort-aurii-pie-handle-21x21x13-cm/#CT282813PHAU"
+   },
+   "adet_durum": "stil-adet-yazmiyor"
   }
  ],
  "bilinmeyenler": [
