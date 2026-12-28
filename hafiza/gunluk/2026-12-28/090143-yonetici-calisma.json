@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-28 09:01",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "haftalik-karne",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 61,
+  "rapor": "📊 Haftalık karne (22–28.12): ⚠️ Hata kaydıyla biten çalışma yok, ama 3 konu aksıyor.\n\n• Sosyal Medya: 8 çalışmanın 8'i tamamlandı. 16 taslaktan 8'i Facebook ve Instagram'da yayınlandı, 5'i görsel denetimine takıldı, 3'ünün görseli 25.12'de kullanım sınırı yüzünden üretilemedi. En zayıf halka görseller.\n• Blog Yazarı: 28 çalışmanın 28'i tamamlandı, 38 yayın yapıldı. 2 kısa Tumblr yazısı reddedildi (23.12 ve 27.12). Üretim düzenli.\n• SEO Uzmanı: 7/7 başarılı, 21 Tumblr yazısı yayınlandı. Search Console verisi 17.12'den beri eski olduğu için etkisi tam ölçülemiyor.\n• Site Sağlığı: 13/13 başarılı, siteler her kontrolde sağlıklı.\n• Rakip Takip: 3 çalışma. 25.12'de rapor boş çıktı, 27.12'de yeniden hazırlandı. 22.12 ve 27.12'de 14 rakibin 9'u taranamadı, rapor bu yüzden eksik.\n• Video Üretici: 7 gece tetiklendi. Kayıtlarda 103 YouTube yüklemesi var (AmbalajShop 54, Emmar 28, FerroShop 21).\n• Yönetici: 7 sabah brifingi.\n\nOnay: onaya sunulan 0, onaylanan 0, reddedilen 0, düzeltilen 0.\n\nÖneriler:\n1. Sosyal Medya, üstünde logo veya ince etiket olmayan ürünleri seçmeli ve görseldeki yazıyı azaltmalı. Takılmaların nedeni bozulan logo/etiketler ve Romence ș harfi. Bu, ajanın eğitimine sistem bakımında eklenmeli.\n2. Rakip tarama aracı (rakip_takip.py) yazılımcı tarafından düzeltilmeli.\n3. Search Console veri çekimi (gsc.py) yazılımcı tarafından kontrol edilmeli.\n\nYetki seviyelerinde değişiklik önermiyorum.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
