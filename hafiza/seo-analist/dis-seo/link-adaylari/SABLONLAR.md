@@ -172,3 +172,22 @@ Kullanan: infocompanies.com, pretai.ro, globaldeal.app, cityindex.ro, turk5.com,
   (sitede değişir); iletişim = sadece website. Gelen talep/mesajlara CEVAP = gerçek kişi teması → Claude yazmaz.
 - github.com kurum profili: ad "AmbalajShop.ro", açıklama (RO) = 1) kısa açıklama, URL https://ambalajshop.ro; tek herkese açık depo (ör. "ghid-ambalaje-horeca":
   kendi rehber metinlerimizin Markdown kopyası). Kod, şifre, jeton, iç dosya YÜKLENMEZ; agent-merkezi deposu ASLA açık yapılmaz.
+
+## 18) Nikâh/etkinlik tedarikçi katalogları (ek), AB toptancı rehberleri, bülten platformları, stok foto/GIF — eklendi 28.12.2026
+Kullanan: nuntibotezuricumetrii.ro, cerculmireselor.ro, amzisda.ro, orgevent.ro, unevent.ro, magiqevents.ro (→ 10) şablonu); wholesalex.de, commonmarket.eu,
+supplierspro.com, premsa.eu, digibition.com, exportportal.com, manufacturers.directory, listacross.eu, yellowpages.net (→ 3) EN şablonu);
+beehiiv.com, buttondown.com, kit.com, mailerlite.com, emailoctopus.com; stocksnap.io, giphy.com; icecream-pro.com, cofdar.com.
+- Nikâh/etkinlik: kategori sırası "Cofetărie / Torturi & candy bar" → "Mărturii & ambalaje cadou" → "Catering" → "Alte servicii". Kısa açıklama (RO):
+  Ambalaje pentru cofetării, candy bar și catering la evenimente: cutii pentru tort și prăjituri, pahare de carton, caserole, pungi de hârtie. Comenzi online, livrare în toată România.
+  TR: Etkinliklerde pastane, candy bar ve catering için ambalaj: pasta ve tatlı kutuları, karton bardaklar, kaplar, kâğıt poşetler. Online sipariş, tüm Romanya'ya teslimat.
+  Uzun açıklama = 2) HoReCa açıklaması. Etkinlik "mekânı" DEĞİLİZ; fiyat/paket/indirim alanı boş bırakılır.
+- AB toptancı/B2B (wholesalex vb.): iş türü "Wholesaler / Distributor" (ASLA "Manufacturer"); hizmet ülkesi sadece "Romania"; KDV no RO50775666 (VIES).
+  wholesalex: SADECE "free package". manufacturers.directory: "agent/distributor" profili, sektör "Packaging".
+- icecream-pro.com kategori "Cones, Cups & Packaging" (EN kısa): Online supplier of disposable cups, containers and paper bags for ice-cream shops and cafés in Romania.
+  TR: Romanya'daki dondurmacı ve kafeler için tek kullanımlık bardak, kap ve kâğıt poşet online tedarikçisi.
+- cofdar.com ilan başlığı (EN): "Paper coffee cups and take-away packaging – delivery across Romania"; metin = 3) EN kısa; fiyat/stok yazılmaz.
+- Bülten platformları: e-posta listesi KURULMAZ, kimseye e-posta GÖNDERİLMEZ (gerçek kişi teması yasak) — sadece herkese açık web yazısı/arşiv.
+  Ad "AmbalajShop.ro – Ghid ambalaje HoReCa"; açıklama = 1) kısa açıklama; yazılar = kendi blog/rehber yazılarımızın özgün kısa özeti + kaynak linki.
+  buttondown'da Settings → Archives → Public. Abone toplama formu/çekiliş YOK.
+- stocksnap.io / giphy.com: sadece KENDİ çektiğimiz/ürettiğimiz görsel; ambalaj BOŞ, başka firma logosu YOK, baskı alanı boş ya da "LOGO". Künye: AmbalajShop.ro – https://ambalajshop.ro.
+  giphy şartları: ≥5 yükleme + şirket alan adlı e-posta (office@ambalajshop.ro) + herkese açık sosyal profil (AmbalajShop YouTube/Instagram). Nea Ursuz içerikleri buraya KONMAZ.
