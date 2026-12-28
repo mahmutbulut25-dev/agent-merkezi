@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-28 10:04",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 198,
+  "rapor": "✅ Editörün işaretlediği iki taslak düzeltildi, dosya adları aynı. Başka taslağa dokunmadım.\n\n📝 Nikah/vaftiz hediyelik kutusu (Blogger)\n- Renk adları tekil yapıldı: \"Roșu\" ve \"Vișiniu\", hem tabloda hem özet kutusunda.\n- Metinde kalan \"flori roșii\" (kırmızı çiçekler) doğru kullanım, değiştirmedim.\n\n🥪 Üçgen sandviç kutusu (Tumblr)\n- Üçgen kutu bulunmayan sayfaya giden rehber bağlantısı kaldırıldı.\n- \"lățimea penei\" yerine \"adâncimea cutiei\" (kutu derinliği) yazıldı.\n- Başka üreticinin adı (Vegware) çıkarıldı, 65 ve 75 mm bilgisi genel olarak anlatıldı.\n- Patron özetinden \"kaynakla yazıldı\" ifadesi de kaldırıldı.\n\nFiyat veya mağaza bağlantısı eklenmedi, site adı düz metin olarak duruyor. Uzunluğu otomatik olarak sayamadım, çünkü komut çalıştırma izni verilmedi. Yaptığım değişiklikler birkaç kelimelik.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Blogger · Nikah/vaftiz hediyelik kutusu: kaç set, hangi renk → Blogger (ambalajshop): yayınlandı https://ghidulambalajelor.blogspot.com/2026/12/cutii-pentru-marturii-la-nunta-si-botez.html · Telegram'a duyuruldu https://t.me/ambalajshop_ro/59",
+    "AmbalajShop · Tumblr · Üçgen sandviç kutusu: 55, 65 veya 75 mm → Tumblr (ambalajshop): yayınlandı https://sfaturideambalare.tumblr.com/post/837230324017774592 · Telegram'a duyuruldu https://t.me/ambalajshop_ro/60"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
