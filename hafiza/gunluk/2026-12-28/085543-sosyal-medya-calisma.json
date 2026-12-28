@@ -1,0 +1,26 @@
+{
+  "zaman": "2026-12-28 08:55",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 101,
+  "rapor": "✅ FerroShop parti düdüğü taslağındaki hata düzeltildi.\n\n- Bekçi \"250 lei\" tutarını ürün fiyatı olmadığı için reddediyordu. Ücretsiz kargo cümlesini Romence paylaşım metninden ve Türkçe çevirisinden çıkardım.\n- Ürün ve fiyat aynı kaldı: 120 adetlik paket, 53,99 RON, TVA dahil.\n- Diğer taslaklara dokunmadım. Bekçi kontrolünü çalıştırıcı yeniden yapacak.",
+  "onaylar": [],
+  "eylemler": [
+    "Ferroshop · Parti düdüğü, 120'lik paket → ferroshop: Facebook ✓ (gönderi 1381610295044464_122122937895541729), Instagram ✓ (gönderi 18145693144652295)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: ferroshop.json: metin: 250 RON gerçek bir varyant fiyatı değil (stoktaki fiyatlar: 53.99)"
+  ],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=165sn deneme=2 gecti=False atlandi=None sorunlar=[\"'Pizzerii și restaurante' yazısında ș harfinin altındaki işaret virgül değil, harfe bitişik çengel (sedil, ş) gibi görünüyor.\"]",
+    "AmbalajShop · Cutie Pizza Happy 32x32 cm, 100 buc → patrona sorulmadı, duzeltilecek/ klasörüne kondu",
+    "görsel [emmar]: süre=159sn deneme=2 gecti=False atlandi=None sorunlar=['Kol üzerindeki baskı eksik: gerçek fotoğrafta altın amblemin altında marka yazısı var, üretilen görselde yazı tamamen silinmiş, sadece amblem kalmış', 'Kol üzerindeki altın amblemin iç deseni gerçek fotoğraftakiyle aynı görünmüyor, farklı bir sembol çizilmiş']",
+    "Emmar · Lavabo bataryası STYLISH siyah → patrona sorulmadı, duzeltilecek/ klasörüne kondu",
+    "görsel [ferroshop]: süre=143sn deneme=2 gecti=True atlandi=None sorunlar=[]"
+  ]
+}

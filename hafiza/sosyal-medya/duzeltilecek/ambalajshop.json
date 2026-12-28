@@ -1,1 +1,34 @@
-{"_durum": "İŞLENDİ 2026-12-23: düzeltilip yeniden sunuldu. Tekrar işleme."}
+{
+  "gorsel_istemi": "Create a vertical 4:5 promotional social media ad for ambalajshop.ro. Use the FIRST image only as the brand style reference (logo exactly as shown, colors, typography, ad style). The SECOND image is the real product photo: keep the product EXACTLY as it is (shape, colors, printed artwork and every printed word, proportions); do not redraw or restyle it. Layout: thin gold and red frame around the whole ad; logo top-left; a red ribbon with the small title \"Cutii\" and under it a large bold dark green headline \"Cutie Pizza Happy\" with \"32x32 cm\" below; the empty closed pizza box as the large hero on a pizzeria wooden counter with a warm blurred oven light behind, absolutely no pizza and no food anywhere; on the right a bold round red promotional price badge with gold ring reading \"Doar\", very large \"103,40 RON\", \"100 buc/set\" and \"TVA inclus\"; bottom-right corner a rounded-square inset photo with a thin gold border showing hands holding the same closed box, ready to go out for delivery (no faces, no food, no text); a row of three small gold-ringed icons with the texts \"Pizzerii și restaurante\", \"Prezentare profesională\", \"Livrare în toată România\"; a red pill button with \"Comandă Acum\" and \"pe ambalajshop.ro\". Use exactly these Romanian texts with correct diacritics and nothing else.",
+  "baslik": "AmbalajShop · Cutie Pizza Happy 32x32 cm, 100 buc",
+  "ozet": "Yıl sonu pizza siparişlerinin yoğun olduğu hafta; aday listesinde üst sıralarda, tek fiyatlı standart kutu. Kaynak: https://ambalajshop.ro/urun/32x32-cutie-pizza-happy-100-bucset-8E3ye",
+  "icerik": "📋 ÜRÜN BİLGİSİ (TR)\nHappy baskılı pizza kutusu, 32x32 cm, 100'lük set. Kategori: Kutular.\nSitedeki kullanım: pizzacı ve restoranlar, taşıma sırasında ürünü korumak.\nFiyat: 103,40 RON (set, TVA dahil), stokta.\nDoğrulanamadı: karton kalınlığı, yükseklik.\n\n📝 PAYLAŞIM (RO)\n🍕 Săptămână plină în pizzerie? Verifică stocul de cutii.\n\nCutie Pizza Happy 32x32 cm, set de 100 de bucăți, pentru pizzerii și restaurante care vor să își protejeze produsele în timpul transportului.\n\n✅ 32x32 cm\n✅ 100 buc/set\n✅ 103,40 RON / set, TVA inclus\n\n🛒 Comandă pe AmbalajShop.ro, link în bio.\n\nCâte cutii de 32 folosești într-o săptămână? Salvează postarea pentru următoarea comandă.\n\n#ambalaje #cutiipizza #pizzerie #horeca #romania\n\n🇹🇷 ÇEVİRİ\nPizzacıda yoğun hafta mı? Kutu stoğunu kontrol et. Happy pizza kutusu 32x32 cm, 100'lük set; taşımada ürününü korumak isteyen pizzacı ve restoranlar için. Set 103,40 RON, KDV dahil. AmbalajShop.ro'dan sipariş ver, link profilde. Haftada kaç tane 32'lik kutu kullanıyorsun? Sonraki siparişin için kaydet.\n\n🔍 GÖRSELDE OLMASI GEREKEN YAZILAR\nCutii = Kutular · Cutie Pizza Happy = Happy pizza kutusu · 32x32 cm · Doar 103,40 RON = sadece 103,40 RON · 100 buc/set = 100 adet/set · TVA inclus = KDV dahil · Pizzerii și restaurante = pizzacılar ve restoranlar · Prezentare profesională = profesyonel sunum · Livrare în toată România = tüm Romanya'ya teslimat · Comandă Acum pe ambalajshop.ro = şimdi sipariş ver",
+  "foto_url": "https://agent-merkezi-kapi.novapakro.workers.dev/gorsel/0f0a927fc8d4e40d20c379cff89dfedb.jpg",
+  "eylem": {
+    "tur": "meta_paylas",
+    "marka": "ambalajshop",
+    "platformlar": [
+      "facebook",
+      "instagram"
+    ],
+    "metin": "🍕 Săptămână plină în pizzerie? Verifică stocul de cutii.\n\nCutie Pizza Happy 32x32 cm, set de 100 de bucăți, pentru pizzerii și restaurante care vor să își protejeze produsele în timpul transportului.\n\n✅ 32x32 cm\n✅ 100 buc/set\n✅ 103,40 RON / set, TVA inclus\n\n🛒 Comandă pe AmbalajShop.ro, link în bio.\n\nCâte cutii de 32 folosești într-o săptămână? Salvează postarea pentru următoarea comandă.\n\n#ambalaje #cutiipizza #pizzerie #horeca #romania",
+    "foto_url": "https://agent-merkezi-kapi.novapakro.workers.dev/gorsel/0f0a927fc8d4e40d20c379cff89dfedb.jpg",
+    "urun_link": "https://ambalajshop.ro/urun/32x32-cutie-pizza-happy-100-bucset-8E3ye",
+    "gorsel_yazilari": [
+      "Cutii",
+      "Cutie Pizza Happy",
+      "32x32 cm",
+      "Doar",
+      "103,40 RON",
+      "100 buc/set",
+      "TVA inclus",
+      "Pizzerii și restaurante",
+      "Prezentare profesională",
+      "Livrare în toată România",
+      "Comandă Acum",
+      "pe ambalajshop.ro"
+    ],
+    "urun_foto": "https://ambalajshop.ro/storage/products/2026/09/kdXdSBZeJ95W6q4VzB2E.webp"
+  },
+  "_neden": "görsel [ambalajshop]: süre=165sn deneme=2 gecti=False atlandi=None sorunlar=[\"'Pizzerii și restaurante' yazısında ș harfinin altındaki işaret virgül değil, harfe bitişik çengel (sedil, ş) gibi görünüyor.\"]"
+}

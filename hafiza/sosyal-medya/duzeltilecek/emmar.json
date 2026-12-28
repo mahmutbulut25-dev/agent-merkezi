@@ -1,1 +1,33 @@
-{"_durum": "KAPATILDI 2026-12-25: rigola taslağı bırakıldı (ızgaradaki kazıma logo görselde bozuluyor), başka ürünle yeni taslak hazırlandı. Tekrar işleme."}
+{
+  "gorsel_istemi": "Create a vertical 4:5 promotional social media ad for emmar.ro. Use the FIRST image only as the brand style reference (logo exactly as shown, colors, typography, ad style). The SECOND image is the real product photo: keep the product EXACTLY as it is (shape, black finish, copper-toned details, handle, spout, proportions); do not redraw or restyle it. Layout: thin blue frame around the whole ad; logo top-left; a small blue ribbon \"Baterii sanitare\" and a large bold headline \"Baterie lavoar STYLISH negru\"; the faucet as the large hero with a softly blurred renovated bathroom background; on the right a bold promotional price badge reading \"Doar\", very large \"350,99 RON\" and \"TVA inclus\"; bottom-right corner a rounded-square inset photo with a thin blue border showing the same faucet mounted on a washbasin with water running (no faces, no text); a row of four small icons with the texts \"Pipă mobilă\", \"Cartuș ceramic\", \"Corp din alamă\", \"Facturare pentru firme\"; a blue pill button with \"Comandă Acum\" and \"pe Emmar.ro\". Use exactly these Romanian texts with correct diacritics and nothing else.",
+  "baslik": "Emmar · Lavabo bataryası STYLISH siyah",
+  "ozet": "Usta ipucu açısı: sitede yazan su basıncı bilgisi + ürün. Kaynak: https://emmar.ro/produs/baterie-lavoar-tip-stalp-cu-pipa-mobila-gama-stylish-negru-6386",
+  "icerik": "📋 ÜRÜN BİLGİSİ (TR)\nSiyah, bakır tonlu detaylı, hareketli (360°) uzun lavabo bataryası STYLISH, ER-DG105N. Gövde ve kol pirinç, seramik kartuş.\nSette 1/2\" iki besleme hortumu ve pirinç sabitleme sistemi.\nÇalışma basıncı 1-5 bar; 6 bar üstünde basınç düşürücü önerilir.\nFiyat: 350,99 RON (TVA dahil), stokta.\nDoğrulanamadı: yükseklik, ağırlık.\n\n📝 PAYLAŞIM (RO)\n🔧 Înainte să montezi o baterie nouă, verifică presiunea din rețea.\n\nPentru Baterie lavoar STYLISH negru, presiunea recomandată de lucru este 1-5 bari. La peste 6 bari, se recomandă un reductor de presiune.\n\n✅ Pipă mobilă, se poate roti 360°\n✅ Corp și mâner din alamă, cartuș ceramic\n✅ Două racorduri de alimentare 1/2” în set\n✅ 350,99 RON, TVA inclus\n\n🛒 Comandă pe Emmar.ro, link în bio. Facturare pentru firme.\n\nSalvează postarea și trimite-o celui care îți montează bateria.\n\n#instalatii #sanitare #renovare #baie #romania\n\n🇹🇷 ÇEVİRİ\nYeni batarya takmadan önce şebeke basıncını kontrol et. STYLISH siyah lavabo bataryasında önerilen çalışma basıncı 1-5 bar; 6 barın üstünde basınç düşürücü önerilir. Hareketli ağız 360° döner, gövde ve kol pirinç, seramik kartuş, sette iki adet 1/2\" hortum. 350,99 RON KDV dahil. Emmar.ro'dan sipariş, link profilde; firmalara fatura. Kaydet ve bataryanı takan kişiye gönder.\n\n🔍 GÖRSELDE OLMASI GEREKEN YAZILAR\nBaterii sanitare = sıhhi bataryalar · Baterie lavoar STYLISH negru = siyah lavabo bataryası · Doar 350,99 RON = sadece 350,99 RON · TVA inclus = KDV dahil · Pipă mobilă = hareketli ağız · Cartuș ceramic = seramik kartuş · Corp din alamă = pirinç gövde · Facturare pentru firme = firmalara fatura · Comandă Acum pe Emmar.ro = şimdi sipariş ver",
+  "foto_url": "https://agent-merkezi-kapi.novapakro.workers.dev/gorsel/45df4d9246ca09cc7ed777a30c77eeab.jpg",
+  "eylem": {
+    "tur": "meta_paylas",
+    "marka": "emmar",
+    "platformlar": [
+      "facebook",
+      "instagram"
+    ],
+    "metin": "🔧 Înainte să montezi o baterie nouă, verifică presiunea din rețea.\n\nPentru Baterie lavoar STYLISH negru, presiunea recomandată de lucru este 1-5 bari. La peste 6 bari, se recomandă un reductor de presiune.\n\n✅ Pipă mobilă, se poate roti 360°\n✅ Corp și mâner din alamă, cartuș ceramic\n✅ Două racorduri de alimentare 1/2” în set\n✅ 350,99 RON, TVA inclus\n\n🛒 Comandă pe Emmar.ro, link în bio. Facturare pentru firme.\n\nSalvează postarea și trimite-o celui care îți montează bateria.\n\n#instalatii #sanitare #renovare #baie #romania",
+    "foto_url": "https://agent-merkezi-kapi.novapakro.workers.dev/gorsel/45df4d9246ca09cc7ed777a30c77eeab.jpg",
+    "urun_link": "https://emmar.ro/produs/baterie-lavoar-tip-stalp-cu-pipa-mobila-gama-stylish-negru-6386",
+    "gorsel_yazilari": [
+      "Baterii sanitare",
+      "Baterie lavoar STYLISH negru",
+      "Doar",
+      "350,99 RON",
+      "TVA inclus",
+      "Pipă mobilă",
+      "Cartuș ceramic",
+      "Corp din alamă",
+      "Facturare pentru firme",
+      "Comandă Acum",
+      "pe Emmar.ro"
+    ],
+    "urun_foto": "https://emmar.ro/medya/tenants/4/magazalar/5/urunler/6386_IMG_1739_61f7e6e3c0c3b.webp"
+  },
+  "_neden": "görsel [emmar]: süre=159sn deneme=2 gecti=False atlandi=None sorunlar=['Kol üzerindeki baskı eksik: gerçek fotoğrafta altın amblemin altında marka yazısı var, üretilen görselde yazı tamamen silinmiş, sadece amblem kalmış', 'Kol üzerindeki altın amblemin iç deseni gerçek fotoğraftakiyle aynı görünmüyor, farklı bir sembol çizilmiş']"
+}
