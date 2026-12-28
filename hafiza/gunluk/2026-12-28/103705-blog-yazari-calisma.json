@@ -1,0 +1,23 @@
+{
+  "zaman": "2026-12-28 10:37",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 364,
+  "rapor": "✅ Editörün not ettiği iki Emmar taslağını aynı dosya adlarıyla düzelttim; yeniden kontrole hazır.\n\n🔧 Tumblr (PPR boru)\n• İki boru tipi ayrıldı: alüminyum dışa yakınsa soyma aleti, duvarın ortasındaysa uç tıraşlama frezesi. Giriş, adımlar ve tablo buna göre yenilendi.\n• Ortadaki tip için Valtec üretici belgesini kaynak gösterdim: https://valtec.ru/document/technical/VTp.795.EH.pdf\n• Katalogdaki 20–25 frezenin hangi tipe uygun olduğu yazmıyor; yazıda bu açıkça belirtildi.\n\n🔧 WordPress (klozet kapağı)\n• Anlamsız cümle \"Două vase care par identice\" (birbirinin aynı görünen iki klozet) oldu.\n• Montajın 4. maddesi düzeltildi: kapak kaldırılınca rezervuara yaslanıp açık kalmalı, geri düşmemeli.\n• Rehber bağlantısı kaldı, ama artık o sayfada modellerin yalnız bir kısmının (Europa, Olympia, PP aquamarin, unic) olduğunu söylüyor.",
+  "onaylar": [],
+  "eylemler": [
+    "Emmar · Blogger · Gaz ve karbonmonoksit dedektörü nereye takılır (düzeltildi) → Blogger (emmar): yayınlandı https://ghid-instalatii.blogspot.com/2026/12/detector-de-gaz-sau-de-monoxid-de.html · Telegram'a duyuruldu https://t.me/emmar_ro/49",
+    "Emmar · WordPress · Klozet kapağı nasıl seçilir (ölçü alma) → WordPress.com (emmar): yayınlandı https://baiesibucatarie.wordpress.com/2026/12/28/cum-alegi-capacul-de-wc-ce-masori-inainte-sa-comanzi/ · Telegram'a duyuruldu https://t.me/emmar_ro/50"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": [
+    "Emmar · Tumblr · Alüminyumlu PPR boru kaynaktan önce nasıl hazırlanır → patrona sorulmadı, duzeltilecek/ klasörüne kondu"
+  ]
+}
