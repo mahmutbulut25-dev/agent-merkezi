@@ -1,5 +1,7 @@
 # TikTok (@ambalajshop.ro) yüklenenler
 
+Giriş: TikTok'ta "Google ile devam et" → novapakro@gmail.com (patron, 28.12.2026). office@ambalajshop.ro ile giriş boş @ambalajshopshop hesabını açar — oraya yükleme yapılmaz.
+
 | Tarih | Başlık | Ürün | YouTube |
 |---|---|---|---|
 | 2026-12-11 | Vinzi ouă la pachet și ai nevoie de cutii? | https://ambalajshop.ro/urun/caserola-din-polipropilena-pentru-10-oua-i1vhX | https://youtube.com/shorts/WkAnIscUQTI |

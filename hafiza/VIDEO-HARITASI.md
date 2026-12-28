@@ -31,5 +31,6 @@ Her video görevi işe başlamadan ÖNCE bu dosyayı okur. Çelişkide CLAUDE.md
 1. Nea Ursuz videosu AmbalajShop/Emmar/FerroShop kanallarına GİTMEZ; ürün/kurye videosu Nea Ursuz kanallarına GİTMEZ.
    Yükleyici dosya ön ekine (nu- / ks- / sh-) ve JSON "dizi" alanına bakar; uymayanı ATLAR.
 2. TikTok: her yüklemeden önce açık hesabın kullanıcı adı okunur (Chrome = @ambalajshop.ro, yerleşik tarayıcı = @neaursuz).
+   Giriş: @ambalajshop.ro = Google novapakro@gmail.com; @neaursuz = Google matiskutu@gmail.com. Boş @ambalajshopshop (office@ ile açılmış) KULLANILMAZ.
 3. Flow: aynı anda TEK görev. Bir iş başka işin Flow hesabını/kredisini KULLANMAZ. Hesap kuralları: hafiza/hareketli-video/HESAPLAR.md.
 4. Patrona rapor/teslimde başlık her zaman işin adıyla başlar: "Dizi:", "Kurye:", "Shorts:".

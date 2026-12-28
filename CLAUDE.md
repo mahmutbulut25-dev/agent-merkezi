@@ -72,6 +72,8 @@ Seviyen istemde yazar. Seviyenin üstünde iş yapmaya çalışma.
   HER TikTok yüklemesinden ÖNCE tiktok.com/tiktokstudio'da açık hesabın kullanıcı adını oku. AmbalajShop videosu SADECE @ambalajshop.ro'ya,
   Nea Ursuz bölümü SADECE @neaursuz'a yüklenir. Açık hesap yanlışsa TikTok yüklemesini ATLA (çıkış yapma, giriş deneme), YouTube'a devam et,
   raporun en üstüne "⚠️ Chrome'da TikTok yanlış hesapta" yaz.
+  TIKTOK GİRİŞ HESAPLARI (patron, 28.12.2026): @ambalajshop.ro = "Google ile devam et" → novapakro@gmail.com (office@ambalajshop.ro DEĞİL;
+  office@ ile Google girişi boş @ambalajshopshop hesabını açar, o hesaba YÜKLEME YAPILMAZ). @neaursuz = Google → matiskutu@gmail.com.
   KALICI DÜZEN (26.12.2026 01:20, kontrol edildi): Chrome = @ambalajshop.ro (sabit; Chrome'da TikTok'tan ÇIKIŞ YAPMA, hesap değiştirme —
   TikTok web'de hesap değiştirme menüsü yok). @neaursuz = Claude uygulamasının YERLEŞİK TARAYICISI (mcp__remote-devices__Claude_Browser__*);
   orada "Google ile devam et" açılır penceresi yalnız patronun kendi tıklamasıyla açılabildiği için ilk girişi patron bir kez yapar, sonra
