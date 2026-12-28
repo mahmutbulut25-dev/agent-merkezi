@@ -191,3 +191,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-26 | Cum pui la pachet fursecurile din vitrină? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutie-alba-cu-fereastra-pentru-pachete-premium-cegJk |  | https://youtube.com/shorts/sfmGw20TtQE |
 | 2026-12-27 | În ce coaceți porțiile mici? \| Forma Copt Aluminiu 201g \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/caserola-din-aluminiu-201-g-capacitate-180-ml-9P0jf |  | https://youtube.com/shorts/S0TCF6km6SA |
 | 2026-12-27 | Cum ambalezi cozonacii pentru clienți? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutie-cozonac-cu-fereastra-alba-rUogw |  | https://youtube.com/shorts/lhjZULVJqSk |
+| 2026-12-28 | Cum ambalezi o brioșă la pachet? \| Cutie Natur din Carton cu Fereastră \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutie-cu-fereastra-naturala-pentru-ambalare-alimentara-d4494 |  | https://youtube.com/shorts/deSVYX_wc_s |
