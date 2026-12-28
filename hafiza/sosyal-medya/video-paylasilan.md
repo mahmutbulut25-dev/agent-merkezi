@@ -227,3 +227,4 @@
 | 2026-12-28 | ferroshop | ferroshop:https://ferroshop.ro/urun/balon-folie-cifra-2-auriu-70-cm-pachet-12-bucati:2026-12-28 | ✓ 4603380559902192 | ✓ 18112977257364556 |
 | 2026-12-28 | emmar | emmar:https://emmar.ro/produs/teu-redus-cupru-22x15x18-7633:2026-12-28 | ✓ 1493885539599968 | ✓ 17954528829363884 |
 | 2026-12-28 | emmar | emmar:https://emmar.ro/produs/baterie-bucatarie-gat-de-lebada-3321:2026-12-28 | ✓ 1887065525939158 | ✓ 17937134376167258 |
+| 2026-12-28 | ambalajshop | https://youtube.com/shorts/deSVYX_wc_s | ✓ 2251598432441543 | ✓ 18136959674486923 |
