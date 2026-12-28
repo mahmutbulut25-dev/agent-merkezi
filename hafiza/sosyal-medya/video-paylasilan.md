@@ -223,3 +223,5 @@
 | 2026-12-27 | ferroshop | ferroshop:https://ferroshop.ro/urun/tava-ovala-de-copt-otel-neagra-30-215-5-cm-pachet-6-bucati:2026-12-27 | ✓ 1171218325267926 | ✓ 18138568165664188 |
 | 2026-12-27 | ambalajshop | https://youtube.com/shorts/S0TCF6km6SA | ✓ 1535304131888603 | ✓ 17920228983666229 |
 | 2026-12-27 | ambalajshop | https://youtube.com/shorts/lhjZULVJqSk | ✓ 1489764875954722 | ✓ 18083086724439555 |
+| 2026-12-28 | ferroshop | ferroshop:https://ferroshop.ro/urun/forma-dreptunghiulara-pentru-chec-si-paine-otel-30-115-67-cm-pachet-6-bucati:2026-12-28 | ✓ 1205618631972634 | ✓ 18103111901399250 |
+| 2026-12-28 | ferroshop | ferroshop:https://ferroshop.ro/urun/balon-folie-cifra-2-auriu-70-cm-pachet-12-bucati:2026-12-28 | ✓ 4603380559902192 | ✓ 18112977257364556 |
