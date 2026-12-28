@@ -1,0 +1,35 @@
+# Feed ↔ Stil eşleşme özeti
+Toplam varyant 1071 · kesin-kod 608 · zayif 176 · muhtemel 150 · stil-disi-tedarikci 75 · yok 62
+
+## ⚠️ Kesin eşleşmede adet çelişkisi (31)
+- PKN1005 · Pungi Natur pentru Tacâmuri, 5 kg, aprox. 2000 buc/set → adet: bizde 2000, Stil set None / bax None (- · 5 KG./Bax) · https://www.stilambalaj.ro/product/pungi-hartie-1005-1-4/
+- FAC60100 · Folie Acetofan pentru Cofetărie – Rolă 100 m — 60mm X 100 M 1 Buc → adet: bizde 1, Stil set None / bax None (- · -) · https://www.stilambalaj.ro/product/folie-acetofan-h60-mm-x-100-m/
+- FAC80100 · Folie Acetofan pentru Cofetărie – Rolă 100 m — 80mm X 100 M 1 Buc → adet: bizde 1, Stil set None / bax None (- · -) · https://www.stilambalaj.ro/product/folie-acetofan-h80-mm-x-100-m/
+- FAC100100 · Folie Acetofan pentru Cofetărie – Rolă 100 m — 100mm X 100 M 1 Buc → adet: bizde 1, Stil set None / bax None (- · -) · https://www.stilambalaj.ro/product/folie-acetofan-h100-mm-x-100-m/
+- SOS50 · Sosiera Rotundă Transparentă / Neagră 50 ML — Sosiera Rotunda Transparenta 50 ML 100 Buc → adet: bizde 100, Stil set None / bax None (- · 10 SET/Bax) · https://www.stilambalaj.ro/product/sosiera-rotunda-transparenta-50-ml/
+- BC26OZ · Cutii noodle din carton alb pentru mâncare chinezească, 16 / 26 oz – 50 buc/set — 26 oz (7 → adet: bizde 50, Stil set None / bax None (- · 10 SET/Bax) · https://www.stilambalaj.ro/product/bol-carton-mancare-chinezeasca-750gr/
+- BT450 · Bol Termosudabil Negru, 4 Dimensiuni — 450 ML - 50 Buc → adet: bizde 50, Stil set None / bax None (- · 10 SET/Bax) · https://www.stilambalaj.ro/product/bol-supa-termosudabil-negru-450ml-50buc-set/
+- PTR1200 · Bol Carton Patrat Ork 1000 Cc / 1200 Cc — Bol Carton Patrat Ork 1200 Cc 1200 Cc - 50 Buc → adet: bizde 50, Stil set None / bax None (- · 6 SET/Bax) · https://www.stilambalaj.ro/product/bol-carton-patrat-ork-1200-cc/
+- FS451500 · Folie Alimentara Galbena PVC — Folie Alimentara Galbena 45cm 45 X 1500m/10 Μ 1 Buc → adet: bizde 1, Stil set None / bax None (- · -) · https://www.stilambalaj.ro/product/folie-alimentara-galbena-45cm/
+- FS501500 · Folie Alimentara Galbena PVC — Folie Alimentara Galbena 50cm 50 X 1500m /10 Μ 1 Buc → adet: bizde 1, Stil set None / bax None (- · -) · https://www.stilambalaj.ro/product/folie-alimentara-galbena-50cm/
+- K2B · Vialli Disp. Prosop — Vialli Disp. Prosop Zz Black (cap.200foi) 200 Foi 1 Buc → adet: bizde 200, Stil set None / bax 10 (- · 10 BUC./Bax) · https://www.stilambalaj.ro/product/vialli-disp-prosop-zz-black-cap-200foi/
+- KH300B · Vialli Disp. Prosop — Vialli Disp. Prosop Zz Black (cap.300foi) 300 Foi 1 Buc → adet: bizde 300, Stil set None / bax 10 (- · 10 BUC./Bax) · https://www.stilambalaj.ro/product/vialli-disp-prosop-zz-black-cap-300foi/
+- K2 · Vialli Disp. Prosop — Vialli Disp. Prosop Zz White (cap.200foi) 200 Foi 1 Buc → adet: bizde 200, Stil set None / bax 10 (- · 10 BUC./Bax) · https://www.stilambalaj.ro/product/vialli-disp-prosop-zz-white-cap-200foi/
+- URBAN4OZ · Pahare din Carton, 4 oz , 3 Modele – 50 buc/set — Pahar Carton 4 OZ Urban - 50 Buc → adet: bizde 50, Stil set None / bax None (- · 20 SET/Bax) · https://www.stilambalaj.ro/product/pahar-carton-4-oz-urban/
+- URBAN7OZ · Pahare din Carton, 7 oz, 4 Modele – 50 buc/set — Pahar Carton 7 OZ Urban - 50 Buc → adet: bizde 50, Stil set None / bax None (- · 40 SET/Bax) · https://www.stilambalaj.ro/product/pahar-carton-7-oz-urban/
+- PCDWCT8OZ · Pahare din Carton cu Perete Dublu, 3 Dimensiuni / 2 Modele — Pahar Carton Dw "coffee Time" → adet: bizde 20, Stil set 25 / bax None (25 Buc./Set · 20 SET/Bax) · https://www.stilambalaj.ro/product/pahar-carton-perete-dublu-coffee-time-8-oz/
+- DW8OZN · Pahare din Carton cu Perete Dublu, 3 Dimensiuni / 2 Modele — Pahar Perete Dublu 8 OZ Natur → adet: bizde 20, Stil set 25 / bax None (25 Buc./Set · 20 SET/Bax) · https://www.stilambalaj.ro/product/pahar-carton-kraft-8-oz-perete-dublu/
+- PCDWCT16OZ · Pahare din Carton cu Perete Dublu, 3 Dimensiuni / 2 Modele — Pahar Carton Dw "coffee Time" → adet: bizde 20, Stil set 25 / bax None (25 Buc./Set · 20 SET/Bax) · https://www.stilambalaj.ro/product/pahar-carton-dw-coffee-time-16-oz/
+- CLEMN02 · Tacâmuri din Lemn – Furculiță / Cuțit / Lingură / Furculiță Aperitiv - 100 BUC/SET — Cutit → adet: bizde 100, Stil set None / bax None (- · 20 SET/Bax) · https://www.stilambalaj.ro/product/cutit-lemn/
+- LLEMN03 · Tacâmuri din Lemn – Furculiță / Cuțit / Lingură / Furculiță Aperitiv - 100 BUC/SET — Lingu → adet: bizde 100, Stil set None / bax None (- · 20 SET/Bax) · https://www.stilambalaj.ro/product/lingura-lemn/
+- ZAP1000 · Zahăr la Plic, Alb / Brun, 5 g – 200 buc/set — Zahar Alb Plic / 5 GR - 200 buc/1kg → adet: bizde 200, Stil set None / bax None (- · 10 SET/Bax) · https://www.stilambalaj.ro/product/zahar-plic-2/
+- ZBP1000 · Zahăr la Plic, Alb / Brun, 5 g – 200 buc/set — Zahar Brun Plic / 5 GR 200 buc/1kg → adet: bizde 200, Stil set None / bax None (- · 10 SET/Bax) · https://www.stilambalaj.ro/product/zahar-plic/
+- PSP · Sare + Piper la Plic, 2 × 0,4 g – 1000 buc/set — Sare + Piper la Plic, 2 × 0,4 g – 1000 bu → adet: bizde 1000, Stil set None / bax None (- · -) · https://www.stilambalaj.ro/product/sare-piper-plic/
+- PROS350 · Prosop Laminat din Celuloză, 2 Straturi, 350 / 1000 Foi — Prosop Laminat Cel. Doua Stratur → adet: bizde 350, Stil set None / bax 6 (- · 6 BUC./Bax) · https://www.stilambalaj.ro/product/prosop-laminat-cel-doua-straturi-350-foi/
+- PROS1000 · Prosop Laminat din Celuloză, 2 Straturi, 350 / 1000 Foi — Prosop Laminat Cel. Doua Stratur → adet: bizde 1000, Stil set None / bax 2 (- · 2 BUC./Bax) · https://www.stilambalaj.ro/product/prosop-laminat-cel-doua-straturi-1000-foi/
+- PROS500 · Prosop din Hârtie Albastru, 500 Foi – 2 role — Prosop din Hârtie Albastru, 500 Foi – 2 rol → adet: bizde 500, Stil set None / bax 2 (- · 2 BUC./Bax) · https://www.stilambalaj.ro/product/prosop-albastru-500-de-foi/
+- SMURB35 · Saci Menajeri Urban LDPE, 3 Dimensiuni – 10 / 15 buc/rolă — Saci Urban LDPE 35 L 15 Buc/ro → adet: bizde 15, Stil set None / bax None (- · 80 ROL/Bax) · https://www.stilambalaj.ro/product/saci-urban-ldpe-35-l-15-buc-rola/
+- SMURB60 · Saci Menajeri Urban LDPE, 3 Dimensiuni – 10 / 15 buc/rolă — Saci Urban LDPE 60 L 10 Buc/ro → adet: bizde 10, Stil set None / bax None (- · 70 ROL/Bax) · https://www.stilambalaj.ro/product/saci-urban-ldpe-60-l-10-buc-rola/
+- BON200 · Șorțuri din Plastic / Bonete Albe / Bonete din Hârtie cu Dungă Albastră – 100 buc/set — Bo → adet: bizde 100, Stil set None / bax None (- · 10 SET/Bax) · https://www.stilambalaj.ro/product/bonete-hartie-dunga-albastra/
+- LVMU3PRO · Lavete Universale din Microfibră, 30 × 40 cm – 3 buc/set — Lavete Universale din Microfibr → adet: bizde 3, Stil set None / bax None (- · 48 SET/Bax) · https://www.stilambalaj.ro/product/laveta-microfibra-universala-3buc-set/
+- LDW950 · Tablete pentru Mașina de Spălat Vase Ludwik Classic – 100 buc/set — Tablete pentru Mașina  → adet: bizde 100, Stil set None / bax 4 (100 Tablete / Cutie · 4 BUC./Bax) · https://www.stilambalaj.ro/product/ludwik-classic-tablete-masina-vase/
