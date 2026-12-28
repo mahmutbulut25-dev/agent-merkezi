@@ -1,0 +1,22 @@
+[
+ {
+  "hafta": "2026-W51",
+  "tarih": "2026-12-22",
+  "semrush_ai_puan": 20,
+  "ai_alinti": 12,
+  "ai_kaynak_sayfa": 9,
+  "kendi_test": null,
+  "kendi_test_soru": 30,
+  "ai_bot_erisim": "kapalı"
+ },
+ {
+  "hafta": "2026-W52",
+  "tarih": "2026-12-27",
+  "semrush_ai_puan": 20,
+  "ai_alinti": 12,
+  "ai_kaynak_sayfa": 9,
+  "kendi_test": null,
+  "kendi_test_soru": 30,
+  "ai_bot_erisim": "açık (27.12, patron)"
+ }
+]
