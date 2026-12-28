@@ -177,7 +177,19 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - SSS önerileri: Ce țeavă PPR se folosește la apă caldă? / Țeava PPR cu aluminiu trebuie frezată? / Pot folosi țeavă PPR la calorifere? / Ce diferență este între PPR cu fibră și PPR cu aluminiu? / Ce diametru de țeavă PPR folosesc în apartament? (cevap genel: 20 mm dağıtım, 25 mm ana hat — üretici kaynağıyla teyit edilmezse bu soruyu ÇIKAR)
 - Yayın yeri: dış blog ghid-instalatii.blogspot.com (emmar.ro/blog kurulana kadar). robinet de colț (baiesibucatarie.wordpress.com) yazısıyla seri.
 
-## [ ] Caserole negre: cu capac inclus, termosudabile sau compartimentate? — ambalajshop — 2026-12-27 (HIZLI KAZANÇ)
+## [ ] Cutii pentru mărturii la nuntă și botez: câte seturi iei și ce culoare alegi? — ambalajshop — 2026-12-28 (SEZON: düğün/vaftiz siparişleri baharda; ocakta yayında olsun)
+- Ana kelime / yan kelimeler: cutii marturii (390/ay), cutii marturii nunta (260/ay) (Semrush PT 27.12: e-ambalaj 17. ve 9., biz ilk 100'de yok; diğer 4 rakip de yok), cutii marturii botez, cutii pentru marturii, cutii carton pentru marturii
+- Okuyucu: düğün/vaftiz hazırlayan aile veya organizatör; misafir sayısından kaç set alacağını ve rengi seçiyor.
+- İlk 2 cümle: "Pentru mărturii iei câte o cutie de invitat sau una de familie, plus aproximativ 10% rezervă, apoi rotunjești la seturi de 50. La 120 de invitați, cu o cutie de persoană, ajung 3 seturi (150 de bucăți)." (TR: Misafir ya da aile başına bir kutu, artı ~%10 yedek; 50'lik sete yuvarla. 120 kişide 3 set = 150 adet.)
+- İskelet: H2 Răspunsul scurt · H2 Tabel: invitați → cutii → seturi (50, 80, 120, 200) · H2 Una de persoană sau una de familie? · H2 Ce culoare alegi (nuntă / botez) · H2 Cum verifici dacă încape cadoul · H2 Când comanzi · H2 Întrebări frecvente
+- Doğrulanmış bilgiler (katalog 28.12): Mărturii din carton, cutii cu mâner, 17 × 10 cm, 50 buc/set; albastru, auriu, roșii, roz, vișinii + "Vă mulțumesc" yazılı model — https://ambalajshop.ro/urun/marturii-din-hartie-alba-17x10-cm-WM9h7 (dış blogda link ve fiyat YOK). Üçüncü ölçü (derinlik), gıda teması, şeffaf/plastik model, kişiye özel baskı doğrulanamadı → yazma; 17 × 10'un hangi kenarlar olduğu da yazmıyor → "ambalajın içini kendi hediyenle ölç" de. Kutu BOŞ gösterilir.
+- Kural: dini sembol/ritüel anlatma (patron kuralı); botez sadece etkinlik adı olarak geçer.
+- İç bağ: makaron kutuları (Tumblr 25.12), pencereli pastane kutuları (Tumblr 16.12); sonda düz metin ambalajshop.ro.
+- SSS: Câte mărturii se fac la o nuntă? · Câte cutii iei în plus? · Ce pui într-o cutie de mărturii? (yalnız genel örnek) · Cu cât timp înainte comanzi?
+- Yayın yeri: Blogger (ghidulambalajelor.blogspot.com).
+- Geçen haftanın dersi: SERP'te adet hesabı veren sayfa görülmedi (28.12) → tablo ilk ekranda olsun.
+
+## [x yayında 27.12 WP: https://horecalazi.wordpress.com/2026/12/27/caserole-negre-pentru-livrare-cu-capac-termosudabile-sau-compartimentate/] Caserole negre: cu capac inclus, termosudabile sau compartimentate? — ambalajshop — 2026-12-27 (HIZLI KAZANÇ)
 - Ana kelime / yan kelimeler: caserole negre (30/ay, KD 3 — Semrush 26.12; biz 24., 37., 43. üç ürün sayfasıyla; e-ambalaj 4., snick 5., evamar 17.), caserole negre cu capac, caserole termosudabile (70/ay), caserole compartimentate (260/ay)
 - Okuyucu: paket servis yapan restoran, catering, kantin; siyah kapta kapaklı mı, folyo mühürlü mü, bölmeli mi alacağına karar veriyor.
 - İlk 2 cümle: "Caserolele negre se aleg după închidere: cu capac transparent, dacă ambalezi manual, sau termosudabile, dacă ai mașină de sigilat cu folie. Pentru meniuri cu garnitură iei modelul cu 2 sau 3 compartimente." (TR: Siyah kap kapanışa göre seçilir: elle paketliyorsan şeffaf kapaklı, mühürleme makinen varsa termosudabil; garnitürlü menüde 2–3 bölmeli.)

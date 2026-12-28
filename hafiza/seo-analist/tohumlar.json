@@ -1,27 +1,31 @@
 {
   "aciklama": "SEO Uzmanı'nın yarın için önerdiği arama önerisi tohumları. 12.12.2026'dan beri araclar/seo_anahtar.py bu dosyayı OKUYOR: marka listesi en önde taranır (yazıldıktan sonra 3 gün geçerli), 'kullanma' listesi taranmaz. Her gün 'yazildi' tarihini güncelle. 11.12'den beri: emmar = tesisat/hırdavat, ferroshop = parti/doğum günü/hediye (21.12'den beri Noel/yılbaşı YOK).",
-  "tarih_icin": "2026-12-28",
-  "yazildi": "2026-12-27",
+  "tarih_icin": "2026-12-29",
+  "yazildi": "2026-12-28",
   "ambalajshop": [
-    "caserole negre",
-    "platouri prajituri",
-    "cutii marturii",
-    "caserole compartimentate"
+    "caserole plastic cu capac",
+    "caserole salata",
+    "cupe desert plastic",
+    "dimensiuni cutii pizza"
   ],
   "emmar": [
-    "furtun aspiratie pompa",
-    "filtru centrala termica",
-    "cartus filtru apa",
-    "flotor rezervor apa"
+    "filtru anticalcar",
+    "filtru antimagnetita",
+    "polifosfat masina de spalat",
+    "robinet flotor"
   ],
   "ferroshop": [
-    "decor tort copii",
-    "baloane animale",
-    "banner aniversare",
-    "pahare petrecere"
+    "petrecere dinozauri",
+    "petrecere unicorn",
+    "servetele copii",
+    "ghirlanda aniversare"
   ],
   "kullanma": {
     "ambalajshop": [
+      "caserole negre",
+      "platouri prajituri",
+      "cutii marturii",
+      "caserole compartimentate",
       "monoportii tort",
       "chese prajituri",
       "cutii fursecuri",
@@ -72,6 +76,10 @@
       "cutii tort"
     ],
     "emmar": [
+      "furtun aspiratie pompa",
+      "filtru centrala termica",
+      "cartus filtru apa",
+      "flotor rezervor apa",
       "sorb pompa",
       "filtru apa",
       "teflon instalatii",
@@ -118,6 +126,10 @@
       "teava ppr"
     ],
     "ferroshop": [
+      "decor tort copii",
+      "baloane animale",
+      "banner aniversare",
+      "pahare petrecere",
       "baloane cu suport",
       "pungi cadou copii",
       "forma tort",
@@ -166,8 +178,8 @@
     ]
   },
   "neden": {
-    "ambalajshop": "27.12 monoporții işlendi → siyah kap (KD 3, 24. sıra), platou prăjituri (590/ay), mărturii (390/ay), CASEROLE haftası hazırlığı (1–7.01)",
-    "emmar": "27.12 sorb işlendi → su filtresi (zirve ocak ve mart), emiş hortumu, depo şamandırası",
-    "ferroshop": "27.12 çocuk poşeti işlendi → çocuk partisi: tort süsü, hayvan balon, afiş, bardak"
+    "ambalajshop": "28.12 bölmeli kap işlendi → CASEROLE haftası (1–7.01) + pizza ölçüleri (21→27.12 en büyük düşüş)",
+    "emmar": "28.12 kartuş işlendi → kireç ve manyetit filtreleri (kombi, zirve ocak ve mart)",
+    "ferroshop": "28.12 çocuk pastası işlendi → temalı parti: dinozor, unicorn, peçete, ghirlandă"
   }
 }

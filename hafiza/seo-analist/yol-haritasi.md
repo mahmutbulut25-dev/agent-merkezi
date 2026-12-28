@@ -1,7 +1,14 @@
 # SEO yol haritası — durum (SEO Uzmanı her pazartesi günceller)
 Ayrıntılı belge: patrona verilen "SEO ve Yapay Zekâ Görünürlüğü Yol Haritası" (24.11.2026).
 Durum: ☐ başlamadı · ◐ sürüyor · ☑ bitti
-Son güncelleme: 2026-12-14 (Pazartesi, hafta 3 sonu)
+Son güncelleme: 2026-12-28 (Pazartesi, hafta 5 sonu)
+## Hafta 4–5 özeti (15–27.12) ve hafta 6 yönü (28.12–03.01)
+- Yapılan: 5 kümenin ana rehberi WordPress'te (18–23.12); destek yazıları her gün; her gün 3 ürün zenginleştirme; Semrush günlük takibi (20.12'den beri); FerroShop'ta Noel/yılbaşı çıktı, parti/doğum günü geldi (21.12).
+- Semrush PT 21→27.12 (biz): ambalaj 33→9 · cutii burger 2→1 (arada 37) · punga hartie cu fereastra 26→29 · cutie tort 38→40 · cutii tort 39→43 · cutii pentru tort 38→45 · cutii pizza 27→46 · cutii pizza 32 29→56 · cutii cofetarie 47→ilk 100 dışı. Görünürlük 26→27.12: %0,49→%1,55 (e-ambalaj %19,15).
+- Yorum: ana sayfanın kelimesi yükseliyor, kategori kelimeleri geriliyor. Neden doğrulanamadı; bir haftalık veri.
+- Ölçülemeyen: GSC dosyası 17.12'den beri yenilenmedi; Blogger dizin durumu 17.12'den beri okunmadı; PageSpeed 5. pazartesi 429 (28.12).
+- Erişim (ai-erisim-son.json, 28.12'de okundu; ölçüm tarihi dosyada yazmıyor): ferroshop tüm botlara açık; ambalajshop + emmar bulut IP'sine 403 (gerçek bot engeli kanıtı değil, 24.11 canlı kontrol açıktı).
+- Hafta 6: CASEROLE destek yazıları (1–7.01); pizza ölçü brief'i (29.11) öne; mărturii brief'i; GEO 30 soru testi 04.01.2027.
 ## Hafta 3 özeti (08–14.12) ve hafta 4 yönü
 - Yön değişimi (13.12 patron): canlı sitelere dokunulmaz, patrondan bilgi/onay istenmez → SEO = blog ağı (Blogger/WordPress/Tumblr) + rehber siteleri; site metinleri sadece kayıt (uygulama-listesi). Hibrit döngü (erişim → boşluk → ürün zenginleştirme → ölçüm) başladı.
 - Yapılan: marka takası (11.12) sonrası anahtar kelime/harita düzeltmeleri; tohumlar.json 13.12'den beri betikte okunuyor (14.12: 42+84+27 yeni kelime); rakip boşluğu #40–45; ilk 3 ürün zenginleştirme taslağı (14.12); Ferroshop Revelion sayfası onayı (13.12); Tumblr rehberleri 3 marka (14.12).

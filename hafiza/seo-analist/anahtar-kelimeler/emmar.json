@@ -15155,8 +15155,8 @@
 "filtru apa pentru centrala termica": {
 "kelime": "filtru apa pentru centrala termica",
 "ilk": "2026-12-27",
-"son": "2026-12-27",
-"gorulme": 1,
+"son": "2026-12-28",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -15674,6 +15674,358 @@
 "kelime": "furtun de gradina pentru apa",
 "ilk": "2026-12-27",
 "son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun aspiratie pompa apa": {
+"kelime": "furtun aspiratie pompa apa",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun aspiratie pompa": {
+"kelime": "furtun aspiratie pompa",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru centrala termica": {
+"kelime": "filtru centrala termica",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru centrala termica anticalcar": {
+"kelime": "filtru centrala termica anticalcar",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru centrala termica ariston": {
+"kelime": "filtru centrala termica ariston",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru centrala termica antimagnetita": {
+"kelime": "filtru centrala termica antimagnetita",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru centrala termica brico depot": {
+"kelime": "filtru centrala termica brico depot",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru centrala termica immergas": {
+"kelime": "filtru centrala termica immergas",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru centrala termica motan": {
+"kelime": "filtru centrala termica motan",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru centrala termica romstal": {
+"kelime": "filtru centrala termica romstal",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru centrala termica leroy merlin": {
+"kelime": "filtru centrala termica leroy merlin",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru centrala termica apa": {
+"kelime": "filtru centrala termica apa",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cel mai bun filtru anticalcar centrala termica": {
+"kelime": "cel mai bun filtru anticalcar centrala termica",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru pentru centrala termica": {
+"kelime": "filtru pentru centrala termica",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru magnetic pentru centrala termica": {
+"kelime": "filtru magnetic pentru centrala termica",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru anticalcar pentru centrala termica": {
+"kelime": "filtru anticalcar pentru centrala termica",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru antimagnetita pentru centrala termica": {
+"kelime": "filtru antimagnetita pentru centrala termica",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru neutralizator condens pentru centrala termica": {
+"kelime": "filtru neutralizator condens pentru centrală termică",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cartus filtru apa dedeman": {
+"kelime": "cartus filtru apa dedeman",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cartus filtru apa": {
+"kelime": "cartus filtru apa",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cartus filtru apa leroy merlin": {
+"kelime": "cartus filtru apa leroy merlin",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cartus filtru apa aquaphor": {
+"kelime": "cartus filtru apa aquaphor",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cartus filtru apa 10 inch": {
+"kelime": "cartus filtru apa 10 inch",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cartus filtru apa amway pret": {
+"kelime": "cartus filtru apa amway pret",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cartus filtru apa 5 inch": {
+"kelime": "cartus filtru apa 5 inch",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cartus filtru apa 20 inch": {
+"kelime": "cartus filtru apa 20 inch",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cartus filtru apa hornbach": {
+"kelime": "cartus filtru apa hornbach",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cartus filtru apa 7 inch": {
+"kelime": "cartus filtru apa 7 inch",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cartus pentru filtru apa": {
+"kelime": "cartus pentru filtru apa",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"flotor rezervor apa": {
+"kelime": "flotor rezervor apa",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet flotor rezervor apa": {
+"kelime": "robinet flotor rezervor apa",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet flotor rezervor wc aparent laguna": {
+"kelime": "robinet flotor rezervor wc aparent laguna",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
 "gorulme": 1,
 "niyet": [
 "genel"

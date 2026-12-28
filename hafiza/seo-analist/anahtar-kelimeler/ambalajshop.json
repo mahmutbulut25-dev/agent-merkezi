@@ -2672,8 +2672,8 @@
 "caserole compartimentate": {
 "kelime": "caserole compartimentate",
 "ilk": "2026-11-28",
-"son": "2026-12-01",
-"gorulme": 4,
+"son": "2026-12-28",
+"gorulme": 5,
 "niyet": [
 "genel"
 ],
@@ -10516,6 +10516,666 @@
 "kelime": "cutii albe cu fereastra pentru prajituri",
 "ilk": "2026-12-27",
 "son": "2026-12-27",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole negre cu capac": {
+"kelime": "caserole negre cu capac",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"caserole negre cu capac transparent": {
+"kelime": "caserole negre cu capac transparent",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole negre": {
+"kelime": "caserole negre",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"caserole negre plastic": {
+"kelime": "caserole negre plastic",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole negre termosudabile": {
+"kelime": "caserole negre termosudabile",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"caserole negre 2 compartimente": {
+"kelime": "caserole negre 2 compartimente",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"caserole plastic negre cu capac": {
+"kelime": "caserole plastic negre cu capac",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole mici negre": {
+"kelime": "caserole mici negre",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"caserole unica folosinta negre": {
+"kelime": "caserole unica folosinta negre",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri prajituri": {
+"kelime": "platouri prajituri",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri prajituri asortate": {
+"kelime": "platouri prajituri asortate",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri prajituri asortate retete": {
+"kelime": "platouri prajituri asortate retete",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri prajituri cu capac": {
+"kelime": "platouri prajituri cu capac",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri prajituri nunta": {
+"kelime": "platouri prajituri nunta",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri prajituri unica folosinta": {
+"kelime": "platouri prajituri unica folosinta",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri prajituri craciun": {
+"kelime": "platouri prajituri craciun",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri prajituri de casa": {
+"kelime": "platouri prajituri de casa",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri prajituri jumbo": {
+"kelime": "platouri prajituri jumbo",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri prajituri auchan": {
+"kelime": "platouri prajituri auchan",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri prajituri pret": {
+"kelime": "platouri prajituri pret",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri prajituri asortate pret": {
+"kelime": "platouri prajituri asortate pret",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri prajituri ieftine": {
+"kelime": "platouri prajituri ieftine",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri pentru prajituri": {
+"kelime": "platouri pentru prajituri",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri pentru prajituri cu capac": {
+"kelime": "platouri pentru prajituri cu capac",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri pentru prajituri din carton": {
+"kelime": "platouri pentru prajituri din carton",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri etajate pentru prajituri": {
+"kelime": "platouri etajate pentru prajituri",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri prajituri personalizate": {
+"kelime": "platouri prajituri personalizate",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri prajituri bucuresti": {
+"kelime": "platouri prajituri bucuresti",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri mini prajituri bucuresti": {
+"kelime": "platouri mini prajituri bucuresti",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"livrare platouri prajituri bucuresti": {
+"kelime": "livrare platouri prajituri bucuresti",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"platouri prajituri asortate bucuresti": {
+"kelime": "platouri prajituri asortate bucuresti",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii marturii": {
+"kelime": "cutii marturii",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii marturii botez": {
+"kelime": "cutii marturii botez",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii marturii nunta": {
+"kelime": "cutii marturii nunta",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii marturii transparente": {
+"kelime": "cutii marturii transparente",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii marturii prajituri": {
+"kelime": "cutii marturii prajituri",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii marturii ieftine": {
+"kelime": "cutii marturii ieftine",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii marturii personalizate": {
+"kelime": "cutii marturii personalizate",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii marturii botez transparente": {
+"kelime": "cutii marturii botez transparente",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii marturii macarons": {
+"kelime": "cutii marturii macarons",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii marturii tort": {
+"kelime": "cutii marturii tort",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii pentru marturii": {
+"kelime": "cutii pentru marturii",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii pentru marturii nunta": {
+"kelime": "cutii pentru marturii nunta",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii pentru marturii botez": {
+"kelime": "cutii pentru marturii botez",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii pentru marturii chisinau": {
+"kelime": "cutii pentru marturii chisinau",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii transparente pentru marturii": {
+"kelime": "cutii transparente pentru marturii",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii carton pentru marturii": {
+"kelime": "cutii carton pentru marturii",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii mici pentru marturii": {
+"kelime": "cutii mici pentru marturii",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii plastic pentru marturii": {
+"kelime": "cutii plastic pentru marturii",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii marturii botez personalizate": {
+"kelime": "cutii marturii botez personalizate",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole compartimentate unica folosinta": {
+"kelime": "caserole compartimentate unica folosinta",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole compartimentate jumbo": {
+"kelime": "caserole compartimentate jumbo",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole compartimentate copii": {
+"kelime": "caserole compartimentate copii",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole compartimentate cu capac": {
+"kelime": "caserole compartimentate cu capac",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole compartimentate sticla": {
+"kelime": "caserole compartimentate sticla",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole compartimentate pepco": {
+"kelime": "caserole compartimentate pepco",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole compartimentate inox": {
+"kelime": "caserole compartimentate inox",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole compartimentate plastic": {
+"kelime": "caserole compartimentate plastic",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole compartimentate scoala": {
+"kelime": "caserole compartimentate scoala",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole compartimentate pentru copii": {
+"kelime": "caserole compartimentate pentru copii",
+"ilk": "2026-12-28",
+"son": "2026-12-28",
 "gorulme": 1,
 "niyet": [
 "genel"

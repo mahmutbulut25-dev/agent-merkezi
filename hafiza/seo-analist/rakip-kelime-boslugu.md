@@ -137,6 +137,19 @@ Not: listedeki 1–3 numaralar geçen haftadan devam ediyor çünkü onaylı met
 - 27.12 yeni #80: pungi cadou copii / gradinita (ferroshop, 10 öneri) | Action ürün sayfaları, IKEA, eMAG | adet hesabı rehberi görülmedi, 27.12 | 12'li paketler, 5+ ölçü | Tumblr (27.12) + zenginleştirme | ◐
 - 27.12 UYARI TEYİDİ: Semrush PT 26.12'de cutii burger 37 ve cutii pizza 45'te kaldı (25.12 ile aynı) → düşüş ölçüm hatası gibi durmuyor. Aynı gün Organic Research "cutii pizza"yı 10. gösteriyor → iki araç çelişkili, gerçek sıra GSC gelmeden doğrulanamadı. Pazartesi listesinin 1. maddesi.
 
+- 28.12 yeni #81: caserole compartimentate (ambalajshop, 260/ay) | sanito 15., e-ambalaj 16., evamar 18. (Semrush PT 27.12) | aramada Dr. Max, Altex, eMAG: hepsi yeniden kullanılan ev/çocuk kapları; tek kullanımlık satıcı görülmedi, 28.12 | biz ilk 100'de yok; 5 ürün ailesi, 1–3 bölme | Tumblr (28.12) + zenginleştirme | ◐
+- 28.12 yeni #82: cutii marturii 390/ay + cutii marturii nunta 260/ay (ambalajshop) | e-ambalaj 17. ve 9.; diğer 4 rakip ilk 100'de yok | Okazii, Shein, Trendyol; adet hesabı görülmedi, 28.12 | biz yok; kulplu karton 17 × 10 cm, 50 buc | Blogger brief'i 28.12 | ◐
+- 28.12 yeni #83: cartus filtru apa / 5, 7, 10 inch (emmar, 11 öneri) | Hornbach (Valrom) ~14/18 sonuç, Dedeman PDF | tip karşılaştıran bağımsız rehber görülmedi, 28.12 | 4 tip, 5/7/10 inç | Tumblr (28.12) + zenginleştirme | ◐
+- 28.12 yeni #84: decor tort copii (ferroshop, 8 öneri) | Action rehberi, Shein, eMAG, bzi.ro tarifi | temaya göre süs + adet tablosu görülmedi, 28.12 | dinozor, unicorn, uzay, deniz, gökkuşağı | Tumblr (28.12) + zenginleştirme | ◐
+- 28.12 DÜZELTME (25–27.12 uyarısı): Semrush PT 27.12'de cutii burger 37→1 geri geldi, ambalaj 18→9 yükseldi. Buna karşı cutii pizza 46'da kaldı, cutii pizza 32 32→56 düştü. Günlük sıralar çok oynak → tek günlük değişimden sonuç çıkarma, 7 günlük eğilime bak.
+
+## Haftanın saldırı listesi — 28.12.2026–03.01.2027 (en değerli 5) — kazanma yolu = blog ağı + rehber sitesi
+1. cutii pizza (21→27.12: 27→46) + cutii pizza 32 (29→56) — patron önceliği 1, haftanın en büyük kaybı. Açık ölçü brief'i (29.11) Blog Yazarı'nda EN ÖNCE; pizza ana rehberine iç bağ.
+2. ambalaj (33→9, 9.900/ay) — yükselen kelime: her dış yazıda "AmbalajShop.ro – magazin online de ambalaje" cümlesi sürsün.
+3. caserole unica folosinta (1.300) + caserole compartimentate (260) + caserole negre — CASEROLE haftası 1–7.01.
+4. cutii marturii (390) + nunta (260) — 4 rakip ilk 100'de yok; brief 28.12.
+5. cutie tort / cutii tort (40. / 43.; 1.000+1.000) — PASTANE haftası 31.12'ye kadar; ana rehbere iç bağ.
+
 ## Haftanın saldırı listesi — 21.12–27.12.2026 (en değerli 5) — kazanma yolu = blog ağı + rehber sitesi
 1. cutii pizza 32x32 (GSC 19,1, 361 gösterim) + cutii pizza (31,9, 624) — PIZZA ana rehber WP'de (18.12) → dizine girmesi + destek yazılarından iç bağ. Hedef: 32x32 ilk 10.
 2. caserole prajituri (GSC 19,1) + cutii tort (40,9) — PASTANE ana rehber WP'de (20.12); e-ambalaj hedef kelimesi.

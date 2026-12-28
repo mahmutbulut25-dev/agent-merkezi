@@ -87,4 +87,8 @@ GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5 ◐ · 6 ◐ (hazırlık) · 
 ## 2026-12-27 — Madde 5/9: 3 rehber (ilk cümle net cevap + tablo + SSS)
 - Karşılanan sorular: "ce suport pentru monoporții", "sorb simplu sau cu supapă", "câte pungi cadou pentru 20 de copii". 7 iç bağ mevcut blog yazılarımıza.
 - AEO 27.12: ambalajshop 59/70, emmar 54/70, ferroshop 58/70 (değişmedi); T18 açık. Semrush panosu 26.12: AI Visibility 20 (-1), anılma 8 (+1).
+## 2026-12-28 — Madde 5/9: 3 rehber (ilk cümle net cevap + tablo + SSS)
+- Karşılanan sorular: "câte compartimente pentru meniul zilei", "ce cartuș de filtru aleg / ce mărime am", "ce decor pe tortul copilului". 6 iç bağ mevcut blog yazılarımıza.
+- AEO 28.12: ambalajshop 59/70, emmar 54/70, ferroshop 58/70 (değişmedi); emmar feronerie/index.md 51.305 token, T18 açık.
+- Blog tanısı 28.12: Blogger site haritalarında 24 (ghidulambalajelor), 13 (ghid-instalatii), 18 (ideidecadouri) adres; WordPress bulut IP'sine 403 (engel kanıtı değil).
 (eski) Sıradaki: madde 6 (SSS sayfası) — onaylanan kategori SSS'lerini tek sayfada toplamak. (kategori rehber + SSS; tort ve personalizate onayları buna da sayılır; sırada Ferroshop "Sisteme fixare").

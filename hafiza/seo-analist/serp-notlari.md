@@ -324,3 +324,18 @@ Kazanmak için: tip + ölçü tablosu, montaj adımları, "pompa neden emişi ka
 ## 2026-12-27 — "pungi cadou copii grădiniță zi de naștere" (ferroshop)
 Görülen: neredeyse tamamı Action ürün sayfaları, IKEA, eMAG. "baloane cu suport" araması: Walmart, eMAG, antena3 sponsorlu; konu bizde yayında.
 Kazanmak için: çocuk sayısı → paket tablosu + ölçü → içerik tablosu (Tumblr 27.12).
+
+## 2026-12-28 — "caserole compartimentate unică folosință 2 3 compartimente" (ambalajshop)
+Görülen: Action, Dr. Max, Altex, eMAG (hepsi yeniden kullanılan ev/çocuk kapları), eximo.ro teslimat kabı rehberi. Tek kullanımlık satıcı görülmedi (arama aracı ABD'den). Semrush PT 27.12: sanito 15., e-ambalaj 16., evamar 18.
+Kazanmak için: ölçü + bölme + kapanış tablosu, haftalık set hesabı (Tumblr 28.12). Başlıkta "meniul zilei" ile tüketici niyetinden ayrıl.
+
+## 2026-12-28 — "cartuș filtru apă 10 inch bumbac polipropilenă cărbune activ" (emmar)
+Görülen: çoğu Hornbach (Valrom) ürün sayfaları, 2 Dedeman PDF'i, Waterdrop. Tipleri karşılaştıran bağımsız Romence rehber görülmedi.
+Kazanmak için: tip → mikron → değişim süresi tablosu + kartuş boyunu ölçme (Tumblr 28.12).
+
+## 2026-12-28 — "decor tort copii unicorn dinozaur topper" (ferroshop)
+Görülen: Action pasta süsleme rehberi, Shein, eMAG topper setleri, bzi.ro tarif yazısı, yabancı bloglar. Temaya göre süs + adet tablosu görülmedi.
+Kazanmak için: 4 tema tablosu + 20 çocuk hesabı + mum güvenliği (Tumblr 28.12).
+
+## 2026-12-28 — "cutii mărturii botez nuntă carton cu mâner" (ambalajshop)
+Görülen: Okazii, Shein, Trendyol, eMAG kategori sayfaları. Misafir sayısı → kutu hesabı görülmedi. Kazanmak için: hesap tablosu (Blogger brief'i 28.12).
