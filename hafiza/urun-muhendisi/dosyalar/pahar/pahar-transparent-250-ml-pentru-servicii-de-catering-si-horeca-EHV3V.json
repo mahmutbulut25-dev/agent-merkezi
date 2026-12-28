@@ -1,0 +1,75 @@
+{
+ "sira": 4,
+ "url": "https://ambalajshop.ro/urun/pahar-transparent-250-ml-pentru-servicii-de-catering-si-horeca-EHV3V",
+ "baslik": "Pahare Transparente din Plastic, 3 Dimensiuni – 50 buc/set",
+ "aile": "pahar",
+ "talep_kelimeleri": [
+  "pahare din plastic",
+  "pahare plastic",
+  "pahare plastic transparente"
+ ],
+ "varyantlar": [
+  {
+   "item_id": "PT250",
+   "varyant": "Pahar Transparent 250 ML - 50 Buc",
+   "fiyat": "4.57 RON",
+   "bizim_aciklama": "Pahare transparente din plastic, 250 / 300 / 400 ml, 50 buc/set.",
+   "eslesme": "kesin-kod",
+   "stil": {
+    "Cod Produs": "PT250",
+    "baslik": "PAHAR TRANSPARENT 250 ML",
+    "Dimensiune produs": "250 ml - Ø 80 mm - H 100 mm",
+    "Material": "PP",
+    "Culoare": "Transparent",
+    "Ambalare": "50 Buc./Set",
+    "Baxare": "40 SET/Bax",
+    "url": "https://www.stilambalaj.ro/product/pahar-transparent-400-ml/"
+   },
+   "adet_durum": "ayni"
+  },
+  {
+   "item_id": "PT300",
+   "varyant": "Pahar Transparent 300 ML - 50 Buc",
+   "fiyat": "8.76 RON",
+   "bizim_aciklama": "Pahare transparente din plastic, 250 / 300 / 400 ml, 50 buc/set.",
+   "eslesme": "kesin-kod",
+   "stil": {
+    "Cod Produs": "PT300",
+    "baslik": "PAHAR TRANSPARENT 300 ML",
+    "Dimensiune produs": "300 / 400 ml - Ø 95 mm - H 110 mm",
+    "Material": "PP",
+    "Culoare": "Transparent",
+    "Ambalare": "50 Buc./Set",
+    "Baxare": "24 SET/Bax",
+    "url": "https://www.stilambalaj.ro/product/pahar-transparent-300-ml-2/"
+   },
+   "adet_durum": "ayni"
+  },
+  {
+   "item_id": "PT400",
+   "varyant": "Pahar Transparent 400 ML - 50 Buc",
+   "fiyat": "10.68 RON",
+   "bizim_aciklama": "Pahare transparente din plastic, 250 / 300 / 400 ml, 50 buc/set.",
+   "eslesme": "kesin-kod",
+   "stil": {
+    "Cod Produs": "PT400",
+    "baslik": "PAHAR TRANSPARENT 400 ML",
+    "Dimensiune produs": "400 / 500 ml - Ø 95 mm - H 121 mm",
+    "Material": "PP",
+    "Culoare": "Transparent",
+    "Ambalare": "50 Buc./Set",
+    "Baxare": "24 SET/Bax",
+    "url": "https://www.stilambalaj.ro/product/pahar-transparent-400-ml-3/"
+   },
+   "adet_durum": "ayni"
+  }
+ ],
+ "bilinmeyenler": [
+  "ağız çapı (mm)",
+  "uyan kapak",
+  "sıcak/soğuk kullanım",
+  "tek/çift cidar",
+  "gıda teması belgesi"
+ ],
+ "durum": "otomatik-taslak (insan/üretici kontrolü bekliyor)"
+}

@@ -1,0 +1,58 @@
+{
+ "sira": 2,
+ "url": "https://ambalajshop.ro/urun/punga-hartie-naturala-plata-P55uQ",
+ "baslik": "Pungă Hârtie Kraft Natur cu Mâner Plat – Diverse Dimensiuni – 250 buc",
+ "aile": "pung",
+ "talep_kelimeleri": [
+  "pungi hartie",
+  "pungi de hartie",
+  "pungi de hartie cu maner"
+ ],
+ "varyantlar": [
+  {
+   "item_id": "PHNMP221028",
+   "varyant": "22x10x28cm 250 Buc / Set",
+   "fiyat": "105.70 RON",
+   "bizim_aciklama": "Pungă din hârtie naturală, ideală pentru ambalarea produselor alimentare, oferind o soluție practică și igienică pentru transportul și depozitarea alimentelor, cu rezistență și siguranță alimentară",
+   "eslesme": "zayif"
+  },
+  {
+   "item_id": "PHNMP281729",
+   "varyant": "28x17x29cm 250 Buc / Set",
+   "fiyat": "130.36 RON",
+   "bizim_aciklama": "Pungă din hârtie naturală, ideală pentru ambalarea produselor alimentare, oferind o soluție practică și igienică pentru transportul și depozitarea alimentelor, cu rezistență și siguranță alimentară",
+   "eslesme": "zayif"
+  },
+  {
+   "item_id": "PHNMP321635",
+   "varyant": "32x16x35cm 250 Buc / Set",
+   "fiyat": "160.12 RON",
+   "bizim_aciklama": "Pungă din hârtie naturală, ideală pentru ambalarea produselor alimentare, oferind o soluție practică și igienică pentru transportul și depozitarea alimentelor, cu rezistență și siguranță alimentară",
+   "eslesme": "zayif"
+  },
+  {
+   "item_id": "PHURB261729",
+   "varyant": "Urban Maner Negru Plat 26x17x29cm 250 Buc / Set",
+   "fiyat": "218.32 RON",
+   "bizim_aciklama": "Pungă din hârtie naturală, ideală pentru ambalarea produselor alimentare, oferind o soluție practică și igienică pentru transportul și depozitarea alimentelor, cu rezistență și siguranță alimentară",
+   "eslesme": "kesin-kod",
+   "stil": {
+    "Cod Produs": "PHURB261729",
+    "baslik": "PUNGA HARTIE URBAN CU MANER NEGRU",
+    "Dimensiune produs": "26X17X29CM",
+    "Culoare": "Alb /Negru",
+    "Ambalare": "250 Buc. / Bax",
+    "url": "https://www.stilambalaj.ro/product/punga-urban-cu-maner-negru/"
+   },
+   "adet_durum": "ayni"
+  }
+ ],
+ "bilinmeyenler": [
+  "kâğıt gramajı (g/m²)",
+  "taşıma kapasitesi (kg)",
+  "yağa dayanım",
+  "gıda teması belgesi",
+  "kiloda kaç adet (kg ile satılıyorsa)"
+ ],
+ "durum": "otomatik-taslak (insan/üretici kontrolü bekliyor)"
+}

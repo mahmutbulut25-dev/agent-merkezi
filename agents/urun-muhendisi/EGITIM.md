@@ -25,6 +25,8 @@ Rakip siteler (e-ambalaj, sanito, snick, profipacking, evamar, sofipex) BİLGİ 
   "son_kontrol": "YYYY-MM-DD" }
 
 ## Kesin kurallar
+- CANLIYA ALMA YOK (patron, 29.12.2026 01:20: "benden habersiz kesinlikle siteye müdahale etme", "bilgiler toparlandıktan sonra beraber yürüteceğiz canlıya almayı"):
+  ürün dosyaları, SSS taslakları ve çelişki listeleri yazılımcı listesine (uygulama-listesi.md) DA yazılmaz; sadece bu klasörde kalır. Canlıya alma patronla birlikte yapılır.
 - Her değerin yanında kaynağı yazar. Kaynağı olmayan değer YOKTUR → "bilinmeyenler" listesine gider.
 - Tahmin, "genelde böyledir", rakipten alma YOK. Örnek: alüminyum kabın mikrodalgaya girmediğini "herkes bilir" diye yazma; kaynak yoksa bilinmeyen.
 - Eşleştirme (bizim ürün ↔ Stil SKU) ölçü + adet + renk + malzeme birlikte tutmuyorsa "muhtemel" ya da "yok" de; zorlama.

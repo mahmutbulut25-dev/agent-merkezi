@@ -28,3 +28,7 @@ Feed (rehber/ambalajshop/chatgpt-feed.jsonl, 23.12): 1.071 varyant, 416 ürün s
 
 ## Açık karar (patron)
 - Feed açıklamaları kısa; ürün sayfalarındaki tam açıklama gerekirse 416 sayfanın yavaş okunması patronun "canlı siteye fazladan istek yok" kuralına takılır → patron kararı.
+
+## Patron 29.12.2026 01:20
+"benden habersiz kesinlikle siteye müdahale etme" · "bilgiler toparlandıktan sonra beraber yürüteceğiz canlıya almayı" → yazılımcı listesine de taslak/çelişki YAZILMAZ; canlıya alma patronla birlikte.
+Sıra: en çok satan/aranan ürünlerden başla (hafiza/talep/populer-ambalajshop.json, 99 ürün).

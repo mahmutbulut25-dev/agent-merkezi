@@ -1,0 +1,64 @@
+{
+ "sira": 6,
+ "url": "https://ambalajshop.ro/urun/folie-neagra-paletizat-XpHy5",
+ "baslik": "Folie Stretch pentru Paletizare, 50 cm, 23 mic. , Neagră / Transparentă",
+ "aile": "folie",
+ "talep_kelimeleri": [
+  "folie stretch",
+  "folie stretch neagra"
+ ],
+ "varyantlar": [
+  {
+   "item_id": "FPN1200TR",
+   "varyant": "Folie Paletizat Neagra 0,50x1,2 KG",
+   "fiyat": "34.22 RON",
+   "bizim_aciklama": "Folie stretch pentru paletizare, lățime 50 cm, 23 microni, neagră sau transparentă, în role de 1,2 kg sau 2,2 kg.",
+   "eslesme": "kesin-kod",
+   "stil": {
+    "Cod Produs": "FPN1200TR",
+    "baslik": "FOLIE PALETIZAT NEAGRA 1.2 KG",
+    "Dimensiune produs": "0,50 x 1200 GR - 23 µ",
+    "Culoare": "Neagra",
+    "Baxare": "6 BUC./Bax",
+    "url": "https://www.stilambalaj.ro/product/folie-paletizat-neagra-1-2-kg/"
+   }
+  },
+  {
+   "item_id": "FPA1200TR",
+   "varyant": "Folie Paletizat Alba / Transparenta 0,50x1,2 KG",
+   "fiyat": "31.11 RON",
+   "bizim_aciklama": "Folie stretch pentru paletizare, lățime 50 cm, 23 microni, neagră sau transparentă, în role de 1,2 kg sau 2,2 kg.",
+   "eslesme": "kesin-kod",
+   "stil": {
+    "Cod Produs": "FPA1200TR",
+    "baslik": "FOLIE PALETIZAT ALBA (TRANSPARENTA) 1.2 KG",
+    "Dimensiune produs": "0,50 x 1200 GR",
+    "Culoare": "Transparent",
+    "Baxare": "6 BUC./Bax",
+    "url": "https://www.stilambalaj.ro/product/folie-paletizat-alba-1-2-kg/"
+   }
+  },
+  {
+   "item_id": "FPA2200TR",
+   "varyant": "Folie Paletizat Alba / Transparenta 0,50x2,2 KG",
+   "fiyat": "66.37 RON",
+   "bizim_aciklama": "Folie stretch pentru paletizare, lățime 50 cm, 23 microni, neagră sau transparentă, în role de 1,2 kg sau 2,2 kg.",
+   "eslesme": "kesin-kod",
+   "stil": {
+    "Cod Produs": "FPA2200TR",
+    "baslik": "FOLIE PALETIZAT ALBA (TRANSPARENTA) 2.2 KG",
+    "Dimensiune produs": "0,50 x 2200 GR",
+    "Culoare": "Transparent",
+    "Baxare": "6 BUC./Bax",
+    "url": "https://www.stilambalaj.ro/product/folie-paletizat-alba-transparenta-2-2-kg/"
+   }
+  }
+ ],
+ "bilinmeyenler": [
+  "kalınlık (mikron)",
+  "rulo uzunluğu",
+  "gıda teması",
+  "sıcaklık sınırı"
+ ],
+ "durum": "otomatik-taslak (insan/üretici kontrolü bekliyor)"
+}

@@ -1,0 +1,106 @@
+{
+ "sira": 5,
+ "url": "https://ambalajshop.ro/urun/pahare-din-carton-pentru-bauturi-calde-capacitate-8-oz-albe-xwVle",
+ "baslik": "Pahare din Carton, 8 oz, 5 Modele – 50 buc/set",
+ "aile": "pahar",
+ "talep_kelimeleri": [
+  "pahare carton",
+  "pahare de carton",
+  "pahare 8 oz"
+ ],
+ "varyantlar": [
+  {
+   "item_id": "P8OZALB50",
+   "varyant": "Pahare Carton 8 OZ Alb - 50 Buc",
+   "fiyat": "7.91 RON",
+   "bizim_aciklama": "Pahare din carton de 8 oz, 50 buc/set, în 5 modele: alb, negru, negru cu inimioară, Urban și Natur.",
+   "eslesme": "kesin-kod",
+   "stil": {
+    "Cod Produs": "P8OZALB50",
+    "baslik": "PAHARE CARTON 8 OZ ALB",
+    "Dimensiune produs": "8 OZ",
+    "Ambalare": "50 Buc./Set",
+    "Baxare": "20 SET/Bax",
+    "url": "https://www.stilambalaj.ro/product/pahare-carton-8-oz-alb/"
+   },
+   "adet_durum": "ayni"
+  },
+  {
+   "item_id": "PC8OZNG",
+   "varyant": "Pahar Carton 8 OZ Negru - 50 Buc",
+   "fiyat": "8.10 RON",
+   "bizim_aciklama": "Pahare din carton de 8 oz, 50 buc/set, în 5 modele: alb, negru, negru cu inimioară, Urban și Natur.",
+   "eslesme": "kesin-kod",
+   "stil": {
+    "Cod Produs": "PC8OZNG",
+    "baslik": "PAHAR CARTON 8 OZ NEGRU",
+    "Dimensiune produs": "8 OZ",
+    "Material": "Carton",
+    "Culoare": "Negru",
+    "Ambalare": "50 Buc./Set",
+    "Baxare": "20 SET/Bax",
+    "url": "https://www.stilambalaj.ro/product/pahar-carton-8-oz-negru/"
+   },
+   "adet_durum": "ayni"
+  },
+  {
+   "item_id": "PC8OZNSUN",
+   "varyant": "Pahar Carton 8 OZ Negru+inimioara - 50 Buc",
+   "fiyat": "8.21 RON",
+   "bizim_aciklama": "Pahare din carton de 8 oz, 50 buc/set, în 5 modele: alb, negru, negru cu inimioară, Urban și Natur.",
+   "eslesme": "kesin-kod",
+   "stil": {
+    "Cod Produs": "PC8OZNSUN",
+    "baslik": "PAHAR CARTON 8 OZ NEGRU + INIMIOARA",
+    "Dimensiune produs": "8 OZ",
+    "Culoare": "Negru/Alb",
+    "Ambalare": "50 Buc./Set",
+    "Baxare": "20 SET/Bax",
+    "url": "https://www.stilambalaj.ro/product/pahar-carton-8-oz-negru-inimioara/"
+   },
+   "adet_durum": "ayni"
+  },
+  {
+   "item_id": "URBAN8OZ",
+   "varyant": "Pahar Carton 8 OZ Urban - 50 Buc",
+   "fiyat": "8.31 RON",
+   "bizim_aciklama": "Pahare din carton de 8 oz, 50 buc/set, în 5 modele: alb, negru, negru cu inimioară, Urban și Natur.",
+   "eslesme": "kesin-kod",
+   "stil": {
+    "Cod Produs": "URBAN8OZ",
+    "baslik": "PAHAR CARTON 8 OZ URBAN",
+    "Dimensiune produs": "8 OZ",
+    "Ambalare": "50 Buc./Set",
+    "Baxare": "20 SET/Bax",
+    "url": "https://www.stilambalaj.ro/product/pahar-carton-8-oz-urban/"
+   },
+   "adet_durum": "ayni"
+  },
+  {
+   "item_id": "P8OZNAT",
+   "varyant": "Pahar Carton 8 OZ Natur - 50 Buc",
+   "fiyat": "9.44 RON",
+   "bizim_aciklama": "Pahare din carton de 8 oz, 50 buc/set, în 5 modele: alb, negru, negru cu inimioară, Urban și Natur.",
+   "eslesme": "kesin-kod",
+   "stil": {
+    "Cod Produs": "P8OZNAT",
+    "baslik": "PAHAR CARTON 8 OZ NATUR BAUTURI CALDE",
+    "Dimensiune produs": "8 OZ",
+    "Material": "Carton",
+    "Culoare": "Natur",
+    "Ambalare": "50 Buc./Set",
+    "Baxare": "20 SET/Bax",
+    "url": "https://www.stilambalaj.ro/product/pahar-carton-8-oz-natur-bauturi-calde/"
+   },
+   "adet_durum": "ayni"
+  }
+ ],
+ "bilinmeyenler": [
+  "ağız çapı (mm)",
+  "uyan kapak",
+  "sıcak/soğuk kullanım",
+  "tek/çift cidar",
+  "gıda teması belgesi"
+ ],
+ "durum": "otomatik-taslak (insan/üretici kontrolü bekliyor)"
+}

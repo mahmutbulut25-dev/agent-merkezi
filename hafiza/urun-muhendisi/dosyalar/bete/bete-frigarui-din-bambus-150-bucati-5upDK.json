@@ -1,0 +1,42 @@
+{
+ "sira": 10,
+ "url": "https://ambalajshop.ro/urun/bete-frigarui-din-bambus-150-bucati-5upDK",
+ "baslik": "Bețe pentru Frigărui din Bambus – 500 Bucăți",
+ "aile": "bete",
+ "talep_kelimeleri": [
+  "bete frigarui"
+ ],
+ "varyantlar": [
+  {
+   "item_id": "BF150",
+   "varyant": "Bete Frigarui 150mm / 500 Buc",
+   "fiyat": "8.39 RON",
+   "bizim_aciklama": "Bețe pentru frigărui din bambus, 500 buc/pachet, lungimi de 150, 200 sau 250 mm.",
+   "eslesme": "muhtemel",
+   "stil": {
+    "baslik": "BETE FRIGARUI 150MM",
+    "url": "https://www.stilambalaj.ro/product/bete-frigarui-150/"
+   }
+  },
+  {
+   "item_id": "BF200",
+   "varyant": "Bete Frigarui 200mm / 500 Buc",
+   "fiyat": "10.52 RON",
+   "bizim_aciklama": "Bețe pentru frigărui din bambus, 500 buc/pachet, lungimi de 150, 200 sau 250 mm.",
+   "eslesme": "zayif"
+  },
+  {
+   "item_id": "BF250",
+   "varyant": "Bete Frigarui 250mm / 500 Buc",
+   "fiyat": "11.96 RON",
+   "bizim_aciklama": "Bețe pentru frigărui din bambus, 500 buc/pachet, lungimi de 150, 200 sau 250 mm.",
+   "eslesme": "zayif"
+  }
+ ],
+ "bilinmeyenler": [
+  "malzeme",
+  "gıda teması",
+  "ambalaj (tek tek mi)"
+ ],
+ "durum": "otomatik-taslak (insan/üretici kontrolü bekliyor)"
+}
