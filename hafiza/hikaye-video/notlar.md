@@ -70,3 +70,8 @@
 - Hesaplar 10:59 (RO): matiskutu, office (02.01'e kadar), novapakro, parmatisro (31.12'ye kadar) dinlenmede. Aktif ikisi: emmar 10 kredi (yenilenme 20:54), mahmutbulut25 10 kredi (yenilenme 21:13) — günlük kredileri dün gece Nea Ursuz S1B02'ye gitti.
 - Tek hesapta 20 kredi yok; klipleri iki hesaba bölmek (aynı Chrome'da art arda hesap değiştirme) 26.12 işaretlenme desenine benziyor → yapılmadı. Flow'a sadece avatar menüsünden kredi okumak için girildi; JS yok, üretim yok.
 - İpucu: kurye videosu sabah çalışıyor ama aktif hesaplar akşam (20:54/21:13) yenileniyor ve gece dizi tarafından harcanıyor. Dinlenmeler bitene kadar (31.12/02.01) kurye videosu için sabah 20 kredi kalmıyor; ya dizi her hesapta sabaha 20 kredi bırakmalı ya da kurye görevi yenilenmeden sonra (≈21:30 RO) çalışmalı.
+
+## 2026-12-28 — kurye videosu ÜRETİLMEDİ (kurye hesapları dinlenmede)
+- Kuyruk (tarih 2026-12-28) 2 AmbalajShop ürünü: 01 Cutie Natur din Carton cu Fereastră (brioșă), 02 Forma Copt Aluminiu 815 / 111l. İkisi de son 7 günde hikâye yapılmadı → kuyrukta kalırsa öncelik.
+- VIDEO-HARITASI: kurye hesapları office (02.01'e kadar) + parmatisro (31.12'ye kadar) dinlenmede. Görev istemi novapakro/"sıradaki dinlenmeyen hesap" dese de CLAUDE.md gereği başka işin hesabına (mahmutbulut25) geçilmedi; novapakro Flow'da kullanılmaz. Flow'a hiç girilmedi, tarayıcı açılmadı.
+- İpucu: görev istemindeki hesap satırı (novapakro) eski; 31.12'den sonra ilk deneme parmatisro (günde ≤2 klip), 02.01'den sonra office.

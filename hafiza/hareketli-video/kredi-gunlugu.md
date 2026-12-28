@@ -73,3 +73,4 @@ YARIM: S1B02 "Ucenicul" — GÜNCEL (27.12 22:30): hazır 8 (k01, k04, k09, k12,
   TEK AKTİF HESAP: mahmutbulut25 (günde ≤4 klip + ≤6 resim; Nea Ursuz, Luca [Sadachbia özel], Vasile kayıtlı; komşular Costel/Sandu/Elena kurulmalı).
   emmar 03.01'e, matiskutu + office 02.01'e, parmatisro 31.12'ye kadar dinlenmede. 28.12 planı: mahmutbulut25 → HAZIRLIK (komşu karakterleri + kareler) sabah, akşam 4 klip.
   Tahmini bitiş: 31.12 (yalnız mahmutbulut25) ya da 02.01 matiskutu dönünce daha hızlı. Patron ücretli Flow planına geçerse aynı gün biter (karar patronun).
+| 2026-12-28 09:53 (kurye videosu görevi) | — (office 02.01'e, parmatisro 31.12'ye kadar dinlenmede) | — | 0 | — | kurye videosu: üretilmedi, kurye işine ayrılmış aktif hesap yok; Flow'a girilmedi, başka işin hesabı kullanılmadı. |
