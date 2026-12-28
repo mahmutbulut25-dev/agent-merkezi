@@ -202,3 +202,18 @@ Tumblr pungi cu fereastră pâine (836766239965773824), Tumblr tăvi aluminiu ch
 Kalan pastane ürünleri: cutii-macarons-negre hQ5eE, tavite aurii plastifiate H4e4d, tavite cu dungi DtSE6, dantela dreptunghiulară Ubqlv, monoportie mSR0k. 1–7.01 CASEROLE haftası (ana rehber duzeltilecek'te; yayımlanınca ilk pin ona).
 | 2026-12-28 | 🎬 Cum ambalezi o brioșă la pachet? Cutie Natur din Carton cu Fereastră AmbalajShop.ro | https://ambalajshop.ro/urun/cutie-cu-fereastra-naturala-pentru-ambalare-alimentara-d4494 | Shorts videosu (video pin, AI etiketli) | Cofetării |
 | 2026-12-28 | 🎬 Cauți forme pentru copt și pachet? Forma Copt Aluminiu 815 / 111l AmbalajShop.ro | https://ambalajshop.ro/urun/caserola-din-aluminiu-815-111l-pentru-productie-horeca-NJVEq | Shorts videosu (video pin, AI etiketli) | Caserole take-away |
+| 2026-12-28 | Platou cu capac pentru catering: ce mărime alegi și câte piese încap? | https://horecalazi.wordpress.com/2026/12/25/platou-cu-capac-pentru-catering-ce-marime-alegi-si-cate-piese-incap/ | platou-din-aluminiu-450-pentru-servit-profesional-ganpI ürün fotoğrafı (boş oval alüminyum platou, 27k9PBvUBYAgdPfesB7L; doğrudan görsel URL'si, AI kapalı) | Caserole take-away |
+| 2026-12-28 | Cutii pentru mărturii: câte seturi iei pentru nuntă sau botez? | https://ghidulambalajelor.blogspot.com/2026/12/cutii-pentru-marturii-la-nunta-si-botez.html | marturii-din-hartie-alba-17x10-cm-WM9h7 ürün fotoğrafı (boş kapalı kırmızı mânerli kutu, jOJBjdCzDT7AJYv3UoGn; ekran görüntüsü yükleme + editörde 1:1 kırpma, AI kapalı) | Cofetării |
+| 2026-12-28 | Tăvițe rotunde aurii pentru tort, Ø 20–32 cm, din carton plastifiat | https://ambalajshop.ro/urun/tavite-rotunde-pentru-tort-05-l-carton-auriu-plastifiat-H4e4d | aynı sayfa (ürün fotoğrafı, boş altın ondüleli tăviță, 7tMvBK5M9QbfHFhaw8rh; doğrudan görsel URL'si, AI kapalı) | Cofetării |
+
+Not (28.12.2026): PASTANE haftası → blog pinleri: Blogger mărturii (28.12, bugünkü) + WP platou cu capac catering (25.12, bekleyen); ürün pini H4e4d.
+YATAY GÖRSEL YÖNTEMİ (28.12, çalıştı): yeni ürün fotoğrafları 1600×1068 → "URL'den kaydet" reddediyor. Çözüm: görsel URL'sini ayrı sekmede aç,
+JS ile img'yi 100vw×100vh object-fit:contain yap, body arka planını görselin kenar rengine (canvas ile örnekle) ayarla → tam ölçekli screenshot →
+pin-creation-tool'daki "Dosya Yükleme" input'una upload_image → kalem (düzenle) → "Tuval" katmanı → Beden 1:1 → "Görsel" katmanını seç, önce
+sürükleyip sol üst köşeyi tuvalin üstüne/ortaya taşı, sonra sağ alt köşeden büyüt (köşe sol üstten sabit; tek sürüklemede tam büyümeyebilir, 2 kez çek)
+→ boş "Metin ekle" katmanını çöp simgesiyle sil → Bitti. Dikkat: büyütmeden önce metin katmanı köşenin üstündeyse sürükleme metni taşır.
+resize_window yine pencereyi küçültmedi.
+Henüz pinlenmemiş yayımlanmış yazılar: Tumblr sandviș triunghiular (837230324017774592, 28.12; ürün 3B41g görselleri yatay), Tumblr caserole compartimentate (837219299756244992, 28.12, CASEROLE haftasına),
+WP caserole negre (27.12, CASEROLE), Blogger termosigilarea (27.12, CASEROLE), Tumblr boluri înghețată (837064180986150912), WP FIFO depozit (26.12), Blogger ciorbă bol (24.12), Tumblr cutii noodle (836867866056916992), WP simboluri ambalaje (24.12),
+Tumblr pungi cu fereastră pâine (836766239965773824), Tumblr tăvi aluminiu chec/cozonac (836675710696521728), Tumblr sos CUPS (836596221802168320), Blogger disc auriu tort, Blogger pahare plastic reci, Blogger pahare șampanie/vin, Blogger pai, Blogger prosop rolă, WP forme de copt, WP farfurii, WP sac menajer, WP folie.
+Kalan pastane ürünleri: cutii-macarons-negre hQ5eE, tavite cu dungi DtSE6, dantela dreptunghiulară Ubqlv, monoportie mSR0k. 1–7.01 CASEROLE haftası (ana rehber 21.12'de pinli).
