@@ -17,3 +17,9 @@
 - Nano Banana avlu/arka plan karelerinde kendiliğinden okunur plaka ve araba rozeti üretiyor (k13 "G 87822") → arabayı yandan/arkadan çek, ızgara ve plaka kadraj dışı.
 - Veo kadraj kenarına yabancı kişi sokabiliyor (k06: solda gri saçlı biri) → promptta "Nobody else is in the frame, no other people at the edges".
 - Kişi başı resim sınırı (6) çabuk doluyor: hazırlık günü karakter + 5 kare = 6. Ret çıkan kareler ertesi güne kalır.
+
+## 28.12.2026
+- Flow "+" (İsteme ekle) menüsünden iki referans resim eklenip "Edit the first reference image… make his outfit exactly the same as in the second reference image" yazmak kıyafet düzeltmede çok iyi çalıştı (K07 yelek, K14 bere). JS'siz, yüklemesiz.
+- Nano Banana düzenlemede araba açısını değiştirebiliyor ("show the same car from its rear three-quarter side… front plate outside the frame") → plaka/ızgara sorunu çözüldü (K13).
+- Kapı ağzı (garaj içi) karelerinde Nano Banana tavana/kepenge tek tük beyaz leke koyuyor (Veo bunu iç mekânda kara çevirebilir) → her kapı ağzı karesinde üst şeridi yakınlaştır; "remove the two small white spots… change nothing else" tek düzenlemeyle temizleniyor (K08b, yalnız y≤218 değişti).
+- Flow indirme menüsünde 1K = orijinal boyut (756x1344, ücretsiz); 2K/4K "yükselt" ister → TIKLAMA.
