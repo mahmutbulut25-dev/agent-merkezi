@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-28 11:19",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 231,
+  "rapor": "✅ Editörün işaretlediği iki FerroShop yazısını düzelttim, ikisi de aynı dosya adıyla onay klasöründe.\n\n📝 Blogger (Happy Birthday süsü)\n• \"Siz\" hitabına kayan cümle \"sen\" diline çevrildi.\n\n🦕 Tumblr (dinozorlu parti)\n• Şapkanın yalnız 12 setlik paket, pasta süsünün yalnız 12'li paket olarak satıldığı artık açıkça yazıyor. Bunu katalogdan doğruladım.\n• Giriş ve tablo \"satın alınan\" değil \"kullanılan\" adedi anlatacak şekilde düzeltildi. Türkçe çeviri de güncellendi.\n• \"Estimarea noastră de program\" ifadesi \"Propunerea noastră de program\" (program önerimiz) oldu.\n\nDiğer dosyalara dokunmadım.",
+  "onaylar": [],
+  "eylemler": [
+    "Ferroshop · Blogger · Happy Birthday yazılı doğum günü süsü nasıl seçilir → Blogger (ferroshop): yayınlandı https://ideidecadouri-ro.blogspot.com/2026/12/decor-happy-birthday-la-o-zi-de-nastere.html · Telegram'a duyuruldu https://t.me/ferroshop_ro/56",
+    "Ferroshop · Tumblr · Dinozor temalı doğum günü: 6 ve 12 çocuk için ne gerekir → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/837235070281613312 · Telegram'a duyuruldu https://t.me/ferroshop_ro/57"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: ferroshop-tumblr-petrecere-dinozauri.json: blog yazısı çok kısa (280 kelime; en az 300 kelime)",
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
