@@ -147,3 +147,5 @@
 | 2026-12-27 | Uzi grădina și stai cu ceasul? \| Temporizator mecanic 2 ore \| Emmar.ro #Shorts | https://emmar.ro/produs/temporizator-mecanic-2-ore-8801 |  | FB+IG: ✓ 2275980483792082 |
 | 2026-12-27 | Client cu hidrofor? Ce vas recomanzi? \| Vas expansiune orizontal 150L \| Emmar.ro #Shorts | https://emmar.ro/produs/vas-expansiune-orizontal-150l-3097 |  | https://youtube.com/shorts/a3qyUpDkct4 |
 | 2026-12-27 | Uzi grădina și stai cu ceasul? \| Temporizator mecanic 2 ore \| Emmar.ro #Shorts | https://emmar.ro/produs/temporizator-mecanic-2-ore-8801 |  | https://youtube.com/shorts/UEFrHOzAGO8 |
+| 2026-12-28 | Trei țevi de cupru, diametre diferite? \| Teu redus cupru 22X15X18 \| Emmar.ro #Shorts | https://emmar.ro/produs/teu-redus-cupru-22x15x18-7633 |  | FB+IG: ✓ 1493885539599968 |
+| 2026-12-28 | Clientul caută o baterie de bucătărie? \| Baterie bucatarie gat de lebada \| Emmar.ro #Shorts | https://emmar.ro/produs/baterie-bucatarie-gat-de-lebada-3321 |  | FB+IG: ✓ 1887065525939158 |
