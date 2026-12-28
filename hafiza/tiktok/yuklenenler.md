@@ -90,3 +90,4 @@ Giriş: TikTok'ta "Google ile devam et" → novapakro@gmail.com (patron, 28.12.2
 | 2026-12-24 | Comenzi la pachet și nicio cutie? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutie-paste-naturala-cu-fereastra-pentru-servire-2sjAi?utm_source=shorts&utm_campaign=hikaye | https://youtube.com/shorts/jqdA3F6rMvA |
 | 2026-12-24 | Nea Ursuz #0 – Faceți cunoștință cu Nea Ursuz #Shorts | nea-ursuz/S1B00?utm_campaign=hikaye | https://youtube.com/shorts/hkjGf_PJYTo |
 | 2026-12-28 | Cum ambalezi o brioșă la pachet? \| Cutie Natur din Carton cu Fereastră \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutie-cu-fereastra-naturala-pentru-ambalare-alimentara-d4494 | https://youtube.com/shorts/deSVYX_wc_s |
+| 2026-12-28 | Cauți forme pentru copt și pachet? \| Forma Copt Aluminiu 815 / 111l \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/caserola-din-aluminiu-815-111l-pentru-productie-horeca-NJVEq | https://youtube.com/shorts/51eUsuXWXfE |
