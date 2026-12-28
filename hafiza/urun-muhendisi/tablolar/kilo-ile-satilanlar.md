@@ -1,0 +1,80 @@
+# Kilo ile satılan ürünler — '5 kg / 10 kg kaç adet?' (müşterinin ilk sorusu)
+Kaynak: site feed'i. Stil'de de adet/kg YOK (sadece 'X KG/Bax').
+Toplam 74 çeşit · adet bilgisi olan 22 · OLMAYAN 52
+
+Doğru tek yol: depoda 1 kg tartıp saymak (veya üretici föyü). Tahmin YAZILMAZ.
+
+- PKN1005 · Pungi Natur pentru Tacâmuri, 5 kg, aprox. 2000 buc/set · adet/kg VAR
+- K2ALB · K2 Albă 13 × 10 × 8 cm – 10 Kg · adet/kg YOK
+- K4ALB · K4 Albă 13 × 17 × 8 cm – 10 Kg · adet/kg YOK
+- K6ALB · K6 Albă 14,5 × 19 × 8 cm – 10 Kg · adet/kg YOK
+- K8ALB · K8 Albă 19 × 19 × 8 cm – 10 Kg · adet/kg YOK
+- K10ALB · K10 Albă 21,5 × 22 × 8 cm – 10 Kg · adet/kg YOK
+- K15ALB · K15 Albă 25 × 25 × 8 cm – 10 Kg · adet/kg YOK
+- K30ALB · K30 Albă 30 × 30 × 10 cm – 10 Kg · adet/kg YOK
+- K35ALB · K35 Albă 35 × 35 × 10 cm – 10 Kg · adet/kg YOK
+- K2P · K2 13 × 10 × 8 cm – 10 Kg · adet/kg YOK
+- K4P · K4 13 × 17 × 8 cm – 10 Kg · adet/kg YOK
+- K6P · K6 14,5 × 19 × 8 cm – 10 Kg · adet/kg YOK
+- K8P · K8 19 × 19 × 8 cm – 10 Kg · adet/kg YOK
+- K10P · K10 21,5 × 22 × 8 cm – 10 Kg · adet/kg YOK
+- K15P · K15 25 × 25 × 8 cm – 10 Kg · adet/kg YOK
+- K30P · K30 30 × 30 × 10 cm – 10 Kg · adet/kg YOK
+- K35P · K35 35 × 35 × 10 cm – 10 Kg · adet/kg YOK
+- URBT3 · Urban Cutie Pui 0,5kg 190x145x80 MM 10 KG · adet/kg YOK
+- URBT2 · Urban Cutie Pui 1kg 290x145x80 MM 10 KG · adet/kg YOK
+- URBT42 · Urban Cutie Cartofi Portie Simpla 140x105x48 MM 10 KG · adet/kg YOK
+- URBT8 · Urban Cutie Cartofi Portie Dubla 160x135x60 MM 10 KG · adet/kg YOK
+- HFANT3750 · Alba 37x50 - 10kg · adet/kg YOK
+- HNFANT3750 · Natur 37x50 - 10kg · adet/kg YOK
+- H200/74*100 · Hartie Kraft Albit Cake 75x100 - 10 KG · adet/kg YOK
+- HNFPE5070 · Hartie Natur Fara pe 50x70 15 KG · adet/kg YOK
+- HKOT2537SHW · Alba - 25x37 / 10 KG · adet/kg YOK
+- HAPEZ2537 · Imprimata Ziar - 25x37 / 10 KG · adet/kg YOK
+- PKN1006 · 10x7x24 - 5 KG · adet/kg YOK
+- PKN1007 · 12x7x28 - 5 KG · adet/kg YOK
+- PKN1008 · 15x8x32 - 5 KG · adet/kg YOK
+- PKN1008.5 · 15x8x37 - 5 KG · adet/kg YOK
+- PKN1009 · 20x8x45 - 5 KG · adet/kg YOK
+- PCOVR100 · Covrig Mic 16x5x21 - 5 KG · adet/kg YOK
+- PCOVR200 · Covrig Mare 20x5x26 - 5 KG · adet/kg YOK
+- LIP50 · Natur (lipie) 25x8x36 - 5 KG · adet/kg YOK
+- PKA1005 · 19x5x8 - 5 KG · adet/kg YOK
+- PKA1006 · 20x6x9,5 - 5 KG · adet/kg YOK
+- PKA1007 · 23x6,5x11 - 5 KG · adet/kg YOK
+- PKA1008 · 27x8,5x11,5 - 5 KG · adet/kg YOK
+- COLT100 · Coltar Albit 16 x16 - 5 KG · adet/kg YOK
+- COLT200 · Coltar Natur 16 x16 - 5 KG · adet/kg YOK
+- COLT300 · Coltar Hot Dog 25x11.5 - 5 KG · adet/kg YOK
+- COLT1517Z · Coltar Tip Ziar 15x17 - 1 KG · adet/kg YOK
+- COLT2KG · Coltar Plastic (shaworma) 18x18 - 2 KG · adet/kg YOK
+- BOPP1015 · 10x15 - 5 KG - Aprox. 1700 Buc/kg · adet/kg VAR
+- BOPP12.5X30 · 12.5x30 - 5 KG - Aprox. 680 Buc/kg · adet/kg VAR
+- BOPP12.5X35 · 12.5x35 - 5 KG - Aprox. 583 Buc/kg · adet/kg VAR
+- BOPP1525 · 15x25 - 5 KG - Aprox. 680 Buc/kg · adet/kg VAR
+- BOPP1530 · 15x30 - 5 KG - Aprox. 567 Buc/kg · adet/kg VAR
+- BOPP1535 · 15x35 - 5 KG - Aprox. 486 Buc/kg · adet/kg VAR
+- BOPP17520 · 17.5x20 - 5 KG - Aprox. 729 Buc/kg · adet/kg VAR
+- BOPP1725 · 17x25 - 5 KG - Aprox. 600 Buc/kg · adet/kg VAR
+- BOPP1730 · 17x30 - 5 KG- Aprox. 516 Buc/kg · adet/kg VAR
+- BOPP1735 · 17x35 - 5 KG- Aprox. 429 Buc/kg · adet/kg VAR
+- BOPP2015 · 20x15 - 5 KG- Aprox. 850 Buc/kg · adet/kg VAR
+- BOPP2030 · 20x30 - 5 KG- Aprox. 345 Buc/kg · adet/kg VAR
+- BOPP2035 · 20x35 - 5 KG- Aprox. 376 Buc/kg · adet/kg VAR
+- BOPP2142 · 21x42 - 5 KG- Aprox. 250 Buc/kg · adet/kg VAR
+- BOPP2650 · 26x50 - 5 KG- Aprox. 202 Buc/kg · adet/kg VAR
+- BOPP2835 · 28x35 - 5 KG- Aprox. 270 Buc/kg · adet/kg VAR
+- BOPP2946 · 29x46 - 5 KG- Aprox. 197 Buc/kg · adet/kg VAR
+- BOPP3040 · 30x40 - 5 KG- Aprox. 219 Buc/kg · adet/kg VAR
+- BOPP4225 · 45x25 - 5 KG- Aprox. 234 Buc/kg · adet/kg VAR
+- CCT42 · SIMPLA / 140x105x48 mm - 10 KG · adet/kg YOK
+- CCT8 · DUBLA / 160x135x60 mm - 10 KG · adet/kg YOK
+- TRCL100 · 26x19x4 cm - 10 kg · adet/kg YOK
+- PG1228 · 12 X 28 - 10 KG · adet/kg YOK
+- PG1835 · 18 X 35 - 10 KG · adet/kg YOK
+- PG2233 · 22 X 33 - 10 KG · adet/kg YOK
+- PROS101 · Prosop din Hârtie Maxi Jumbo Verde, Reciclat, 2,2 kg – 1 rolă · adet/kg YOK
+- SERV2001 · Servetele Albe Vrac 2 KG 25x25 · adet/kg YOK
+- SERV33Y3KG · Servetele Albe Vrac 3 KG 33x33 · adet/kg YOK
+- as-covrmic · Covrig Mic 15x5x19 - 5 KG · adet/kg VAR
+- as-covrmare · Covrig Mare 17x5x24 - 5 KG · adet/kg VAR
