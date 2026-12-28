@@ -220,6 +220,30 @@
           "gorev": "shorts-gece"
         }
       ]
+    },
+    "urun-muhendisi": {
+      "ad": "Ürün Mühendisi",
+      "gorev": "Her ürün için kaynaklı, doğrulanmış ürün dosyası (özellik, uyum, bilinmeyenler, çelişkiler). SSS/blog/sosyal medya ekiplerinin tek doğru bilgi kaynağı. Ana tedarikçi Stil Ambalaj verisi + üretici föyleri.",
+      "aktif": false,
+      "seviye": 0,
+      "egitim": "agents/urun-muhendisi/EGITIM.md",
+      "model": "opus",
+      "zaman_asimi_dk": 25,
+      "bildir": "her-zaman",
+      "ek_araclar": [
+        "WebFetch"
+      ],
+      "hazirlik": [],
+      "takvim": [
+        {
+          "saat": "08:30",
+          "gunler": "her-gun",
+          "gorev": "urun-dosyalari"
+        }
+      ],
+      "dogrudan_eylemler": [],
+      "patrona_sorma": true,
+      "_not": "29.12.2026 kuruldu; ilk tam havuz ve eşleştirme sohbette yapılıyor, tamamlanınca aktif:true."
     }
   }
 }
