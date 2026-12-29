@@ -243,8 +243,10 @@ MARKA_BILGI = {
               "etiket": "#emmar #instalatii #bricolaj", "kayit": "yuklenenler-emmar.md",
               "kitle": "tesisat, hırdavat ve el aletleri satıcısı"},
     "ferroshop": {"ad": "FerroShop.ro", "site": "ferroshop.ro", "okunus": "ferroshop punct ro",
-                  "slogan": "FerroShop.ro – Crăciun, cadouri, baloane și petreceri în România.",
-                  "etiket": "#ferroshop #craciun #cadouri", "kayit": "yuklenenler-ferroshop.md",
+                  # 29.12.2026: #craciun sabit etiketten çıktı (Aralık'ta sezon_diyez.py zaten ekliyor; Noel sonrası/doğum günü
+                  # ürününde kontrol ajanı "ilgisiz #craciun" diye reddediyordu)
+                  "slogan": "FerroShop.ro – cadouri, baloane și petreceri în România.",
+                  "etiket": "#ferroshop #cadouri", "kayit": "yuklenenler-ferroshop.md",
                   "kitle": "B2C: Crăciun, cadouri, petrecere ve ev ürünleri satıcısı"},
 }
 MB = dict(MARKA_BILGI["ambalajshop"], kod="ambalajshop")
@@ -490,7 +492,7 @@ def main() -> int:
     # Instagram/Facebook'a giden metin sosyal_video.metin_yap'ta 5 diyeze kırpılır (sıra korunur).
     try:
         import sezon_diyez as sd
-        _sz = sd.diyezler("youtube", marka=MB.get("kod"))
+        _sz = sd.diyezler("youtube", marka=MB.get("kod"), konu=u["baslik"])
     except Exception:  # noqa: BLE001
         sd, _sz = None, []
     _ilk, _kalan = (_sz[:1], _sz[1:]) if _sz and _sz[0] != "#romania" else ([], _sz)
@@ -504,9 +506,9 @@ def main() -> int:
     sinir = 100 - len(marka_ek) - len(" #Shorts")
     baslik = baslik if len(baslik) <= sinir else kisalt(soru_son, sinir)
     if sd:  # dikkat çeken sezon ön eki (ör. "🎆 De Revelion:"), sığarsa; sığmazsa ürün adı kısaltılıp yine denenir
-        b2 = sd.baslik_on_ek(baslik, sinir, marka=MB.get("kod"))
-        if b2 == baslik and sd.sezon(marka=MB.get("kod"))[1]:
-            b2 = sd.baslik_on_ek(soru_son, sinir, marka=MB.get("kod"))
+        b2 = sd.baslik_on_ek(baslik, sinir, marka=MB.get("kod"), konu=u["baslik"])
+        if b2 == baslik and sd.sezon(marka=MB.get("kod"), konu=u["baslik"])[1]:
+            b2 = sd.baslik_on_ek(soru_son, sinir, marka=MB.get("kod"), konu=u["baslik"])
         baslik = b2
     baslik = baslik + marka_ek + " #Shorts"
     meta = {

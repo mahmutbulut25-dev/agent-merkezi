@@ -21,6 +21,7 @@ Kullanım:  python3 araclar/sezon_diyez.py            → bugünün sezon diyezl
 from __future__ import annotations
 
 import datetime as dt
+import re
 import sys
 
 # (başlangıç AA-GG, bitiş AA-GG, [diyezler en güçlüden], başlık ön eki) — ilk eşleşen kullanılır, sıra önemli.
@@ -50,7 +51,12 @@ def bugun() -> dt.date:
     return (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=2)).date()
 
 
-def sezon(tarih: dt.date | None = None, marka: str | None = None) -> tuple[list[str], str]:
+# Doğum günü / aile kutlaması ürünü (ör. "Baloane cifra 3", "La mulți ani" banner): bayram ön eki çelişir
+# ("De Revelion: petrecere de 3 ani?") → ön ek "🎈", diyezler önce #petrecere (2,19 mlr) #lamultiani (1,6 mlr).
+DOGUM_GUNU = re.compile(r"cifr|aniversar|zi de na|ziua de na|happy birthday|la mul|majorat|botez|nunt|\b\d+ ani\b", re.I)
+
+
+def sezon(tarih: dt.date | None = None, marka: str | None = None, konu: str = "") -> tuple[list[str], str]:
     t = tarih or bugun()
     ag = t.strftime("%m-%d")
     for bas, bit, diyez, on_ek in SEZONLAR:
@@ -62,6 +68,8 @@ def sezon(tarih: dt.date | None = None, marka: str | None = None) -> tuple[list[
         s, e = [], ""
     # Emmar (tesisat/hırdavat): bayram ön eki ürüne zorlama durur → kışın "❄️ Iarna:" + #iarna (2,17 mlr, ısıtma/tesisatla
     # gerçekten ilgili), bayram diyezi ikinci sırada kalır. Diğer aylarda ön ek yok, sezon diyezi aynen.
+    if konu and DOGUM_GUNU.search(konu):
+        return birlestir(["#petrecere", "#lamultiani"], [x for x in s if x not in ("#craciun", "#sarbatori")]), "🎈"
     if marka == "emmar":
         if t.month in (12, 1, 2):
             return birlestir(["#iarna"], s), "❄️ Iarna:"
@@ -69,14 +77,16 @@ def sezon(tarih: dt.date | None = None, marka: str | None = None) -> tuple[list[
     return s, e
 
 
-def diyezler(platform: str = "youtube", tarih: dt.date | None = None, adet: int = 2, marka: str | None = None) -> list[str]:
-    s, _ = sezon(tarih, marka)
+def diyezler(platform: str = "youtube", tarih: dt.date | None = None, adet: int = 2, marka: str | None = None,
+             konu: str = "") -> list[str]:
+    s, _ = sezon(tarih, marka, konu)
     return s[:adet] + KESIF.get(platform, [])
 
 
-def baslik_on_ek(baslik: str, sinir: int, tarih: dt.date | None = None, marka: str | None = None) -> str:
+def baslik_on_ek(baslik: str, sinir: int, tarih: dt.date | None = None, marka: str | None = None,
+                 konu: str = "") -> str:
     """Başlığın başına sezon ön ekini koyar (sığarsa). Ön ek iddia içermez, sadece dönemi söyler."""
-    _, on_ek = sezon(tarih, marka)
+    _, on_ek = sezon(tarih, marka, konu or baslik)
     if not on_ek or baslik.startswith(on_ek):
         return baslik
     yeni = f"{on_ek} {baslik}"
