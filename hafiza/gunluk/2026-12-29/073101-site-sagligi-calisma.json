@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-29 07:31",
+  "agent": "site-sagligi",
+  "tur": "calisma",
+  "gorev": "gunluk-kontrol",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 9,
+  "rapor": "✅ Bütün siteler sağlıklı: ambalajshop (SSL 32 gün), emmar (SSL 69 gün), ferroshop (200, 1420 ms, SSL 32 gün).",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
