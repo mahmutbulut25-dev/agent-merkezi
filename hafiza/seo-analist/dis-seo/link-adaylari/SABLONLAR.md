@@ -191,3 +191,26 @@ beehiiv.com, buttondown.com, kit.com, mailerlite.com, emailoctopus.com; stocksna
   buttondown'da Settings → Archives → Public. Abone toplama formu/çekiliş YOK.
 - stocksnap.io / giphy.com: sadece KENDİ çektiğimiz/ürettiğimiz görsel; ambalaj BOŞ, başka firma logosu YOK, baskı alanı boş ya da "LOGO". Künye: AmbalajShop.ro – https://ambalajshop.ro.
   giphy şartları: ≥5 yükleme + şirket alan adlı e-posta (office@ambalajshop.ro) + herkese açık sosyal profil (AmbalajShop YouTube/Instagram). Nea Ursuz içerikleri buraya KONMAZ.
+
+## 19) Online mağaza yorum platformları, niş gıda tedarikçi rehberleri, RO yerel rehberler, finans/iş blogu misafir yazısı, infografik — eklendi 29.12.2026
+Kullanan: recenziiverificate.ro, smartcustomer.com (→ 4) yorum kuralı); shaormap.ro, e-furnizori.ro (→ 2) HoReCa şablonu); interempresas.net, salehoo.com
+(→ 3) EN şablonu); listme.ro, shopgid.ro, bucuresti24.com, firmania.ro, ebucuresti.ro, anuntimm.ro, ivu.ro (→ 1) firma rehberi); stiridinromania.ro (→ 6) bülten);
+baniinostri.ro (aşağıda); venngage.com, infogram.com, coda.io (→ 13) katalog/rehber kuralı).
+- Yorum platformları: profil açıklaması = 1) kısa açıklama; XML feed/widget/eklenti canlı siteye kod koymayı gerektirirse YAPILMAZ (canlı siteye dokunulmaz);
+  yorum daveti sadece gerçek müşterilere, platformun kendi aracıyla; sahte/teşvikli yorum YOK; yorumlara cevap = gerçek kişi teması → Claude YAZMAZ.
+- shaormap.ro "Furnizori pentru shaormerii" kısa açıklama (RO):
+  Ambalaje pentru shaormerii și fast-food: cutii, caserole, boluri, pahare de carton și pungi de hârtie. Comenzi online, livrare în toată România.
+  TR: Şavurmacı ve fast-food için ambalaj: kutular, kaplar, kâseler, karton bardaklar ve kâğıt poşetler. Online sipariş, tüm Romanya'ya teslimat.
+  (Sadece sitede gerçekten satılan ürün grupları yazılır; folyo/dürüm kâğıdı sitede yoksa YAZILMAZ.)
+- interempresas.net: dil EN (ES yoksa); bölüm "Envase" + "Hostelería"; ülke Romania; firma türü "Distribuidor" (ASLA "Fabricante").
+- anuntimm.ro sahiplenme: SADECE firma alan adlı e-posta yolu (office@ambalajshop.ro); "siteye kod koy" doğrulaması SEÇİLMEZ.
+- Telefon zorunlu formlar (shopgid, bucuresti24): telefon DOĞRULANAMADI → §0 kuralı gereği ATLA.
+- baniinostri.ro misafir yazı (sadece patron onayıyla gönderilir; e-posta gövdesinde metin, ≥600 kelime, özgün, başka yerde yayımlanmamış; firma reklamı YOK):
+  Konu önerisi (RO): "Cum alegi furnizorul de ambalaje când îți deschizi o mică afacere cu mâncare la pachet" — pratik, genel bilgi; fiyat/istatistik YOK.
+  TR: "Küçük bir paket yemek işi açarken ambalaj tedarikçisi nasıl seçilir" — pratik, genel bilgi; fiyat/istatistik yok.
+  Bio (RO, ~60 kelime): Echipa AmbalajShop.ro lucrează zilnic cu pizzerii, cofetării, cafenele și firme de catering care își aleg ambalajele de unică folosință.
+  Scriem ghiduri practice despre cum alegi ambalajul potrivit pentru produs și pentru livrare. AmbalajShop.ro este operat de NOVAPAK AMBALAJE S.R.L., Voluntari, Ilfov. https://ambalajshop.ro
+  TR: AmbalajShop.ro ekibi her gün tek kullanımlık ambalaj seçen pizzacı, pastane, kafe ve catering firmalarıyla çalışır. Ürüne ve teslimata uygun ambalaj seçimi
+  hakkında pratik rehberler yazarız. AmbalajShop.ro, NOVAPAK AMBALAJE S.R.L. (Voluntari, Ilfov) tarafından işletilir.
+- venngage / infogram infografik: başlık (RO) "Ghid rapid: ce ambalaj alegi pentru pizza, cafea și prăjituri – AmbalajShop.ro"; sadece sitede yazan ürün
+  türleri/ölçüler; fiyat YOK; görsel ambalaj BOŞ, başka firma logosu YOK; 1 link https://ambalajshop.ro. Ücretli plan/deneme SEÇİLMEZ.
