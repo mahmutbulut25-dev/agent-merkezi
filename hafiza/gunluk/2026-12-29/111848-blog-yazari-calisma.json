@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-29 11:18",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 163,
+  "rapor": "✅ FerroShop kalp pasta yazısının başlığını değiştirdim, yeniden onay kuyruğunda.\n\n- Sorun: başlık, yayındaki \"pasta altlığı (karton planşet) ölçüsü\" yazısıyla \"pasta, hangi, seçersin\" gibi genel kelimeler yüzünden benzer sayılmıştı. Konu farklı: bu yazı kalp kalıbı ve tarif uyarlamasını anlatıyor.\n- Yeni başlık: \"Tort în formă de inimă: cum adaptezi o rețetă rotundă la 21 sau 27 cm\"\n- Türkçesi: \"Kalp şeklinde pasta: yuvarlak kalıp tarifini 21 veya 27 cm'ye nasıl uyarlarsın\"\n- Yazının metni, ölçüler ve ürünler aynı; diğer dosyalara dokunmadım.\n- Benzerlik kuralını koddan okuyup yeni başlığı elle karşılaştırdım; kontrolü çalıştırmadım, kesin sonuç sistem kontrolünde çıkacak.",
+  "onaylar": [],
+  "eylemler": [
+    "FerroShop · Tumblr · Mini kalp kalıpları: 5 cm mi 7 cm mi → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/837325598669045760 · Telegram'a duyuruldu https://t.me/ferroshop_ro/59",
+    "FerroShop · WordPress · Kalp pasta: yuvarlak tarif 21 veya 27 cm kalbe nasıl uyarlanır → WordPress.com (ferroshop): yayınlandı https://petreceresidecor.wordpress.com/2026/12/29/tort-in-forma-de-inima-cum-adaptezi-o-reteta-rotunda-la-21-sau-27-cm/ · Telegram'a duyuruldu https://t.me/ferroshop_ro/60"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: ferroshop-wordpress-forma-tort-inima.json: aynı konu bu markada zaten yayında (https://petreceresidecor.wordpress.com/2026/12/16/planseta-din-carton-pentru-tort-ce-marime-alegi-dupa-tortul-pe-care-il-faci/); tekrar yazı SEO'ya zarar verir"
+  ],
+  "gorsel": []
+}
