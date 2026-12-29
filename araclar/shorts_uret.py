@@ -490,7 +490,7 @@ def main() -> int:
     # Instagram/Facebook'a giden metin sosyal_video.metin_yap'ta 5 diyeze kırpılır (sıra korunur).
     try:
         import sezon_diyez as sd
-        _sz = sd.diyezler("youtube")
+        _sz = sd.diyezler("youtube", marka=MB.get("kod"))
     except Exception:  # noqa: BLE001
         sd, _sz = None, []
     _ilk, _kalan = (_sz[:1], _sz[1:]) if _sz and _sz[0] != "#romania" else ([], _sz)
@@ -504,9 +504,9 @@ def main() -> int:
     sinir = 100 - len(marka_ek) - len(" #Shorts")
     baslik = baslik if len(baslik) <= sinir else kisalt(soru_son, sinir)
     if sd:  # dikkat çeken sezon ön eki (ör. "🎆 De Revelion:"), sığarsa; sığmazsa ürün adı kısaltılıp yine denenir
-        b2 = sd.baslik_on_ek(baslik, sinir)
-        if b2 == baslik and sd.sezon()[1]:
-            b2 = sd.baslik_on_ek(soru_son, sinir)
+        b2 = sd.baslik_on_ek(baslik, sinir, marka=MB.get("kod"))
+        if b2 == baslik and sd.sezon(marka=MB.get("kod"))[1]:
+            b2 = sd.baslik_on_ek(soru_son, sinir, marka=MB.get("kod"))
         baslik = b2
     baslik = baslik + marka_ek + " #Shorts"
     meta = {

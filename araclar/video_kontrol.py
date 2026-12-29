@@ -51,8 +51,8 @@ KONTROL LİSTESİ — her maddeyi tek tek değerlendir:
    yazı, kesilmiş başlık var mı?
 7. BAŞLIK/AÇIKLAMA: Ürünle tutarlı, doğru ve yanıltıcı olmayan bir metin mi? Bağlantı ürün sayfası mı?
    (Bağlantı sitenin kendi ürün feed'inden gelir; adres yolunun /urun/ veya /produs/ olması sorun DEĞİLDİR.)
-   Bugünün sezon/gündem diyezleri ({sezon}) ve #romania / #pentrutine patron kararıyla (29.12.2026) bilinçli eklenir,
-   başlığın başındaki sezon ön eki ({sezon_on_ek}) de öyle: bunlar İLGİSİZ DİYEZ veya sorun SAYILMAZ.
+   Bugünün sezon/gündem diyezleri ({sezon}) ve #romania / #pentrutine / #iarna patron kararıyla (29.12.2026) bilinçli eklenir,
+   başlığın başındaki sezon ön eki ({sezon_on_ek}, Emmar'da kışın "❄️ Iarna:") de öyle: bunlar İLGİSİZ DİYEZ veya sorun SAYILMAZ.
 7b. ALTYAZI: Her sahnenin altında o sahnenin Romence seslendirmesi altyazı olarak (beyaz yazı, koyu şerit) görünüyor mu?
    Altyazı seslendirme metniyle aynı olmalı; üstteki başlık/alt yazıların seslendirmeyle AYNI olması GEREKMEZ (onlar başlıktır).
    Seslendirmesi olan bir sahnede altyazı yoksa veya altyazı başka bir şey söylüyorsa KALDI.

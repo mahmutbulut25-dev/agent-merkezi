@@ -16,6 +16,7 @@ KURALLAR: dini sembol/ritüel diyezi yok (Paște vb. EKLENMEDİ; Crăciun/Reveli
 Sezon diyezi konu dışı tek başına kullanılmaz; her zaman marka + ürün diyeziyle birlikte gelir.
 Kullanım:  python3 araclar/sezon_diyez.py            → bugünün sezon diyezleri + başlık ön eki
            python3 araclar/sezon_diyez.py tiktok     → TikTok açıklamasının sonuna eklenecek sezon+keşif diyezleri
+           python3 araclar/sezon_diyez.py youtube emmar → marka özel (Emmar kışın #iarna)
 """
 from __future__ import annotations
 
@@ -49,24 +50,33 @@ def bugun() -> dt.date:
     return (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=2)).date()
 
 
-def sezon(tarih: dt.date | None = None) -> tuple[list[str], str]:
+def sezon(tarih: dt.date | None = None, marka: str | None = None) -> tuple[list[str], str]:
     t = tarih or bugun()
     ag = t.strftime("%m-%d")
     for bas, bit, diyez, on_ek in SEZONLAR:
         if bas <= ag <= bit:
             yil1 = t.year + 1 if t.month == 12 else t.year
-            return [d.format(yil1=yil1) for d in diyez], on_ek
-    return [], ""
+            s, e = [d.format(yil1=yil1) for d in diyez], on_ek
+            break
+    else:
+        s, e = [], ""
+    # Emmar (tesisat/hırdavat): bayram ön eki ürüne zorlama durur → kışın "❄️ Iarna:" + #iarna (2,17 mlr, ısıtma/tesisatla
+    # gerçekten ilgili), bayram diyezi ikinci sırada kalır. Diğer aylarda ön ek yok, sezon diyezi aynen.
+    if marka == "emmar":
+        if t.month in (12, 1, 2):
+            return birlestir(["#iarna"], s), "❄️ Iarna:"
+        return s, ""
+    return s, e
 
 
-def diyezler(platform: str = "youtube", tarih: dt.date | None = None, adet: int = 2) -> list[str]:
-    s, _ = sezon(tarih)
+def diyezler(platform: str = "youtube", tarih: dt.date | None = None, adet: int = 2, marka: str | None = None) -> list[str]:
+    s, _ = sezon(tarih, marka)
     return s[:adet] + KESIF.get(platform, [])
 
 
-def baslik_on_ek(baslik: str, sinir: int, tarih: dt.date | None = None) -> str:
+def baslik_on_ek(baslik: str, sinir: int, tarih: dt.date | None = None, marka: str | None = None) -> str:
     """Başlığın başına sezon ön ekini koyar (sığarsa). Ön ek iddia içermez, sadece dönemi söyler."""
-    _, on_ek = sezon(tarih)
+    _, on_ek = sezon(tarih, marka)
     if not on_ek or baslik.startswith(on_ek):
         return baslik
     yeni = f"{on_ek} {baslik}"
@@ -87,8 +97,9 @@ def birlestir(*gruplar: list[str], sinir: int | None = None) -> list[str]:
 
 if __name__ == "__main__":
     p = sys.argv[1] if len(sys.argv) > 1 else ""
+    mk = sys.argv[2] if len(sys.argv) > 2 else None
     if p:
-        print(" ".join(diyezler(p)))
+        print(" ".join(diyezler(p, marka=mk)))
     else:
-        s, e = sezon()
+        s, e = sezon(marka=mk)
         print(f"{bugun()} sezon diyezleri: {' '.join(s) or '-'} | başlık ön eki: {e or '-'}")
