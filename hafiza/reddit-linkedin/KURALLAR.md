@@ -51,3 +51,4 @@ Patron: "canlı insanlara bulaşmadan internet mecrasında herşeyi yapabilirsin
 - 23.12.2026: X'te yayından sonra "Unlock more on X" (graduated access) bilgi penceresi çıktı; gönderi yayımlandı, pencereye dokunulmadı.
 - 24.12.2026: LinkedIn'de yayından sonra "profilinde paylaş" penceresi çıkmadı; gönderi adresi data-urn'den (urn:li:activity) alındı. X'te yayından sonra yine graduated-access sayfasına yönlendirdi, gönderi yayımlandı.
 - 26.12.2026: LinkedIn'de metin linki önce yazılırsa link önizleme kartı çıkar ve fotoğraf düğmesi gizlenir → önce fotoğrafı yükle (ALT ekle, İleri), SONRA metni yaz. JS ile paste/insertText güvenilir değil; computer "type" çalışıyor (yazdıktan sonra metnin başını JS ile kontrol et).
+- 29.12.2026: Mac'te 2 Chrome bağlı; "Browser 1"de LinkedIn ve X oturumu kapalı, "Browser 2"de (ca4774c7…) ikisi de açık → önce Browser 2'yi dene.
