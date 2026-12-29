@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-29 14:03",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop-2",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 173,
+  "rapor": "✅ Editörün uyarısı düzeltildi: kâğıt havlu yazısının (AmbalajShop, WordPress) sonundaki şirket adı kaldırıldı.\n\n- Son satır artık yalnızca \"Actualizat: 29 decembrie 2026\". Üstündeki \"Ghid realizat de echipa AmbalajShop.ro\" imzası duruyor.\n- Başka bir yere ve başka dosyaya dokunmadım. Yazı aynı dosya adıyla onay klasöründe.\n- Hafızadaki taslak kopyasını güncellemedim; yayınlanacak olan onay dosyasıdır.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · WordPress · Restoran için kâğıt havlu: katlı V/ZZ mi, rulo mu? → WordPress.com (ambalajshop): yayınlandı https://horecalazi.wordpress.com/2026/12/29/prosoape-de-hartie-pentru-baia-unui-restaurant-pliate-v-zz-sau-rola/ · Telegram duyurusu atlandı (günlük sınır)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
