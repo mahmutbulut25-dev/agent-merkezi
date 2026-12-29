@@ -23,3 +23,11 @@
 - Nano Banana düzenlemede araba açısını değiştirebiliyor ("show the same car from its rear three-quarter side… front plate outside the frame") → plaka/ızgara sorunu çözüldü (K13).
 - Kapı ağzı (garaj içi) karelerinde Nano Banana tavana/kepenge tek tük beyaz leke koyuyor (Veo bunu iç mekânda kara çevirebilir) → her kapı ağzı karesinde üst şeridi yakınlaştır; "remove the two small white spots… change nothing else" tek düzenlemeyle temizleniyor (K08b, yalnız y≤218 değişti).
 - Flow indirme menüsünde 1K = orijinal boyut (756x1344, ücretsiz); 2K/4K "yükselt" ister → TIKLAMA.
+
+## 29.12.2026
+- Mac'te İKİ Chrome bağlı ("Browser 1", "Browser 2"). Nea Ursuz Flow hesapları "Browser 2"de (mahmutbulut25 = /u/3/). "Browser 1"de ?authuser=mahmutbulut25 → varsayılan "novapak" hesabına düşüyor (Flow'da KULLANILMAZ) → orada hiçbir şeye tıklama, sekmeyi bırak.
+- Resim düzenlemesi kütüphanede resmi aç → "Düzenle" → tek cümle "Remove all … Change nothing else" (0 kredi). Aynı resmin "Sürüm 2"si oluşur, çerçeve seçicide arama ile en son sürüm gelir.
+- İki referanslı yeni kare: "+" → K13 karesi (mekân + Luca) + K16b (NU kıyafeti) → "On the LEFT: … from the second reference image; on the RIGHT: … from the first reference image" → çok tutarlı K3 karesi; K18 = K3 karesinin "Edit the reference image … change only poses" düzenlemesi.
+- Nano Banana kapı eşiğindeki iç zemine kar/buz koyuyor → iç mekân karelerinde alt-sağ zemini de yakınlaştır.
+- ⚠️ Veo iki kişilik planda "Unchiule… (duraklama) …" gibi duraklamalı repliklerde DURAKLAMAYA karşıdaki karakterin sözünü sokuyor (K18 ×2). Duraklamalı replik yazma; iki kişilik planda bir karakterin sözü uzunsa planı tek kişiye böl.
+- "@" menüsü bazen kapanmış oluyor; karakter satırına tıklamadan önce ekran görüntüsüyle menünün açık olduğunu doğrula (bir kez karakter sayfası açıldı, hiçbir şey değiştirilmeden geri dönüldü).
