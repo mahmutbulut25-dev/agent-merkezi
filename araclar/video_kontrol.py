@@ -51,6 +51,8 @@ KONTROL LİSTESİ — her maddeyi tek tek değerlendir:
    yazı, kesilmiş başlık var mı?
 7. BAŞLIK/AÇIKLAMA: Ürünle tutarlı, doğru ve yanıltıcı olmayan bir metin mi? Bağlantı ürün sayfası mı?
    (Bağlantı sitenin kendi ürün feed'inden gelir; adres yolunun /urun/ veya /produs/ olması sorun DEĞİLDİR.)
+   Bugünün sezon/gündem diyezleri ({sezon}) ve #romania / #pentrutine patron kararıyla (29.12.2026) bilinçli eklenir,
+   başlığın başındaki sezon ön eki ({sezon_on_ek}) de öyle: bunlar İLGİSİZ DİYEZ veya sorun SAYILMAZ.
 7b. ALTYAZI: Her sahnenin altında o sahnenin Romence seslendirmesi altyazı olarak (beyaz yazı, koyu şerit) görünüyor mu?
    Altyazı seslendirme metniyle aynı olmalı; üstteki başlık/alt yazıların seslendirmeyle AYNI olması GEREKMEZ (onlar başlıktır).
    Seslendirmesi olan bir sahnede altyazı yoksa veya altyazı başka bir şey söylüyorsa KALDI.
@@ -99,9 +101,15 @@ def kontrol(mp4: Path, urun_foto: Image.Image, urun_adi: str, tur: str, yazilar:
     urun = klasor / "urun.jpg"
     urun_foto.convert("RGB").save(urun, quality=90)
     sayfalar = kareler(mp4, klasor)
+    try:
+        import sezon_diyez as _sd
+        _sz = _sd.sezon()
+    except Exception:  # noqa: BLE001
+        _sz = ([], "")
     istem = ISTEM.format(sayfalar=", ".join(str(p) for p in sayfalar), urun=urun, urun_adi=urun_adi, tur=tur,
                          yazilar=json.dumps(yazilar, ensure_ascii=False), sesler=json.dumps(sesler, ensure_ascii=False),
-                         baslik=baslik, aciklama=aciklama, marka_ad=marka_ad, kitle=kitle)
+                         baslik=baslik, aciklama=aciklama, marka_ad=marka_ad, kitle=kitle,
+                         sezon=" ".join(_sz[0]) or "-", sezon_on_ek=_sz[1] or "-")
     komut = ["claude", "-p", "--allowedTools", "Read", "--output-format", "json", "--permission-mode", "dontAsk",
              "--no-session-persistence", "--model", "sonnet"]
     try:

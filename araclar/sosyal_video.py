@@ -66,6 +66,13 @@ def metin_yap(m: dict, baslik: str) -> str:
     """Reel açıklaması: YouTube metninin aynısı, #Shorts yerine #reels."""
     b = re.sub(r"\s*#Shorts\b", "", m.get("baslik") or baslik).strip()
     a = (m.get("aciklama") or "").replace("#Shorts", "#reels").strip()
+    # Instagram'da EN FAZLA 5 diyez (CLAUDE.md, sert sınır): sıra korunur, fazlası atılır (sezon diyezi başta kalır).
+    say = [0]
+
+    def _kes(mt):
+        say[0] += 1
+        return mt.group(0) if say[0] <= 5 else ""
+    a = re.sub(r"\s*#\w+", _kes, a).strip()
     return f"{b}\n\n{a}" if a else b
 
 

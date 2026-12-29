@@ -115,6 +115,14 @@ Seviyen istemde yazar. Seviyenin üstünde iş yapmaya çalışma.
   #animation (+ bölüm konusu, ör. #craciun); TikTok: #NeaUrsuz #animatie #umor #romania #amuzant #fyp #pentrutine (+ konu);
   Instagram (tam 5): #NeaUrsuz #animatie #umor #romania + 1 konu; Facebook: #NeaUrsuz #animatie #umor #romania.
   Ürün Shorts'larında araclar/shorts_uret.py marka etiketi + ürün türü etiketi koyar (Instagram'a giden metin 5'i geçmez).
+  GÜNDEM/SEZON DİYEZİ ZORUNLU (patron, 29.12.2026: "şuan ne popüler bunu bul ve o diyezi yaz. örnek yılbaşı", "bunu bütün sosyal medya
+  platformları için yap ... yoksa videolar izlenmiyor"): HER paylaşımda (video, Reels, Shorts, TikTok, Facebook, dizi bölümü) o günün
+  sezon diyezleri `python3 araclar/sezon_diyez.py <youtube|tiktok|instagram|facebook>` ile alınıp setin İLK sıralarına konur (ör. 26–31 Aralık:
+  #revelion #anulnou; Ocak: #iarna; 1–14 Şubat: #valentinesday …). Romanya keşif diyezleri: TikTok'ta #pentrutine + #romania, YouTube/Facebook'ta
+  #romania. Instagram'da 5 sınırı içinde: Nea Ursuz → #NeaUrsuz + 1. sezon diyezi + #animatie #umor #romania. Sınır aşılırsa en zayıf konu diyezi düşer,
+  sezon diyezi düşmez. Takvim/ölçüm yılda bir (veya yeni bir gündem çıkınca) TikTok sayılarıyla güncellenir.
+  DİKKAT ÇEKEN BAŞLIK (patron, 29.12.2026): başlık ilk 3–4 kelimede merak uyandıran bir soru/durum olur, sezon varsa başa sezon ön eki
+  (`sezon_diyez.py`, ör. "🎆 De Revelion:") gelir; iddia, fiyat, "cel mai bun" yine YOK.
 
 - DİN VE SOSYAL TABAKA YOK (patron, 24.12.2026: "kesinlikle din ve sosyal tabakanın tepkisini çekecek konu olmasın.
   kesin kuralım."): hiçbir içerikte (video, dizi, paylaşım, blog) dini konu/sembol/ritüel/şaka ve zengin–fakir,

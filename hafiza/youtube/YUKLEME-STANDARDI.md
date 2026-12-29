@@ -22,6 +22,14 @@ YASAK hesap: **@ambalajshopshop** ("ambalajshop shop", office@ ile Google giriş
 - 3,8 MB'tan büyükse önce ffmpeg ile küçült, sonra buraya kopyala.
 - İş bitince `rm -rf /mnt/user-data/outputs/yukle`.
 
+## 1b. Diyez ve başlık (patron, 29.12.2026: "en popüleri bul ve diyezlere onu da kat, yoksa videolar izlenmiyor", "dikkat çekecek başlıklar")
+- Gündem/sezon diyezleri `araclar/sezon_diyez.py` içindedir (29.12.2026'da TikTok'ta gerçek izlenme sayılarıyla ölçüldü; ör. #revelion 1,67 mlr,
+  #pentrutine 58,8 mlr, #romania 250 mlr). Gece üretim (shorts_uret.py) bunları YouTube açıklamasına ve FB/IG Reels metnine kendisi koyar,
+  başlığın başına sezon ön ekini ekler (ör. "🎆 De Revelion: Cum ambalezi macarons pentru la pachet? | AmbalajShop.ro #Shorts").
+- Yüklemede başlık/açıklama JSON'dan AYNEN alınır. Eski bir JSON'da (29.12.2026 öncesi üretim) sezon diyezi yoksa: YouTube açıklamasının son satırında
+  #Shorts'tan hemen sonra `sezon_diyez.py youtube` çıktısının ilk diyezini ekle (toplam 12'yi geçmesin). TikTok için 3. bölümdeki formül.
+- Sezon diyezi tek başına değil, her zaman marka + ürün diyeziyle birlikte kullanılır. Dini diyez yok (CLAUDE.md).
+
 ## 2. YouTube Studio (her video)
 1. Markanın upload adresini aç (authuser şart) → 3 sn bekle → kanal adını JS ile doğrula (tablo). Yanlışsa YÜKLEME YAPMA.
 2. `find "file input for video upload"` → `file_upload` → 5 sn bekle.
@@ -47,8 +55,11 @@ YASAK hesap: **@ambalajshopshop** ("ambalajshop shop", office@ ile Google giriş
 3. "Düzenlemekte olduğunuz bir video kaydedilmedi" bandına dokunma (Sil/Devam yok).
 4. `find "input type=file video upload"` → `file_upload` → 6 sn bekle.
 5. Açıklama kutusuna tıkla → cmd+a → Delete → yaz → Escape.
-   Normal ürün videosu: `<baslik, #Shorts olmadan> <aciklama ilk satırı>. Detalii pe ambalajshop.ro #ambalaje #horeca #AmbalajShop #romania #<konu> `
-   (CLAUDE.md: TikTok 5–8 diyez. Konu: pastane/kek/kutu → #patiserie, pizza → #pizza, kap/caserolă/alüminyum → #caserole, bardak/kahve → #cafenea, take-away → #takeaway.)
+   Önce bugünün sezon diyezlerini al: `python3 /home/claude/agent-merkezi/araclar/sezon_diyez.py tiktok`
+   (29.12.2026 çıktısı: `#revelion #anulnou #pentrutine #romania`). Bunları ASLA atlama (patron 29.12.2026: "şuan ne popüler bunu bul ve o diyezi yaz").
+   Normal ürün videosu: `<baslik, #Shorts olmadan> <aciklama ilk satırı>. Detalii pe ambalajshop.ro <sezon diyezi 1> <sezon diyezi 2> #AmbalajShop #ambalaje #horeca #<konu> #pentrutine #romania `
+   (toplam 8 = TikTok üst sınırı. Sezon yoksa araç sadece `#pentrutine #romania` verir; boşalan yere #fyp koy.
+   Konu: macarons → #macarons, tort/pastane/kek/kutu → #patiserie, pizza → #pizza, kap/caserolă/alüminyum → #caserole, bardak/kahve → #cafenea, take-away → #takeaway.)
    Dizi ("dizi" alanlı) videoda: `aciklama` metni, #Shorts çıkarılmış.
 6. `find` ile "Daha fazla göster", "Gönderi içeriğini açıklayın", "AI ile oluşturulmuş içerik", "Paylaş" ref'lerini al.
    "Daha fazla göster" → "Gönderi içeriğini açıklayın" AÇ → ekran görüntüsünde "Markanız" kutusunu işaretle → "AI ile oluşturulmuş içerik" AÇ (pencere çıkarsa "Aç") → ekran görüntüsüyle üçünün de açık olduğunu gör.

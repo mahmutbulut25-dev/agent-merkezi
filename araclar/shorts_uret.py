@@ -485,13 +485,30 @@ def main() -> int:
     etiket = {"cutie_pizza": " #pizzerie #cutiipizza", "inaltator": " #pizzerie", "hartie_pizza": " #pizzerie",
               "pahar": " #cafenea", "caserola": " #takeaway", "cofetarie": " #cofetarie",
               "punga": " #sacose"}.get(bilgi.get("tur"), "")
-    aciklama += ["", MB["slogan"], "", "#Shorts " + MB["etiket"] + etiket]
+    # Sezon/gündem diyezi (patron 29.12.2026: "şuan ne popüler ... o diyezi yaz", "bütün sosyal medya"): en güçlü sezon
+    # diyezi #Shorts'tan hemen sonra (YouTube ilk 3'ü başlığın üstünde gösterir), sonra marka + ürün, sonra 2. sezon + #romania.
+    # Instagram/Facebook'a giden metin sosyal_video.metin_yap'ta 5 diyeze kırpılır (sıra korunur).
+    try:
+        import sezon_diyez as sd
+        _sz = sd.diyezler("youtube")
+    except Exception:  # noqa: BLE001
+        sd, _sz = None, []
+    _ilk, _kalan = (_sz[:1], _sz[1:]) if _sz and _sz[0] != "#romania" else ([], _sz)
+    _dz = (sd.birlestir if sd else (lambda *g, sinir=None: [d for x in g for d in x]))(
+        ["#Shorts"], _ilk, (MB["etiket"] + etiket).split(), _kalan, sinir=12)
+    aciklama += ["", MB["slogan"], "", " ".join(_dz)]
     soru_son = bilgi.get("soru") or soru
     baslik = f"{soru_son} | {kisa_ad(u['baslik']).replace(chr(160), ' ')}"
     # Marka adı başlıkta (patron 19.12.2026): yapay zekâ çalışmalarında YouTube marka anılması başlıktan sayılıyor.
     marka_ek = f" | {MB['ad']}"
     sinir = 100 - len(marka_ek) - len(" #Shorts")
-    baslik = (baslik if len(baslik) <= sinir else kisalt(soru_son, sinir)) + marka_ek + " #Shorts"
+    baslik = baslik if len(baslik) <= sinir else kisalt(soru_son, sinir)
+    if sd:  # dikkat çeken sezon ön eki (ör. "🎆 De Revelion:"), sığarsa; sığmazsa ürün adı kısaltılıp yine denenir
+        b2 = sd.baslik_on_ek(baslik, sinir)
+        if b2 == baslik and sd.sezon()[1]:
+            b2 = sd.baslik_on_ek(soru_son, sinir)
+        baslik = b2
+    baslik = baslik + marka_ek + " #Shorts"
     meta = {
         "baslik": baslik,
         "aciklama": "\n".join(aciklama),
