@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-29 08:31",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "brifing",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 33,
+  "rapor": "⚠️ Sistem çalışıyor, onay bekleyen iş yok. 3 konu aksıyor.\n\nSorunlar\n• Google tıklama verisi 17.12'den beri yenilenmiyor, sebebi doğrulanmadı. Veri çekme aracı (gsc.py) sistem bakımında incelenmeli.\n• Rakip taraması Evopack, Romstal ve AmbalajMarket'te 0 sayfa getirdi. Tarama aracı (rakip_takip.py) sistem bakımında düzeltilmeli.\n• 2 görsel denetimden kaldı (AmbalajShop pizza kutusu, Emmar bataryası); Sosyal Medya 08:45'te ele alacak. Emmar PPR boru yazısını Blog Yazarı 10:30'da düzeltecek.\n• İzlemede: Semrush'ta burger kutusu sırası 1→38. Bu kelime 23.12'den beri dalgalanıyor, kesin kayıp denemez.\n\nDün ve bu sabah\n• Blog: dün 7 yazı yayında (AmbalajShop 3, Emmar 2, FerroShop 2).\n• Sosyal Medya: dün FerroShop parti düdüğü Facebook ve Instagram'da yayınlandı.\n• Video: bu sabahın kaydında 5 Shorts YouTube, Facebook ve Instagram'da (AmbalajShop 2, Emmar 2, FerroShop 1).\n• SEO: bu sabah 3 Tumblr yazısı yayında. Rakiplerde karşılık gerektiren hamle görülmedi.\n• Site Sağlığı: bu sabah siteler sağlıklı.\n\nBugün kalan: 08:45 sosyal medya • 10:00, 10:30, 11:15, 14:00 blog • 19:30 site kontrolü",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
