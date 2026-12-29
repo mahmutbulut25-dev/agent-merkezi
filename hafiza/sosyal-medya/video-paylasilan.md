@@ -231,3 +231,4 @@
 | 2026-12-28 | ambalajshop | https://youtube.com/shorts/51eUsuXWXfE | ✓ 1195047069740506 | ✓ 18178488661418490 |
 | 2026-12-29 | emmar | emmar:https://emmar.ro/produs/distribuitor-ppr-cu-robinet-sfera-32x20x5cai-20mm-3214:2026-12-29 | ✓ 1162531200105762 | ✓ 18128901448942533 |
 | 2026-12-29 | emmar | emmar:https://emmar.ro/produs/presostat-mecanic-cu-manometru-6396:2026-12-29 | ✓ 1496317182609314 | ✓ 18347126716277273 |
+| 2026-12-29 | ferroshop | ferroshop:https://ferroshop.ro/urun/balon-folie-cifra-3-auriu-70-cm-pachet-12-bucati:2026-12-29 | ✓ 1218902267376960 | ✓ 18131101438924618 |
