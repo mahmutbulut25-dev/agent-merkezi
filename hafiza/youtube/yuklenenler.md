@@ -194,3 +194,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-28 | Cum ambalezi o brioșă la pachet? \| Cutie Natur din Carton cu Fereastră \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutie-cu-fereastra-naturala-pentru-ambalare-alimentara-d4494 |  | https://youtube.com/shorts/deSVYX_wc_s |
 | 2026-12-28 | Cauți forme pentru copt și pachet? \| Forma Copt Aluminiu 815 / 111l \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/caserola-din-aluminiu-815-111l-pentru-productie-horeca-NJVEq |  | https://youtube.com/shorts/51eUsuXWXfE |
 | 2026-12-28 | REDDEDİLDİ: "127l" yanıltıcı ifade, havada duran ürün, kesik kenar | https://ambalajshop.ro/urun/caserola-din-aluminiu-227-g-capacitate-127-l-cshtw | | |
+| 2026-12-29 | Cum ambalezi macarons pentru la pachet? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutii-macarons-albe-ambalaj-elegant-pentru-dulciuri-M5Qx8 |  | https://youtube.com/shorts/mJHmu55U8OU |
