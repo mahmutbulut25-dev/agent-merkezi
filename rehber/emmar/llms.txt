@@ -8,7 +8,7 @@
 - [Accesorii instalatii termice](https://ghid-instalatii-scule.pages.dev/accesorii-instalatii-termice/): 229 produse
 - [Unelte zidarie si zugravit](https://ghid-instalatii-scule.pages.dev/unelte-zidarie-si-zugravit/): 139 produse
 - [Sisteme fixare](https://ghid-instalatii-scule.pages.dev/sisteme-fixare/): 131 produse
-- [Baterii sanitare](https://ghid-instalatii-scule.pages.dev/baterii-sanitare/): 130 produse
+- [Baterii sanitare](https://ghid-instalatii-scule.pages.dev/baterii-sanitare/): 129 produse
 - [Fiting alama](https://ghid-instalatii-scule.pages.dev/fiting-alama/): 123 produse
 - [Scule electrice si accesorii](https://ghid-instalatii-scule.pages.dev/scule-electrice-si-accesorii/): 115 produse
 - [Elemente asamblare lemn](https://ghid-instalatii-scule.pages.dev/elemente-asamblare-lemn/): 99 produse
@@ -58,6 +58,9 @@
 
 ## Ghiduri
 
+- [Țeavă PPR cu aluminiu: ce faci la capăt înainte de sudură?](https://sfatul-instalatorului.tumblr.com/post/837322786360967168)
+- [Ce burghiu folosești pentru beton, metal sau inox? Ghid de alegere](https://ghid-instalatii.blogspot.com/2026/12/ce-burghiu-folosesti-pentru-beton-metal.html)
+- [Filtru anticalcar sau antimagnetită la centrală: ce rol are fiecare?](https://sfatul-instalatorului.tumblr.com/post/837309856230866944)
 - [Cum alegi capacul de WC: ce măsori înainte să comanzi?](https://baiesibucatarie.wordpress.com/2026/12/28/cum-alegi-capacul-de-wc-ce-masori-inainte-sa-comanzi/)
 - [Detector de gaz sau de monoxid de carbon: unde se montează fiecare?](https://ghid-instalatii.blogspot.com/2026/12/detector-de-gaz-sau-de-monoxid-de.html)
 - [Cartuș pentru filtru de apă: bumbac, sită, polipropilenă sau cărbune activ?](https://sfatul-instalatorului.tumblr.com/post/837219301342756865)
@@ -85,9 +88,6 @@
 - [Nivelă magnetică cu trei bule, 400–1000 mm: cum o folosești la renovarea băii și a bucătăriei?](https://baiesibucatarie.wordpress.com/2026/12/17/nivela-magnetica-cu-trei-bule-400-1000-mm-cum-o-folosesti-la-renovarea-baii-si-a-bucatariei/)
 - [Racord olandez (holender): ce este și ce mărime alegi – 1/2", 3/4", PPR 20 sau 25 mm](https://sfatul-instalatorului.tumblr.com/post/836222655206195200)
 - [Distribuitor modular cu 3 sau cu 6 căi: cum alegi pentru circuitele de încălzire?](https://sfatul-instalatorului.tumblr.com/post/836145172751532032)
-- [Filtru magnetic pentru apă: ce limite are și pe ce conductă îl poți pune?](https://sfatul-instalatorului.tumblr.com/post/836058079605964800)
-- [Pompă submersibilă cu flotor pentru apă murdară: 400, 750 sau 900 W?](https://sfatul-instalatorului.tumblr.com/post/835966874777993216)
-- [Baterie de bucătărie cu pipă flexibilă, tip lebădă sau pipă lungă: cum alegi?](https://ghid-instalatii.blogspot.com/2026/12/baterie-de-bucatarie-cu-pipa-flexibila.html)
 
 ## Optional
 
