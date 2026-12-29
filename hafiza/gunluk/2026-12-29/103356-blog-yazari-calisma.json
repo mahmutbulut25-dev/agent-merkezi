@@ -1,0 +1,19 @@
+{
+  "zaman": "2026-12-29 10:33",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 181,
+  "rapor": "📝 Emmar için 2 yazı onay klasöründe (29.12, henüz yayınlanmadı).\n\n1) Blogger: beton ve metal için hangi matkap ucu?\n• SDS, HSS ve karot seçimi; katalogdaki ölçü ve paket tabloları\n• Dübel için delik hesabı, metal delme adımları, SSS\n• Fiyat ve mağaza linki yok, Emmar.ro düz metin\nRomence: \"Pentru beton și piatră folosești un burghiu SDS…\"\nTürkçesi: Beton ve taşta SDS uç darbeli, metalde HSS uç darbesiz kullanılır.\n\n2) Tumblr: alüminyumlu PPR boru kaynaktan önce nasıl hazırlanır?\n• Editörün takıldığı doğrulanamayan Valtec bilgisi çıkarıldı, yazı yeniden sunuldu.\n\nℹ️ Kelime sayıları elle tahmin (yaklaşık 1200 ve 330).\nℹ️ Diş açma delik çapları (ISO 2306) genel bilgimden yazıldı, bu çalışmada kaynaktan kontrol edilmedi.\n\nKaynaklar (web araması): [Bosch beton uçları](https://www.bosch-professional.com/ro/ro/seturi-de-burghie-pentru-beton-cyl-3-robust-line-2867293-ocs-ac/), [Bosch metal uçları](https://www.bosch-professional.com/ro/ro/burghie-pentru-metal-2865197-ocs-ac/), [SDS-plus / SDS-max farkı](https://www.ereplacementparts.com/repair/finding-the-correct-masonry-drill-bit:-sds,-sds-plus,-sds-max,-and-spline-drive/)",
+  "onaylar": [],
+  "eylemler": [
+    "Emmar · Blogger · Beton ve metal için hangi matkap ucu → Blogger (emmar): yayınlandı https://ghid-instalatii.blogspot.com/2026/12/ce-burghiu-folosesti-pentru-beton-metal.html · Telegram'a duyuruldu https://t.me/emmar_ro/52",
+    "Emmar · Tumblr · Alüminyumlu PPR boru kaynaktan önce nasıl hazırlanır (düzeltildi) → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/837322786360967168 · Telegram'a duyuruldu https://t.me/emmar_ro/53"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
