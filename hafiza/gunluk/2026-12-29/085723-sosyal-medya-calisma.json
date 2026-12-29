@@ -1,0 +1,24 @@
+{
+  "zaman": "2026-12-29 08:57",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 96,
+  "rapor": "📝 3 markanın bugünkü taslağı hazır. Bekçi ve görsel denetimi temiz çıkarsa onay beklemeden yayınlanır.\n\n📦 AmbalajShop (11:00): Happy pizza kutusu 32x32, 100'lü, 103,40 RON. Dünkü harf hatası için görsel yazısı değiştirildi.\n\n🔩 Emmar (09:30): temel sabitleme elemanı 120×900×150×2.0, 116,99 RON. Siyah lavabo bataryası taslağını bıraktım, görselde koldaki marka yazısı bozuluyordu.\n\n🎉 FerroShop (19:30): petek kağıt girlant 3 m, 12'li paket, 40,99 RON.\n\n⚠️ İşlenen iki eski taslak dosyası \"duzeltilecek\" klasöründe duruyor, silme izni verilmedi. Tekrar sunulmaması için not düştüm.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Cutie Pizza Happy 32x32 cm, 100 buc → ambalajshop: Facebook ✓ (gönderi 721940204339192_122194643624974055), Instagram ✓ (gönderi 18394739569232262)",
+    "Emmar · Temel sabitleme elemanı 120×900×150×2.0 → emmar: Facebook ✓ (gönderi 1294303120443630_122131522449501036), Instagram ✓ (gönderi 18150303637615598)",
+    "Ferroshop · Petek kağıt çiçekli girlant 3 m, 12'li paket → ferroshop: Facebook ✓ (gönderi 1381610295044464_122123157279541729), Instagram ✓ (gönderi 18153221425605959)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=186sn deneme=2 gecti=True atlandi=None sorunlar=[]",
+    "görsel [emmar]: süre=170sn deneme=2 gecti=True atlandi=None sorunlar=[]",
+    "görsel [ferroshop]: süre=173sn deneme=2 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
