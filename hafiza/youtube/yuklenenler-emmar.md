@@ -154,3 +154,4 @@
 | 2026-12-29 | Ai de legat mai multe circuite termice? \| Emmar.ro #Shorts | https://emmar.ro/produs/distribuitor-ppr-cu-robinet-sfera-32x20x5cai-20mm-3214 |  | FB+IG: ✓ 1162531200105762 |
 | 2026-12-29 | Verifici presiunea la hidrofor? \| Presostat mecanic cu manometru \| Emmar.ro #Shorts | https://emmar.ro/produs/presostat-mecanic-cu-manometru-6396 |  | FB+IG: ✓ 1496317182609314 |
 | 2026-12-29 | Ai de legat mai multe circuite termice? \| Emmar.ro #Shorts | https://emmar.ro/produs/distribuitor-ppr-cu-robinet-sfera-32x20x5cai-20mm-3214 |  | https://youtube.com/shorts/IR9he71wOrE |
+| 2026-12-29 | Verifici presiunea la hidrofor? \| Presostat mecanic cu manometru \| Emmar.ro #Shorts | https://emmar.ro/produs/presostat-mecanic-cu-manometru-6396 |  | https://youtube.com/shorts/HBUrnYc58M8 |
