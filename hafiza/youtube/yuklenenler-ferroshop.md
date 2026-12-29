@@ -109,3 +109,4 @@
 | 2026-12-28 | Faci mai multe checuri pentru musafiri? \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/forma-dreptunghiulara-pentru-chec-si-paine-otel-30-115-67-cm-pachet-6-bucati |  | https://youtube.com/shorts/L_YV3mTGTqo |
 | 2026-12-28 | Pregătești o petrecere de 2 ani? \| Baloane folie cifra „2”, aurii \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/balon-folie-cifra-2-auriu-70-cm-pachet-12-bucati |  | https://youtube.com/shorts/_kqhq9nCMSU |
 | 2026-12-29 | Pregătești o petrecere de 3 ani? \| Baloane folie cifra „3”, aurii \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/balon-folie-cifra-3-auriu-70-cm-pachet-12-bucati |  | FB+IG: ✓ 1218902267376960 |
+| 2026-12-29 | Pregătești o petrecere de 3 ani? \| Baloane folie cifra „3”, aurii \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/balon-folie-cifra-3-auriu-70-cm-pachet-12-bucati |  | https://youtube.com/shorts/SjFCD7IA3Gc |
