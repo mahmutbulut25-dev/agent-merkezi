@@ -233,3 +233,4 @@
 | 2026-12-29 | emmar | emmar:https://emmar.ro/produs/presostat-mecanic-cu-manometru-6396:2026-12-29 | ✓ 1496317182609314 | ✓ 18347126716277273 |
 | 2026-12-29 | ferroshop | ferroshop:https://ferroshop.ro/urun/balon-folie-cifra-3-auriu-70-cm-pachet-12-bucati:2026-12-29 | ✓ 1218902267376960 | ✓ 18131101438924618 |
 | 2026-12-29 | ambalajshop | https://youtube.com/shorts/mJHmu55U8OU | ✓ 1226253346422479 | ✓ 18241864735322318 |
+| 2026-12-29 | ambalajshop | https://youtube.com/shorts/k4EZtYzAIFc | ✓ 1827372021827488 | ✓ 17980161072186699 |
