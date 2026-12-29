@@ -6179,8 +6179,8 @@
 "caserole plastic cu capac pentru prajituri": {
 "kelime": "caserole plastic cu capac pentru prajituri",
 "ilk": "2026-12-18",
-"son": "2026-12-18",
-"gorulme": 1,
+"son": "2026-12-29",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -11179,6 +11179,204 @@
 "gorulme": 1,
 "niyet": [
 "genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole plastic cu capac": {
+"kelime": "caserole plastic cu capac",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"caserole plastic cu capac unica folosinta": {
+"kelime": "caserole plastic cu capac unica folosinta",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole plastic cu capac mari": {
+"kelime": "caserole plastic cu capac mari",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"caserole plastic cu capac inalt": {
+"kelime": "caserole plastic cu capac inalt",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole plastic cu capac 500 gr": {
+"kelime": "caserole plastic cu capac 500 gr",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"caserole plastic cu capac rotunde": {
+"kelime": "caserole plastic cu capac rotunde",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole plastic cu capac metro": {
+"kelime": "caserole plastic cu capac metro",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole plastic cu capac atasat": {
+"kelime": "caserole plastic cu capac atasat",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole plastic cu capac pepco": {
+"kelime": "caserole plastic cu capac pepco",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole salata": {
+"kelime": "caserole salata",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole salata cu capac": {
+"kelime": "caserole salata cu capac",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole pentru salata": {
+"kelime": "caserole pentru salata",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cupe desert plastic": {
+"kelime": "cupe desert plastic",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cupe desert plastic cu capac": {
+"kelime": "cupe desert plastic cu capac",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cupe desert plastic carrefour": {
+"kelime": "cupe desert plastic carrefour",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cupe desert plastic jumbo": {
+"kelime": "cupe desert plastic jumbo",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cupe plastic pentru desert": {
+"kelime": "cupe plastic pentru desert",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"dimensiuni cutii pizza": {
+"kelime": "dimensiuni cutii pizza",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"bilgi"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false

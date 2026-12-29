@@ -342,3 +342,14 @@ NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-ço
 | decor tort copii / pentru copii / baieti / 2 ani (28.12) [puan 8] | ferroshop | bilgi/satın alma | topper 21–23 cm, lumânări, umbreluțe; bilgi Tumblr 28.12 | eşlendi | 2026-12-28 |
 | baloane animale / jungla / ferma / safari (28.12) [puan 5, 11 öneri] | ferroshop | satın alma | balon başlıklarında hayvan modeli görülmedi → ürün yok, hedefleme | izle | 2026-12-28 |
 | pahare petrecere / carton / copii (28.12) [puan 5] | ferroshop | satın alma | parti bardağı başlıklarda görülmedi (sadece shot bardakları) → ürün yok | izle | 2026-12-28 |
+| bol salata / caserole salata / cu capac / pentru salata (29.12) [puan 8, 320+40/ay] | ambalajshop | satın alma | /urun/bol-salata-550-ml-carton-fresh-salad-bEpit; bilgi Tumblr 29.12 | eşlendi | 2026-12-29 |
+| caserole plastic cu capac / 500 gr / mari / unica folosinta (29.12) [puan 9, 320/ay; biz 37.] | ambalajshop | satın alma | PP kare + dikdörtgen 500/650 cc; bilgi yayında (Blogger, caserole PP cu capac) → yeni yazı açma; rotunde = CUPS (kapak ayrı); atasat, inalt doğrulanmadı; metro, pepco yok say | eşlendi | 2026-12-29 |
+| cupe desert plastic / cu capac (29.12) [puan 7] | ambalajshop | satın alma | 25–300 cc; bilgi yayında (Blogger 11.2026) → yeni yazı açma | eşlendi | 2026-12-29 |
+| dimensiuni cutii pizza (29.12) [puan 7] | ambalajshop | bilgi | WP ana rehber 18.12 → yeni yazı açma | eşlendi | 2026-12-29 |
+| prosoape hartie / pliate / rola / dispenser prosoape (29.12, Semrush KMT) [puan 7, 260+110+90+170/ay] | ambalajshop | satın alma/bilgi | katlı V/ZZ, rulo, duvar dispenseri; brief 29.12 | brief | 2026-12-29 |
+| filtru anticalcar / centrala / masina de spalat / pret (29.12) [puan 9, 22 öneri] | emmar | satın alma/bilgi | /produs/ 7690, 6241, 3128, 5551; bilgi Tumblr 29.12; pentru dus, apa potabila hedefleme | eşlendi | 2026-12-29 |
+| filtru antimagnetita / 3/4 / 1 tol / ce rol are (29.12) [puan 9, 27 öneri] | emmar | satın alma/bilgi | /produs/ 6189, 8551, 8660; bilgi Tumblr 29.12; marka adlılar ve 1 1/4 yok say | eşlendi | 2026-12-29 |
+| robinet flotor / wc / 3/8, 1/2 / pentru rezervor wc (29.12) [puan 8, 15 öneri] | emmar | satın alma | WC şamandıraları 3/8 ve 1/2 var; 1 tol ve panou solar doğrulanmadı | eşlendi, sıradaki konu | 2026-12-29 |
+| petrecere unicorn / set / tematica / articole (29.12) [puan 8] | ferroshop | satın alma | șervețele, trompete, ghirlandă, umbreluțe, lumânare, pungi; bilgi Tumblr 29.12; kitap aramaları yok say | eşlendi | 2026-12-29 |
+| petrecere dinozauri / set / accesorii (29.12) [puan 8] | ferroshop | satın alma | bilgi yayında (Tumblr 28.12) → yeni yazı açma; dinozorlu balon ve tabak görülmedi | eşlendi | 2026-12-29 |
+| servetele copii / umede (29.12) [puan 1] | ferroshop | — | ıslak mendil aramaları (Lidl, Pampers, dm) → ürün değil | yok say | 2026-12-29 |

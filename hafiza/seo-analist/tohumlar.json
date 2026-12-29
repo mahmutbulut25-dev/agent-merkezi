@@ -1,27 +1,31 @@
 {
   "aciklama": "SEO Uzmanı'nın yarın için önerdiği arama önerisi tohumları. 12.12.2026'dan beri araclar/seo_anahtar.py bu dosyayı OKUYOR: marka listesi en önde taranır (yazıldıktan sonra 3 gün geçerli), 'kullanma' listesi taranmaz. Her gün 'yazildi' tarihini güncelle. 11.12'den beri: emmar = tesisat/hırdavat, ferroshop = parti/doğum günü/hediye (21.12'den beri Noel/yılbaşı YOK).",
-  "tarih_icin": "2026-12-29",
-  "yazildi": "2026-12-28",
+  "tarih_icin": "2026-12-30",
+  "yazildi": "2026-12-29",
   "ambalajshop": [
-    "caserole plastic cu capac",
-    "caserole salata",
-    "cupe desert plastic",
-    "dimensiuni cutii pizza"
+    "prosoape hartie pliate",
+    "dispenser prosoape hartie",
+    "tavi aluminiu unica folosinta",
+    "bol salata carton"
   ],
   "emmar": [
-    "filtru anticalcar",
-    "filtru antimagnetita",
-    "polifosfat masina de spalat",
-    "robinet flotor"
+    "mecanism wc rezervor",
+    "flotor wc",
+    "spalare instalatie calorifere",
+    "furtun masina de spalat"
   ],
   "ferroshop": [
-    "petrecere dinozauri",
-    "petrecere unicorn",
-    "servetele copii",
-    "ghirlanda aniversare"
+    "petrecere spatiu",
+    "petrecere sirena",
+    "umbrelute prajituri",
+    "decor masa zi de nastere"
   ],
   "kullanma": {
     "ambalajshop": [
+      "caserole plastic cu capac",
+      "caserole salata",
+      "cupe desert plastic",
+      "dimensiuni cutii pizza",
       "caserole negre",
       "platouri prajituri",
       "cutii marturii",
@@ -76,6 +80,10 @@
       "cutii tort"
     ],
     "emmar": [
+      "filtru anticalcar",
+      "filtru antimagnetita",
+      "polifosfat masina de spalat",
+      "robinet flotor",
       "furtun aspiratie pompa",
       "filtru centrala termica",
       "cartus filtru apa",
@@ -126,6 +134,10 @@
       "teava ppr"
     ],
     "ferroshop": [
+      "petrecere dinozauri",
+      "petrecere unicorn",
+      "servetele copii",
+      "ghirlanda aniversare",
       "decor tort copii",
       "baloane animale",
       "banner aniversare",
@@ -178,8 +190,8 @@
     ]
   },
   "neden": {
-    "ambalajshop": "28.12 bölmeli kap işlendi → CASEROLE haftası (1–7.01) + pizza ölçüleri (21→27.12 en büyük düşüş)",
-    "emmar": "28.12 kartuş işlendi → kireç ve manyetit filtreleri (kombi, zirve ocak ve mart)",
-    "ferroshop": "28.12 çocuk pastası işlendi → temalı parti: dinozor, unicorn, peçete, ghirlandă"
+    "ambalajshop": "29.12 salata kâsesi işlendi → kâğıt havlu ve alüminyum tepsi (Semrush KMT 29.12 talebi)",
+    "emmar": "29.12 kireç ve manyetit filtreleri işlendi → WC şamandırası (15 öneri) ve kalorifer tesisatı yıkama",
+    "ferroshop": "29.12 unicorn işlendi → uzay ve denizkızı temaları, doğum günü masası"
   }
 }

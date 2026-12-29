@@ -141,6 +141,10 @@ Not: listedeki 1–3 numaralar geçen haftadan devam ediyor çünkü onaylı met
 - 28.12 yeni #82: cutii marturii 390/ay + cutii marturii nunta 260/ay (ambalajshop) | e-ambalaj 17. ve 9.; diğer 4 rakip ilk 100'de yok | Okazii, Shein, Trendyol; adet hesabı görülmedi, 28.12 | biz yok; kulplu karton 17 × 10 cm, 50 buc | Blogger brief'i 28.12 | ◐
 - 28.12 yeni #83: cartus filtru apa / 5, 7, 10 inch (emmar, 11 öneri) | Hornbach (Valrom) ~14/18 sonuç, Dedeman PDF | tip karşılaştıran bağımsız rehber görülmedi, 28.12 | 4 tip, 5/7/10 inç | Tumblr (28.12) + zenginleştirme | ◐
 - 28.12 yeni #84: decor tort copii (ferroshop, 8 öneri) | Action rehberi, Shein, eMAG, bzi.ro tarifi | temaya göre süs + adet tablosu görülmedi, 28.12 | dinozor, unicorn, uzay, deniz, gökkuşağı | Tumblr (28.12) + zenginleştirme | ◐
+- 29.12 yeni #85: bol salata 320/ay + caserole salata 40/ay (ambalajshop) | e-ambalaj 1. / sanito 3., e-ambalaj 5. (Semrush PT 28.12) | aramada yabancı toptancılar, Action, eMAG, 29.12 | biz ilk 100'de yok; karton 550/750/1250 | Tumblr (29.12) + zenginleştirme | ◐
+- 29.12 yeni #86: filtru anticalcar + filtru antimagnetita (emmar, 49 öneri) | Hornbach (proje sayfası + ürünler), Dedeman, 29.12 | iki filtreyi karşılaştıran rehber görülmedi | 7 ürün | Tumblr (29.12) + zenginleştirme | ◐
+- 29.12 yeni #87: petrecere unicorn (ferroshop) | yabancı mağazalar, eMAG, 29.12 | adet tablosu görülmedi | 9 ürün | Tumblr (29.12) + zenginleştirme | ◐
+- 29.12 yeni #88: prosoape hartie / dispenser prosoape / pliate (ambalajshop, 260+170+110/ay) | SERP bakılmadı | — | katlı V/ZZ + dispenser var | WordPress brief'i 29.12 | ◐
 - 28.12 DÜZELTME (25–27.12 uyarısı): Semrush PT 27.12'de cutii burger 37→1 geri geldi, ambalaj 18→9 yükseldi. Buna karşı cutii pizza 46'da kaldı, cutii pizza 32 32→56 düştü. Günlük sıralar çok oynak → tek günlük değişimden sonuç çıkarma, 7 günlük eğilime bak.
 
 ## Haftanın saldırı listesi — 28.12.2026–03.01.2027 (en değerli 5) — kazanma yolu = blog ağı + rehber sitesi

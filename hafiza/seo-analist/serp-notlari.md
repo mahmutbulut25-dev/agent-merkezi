@@ -339,3 +339,15 @@ Kazanmak için: 4 tema tablosu + 20 çocuk hesabı + mum güvenliği (Tumblr 28.
 
 ## 2026-12-28 — "cutii mărturii botez nuntă carton cu mâner" (ambalajshop)
 Görülen: Okazii, Shein, Trendyol, eMAG kategori sayfaları. Misafir sayısı → kutu hesabı görülmedi. Kazanmak için: hesap tablosu (Blogger brief'i 28.12).
+
+## 2026-12-29 — "caserole salată cu capac unică folosință boluri carton" (ambalajshop)
+Görülen: csj-emballages, garciadepou, cater4you (yabancı), Action, Shein, eMAG. Romen ambalajcı görülmedi (arama aracı ABD'den). Semrush PT 28.12: bol salata e-ambalaj 1.; caserole salata sanito 3., e-ambalaj 5.
+Kazanmak için: boy → kapak çapı tablosu + haftalık set hesabı (Tumblr 29.12).
+
+## 2026-12-29 — "filtru anticalcar / filtru antimagnetită centrală" (emmar)
+Görülen: Hornbach (proje sayfası + ürünler), Dedeman, eMAG, üretici PDF'leri. İki filtreyi yan yana anlatan rehber görülmedi. Polifosfatlı suyun içilebilirliği kaynaklarda çelişkili → içme hattına önerilmedi.
+Kazanmak için: iki devre karşılaştırma tablosu + yedek ömrü hesabı (Tumblr 29.12).
+
+## 2026-12-29 — "petrecere tematică unicorn" (ferroshop)
+Görülen: çoğu yabancı (eBay, Walmart, Smyths), eMAG'da başka temalı setler, Altex kategori. Çocuk sayısına göre adet veren Romence rehber görülmedi.
+Kazanmak için: 10/20 çocuk tablosu (Tumblr 29.12).

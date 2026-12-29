@@ -15816,8 +15816,8 @@
 "cel mai bun filtru anticalcar centrala termica": {
 "kelime": "cel mai bun filtru anticalcar centrala termica",
 "ilk": "2026-12-28",
-"son": "2026-12-28",
-"gorulme": 1,
+"son": "2026-12-29",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -15849,8 +15849,8 @@
 "filtru anticalcar pentru centrala termica": {
 "kelime": "filtru anticalcar pentru centrala termica",
 "ilk": "2026-12-28",
-"son": "2026-12-28",
-"gorulme": 1,
+"son": "2026-12-29",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -15860,8 +15860,8 @@
 "filtru antimagnetita pentru centrala termica": {
 "kelime": "filtru antimagnetita pentru centrala termica",
 "ilk": "2026-12-28",
-"son": "2026-12-28",
-"gorulme": 1,
+"son": "2026-12-29",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -16026,6 +16026,721 @@
 "kelime": "robinet flotor rezervor wc aparent laguna",
 "ilk": "2026-12-28",
 "son": "2026-12-28",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru anticalcar": {
+"kelime": "filtru anticalcar",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"filtru anticalcar centrala termica": {
+"kelime": "filtru anticalcar centrala termica",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru anticalcar apa potabila": {
+"kelime": "filtru anticalcar apa potabila",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru anticalcar centrala": {
+"kelime": "filtru anticalcar centrala",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"filtru anticalcar apa potabila dedeman": {
+"kelime": "filtru anticalcar apa potabila dedeman",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru anticalcar leroy merlin": {
+"kelime": "filtru anticalcar leroy merlin",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"filtru anticalcar masina de spalat": {
+"kelime": "filtru anticalcar masina de spalat",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru anticalcar boiler": {
+"kelime": "filtru anticalcar boiler",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru anticalcar dosamax blu 1 2": {
+"kelime": "filtru anticalcar dosamax blu 1 2",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru anticalcar magnetic": {
+"kelime": "filtru anticalcar magnetic",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru anticalcar pret": {
+"kelime": "filtru anticalcar pret",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cel mai bun filtru anticalcar": {
+"kelime": "cel mai bun filtru anticalcar",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cel mai bun filtru magnetic anticalcar": {
+"kelime": "cel mai bun filtru magnetic anticalcar",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru anticalcar pentru boiler": {
+"kelime": "filtru anticalcar pentru boiler",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru anticalcar pentru centrala": {
+"kelime": "filtru anticalcar pentru centrala",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"filtru anticalcar pentru masina de spalat": {
+"kelime": "filtru anticalcar pentru masina de spalat",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru anticalcar pentru hidrofor": {
+"kelime": "filtru anticalcar pentru hidrofor",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru anticalcar pentru boiler electric": {
+"kelime": "filtru anticalcar pentru boiler electric",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru anticalcar pentru dus": {
+"kelime": "filtru anticalcar pentru dus",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru anticalcar pentru apa potabila": {
+"kelime": "filtru anticalcar pentru apa potabila",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru anticalcar pentru centrala ermetiq cu flansa rotativa 1 2": {
+"kelime": "filtru anticalcar pentru centrala ermetiq cu flansa rotativa 1 2",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru anticalcar pentru casa": {
+"kelime": "filtru anticalcar pentru casa",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru antimagnetita": {
+"kelime": "filtru antimagnetita",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"filtru antimagnetita salus": {
+"kelime": "filtru antimagnetita salus",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru antimagnetita 3/4": {
+"kelime": "filtru antimagnetita 3/4",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"filtru antimagnetita 1 tol": {
+"kelime": "filtru antimagnetita 1 tol",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru antimagnetita romstal": {
+"kelime": "filtru antimagnetita romstal",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru antimagnetita ferro": {
+"kelime": "filtru antimagnetita ferro",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru antimagnetita centrala": {
+"kelime": "filtru antimagnetita centrala",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru antimagnetita motan": {
+"kelime": "filtru antimagnetita motan",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru antimagnetita 1 1/4": {
+"kelime": "filtru antimagnetita 1 1/4",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"filtru antimagnetita fernox": {
+"kelime": "filtru antimagnetita fernox",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru antimagnetita pret": {
+"kelime": "filtru antimagnetita pret",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"filtru antimagnetita preturi": {
+"kelime": "filtru antimagnetita preturi",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"filtru antimagnetita dedeman pret": {
+"kelime": "filtru antimagnetita dedeman pret",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"filtru antimagnetita motan pret": {
+"kelime": "filtru antimagnetita motan pret",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru antimagnetita 3 4 pret": {
+"kelime": "filtru antimagnetita 3 4 pret",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"filtru antimagnetita fernox tf1 pret": {
+"kelime": "filtru antimagnetita fernox tf1 pret",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru antimagnetita fernox tf1 compact pret": {
+"kelime": "filtru antimagnetita fernox tf1 compact pret",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cel mai bun filtru antimagnetita": {
+"kelime": "cel mai bun filtru antimagnetita",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"care este cel mai bun filtru antimagnetita": {
+"kelime": "care este cel mai bun filtru antimagnetita",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"filtru antimagnetita pentru centrala ariston": {
+"kelime": "filtru antimagnetita pentru centrala ariston",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru antimagnetita pentru centrala": {
+"kelime": "filtru antimagnetita pentru centrala",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru antimagnetita pentru pompa de caldura": {
+"kelime": "filtru antimagnetita pentru pompa de caldura",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru antimagnetita giacomini pentru centrala 3 4": {
+"kelime": "filtru antimagnetita giacomini pentru centrala 3 4",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru antimagnetita salus pentru centrala 3 4": {
+"kelime": "filtru antimagnetita salus pentru centrala 3 4",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ce este filtru antimagnetita": {
+"kelime": "ce este filtru antimagnetita",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ce face filtru antimagnetita": {
+"kelime": "ce face filtru antimagnetita",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ce rol are filtru antimagnetita": {
+"kelime": "ce rol are filtru antimagnetita",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"filtru polifosfat masina de spalat": {
+"kelime": "filtru polifosfat masina de spalat",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robinet flotor": {
+"kelime": "robinet flotor",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robinet flotor wc": {
+"kelime": "robinet flotor wc",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robinet flotor geberit": {
+"kelime": "robinet flotor geberit",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet flotor 1 tol": {
+"kelime": "robinet flotor 1 tol",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet flotor tece": {
+"kelime": "robinet flotor tece",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet flotor pentru rezervor wc": {
+"kelime": "robinet flotor pentru rezervor wc",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet flotor wc cersanit": {
+"kelime": "robinet flotor wc cersanit",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet flotor cersanit": {
+"kelime": "robinet flotor cersanit",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet flotor vertical": {
+"kelime": "robinet flotor vertical",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robinet flotor leroy merlin": {
+"kelime": "robinet flotor leroy merlin",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robinet flotor pret": {
+"kelime": "robinet flotor pret",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robinet flotor pentru rezervor wc geberit": {
+"kelime": "robinet flotor pentru rezervor wc geberit",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet flotor pentru panou solar": {
+"kelime": "robinet flotor pentru panou solar",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet flotor pentru wc": {
+"kelime": "robinet flotor pentru wc",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"mecanism pneumatic cu robinet flotor pentru rezervor wc modenna": {
+"kelime": "mecanism pneumatic cu robinet flotor pentru rezervor wc modenna",
+"ilk": "2026-12-29",
+"son": "2026-12-29",
 "gorulme": 1,
 "niyet": [
 "genel"

@@ -177,7 +177,18 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - SSS önerileri: Ce țeavă PPR se folosește la apă caldă? / Țeava PPR cu aluminiu trebuie frezată? / Pot folosi țeavă PPR la calorifere? / Ce diferență este între PPR cu fibră și PPR cu aluminiu? / Ce diametru de țeavă PPR folosesc în apartament? (cevap genel: 20 mm dağıtım, 25 mm ana hat — üretici kaynağıyla teyit edilmezse bu soruyu ÇIKAR)
 - Yayın yeri: dış blog ghid-instalatii.blogspot.com (emmar.ro/blog kurulana kadar). robinet de colț (baiesibucatarie.wordpress.com) yazısıyla seri.
 
-## [ ] Cutii pentru mărturii la nuntă și botez: câte seturi iei și ce culoare alegi? — ambalajshop — 2026-12-28 (SEZON: düğün/vaftiz siparişleri baharda; ocakta yayında olsun)
+## [ ] Prosoape de hârtie pentru baia unui restaurant: pliate V, ZZ sau rolă? — ambalajshop — 2026-12-29
+- Ana kelime / yan kelimeler (Semrush KMT 29.12, aylık): prosoape hartie 260, dispenser prosoape 170, prosoape pliate 110, prosoape rola 90, pliate z / zz 20–30
+- Okuyucu: restoran, kafe, ofis sahibi; tuvalet ve mutfakta hangi havlu, hangi dispenser, ayda kaç paket.
+- İlk 2 cümle: "Pentru baia clienților alegi prosoape pliate V sau ZZ, pentru că fiecare persoană ia foaia ei din dispenser, iar pentru bucătărie rola este mai practică la șters suprafețe. Înainte să comanzi, verifică tipul de pliere scris pe dispenser: V și ZZ nu se aleg la întâmplare." (TR: Müşteri tuvaletinde katlı V/ZZ, mutfakta rulo; önce dispenserin katlama tipine bak.)
+- İskelet: H2 Răspunsul scurt · H2 Tabel: V / ZZ / rolă (foaie, unde se folosește, dispenser) · H2 Cum verifici ce dispenser ai · H2 Câte pachete pe lună (clienți × 2 foi × zile ÷ foi pe pachet; örnek hesap) · H2 Ce pui în bucătărie · H2 Întrebări frecvente
+- Doğrulanmış bilgiler (katalog 29.12; dış blogda fiyat ve mağaza linki YOK): pliate albe, celuloză, 2 straturi: ZZ 21 × 23 cm, 200 buc veya V 21 × 25 cm, 150 buc · V verzi 25 × 22 cm, 190 buc · rolă 75 m veya 100 m · rolă celuloză 2 straturi, 350 veya 1000 foi · Maxi Jumbo verde reciclat 2,2 kg · dispensere de perete Maxi, V ve ZZ, 200 veya 300 foi, negru/alb. Metinde üretici markası yazma. Hangi havlunun hangi dispensere uyduğu tek tek doğrulanamadı → "verifică plierea și lățimea" de. Emicilik ve hijyen iddiası yazma.
+- İç bağ: Tumblr "Dispenser de săpun lichid sau spumă" (sfaturideambalare.tumblr.com/post/835871435927011328); sonda düz metin ambalajshop.ro.
+- SSS: Care e diferența dintre pliere V și ZZ? · Câte foi folosește o persoană? (varsayım olduğunu yaz) · Pot pune prosoape V în dispenser ZZ? · Ce rolă aleg pentru bucătărie?
+- Yayın yeri: WordPress (horecalazi.wordpress.com).
+- Geçen haftanın dersi: adet hesabı veren tablo ilk ekranda olsun; başlık sorunun doğal hali.
+
+## [x yayında 28.12 Blogger: https://ghidulambalajelor.blogspot.com/2026/12/cutii-pentru-marturii-la-nunta-si-botez.html] Cutii pentru mărturii la nuntă și botez: câte seturi iei și ce culoare alegi? — ambalajshop — 2026-12-28 (SEZON: düğün/vaftiz siparişleri baharda; ocakta yayında olsun)
 - Ana kelime / yan kelimeler: cutii marturii (390/ay), cutii marturii nunta (260/ay) (Semrush PT 27.12: e-ambalaj 17. ve 9., biz ilk 100'de yok; diğer 4 rakip de yok), cutii marturii botez, cutii pentru marturii, cutii carton pentru marturii
 - Okuyucu: düğün/vaftiz hazırlayan aile veya organizatör; misafir sayısından kaç set alacağını ve rengi seçiyor.
 - İlk 2 cümle: "Pentru mărturii iei câte o cutie de invitat sau una de familie, plus aproximativ 10% rezervă, apoi rotunjești la seturi de 50. La 120 de invitați, cu o cutie de persoană, ajung 3 seturi (150 de bucăți)." (TR: Misafir ya da aile başına bir kutu, artı ~%10 yedek; 50'lik sete yuvarla. 120 kişide 3 set = 150 adet.)
@@ -243,7 +254,7 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - Yayın yeri: dış blog horecalazi.wordpress.com veya ghidulambalajelor.blogspot.com (aynı konu iki kez YOK). DİKKAT: 26.11 Tumblr "caserole aluminiu capacitate" yazısı ciorbăya değiniyor → bu yazı ALÜMİNYUM değil KÂSE konusu, o yazıya tekrar etmeden atıf yapılabilir.
 - Geçen haftanın dersi: (GSC yok, ölçüm yok) — ilk 2 cümle net cevap + tablo kuralı sürüyor.
 
-## [ ] Dimensiuni cutii pizza: ce mărime de cutie alegi pentru fiecare pizza — ambalajshop — 2026-11-29
+## [KAPATILDI 29.12: konu WP ana rehberinde (18.12) ve Tumblr 25–50 cm yazısında yayında; tekrar yazma] Dimensiuni cutii pizza: ce mărime de cutie alegi pentru fiecare pizza — ambalajshop — 2026-11-29
 (PİZZA KÜMESİ — patron önceliği 1, madde 5 "Romence bilgi rehberleri"; öneri kelimeleri: "cutie pizza dimensiuni", "dimensiuni cutii pizza", "cutii pizza 32x32 / 40 cm / 50 cm / 60x40", "cutie pizza dreptunghiulara", "cutie pizza la metru")
 - Ana kelime / yan kelimeler: dimensiuni cutii pizza / cutie pizza dimensiuni, cutii pizza 32x32, cutie pizza 40 cm, cutie pizza 50 cm, cutie pizza dreptunghiulara 60x40, cutie pizza la metru, hartie pentru pizza
 - Arama niyeti ve okuyucu: yeni pizzacı açan girişimci veya menüye yeni boy ekleyen işletme; "hangi pizza çapına hangi kutu, kaç adet sipariş edeyim" sorusu. Bilgi niyeti → sonda doğal yönlendirme.

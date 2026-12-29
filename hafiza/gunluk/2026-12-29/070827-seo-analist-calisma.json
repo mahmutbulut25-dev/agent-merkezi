@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-29 07:08",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 268,
+  "rapor": "🔎 SEO, 29 Aralık: 3 rehber yazısı gönderime hazır, 1 yeni yazı planı Blog Yazarı'nda.\n\n⚠️ Google sıralarımız dün geriledi (Semrush, 27→28 Aralık): burger kutusu 1→38, \"ambalaj\" 9→13, pencereli kâğıt poşet 29→37. \"Cutii pizza\" 46'da kaldı. Burger kelimesi 23 Aralık'tan beri 1–2 ile 37–38 arasında gidip geliyor; tek güne bakıp kayıp demiyorum.\n⚠️ Google tıklama verisi 17 Aralık'tan beri yenilenmedi, tıklamalar ölçülemedi.\n\n📦 AmbalajShop: \"bol salata\" (salata kâsesi) ayda 320 kez aranıyor. e-ambalaj 1. sırada, biz ilk 100'de yokuz. Kâse boyu, doğru kapak ve haftalık set hesabını anlatan yazı hazır.\n🔧 Emmar: kombi için kireç ve manyetit filtresi aramalarında 49 öneri çıktı. İki filtrenin farkını anlatan yazı hazır.\n🎈 FerroShop: \"petrecere unicorn\" (unicorn temalı parti) için 10 ve 20 çocukluk adet tablolu yazı hazır.\n\nBugünün işleri:\n1. Sistem: 3 yazı Tumblr'a gönderilecek. Otomatik ön kontrolü çalıştıramadım, kuralları elle kontrol ettim.\n2. Blog Yazarı: restoranlar için kâğıt havlu rehberi (\"prosoape hartie\", ayda 260 arama).\n3. Yazılımcı listesi: Emmar'da aynı başlıklı iki manyetit filtresi 201,99 ve 384,99 RON, aradaki fark yazmıyor. AmbalajShop'ta kraft kabın kapağında yazan ölçü kapla tutmuyor.\n\n🤖 Yapay zekâ görünürlüğü (Semrush, 27 Aralık): 8 kez anılmışız, 7'si ChatGPT'de. Google'ın yapay zekâ cevaplarında (AI Overview, Gemini) hiç yokuz.\n\nYarın: Emmar'da WC şamandırası, AmbalajShop'ta kâğıt havlu ve alüminyum tepsi kelimeleri.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop Tumblr: karton salata kâsesi boyları (550/750/1250 ml), doğru kapak ve haftalık set hesabı. Hedef: bol salata (320/ay), caserole salata (40/ay). → Tumblr (ambalajshop): yayınlandı https://sfaturideambalare.tumblr.com/post/837309854812078080 · Telegram'a duyuruldu https://t.me/ambalajshop_ro/61",
+    "Emmar Tumblr: kombide kireç filtresi (polifosfat) ile manyetit filtresinin farkı, montaj yeri, yedek ömrü hesabı. Hedef: filtru anticalcar centrala, filtru antimagnetita, ce rol are filtru antimagnetita. → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/837309856230866944 · Telegram'a duyuruldu https://t.me/emmar_ro/51",
+    "FerroShop Tumblr: unicorn temalı doğum günü, 10 ve 20 çocuk için adet tablosu. Hedef: petrecere unicorn, set petrecere unicorn, petrecere tematica unicorn. → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/837309857706196992 · Telegram'a duyuruldu https://t.me/ferroshop_ro/58"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}

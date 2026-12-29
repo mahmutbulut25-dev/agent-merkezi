@@ -87,6 +87,9 @@ GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5 ◐ · 6 ◐ (hazırlık) · 
 ## 2026-12-27 — Madde 5/9: 3 rehber (ilk cümle net cevap + tablo + SSS)
 - Karşılanan sorular: "ce suport pentru monoporții", "sorb simplu sau cu supapă", "câte pungi cadou pentru 20 de copii". 7 iç bağ mevcut blog yazılarımıza.
 - AEO 27.12: ambalajshop 59/70, emmar 54/70, ferroshop 58/70 (değişmedi); T18 açık. Semrush panosu 26.12: AI Visibility 20 (-1), anılma 8 (+1).
+## 2026-12-29 — Madde 5/9: 3 rehber (ilk cümle net cevap + tablo + SSS)
+- Karşılanan sorular: "ce bol pentru salată la pachet", "ce rol are filtrul antimagnetită", "ce îmi trebuie la o petrecere cu unicorn". 6 iç bağ mevcut blog yazılarımıza.
+- Semrush AI Visibility (veri 27.12): ambalajshop 20 puan, 8 anılma (7 ChatGPT, 1 AI Mode; Google AI Overview ve Gemini 0); sanito 32/81, e-ambalaj 23/30. Boşluk Google tarafında → önce blogların Google dizinine girmesi.
 ## 2026-12-28 — Madde 5/9: 3 rehber (ilk cümle net cevap + tablo + SSS)
 - Karşılanan sorular: "câte compartimente pentru meniul zilei", "ce cartuș de filtru aleg / ce mărime am", "ce decor pe tortul copilului". 6 iç bağ mevcut blog yazılarımıza.
 - AEO 28.12: ambalajshop 59/70, emmar 54/70, ferroshop 58/70 (değişmedi); emmar feronerie/index.md 51.305 token, T18 açık.
