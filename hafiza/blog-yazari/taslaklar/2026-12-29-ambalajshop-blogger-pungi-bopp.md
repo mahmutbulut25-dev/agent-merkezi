@@ -1,0 +1,6 @@
+- Meta title: Pungi BOPP transparente: mărimi și bucăți în 5 kg
+- Meta description: Cum alegi mărimea pungii BOPP, câte bucăți intră în 5 kg și cum o închizi. Tabel cu 19 mărimi.
+- Slug: pungi-bopp-transparente-marimi-bucati-5-kg
+- Yayın yeri: Blogger (ghidulambalajelor)
+- Tam metin (HTML): calisma/cikti/onaylar/ambalajshop-blogger-pungi-bopp.json
+- Açık nokta: ürün başlığı "20 Dimensiuni" diyor, katalogda 19 varyant var (metinde 20 sayısı kullanılmadı).

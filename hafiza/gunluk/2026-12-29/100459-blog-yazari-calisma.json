@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-29 10:04",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 230,
+  "rapor": "✅ Editörün BOPP poşet yazısında bulduğu 2 sorun düzeltildi (ambalajshop-blogger-pungi-bopp.json).\n\n- Ölçü seçimi: \"tablodaki ilk ölçüyü al\" yerine \"iki değeri de karşılayan ve kapatma payı bırakan en küçük ölçüyü al\" yazıldı.\n- Örnek de buna uyduruldu: ilk sayı en kabul edilirse en küçük uygun ölçü 17,5×20, ama kapatmaya yaklaşık 3 cm kalıyor. Ağzı katlanacak veya kurdeleyle bağlanacaksa 15×25 öneriliyor.\n- Dil hatası: \"cu coada la tejghea\" → \"cu coadă la tejghea\" (müşteri tezgâhta sıra beklerken paketleme yapmamak anlamında).\n\nDiğer dosyalara dokunulmadı. Fiyat ve mağaza linki eklenmedi.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Blogger · Şeffaf BOPP poşet: ölçü seçimi ve 5 kg'da kaç adet → Blogger (ambalajshop): yayınlandı https://ghidulambalajelor.blogspot.com/2026/12/pungi-transparente-bopp-ce-marime-alegi.html · Telegram'a duyuruldu https://t.me/ambalajshop_ro/62",
+    "AmbalajShop · Tumblr · Plik şeker ve tuz-karabiber: bir aya kaç set gerekir → Tumblr (ambalajshop): yayınlandı https://sfaturideambalare.tumblr.com/post/837320964109959168 · Telegram'a duyuruldu https://t.me/ambalajshop_ro/63"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
