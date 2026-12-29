@@ -151,3 +151,5 @@
 | 2026-12-28 | Clientul caută o baterie de bucătărie? \| Baterie bucatarie gat de lebada \| Emmar.ro #Shorts | https://emmar.ro/produs/baterie-bucatarie-gat-de-lebada-3321 |  | FB+IG: ✓ 1887065525939158 |
 | 2026-12-28 | Trei țevi de cupru, diametre diferite? \| Teu redus cupru 22X15X18 \| Emmar.ro #Shorts | https://emmar.ro/produs/teu-redus-cupru-22x15x18-7633 |  | https://youtube.com/shorts/XLsvBvd73ps |
 | 2026-12-28 | Clientul caută o baterie de bucătărie? \| Baterie bucatarie gat de lebada \| Emmar.ro #Shorts | https://emmar.ro/produs/baterie-bucatarie-gat-de-lebada-3321 |  | https://youtube.com/shorts/qC6-VNJ2Ie0 |
+| 2026-12-29 | Ai de legat mai multe circuite termice? \| Emmar.ro #Shorts | https://emmar.ro/produs/distribuitor-ppr-cu-robinet-sfera-32x20x5cai-20mm-3214 |  | FB+IG: ✓ 1162531200105762 |
+| 2026-12-29 | Verifici presiunea la hidrofor? \| Presostat mecanic cu manometru \| Emmar.ro #Shorts | https://emmar.ro/produs/presostat-mecanic-cu-manometru-6396 |  | FB+IG: ✓ 1496317182609314 |
