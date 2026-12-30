@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-30 11:20",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 256,
+  "rapor": "FerroShop taslaklarında editörün iki notu düzeltildi; ikisi de aynı dosya adıyla onay klasöründe.\n\n📝 Blogger (tatlı masası)\n- \"Üç katman\" deyip 4 madde sayılıyordu. Muffin kâğıdı maddesi \"Bază\" (taban) maddesine katıldı, liste artık 3 madde.\n\n📝 Tumblr (zarflı kart)\n- 12'li özdeş paketin yalnızca erkeklere yönelik \"Happy Birthday\" modellerinde olduğu açıkça yazıldı. \"Tüm davetlilere\" ifadesi çıkarıldı.\n- \"Aynı kasada farklı yaşlar\" ifadesi \"Farklı yaşlar için\" oldu.\n\nDiğer dosyalara dokunmadım.",
+  "onaylar": [],
+  "eylemler": [
+    "FerroShop · Tumblr · Zarflı doğum günü kartı: hangi boy, hangi paket? → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/837416288635748352 · Telegram'a duyuruldu https://t.me/ferroshop_ro/62"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": [
+    "FerroShop · Blogger · Evde doğum günü tatlı masası: dantel altlık, katlı servis standı, süsler → patrona sorulmadı, duzeltilecek/ klasörüne kondu"
+  ]
+}

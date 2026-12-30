@@ -1,4 +1,5 @@
 # Öğrenilenler
+- 30.12.2026 FerroShop (blog-ferroshop): Blogger masă dulce (dantele/etajeră/umbreluțe) + Tumblr zarflı felicitări sunuldu; kelime elle tahmin (~1100 / ~370). Sıradaki uzun yazı WordPress. Adaylar: doğum günü pungi cadou boyu, clipsuri baloane (veri zayıf).
 - 30.12.2026 Ders: tekrar kontrolü başlık kelimelerine bakar (4+ harf, %60 ortak). Aynı ailede farklı konu yazarken (yer süzgeci ↔ lavabo sifonu) eski başlığın "alegi/ieșire/cum" kelimelerini tekrarlama, ayırt edici nesneyi yaz (lavoar, chiuvetă).
 - 30.12.2026 Emmar (blog-emmar): WordPress sifon de chiuvetă + Tumblr furtun de duș sunuldu; kelime elle tahmin (~1200 / ~350). Sıradaki uzun yazı Blogger. Adaylar: duş seti 3/5 funcții, sifon de cadă click-clack, lacăt, furtun grădină (bahar). duzeltilecek/emmar-* hepsi DUZELTILDI, işlem yok.
 - 30.12.2026 AmbalajShop (blog-ambalajshop): Blogger popcorn kutusu adet hesabı (SEO brief'i; icerik-plani.md'de hâlâ [ ], tekrar YAZMA) + Tumblr asetat folyo 60/80/100. Kelime elle tahmin (~1150 / ~330). Öğleden sonra WordPress: farklı konu (popcorn/acetofan YOK). PLAN.md klasör dışı, satır eklenmedi.
