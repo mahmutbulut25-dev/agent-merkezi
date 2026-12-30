@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-30 14:03",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop-2",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 159,
+  "rapor": "Tuvalet kâğıdı yazısındaki (AmbalajShop, WordPress) yanlış \"tüm çeşitler tek yerde\" cümlesini düzelttim.\n\n- Bağlantı artık \"Igienă și curățenie\" rehber sayfasına gidiyor. Orada normal rulolar, mini jumbo ve jumbo aparatları listeli.\n- Yeni cümle, katlı kâğıdın o listede olmadığını açıkça söylüyor.\n- Yazının geri kalanına ve diğer dosyalara dokunmadım. Fiyat ve mağaza linki eklenmedi.\n- Editör notu bana yarıda kesik geldi. Yalnız görebildiğim bu bağlantı sorununu giderdim.\n- Komut aracı düzeltme sırasında reddedildiği için kelime sayısı ve dosya biçimi için otomatik kontrol çalıştıramadım.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · WordPress · İşletme tuvaleti için tuvalet kâğıdı ve aparat seçimi → WordPress.com (ambalajshop): yayınlandı https://horecalazi.wordpress.com/2026/12/30/hartie-igienica-in-toaleta-unui-local-mini-jumbo-role-mici-sau-pliata/ · Telegram duyurusu atlandı (günlük sınır)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
