@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-30 08:31",
+  "agent": "yonetici",
+  "tur": "calisma",
+  "gorev": "brifing",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 26,
+  "rapor": "⚠️ Siteler ayakta, onay bekleyen iş yok; 2 konu aksıyor.\n\nSorunlar\n• \"Cutii pizza\" 47. sırada; ikinci ölçüm de 10'dan 42'ye düşmüş, sebebi belli değil. SEO Uzmanı takip etmeli.\n• Google Search Console verisi 17.12'den beri yenilenmiyor. Veri çekme aracı (gsc.py) sistem bakımında incelenmeli.\n\nSon 24 saat\n• Sosyal Medya: 29.12'de 3 markanın ürün paylaşımı Facebook ve Instagram'da yayınlandı.\n• Blog Yazarı: 29.12'de 7 yazı yayında (AmbalajShop 3, Emmar 2, FerroShop 2).\n• SEO Uzmanı: bu sabah 3 Tumblr yazısı yayınladı, popcorn kutusu yazısını planladı.\n• Video: gece üretimi başlatıldı; kayıtta bugün için Emmar 2, FerroShop 2 video paylaşımı var.\n• Site Sağlığı: bu sabah sorun yok. FerroShop ve AmbalajShop SSL'inde 31 gün kaldı, kontrol sürüyor.\n\nBakım notu: \"duzeltilecek\" klasörlerinde 15 dosya duruyor (13 blog, 2 sosyal medya). İlgili agent'lar sonraki çalışmada temizlemeli; silme izni sorunu sistem bakımında çözülmeli.\n\nBugün kalan plan\n• 08:45 Sosyal Medya\n• 10:00, 10:30, 11:15, 14:00 Blog Yazarı\n• 19:30 Site Sağlığı",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
