@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-30 07:31",
+  "agent": "site-sagligi",
+  "tur": "calisma",
+  "gorev": "gunluk-kontrol",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 10,
+  "rapor": "✅ Bütün siteler sağlıklı: ferroshop 200 (1352 ms, SSL 31 gün), ambalajshop (SSL 31 gün) ve emmar (SSL 68 gün) ayakta, Cloudflare bot koruması arıza değil.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
