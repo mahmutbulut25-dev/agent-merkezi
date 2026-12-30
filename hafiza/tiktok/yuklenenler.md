@@ -93,3 +93,4 @@ Giriş: TikTok'ta "Google ile devam et" → novapakro@gmail.com (patron, 28.12.2
 | 2026-12-28 | Cauți forme pentru copt și pachet? \| Forma Copt Aluminiu 815 / 111l \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/caserola-din-aluminiu-815-111l-pentru-productie-horeca-NJVEq | https://youtube.com/shorts/51eUsuXWXfE |
 | 2026-12-29 | Cum ambalezi macarons pentru la pachet? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutii-macarons-albe-ambalaj-elegant-pentru-dulciuri-M5Qx8 | https://youtube.com/shorts/mJHmu55U8OU |
 | 2026-12-29 | Ai forme pentru tartele de azi? \| Forma Copt Aluminiu 202g \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/caserola-rotunda-din-aluminiu-202-g-6zf1S | https://youtube.com/shorts/k4EZtYzAIFc |
+| 2026-12-30 | 🎆 De Revelion: Cum oferi frumos macarons la pachet? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutii-macarons-aurii-10-buc-B60Z6 | https://youtube.com/shorts/eblexf7cPMA |
