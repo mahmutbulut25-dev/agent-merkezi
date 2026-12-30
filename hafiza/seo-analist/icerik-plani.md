@@ -177,7 +177,19 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - SSS önerileri: Ce țeavă PPR se folosește la apă caldă? / Țeava PPR cu aluminiu trebuie frezată? / Pot folosi țeavă PPR la calorifere? / Ce diferență este între PPR cu fibră și PPR cu aluminiu? / Ce diametru de țeavă PPR folosesc în apartament? (cevap genel: 20 mm dağıtım, 25 mm ana hat — üretici kaynağıyla teyit edilmezse bu soruyu ÇIKAR)
 - Yayın yeri: dış blog ghid-instalatii.blogspot.com (emmar.ro/blog kurulana kadar). robinet de colț (baiesibucatarie.wordpress.com) yazısıyla seri.
 
-## [ ] Prosoape de hârtie pentru baia unui restaurant: pliate V, ZZ sau rolă? — ambalajshop — 2026-12-29
+## [ ] Cutii de popcorn din carton: mică, medie sau mare? Câte îți trebuie la un eveniment — ambalajshop — 2026-12-30
+- Ana kelime / yan kelimeler: cutii popcorn (140/ay; biz 29., e-ambalaj 2., evamar 10. — Semrush PT 29.12), cutie popcorn, cutii popcorn carton
+- Okuyucu: sinema/oyun salonu köşesi, okul ve kurum etkinliği, parti organizatörü, sokak satıcısı; hangi boy, kaç kutu.
+- İlk 2 cümle: "Pentru o porție de copil alegi cutia mică, de 57 × 78 × 167 mm, pentru un adult cea medie, de 78 × 100 × 190 mm, iar cutia mare, de 110 × 130 × 205 mm, este bună de împărțit. Socotește o cutie de persoană și încă 10% rezervă." (TR: Çocuğa küçük, yetişkine orta, paylaşmaya büyük boy; kişi başı bir kutu + %10 yedek.)
+- İskelet: H2 Răspunsul scurt · H2 Tabel: mărime, volum aproximativ, pentru cine · H2 Câte cutii comanzi (50 / 100 / 250 persoane) · H2 Cum umpli și servești fără să cadă popcornul · H2 Cum depozitezi cutiile · H2 Întrebări frecvente
+- Doğrulanmış bilgiler (katalog 30.12; dış blogda fiyat ve mağaza linki YOK): karton, beyaz zemin üstüne patlamış mısır desenli, 3 boy, her boy 100 buc: 57×78×167, 78×100×190, 110×130×205 mm. Hacim katalogda YOK; en × boy × yükseklik hesabı yaklaşık 0,7 / 1,5 / 2,9 litre verir → "calculat din dimensiuni, orientativ" yaz. Gram bilgisi yazma. Hangi kenarın taban olduğu ve yağ geçirmezlik doğrulanamadı.
+- İç bağ: WP "Ce ambalaje îți trebuie pentru o cafenea" (28.12); sonda düz metin ambalajshop.ro.
+- SSS: Ce volum are o cutie mică? · Câte cutii pentru 100 de invitați? (110 → 2 set) · Se pot folosi și pentru alte gustări uscate? · Ce fac cu cutiile rămase?
+- Yayın yeri: Blogger (ghidulambalajelor.blogspot.com).
+- Görsel kuralı: kutu BOŞ gösterilir (patron 17.12).
+- Geçen haftanın dersi: adet hesabı veren tablo ilk ekranda olsun.
+
+## [x yayında 29.12 WP: https://horecalazi.wordpress.com/2026/12/29/prosoape-de-hartie-pentru-baia-unui-restaurant-pliate-v-zz-sau-rola/] Prosoape de hârtie pentru baia unui restaurant: pliate V, ZZ sau rolă? — ambalajshop — 2026-12-29
 - Ana kelime / yan kelimeler (Semrush KMT 29.12, aylık): prosoape hartie 260, dispenser prosoape 170, prosoape pliate 110, prosoape rola 90, pliate z / zz 20–30
 - Okuyucu: restoran, kafe, ofis sahibi; tuvalet ve mutfakta hangi havlu, hangi dispenser, ayda kaç paket.
 - İlk 2 cümle: "Pentru baia clienților alegi prosoape pliate V sau ZZ, pentru că fiecare persoană ia foaia ei din dispenser, iar pentru bucătărie rola este mai practică la șters suprafețe. Înainte să comanzi, verifică tipul de pliere scris pe dispenser: V și ZZ nu se aleg la întâmplare." (TR: Müşteri tuvaletinde katlı V/ZZ, mutfakta rulo; önce dispenserin katlama tipine bak.)

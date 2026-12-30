@@ -10465,5 +10465,148 @@
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
+},
+"spatiu petrecere copii": {
+"kelime": "spatiu petrecere copii",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"spatiu petrecere bucuresti": {
+"kelime": "spatiu petrecere bucuresti",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"spatiu petrecere de inchiriat": {
+"kelime": "spatiu petrecere de inchiriat",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"spatiu petrecere": {
+"kelime": "spatiu petrecere",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"spatiu petrecere cluj": {
+"kelime": "spatiu petrecere cluj",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"spatiu petrecere privata": {
+"kelime": "spatiu petrecere privata",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"spatiu petrecere copii bucuresti": {
+"kelime": "spatiu petrecere copii bucuresti",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"inchiriere spatiu petrecere": {
+"kelime": "inchiriere spatiu petrecere",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"inchiriere spatiu petrecere copii bucuresti": {
+"kelime": "inchiriere spatiu petrecere copii bucuresti",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"inchiriere spatiu petrecere bucuresti": {
+"kelime": "inchiriere spatiu petrecere bucuresti",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"yerel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"petrecere sirena": {
+"kelime": "petrecere sirena",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"accesorii petrecere sirena": {
+"kelime": "accesorii petrecere sirena",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decor masa zi de nastere": {
+"kelime": "decor masa zi de nastere",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
 }
 }

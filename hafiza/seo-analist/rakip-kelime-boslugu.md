@@ -145,6 +145,11 @@ Not: listedeki 1–3 numaralar geçen haftadan devam ediyor çünkü onaylı met
 - 29.12 yeni #86: filtru anticalcar + filtru antimagnetita (emmar, 49 öneri) | Hornbach (proje sayfası + ürünler), Dedeman, 29.12 | iki filtreyi karşılaştıran rehber görülmedi | 7 ürün | Tumblr (29.12) + zenginleştirme | ◐
 - 29.12 yeni #87: petrecere unicorn (ferroshop) | yabancı mağazalar, eMAG, 29.12 | adet tablosu görülmedi | 9 ürün | Tumblr (29.12) + zenginleştirme | ◐
 - 29.12 yeni #88: prosoape hartie / dispenser prosoape / pliate (ambalajshop, 260+170+110/ay) | SERP bakılmadı | — | katlı V/ZZ + dispenser var | WordPress brief'i 29.12 | ◐
+- 30.12 yeni #89: tava aluminiu / unica folosinta (ambalajshop, 260+170/ay) | e-ambalaj 4. (5'ten yükseldi, Semrush 28.12) | eMAG, Shein, Altex; porsiyon hesabı görülmedi, 30.12 | 6 boy, 100 buc | Tumblr (30.12) + zenginleştirme | ◐
+- 30.12 yeni #90: cutii popcorn (ambalajshop, 140/ay) | e-ambalaj 2., evamar 10., profipacking 24. (Semrush PT 29.12) | Action, eMAG, ABD perakendesi, 30.12 | biz 29.; 3 boy | Blogger brief'i 30.12 | ◐
+- 30.12 yeni #91: flotor wc + mecanism rezervor wc (emmar, 28 öneri) | Hornbach (10 sonuç) | seçim rehberi görülmedi, 30.12 | 10 şamandıra + 4 boşaltma seti | Tumblr (30.12) + zenginleştirme | ◐
+- 30.12 yeni #92: petrecere astronauti (ferroshop, öneri gelmedi) | yabancı rehberler | Romence rehber görülmedi, 30.12 | 4 temalı ürün | Tumblr (30.12) + zenginleştirme | ◐
+- 30.12 PİZZA: Organic Research'te "cutii pizza" 10→42 (28.12 verisi), PT 47 (29.12) → 27.12'deki iki araç çelişkisi kapandı: şu an 40'lı sıralardayız. GSC teyidi bekleniyor.
 - 28.12 DÜZELTME (25–27.12 uyarısı): Semrush PT 27.12'de cutii burger 37→1 geri geldi, ambalaj 18→9 yükseldi. Buna karşı cutii pizza 46'da kaldı, cutii pizza 32 32→56 düştü. Günlük sıralar çok oynak → tek günlük değişimden sonuç çıkarma, 7 günlük eğilime bak.
 
 ## Haftanın saldırı listesi — 28.12.2026–03.01.2027 (en değerli 5) — kazanma yolu = blog ağı + rehber sitesi

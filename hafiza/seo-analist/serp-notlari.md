@@ -351,3 +351,18 @@ Kazanmak için: iki devre karşılaştırma tablosu + yedek ömrü hesabı (Tumb
 ## 2026-12-29 — "petrecere tematică unicorn" (ferroshop)
 Görülen: çoğu yabancı (eBay, Walmart, Smyths), eMAG'da başka temalı setler, Altex kategori. Çocuk sayısına göre adet veren Romence rehber görülmedi.
 Kazanmak için: 10/20 çocuk tablosu (Tumblr 29.12).
+
+## 2026-12-30 — "tavă aluminiu unică folosință cuptor friptură lasagna catering" (ambalajshop)
+Görülen: eMAG (100'lük küçük kaplar), Shein, Altex (ev tepsileri), yabancı catering siteleri. Hacim → porsiyon hesabı veren Romence sayfa görülmedi (arama aracı ABD'den).
+Kazanmak için: boy → cc → porsiyon tablosu + etkinlik hesabı (Tumblr 30.12).
+
+## 2026-12-30 — "flotor WC alimentare laterală sau de jos 3/8 1/2" (emmar)
+Görülen: Hornbach ürün sayfaları (Romence sonuçların hepsi), Fransız Leroy Merlin/Castorama. Besleme yönü + diş ölçümü anlatan Romence rehber görülmedi.
+Kazanmak için: eski parçadan teşhis tablosu + şamandıra mı boşaltma mı testi (Tumblr 30.12).
+
+## 2026-12-30 — "petrecere tematică astronaut copii" (ferroshop)
+Görülen: tamamı yabancı rehber/mağaza; Romence sonuç görülmedi. Kazanmak için: 10/20 çocuk tablosu (Tumblr 30.12).
+
+## 2026-12-30 — "cutii popcorn carton 100 buc dimensiuni" (ambalajshop)
+Görülen: Action, eMAG (3 L kutu), kalanı yabancı perakende. Semrush PT 29.12: e-ambalaj 2., evamar 10., profipacking 24., biz 29.
+Kazanmak için: 3 boy → hacim → kullanım tablosu + kişi hesabı (Blogger brief'i 30.12).

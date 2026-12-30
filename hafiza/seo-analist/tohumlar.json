@@ -1,27 +1,31 @@
 {
   "aciklama": "SEO Uzmanı'nın yarın için önerdiği arama önerisi tohumları. 12.12.2026'dan beri araclar/seo_anahtar.py bu dosyayı OKUYOR: marka listesi en önde taranır (yazıldıktan sonra 3 gün geçerli), 'kullanma' listesi taranmaz. Her gün 'yazildi' tarihini güncelle. 11.12'den beri: emmar = tesisat/hırdavat, ferroshop = parti/doğum günü/hediye (21.12'den beri Noel/yılbaşı YOK).",
-  "tarih_icin": "2026-12-30",
-  "yazildi": "2026-12-29",
+  "tarih_icin": "2026-12-31",
+  "yazildi": "2026-12-30",
   "ambalajshop": [
-    "prosoape hartie pliate",
-    "dispenser prosoape hartie",
-    "tavi aluminiu unica folosinta",
-    "bol salata carton"
+    "cutii popcorn",
+    "tava aluminiu",
+    "tacamuri lemn",
+    "cutii hot dog"
   ],
   "emmar": [
-    "mecanism wc rezervor",
-    "flotor wc",
-    "spalare instalatie calorifere",
-    "furtun masina de spalat"
+    "racord wc flexibil",
+    "furtun alimentare masina de spalat",
+    "robinet coltar wc",
+    "sifon pardoseala"
   ],
   "ferroshop": [
-    "petrecere spatiu",
-    "petrecere sirena",
-    "umbrelute prajituri",
-    "decor masa zi de nastere"
+    "petrecere astronauti",
+    "petrecere gaming",
+    "petrecere curcubeu",
+    "petrecere masinute"
   ],
   "kullanma": {
     "ambalajshop": [
+      "prosoape hartie pliate",
+      "dispenser prosoape hartie",
+      "tavi aluminiu unica folosinta",
+      "bol salata carton",
       "caserole plastic cu capac",
       "caserole salata",
       "cupe desert plastic",
@@ -80,6 +84,10 @@
       "cutii tort"
     ],
     "emmar": [
+      "mecanism wc rezervor",
+      "flotor wc",
+      "spalare instalatie calorifere",
+      "furtun masina de spalat",
       "filtru anticalcar",
       "filtru antimagnetita",
       "polifosfat masina de spalat",
@@ -134,6 +142,10 @@
       "teava ppr"
     ],
     "ferroshop": [
+      "petrecere spatiu",
+      "petrecere sirena",
+      "umbrelute prajituri",
+      "decor masa zi de nastere",
       "petrecere dinozauri",
       "petrecere unicorn",
       "servetele copii",
@@ -190,8 +202,8 @@
     ]
   },
   "neden": {
-    "ambalajshop": "29.12 salata kâsesi işlendi → kâğıt havlu ve alüminyum tepsi (Semrush KMT 29.12 talebi)",
-    "emmar": "29.12 kireç ve manyetit filtreleri işlendi → WC şamandırası (15 öneri) ve kalorifer tesisatı yıkama",
-    "ferroshop": "29.12 unicorn işlendi → uzay ve denizkızı temaları, doğum günü masası"
+    "ambalajshop": "30.12 alüminyum tepsi işlendi, popcorn brief'i yazıldı → popcorn, ahşap çatal-bıçak ve hot-dog kutusu",
+    "emmar": "30.12 WC şamandırası işlendi → besleme hortumu (25 öneri geldi) ve WC bağlantı parçaları",
+    "ferroshop": "30.12 astronot işlendi; 'petrecere spatiu' salon kiralama gürültüsü getirdi → oyun, gökkuşağı ve arabalı temalar"
   }
 }

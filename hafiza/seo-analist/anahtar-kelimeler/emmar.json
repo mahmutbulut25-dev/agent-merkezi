@@ -16729,8 +16729,8 @@
 "robinet flotor pentru wc": {
 "kelime": "robinet flotor pentru wc",
 "ilk": "2026-12-29",
-"son": "2026-12-29",
-"gorulme": 1,
+"son": "2026-12-30",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -16741,6 +16741,611 @@
 "kelime": "mecanism pneumatic cu robinet flotor pentru rezervor wc modenna",
 "ilk": "2026-12-29",
 "son": "2026-12-29",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"mecanism wc rezervor": {
+"kelime": "mecanism wc rezervor",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"mecanism rezervor wc dedeman": {
+"kelime": "mecanism rezervor wc dedeman",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"mecanism rezervor wc cersanit dedeman": {
+"kelime": "mecanism rezervor wc cersanit dedeman",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"mecanism rezervor wc cersanit": {
+"kelime": "mecanism rezervor wc cersanit",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"mecanism rezervor wc leroy merlin": {
+"kelime": "mecanism rezervor wc leroy merlin",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"mecanism rezervor wc ceramic actionare prin apasare dedeman": {
+"kelime": "mecanism rezervor wc ceramic actionare prin apasare dedeman",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"mecanism rezervor wc geberit": {
+"kelime": "mecanism rezervor wc geberit",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"mecanism rezervor wc laguna": {
+"kelime": "mecanism rezervor wc laguna",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"mecanism rezervor wc brico depot": {
+"kelime": "mecanism rezervor wc brico depot",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"mecanism rezervor wc cersanit leroy merlin": {
+"kelime": "mecanism rezervor wc cersanit leroy merlin",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cel mai bun mecanism rezervor wc": {
+"kelime": "cel mai bun mecanism rezervor wc",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"mecanism pentru rezervor wc": {
+"kelime": "mecanism pentru rezervor wc",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"mecanism pentru rezervor vas wc cu buton": {
+"kelime": "mecanism pentru rezervor vas wc cu buton",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"flotor wc": {
+"kelime": "flotor wc",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"flotor wc universal": {
+"kelime": "flotor wc universal",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"flotor wc cersanit": {
+"kelime": "flotor wc cersanit",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"flotor wc geberit": {
+"kelime": "flotor wc geberit",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"flotor wc brico depot": {
+"kelime": "flotor wc brico depot",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"flotor wc incastrat": {
+"kelime": "flotor wc incastrat",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"flotor wc hornbach": {
+"kelime": "flotor wc hornbach",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"flotor wc incastrat cersanit": {
+"kelime": "flotor wc incastrat cersanit",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"flotor wc leroy": {
+"kelime": "flotor wc leroy",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"flotor wc roca": {
+"kelime": "flotor wc roca",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"flotor wc pret": {
+"kelime": "flotor wc pret",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"flotor bazin wc pret": {
+"kelime": "flotor bazin wc pret",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cel mai bun flotor wc": {
+"kelime": "cel mai bun flotor wc",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"flotor pentru wc": {
+"kelime": "flotor pentru wc",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"spalare instalatie calorifere": {
+"kelime": "spalare instalatie calorifere",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"spalare instalatie calorifere pret": {
+"kelime": "spalare instalatie calorifere pret",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"spalare instalatie calorifere craiova": {
+"kelime": "spalare instalatie calorifere craiova",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun masina de spalat": {
+"kelime": "furtun masina de spalat",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun masina de spalat evacuare": {
+"kelime": "furtun masina de spalat evacuare",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun masina de spalat vase": {
+"kelime": "furtun masina de spalat vase",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun masina de spalat dedeman": {
+"kelime": "furtun masina de spalat dedeman",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun masina de spalat rufe": {
+"kelime": "furtun masina de spalat rufe",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun masina de spalat vase beko": {
+"kelime": "furtun masina de spalat vase beko",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun masina de spalat alimentare": {
+"kelime": "furtun masina de spalat alimentare",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun masina de spalat albalux": {
+"kelime": "furtun masina de spalat albalux",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun masina de spalat samsung": {
+"kelime": "furtun masina de spalat samsung",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun masina de spalat veche": {
+"kelime": "furtun masina de spalat veche",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun masina de spalat pret": {
+"kelime": "furtun masina de spalat pret",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pret furtun alimentare masina de spalat": {
+"kelime": "pret furtun alimentare masina de spalat",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"pret furtun evacuare masina de spalat": {
+"kelime": "pret furtun evacuare masina de spalat",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun pentru masina de spalat rufe": {
+"kelime": "furtun pentru masina de spalat rufe",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun pentru masina de spalat": {
+"kelime": "furtun pentru masina de spalat",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun pentru masina de spalat vase": {
+"kelime": "furtun pentru masina de spalat vase",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun pentru masina de spalat cu presiune": {
+"kelime": "furtun pentru masina de spalat cu presiune",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun pentru masina de spalat cu presiune karcher": {
+"kelime": "furtun pentru masina de spalat cu presiune karcher",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun pentru masina de spalat dedeman": {
+"kelime": "furtun pentru masina de spalat dedeman",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun evacuare pentru masina de spalat": {
+"kelime": "furtun evacuare pentru masina de spalat",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun pentru alimentare masina de spalat": {
+"kelime": "furtun pentru alimentare masina de spalat",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun apa pentru masina de spalat": {
+"kelime": "furtun apa pentru masina de spalat",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun lung pentru masina de spalat": {
+"kelime": "furtun lung pentru masina de spalat",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun masina de spalat leroy merlin": {
+"kelime": "furtun masina de spalat leroy merlin",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun masina de spalat cu presiune": {
+"kelime": "furtun masina de spalat cu presiune",
+"ilk": "2026-12-30",
+"son": "2026-12-30",
 "gorulme": 1,
 "niyet": [
 "genel"
