@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-30 10:03",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 155,
+  "rapor": "Tumblr taslağını (pasta çevresi asetat folyosu: 60, 80 mi 100 mm) \"çok kısa\" uyarısı için düzelttim.\n\n- 285 kelimeydi; yaklaşık 470 kelimeye çıktı (elle tahmin, sayaçla ölçemedim).\n- Eklenenler: dikdörtgen pasta için örnek hesap, sık yapılan 3 hata ve 3 soruluk SSS.\n- Hesaplar bizim; ürün, ölçüler ve rulo uzunluğu aynı kaldı. Fiyat ve mağaza linki eklemedim.\n- Başka dosyaya dokunmadım.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Blogger · Etkinlik için patlamış mısır kutusu: kaç tane, hangi boy → Blogger (ambalajshop): yayınlandı https://ghidulambalajelor.blogspot.com/2026/12/cate-cutii-de-popcorn-comanzi-pentru-un.html · Telegram'a duyuruldu https://t.me/ambalajshop_ro/65",
+    "AmbalajShop · Tumblr · Pasta çevresi asetat folyosu: 60, 80 mi 100 mm mi? → Tumblr (ambalajshop): yayınlandı https://sfaturideambalare.tumblr.com/post/837411474813140992 · Telegram'a duyuruldu https://t.me/ambalajshop_ro/66"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: tumblr-folie-acetofan-tort.json: blog yazısı çok kısa (285 kelime; en az 300 kelime)"
+  ],
+  "gorsel": []
+}
