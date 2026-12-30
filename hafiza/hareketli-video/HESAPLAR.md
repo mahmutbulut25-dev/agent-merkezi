@@ -145,5 +145,5 @@ Flow'a dosya yükleme artık sürükle-bırak ile (notlar.md 27.12). Kanca/JS yo
   (2) Flow sayfalarında find, get_page_text, read_page da KULLANILMAZ; yalnız ekran görüntüsü + zoom + tıklama/yazma.
   (3) Uyarı sonrası aynı gün aynı Chrome'da başka Flow hesabına GEÇİLMEZ.
 
-## 29.12.2026 — İKİ CHROME
+## 29.12.2026 — İKİ CHROME (30.12 notu: ad değişebiliyor; 30.12 ca4774c7 "Browser 1" adıyla göründü ama yine Nea Ursuz Chrome'uydu — deviceId esas)
 Mac'te iki Chrome bağlı: "Browser 2" (deviceId ca4774c7…) = Nea Ursuz Flow oturumları (mahmutbulut25 /u/3/, 50 kredi, yenilenme 21:13, uyarı yok). "Browser 1" (cb1cf404…) = Flow varsayılanı novapak → Nea Ursuz için KULLANILMAZ. Her görev select_browser ile Browser 2'yi seçer, ?authuser sonrası avatar e-postasını doğrular.

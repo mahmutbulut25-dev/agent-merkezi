@@ -31,3 +31,10 @@
 - Nano Banana kapı eşiğindeki iç zemine kar/buz koyuyor → iç mekân karelerinde alt-sağ zemini de yakınlaştır.
 - ⚠️ Veo iki kişilik planda "Unchiule… (duraklama) …" gibi duraklamalı repliklerde DURAKLAMAYA karşıdaki karakterin sözünü sokuyor (K18 ×2). Duraklamalı replik yazma; iki kişilik planda bir karakterin sözü uzunsa planı tek kişiye böl.
 - "@" menüsü bazen kapanmış oluyor; karakter satırına tıklamadan önce ekran görüntüsüyle menünün açık olduğunu doğrula (bir kez karakter sayfası açıldı, hiçbir şey değiştirilmeden geri dönüldü).
+
+## 30.12.2026
+- Flow resim sayfasında resmin bir bölgesine tıklamak o SEGMENTİ seçiyor (ör. "Workshop floor") → yalnız o bölgeye talimat yazılıp "1 değişikliği uygula" ile düzenleniyor. Zemindeki karı silmek için çok temiz çalıştı (geri kalan resim değişmedi).
+- Veo iki kişilik planda 5. saniyeden sonra kıyafet/aksesuarı bırakabiliyor (K20: Luca'nın beresi ~4,9 sn'de kayboldu). Her klipte bereyi son saniyeye kadar kontrol et.
+- Kırpılan klipler toplam süreyi 2:50'nin altına düşürebilir: her gün toplamı hesapla (kart 4,6 dahil), eksik varsa sessiz B-roll ya da yeniden çekim planla.
+- Chrome adları ("Browser 1/2") değişebiliyor; Nea Ursuz Chrome'u deviceId ca4774c7… ile seçilir, sonra avatar e-postası doğrulanır.
+- Patron "bitince haber ver" istiyor: her çalışma sonunda kısa bildirim gönderilir.
