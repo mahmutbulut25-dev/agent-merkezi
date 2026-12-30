@@ -236,3 +236,5 @@
 | 2026-12-29 | ambalajshop | https://youtube.com/shorts/k4EZtYzAIFc | ✓ 1827372021827488 | ✓ 17980161072186699 |
 | 2026-12-30 | ferroshop | ferroshop:https://ferroshop.ro/urun/cana-din-ceramica-mata-cu-semne-zodiacale-350-ml-95-cm-modele-asortate-pachet-12-bucati:2026-12-30 | ✓ 1503739548535696 | ✓ 17986167429144921 |
 | 2026-12-30 | ferroshop | ferroshop:https://ferroshop.ro/urun/panglica-pentru-baloane-si-cadouri-verde-lime-5-mm-91-m-pachet-6-role:2026-12-30 | ✓ 1007692718800999 | ✓ 18137013754879061 |
+| 2026-12-30 | emmar | emmar:https://emmar.ro/produs/zavor-pentru-poarta-blocaj-lacat-200mm-4310:2026-12-30 | ✓ 30211105145150465 | ✓ 18030736994935847 |
+| 2026-12-30 | emmar | emmar:https://emmar.ro/produs/banda-teflon-etansare-apa-12mmx10m-6577:2026-12-30 | ✓ 1203364615369590 | ✓ 18217530127370274 |
