@@ -219,6 +219,9 @@ def _blok(metin: str, boyut: int, y: int, t0: float, renk=BEYAZ, kutu=None, geni
             for i, sat in enumerate(textwrap.wrap(metin, genislik, break_on_hyphens=False)[:3])]
 
 
+ALT_Y = 1400  # tek yazı yeri: altyazı şeridinin üst kenarı (Shorts arayüzünün üstünde kalır)
+
+
 def _altyazi(metin: str, y: int, kucuk: bool = False) -> list[Yazi]:
     """Seslendirme altyazısı: beyaz yazı, yarı saydam siyah şerit, en fazla 3 satır, sahne başından itibaren görünür."""
     metin = _bolunmez(metin.strip())
@@ -252,54 +255,30 @@ def sahne_hazirla(s: Sahne) -> Sahne:
         s.yazilar = []
         if s.logo is not None:
             s.yazilar.append(Yazi(_logo_rozeti(s.logo), (W // 2, 250), 0.05))
-        else:
-            s.yazilar.append(Yazi(yazi_resmi(s.marka_ad, 76, renk=SARI), (W // 2, 250), 0.05))
-        ad = _blok(s.baslik, 58, 1470, 0.45)
-        s.yazilar += ad
-        s.yazilar.append(Yazi(yazi_resmi(s.alt or "ambalajshop.ro", 60, renk=LACIVERT, kutu=SARI + (255,)),
-                              (W // 2, 1470 + len(ad) * 75 + 85), 0.7))
-        if s.altyazi:  # logo ile ürün kartı arasındaki boşluk; kart küçülür ki çakışma olmasın
-            logo_alt = 250 + s.yazilar[0].dizi.shape[0] // 2
-            alt_y = logo_alt + 50
-            s.yazilar += _altyazi(s.altyazi, alt_y, kucuk=True)
+        # logo yoksa üstte marka YAZISI konmaz (kural 30.12.2026: yazı yalnız altta); site adı alttaki altyazıda/etikette
+        # KURAL (patron 30.12.2026: "sadece altta yazı olsun"): ürün adı bloğu yok; yazı yalnız altta. Logo (görsel) üstte kalır.
+        if s.altyazi:  # seslendirme site adını zaten söylüyor → sarı site etiketi yerine altyazı
             s.kart = _kart(s.foto, 680, 680)
+            s.yazilar += _altyazi(s.altyazi, ALT_Y)
+        else:
+            s.yazilar.append(Yazi(yazi_resmi(s.alt or "ambalajshop.ro", 60, renk=LACIVERT, kutu=SARI + (255,)),
+                                  (W // 2, ALT_Y + 60), 0.7))
         return s
     if s.tur == "tam":
         s.zemin = _zemin_tam(s.foto)
-        if s.vurgu or s.baslik.endswith("?"):  # kanca: üstte dev, kelime kelime
-            s.yazilar = _satirlar_kelime_kelime(s.baslik, 92, W - 140, 370, 0.02, 0.09, s.vurgu)
-        elif s.baslik:
-            s.yazilar = _blok(s.baslik, 68, 230, 0.10, kutu=(16, 28, 48, 190))   # koyu şerit: her zemin üstünde okunur
-        alt_son = 0
-        if s.alt and s.altyazi:  # altyazı ürün adını zaten söylüyorsa aynı ad iki kez yazılmasın (kontrol ajanı 26.12)
-            kel = [w.strip(",.;:!?()").lower() for w in s.alt.split() if len(w.strip(",.;:!?()")) > 2]
-            alty = s.altyazi.lower()
-            if kel and sum(w in alty for w in kel) / len(kel) >= 0.6:
-                s.alt = ""
-        if s.alt:
-            kutu = SARI + (255,) if "." in s.alt and " " not in s.alt else (16, 28, 48, 200)
-            ab = _blok(s.alt, 52, 1150 if s.altyazi else 1420, 0.35,
-                       renk=LACIVERT if kutu[:3] == SARI else BEYAZ, kutu=kutu, genislik=28)
-            s.yazilar += ab
-            alt_son = max(y.merkez[1] + y.dizi.shape[0] // 2 for y in ab) if ab else 0
-        if s.altyazi:  # alt yazı bloğunun ALTINDA, Shorts arayüzünün üstünde; asla üst üste binmez
-            s.yazilar += _altyazi(s.altyazi, max(1400, alt_son + 60))
-        s.yazilar.append(Yazi(yazi_resmi(s.marka_ad, 34, renk=SARI, golge=True), (W // 2, 120), 0.0))
+        # KURAL (patron 30.12.2026: "sadece altta yazı olsun. bunu kural olarak işle"): videoda yazı YALNIZ ALTTA durur =
+        # seslendirmenin altyazısı. Üst başlık, üst köşe marka etiketi, ara ürün adı bloğu YOK. Hikâye/dizi videolarında
+        # (hikaye_video.py) replik "baslik" olarak gelir → o da altta altyazı olur.
+        metin = s.altyazi or s.baslik
+        s.yazilar = _altyazi(metin, ALT_Y) if metin else []
         return s
     if s.tur in ("kanca", "cagri"):
         s.zemin = _zemin_foto(s.foto) if s.foto is not None else _zemin_marka()
-        s.yazilar = _satirlar_kelime_kelime(s.baslik, 96, W - 150, H // 2 - 140, 0.08, 0.11, s.vurgu)
-        if s.alt:
-            s.yazilar.append(Yazi(yazi_resmi(s.alt, 54, renk=LACIVERT, kutu=SARI + (255,)),
-                                  (W // 2, H // 2 + 260), 0.08 + 0.11 * len(s.baslik.split()) + 0.1))
     else:
         s.zemin = _zemin_marka()
         s.kart = _kart(s.foto)
-        s.yazilar = _satirlar_kelime_kelime(s.baslik, 70, W - 160, 300, 0.12, 0.07, s.vurgu)
-        if s.alt:
-            for i, satir in enumerate(textwrap.wrap(s.alt, 30)[:3]):
-                s.yazilar.append(Yazi(yazi_resmi(satir, 50), (W // 2, 1480 + i * 66), 0.55 + i * 0.06))
-    s.yazilar.append(Yazi(yazi_resmi(s.marka_ad, 34, renk=SARI, golge=False), (W // 2, 120), 0.0))
+    metin = s.altyazi or s.baslik  # KURAL 30.12.2026: yazı yalnız altta
+    s.yazilar = _altyazi(metin, ALT_Y) if metin else []
     return s  # noqa
 
 

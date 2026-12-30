@@ -54,7 +54,9 @@ KONTROL LİSTESİ — her maddeyi tek tek değerlendir:
    Bugünün sezon/gündem diyezleri ({sezon}) ve #romania / #pentrutine / #iarna patron kararıyla (29.12.2026) bilinçli eklenir,
    başlığın başındaki sezon ön eki ({sezon_on_ek}, Emmar'da kışın "❄️ Iarna:") de öyle: bunlar İLGİSİZ DİYEZ veya sorun SAYILMAZ.
 7b. ALTYAZI: Her sahnenin altında o sahnenin Romence seslendirmesi altyazı olarak (beyaz yazı, koyu şerit) görünüyor mu?
-   Altyazı seslendirme metniyle aynı olmalı; üstteki başlık/alt yazıların seslendirmeyle AYNI olması GEREKMEZ (onlar başlıktır).
+   Altyazı seslendirme metniyle aynı olmalı. KURAL (patron 30.12.2026): videoda yazı YALNIZ ALTTA olur (altyazı şeridi);
+   üstte başlık/yazı varsa KALDI (üstteki marka LOGOSU görseli ve yapay zekâ görüntüsü dışında). "Ekrandaki yazılar" listesi
+   sahne planıdır, ekranda görünmesi GEREKMEZ.
    Seslendirmesi olan bir sahnede altyazı yoksa veya altyazı başka bir şey söylüyorsa KALDI.
 8. İZLENEBİLİRLİK: İlk saniye merak uyandırıyor mu? 1-10 puan ver.
 

@@ -87,9 +87,14 @@ Seviyen istemde yazar. Seviyenin üstünde iş yapmaya çalışma.
   söylenen sözle aynı olur (senaryoyla farklıysa videodaki söz esas alınır). Kalite masası yayından önce sesli bölümlerin hepsinin
   altyazıyla kaplandığını kontrol eder (ffmpeg silencedetect ile konuşma aralıkları ↔ plan.json); eksik varsa video YAYINLANMAZ.
 
+- YAZI SADECE ALTTA (patron, 30.12.2026: "sadece altta yazı olsun.. bunu kural olarak işle"): bütün videolarda (ürün Shorts'ları,
+  kurye hikâye videosu, Nea Ursuz bölümleri, kapanış klibi) ekrandaki tek yazı alttaki altyazı şerididir. Üstte başlık, soru, "Uite
+  produsul" gibi ara başlık, köşe marka etiketi, ürün adı bloğu OLMAZ. Marka logosu (görsel) son sahnede kalır. Araç: araclar/shorts_video.py
+  (ALT_Y), hikaye_video.py kapanış katmanı. Kalite masası üstte yazı görürse videoyu YAYINLAMAZ.
+
 - KAPANIŞTA ABONE/PAYLAŞ ÇAĞRISI (patron, 25.12.2026 21:15: "bütün videoların sonuna kayıt edin yada paylaşın gibi birşey olsun
   en azından yayılalım. bunu amca istesin"): her Nea Ursuz bölümünün son 3 sn'si = KAPANIŞ KLİBİ: Nea Ursuz kameraya bakıp kendi
-  sesiyle "Abonează-te și dă mai departe!" der (altyazılı), altta "NEA URSUZ · Episodul următor: …" bandı. Klip bir kez üretilir,
+  sesiyle "Abonează-te și dă mai departe!" der (altyazı altta, bandın hemen üstünde), en altta "NEA URSUZ · Episodul următor: …" bandı. Klip bir kez üretilir,
   her bölümde aynı kullanılır: `hafiza/hareketli-video/kanal/kapanis-cta.mp4` (tarif: URETIM.md "KAPANIŞ KLİBİ"). Kurgu:
   `hikaye_video.py ... --dizi-kart "Episodul următor:|<başlık>" --kapanis-klip hafiza/hareketli-video/kanal/kapanis-cta.mp4`.
   Süre değişmez (22×8 + 3 = 179 sn). Klip henüz yoksa dizi kartında yazılı çağrı çıkar (araç kendiliğinden ekler).

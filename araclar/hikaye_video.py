@@ -183,14 +183,15 @@ KAPANIS_CTA = "Abonează-te și dă mai departe!"
 
 
 def kapanis_katmani(cta: str, alt: str, yol: str) -> str:
-    """Kapanış klibinin (Nea Ursuz abone/paylaş çağrısı) üstüne: üstte CTA altyazısı, altta dizi kartı bandı."""
+    """Kapanış klibinin (Nea Ursuz abone/paylaş çağrısı) üstüne: altta CTA altyazısı, onun altında dizi kartı bandı
+    (patron 30.12.2026: "sadece altta yazı olsun" — üstte yazı yok)."""
     from PIL import ImageDraw
     W, H = sv.W, sv.H
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     f = sv.font(int(W * 0.05), True)
     tw = d.textlength(cta, font=f)
-    x, y = (W - tw) / 2, H * 0.08
+    x, y = (W - tw) / 2, H * 0.80 - W * 0.05 * 1.35 - 40
     d.rounded_rectangle([x - 30, y - 18, x + tw + 30, y + W * 0.05 * 1.35], 22, fill=(20, 12, 10, 200))
     d.text((x, y), cta, font=f, fill=(255, 255, 255))
     d.rectangle([0, H * 0.80, W, H], fill=(30, 18, 14, 225))
