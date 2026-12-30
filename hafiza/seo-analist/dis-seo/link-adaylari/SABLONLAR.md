@@ -214,3 +214,29 @@ baniinostri.ro (aşağıda); venngage.com, infogram.com, coda.io (→ 13) katalo
   hakkında pratik rehberler yazarız. AmbalajShop.ro, NOVAPAK AMBALAJE S.R.L. (Voluntari, Ilfov) tarafından işletilir.
 - venngage / infogram infografik: başlık (RO) "Ghid rapid: ce ambalaj alegi pentru pizza, cafea și prăjituri – AmbalajShop.ro"; sadece sitede yazan ürün
   türleri/ölçüler; fiyat YOK; görsel ambalaj BOŞ, başka firma logosu YOK; 1 link https://ambalajshop.ro. Ücretli plan/deneme SEÇİLMEZ.
+
+## 20) EN misafir yazı (restoran-teknoloji/gıda güvenliği blogları), EN basın bülteni (openPR), iş ilanı işveren profili — eklendi 30.12.2026
+Kullanan: restaurant.eatapp.co, pos.toasttab.com, blog.megaventory.com, mycloudhospitality.com, ifsqn.com, pastryartsmag.com (aşağıda EN misafir yazı);
+openpr.com / openpr.de (EN bülten, aşağıda); cariere.ro, mynextjob.ro (iş ilanı); packaging.com.ua (→ 3) EN şablonu); meat-milk.ro, sighisoara-online.com,
+anunturilocale.ro, firmepedia.ro, deschis.ro (→ 1) firma rehberi); cuponaut.ro (→ 7) kupon); bio.site (→ 5) bio); tilda (→ 13) rehber özeti).
+- KURAL: sadece FORM yolu olan sitelere (patron onayıyla) gönderilir. Sadece e-posta isteyen bloglar (hostmeapp, deonde, countertalk, contactpigeon, metrobi,
+  iasilife, patriotsoftware) CLAUDE.md "gerçek kişilerle temas yok" gereği GÖNDERİLMEZ. "AI-generated not accepted" diyen siteye yapay zekâ metni GÖNDERİLMEZ.
+- EN misafir yazı — konu önerileri (genel bilgi; fiyat/istatistik/müşteri sayısı YOK; ürün reklamı YOK):
+  1) "Choosing takeaway packaging that keeps food hot, crisp and intact" — TR: Yemeği sıcak, çıtır ve sağlam tutan paket servis ambalajı nasıl seçilir.
+  2) "Paper, cardboard or aluminium? A practical guide to food containers for delivery" — TR: Kâğıt, karton, alüminyum? Teslimat için kap seçimi rehberi.
+  3) (ifsqn — gıda güvenliği) "Food-contact packaging in takeaway: what restaurant owners should check on the label" — TR: Paket serviste gıdayla temas eden
+     ambalaj: restoran sahibi etikette neyi kontrol etmeli. (Mevzuat ayrıntısı sadece resmi kaynaktan alıntıyla; emin değilsen yazma.)
+  4) (megaventory — stok) "Keeping disposable packaging in stock: a simple routine for small restaurants" — TR: Küçük restoranlar için tek kullanımlık ambalaj stoğu düzeni.
+  Bio (EN, ~40 kelime): The AmbalajShop.ro team writes practical guides on choosing disposable packaging for pizzerias, pastry shops, cafés and caterers.
+  AmbalajShop.ro is an online packaging shop delivering across Romania, operated by NOVAPAK AMBALAJE S.R.L. (Voluntari, Ilfov). https://ambalajshop.ro
+  TR: AmbalajShop.ro ekibi pizzacı, pastane, kafe ve catering firmaları için tek kullanımlık ambalaj seçimi üzerine pratik rehberler yazar. AmbalajShop.ro,
+  Romanya geneline teslimat yapan online ambalaj mağazasıdır; NOVAPAK AMBALAJE S.R.L. (Voluntari, Ilfov) tarafından işletilir.
+  Link: gövdede en fazla 1 link (konuya uyan kategori sayfası veya ana sayfa), bio'da ana sayfa. Rakip/affiliate link YOK.
+- openPR (EN) bülten — SADECE gerçek haber (yeni kategori, yeni rehber yayını; §6 kuralı). Başlık: "AmbalajShop.ro publishes [guide / new category] for [pizzerias / pastry shops] in Romania"
+  Gövde iskeleti (EN): [Date], Voluntari, Romania — AmbalajShop.ro, the online shop for disposable food-service packaging operated by NOVAPAK AMBALAJE S.R.L., announces
+  [exactly what went live on the site]. [1–2 sentences, only from the site.] Orders are placed online at ambalajshop.ro, with delivery across Romania.
+  TR: [Tarih], Voluntari — NOVAPAK AMBALAJE S.R.L.'nin işlettiği AmbalajShop.ro, [sitede yayına giren yenilik] duyurur. Siparişler ambalajshop.ro'dan, tüm Romanya'ya teslimat.
+  Şart: ≥1.700 karakter, HTML yok, görsel ≥1200×900 (ambalaj BOŞ, başka firma logosu YOK), gönderen e-posta office@ambalajshop.ro, adres = §0. Ücretli düzenleme (10 €) ALINMAZ.
+  openpr.de: aynı metnin Almanca çevirisi, ≤3 link; yılda 2 ücretsiz hak.
+- İş ilanı siteleri (cariere.ro, mynextjob.ro): firma profili = §1 uzun açıklama + site. İlan SADECE gerçek, açık bir pozisyon varsa verilir (pozisyon bilgisi
+  depoda yok → DOĞRULANAMADI, ilan VERİLMEZ). Sahte/yer tutucu ilan YASAK. Ücretli paket (HotNews vb.) ALINMAZ.
