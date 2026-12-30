@@ -230,3 +230,4 @@ WP caserole negre (27.12, CASEROLE), Blogger termosigilarea (27.12, CASEROLE), T
 Tumblr pungi cu fereastră pâine (836766239965773824), Tumblr sos CUPS (836596221802168320), Blogger disc auriu tort, Blogger pahare plastic reci, Blogger pahare șampanie/vin, Blogger pai, Blogger prosop rolă, WP forme de copt, WP farfurii, WP sac menajer, WP folie.
 Kalan pastane ürünleri: cutii-macarons-negre hQ5eE, dantela dreptunghiulară Ubqlv, monoportie mSR0k. 1–7.01 CASEROLE haftası (ana rehber 21.12'de pinli).
 | 2026-12-30 | 🎬 🎆 De Revelion: Cum oferi frumos macarons la pachet? AmbalajShop.ro | https://ambalajshop.ro/urun/cutii-macarons-aurii-10-buc-B60Z6 | Shorts videosu (video pin, AI etiketli) | Cofetării și patiserii |
+| 2026-12-30 | 🎬 🎆 De Revelion: Ce tavă folosești pentru mâncarea la pachet? AmbalajShop.ro | https://ambalajshop.ro/urun/forma-de-copt-din-aluminiu-model-711-pentru-productie-horeca-V4vP2 | Shorts videosu (video pin, AI etiketli) | Caserole take-away |
