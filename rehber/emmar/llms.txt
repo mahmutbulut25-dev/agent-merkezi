@@ -12,7 +12,7 @@
 - [Fiting alama](https://ghid-instalatii-scule.pages.dev/fiting-alama/): 123 produse
 - [Scule electrice si accesorii](https://ghid-instalatii-scule.pages.dev/scule-electrice-si-accesorii/): 115 produse
 - [Elemente asamblare lemn](https://ghid-instalatii-scule.pages.dev/elemente-asamblare-lemn/): 99 produse
-- [Teava si fiting PPR](https://ghid-instalatii-scule.pages.dev/teava-si-fiting-ppr/): 99 produse
+- [Teava si fiting PPR](https://ghid-instalatii-scule.pages.dev/teava-si-fiting-ppr/): 98 produse
 - [Racorduri flexibile pentru apa](https://ghid-instalatii-scule.pages.dev/racorduri-flexibile-pentru-apa/): 90 produse
 - [Accesorii instalatii](https://ghid-instalatii-scule.pages.dev/accesorii-instalatii/): 85 produse
 - [Robineti apa](https://ghid-instalatii-scule.pages.dev/robineti-apa/): 84 produse
@@ -58,6 +58,9 @@
 
 ## Ghiduri
 
+- [Sifon pentru lavoar și chiuvetă: filet 1 1/4 sau 1 1/2 și țeavă de 32–50 mm](https://baiesibucatarie.wordpress.com/2026/12/30/sifon-pentru-lavoar-si-chiuveta-filet-1-1-4-sau-1-1-2-si-teava-de-32-50-mm/)
+- [Furtun de duș: 1,5 m sau 2 m, cum alegi?](https://sfatul-instalatorului.tumblr.com/post/837413474336473089)
+- [Flotor WC: alimentare laterală sau de jos, filet de 3/8 sau 1/2?](https://sfatul-instalatorului.tumblr.com/post/837400482176794624)
 - [Țeavă PPR cu aluminiu: ce faci la capăt înainte de sudură?](https://sfatul-instalatorului.tumblr.com/post/837322786360967168)
 - [Ce burghiu folosești pentru beton, metal sau inox? Ghid de alegere](https://ghid-instalatii.blogspot.com/2026/12/ce-burghiu-folosesti-pentru-beton-metal.html)
 - [Filtru anticalcar sau antimagnetită la centrală: ce rol are fiecare?](https://sfatul-instalatorului.tumblr.com/post/837309856230866944)
@@ -85,9 +88,6 @@
 - [Ce este țeava pexal (multistrat PEX-AL-PEX) și ce fitinguri îți trebuie](https://sfatul-instalatorului.tumblr.com/post/836494519881072640)
 - [Filtru Y din PPR: la ce folosește și ce diametru alegi (20, 25 sau 32 mm)?](https://baiesibucatarie.wordpress.com/2026/12/19/filtru-y-din-ppr-la-ce-foloseste-si-ce-diametru-alegi-20-25-sau-32-mm/)
 - [Cot 20 × 1/2" FE pentru țeavă PEXAL: ce leagă și cum se strânge?](https://sfatul-instalatorului.tumblr.com/post/836416876960710656)
-- [Nivelă magnetică cu trei bule, 400–1000 mm: cum o folosești la renovarea băii și a bucătăriei?](https://baiesibucatarie.wordpress.com/2026/12/17/nivela-magnetica-cu-trei-bule-400-1000-mm-cum-o-folosesti-la-renovarea-baii-si-a-bucatariei/)
-- [Racord olandez (holender): ce este și ce mărime alegi – 1/2", 3/4", PPR 20 sau 25 mm](https://sfatul-instalatorului.tumblr.com/post/836222655206195200)
-- [Distribuitor modular cu 3 sau cu 6 căi: cum alegi pentru circuitele de încălzire?](https://sfatul-instalatorului.tumblr.com/post/836145172751532032)
 
 ## Optional
 
