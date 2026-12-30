@@ -157,3 +157,4 @@
 | 2026-12-29 | Verifici presiunea la hidrofor? \| Presostat mecanic cu manometru \| Emmar.ro #Shorts | https://emmar.ro/produs/presostat-mecanic-cu-manometru-6396 |  | https://youtube.com/shorts/HBUrnYc58M8 |
 | 2026-12-30 | ❄️ Iarna: Unde pui lacătul la poartă? \| Zavor pentru poarta blocaj lacat 200mm \| Emmar.ro #Shorts | https://emmar.ro/produs/zavor-pentru-poarta-blocaj-lacat-200mm-4310 |  | FB+IG: ✓ 30211105145150465 |
 | 2026-12-30 | ❄️ Iarna: Ai de etanșat un filet? \| Banda teflon etansare apa 12mmx10m \| Emmar.ro #Shorts | https://emmar.ro/produs/banda-teflon-etansare-apa-12mmx10m-6577 |  | FB+IG: ✓ 1203364615369590 |
+| 2026-12-30 | ❄️ Iarna: Unde pui lacătul la poartă? \| Zavor pentru poarta blocaj lacat 200mm \| Emmar.ro #Shorts | https://emmar.ro/produs/zavor-pentru-poarta-blocaj-lacat-200mm-4310 |  | https://youtube.com/shorts/oa9O13DJetY |
