@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-30 10:35",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 267,
+  "rapor": "Düzeltme tamam, ISO diş çaplarını da web tablolarından doğruladım. Şimdi kısa raporu veriyorum.\n\n✅ Editörün Emmar WordPress (lavabo/evye sifonu) yazısındaki notu düzeltildi; yazı onay klasöründe, aynı dosya adıyla.\n\n• Sorun: \"Unde găsești\" paragrafı bütün ürünleri \"Sifoane și rigole\" kategorisinde gösteriyordu.\n• Düzeltme: U borulu sifon ve 3 1/2 x 1 1/2 ventil artık \"Accesorii și piese pentru instalații sanitare\" kategorisinde. Esnek sifonlar, ventilli setler ve hazneli sifon \"Sifoane și rigole\"de kaldı.\n• Rehber bağlantısının cümlesi, yalnız o kategoriyi kapsayacak şekilde daraltıldı.\n• Yazıdaki iki diş çapı (41,91 ve 47,80 mm) ikincil kaynak tablolarıyla uyuşuyor; ISO standardının kendi metnine bakmadım.\n• Fiyat ve mağaza linki yok. Diğer dosyalara (Tumblr yazısı dahil) dokunmadım; yalnız bu yazının taslak notuna doğrulama bilgisini ekledim.\n\nKaynaklar:\nhttps://www.pressol.com/informationen/spezifikationsdokumente-gewinde/zylindrisches-whitworth-rohrgewinde-nach-diniso-228/?lang=en\nhttps://engineeringtoolbox.com/iso-228-pipe-threads-d_2037.html",
+  "onaylar": [],
+  "eylemler": [
+    "Emmar · Tumblr · Duş hortumu 1,5 m mi 2 m mi → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/837413474336473089 · Telegram'a duyuruldu https://t.me/emmar_ro/55",
+    "Emmar · WordPress · Lavabo/evye sifonu nasıl seçilir → WordPress.com (emmar): yayınlandı https://baiesibucatarie.wordpress.com/2026/12/30/sifon-pentru-lavoar-si-chiuveta-filet-1-1-4-sau-1-1-2-si-teava-de-32-50-mm/ · Telegram'a duyuruldu https://t.me/emmar_ro/56"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: emmar-wordpress-sifon-chiuveta.json: aynı konu bu markada zaten yayında (https://baiesibucatarie.wordpress.com/2026/12/11/sifon-de-pardoseala-cu-iesire-laterala-sau-verticala-cum-alegi/); tekrar yazı SEO'ya zarar verir",
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
