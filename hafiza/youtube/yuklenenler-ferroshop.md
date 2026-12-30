@@ -113,3 +113,4 @@
 | 2026-12-30 | 🎆 De Revelion: Cadouri pentru prieteni cu zodii diferite? \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/cana-din-ceramica-mata-cu-semne-zodiacale-350-ml-95-cm-modele-asortate-pachet-12-bucati |  | FB+IG: ✓ 1503739548535696 |
 | 2026-12-30 | 🎆 De Revelion: Cu ce legi baloanele de Revelion? \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/panglica-pentru-baloane-si-cadouri-verde-lime-5-mm-91-m-pachet-6-role |  | FB+IG: ✓ 1007692718800999 |
 | 2026-12-30 | 🎆 De Revelion: Cadouri pentru prieteni cu zodii diferite? \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/cana-din-ceramica-mata-cu-semne-zodiacale-350-ml-95-cm-modele-asortate-pachet-12-bucati |  | https://youtube.com/shorts/e6qSMPxuiOg |
+| 2026-12-30 | 🎆 De Revelion: Cu ce legi baloanele de Revelion? \| FerroShop.ro #Shorts | https://ferroshop.ro/urun/panglica-pentru-baloane-si-cadouri-verde-lime-5-mm-91-m-pachet-6-role |  | https://youtube.com/shorts/br5dFEyChE4 |
