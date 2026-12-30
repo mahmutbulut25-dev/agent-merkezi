@@ -238,3 +238,4 @@
 | 2026-12-30 | ferroshop | ferroshop:https://ferroshop.ro/urun/panglica-pentru-baloane-si-cadouri-verde-lime-5-mm-91-m-pachet-6-role:2026-12-30 | ✓ 1007692718800999 | ✓ 18137013754879061 |
 | 2026-12-30 | emmar | emmar:https://emmar.ro/produs/zavor-pentru-poarta-blocaj-lacat-200mm-4310:2026-12-30 | ✓ 30211105145150465 | ✓ 18030736994935847 |
 | 2026-12-30 | emmar | emmar:https://emmar.ro/produs/banda-teflon-etansare-apa-12mmx10m-6577:2026-12-30 | ✓ 1203364615369590 | ✓ 18217530127370274 |
+| 2026-12-30 | ambalajshop | https://youtube.com/shorts/eblexf7cPMA | ✓ 29790372200591123 | ✓ 17943379536128543 |
