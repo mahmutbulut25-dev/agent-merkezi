@@ -234,3 +234,5 @@
 | 2026-12-29 | ferroshop | ferroshop:https://ferroshop.ro/urun/balon-folie-cifra-3-auriu-70-cm-pachet-12-bucati:2026-12-29 | ✓ 1218902267376960 | ✓ 18131101438924618 |
 | 2026-12-29 | ambalajshop | https://youtube.com/shorts/mJHmu55U8OU | ✓ 1226253346422479 | ✓ 18241864735322318 |
 | 2026-12-29 | ambalajshop | https://youtube.com/shorts/k4EZtYzAIFc | ✓ 1827372021827488 | ✓ 17980161072186699 |
+| 2026-12-30 | ferroshop | ferroshop:https://ferroshop.ro/urun/cana-din-ceramica-mata-cu-semne-zodiacale-350-ml-95-cm-modele-asortate-pachet-12-bucati:2026-12-30 | ✓ 1503739548535696 | ✓ 17986167429144921 |
+| 2026-12-30 | ferroshop | ferroshop:https://ferroshop.ro/urun/panglica-pentru-baloane-si-cadouri-verde-lime-5-mm-91-m-pachet-6-role:2026-12-30 | ✓ 1007692718800999 | ✓ 18137013754879061 |
