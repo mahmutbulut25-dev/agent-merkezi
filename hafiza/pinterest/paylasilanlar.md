@@ -252,3 +252,4 @@ Henüz pinlenmemiş yayımlanmış yazılar: Tumblr lavete pe culori (8375020697
 Tumblr sandviș triunghiular (837230324017774592), WP caserole negre (27.12, CASEROLE), Blogger termosigilarea (27.12, CASEROLE), Tumblr boluri înghețată (837064180986150912), WP FIFO depozit (26.12), WP cafenea (28.12), WP prosoape (29.12), Blogger ciorbă bol (24.12),
 Tumblr cutii noodle (836867866056916992), WP simboluri ambalaje (24.12), Tumblr pungi cu fereastră pâine (836766239965773824), Tumblr sos CUPS (836596221802168320).
 Kalan pastane ürünü: dantela dreptunghiulară Ubqlv. 1–7.01 CASEROLE haftası: önce WP caserole negre + Blogger termosigilarea (ana rehber 21.12'de pinli); kalan bol supă ürünleri URntW, rUMA3 (kendi görselleri 2026/09/... 1600×1600 kare).
+| 2026-12-31 | 🎬 🎆 De Revelion: Cum prezinți macarons la pachet? AmbalajShop.ro | https://ambalajshop.ro/urun/cutii-macarons-negre-100-buc-hQ5eE | Shorts videosu (video pin, AI etiketli) | Cofetării și patiserii |
