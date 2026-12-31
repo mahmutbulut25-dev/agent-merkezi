@@ -157,3 +157,19 @@ ferroshop.ro 11 kelime, trafik ~4, bağlantı yok (yeni site).
 - Backlink: bize 125 alan, yeni/kayıp değişmedi (5 / 0). e-ambalaj 396 (-1; yeni 17 / kayıp 36, yeni giren yok). profipacking 525 (+3 / 25.12'ye göre; yeni giren dr70-outreach.shop spam).
 - Blok 10 (2 tekrarı, 24.12 → 28.12 verisi): rakip organik sıralar sabit. Dikkat çeken: profipacking BLOG yazısı "foita de aur comestibila" 101 → 245 trafik (sitenin 3. sayfası) — rehber/blog içeriği bu pazarda hızla trafik alıyor.
   e-ambalaj ürün sayfalarından kategori/etiket sayfalarına geçiyor (caserola tort, bol cu capac, pahare carton, tavite carton). Ayrıntı 2026-12-29/blok10-*.
+
+### 31.12.2026 (Semrush; Position Tracking canlı 29.12 → 31.12; 30.12 çalışmadı)
+- Hedef kelimeler — biz | e-ambalaj (PT 29→31): ambalaj 22→23 | 1 · cutii pizza 47→48 | 25→19 · cutii tort 44 | 26 · cutie tort 39→41 | 33→35 · cutii pentru tort 45 | 26 ·
+  pungi hartie yok | 24→7 (!) · pungi de hartie yok | 1 · caserole unica folosinta yok | 1 · tavite cozonac yok | yok (profipacking 11→9) · bete frigarui yok | 21→22 · boluri supa yok | 4→1 ·
+  platou cu capac yok | 2 · pahare bere yok | yok · ambalaje cofetarie 56→55 | 1 · caserole plastic 44→45 | 23→37 (!) · sosiere 52→54 | 2→1 · cutii burger 39 | 2.
+- Bizde: düşen cutii popcorn 29→36, cutii cozonac 33→36, cutie tort 39→41, discuri tort 50→52, caserole termosudabile 49→52, sosiere 52→54; tacamuri unica folosinta 38→ilk 100 dışı. Yükselen: caserole aluminiu 46→42.
+- Rakip hareketleri: e-ambalaj pungi hartie 24→7 (1,6K/ay), cutii pizza 25→19, boluri supa 4→1, ambalaje din carton 27→20, discuri tort yeniden 18., ama caserole plastic 23→37 (1,9K/ay);
+  profipacking cutii pentru cozonac 1→8, caserole termosudabile 9→3, folie aluminiu 34→kayıp; evamar caserole pentru prajituri 11→1, sosiere 16→11, pahare limonada yeni 13.; sanito caserole plastic yeni 29.;
+  snick cutii pentru tort 23→14, punga hartie cu fereastra 19→8, cutii de pizza 6→2, caserole plastic unica folosinta 5→11.
+- Görünürlük (PT 31.12): biz %0,42 (-0,03), e-ambalaj %22,68 (+0,54), evamar %16,33 (+0,97), profipacking %13,59 (-0,69), snick %7,37 (+1,26), sanito %1,64 (+0,03).
+- Organic (veri 30.12): biz 165 kelime (28.12: 157) / 46 trafik; 11 değişim, hepsi yeni giriş: sosiere 33., dispenser servetele 40. (390/ay), doner box 42. (260/ay), ambalajeonline 14., folie stretch alimentara 3 URL; cutii macarons 37→35.
+  e-ambalaj 1,3K / 7,5K (7,6K'dan düştü), 56 değişim: pungi de cadou 2. yeni (+62 trafik), doner box yeni (+34), cutie pentru dulciuri 4.; bete frigarui -61 trafik (15→19), cutii macarons ve hartie impachetat ürün sayfaları kayıp.
+- Backlink: bize 126 alan (+1; yeni giren seo-packages.shop nofollow spam), kayıp yok. evamar yeni 19 / kayıp 20 (yeni giren stackcrawler.com AS 24 nf). sanito yeni 24 / kayıp 221 (yeni giren klintensiv.ro AS 30, retetedesanatate.ro; depozitalimente.ro sanito'dan bağlantıyı kesti, bize hâlâ bağlı).
+- Blok 10 bulgusu: evamar.ro Shopify'a TAŞINIYOR (/categorie/ → /collections/, /produs/ → /products/, blog → /blogs/ambalaje/); eski URL'ler "kayıp", yenileri "yeni" görünüyor → önümüzdeki haftalarda evamar sıralarında dalgalanma beklenir.
+  29–30.12'de sosiere, dispenser servetele, cutii/cutie pentru dulciuri, cutii macarons, caserole compartimentate kelimelerinde bütün rakiplerde aynı anda yeni/kayıp var → Google SERP'i yeniden karıyor; biz sosiere ve dispenser servetele'ye kategori sayfasıyla girdik. Ayrıntı 2026-12-31/blok10-*.
+

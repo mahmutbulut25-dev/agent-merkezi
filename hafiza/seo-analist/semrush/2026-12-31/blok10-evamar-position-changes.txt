@@ -1,0 +1,26 @@
+# evamar.ro — Organic Position Changes 29–30.12.2026 (Semrush RO masaüstü). Toplam 22 satır (tamamı): yükselen 2, düşen 4, SERP 1.
+# Not: "Previous" sütunu new/lost satırlarında konumu gösterir; boş hücreler okunamadı.
+# Sayfa değişimleri (28 gün): /categorie/pahare-plastic/ 1,3K (+326) · /categorie/pahare/ 143 (-291) · blog simbolurile-de-pe-ambalaje 45 (-120) · /categorie/caserole/ 352 (-84) · /products/pahare-de-unica-folosinta-din-carton-personalizate 79 (+79)
+kelime ¦ niyet ¦ önceki ¦ şimdiki ¦ fark ¦ trafik farkı ¦ trafik % ¦ SERP ¦ hacim ¦ KD ¦ CPC ¦ URL ¦ güncel
+simbol reciclare pet ¦ I ¦ lost ¦ -46 ¦ 0.01 ¦ 590 ¦ 8 ¦ 0 ¦ evamar.ro/simbolurile-de-pe-ambalaje-elemente-ce-sintetizeaza-cele-mai-importante-detalii-ce-trebuie-stiute/ ¦ 2 days
+cutii macarons ¦ I ¦ 3 ¦ new ¦ +18 ¦ 0.50 ¦ 260 ¦ 8 ¦ 0.38 ¦ evamar.ro/produs/cutii-cu-fereastra-macarons-albe-din-carton/ ¦ 1 day
+cutii pentru prajituri ¦ n/a ¦ lost ¦ -12 ¦ 0.01 ¦ 590 ¦ 24 ¦ 0.22 ¦ evamar.ro/produs/cutii-prajituri-cu-fereastra-flori-roz-din-carton/ ¦ 2 days
+cutii pentru prajituri ¦ n/a ¦ lost ¦ -12 ¦ 0.01 ¦ 590 ¦ 24 ¦ 0.22 ¦ evamar.ro/produs/cutii-prajituri-albe-cu-fereastra-din-carton/ ¦ 2 days
+dispenser servetele ¦ I ¦ 22 ¦ 14 ¦ ↑ 8 ¦ +1 ¦ 0.02 ¦ +1 ¦ 390 ¦ 15 ¦ 0.43 ¦ evamar.ro/categorie/evamar-clean/dispensere/dispensere-servetele/ ¦ 1 day
+simbol reciclare pet ¦ I ¦ 17 ¦ lost ¦ -1 ¦ 0.01 ¦ 590 ¦ 8 ¦ 0 ¦ evamar.ro/simbolurile-de-pe-ambalaje-elemente-ce-sintetizeaza-cele-mai-importante-detalii-ce-trebuie-stiute/ ¦ 2 days
+folie stretch alimentara ¦ I T ¦ 27 ¦ new ¦ 0 ¦ 0.01 ¦ 50 ¦ 6 ¦ 0.88 ¦ evamar.ro/collections/folii-alimentare ¦ 1 day
+caserole compartimentate ¦ I ¦ 23 ¦ lost ¦ 0 ¦ 0.01 ¦ 320 ¦ 14 ¦ 0.15 ¦ evamar.ro/categorie/caserole/ ¦ 2 days
+caserole compartimentate ¦ I ¦ 19 ¦ new ¦ 0 ¦ 0.01 ¦ 320 ¦ 14 ¦ 0.19 ¦ evamar.ro/collections/caserole ¦ 1 day
+sosiere ¦ I ¦ 15 ¦ new ¦ 0 ¦ 0.01 ¦ 210 ¦ 10 ¦ 0.52 ¦ evamar.ro/categorie/sosiere/ ¦ 2 days
+pahare plastic desert ¦ I ¦ 17 ¦ lost ¦ 0 ¦ 0.01 ¦ 40 ¦ 4 ¦ 0.25 ¦ evamar.ro/produs/cupe-desert-cu-capac-transparent-din-plastic/ ¦ 2 days
+pahare plastic desert ¦ I ¦ 36 ¦ lost ¦ 0 ¦ 0.01 ¦ 40 ¦ 4 ¦ 0.25 ¦ evamar.ro/categorie/pahare-plastic/ ¦ 2 days
+pahare plastic desert ¦ I ¦ 20 ¦ new ¦ 0 ¦ 0.01 ¦ 30 ¦ 3 ¦ 0.25 ¦ evamar.ro/collections/pahare ¦ 1 day
+saci menajeri ¦ I ¦ 29 ¦ new ¦ 0 ¦ 0.01 ¦ 480 ¦ 13 ¦ 0.36 ¦ evamar.ro/collections/saci-menajeri ¦ 2 days
+cutii pentru dulciuri ¦ I ¦ 18 ¦ new ¦ 0 ¦ 0.01 ¦ 210 ¦ 9 ¦ 0.12 ¦ evamar.ro/collections/cutii-prajituri ¦ 2 days
+parfum de camera profesional ¦ I T ¦ 43 ¦ lost ¦ 0 ¦ 0.01 ¦ 90 ¦ 10 ¦ 0.4 ¦ evamar.ro/categorie/odorizant-camera/ ¦ 2 days
+cif baie ¦ I ¦ 21 ¦ new ¦ 0 ¦ 0.01 ¦ 260 ¦ 9 ¦ 0.2 ¦ evamar.ro/products/spray-curatare-baie-cif-professional-anticalcar-750ml-... ¦ 1 day
+cutie pentru dulciuri ¦ I ¦ 32 ¦ lost ¦ 0 ¦ 0.01 ¦ 210 ¦ 6 ¦ 0.17 ¦ evamar.ro/categorie/cutii-prajituri/ ¦ 2 days
+cutie pentru dulciuri ¦ I T ¦ 23 ¦ new ¦ 0 ¦ 0.01 ¦ 210 ¦ 7 ¦ 0.12 ¦ evamar.ro/collections/cutii-prajituri ¦ 2 days
+cutii macarons ¦ I ¦ 16 ¦ lost ¦ 0 ¦ 0.01 ¦ 260 ¦ 5 ¦ 0.47 ¦ evamar.ro/produs/cutii-cu-fereastra-macarons-aurii-din-carton/ ¦ 2 days
+simbol reciclare pet ¦ I ¦ 18 ¦ new ¦ 0 ¦ 0.01 ¦ 590 ¦ 10 ¦ 0 ¦ evamar.ro/blogs/ambalaje/simbolurile-de-pe-ambalaje-elemente-ce-sintetizeaza-cele-mai-importante-detalii-ce-trebuie-stiute ¦ 1 day
+tipuri de deseuri ¦ I ¦ 46 ¦ lost ¦ 0 ¦ 0.01 ¦ 110 ¦ 7 ¦ 0 ¦ evamar.ro/deseuri-biodegradabile-definitie-exemple-metode-de-colectare-si-reciclare-pentru-un-viitor-sustenabil/ ¦ 2 days
