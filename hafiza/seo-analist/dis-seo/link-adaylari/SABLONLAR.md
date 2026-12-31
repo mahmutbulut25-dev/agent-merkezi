@@ -240,3 +240,20 @@ anunturilocale.ro, firmepedia.ro, deschis.ro (→ 1) firma rehberi); cuponaut.ro
   openpr.de: aynı metnin Almanca çevirisi, ≤3 link; yılda 2 ücretsiz hak.
 - İş ilanı siteleri (cariere.ro, mynextjob.ro): firma profili = §1 uzun açıklama + site. İlan SADECE gerçek, açık bir pozisyon varsa verilir (pozisyon bilgisi
   depoda yok → DOĞRULANAMADI, ilan VERİLMEZ). Sahte/yer tutucu ilan YASAK. Ücretli paket (HotNews vb.) ALINMAZ.
+
+## 21) AB B2B eşleştirme profili (b2match), EN gıda haber sitesi (perishablenews), RO bülten platformları, Telegram kanalı, Dribbble — eklendi 31.12.2026
+Kullanan: perishablenews.com (→ §20 openPR iskeleti, SADECE gerçek haber); altexsoft.com, api2cart.com (→ §20 EN misafir yazı + bio);
+comunicatpresa.ro, ecomunicate.ro, comunicatedeafaceri.ro, infooradea.ro (→ §6 RO bülten, SADECE gerçek haber); oradea-online.ro, pitesti.net, businessarges.ro
+(→ §1 firma rehberi; telefon zorunluysa ATLA); journaldespalaces.com (→ §3 EN); vendingmarketwatch, catererlicensee, sendpulse (sadece e-posta → GÖNDERİLMEZ).
+- b2match kuruluş/katılımcı profili (EN):
+  Organization name: AmbalajShop.ro (NOVAPAK AMBALAJE S.R.L.) — Country: Romania — Website: https://ambalajshop.ro — Type: Company (SME), Distributor / online retailer (Manufacturer SEÇİLMEZ)
+  Description (EN): AmbalajShop.ro is an online shop for disposable food-service packaging in Romania: pizza and burger boxes, paper coffee cups, plastic,
+  cardboard and aluminium containers, wooden cutlery, packaging for pastry shops, paper bags and custom-printed packaging. We serve pizzerias, fast-food
+  outlets, restaurants, cafés, pastry shops and caterers, with delivery across Romania. Operated by NOVAPAK AMBALAJE S.R.L., Voluntari, Ilfov.
+  TR: AmbalajShop.ro, Romanya'da tek kullanımlık gıda servisi ambalajı satan online mağazadır: pizza ve burger kutuları, karton kahve bardakları, plastik/karton/
+  alüminyum kaplar, ahşap çatal-bıçak, pastane ambalajları, kâğıt poşetler ve baskılı ambalajlar. Pizzacı, fast-food, restoran, kafe, pastane ve catering
+  firmalarına tüm Romanya'ya teslimatla hizmet veririz. NOVAPAK AMBALAJE S.R.L. tarafından işletilir, Voluntari, Ilfov.
+  Looking for (EN): Contacts with food-service businesses and packaging suppliers interested in the Romanian market. — TR: Romanya pazarıyla ilgilenen gıda servisi
+  işletmeleri ve ambalaj tedarikçileriyle temas. (Görüşme talebi GÖNDERİLMEZ — gerçek kişilerle temas yok; sadece profil.)
+- Telegram herkese açık kanal: ad "AmbalajShop.ro"; açıklama = §5 bio (RO, ≤160) ; gönderiler = blog-yazari rehberlerinin kısa özeti + link. DM, grup daveti, yorum YOK.
+- Dribbble: ad AmbalajShop.ro; bio = §5; Portfolio URL https://ambalajshop.ro; yükleme = sadece BOŞ ambalaj fotoğrafları, başka firma logosu YOK, baskı alanı boş/"LOGO".
