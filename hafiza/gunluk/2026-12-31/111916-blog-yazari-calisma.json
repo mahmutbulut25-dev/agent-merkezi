@@ -1,0 +1,22 @@
+{
+  "zaman": "2026-12-31 11:19",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 185,
+  "rapor": "Reddedilen FerroShop Tumblr taslağını yeni bir konuyla değiştirdim ve onaya yeniden hazırladım.\n\n- Eski konu (Happy Birthday hediye poşeti boyu) yayındaki poşet ölçü yazısını tekrarlıyordu, çıkardım.\n- Yeni konu: çekince fiyonk olan hediye şeridi. 3×120 cm (kırmızı, pembe, beyaz) ve 4,5×150 cm (mavi), 20'li set.\n- Romence başlık: \"Fundă cu tragere pentru cadouri: cum o faci și ce lățime alegi?\" (Çekmeli hediye fiyongu nasıl yapılır, hangi en seçilir?)\n- İçerik: renk ve ölçü tablosu, 4 adımlı kullanım, renk önerisi, kaç fiyonk yeter. Fiyat ve mağaza linki yok, FerroShop.ro düz metin.\n- Hangi ölçünün hangi kutuya uyduğu benim yaklaşık önerim, yazıda da böyle belirtildi.\n- Yazı kaydını da yeni konuya göre güncelledim. Diğer taslağa dokunmadım.",
+  "onaylar": [],
+  "eylemler": [
+    "FerroShop · Blogger · Evde doğum günü tatlı masası: dantel altlık, katlı stand, süsler → Blogger (ferroshop): yayınlandı https://ideidecadouri-ro.blogspot.com/2026/12/masa-dulce-acasa-ce-dantele-etajera-si.html · Telegram'a duyuruldu https://t.me/ferroshop_ro/65"
+  ],
+  "tetiklenen": [],
+  "hatalar": [
+    "ferroshop-tumblr-punga-happy-birthday.json: blog yazısı çok kısa (295 kelime; en az 300 kelime)"
+  ],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: ferroshop-tumblr-punga-happy-birthday.json: aynı konu bu markada zaten yayında (https://ideidecadouri-ro.blogspot.com/2026/11/ce-marime-de-punga-cadou-alegi-ghid-de.html); tekrar yazı SEO'ya zarar verir"
+  ],
+  "gorsel": []
+}
