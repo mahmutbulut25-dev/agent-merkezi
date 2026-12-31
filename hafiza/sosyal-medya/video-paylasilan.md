@@ -244,3 +244,4 @@
 | 2026-12-31 | emmar | emmar:https://emmar.ro/produs/rama-wc-olympia-alb-5235:2026-12-31 | ✓ 1505600254880020 | ✓ 18147407044613832 |
 | 2026-12-31 | ferroshop | ferroshop:https://ferroshop.ro/urun/balon-folie-cifra-4-auriu-70-cm-pachet-12-bucati:2026-12-31 | ✓ 2220937961828659 | ✓ 18162187597556894 |
 | 2026-12-31 | ferroshop | ferroshop:https://ferroshop.ro/urun/punga-cadou-mica-happy-birthday-cu-baloane-pastel-23-18-10-cm-4-modele-asortate-pachet-12-bucati:2026-12-31 | ✓ 2250002172302179 | ✓ 18224147092348355 |
+| 2026-12-31 | ambalajshop | https://youtube.com/shorts/Kkes_YdLbBE | ✓ 2059347848062597 | ✓ 17877938487643854 |
