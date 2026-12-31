@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-31 19:31",
+  "agent": "site-sagligi",
+  "tur": "calisma",
+  "gorev": "gunluk-kontrol",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 10,
+  "rapor": "✅ Bütün siteler sağlıklı (31.12 19:30): ambalajshop, emmar ve ferroshop ayakta, en düşük SSL süresi 67 gün.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
