@@ -199,3 +199,4 @@ Günde 1 Short. Yazılarda fiyat ve doğrulanamayan iddia yok.
 | 2026-12-30 | 🎆 De Revelion: Cum oferi frumos macarons la pachet? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutii-macarons-aurii-10-buc-B60Z6 |  | https://youtube.com/shorts/eblexf7cPMA |
 | 2026-12-30 | 🎆 De Revelion: Ce tavă folosești pentru mâncarea la pachet? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/forma-de-copt-din-aluminiu-model-711-pentru-productie-horeca-V4vP2 |  | https://youtube.com/shorts/eHcal1Cx1Vw |
 | 2026-12-31 | 🎆 De Revelion: Cum prezinți macarons la pachet? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/cutii-macarons-negre-100-buc-hQ5eE |  | https://youtube.com/shorts/Kkes_YdLbBE |
+| 2026-12-31 | 🎆 De Revelion: Pregătești chec sau cozonac pentru clienți? \| AmbalajShop.ro #Shorts | https://ambalajshop.ro/urun/forma-de-copt-din-aluminiu-r42g-pentru-produse-de-patiserie-XbaqX |  | https://youtube.com/shorts/lkA8bjPckZo |
