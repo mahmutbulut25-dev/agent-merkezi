@@ -5,7 +5,7 @@
 ## Categorii
 
 - [Feronerie](https://ghid-instalatii-scule.pages.dev/feronerie/): 372 produse
-- [Accesorii instalatii termice](https://ghid-instalatii-scule.pages.dev/accesorii-instalatii-termice/): 229 produse
+- [Accesorii instalatii termice](https://ghid-instalatii-scule.pages.dev/accesorii-instalatii-termice/): 228 produse
 - [Unelte zidarie si zugravit](https://ghid-instalatii-scule.pages.dev/unelte-zidarie-si-zugravit/): 139 produse
 - [Sisteme fixare](https://ghid-instalatii-scule.pages.dev/sisteme-fixare/): 131 produse
 - [Baterii sanitare](https://ghid-instalatii-scule.pages.dev/baterii-sanitare/): 129 produse
@@ -58,6 +58,9 @@
 
 ## Ghiduri
 
+- [Țeavă de apă înghețată: cum o dezgheți fără să o spargi?](https://sfatul-instalatorului.tumblr.com/post/837504030580293632)
+- [Țeavă de oțel spartă sau fisurată: cum o repari fără filetare și fără sudură?](https://ghid-instalatii.blogspot.com/2026/12/teava-de-otel-sparta-sau-fisurata-cum-o.html)
+- [Furtun alimentare mașină de spălat 3/4: ce lungime iei și cum eviți scurgerile la racord?](https://sfatul-instalatorului.tumblr.com/post/837491044455251968)
 - [Sifon pentru lavoar și chiuvetă: filet 1 1/4 sau 1 1/2 și țeavă de 32–50 mm](https://baiesibucatarie.wordpress.com/2026/12/30/sifon-pentru-lavoar-si-chiuveta-filet-1-1-4-sau-1-1-2-si-teava-de-32-50-mm/)
 - [Furtun de duș: 1,5 m sau 2 m, cum alegi?](https://sfatul-instalatorului.tumblr.com/post/837413474336473089)
 - [Flotor WC: alimentare laterală sau de jos, filet de 3/8 sau 1/2?](https://sfatul-instalatorului.tumblr.com/post/837400482176794624)
@@ -85,9 +88,6 @@
 - [Perlator de baterie: simplu sau reglabil jet/duș?](https://sfatul-instalatorului.tumblr.com/post/836688680854994944)
 - [Robinet de calorifer tur și retur: care e diferența și când alegi set termostatic?](https://sfatul-instalatorului.tumblr.com/post/836675714250096641)
 - [Distribuitor pexal de 16 mm: câte căi alegi, roșu sau albastru, 3/4" sau 1"?](https://sfatul-instalatorului.tumblr.com/post/836585116659761152)
-- [Ce este țeava pexal (multistrat PEX-AL-PEX) și ce fitinguri îți trebuie](https://sfatul-instalatorului.tumblr.com/post/836494519881072640)
-- [Filtru Y din PPR: la ce folosește și ce diametru alegi (20, 25 sau 32 mm)?](https://baiesibucatarie.wordpress.com/2026/12/19/filtru-y-din-ppr-la-ce-foloseste-si-ce-diametru-alegi-20-25-sau-32-mm/)
-- [Cot 20 × 1/2" FE pentru țeavă PEXAL: ce leagă și cum se strânge?](https://sfatul-instalatorului.tumblr.com/post/836416876960710656)
 
 ## Optional
 
