@@ -10608,5 +10608,16 @@
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
+},
+"petrecere curcubeu": {
+"kelime": "petrecere curcubeu",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
 }
 }

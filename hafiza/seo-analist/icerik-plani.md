@@ -177,7 +177,18 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - SSS önerileri: Ce țeavă PPR se folosește la apă caldă? / Țeava PPR cu aluminiu trebuie frezată? / Pot folosi țeavă PPR la calorifere? / Ce diferență este între PPR cu fibră și PPR cu aluminiu? / Ce diametru de țeavă PPR folosesc în apartament? (cevap genel: 20 mm dağıtım, 25 mm ana hat — üretici kaynağıyla teyit edilmezse bu soruyu ÇIKAR)
 - Yayın yeri: dış blog ghid-instalatii.blogspot.com (emmar.ro/blog kurulana kadar). robinet de colț (baiesibucatarie.wordpress.com) yazısıyla seri.
 
-## [ ] Cutii de popcorn din carton: mică, medie sau mare? Câte îți trebuie la un eveniment — ambalajshop — 2026-12-30
+## [ ] Suport pentru pahare la pachet: 2 sau 4 locuri, carton kraft sau cofraj? — ambalajshop — 2026-12-31 (PAHARE haftası 8–14.01 destek yazısı; ambalaj-101 #71)
+- Ana kelime / yan kelimeler: suport pahare (1.600/ay, Semrush; ilk 100'de ne biz ne takip edilen rakipler var), suport pahare carton, suport pahare cafea. ⚠️ Niyet karışık: aramada bardak altlığı (Action, eMAG) da çıkıyor → hacmin tamamını hedef sayma; başlıkta "la pachet" geçsin.
+- Okuyucu: kafe, fırın, benzinlik, ofise teslimat yapan restoran; kaç gözlü taşıyıcı, kaç kutu.
+- İlk 2 cümle: "Pentru comenzi de două băuturi alegi suportul cu 2 locuri, iar pentru birouri și grupuri pe cel cu 4 locuri, pe care îl poți folosi și pentru 3 pahare, dacă echilibrezi greutatea. Comanzi după numărul de comenzi cu mai multe băuturi, nu după numărul total de pahare." (TR: İki içecekte 2 gözlü, ofis ve gruplarda 4 gözlü; adet, çok içecekli sipariş sayısına göre hesaplanır.)
+- İskelet: H2 Răspunsul scurt · H2 Tabel: carton kraft / cofraj, 2 / 4 locuri, bucăți în pachet · H2 Câte suporturi pe lună (örnek hesap) · H2 Cum așezi paharele ca să nu se verse · H2 Cum verifici dacă paharul tău se potrivește · H2 Întrebări frecvente
+- Doğrulanmış bilgiler (katalog 31.12; dış blogda fiyat ve mağaza linki YOK): carton kraft 2 locuri 100 buc; 4 locuri 100 buc · cofraj 2 pahare 240 buc; 4 pahare 260 buc. Hangi bardak çapına/oz'a uyduğu katalogda YOK → "probează cu paharul tău plin" de, oz iddiası yazma.
+- İç bağ: WP "Ce ambalaje îți trebuie pentru o cafenea" (28.12), Tumblr "Ce capac se potrivește pe paharul de carton?" (post/834241472984449024); sonda düz metin ambalajshop.ro.
+- SSS: Pot pune 3 pahare într-un suport de 4? · Carton sau cofraj? · Câte suporturi pentru 40 de comenzi pe zi? · Merge și pentru pahare reci?
+- Yayın yeri: Blogger (ghidulambalajelor.blogspot.com).
+- Geçen haftanın dersi: adet hesabı veren tablo ilk ekranda olsun.
+
+## [x yayında 30.12 Blogger: https://ghidulambalajelor.blogspot.com/2026/12/cate-cutii-de-popcorn-comanzi-pentru-un.html] Cutii de popcorn din carton: mică, medie sau mare? Câte îți trebuie la un eveniment — ambalajshop — 2026-12-30
 - Ana kelime / yan kelimeler: cutii popcorn (140/ay; biz 29., e-ambalaj 2., evamar 10. — Semrush PT 29.12), cutie popcorn, cutii popcorn carton
 - Okuyucu: sinema/oyun salonu köşesi, okul ve kurum etkinliği, parti organizatörü, sokak satıcısı; hangi boy, kaç kutu.
 - İlk 2 cümle: "Pentru o porție de copil alegi cutia mică, de 57 × 78 × 167 mm, pentru un adult cea medie, de 78 × 100 × 190 mm, iar cutia mare, de 110 × 130 × 205 mm, este bună de împărțit. Socotește o cutie de persoană și încă 10% rezervă." (TR: Çocuğa küçük, yetişkine orta, paylaşmaya büyük boy; kişi başı bir kutu + %10 yedek.)

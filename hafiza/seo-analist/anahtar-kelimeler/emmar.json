@@ -5166,8 +5166,8 @@
 "sifon pardoseala": {
 "kelime": "sifon pardoseala",
 "ilk": "2026-12-13",
-"son": "2026-12-13",
-"gorulme": 1,
+"son": "2026-12-31",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -5408,8 +5408,8 @@
 "cel mai bun sifon de pardoseala": {
 "kelime": "cel mai bun sifon de pardoseala",
 "ilk": "2026-12-13",
-"son": "2026-12-13",
-"gorulme": 1,
+"son": "2026-12-31",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -5882,8 +5882,8 @@
 "robinet coltar pentru wc": {
 "kelime": "robinet coltar pentru wc",
 "ilk": "2026-12-13",
-"son": "2026-12-13",
-"gorulme": 1,
+"son": "2026-12-31",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -7037,8 +7037,8 @@
 "racord flexibil wc leroy merlin": {
 "kelime": "racord flexibil wc leroy merlin",
 "ilk": "2026-12-16",
-"son": "2026-12-21",
-"gorulme": 2,
+"son": "2026-12-31",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -7103,8 +7103,8 @@
 "racord flexibil wc pret": {
 "kelime": "racord flexibil wc pret",
 "ilk": "2026-12-16",
-"son": "2026-12-21",
-"gorulme": 2,
+"son": "2026-12-31",
+"gorulme": 3,
 "niyet": [
 "satin_alma"
 ],
@@ -7235,8 +7235,8 @@
 "cel mai bun racord flexibil wc": {
 "kelime": "cel mai bun racord flexibil wc",
 "ilk": "2026-12-16",
-"son": "2026-12-21",
-"gorulme": 2,
+"son": "2026-12-31",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -7257,8 +7257,8 @@
 "racord flexibil pentru wc": {
 "kelime": "racord flexibil pentru wc",
 "ilk": "2026-12-16",
-"son": "2026-12-21",
-"gorulme": 2,
+"son": "2026-12-31",
+"gorulme": 3,
 "niyet": [
 "genel"
 ],
@@ -17202,8 +17202,8 @@
 "pret furtun alimentare masina de spalat": {
 "kelime": "pret furtun alimentare masina de spalat",
 "ilk": "2026-12-30",
-"son": "2026-12-30",
-"gorulme": 1,
+"son": "2026-12-31",
+"gorulme": 2,
 "niyet": [
 "satin_alma"
 ],
@@ -17301,8 +17301,8 @@
 "furtun pentru alimentare masina de spalat": {
 "kelime": "furtun pentru alimentare masina de spalat",
 "ilk": "2026-12-30",
-"son": "2026-12-30",
-"gorulme": 1,
+"son": "2026-12-31",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -17346,6 +17346,545 @@
 "kelime": "furtun masina de spalat cu presiune",
 "ilk": "2026-12-30",
 "son": "2026-12-30",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"racord wc flexibil": {
+"kelime": "racord wc flexibil",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"racord wc flexibil scurt": {
+"kelime": "racord wc flexibil scurt",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"racord wc flexibil extensibil": {
+"kelime": "racord wc flexibil extensibil",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"racord wc flexibil dedeman": {
+"kelime": "racord wc flexibil dedeman",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"racord wc flexibil cu cot": {
+"kelime": "racord wc flexibil cu cot",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"racord wc flexibil 110 90": {
+"kelime": "racord wc flexibil 110 90",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"racord wc flexibil 110": {
+"kelime": "racord wc flexibil 110",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"racord wc flexibil negru": {
+"kelime": "racord wc flexibil negru",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"racord wc flexibil leroy": {
+"kelime": "racord wc flexibil leroy",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"racord flexibil pentru wc cu clapet de sens antiretur": {
+"kelime": "racord flexibil pentru wc cu clapet de sens antiretur",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"racord flexibil pentru vas wc": {
+"kelime": "racord flexibil pentru vas wc",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun alimentare masina de spalat": {
+"kelime": "furtun alimentare mașină de spălat",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun alimentare masina de spalat rufe": {
+"kelime": "furtun alimentare masina de spalat rufe",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun alimentare masina de spalat vase": {
+"kelime": "furtun alimentare mașină de spălat vase",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun alimentare masina de spalat beko": {
+"kelime": "furtun alimentare masina de spalat beko",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun alimentare masina de spalat vase whirlpool": {
+"kelime": "furtun alimentare masina de spalat vase whirlpool",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun alimentare masina de spalat vase dedeman": {
+"kelime": "furtun alimentare masina de spalat vase dedeman",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun alimentare masina de spalat vase beko": {
+"kelime": "furtun alimentare masina de spalat vase beko",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun alimentare masina de spalat vase gorenje": {
+"kelime": "furtun alimentare masina de spalat vase gorenje",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun alimentare masina de spalat vase electrolux": {
+"kelime": "furtun alimentare masina de spalat vase electrolux",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun alimentare masina de spalat vase bosch": {
+"kelime": "furtun alimentare masina de spalat vase bosch",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"derivatie y pentru furtun alimentare masina de spalat": {
+"kelime": "derivatie y pentru furtun alimentare masina de spalat",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"furtun alimentare masina de spalat dedeman": {
+"kelime": "furtun alimentare masina de spalat dedeman",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"furtun alimentare masina de spalat whirlpool": {
+"kelime": "furtun alimentare masina de spalat whirlpool",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet coltar wc": {
+"kelime": "robinet coltar wc",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"robinet coltar rezervor wc": {
+"kelime": "robinet coltar rezervor wc",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet coltar vas wc": {
+"kelime": "robinet coltar vas wc",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet coltar rezervor wc dn 1 2 3 8 bravo": {
+"kelime": "robinet coltar rezervor wc dn 1 2 3 8 bravo",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet coltar rezervor wc dn 1 2 3 8": {
+"kelime": "robinet coltar rezervor wc dn 1 2 3 8",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"robinet vas wc coltar 1 2x3 8": {
+"kelime": "robinet vas wc coltar 1 2x3 8",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon pardoseala dedeman": {
+"kelime": "sifon pardoseala dedeman",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"sifon pardoseala baie": {
+"kelime": "sifon pardoseala baie",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon pardoseala leroy merlin": {
+"kelime": "sifon pardoseala leroy merlin",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"sifon pardoseala antimiros": {
+"kelime": "sifon pardoseala antimiros",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon pardoseala faiantabil": {
+"kelime": "sifon pardoseala faiantabil",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon pardoseala antimiros leroy merlin": {
+"kelime": "sifon pardoseala antimiros leroy merlin",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon pardoseala hornbach": {
+"kelime": "sifon pardoseala hornbach",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"sifon pardoseala dus": {
+"kelime": "sifon pardoseala dus",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon pardoseala brico depot": {
+"kelime": "sifon pardoseala brico depot",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon pardoseala pret": {
+"kelime": "sifon pardoseala pret",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"schimbare sifon pardoseala baie pret": {
+"kelime": "schimbare sifon pardoseala baie pret",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pret sifon pardoseala dn 50": {
+"kelime": "pret sifon pardoseala dn 50",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"sifon pardoseala pentru covor pvc": {
+"kelime": "sifon pardoseala pentru covor pvc",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon pardoseala pentru dus": {
+"kelime": "sifon pardoseala pentru dus",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon pentru pardoseala alcadrain cu sistem de retinere a mirosului": {
+"kelime": "sifon pentru pardoseală alcadrain cu sistem de reținere a mirosului",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon pentru pardoseala": {
+"kelime": "sifon pentru pardoseală",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"sifon de pardoseala pentru baie": {
+"kelime": "sifon de pardoseală pentru baie",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon de pardoseala pentru exterior": {
+"kelime": "sifon de pardoseala pentru exterior",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon de scurgere pentru pardoseala cu supapa anti miros": {
+"kelime": "sifon de scurgere pentru pardoseala cu supapa anti miros",
+"ilk": "2026-12-31",
+"son": "2026-12-31",
 "gorulme": 1,
 "niyet": [
 "genel"

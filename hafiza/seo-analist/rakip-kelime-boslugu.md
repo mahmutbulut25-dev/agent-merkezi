@@ -149,6 +149,10 @@ Not: listedeki 1–3 numaralar geçen haftadan devam ediyor çünkü onaylı met
 - 30.12 yeni #90: cutii popcorn (ambalajshop, 140/ay) | e-ambalaj 2., evamar 10., profipacking 24. (Semrush PT 29.12) | Action, eMAG, ABD perakendesi, 30.12 | biz 29.; 3 boy | Blogger brief'i 30.12 | ◐
 - 30.12 yeni #91: flotor wc + mecanism rezervor wc (emmar, 28 öneri) | Hornbach (10 sonuç) | seçim rehberi görülmedi, 30.12 | 10 şamandıra + 4 boşaltma seti | Tumblr (30.12) + zenginleştirme | ◐
 - 30.12 yeni #92: petrecere astronauti (ferroshop, öneri gelmedi) | yabancı rehberler | Romence rehber görülmedi, 30.12 | 4 temalı ürün | Tumblr (30.12) + zenginleştirme | ◐
+- 31.12 yeni #93: sosiere (ambalajshop, 210/ay) | e-ambalaj 2., evamar 16., profipacking 36. (Semrush PT 29.12) | Okazii, Shein, eMAG; mărime → porții tablosu görülmedi, 31.12 | biz 52.; 5 ürün ailesi | Tumblr (31.12) + zenginleştirme | ◐
+- 31.12 yeni #94: suport pahare (ambalajshop, 1.600/ay, niyet karışık) | takip edilen rakiplerin hiçbiri ilk 100'de yok (Semrush PT 29.12) | yabancı ambalajcılar + Action/eMAG altlık, 31.12 | 2/4 gözlü kraft ve cofraj | Blogger brief'i 31.12 | ◐
+- 31.12 yeni #95: furtun alimentare masina de spalat (emmar, 13 yeni öneri) | Hornbach (150–500 cm ürün sayfaları), Altex | uzunluk + sızıntı rehberi görülmedi, 31.12 | 7 ürün, 2–5 m | Tumblr (31.12) + zenginleştirme | ◐
+- 31.12 yeni #96: petrecere curcubeu (ferroshop, 1 öneri) | yabancı rehberler, eMAG setleri, genel Romence parti yazıları | temaya özel Romence rehber görülmedi, 31.12 | 9 temalı ürün | Tumblr (31.12) + zenginleştirme | ◐
 - 30.12 PİZZA: Organic Research'te "cutii pizza" 10→42 (28.12 verisi), PT 47 (29.12) → 27.12'deki iki araç çelişkisi kapandı: şu an 40'lı sıralardayız. GSC teyidi bekleniyor.
 - 28.12 DÜZELTME (25–27.12 uyarısı): Semrush PT 27.12'de cutii burger 37→1 geri geldi, ambalaj 18→9 yükseldi. Buna karşı cutii pizza 46'da kaldı, cutii pizza 32 32→56 düştü. Günlük sıralar çok oynak → tek günlük değişimden sonuç çıkarma, 7 günlük eğilime bak.
 

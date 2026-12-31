@@ -366,3 +366,18 @@ Görülen: tamamı yabancı rehber/mağaza; Romence sonuç görülmedi. Kazanmak
 ## 2026-12-30 — "cutii popcorn carton 100 buc dimensiuni" (ambalajshop)
 Görülen: Action, eMAG (3 L kutu), kalanı yabancı perakende. Semrush PT 29.12: e-ambalaj 2., evamar 10., profipacking 24., biz 29.
 Kazanmak için: 3 boy → hacim → kullanım tablosu + kişi hesabı (Blogger brief'i 30.12).
+
+## 2026-12-31 — "sosiere plastic cu capac unică folosință" (ambalajshop)
+Görülen: Okazii, Shein, eMAG, Ukrayna/İsviçre mağazaları; Romen ambalajcı ürün sayfası görülmedi (arama aracı ABD'den). Semrush PT 29.12: e-ambalaj 2., evamar 16., biz 52.
+Kazanmak için: ml → porsiyon tablosu + kapak tipi + aylık set hesabı (Tumblr 31.12).
+
+## 2026-12-31 — "furtun alimentare mașina de spălat 3/4 lungime" (emmar)
+Görülen: Hornbach (150, 200, 250, 300, 400, 500 cm ürün sayfaları), Altex (uzatmalar). Uzunluk seçimi ve sızıntı anlatan Romence rehber görülmedi.
+Kazanmak için: mesafe → boy tablosu + sızıntı teşhis tablosu (Tumblr 31.12).
+
+## 2026-12-31 — "petrecere curcubeu copii decor" (ferroshop)
+Görülen: yabancı rehberler (Paperless Post, Greenvelope), eMAG'da başka temalı set, genel Romence parti yazıları. Temaya özel Romence rehber görülmedi.
+Kazanmak için: 10/20 çocuk tablosu (Tumblr 31.12).
+
+## 2026-12-31 — "suport carton pentru pahare cafea take away" (ambalajshop)
+Görülen: Packhelp, csj-emballages, Tingstad (yabancı); Action ve eMAG'da bardak altlığı. Niyet karışık. Kazanmak için: 2/4 göz tablosu + sipariş hesabı (Blogger brief'i 31.12).

@@ -362,3 +362,13 @@ NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-ço
 | petrecere astronauti / rachete (30.12) [puan 5, öneri gelmedi] | ferroshop | satın alma | topper, șervețele, trompete, lumânare; bilgi Tumblr 30.12; "spatiu petrecere" 10 öneri = salon kiralama → yok say | eşlendi | 2026-12-30 |
 | petrecere sirena / accesorii (30.12) [puan 6] | ferroshop | satın alma | denizkızı temalı tek parti ürünü: 5'li balon seti → yazı için ürün az | izle | 2026-12-30 |
 | decor masa zi de nastere (30.12) [puan 7] | ferroshop | bilgi | șervețele, fețe de masă, baloane; masa örtüsü ve peçete yazıları yayında | izle | 2026-12-30 |
+| sosiere / cu capac (31.12, Semrush PT) [puan 8, 210/ay; biz 52.] | ambalajshop | satın alma | /kategori/sosiere; bilgi Tumblr 31.12 | eşlendi | 2026-12-31 |
+| suport pahare / carton (31.12, Semrush PT) [puan 7, 1.600/ay ama niyet karışık] | ambalajshop | satın alma | kraft ve cofraj 2/4 gözlü (f7Fwg, xjRHn, 52iP8); bardak altlığı aramaları yok say | brief 31.12 | 2026-12-31 |
+| tacamuri lemn / unica folosinta / set / fibra lemnoasa (31.12) [puan 8] | ambalajshop | satın alma | /kategori/tacamuri-unica-folosinta; bilgi yayında (WP) → yeni yazı açma; suport, organizator, separator, maner lemn = ev eşyası, yok say | eşlendi | 2026-12-31 |
+| cutii popcorn mici / carton / pentru popcorn (31.12) [puan 7] | ambalajshop | satın alma | zmttW; bilgi yayında (Blogger 30.12); pepco, metro, sinsay, tedi, jumbo yok say | eşlendi | 2026-12-31 |
+| tava aluminiu cozonac / rotunda / cu capac / 60x40 / pentru gratar (31.12) [puan 6] | ambalajshop | satın alma | cozonac bilgisi yayında (Tumblr); 60x40 ve hendi = profesyonel fırın tepsisi, ürün değil; yuvarlak ve kapaklı katalogda kontrol edilecek | izle | 2026-12-31 |
+| furtun alimentare masina de spalat / rufe / vase (31.12, 13 yeni öneri) [puan 9] | emmar | satın alma/bilgi | /produs/ 3976, 3977, 3978, 3980, 3982, 3983, 3984; bilgi Tumblr 31.12; beko, bosch vb. marka adlılar yok say | eşlendi | 2026-12-31 |
+| racord wc flexibil / cu cot / extensibil / 110 / scurt (31.12, 11 öneri) [puan 8] | emmar | satın alma | matcher "tam" diyor, ürünler elle doğrulanmadı; konu blogda yok → sıradaki konu | izle | 2026-12-31 |
+| robinet coltar wc / rezervor wc 1/2 x 3/8 (31.12) [puan 8] | emmar | satın alma | bilgi yayında (WP robinet de colț) → yeni yazı açma | eşlendi | 2026-12-31 |
+| sifon pardoseala / baie / dus / pret (31.12) [puan 8] | emmar | satın alma | bilgi yayında (WP 11.12) → yeni yazı açma; "antimiros" ve "faiantabil" özelliği doğrulanmadı | eşlendi | 2026-12-31 |
+| petrecere curcubeu (31.12) [puan 7] | ferroshop | satın alma | 9 temalı ürün; bilgi Tumblr 31.12 | eşlendi | 2026-12-31 |

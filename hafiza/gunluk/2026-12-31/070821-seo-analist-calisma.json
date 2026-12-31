@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-31 07:08",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 262,
+  "rapor": "⚠️ Emmar'da 3 çamaşır makinesi hortumunun (3, 4 ve 5 m) sayfasında basınç bilgisi hatalı: çalışma 50 bar, patlama 15 bar yazıyor. Patlama basıncı daha düşük olamaz. Yazılımcı listesine öncelikli eklendi, yazımızda basınç yok.\n⚠️ Bugün sıra değişimi ölçülemedi: 30 Aralık Semrush verisi gelmedi, Google Search Console verisi de 17 Aralık'tan kalma.\n\n📌 Özet: 3 yeni blog yazısı gönderime hazır, 1 yeni yazı planı eklendi.\n\n📦 AmbalajShop\n• Yazı: sos kabı kaç ml olmalı, kapağı yapışık mı ayrı mı? Ayda 210 arama; 29 Aralık'ta biz 52., e-ambalaj 2. sıradaydı.\n• Yeni plan: 2 ve 4 gözlü karton bardak taşıyıcı. \"Suport pahare\" ayda 1.600 kez aranıyor, ama bir kısmı bardak altlığı arıyor. Takip ettiğimiz rakiplerin hiçbiri ilk 100'de değil.\n• Dün planlanan popcorn kutusu yazısı yayında.\n\n🔧 Emmar\n• 49 yeni arama geldi, 13'ü çamaşır makinesi su hortumu.\n• Yazı: hortum kaç metre olmalı, bağlantı neden damlatır? Aramada Hornbach ve Altex sayfaları çıktı, Romence seçim rehberi görmedim.\n\n🎈 FerroShop\n• Yazı: gökkuşağı renklerinde doğum günü, 10 ve 20 çocuk için adet tablosu.\n• Denenen 4 parti temasından yalnızca gökkuşağı arama önerisi getirdi.\n\n✅ Bugünün 3 işi\n1. Üç yazı Tumblr'a gidecek (sistem). Otomatik ön kontrolü çalıştıramadım, kuralları elle karşılaştırdım.\n2. Bardak taşıyıcı yazısı (Blog Yazarı).\n3. Hortum basınç bilgisi ile sos kabı başlıklarının düzeltilmesi (yazılımcı). Canlı siteye dokunulmadı.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop Tumblr: sos kabı 30, 50, 70 ya da 100 ml, kapağı yapışık mı ayrı mı? (sosiere 210/ay, biz 52. sırada) → Tumblr (ambalajshop): yayınlandı https://sfaturideambalare.tumblr.com/post/837491043030237184 · Telegram'a duyuruldu https://t.me/ambalajshop_ro/67",
+    "Emmar Tumblr: çamaşır makinesi su giriş hortumu kaç metre olmalı, bağlantıdan sızıntı nasıl önlenir? (bugün 13 yeni arama önerisi) → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/837491044455251968 · Telegram'a duyuruldu https://t.me/emmar_ro/57",
+    "FerroShop Tumblr: gökkuşağı renklerinde doğum günü, 10 ve 20 çocuk için adet tablosu (petrecere curcubeu bugün arama önerilerinde çıktı) → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/837491045965201408 · Telegram'a duyuruldu https://t.me/ferroshop_ro/64"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}

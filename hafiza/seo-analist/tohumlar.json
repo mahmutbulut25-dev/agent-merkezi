@@ -1,27 +1,31 @@
 {
   "aciklama": "SEO Uzmanı'nın yarın için önerdiği arama önerisi tohumları. 12.12.2026'dan beri araclar/seo_anahtar.py bu dosyayı OKUYOR: marka listesi en önde taranır (yazıldıktan sonra 3 gün geçerli), 'kullanma' listesi taranmaz. Her gün 'yazildi' tarihini güncelle. 11.12'den beri: emmar = tesisat/hırdavat, ferroshop = parti/doğum günü/hediye (21.12'den beri Noel/yılbaşı YOK).",
-  "tarih_icin": "2026-12-31",
-  "yazildi": "2026-12-30",
+  "tarih_icin": "2027-01-01",
+  "yazildi": "2026-12-31",
   "ambalajshop": [
-    "cutii popcorn",
-    "tava aluminiu",
-    "tacamuri lemn",
-    "cutii hot dog"
+    "suport pahare carton",
+    "cutii wrap",
+    "caserole termosudabile",
+    "pahare shot"
   ],
   "emmar": [
-    "racord wc flexibil",
-    "furtun alimentare masina de spalat",
-    "robinet coltar wc",
-    "sifon pardoseala"
+    "racord wc",
+    "ventil lavoar",
+    "niplu alama",
+    "rigola dus"
   ],
   "ferroshop": [
-    "petrecere astronauti",
-    "petrecere gaming",
-    "petrecere curcubeu",
-    "petrecere masinute"
+    "petrecere printese",
+    "petrecere fotbal",
+    "petrecere safari",
+    "pinata copii"
   ],
   "kullanma": {
     "ambalajshop": [
+      "cutii popcorn",
+      "tava aluminiu",
+      "tacamuri lemn",
+      "cutii hot dog",
       "prosoape hartie pliate",
       "dispenser prosoape hartie",
       "tavi aluminiu unica folosinta",
@@ -84,6 +88,10 @@
       "cutii tort"
     ],
     "emmar": [
+      "racord wc flexibil",
+      "furtun alimentare masina de spalat",
+      "robinet coltar wc",
+      "sifon pardoseala",
       "mecanism wc rezervor",
       "flotor wc",
       "spalare instalatie calorifere",
@@ -142,6 +150,10 @@
       "teava ppr"
     ],
     "ferroshop": [
+      "petrecere astronauti",
+      "petrecere gaming",
+      "petrecere curcubeu",
+      "petrecere masinute",
       "petrecere spatiu",
       "petrecere sirena",
       "umbrelute prajituri",
@@ -202,8 +214,8 @@
     ]
   },
   "neden": {
-    "ambalajshop": "30.12 alüminyum tepsi işlendi, popcorn brief'i yazıldı → popcorn, ahşap çatal-bıçak ve hot-dog kutusu",
-    "emmar": "30.12 WC şamandırası işlendi → besleme hortumu (25 öneri geldi) ve WC bağlantı parçaları",
-    "ferroshop": "30.12 astronot işlendi; 'petrecere spatiu' salon kiralama gürültüsü getirdi → oyun, gökkuşağı ve arabalı temalar"
+    "ambalajshop": "31.12 sos kabı işlendi, bardak taşıyıcı brief'i yazıldı → taşıyıcı kelimesinin niyetini doğrula; wrap, termosudabile ve shot bardağı",
+    "emmar": "31.12 besleme hortumu işlendi → WC bağlantısı (11 öneri geldi), lavabo süzgeci, nipel, duş kanalı",
+    "ferroshop": "31.12 dört temadan sadece gökkuşağı öneri getirdi → prenses, futbol, safari temaları ve piñata"
   }
 }
