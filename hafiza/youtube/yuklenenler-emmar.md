@@ -161,3 +161,4 @@
 | 2026-12-30 | ❄️ Iarna: Ai de etanșat un filet? \| Banda teflon etansare apa 12mmx10m \| Emmar.ro #Shorts | https://emmar.ro/produs/banda-teflon-etansare-apa-12mmx10m-6577 |  | https://youtube.com/shorts/0wtvKti_1kA |
 | 2026-12-31 | ❄️ Iarna: Client cu fântână caută o pompă? \| Emmar.ro #Shorts | https://emmar.ro/produs/pompa-submersibila-de-adancime-075kw-56-m-3063 |  | FB+IG: ✓ 1167902535834367 |
 | 2026-12-31 | ❄️ Iarna: Clientul cere o ramă WC nouă? \| Rama wc Olympia alb \| Emmar.ro #Shorts | https://emmar.ro/produs/rama-wc-olympia-alb-5235 |  | FB+IG: ✓ 1505600254880020 |
+| 2026-12-31 | ❄️ Iarna: Client cu fântână caută o pompă? \| Emmar.ro #Shorts | https://emmar.ro/produs/pompa-submersibila-de-adancime-075kw-56-m-3063 |  | https://youtube.com/shorts/NEtYuhSFdXU |
