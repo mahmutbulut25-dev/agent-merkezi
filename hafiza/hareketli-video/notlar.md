@@ -38,3 +38,11 @@
 - Kırpılan klipler toplam süreyi 2:50'nin altına düşürebilir: her gün toplamı hesapla (kart 4,6 dahil), eksik varsa sessiz B-roll ya da yeniden çekim planla.
 - Chrome adları ("Browser 1/2") değişebiliyor; Nea Ursuz Chrome'u deviceId ca4774c7… ile seçilir, sonra avatar e-postası doğrulanır.
 - Patron "bitince haber ver" istiyor: her çalışma sonunda kısa bildirim gönderilir.
+
+## 31.12.2026
+- Nano Banana kutucuğunda ⚠ ile başarısızlık: gerekçe metni kutucukta görünmüyor (JS/okuma yasak). Aynı dakikalarda "Sıraya alındı" kuyruğu görüldü → yoğunluk kaynaklı; 60+ sn bekleyip sadeleştirilmiş promptla ikinci deneme iki kez de başarılı. Toast'ı yakalamak için gönderdikten sonra 2–3 sn arayla ekran görüntüsü al.
+- "Character reference sheet" (3'lü sayfa) istemi başarısız oldu; tek boy fotoğraf istemi çalıştı.
+- Chrome araçlarını AYNI mesajda paralel çağırma → "Couldn't determine which page" hatası; ya sırayla ya da browser_batch içinde.
+- Referanslı kare üretiminde Nano Banana arabayı tanınır bir gerçek modele (Trabant) çevirebiliyor → avlu karelerinde araba için K06 karesini referans ver VE "boxy hatchback, no vents" yaz.
+- Kapı ağzından avluya bakan karede (K05) NU ve Luca kadrajda değil → K17 aynı kareyle çekilirken NU/Luca ekran dışı yazılır (Veo yoktan karakter üretmesin).
+- Mac/Chrome oturum ortasında köprüden düşebiliyor; düşerse 30 dk bekle, sonra YARIM yaz.
