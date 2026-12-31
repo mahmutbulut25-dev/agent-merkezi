@@ -1,0 +1,24 @@
+{
+  "zaman": "2026-12-31 08:55",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 102,
+  "rapor": "Bugünün 3 taslağı hazır. Ürün Bilgi Bekçisi ve görsel denetiminden geçen, onay beklemeden yayınlanır.\n\n- AmbalajShop (11:00): siyah oval servis tabağı 550 mm, 10'lu set, 57,28 RON. Yılbaşı catering açısı.\n- Emmar (09:30): REGULAR NICKEL 160 mobilya kulpu, 6,89 RON. Yeni yılda küçük yenileme açısı.\n- FerroShop (19:30): \"1\" rakamlı altın pasta mumu, 12'li paket, 34,99 RON. İlk yaş günü açısı; yılbaşı içeriği yok.\n\nNot: Ürün sayfalarını açmadım, bilgiler katalogdan. Kulbun delik aralığı ve malzemesi doğrulanamadı, paylaşıma yazılmadı. Sezon diyezi aracı çalıştırılamadı; AmbalajShop ve Emmar'a #revelion #anulnou elle kondu.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Platou oval negru 550 mm, 10 buc → ambalajshop: Facebook ✓ (gönderi 721940204339192_122194895990974055), Instagram ✓ (gönderi 18144198334752243)",
+    "Emmar · Mobilya kulpu REGULAR NICKEL 160 → emmar: Facebook ✓ (gönderi 1294303120443630_122131956831501036), Instagram ✓ (gönderi 18122593250153148)",
+    "FerroShop · Pasta mumu rakam 1, altın, 12 adet → ferroshop: Facebook ✓ (gönderi 1381610295044464_122123581647541729), Instagram ✓ (gönderi 17962843878317468)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=153sn deneme=2 gecti=True atlandi=None sorunlar=[]",
+    "görsel [emmar]: süre=113sn deneme=2 gecti=True atlandi=None sorunlar=[]",
+    "görsel [ferroshop]: süre=127sn deneme=2 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
