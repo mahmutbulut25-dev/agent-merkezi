@@ -1,0 +1,16 @@
+{
+  "zaman": "2026-12-31 07:30",
+  "agent": "site-sagligi",
+  "tur": "calisma",
+  "gorev": "gunluk-kontrol",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 11,
+  "rapor": "Bugünün kontrol satırı geçmişe eklendi; şimdi patrona gidecek raporu yazıyorum.\n\n✅ Bütün siteler sağlıklı (ambalajshop ve ferroshop SSL'i yenilenmiş: 89 gün; emmar 67 gün; ferroshop yanıtı 1584 ms)",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}
