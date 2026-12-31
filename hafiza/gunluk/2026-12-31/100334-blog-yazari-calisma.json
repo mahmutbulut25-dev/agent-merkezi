@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-31 10:03",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 157,
+  "rapor": "✅ Editörün bulduğu yazım hatası düzeltildi.\n\n- Dosya: AmbalajShop Tumblr, mutfakta renk kodlu bez yazısı\n- \"nu era o laveta curată\" → \"nu era o lavetă curată\" (\"elde temiz bez yoktu\")\n- Başka dosyaya ve metnin kalanına dokunulmadı.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Blogger · Paket servis için bardak taşıyıcı (2'li / 4'lü) → Blogger (ambalajshop): yayınlandı https://ghidulambalajelor.blogspot.com/2026/12/suport-pentru-pahare-la-pachet-2-sau-4.html · Telegram'a duyuruldu https://t.me/ambalajshop_ro/68",
+    "AmbalajShop · Tumblr · Mutfakta renk kodlu mikrofiber bez → Tumblr (ambalajshop): yayınlandı https://sfaturideambalare.tumblr.com/post/837502069706506240 · Telegram'a duyuruldu https://t.me/ambalajshop_ro/69"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
