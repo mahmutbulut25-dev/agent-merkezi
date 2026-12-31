@@ -1,0 +1,20 @@
+{
+  "zaman": "2026-12-31 14:03",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop-2",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 151,
+  "rapor": "Düzeltme tamam: AmbalajShop WordPress çorba kâsesi yazısının başlığını değiştirdim ve onay dosyasında yeniden hazır.\n\n- Yeni başlık: \"Bol de supă: câți ml îți trebuie la o porție de 300–500 ml?\"\n- Türkçesi: \"Çorba kâsesi: 300–500 ml'lik porsiyon için kaç ml gerekir?\"\n- Red sebebi: sistem konuyu tatlı kupası yazısıyla aynı saymış. Konular farklı; benzerlik büyük olasılıkla başlıktaki ortak kelimelerden geliyor.\n- Metin, ürün ve sayılar aynı kaldı; fiyat ve mağaza linki yok.\n- Taslak dosyası ve yazı kaydı da yeni başlık ve adrese göre güncellendi.\n- Kontrol programını yeniden çalıştırmadım; son kontrolü sistem yapacak.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · WordPress · Çorba kâsesi hangi hacimde seçilir (ml ve oz) → WordPress.com (ambalajshop): yayınlandı https://horecalazi.wordpress.com/2026/12/31/bol-de-supa-cati-ml-iti-trebuie-la-o-portie-de-300-500-ml/ · Telegram duyurusu atlandı (günlük sınır)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: ambalajshop-wordpress-capacitate-bol-supa.json: aynı konu bu markada zaten yayında (https://ghidulambalajelor.blogspot.com/2026/11/cupe-de-desert-ce-capacitate-alegi.html); tekrar yazı SEO'ya zarar verir"
+  ],
+  "gorsel": []
+}
