@@ -240,3 +240,5 @@
 | 2026-12-30 | emmar | emmar:https://emmar.ro/produs/banda-teflon-etansare-apa-12mmx10m-6577:2026-12-30 | ✓ 1203364615369590 | ✓ 18217530127370274 |
 | 2026-12-30 | ambalajshop | https://youtube.com/shorts/eblexf7cPMA | ✓ 29790372200591123 | ✓ 17943379536128543 |
 | 2026-12-30 | ambalajshop | https://youtube.com/shorts/eHcal1Cx1Vw | ✓ 2715947392250725 | ✓ 18689273233052584 |
+| 2026-12-31 | emmar | emmar:https://emmar.ro/produs/pompa-submersibila-de-adancime-075kw-56-m-3063:2026-12-31 | ✓ 1167902535834367 | ✓ 18039789695675043 |
+| 2026-12-31 | emmar | emmar:https://emmar.ro/produs/rama-wc-olympia-alb-5235:2026-12-31 | ✓ 1505600254880020 | ✓ 18147407044613832 |
