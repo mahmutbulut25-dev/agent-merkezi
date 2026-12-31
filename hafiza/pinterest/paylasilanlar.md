@@ -253,3 +253,4 @@ Tumblr sandviș triunghiular (837230324017774592), WP caserole negre (27.12, CAS
 Tumblr cutii noodle (836867866056916992), WP simboluri ambalaje (24.12), Tumblr pungi cu fereastră pâine (836766239965773824), Tumblr sos CUPS (836596221802168320).
 Kalan pastane ürünü: dantela dreptunghiulară Ubqlv. 1–7.01 CASEROLE haftası: önce WP caserole negre + Blogger termosigilarea (ana rehber 21.12'de pinli); kalan bol supă ürünleri URntW, rUMA3 (kendi görselleri 2026/09/... 1600×1600 kare).
 | 2026-12-31 | 🎬 🎆 De Revelion: Cum prezinți macarons la pachet? AmbalajShop.ro | https://ambalajshop.ro/urun/cutii-macarons-negre-100-buc-hQ5eE | Shorts videosu (video pin, AI etiketli) | Cofetării și patiserii |
+| 2026-12-31 | 🎬 🎆 De Revelion: Pregătești chec sau cozonac pentru clienți? AmbalajShop.ro | https://ambalajshop.ro/urun/forma-de-copt-din-aluminiu-r42g-pentru-produse-de-patiserie-XbaqX | Shorts videosu (video pin, AI etiketli) | Caserole take-away |
