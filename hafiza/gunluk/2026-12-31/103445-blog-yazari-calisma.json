@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-12-31 10:34",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 223,
+  "rapor": "✅ Editörün bulduğu sorunlar iki Emmar taslağında düzeltildi.\n\nBlogger (çelik boru onarımı):\n• Tek manşonun yalnız çok küçük kesiği kapatabileceği açıkça yazıldı; daha uzun parça için 2 manşon + yeni boru. Giriş, tablo, özet ve Türkçe çeviri de buna göre güncellendi.\n• Onarım kelepçesi cümlesi düzeltildi: gaz için değil; su ve geçici olarak basınçlı hava için.\n• \"Yırtık conta\" gibi okunan ifade değiştirildi.\n\nTumblr (donan boru):\n• Ana vanayı kapatma ve açma adımlarındaki çelişki giderildi.\n• Güncelleme tarihi eklendi.\n\n⚠️ Çap aralıkları, giriş derinlikleri, 10 mm payı ve sıcaklık değerleri üretici PDF'inden yeniden kontrol edilemedi. Editöre göre yerel katalog yalnız bazı basınç değerlerini doğruluyor.\n\nKelime sayısını yeniden saymadım; düzeltmeler Blogger metnini uzattı. Fiyat ve mağaza linki eklenmedi.",
+  "onaylar": [],
+  "eylemler": [
+    "Emmar · Blogger · Çatlayan çelik boru kaynaksız nasıl onarılır (GEBO) → Blogger (emmar): yayınlandı https://ghid-instalatii.blogspot.com/2026/12/teava-de-otel-sparta-sau-fisurata-cum-o.html · Telegram'a duyuruldu https://t.me/emmar_ro/58",
+    "Emmar · Tumblr · Donan su borusu nasıl güvenle çözülür → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/837504030580293632 · Telegram'a duyuruldu https://t.me/emmar_ro/59"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
