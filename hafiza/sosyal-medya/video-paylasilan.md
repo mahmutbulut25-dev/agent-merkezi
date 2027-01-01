@@ -250,3 +250,4 @@
 | 2027-01-01 | emmar | emmar:https://emmar.ro/produs/savoniera-sticla-fixare-perete-classic-4655:2027-01-01 | ✓ 1483257743970319 | ✓ 18348269470275626 |
 | 2027-01-01 | ferroshop | ferroshop:https://ferroshop.ro/urun/forma-rotunda-de-copt-pentru-blat-si-prajituri-otel-neagra-o-26-cm-inaltime-48-cm-pachet-6-bucati:2027-01-01 | ✓ 1216841670903111 | ✓ 18107110295409612 |
 | 2027-01-01 | ambalajshop | https://youtube.com/shorts/w1C4lDTtxBQ | ✓ 1717346183105400 | ✓ 18103437587681813 |
+| 2027-01-01 | ambalajshop | https://youtube.com/shorts/AUndWBkXVdU | ✓ 4791306254486945 | ✓ 18087669869410877 |
