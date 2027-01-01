@@ -166,3 +166,4 @@
 | 2027-01-01 | ❄️ Iarna: Ai două filete de dimensiuni diferite? \| NIPLU REDUS 245 N 1*34 \| Emmar.ro #Shorts | https://emmar.ro/produs/niplu-redus-245-n-134-8369 |  | FB+IG: ✓ 1139108012436525 |
 | 2027-01-01 | ❄️ Iarna: Săpunul stă direct pe lavoar? \| Savoniera sticla fixare perete Classic \| Emmar.ro #Shorts | https://emmar.ro/produs/savoniera-sticla-fixare-perete-classic-4655 |  | FB+IG: ✓ 1483257743970319 |
 | 2027-01-01 | ❄️ Iarna: Ai două filete de dimensiuni diferite? \| NIPLU REDUS 245 N 1*34 \| Emmar.ro #Shorts | https://emmar.ro/produs/niplu-redus-245-n-134-8369 |  | https://youtube.com/shorts/S3A3j3mrulI |
+| 2027-01-01 | ❄️ Iarna: Săpunul stă direct pe lavoar? \| Savoniera sticla fixare perete Classic \| Emmar.ro #Shorts | https://emmar.ro/produs/savoniera-sticla-fixare-perete-classic-4655 |  | https://youtube.com/shorts/KvovAHK-9O8 |
