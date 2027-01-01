@@ -1,0 +1,21 @@
+{
+  "zaman": "2027-01-01 10:33",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 167,
+  "rapor": "✅ Emmar Tumblr yazısı (havluluk seçimi) kısa kaldığı için uzatıldı.\n\n- Eklenenler: üç günlük kullanım örneği ve 3 soruluk SSS (çift çubuğun kapladığı yer, duvara tutturma, montaj yüksekliği).\n- Uzunluk 293 kelimeden tahminen 480–500 kelimeye çıktı. Komut çalıştırma izni verilmediği için sayıyı otomatik doğrulayamadım.\n- Fiyat ve mağaza linki eklenmedi. Emmar.ro adı ve imza satırı yerinde duruyor.\n- Yalnız bu dosya değişti; onay klasöründeki WordPress yazısına dokunmadım.\n\nTürkçe özet (eklenen kısım):\n- Tek kişilik küçük banyoya tek çubuk ve halka, iki kişiye çift çubuk, dolabı az olana raflı model öneriliyor.\n- Montaj yüksekliği ürün bilgisinde yazmadığı için rakam verilmedi.",
+  "onaylar": [],
+  "eylemler": [
+    "Emmar · Tumblr · Havluluk seçimi: tek çubuk, çift çubuk, raflı veya halka → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/837594557499801600 · Telegram'a duyuruldu https://t.me/emmar_ro/61",
+    "Emmar · WordPress · Küvet ve duş teknesi gideri nasıl seçilir → WordPress.com (emmar): yayınlandı https://baiesibucatarie.wordpress.com/2027/01/01/scurgerea-la-cada-si-dus-lant-cu-dop-click-clack-sau-automata/ · Telegram'a duyuruldu https://t.me/emmar_ro/62"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: emmar-tumblr-suport-prosop.json: blog yazısı çok kısa (293 kelime; en az 300 kelime)"
+  ],
+  "gorsel": []
+}
