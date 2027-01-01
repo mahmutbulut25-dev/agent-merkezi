@@ -87,6 +87,9 @@ GEO listesi: 1 ☑ · 2 ◐ · 3 ◐ · 4 ◐ · 5 ◐ · 6 ◐ (hazırlık) · 
 ## 2026-12-27 — Madde 5/9: 3 rehber (ilk cümle net cevap + tablo + SSS)
 - Karşılanan sorular: "ce suport pentru monoporții", "sorb simplu sau cu supapă", "câte pungi cadou pentru 20 de copii". 7 iç bağ mevcut blog yazılarımıza.
 - AEO 27.12: ambalajshop 59/70, emmar 54/70, ferroshop 58/70 (değişmedi); T18 açık. Semrush panosu 26.12: AI Visibility 20 (-1), anılma 8 (+1).
+## 2027-01-01 — Madde 5/9: 3 rehber (ilk cümle net cevap + tablo + SSS)
+- Karşılanan sorular: "ce mărime de doner box", "ventil de lavoar cu sau fără preaplin", "ce pregătesc la o zi de naștere cu tema fotbal". 5 iç bağ mevcut blog yazılarımıza.
+- AEO 01.01: 59/54/58 (değişmedi); T18 açık. Blogger ghidulambalajelor site haritası 28 adres (31.12: 27).
 ## 2026-12-31 — Madde 5/9: 3 rehber (ilk cümle net cevap + tablo + SSS)
 - Karşılanan sorular: "ce mărime de sosieră", "ce lungime de furtun la mașina de spălat / de ce picură racordul", "ce pregătesc la o petrecere curcubeu". 6 iç bağ mevcut blog yazılarımıza.
 - AEO 31.12: 59/54/58 (değişmedi); T18 açık. Blogger ghidulambalajelor site haritası 27 adres (30.12: 26).

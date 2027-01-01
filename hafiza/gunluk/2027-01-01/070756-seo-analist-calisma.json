@@ -1,0 +1,20 @@
+{
+  "zaman": "2027-01-01 07:07",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 225,
+  "rapor": "📈 SEO — 1 Ocak 2027: 3 Tumblr yazısı gönderime hazır; AmbalajShop ilk kez \"doner box\" aramasında göründü (42. sıra).\n\n⚠️ Search Console verisi hâlâ 17 Aralık'tan, tıklamayı ölçemedim. Sıralar Semrush'tan (31.12).\n\n📦 AmbalajShop\n• Yeni kelime: \"doner box\" (döner kutusu), ayda 260 arama. Yazı: 16 oz mu, 26 oz mu?\n• 29→31 Aralık: alüminyum kap 46→42 yükseldi; pizza kutusu 47→48, \"ambalaj\" 22→23. Patlamış mısır kutusu 29→36 düştü, tek kullanımlık çatal-bıçak 38'den ilk 100 dışına çıktı.\n• Blog Yazarı'na yeni konu: wrap ambalajı (bardak, kutu, kâğıt).\n\n🔧 Emmar\n• \"ventil lavoar\" (lavabo süzgeci): 15 yeni arama önerisi. Yazı: taşma delikli mi, deliksiz mi, montajı nasıl?\n\n🎈 FerroShop\n• \"petrecere fotbal\" (futbol temalı parti): 9 yeni öneri. Yazı: futbol temalı doğum günü, 10 çocuk için liste.\n\n🎯 Bugünün 3 işi\n1. Sistem: 3 yazının yayını. Otomatik ön kontrolü çalıştıramadım, kuralları elle karşılaştırdım; kontrol gönderimde yapılacak.\n2. Blog Yazarı: wrap yazısı.\n3. Yazılımcı listesi: döner/wrap kutusunda eksik ölçüler, Emmar süzgeçlerinde eksik teknik bilgi (yanlış sipariş riski).\n\n👀 Rakip Evamar sitesini taşıyor, sıraları oynuyor. Bölmeli kap, makaron kutusu ve sos kabında fırsat olabilir; ocak ortasında tekrar bakacağım.\n🤖 30 soruluk yapay zekâ görünürlük testi 4 Ocak Pazartesi.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop Tumblr: döner kutusu 16 mı 26 oz mu (doner box, 260/ay; 30.12'de 42. sıradan listeye girdik) → Tumblr (ambalajshop): yayınlandı https://sfaturideambalare.tumblr.com/post/837581612389728256 · Telegram'a duyuruldu https://t.me/ambalajshop_ro/70",
+    "Emmar Tumblr: lavabo süzgeci (ventil lavoar) taşmalı mı taşmasız mı; bugün 15 yeni arama önerisi geldi → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/837581614055817216 · Telegram'a duyuruldu https://t.me/emmar_ro/60",
+    "FerroShop Tumblr: futbol temalı doğum günü; bugün 9 yeni futbol partisi araması geldi → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/837581616028205056 · Telegram'a duyuruldu https://t.me/ferroshop_ro/67"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}

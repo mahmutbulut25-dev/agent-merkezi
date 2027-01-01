@@ -177,7 +177,18 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - SSS önerileri: Ce țeavă PPR se folosește la apă caldă? / Țeava PPR cu aluminiu trebuie frezată? / Pot folosi țeavă PPR la calorifere? / Ce diferență este între PPR cu fibră și PPR cu aluminiu? / Ce diametru de țeavă PPR folosesc în apartament? (cevap genel: 20 mm dağıtım, 25 mm ana hat — üretici kaynağıyla teyit edilmezse bu soruyu ÇIKAR)
 - Yayın yeri: dış blog ghid-instalatii.blogspot.com (emmar.ro/blog kurulana kadar). robinet de colț (baiesibucatarie.wordpress.com) yazısıyla seri.
 
-## [ ] Suport pentru pahare la pachet: 2 sau 4 locuri, carton kraft sau cofraj? — ambalajshop — 2026-12-31 (PAHARE haftası 8–14.01 destek yazısı; ambalaj-101 #71)
+## [ ] Ambalaj pentru wrap la pachet: pahar din carton, cutie lungă sau hârtie? — ambalajshop — 2027-01-01 (destek yazısı; ambalaj-101 #67)
+- Ana kelime / yan kelimeler: cutii wrap (01.01 arama önerisi; hacim ölçülmedi), ambalaj wrap, cutie wrap carton
+- Okuyucu: kafe, sandviç/wrap satan fast-food, catering; wrap'ı nasıl paketleyeceğini ve kaç set alacağını soruyor.
+- İlk 2 cümle: "Pentru un wrap mâncat în mers alegi paharul din carton cu gura tăiată oblic, iar pentru livrare cutia lungă din carton, care îl acoperă complet. Hârtia rămâne soluția simplă când clientul mănâncă pe loc." (TR: Yürürken yenen wrap'ta eğik ağızlı karton bardak, teslimatta uzun kutu, yerinde yemede kâğıt.)
+- İskelet: H2 Răspunsul scurt · H2 Tabel: pahar / cutie / hârtie (mărime, bucăți, când alegi) · H2 Cum măsori wrap-ul tău · H2 Câte seturi pe lună (örnek hesap) · H2 Cum pui sosul · H2 Întrebări frecvente
+- Doğrulanmış bilgiler (katalog 01.01; dış blogda fiyat ve mağaza linki YOK): pahar wrap carton kraft, gura tăiată oblic, 250 cc 77×63×117 veya 360 cc 80×63×142, 55 buc · cutie carton kraft pentru wrap 80×350, 100 buc (üçüncü ölçü ve birim yazmıyor → "măsoară wrap-ul tău") · hârtie shaorma 25×37 cm. Yağ geçirmezlik ve mikrodalga doğrulanamadı → yazma.
+- İç bağ: Tumblr shaorma kâğıdı (sfaturideambalare.tumblr.com/post/836057932595609600), sosiere (post/837491043030237184); sonda düz metin ambalajshop.ro.
+- SSS: Pahar sau cutie pentru livrare? · Ce fac dacă wrap-ul e mai lung decât paharul? · Câte pahare pentru 40 de wrap-uri pe zi? · Unde pun sosul?
+- Yayın yeri: Blogger (ghidulambalajelor.blogspot.com). Kutu BOŞ gösterilir.
+- Geçen haftanın dersi: adet hesabı veren tablo ilk ekranda olsun.
+
+## [x yayında 31.12 Blogger: https://ghidulambalajelor.blogspot.com/2026/12/suport-pentru-pahare-la-pachet-2-sau-4.html] Suport pentru pahare la pachet: 2 sau 4 locuri, carton kraft sau cofraj? — ambalajshop — 2026-12-31 (PAHARE haftası 8–14.01 destek yazısı; ambalaj-101 #71)
 - Ana kelime / yan kelimeler: suport pahare (1.600/ay, Semrush; ilk 100'de ne biz ne takip edilen rakipler var), suport pahare carton, suport pahare cafea. ⚠️ Niyet karışık: aramada bardak altlığı (Action, eMAG) da çıkıyor → hacmin tamamını hedef sayma; başlıkta "la pachet" geçsin.
 - Okuyucu: kafe, fırın, benzinlik, ofise teslimat yapan restoran; kaç gözlü taşıyıcı, kaç kutu.
 - İlk 2 cümle: "Pentru comenzi de două băuturi alegi suportul cu 2 locuri, iar pentru birouri și grupuri pe cel cu 4 locuri, pe care îl poți folosi și pentru 3 pahare, dacă echilibrezi greutatea. Comanzi după numărul de comenzi cu mai multe băuturi, nu după numărul total de pahare." (TR: İki içecekte 2 gözlü, ofis ve gruplarda 4 gözlü; adet, çok içecekli sipariş sayısına göre hesaplanır.)

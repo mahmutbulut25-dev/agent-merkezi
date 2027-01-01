@@ -379,5 +379,21 @@ Kazanmak için: mesafe → boy tablosu + sızıntı teşhis tablosu (Tumblr 31.1
 Görülen: yabancı rehberler (Paperless Post, Greenvelope), eMAG'da başka temalı set, genel Romence parti yazıları. Temaya özel Romence rehber görülmedi.
 Kazanmak için: 10/20 çocuk tablosu (Tumblr 31.12).
 
+## 2027-01-01 — "doner box carton 500 ml 700 ml porție" (ambalajshop)
+Görülen: Better-Pack, Foodora, Packhelp, Vegware (yabancı ambalajcı). Romence satıcı ya da rehber görülmedi.
+Kazanmak için: oz → ml → porsiyon tablosu + aylık set hesabı (Tumblr 01.01).
+
+## 2027-01-01 — "ventil lavoar cu preaplin sau fără preaplin click clack" (emmar)
+Görülen: Hornbach (16 ürün sayfası), Dedeman, eMAG. Bağımsız seçim rehberi görülmedi.
+Kazanmak için: lavaboya bakarak seçim tablosu + montaj + sızıntı SSS (Tumblr 01.01).
+
+## 2027-01-01 — "petrecere tematică fotbal copii" (ferroshop)
+Görülen: eMAG'da başka temalı setler, Altex kategori, Walmart. Futbol temalı Romence rehber görülmedi.
+Kazanmak için: 10 çocuk tablosu + program (Tumblr 01.01).
+
+## 2027-01-01 — "cutii wrap carton livrare en gros" (ambalajshop)
+Görülen: Eurosender, eMAG, Dedeman, Hornbach (genel kargo kutusu). Kelime net eşleşmiyor; wrap ambalajı satıcısı görülmedi.
+Kazanmak için: bardak / kutu / kâğıt karşılaştırması (Blogger brief'i 01.01).
+
 ## 2026-12-31 — "suport carton pentru pahare cafea take away" (ambalajshop)
 Görülen: Packhelp, csj-emballages, Tingstad (yabancı); Action ve eMAG'da bardak altlığı. Niyet karışık. Kazanmak için: 2/4 göz tablosu + sipariş hesabı (Blogger brief'i 31.12).

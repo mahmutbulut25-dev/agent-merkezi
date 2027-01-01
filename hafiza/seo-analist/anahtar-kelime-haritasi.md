@@ -372,3 +372,15 @@ NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-ço
 | robinet coltar wc / rezervor wc 1/2 x 3/8 (31.12) [puan 8] | emmar | satın alma | bilgi yayında (WP robinet de colț) → yeni yazı açma | eşlendi | 2026-12-31 |
 | sifon pardoseala / baie / dus / pret (31.12) [puan 8] | emmar | satın alma | bilgi yayında (WP 11.12) → yeni yazı açma; "antimiros" ve "faiantabil" özelliği doğrulanmadı | eşlendi | 2026-12-31 |
 | petrecere curcubeu (31.12) [puan 7] | ferroshop | satın alma | 9 temalı ürün; bilgi Tumblr 31.12 | eşlendi | 2026-12-31 |
+| doner box (01.01, Semrush Organic) [puan 8, 260/ay; biz 42.] | ambalajshop | satın alma | /kategori/cutii-kebab-doner-box; bilgi Tumblr 01.01 | eşlendi | 2027-01-01 |
+| caserole termosudabile / transparente / cu capac / pp (01.01, 6 öneri) [puan 8, 70/ay; biz 52.] | ambalajshop | satın alma | Wi8iT, KJPli, hSYp5; bilgi yayında ("Termosigilarea caserolelor…") → yeni yazı açma; "albe" katalogda görülmedi, "producator" yok say | eşlendi | 2027-01-01 |
+| cutii wrap (01.01) [puan 7] | ambalajshop | satın alma | YnpGX, mFdWB; brief 01.01 | brief 01.01 | 2027-01-01 |
+| suport pahare carton / din carton / 2 pahare (01.01, 7 öneri) [puan 8] | ambalajshop | satın alma | bilgi yayında (Blogger 31.12); metro ve bere yok say | eşlendi | 2027-01-01 |
+| pahare shot / shoturi / plastic / 30 ml (01.01, 11 öneri; 320/ay) [puan 4] | ambalajshop | satın alma | katalogda shot bardağı görülmedi → hedef değil | ürün yok | 2027-01-01 |
+| ventil lavoar / click clack / de scurgere (01.01, 15 öneri) [puan 9] | emmar | satın alma/bilgi | /produs/ 3935, 3936, 3942, 6340; bilgi Tumblr 01.01; fără preaplin, auriu ve negru katalogda görülmedi | eşlendi | 2027-01-01 |
+| niplu alama 1/2, 3/4, 1, 1 1/4 (01.01, 12 öneri) [puan 8] | emmar | satın alma | niplu ürünleri; redüksiyon bilgisi yayında (Blogger aralık) → düz nipel ayrı konu olabilir | izle | 2027-01-01 |
+| rigola dus / 60 cm / faiantabila / pret (01.01, 20 öneri) [puan 8] | emmar | satın alma | 400–900 mm paslanmaz ürünler; bilgi yayında (WP 04.12) → yeni yazı açma | eşlendi | 2027-01-01 |
+| racord wc / 110 / excentric / pret (01.01, 11 öneri) [puan 7] | emmar | satın alma | başlığında WC geçen 2 flexibil ürün (58 ve 60 cm); excentric katalogda görülmedi; taslak 08.12 (WP) yayın kaydında yok → sıradaki konu | izle | 2027-01-01 |
+| petrecere fotbal / accesorii / decoratiuni / set (01.01, 9 öneri) [puan 8] | ferroshop | satın alma | 3 temalı ürün; bilgi Tumblr 01.01; balon, davetiye ve set yok | eşlendi | 2027-01-01 |
+| pinata copii / cu dulciuri / jumbo (01.01, 5 öneri) [puan 7] | ferroshop | satın alma | 7 piñata modeli; rehber yazısı yayın kaydında görülmedi → sıradaki konu | izle | 2027-01-01 |
+| petrecere printese / safari (01.01) [puan 5] | ferroshop | satın alma | safari ürünü katalogda görülmedi; prenses için sadece taçlı parçalar | izle | 2027-01-01 |

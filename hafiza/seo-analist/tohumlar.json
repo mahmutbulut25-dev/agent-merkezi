@@ -1,27 +1,31 @@
 {
   "aciklama": "SEO Uzmanı'nın yarın için önerdiği arama önerisi tohumları. 12.12.2026'dan beri araclar/seo_anahtar.py bu dosyayı OKUYOR: marka listesi en önde taranır (yazıldıktan sonra 3 gün geçerli), 'kullanma' listesi taranmaz. Her gün 'yazildi' tarihini güncelle. 11.12'den beri: emmar = tesisat/hırdavat, ferroshop = parti/doğum günü/hediye (21.12'den beri Noel/yılbaşı YOK).",
-  "tarih_icin": "2027-01-01",
-  "yazildi": "2026-12-31",
+  "tarih_icin": "2027-01-02",
+  "yazildi": "2027-01-01",
   "ambalajshop": [
-    "suport pahare carton",
-    "cutii wrap",
-    "caserole termosudabile",
-    "pahare shot"
+    "doner box",
+    "dispenser servetele",
+    "cutii noodle",
+    "cutii sandwich"
   ],
   "emmar": [
-    "racord wc",
-    "ventil lavoar",
-    "niplu alama",
-    "rigola dus"
+    "sifon lavoar",
+    "teu alama",
+    "mufa alama",
+    "ventilator baie"
   ],
   "ferroshop": [
-    "petrecere printese",
-    "petrecere fotbal",
-    "petrecere safari",
-    "pinata copii"
+    "petrecere fluturi",
+    "baloane cifra 1",
+    "set petrecere copii",
+    "cutie cadou bijuterii"
   ],
   "kullanma": {
     "ambalajshop": [
+      "suport pahare carton",
+      "cutii wrap",
+      "caserole termosudabile",
+      "pahare shot",
       "cutii popcorn",
       "tava aluminiu",
       "tacamuri lemn",
@@ -88,6 +92,10 @@
       "cutii tort"
     ],
     "emmar": [
+      "racord wc",
+      "ventil lavoar",
+      "niplu alama",
+      "rigola dus",
       "racord wc flexibil",
       "furtun alimentare masina de spalat",
       "robinet coltar wc",
@@ -150,6 +158,10 @@
       "teava ppr"
     ],
     "ferroshop": [
+      "petrecere printese",
+      "petrecere fotbal",
+      "petrecere safari",
+      "pinata copii",
       "petrecere astronauti",
       "petrecere gaming",
       "petrecere curcubeu",
@@ -214,8 +226,8 @@
     ]
   },
   "neden": {
-    "ambalajshop": "31.12 sos kabı işlendi, bardak taşıyıcı brief'i yazıldı → taşıyıcı kelimesinin niyetini doğrula; wrap, termosudabile ve shot bardağı",
-    "emmar": "31.12 besleme hortumu işlendi → WC bağlantısı (11 öneri geldi), lavabo süzgeci, nipel, duş kanalı",
-    "ferroshop": "31.12 dört temadan sadece gökkuşağı öneri getirdi → prenses, futbol, safari temaları ve piñata"
+    "ambalajshop": "01.01 döner kutusu işlendi, wrap brief'i yazıldı → Semrush'ta yeni göründüğümüz doner box ve dispenser servetele; noodle ve sandviç kutusu",
+    "emmar": "01.01 lavabo süzgeci işlendi → lavabo sifonu, pirinç te ve manşon, banyo fanı",
+    "ferroshop": "01.01 futbol teması 9 öneri getirdi, işlendi → kelebek teması, 1 yaş balonu, çocuk parti seti, takı kutusu"
   }
 }

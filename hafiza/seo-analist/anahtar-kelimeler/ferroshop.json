@@ -6377,8 +6377,8 @@
 "farfurii petrecere fotbal": {
 "kelime": "farfurii petrecere fotbal",
 "ilk": "2026-12-21",
-"son": "2026-12-21",
-"gorulme": 1,
+"son": "2027-01-01",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -7147,8 +7147,8 @@
 "pinata copii": {
 "kelime": "pinata copii",
 "ilk": "2026-12-23",
-"son": "2026-12-23",
-"gorulme": 1,
+"son": "2027-01-01",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -7521,8 +7521,8 @@
 "pinata pentru copii": {
 "kelime": "pinata pentru copii",
 "ilk": "2026-12-23",
-"son": "2026-12-23",
-"gorulme": 1,
+"son": "2027-01-01",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -10619,5 +10619,225 @@
 ],
 "urun_eslesmesi": "tam",
 "urunumuz_var": true
+},
+"petrecere printese": {
+"kelime": "petrecere printese",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"set petrecere printese": {
+"kelime": "set petrecere printese",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"petrecere tematica printese": {
+"kelime": "petrecere tematica printese",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"petrecere fotbal copii": {
+"kelime": "petrecere fotbal copii",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"petrecere fotbal": {
+"kelime": "petrecere fotbal",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"accesorii petrecere fotbal": {
+"kelime": "accesorii petrecere fotbal",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"petrecere tematica fotbal": {
+"kelime": "petrecere tematica fotbal",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni petrecere fotbal": {
+"kelime": "decoratiuni petrecere fotbal",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"set petrecere fotbal": {
+"kelime": "set petrecere fotbal",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"baloane petrecere fotbal": {
+"kelime": "baloane petrecere fotbal",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"invitatie petrecere fotbal": {
+"kelime": "invitatie petrecere fotbal",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"teren fotbal petrecere copii": {
+"kelime": "teren fotbal petrecere copii",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"petrecere safari": {
+"kelime": "petrecere safari",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"decoratiuni petrecere safari": {
+"kelime": "decoratiuni petrecere safari",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"petrecere tematica safari": {
+"kelime": "petrecere tematica safari",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata copii cu dulciuri": {
+"kelime": "pinata copii cu dulciuri",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata copii jumbo": {
+"kelime": "pinata copii jumbo",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata copii emag": {
+"kelime": "pinata copii emag",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata copii cu jucarii": {
+"kelime": "pinata copii cu jucarii",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pinata petrecere copii": {
+"kelime": "pinata petrecere copii",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
 }
 }

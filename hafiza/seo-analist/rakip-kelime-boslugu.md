@@ -153,6 +153,11 @@ Not: listedeki 1–3 numaralar geçen haftadan devam ediyor çünkü onaylı met
 - 31.12 yeni #94: suport pahare (ambalajshop, 1.600/ay, niyet karışık) | takip edilen rakiplerin hiçbiri ilk 100'de yok (Semrush PT 29.12) | yabancı ambalajcılar + Action/eMAG altlık, 31.12 | 2/4 gözlü kraft ve cofraj | Blogger brief'i 31.12 | ◐
 - 31.12 yeni #95: furtun alimentare masina de spalat (emmar, 13 yeni öneri) | Hornbach (150–500 cm ürün sayfaları), Altex | uzunluk + sızıntı rehberi görülmedi, 31.12 | 7 ürün, 2–5 m | Tumblr (31.12) + zenginleştirme | ◐
 - 31.12 yeni #96: petrecere curcubeu (ferroshop, 1 öneri) | yabancı rehberler, eMAG setleri, genel Romence parti yazıları | temaya özel Romence rehber görülmedi, 31.12 | 9 temalı ürün | Tumblr (31.12) + zenginleştirme | ◐
+- 01.01 yeni #97: doner box (ambalajshop, 260/ay) | e-ambalaj ürün sayfasıyla aynı gün girdi, trafik alıyor (Semrush Organic 30.12) | Better-Pack, Foodora, Packhelp, Vegware (yabancı); Romence mărime → porție rehberi görülmedi, 01.01 | biz 42. (kategori) ve 54. (ürün) | Tumblr (01.01) + zenginleştirme | ◐
+- 01.01 yeni #98: ventil lavoar / click clack (emmar, 15 öneri) | Hornbach (16 ürün sayfası), Dedeman, eMAG | taşmalı/taşmasız seçim rehberi görülmedi, 01.01 | 8 ürün, teknik verisi olan 3'ü preaplin'li | Tumblr (01.01) + zenginleştirme | ◐
+- 01.01 yeni #99: petrecere fotbal (ferroshop, 9 öneri) | eMAG (başka temalı setler), Walmart, Altex | temaya özel Romence rehber görülmedi, 01.01 | 3 temalı ürün | Tumblr (01.01) + zenginleştirme | ◐
+- 01.01 yeni #100: cutii wrap (ambalajshop, 1 öneri, hacim ölçülmedi) | niş ambalajcı görülmedi; eMAG, Dedeman, Hornbach genel kutu, 01.01 | wrap bardağı + uzun kutu var | Blogger brief'i 01.01 | ◐
+- 01.01 FIRSAT: evamar site taşıyor (WooCommerce → Shopify adresleri, Semrush 30.12); caserole compartimentate, cutii macarons, sosiere sıraları oynuyor. Bu üç konuda yazımız yayında, ocak ortasında sıralara tekrar bak.
 - 30.12 PİZZA: Organic Research'te "cutii pizza" 10→42 (28.12 verisi), PT 47 (29.12) → 27.12'deki iki araç çelişkisi kapandı: şu an 40'lı sıralardayız. GSC teyidi bekleniyor.
 - 28.12 DÜZELTME (25–27.12 uyarısı): Semrush PT 27.12'de cutii burger 37→1 geri geldi, ambalaj 18→9 yükseldi. Buna karşı cutii pizza 46'da kaldı, cutii pizza 32 32→56 düştü. Günlük sıralar çok oynak → tek günlük değişimden sonuç çıkarma, 7 günlük eğilime bak.
 

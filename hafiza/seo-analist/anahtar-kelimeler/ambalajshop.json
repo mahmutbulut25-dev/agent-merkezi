@@ -10570,8 +10570,8 @@
 "caserole negre termosudabile": {
 "kelime": "caserole negre termosudabile",
 "ilk": "2026-12-28",
-"son": "2026-12-28",
-"gorulme": 1,
+"son": "2027-01-01",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -12078,6 +12078,281 @@
 "kelime": "separator tacamuri lemn",
 "ilk": "2026-12-31",
 "son": "2026-12-31",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"suport pahare carton": {
+"kelime": "suport pahare carton",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"suport pahare carton cafea": {
+"kelime": "suport pahare carton cafea",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"suport pahare carton metro": {
+"kelime": "suport pahare carton metro",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"suport pahare bere carton": {
+"kelime": "suport pahare bere carton",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"suport pahare din carton": {
+"kelime": "suport pahare din carton",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"suport 2 pahare carton": {
+"kelime": "suport 2 pahare carton",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"suport carton pentru pahare": {
+"kelime": "suport carton pentru pahare",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii wrap": {
+"kelime": "cutii wrap",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"caserole termosudabile": {
+"kelime": "caserole termosudabile",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"caserole termosudabile transparente": {
+"kelime": "caserole termosudabile transparente",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"caserole termosudabile cu capac": {
+"kelime": "caserole termosudabile cu capac",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"caserole termosudabile albe": {
+"kelime": "caserole termosudabile albe",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"caserole pp termosudabile": {
+"kelime": "caserole pp termosudabile",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"producator caserole termosudabile": {
+"kelime": "producator caserole termosudabile",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare shot": {
+"kelime": "pahare shot",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare shoturi": {
+"kelime": "pahare shoturi",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare shot plastic": {
+"kelime": "pahare shot plastic",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare shot jumbo": {
+"kelime": "pahare shot jumbo",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare shot pepco": {
+"kelime": "pahare shot pepco",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare shot personalizate": {
+"kelime": "pahare shot personalizate",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"ozel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare shot unica folosinta": {
+"kelime": "pahare shot unica folosinta",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare shot cristal": {
+"kelime": "pahare shot cristal",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare shot metro": {
+"kelime": "pahare shot metro",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare shot 30 ml": {
+"kelime": "pahare shot 30 ml",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"pahare pentru shot uri": {
+"kelime": "pahare pentru shot uri",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
 "gorulme": 1,
 "niyet": [
 "genel"

@@ -7103,8 +7103,8 @@
 "racord flexibil wc pret": {
 "kelime": "racord flexibil wc pret",
 "ilk": "2026-12-16",
-"son": "2026-12-31",
-"gorulme": 3,
+"son": "2027-01-01",
+"gorulme": 4,
 "niyet": [
 "satin_alma"
 ],
@@ -7235,8 +7235,8 @@
 "cel mai bun racord flexibil wc": {
 "kelime": "cel mai bun racord flexibil wc",
 "ilk": "2026-12-16",
-"son": "2026-12-31",
-"gorulme": 3,
+"son": "2027-01-01",
+"gorulme": 4,
 "niyet": [
 "genel"
 ],
@@ -7257,8 +7257,8 @@
 "racord flexibil pentru wc": {
 "kelime": "racord flexibil pentru wc",
 "ilk": "2026-12-16",
-"son": "2026-12-31",
-"gorulme": 3,
+"son": "2027-01-01",
+"gorulme": 4,
 "niyet": [
 "genel"
 ],
@@ -17356,8 +17356,8 @@
 "racord wc flexibil": {
 "kelime": "racord wc flexibil",
 "ilk": "2026-12-31",
-"son": "2026-12-31",
-"gorulme": 1,
+"son": "2027-01-01",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -17455,8 +17455,8 @@
 "racord flexibil pentru wc cu clapet de sens antiretur": {
 "kelime": "racord flexibil pentru wc cu clapet de sens antiretur",
 "ilk": "2026-12-31",
-"son": "2026-12-31",
-"gorulme": 1,
+"son": "2027-01-01",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -17888,6 +17888,645 @@
 "gorulme": 1,
 "niyet": [
 "genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"racord wc": {
+"kelime": "racord wc",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"racord wc dedeman": {
+"kelime": "racord wc dedeman",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"racord wc leroy merlin": {
+"kelime": "racord wc leroy merlin",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"racord wc cu scurgere masina de spalat": {
+"kelime": "racord wc cu scurgere masina de spalat",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"racord wc excentric": {
+"kelime": "racord wc excentric",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"racord wc cu cot": {
+"kelime": "racord wc cu cot",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"racord wc suspendat": {
+"kelime": "racord wc suspendat",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"racord wc cu conectare suplimentara": {
+"kelime": "racord wc cu conectare suplimentara",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"racord wc 110": {
+"kelime": "racord wc 110",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"racord wc pret": {
+"kelime": "racord wc pret",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"racord pentru wc": {
+"kelime": "racord pentru wc",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ventil lavoar": {
+"kelime": "ventil lavoar",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventil lavoar dedeman": {
+"kelime": "ventil lavoar dedeman",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventil lavoar baie": {
+"kelime": "ventil lavoar baie",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventil lavoar leroy merlin": {
+"kelime": "ventil lavoar leroy merlin",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventil lavoar fara preaplin": {
+"kelime": "ventil lavoar fara preaplin",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventil lavoar auriu": {
+"kelime": "ventil lavoar auriu",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventil lavoar click clack": {
+"kelime": "ventil lavoar click clack",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventil lavoar negru": {
+"kelime": "ventil lavoar negru",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventil lavoar hornbach": {
+"kelime": "ventil lavoar hornbach",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventil lavoar auriu periat": {
+"kelime": "ventil lavoar auriu periat",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventil pentru lavoar": {
+"kelime": "ventil pentru lavoar",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventil pentru lavoar pe blat": {
+"kelime": "ventil pentru lavoar pe blat",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventil automat pentru lavoar": {
+"kelime": "ventil automat pentru lavoar",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventil click clack pentru lavoar": {
+"kelime": "ventil click clack pentru lavoar",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventil de scurgere pentru lavoar": {
+"kelime": "ventil de scurgere pentru lavoar",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"niplu alama 1/2": {
+"kelime": "niplu alama 1/2",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"niplu alama": {
+"kelime": "niplu alama",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"niplu alama 3/4": {
+"kelime": "niplu alama 3/4",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"niplu alama 1": {
+"kelime": "niplu alama 1",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"niplu alama 1 1/4": {
+"kelime": "niplu alama 1 1/4",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"niplu alama 1 tol": {
+"kelime": "niplu alama 1 tol",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"niplu alama 3 toli": {
+"kelime": "niplu alama 3 toli",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"niplu alama 3/8": {
+"kelime": "niplu alama 3/8",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"niplu alama 1 2": {
+"kelime": "niplu alama 1 2",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"niplu alama 3 4": {
+"kelime": "niplu alama 3 4",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"niplu alama 1 2 pret": {
+"kelime": "niplu alama 1 2 pret",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"niplu alama 3 4 pret": {
+"kelime": "niplu alama 3 4 pret",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"rigola dus": {
+"kelime": "rigola dus",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"rigola dus dedeman": {
+"kelime": "rigola dus dedeman",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"rigola dus leroy merlin": {
+"kelime": "rigola dus leroy merlin",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"rigola dus faiantabila": {
+"kelime": "rigola dus faiantabila",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"rigola dus brico depot": {
+"kelime": "rigola dus brico depot",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"rigola dus slim": {
+"kelime": "rigola dus slim",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"rigola dus 60 cm dedeman": {
+"kelime": "rigola dus 60 cm dedeman",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"rigola dus 60 cm": {
+"kelime": "rigola dus 60 cm",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"rigola dus hornbach": {
+"kelime": "rigola dus hornbach",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"rigola dus cu gresie": {
+"kelime": "rigola dus cu gresie",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"rigola dus pret": {
+"kelime": "rigola dus pret",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"rigola dus dedeman pret": {
+"kelime": "rigola dus dedeman pret",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"montaj rigola dus pret": {
+"kelime": "montaj rigola dus pret",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"rigola dus tece pret": {
+"kelime": "rigola dus tece pret",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"satin_alma",
+"bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"rigola dus pentru gresie": {
+"kelime": "rigola dus pentru gresie",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"rigola pentru dus": {
+"kelime": "rigola pentru dus",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"rigola pentru dus dedeman": {
+"kelime": "rigola pentru dus dedeman",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"rigola pentru dus walk in": {
+"kelime": "rigola pentru dus walk in",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"rigola de scurgere pentru dus": {
+"kelime": "rigola de scurgere pentru dus",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ce inseamna rigola dus reversibila": {
+"kelime": "ce inseamna rigola dus reversibila",
+"ilk": "2027-01-01",
+"son": "2027-01-01",
+"gorulme": 1,
+"niyet": [
+"bilgi"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false

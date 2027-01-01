@@ -1,20 +1,16 @@
 {
-  "2026-12-31": {
+  "2027-01-01": {
     "ambalajshop": {
-      "tumblr": 2,
-      "telegram_kanal": 3,
-      "blogger": 1,
-      "wordpress": 1
+      "tumblr": 1,
+      "telegram_kanal": 1
     },
     "emmar": {
-      "tumblr": 2,
-      "telegram_kanal": 3,
-      "blogger": 1
+      "tumblr": 1,
+      "telegram_kanal": 1
     },
     "ferroshop": {
       "tumblr": 1,
-      "telegram_kanal": 3,
-      "blogger": 1
+      "telegram_kanal": 1
     }
   }
 }
