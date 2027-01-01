@@ -173,3 +173,16 @@ ferroshop.ro 11 kelime, trafik ~4, bağlantı yok (yeni site).
 - Blok 10 bulgusu: evamar.ro Shopify'a TAŞINIYOR (/categorie/ → /collections/, /produs/ → /products/, blog → /blogs/ambalaje/); eski URL'ler "kayıp", yenileri "yeni" görünüyor → önümüzdeki haftalarda evamar sıralarında dalgalanma beklenir.
   29–30.12'de sosiere, dispenser servetele, cutii/cutie pentru dulciuri, cutii macarons, caserole compartimentate kelimelerinde bütün rakiplerde aynı anda yeni/kayıp var → Google SERP'i yeniden karıyor; biz sosiere ve dispenser servetele'ye kategori sayfasıyla girdik. Ayrıntı 2026-12-31/blok10-*.
 
+
+### 01.01.2027 (Semrush; Position Tracking canlı 31.12 → 01.01) — ⚠️ deneme bitti, son tam PT verisi
+- Hedef kelimeler — biz | e-ambalaj (PT 31→01): ambalaj 23 | 1 · cutii pizza 48 | 19 · cutii tort 44 | 26 · cutie tort 41 | 35 · cutii pentru tort 45→47 | 26→28 ·
+  pungi hartie yok | 7→3 (!) · pungi de hartie yok | 1 · caserole unica folosinta yok | 1 · tavite cozonac yok | yok (profipacking 9) · bete frigarui yok | 22→14 · boluri supa yok | 1→4 ·
+  platou cu capac yok | 2 · pahare bere yok | yok · ambalaje cofetarie 55→52 | 1→2 · caserole plastic 45→53 (!) | 37→45 · sosiere 54 | 1 · cutii burger 39 | 2.
+- Bizde: YENİ sacose hartie 57. (320/ay); yükselen ambalaje cofetarie 55→52, caserole termosudabile 52→51; düşen caserole plastic 45→53 (1,9K/ay), cutii pentru tort 45→47, cutii de pizza 40→42.
+  Organic (veri 31.12): 166 kelime / 46 trafik; yeni ambalaje personalizate 54. (320/ay), pahar cafea to go 22→27.
+- Rakip hareketleri: e-ambalaj pungi hartie 7→3, bete frigarui 22→14, pahare plastic 21→16, cupe inghetata 4→1; ama bol salata 1→12, caserola ciorba 1→12, caserole pentru ciorba 2→7, caserole plastic 37→45;
+  profipacking pahare plastic 19→3 (720/ay), sacose hartie 35→28, cutii cozonac 1→7; evamar caserole prajituri 10→2, platou cu capac 25→19, caserole plastic 8→23; sanito caserole plastic 29→37;
+  snick tacamuri unica folosinta 5→11, bete frigarui 14→21, cutii pentru tort 14→21, platou cu capac 20→15.
+- Görünürlük (PT 01.01): biz %0,43 (+0,01), e-ambalaj %19,07 (-3,61), evamar %17,32 (+0,99), profipacking %12,88 (-0,71), snick %7,23 (-0,14), sanito %1,65 (+0,01).
+- e-ambalaj Organic: 1,3K kelime / 7,4K trafik (7,5K'dan düştü); 37 değişimin sadece ilk 10'u okunabildi (cutii mici kayıp, askania ambalaje 5→17).
+- Backlink: bugün alınmadı (ücretsiz planda kilitli). "caserole plastic" (1,9K/ay) bütün sitelerde aynı gün düştü → SERP yeniden karılıyor.
