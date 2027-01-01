@@ -1,0 +1,23 @@
+{
+  "zaman": "2027-01-01 11:20",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 262,
+  "rapor": "Baby shower yazısındaki 4 editör notunu düzelttim; dosya adı aynı, onayda bekliyor. Yalnız bu dosyaya dokundum.\n\n- 🎈 Konfeti: balon içine koyma önerisini çıkardım. Yazı artık konfetinin yalnız şeffaf balonda görüneceğini, masaya serpilebileceğini söylüyor.\n- 🔤 Harf balonları: helyum ve ürün sayfası cümlesini kaldırdım. Harflerin genelde hava ile şişirildiği, helyumla uçmadığı ve ipe asılacağı yazıldı.\n- 📦 Miktar: balon (600), peçete (120) ve harflerin (120) toptan paket olduğunu, tek bir ev partisi için çok fazla geldiğini giriş, miktar ve sofra bölümlerine ekledim.\n- 🎨 Nötr tema: tablodaki fondan girlandı çıkardım.\n\nFiyat ve mağaza linki eklenmedi. Komut çalıştırma izni olmadığı için JSON biçimini ve kelime sayısını araçla kontrol edemedim.",
+  "onaylar": [],
+  "eylemler": [
+    "FerroShop · Tumblr · Kız çocuk doğum günü hediye poşeti: küçük mü büyük mü → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/837597508126588928 · Telegram'a duyuruldu https://t.me/ferroshop_ro/68"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: ferroshop-tumblr-pungi-fetite-castele.json: blog yazısı çok kısa (299 kelime; en az 300 kelime)",
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": [
+    "FerroShop · WordPress · Evde baby shower süslemesi: neler gerekir → patrona sorulmadı, duzeltilecek/ klasörüne kondu"
+  ]
+}
