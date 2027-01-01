@@ -1,0 +1,16 @@
+Termostat de ambient: cu fir sau fără fir, programabil sau nu?
+
+Termostatul de ambient citește temperatura din cameră și dă comenzi centralei, ca să păstreze valoarea setată. La modelele din gama noastră, reglajul este între 5 și 35 °C. Cum alegi:
+
+1. Cu fir: termostatul se leagă prin cablu la centrală. Merge dacă ai deja cablul tras până în cameră.
+2. Fără fir: termostatul comunică radio cu receptorul, pe 868 MHz, până la 120 m în spațiu deschis. Nu mai tragi cablu până la termostat.
+3. Programabil: setezi temperaturi diferite pe ore, pentru fiecare zi din săptămână. Are și funcția „detectare fereastră deschisă”.
+4. WiFi 2,4 GHz: programabil, îl reglezi și din aplicația de pe telefon.
+
+Greșeala frecventă: confunzi termostatul de ambient cu capul termostatic. Capul termostatic se montează pe robinetul caloriferului (filet M30 × 1,5) și reglează doar acel calorifer, mecanic, fără baterii.
+
+Sfat: montează termostatul departe de calorifer, de fereastră și de soarele direct, ca să citească temperatura reală din cameră.
+
+Termostat de ambient programabil fără fir: https://emmar.ro/produs/termostat-de-ambient-programabil-fara-fir-6366
+
+#instalatii #incalzire #centrala #meserias
