@@ -248,3 +248,4 @@
 | 2026-12-31 | ambalajshop | https://youtube.com/shorts/lkA8bjPckZo | ✓ 1910837460095969 | ✓ 17929116840455027 |
 | 2027-01-01 | emmar | emmar:https://emmar.ro/produs/niplu-redus-245-n-134-8369:2027-01-01 | ✓ 1139108012436525 | ✓ 17962327158314821 |
 | 2027-01-01 | emmar | emmar:https://emmar.ro/produs/savoniera-sticla-fixare-perete-classic-4655:2027-01-01 | ✓ 1483257743970319 | ✓ 18348269470275626 |
+| 2027-01-01 | ferroshop | ferroshop:https://ferroshop.ro/urun/forma-rotunda-de-copt-pentru-blat-si-prajituri-otel-neagra-o-26-cm-inaltime-48-cm-pachet-6-bucati:2027-01-01 | ✓ 1216841670903111 | ✓ 18107110295409612 |
