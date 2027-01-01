@@ -1,0 +1,26 @@
+{
+  "zaman": "2027-01-01 08:55",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 126,
+  "rapor": "FerroShop taslağı düzeltildi (altın yıldız pasta süsü, 12 set).\n\n• Hata: \"250 lei üzeri ücretsiz teslimat\" satırını bekçi ürün fiyatı sanıyordu.\n• Bu satırı metinden ve görselden çıkardım. Metne \"Pentru tort și brioșe\" (pasta ve muffin için), görsele \"Flori și fundiță\" (çiçek ve fiyonk) yazdım. İkisi de ürün sayfasındaki bilgi.\n• Ürün ve fiyat aynı: 34,99 RON, KDV dahil. Diğer taslaklara dokunmadım.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Şeffaf plastik bardak 250/300/400 ml, 50'li set → ambalajshop: Facebook ✓ (gönderi 721940204339192_122195042018974055), Instagram ✓ (gönderi 18360015664283791)",
+    "Emmar · Alüminyum radyatör nipeli (sol/sağ) 1\" → emmar: Facebook ✓ (gönderi 1294303120443630_122132187747501036), Instagram ✓ (gönderi 17922736824261563)",
+    "Ferroshop · Altın yıldız pasta süsü, 12 set (36 adet) → ferroshop: Facebook ✓ (gönderi 1381610295044464_122123812245541729), Instagram ✓ (gönderi 18123160448165389)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: ferroshop.json: metin: 250 RON gerçek bir varyant fiyatı değil (stoktaki fiyatlar: 34.99)"
+  ],
+  "gorsel": [
+    "görsel [ambalajshop]: süre=150sn deneme=2 gecti=True atlandi=None sorunlar=[]",
+    "görsel [emmar]: süre=122sn deneme=2 gecti=True atlandi=None sorunlar=[]",
+    "görsel [ferroshop]: süre=126sn deneme=2 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
