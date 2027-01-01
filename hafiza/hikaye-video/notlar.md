@@ -75,3 +75,11 @@
 - Kuyruk (tarih 2026-12-28) 2 AmbalajShop ürünü: 01 Cutie Natur din Carton cu Fereastră (brioșă), 02 Forma Copt Aluminiu 815 / 111l. İkisi de son 7 günde hikâye yapılmadı → kuyrukta kalırsa öncelik.
 - VIDEO-HARITASI: kurye hesapları office (02.01'e kadar) + parmatisro (31.12'ye kadar) dinlenmede. Görev istemi novapakro/"sıradaki dinlenmeyen hesap" dese de CLAUDE.md gereği başka işin hesabına (mahmutbulut25) geçilmedi; novapakro Flow'da kullanılmaz. Flow'a hiç girilmedi, tarayıcı açılmadı.
 - İpucu: görev istemindeki hesap satırı (novapakro) eski; 31.12'den sonra ilk deneme parmatisro (günde ≤2 klip), 02.01'den sonra office.
+
+## 2027-01-01 — kuyruk 03 (Forma Copt Aluminiu r59g) — parmatisro ilk kurye günü
+- Görev 12 saat gecikmeli çalıştı (22:40 RO). office 02.01'e kadar dinlenmede → parmatisro (31.12 dinlenmesi bitti). Kredi yenilenmesi 23:37 (Mac saati); 50 → 30.
+- Sadece 2 klip (VIDEO-HARITASI: parmatisro günde ≤2). Yeniden üretim gerekmedi.
+- Yöntem (yüklemesiz, JS'siz): önce teslimat resmi (Nano Banana, şekil prompta ayrıntılı: "rectangular, deep, elongated silver aluminium foil loaf pan, about twice as long as wide, open top, NO lid, slightly sloped sides, wrinkled foil texture, narrow rolled rim, flat bottom; not a plastic box, not a ceramic dish, no handles") → şekil ilk denemede doğru. Sorun resmi AYRI üretim: "+" ile teslimat resmi referans, "remove the courier… same woman". Edit kullanılmadı (V2 sorunu yok).
+- Klip 2'de Başlat = Bitir = teslimat resmi; promptta yiyecek adı yok → kalıp baştan sona boş, şekli korundu.
+- Kalite: konuşmacı ağızları doğru (perde: kadın ≈270–380 Hz, erkekler ≈120–230 Hz); altyazı senaryodan, zamanlama ses enerjisi + perde ile (HuggingFace engelli → otomatik yazıya döküm yok).
+- ⚠️ Aynı Chrome'da Nea Ursuz görevi de aynı anda çalışıyordu (Downloads'ta 20:47/20:51 UTC Nea Ursuz resimleri). Uyarı çıkmadı. Bu gecikmeli çalışmalar çakışmayı bozuyor: açılışta Downloads'ta son 20 dk içinde nu-/Nea Ursuz indirmesi varsa 20 dk bekle.
