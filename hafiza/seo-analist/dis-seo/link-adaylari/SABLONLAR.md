@@ -257,3 +257,33 @@ comunicatpresa.ro, ecomunicate.ro, comunicatedeafaceri.ro, infooradea.ro (→ §
   işletmeleri ve ambalaj tedarikçileriyle temas. (Görüşme talebi GÖNDERİLMEZ — gerçek kişilerle temas yok; sadece profil.)
 - Telegram herkese açık kanal: ad "AmbalajShop.ro"; açıklama = §5 bio (RO, ≤160) ; gönderiler = blog-yazari rehberlerinin kısa özeti + link. DM, grup daveti, yorum YOK.
 - Dribbble: ad AmbalajShop.ro; bio = §5; Portfolio URL https://ambalajshop.ro; yükleme = sadece BOŞ ambalaj fotoğrafları, başka firma logosu YOK, baskı alanı boş/"LOGO".
+
+## 22) AB ücretsiz bülten portalları (DE/FR/ES/IT/NL), Connectively misafir yazı/röportaj, site kurucu ve link-in-bio — eklendi 01.01.2027
+Kullanan: pr-echo.de, devASpr ağı (pressewelle vb.), presse-board.de, prmitteilung.de, fair-news.de, pflumm.de, trendkraft.io, pressebox.de, firmenpresse.de (DE);
+libpress.fr, repandre.com (FR); tusmedios.es, notadeprensagratis.com, publicagratis.es (ES); comunicati.eu, comunicati-stampa.biz (IT); persbericht.nu, persberichten.biz (NL);
+restaurantnews.io, foodnews.io, hospitalitynews.io, ecommercenews.co, retailingcentral.com, smallbizleader.com, logisticsnews.org (Connectively); bestcorporateevents.com,
+selfmade.nase.org (→ §20 EN misafir yazı + bio); mozello, yola, hocoos, webstarts, craft.do (mini site/sayfa); solo.to, campsite.bio (→ §5 bio); creators.spotify.com (podcast).
+- KURAL: bülten SADECE gerçek haber olduğunda (§6 örnekleri: sitede yeni kategori/rehber yayına girdi). Uydurma rakam/ödül/ortaklık YOK. Aynı haber her portala
+  o portalın dilinde, yeniden yazılmış olarak gider (kopya metni repandre/persberichten reddeder). Ücretli paket/öne çıkarma ALINMAZ. Görsel: ambalaj BOŞ, başka firma logosu YOK.
+  Basın irtibatı: AmbalajShop.ro, office@ambalajshop.ro, adres §0; telefon zorunluysa o portal ATLANIR.
+- Gövde iskeleti = §20 openPR (EN) metninin çevirisi + aşağıdaki "firma hakkında" paragrafı (boilerplate). Dil: DE portallarda Almanca, FR'de Fransızca, ES'de İspanyolca,
+  IT'de İtalyanca, NL'de Felemenkçe (fair-news, pflumm, comunicati.eu, comunicati-stampa.biz, persberichten.biz başka dili reddeder).
+- Firma hakkında (boilerplate) — sadece doğrulanmış bilgi:
+  DE: Über AmbalajShop.ro: AmbalajShop.ro ist ein Onlineshop für Einweg-Verpackungen für die Gastronomie in Rumänien: Pizzakartons, Kaffeebecher aus Pappe, Behälter aus Kunststoff,
+  Karton und Aluminium, Holzbesteck, Verpackungen für Konditoreien sowie Papiertüten. Lieferung in ganz Rumänien. Betrieben von NOVAPAK AMBALAJE S.R.L., Voluntari, Ilfov. https://ambalajshop.ro
+  FR: À propos d'AmbalajShop.ro : AmbalajShop.ro est une boutique en ligne d'emballages jetables pour la restauration en Roumanie : boîtes à pizza, gobelets en carton, barquettes en plastique,
+  carton et aluminium, couverts en bois, emballages pour pâtisseries et sacs en papier. Livraison dans toute la Roumanie. Exploité par NOVAPAK AMBALAJE S.R.L., Voluntari, Ilfov. https://ambalajshop.ro
+  ES: Sobre AmbalajShop.ro: AmbalajShop.ro es una tienda online de envases desechables para hostelería en Rumanía: cajas de pizza, vasos de cartón, envases de plástico, cartón y aluminio,
+  cubiertos de madera, envases para pastelerías y bolsas de papel. Envío a toda Rumanía. Operada por NOVAPAK AMBALAJE S.R.L., Voluntari, Ilfov. https://ambalajshop.ro
+  IT: Chi è AmbalajShop.ro: AmbalajShop.ro è un negozio online di imballaggi monouso per la ristorazione in Romania: cartoni per pizza, bicchieri di carta, contenitori in plastica, cartone
+  e alluminio, posate in legno, confezioni per pasticcerie e sacchetti di carta. Consegna in tutta la Romania. Gestito da NOVAPAK AMBALAJE S.R.L., Voluntari, Ilfov. https://ambalajshop.ro
+  NL: Over AmbalajShop.ro: AmbalajShop.ro is een webshop voor wegwerpverpakkingen voor de horeca in Roemenië: pizzadozen, kartonnen koffiebekers, bakjes van kunststof, karton en aluminium,
+  houten bestek, verpakkingen voor banketbakkerijen en papieren zakken. Levering in heel Roemenië. Beheerd door NOVAPAK AMBALAJE S.R.L., Voluntari, Ilfov. https://ambalajshop.ro
+  TR (hepsi): AmbalajShop.ro, Romanya'da HoReCa için tek kullanımlık ambalaj online mağazasıdır: pizza kutuları, karton kahve bardakları, plastik/karton/alüminyum kaplar, ahşap çatal-bıçak,
+  pastane ambalajları, kâğıt poşetler. Tüm Romanya'ya teslimat. NOVAPAK AMBALAJE S.R.L. (Voluntari, Ilfov) tarafından işletilir.
+- Connectively (7 site, tek hesap): her siteye FARKLI konu (§20 konu listesi; restaurantnews → konu 1, foodnews → konu 2, hospitalitynews → "less packaging waste in hotel room service
+  and events" — TR: otel oda servisi ve etkinliklerde ambalaj atığını azaltmak). Röportaj (6 soru) seçilirse cevaplar sadece depodaki bilgiyle; rakam/müşteri sayısı YOK.
+  "Every submission gets an AI check" → metin doğal, örnekli, kısa cümleli; genel laf kalıbı yok. Bio = §20 EN bio, tek link ana sayfa.
+- Site kurucular (mozello 5 ürün, yola 2 sayfa, hocoos, webstarts) ve craft.do: içerik = §1 uzun açıklama YENİDEN yazılmış hâli + ana kategori başlıkları (fiyat/stok YOK) + ambalajshop.ro linkleri.
+  Mozello "ürün" alanına fiyat girilmez; ürün yerine kategori kartı. Aynı metin iki platformda kullanılmaz.
+- creators.spotify.com: sadece ses içeriği hazırsa (video ajanının Romence seslendirmesi olan bir rehber); açıklama = §5 bio + link. Ses yoksa ATLA.
