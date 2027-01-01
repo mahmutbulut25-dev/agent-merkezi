@@ -46,3 +46,8 @@
 - Referanslı kare üretiminde Nano Banana arabayı tanınır bir gerçek modele (Trabant) çevirebiliyor → avlu karelerinde araba için K06 karesini referans ver VE "boxy hatchback, no vents" yaz.
 - Kapı ağzından avluya bakan karede (K05) NU ve Luca kadrajda değil → K17 aynı kareyle çekilirken NU/Luca ekran dışı yazılır (Veo yoktan karakter üretmesin).
 - Mac/Chrome oturum ortasında köprüden düşebiliyor; düşerse 30 dk bekle, sonra YARIM yaz.
+
+## 01.01.2027
+- Resim düzenlemede (Düzenle) yalnız "+" referans ekleyip genel talimat yazmak arabayı DEĞİŞTİRMEDİ (Sürüm 2 = aynı resim). Arabanın SEGMENTİNE tıklayıp o segmente talimat yazmak ("1 değişikliği uygula") arabayı değiştirdi — ama metinle tarif edilen araba başka bir gerçek modele (Corsa A) benzedi. Sonraki deneme: segment + K06 referansı birlikte, referanstaki arabanın özelliklerini (uzun, köşeli, dikdörtgen far, krom kapı kolu) metne yaz.
+- Mac saati TR (UTC+3): Flow kütüphanesindeki "Bugün/Dün" 00:00 TR'de değişir. Günlük klip sınırını hem Bükreş hem TR gününe göre say; hangisi daha sıkıysa o geçerli.
+- Mac gece (~23:00 Bükreş) iki kez köprüden düştü (indirme sonrası). Uzun bekleme yerine: çekimleri ard arda bitir, indirmeleri sona bırakma; her klibi üretim biter bitmez indir ve hemen stage et.
