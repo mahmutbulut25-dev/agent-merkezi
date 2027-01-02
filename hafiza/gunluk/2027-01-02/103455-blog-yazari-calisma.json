@@ -1,0 +1,22 @@
+{
+  "zaman": "2027-01-02 10:34",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-emmar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 241,
+  "rapor": "İki taslaktaki editör uyarılarının hepsi giderildi. Dosya adları aynı, başka dosyaya dokunmadım.\n\n🔧 Blogger, kapı yalası (butuc) ölçüsü:\n- \"Canat\" yerine \"cant\" (kapının yan kenarı) yazıldı.\n- İki tabloya katalogdaki eksik 4 ve 5 anahtarlı modeller ile butonlu 3 anahtarlı model eklendi.\n- \"Kaç anahtar gelir?\" cevabına 5 anahtarlı seçenek eklendi.\n- İki dış bağlantı kaldırıldı. Biri açılmadı (403); diğeri satış bilgisi içeren bir belgeydi ve 1 mm bilgisini desteklemiyordu.\n- Bu yüzden \"yaklaşık 1 mm\" tavsiyesi metinden çıkarıldı, yerine \"dış kısım kapı aynalığıyla mümkün olduğunca aynı hizada olmalı\" yazıldı. 1 mm'lik hesap örneği duruyor.\n\n🔧 Tumblr, asma kilitli sürgü:\n- \"ușa a lăsat\" hatası \"ușa s-a lăsat\" olarak düzeltildi.",
+  "onaylar": [],
+  "eylemler": [
+    "Emmar · Blogger · Kapı yalası (butuc) ölçüsü nasıl alınır → Blogger (emmar): yayınlandı https://ghid-instalatii.blogspot.com/2027/01/cum-masori-butucul-de-yala-inainte-sa.html · Telegram'a duyuruldu https://t.me/emmar_ro/64",
+    "Emmar · Tumblr · Asma kilitli sürgü: düz tip mi, kapı sürgüsü mü → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/837685235931119616 · Telegram'a duyuruldu https://t.me/emmar_ro/65"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Ürün Bilgi Bekçisi ilk taslakta sorun buldu; ajan otomatik düzeltti: emmar-tumblr-zavor-lacat.json: blog yazısı çok kısa (282 kelime; en az 300 kelime)",
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
