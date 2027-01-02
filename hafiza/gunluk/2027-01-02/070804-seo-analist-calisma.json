@@ -1,0 +1,20 @@
+{
+  "zaman": "2027-01-02 07:08",
+  "agent": "seo-analist",
+  "tur": "calisma",
+  "gorev": "gunluk-seo",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 248,
+  "rapor": "SEO günlük raporu, 2 Ocak 2027: 3 yeni Tumblr yazısı gönderime hazır; Google sıralarımız genel olarak yerinde sayıyor.\n\n⚠️ FerroShop Telegram kanalına dün akşam yasakladığın bir yılbaşı yazısı (ağaç süsü) gitti. Büyük ihtimalle eski yazıları duyuran aracın sezon filtresi yok. Düzeltme, yazılımcı listesinde \"önce bu\" notuyla duruyor.\n⚠️ Semrush denemesi 1 Ocak'ta bitti. Elimizdeki Search Console verisi de 17 Aralık'tan kalma. Yeni veri gelene kadar sıra değişimini ölçemeyeceğim.\n\n📦 AmbalajShop\n• \"dispenser servetele\" (masa peçeteliği): 138 gösterim, 60. sıra (17 Aralık verisi). Yazı, hangi peçetenin uyduğunu ve ayda kaç paket gerektiğini anlatıyor.\n• Dünkü sıralar: ambalaj 23, pizza kutusu 48, tort kutusu 44 (üçü de aynı). Plastik kap 45'ten 53'e düştü.\n• Blog Yazarı'na yeni konu: çift duvarlı bardak mı, manşonlu bardak mı?\n\n🔧 Emmar\n• \"teu alama / mufa alama\" (pirinç te ve manşon): 21 yeni arama. Yazı, parçaların üstündeki harfleri ve ölçüleri açıklıyor.\n• 3 farklı parçada aynı barkod var, Google'da karışabilir. Yazılımcı listesine ekledim.\n\n🎈 FerroShop\n• \"pinata copii\" (çocuk partisi piñatası): yazıda çocuk sayısına göre sürpriz tablosu ve güvenlik kuralları var.\n\nSırada\n1. Agent: pazartesi 30 soruluk yapay zekâ görünürlük testi\n2. Agent: Emmar için banyo fanı yazısı (27 yeni arama)\n3. Yazılımcı: Telegram sezon filtresi\n\nNot: Yazıların otomatik ön kontrolünü çalıştıramadım (komut izni yok), kuralları elle kontrol ettim.",
+  "onaylar": [],
+  "eylemler": [
+    "Tumblr (AmbalajShop): masa peçeteliği — hangi peçete uyar, ayda kaç paket gerekir. Hedef kelime: dispenser servetele (Search Console 17.12: 138 gösterim, 60. sıra). Türkçe özet: Peçetelik tek tek verir ve israfı azaltır; önce peçetenin ölçüsü ve katlanışı kontrol edilir; 200'lük paketle 40/80/150 müşteri için aylık paket hesabı tablosu; sık sorulan 4 soru. → Tumblr (ambalajshop): yayınlandı https://sfaturideambalare.tumblr.com/post/837672218437828608 · Telegram'a duyuruldu https://t.me/ambalajshop_ro/73",
+    "Tumblr (Emmar): pirinç te ve manşonda FFM, MFM, MMM harfleri ne demek, hangi ölçü seçilir. Hedef kelimeler: teu alama, mufa alama (02.01 arama önerisi: 21 yeni kelime). Türkçe özet: F = iç diş, M = dış diş; model tablosu; inç ile mm karşılığı tablosu; redüksiyonlu model; montaj adımları; 4 soru. → Tumblr (emmar): yayınlandı https://sfatul-instalatorului.tumblr.com/post/837672219858583552 · Telegram'a duyuruldu https://t.me/emmar_ro/63",
+    "Tumblr (FerroShop): çocuk partisinde piñata — nasıl doldurulur, asılır, güvenle oynanır. Hedef kelimeler: pinata copii, pinata cu dulciuri (01.01 arama önerisi: 5 kelime). Türkçe özet: Çocuk başına 5 küçük sürprizle başla; 6/10/15 çocuk tablosu; 6 modelin ölçüleri; asma ve güvenlik kuralları; 4 soru. Yılbaşı/Noel yok. → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/837672221314105344 · Telegram'a duyuruldu https://t.me/ferroshop_ro/70"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": []
+}

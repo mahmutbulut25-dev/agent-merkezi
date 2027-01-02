@@ -379,6 +379,21 @@ Kazanmak için: mesafe → boy tablosu + sızıntı teşhis tablosu (Tumblr 31.1
 Görülen: yabancı rehberler (Paperless Post, Greenvelope), eMAG'da başka temalı set, genel Romence parti yazıları. Temaya özel Romence rehber görülmedi.
 Kazanmak için: 10/20 çocuk tablosu (Tumblr 31.12).
 
+## 2027-01-02 — "dispenser șervețele masă restaurant cum alegi șervețele potrivite" (ambalajshop)
+Görülen: Tork PDF'i, Trendyol, Shein, WebstaurantStore (yabancı rehberler). Romence bağımsız seçim rehberi görülmedi.
+Kazanmak için: uyum kontrolü + müşteri sayısı → aylık paket tablosu (Tumblr 02.01).
+
+## 2027-01-02 — "teu alamă 1/2 filet interior exterior FI FE ce înseamnă" (emmar)
+Görülen: 20 sonucun tamamı Hornbach (19 ürün sayfası, 1 kategori). Harfleri açıklayan rehber görülmedi.
+Kazanmak için: F/M açıklaması + inç → mm tablosu + montaj (Tumblr 02.01).
+
+## 2027-01-02 — "piñata copii petrecere cum se umple câte dulciuri" (ferroshop)
+Görülen: Action ve eMAG ürün sayfaları, Wikipedia, Target. Miktar söyleyen sayfa görülmedi.
+Kazanmak için: çocuk sayısı → sürpriz adedi tablosu + güvenlik kuralları (Tumblr 02.01).
+
+## 2027-01-02 — "cutii sandwich triunghiulare carton cu fereastră 100 buc" (ambalajshop)
+Görülen: eMAG'da kare kutu, gerisi yabancı satıcılar. Konu bizde yayında (Tumblr aralık) → yeni yazı açılmadı.
+
 ## 2027-01-01 — "doner box carton 500 ml 700 ml porție" (ambalajshop)
 Görülen: Better-Pack, Foodora, Packhelp, Vegware (yabancı ambalajcı). Romence satıcı ya da rehber görülmedi.
 Kazanmak için: oz → ml → porsiyon tablosu + aylık set hesabı (Tumblr 01.01).

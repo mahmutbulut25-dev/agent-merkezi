@@ -1,27 +1,31 @@
 {
   "aciklama": "SEO Uzmanı'nın yarın için önerdiği arama önerisi tohumları. 12.12.2026'dan beri araclar/seo_anahtar.py bu dosyayı OKUYOR: marka listesi en önde taranır (yazıldıktan sonra 3 gün geçerli), 'kullanma' listesi taranmaz. Her gün 'yazildi' tarihini güncelle. 11.12'den beri: emmar = tesisat/hırdavat, ferroshop = parti/doğum günü/hediye (21.12'den beri Noel/yılbaşı YOK).",
-  "tarih_icin": "2027-01-02",
-  "yazildi": "2027-01-01",
+  "tarih_icin": "2027-01-03",
+  "yazildi": "2027-01-02",
   "ambalajshop": [
-    "doner box",
-    "dispenser servetele",
-    "cutii noodle",
-    "cutii sandwich"
+    "pahare carton perete dublu",
+    "manson pahar",
+    "sacose hartie",
+    "cutii cozonac"
   ],
   "emmar": [
-    "sifon lavoar",
-    "teu alama",
-    "mufa alama",
-    "ventilator baie"
+    "cot alama",
+    "reductie alama",
+    "clapeta antiretur ventilator",
+    "teava cupru"
   ],
   "ferroshop": [
-    "petrecere fluturi",
-    "baloane cifra 1",
-    "set petrecere copii",
-    "cutie cadou bijuterii"
+    "baloane latex",
+    "invitatii petrecere copii",
+    "lumanari tort cifre",
+    "pungi cadou"
   ],
   "kullanma": {
     "ambalajshop": [
+      "doner box",
+      "dispenser servetele",
+      "cutii noodle",
+      "cutii sandwich",
       "suport pahare carton",
       "cutii wrap",
       "caserole termosudabile",
@@ -92,6 +96,10 @@
       "cutii tort"
     ],
     "emmar": [
+      "sifon lavoar",
+      "teu alama",
+      "mufa alama",
+      "ventilator baie",
       "racord wc",
       "ventil lavoar",
       "niplu alama",
@@ -158,6 +166,10 @@
       "teava ppr"
     ],
     "ferroshop": [
+      "petrecere fluturi",
+      "baloane cifra 1",
+      "set petrecere copii",
+      "cutie cadou bijuterii",
       "petrecere printese",
       "petrecere fotbal",
       "petrecere safari",
@@ -226,8 +238,8 @@
     ]
   },
   "neden": {
-    "ambalajshop": "01.01 döner kutusu işlendi, wrap brief'i yazıldı → Semrush'ta yeni göründüğümüz doner box ve dispenser servetele; noodle ve sandviç kutusu",
-    "emmar": "01.01 lavabo süzgeci işlendi → lavabo sifonu, pirinç te ve manşon, banyo fanı",
-    "ferroshop": "01.01 futbol teması 9 öneri getirdi, işlendi → kelebek teması, 1 yaş balonu, çocuk parti seti, takı kutusu"
+    "ambalajshop": "02.01 peçetelik işlendi, çift duvarlı bardak brief'i yazıldı → PAHARE haftası kelimeleri, yeni sıralandığımız sacose hartie, Paskalya öncesi cozonac kutusu",
+    "emmar": "02.01 pirinç te ve manşon işlendi → dirsek, redüksiyon, fan klapesi, bakır boru",
+    "ferroshop": "02.01 piñata işlendi → lateks balon, davetiye, rakam mumu, hediye poşeti (Ocak zirvesi: baloane, lumanari tort)"
   }
 }

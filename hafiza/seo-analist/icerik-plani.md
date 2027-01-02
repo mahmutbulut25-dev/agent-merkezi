@@ -177,7 +177,18 @@ Katalogda olmayan teknik değer (taşıma kapasitesi, kg, ml dönüşümü dış
 - SSS önerileri: Ce țeavă PPR se folosește la apă caldă? / Țeava PPR cu aluminiu trebuie frezată? / Pot folosi țeavă PPR la calorifere? / Ce diferență este între PPR cu fibră și PPR cu aluminiu? / Ce diametru de țeavă PPR folosesc în apartament? (cevap genel: 20 mm dağıtım, 25 mm ana hat — üretici kaynağıyla teyit edilmezse bu soruyu ÇIKAR)
 - Yayın yeri: dış blog ghid-instalatii.blogspot.com (emmar.ro/blog kurulana kadar). robinet de colț (baiesibucatarie.wordpress.com) yazısıyla seri.
 
-## [ ] Ambalaj pentru wrap la pachet: pahar din carton, cutie lungă sau hârtie? — ambalajshop — 2027-01-01 (destek yazısı; ambalaj-101 #67)
+## [ ] Pahare de carton cu perete dublu sau simplu cu manșon: ce alegi pentru băuturi fierbinți? — ambalajshop — 2027-01-02 (PAHARE haftası 8–14.01 destek yazısı; ambalaj-101 #33; Trends zirvesi mart)
+- Ana kelime / yan kelimeler: pahare carton (480/ay, GSC 17.12: 283 gösterim, 49. sıra), pahare carton cafea (260), pahare cafea carton (260), pahare carton perete dublu, manson pahar (son ikisinin hacmi ölçülmedi)
+- Okuyucu: kafe, fırın, benzinlik; el yakmayan bardak için çift duvar mı, tek duvar + manşon mu alacağını soruyor.
+- İlk 2 cümle: "Paharul cu perete dublu se ține mai ușor în mână la băuturi fierbinți și nu are nevoie de manșon. Paharul simplu cu manșon îți lasă mai multă libertate: pui manșonul doar la băuturile care îl cer." (TR: Çift duvarlı bardak sıcak içecekte daha rahat tutulur, manşon istemez. Tek duvar + manşonda manşonu sadece gereken içeceğe takarsın.)
+- İskelet: H2 Răspunsul scurt · H2 Tabel: perete dublu / simplu + manșon (mărimi, când alegi) · H2 Ce alegi după meniu (espresso, cappuccino, ceai, latte) · H2 Câte manșoane consumi pe lună (örnek hesap) · H2 Depozitare și servire · H2 Întrebări frecvente
+- Doğrulanmış bilgiler (katalog 02.01; dış blogda fiyat ve mağaza linki YOK): perete dublu „Coffee Time” 8/12/16 oz, natur 8/12 oz · simplu 4, 7, 8, 12, 16 oz, 50 buc/set · manșon carton kraft: 8 oz sau 12/16 oz, 1000 buc. ⚠️ Çift duvarlı bardakta adet YAZMA (başlık 20, açıklama 100 diyor). Sıcaklık derecesi, süre ve gramaj doğrulanamadı → yazma.
+- İç bağ: WP pahare ana rehberi (22.12), Blogger "Ce mărime de pahar…" (25.11), Blogger "Suport pentru pahare" (31.12); sonda düz metin ambalajshop.ro.
+- SSS: Merge manșonul pe paharul cu perete dublu? · Pot pune două pahare simple unul în altul? · Ce alegi pentru ceai? · Câte manșoane la 60 de cafele pe zi?
+- Yayın yeri: Blogger (ghidulambalajelor.blogspot.com). Bardak BOŞ gösterilir.
+- Geçen haftanın dersi: ilk 2 cümle net cevap; tablo ilk ekranda.
+
+## [x yayında 01.01 Blogger: https://ghidulambalajelor.blogspot.com/2027/01/ambalaj-pentru-wrap-la-pachet-pahar-din.html] Ambalaj pentru wrap la pachet: pahar din carton, cutie lungă sau hârtie? — ambalajshop — 2027-01-01 (destek yazısı; ambalaj-101 #67)
 - Ana kelime / yan kelimeler: cutii wrap (01.01 arama önerisi; hacim ölçülmedi), ambalaj wrap, cutie wrap carton
 - Okuyucu: kafe, sandviç/wrap satan fast-food, catering; wrap'ı nasıl paketleyeceğini ve kaç set alacağını soruyor.
 - İlk 2 cümle: "Pentru un wrap mâncat în mers alegi paharul din carton cu gura tăiată oblic, iar pentru livrare cutia lungă din carton, care îl acoperă complet. Hârtia rămâne soluția simplă când clientul mănâncă pe loc." (TR: Yürürken yenen wrap'ta eğik ağızlı karton bardak, teslimatta uzun kutu, yerinde yemede kâğıt.)

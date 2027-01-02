@@ -5485,8 +5485,8 @@
 "sifon pentru lavoar": {
 "kelime": "sifon pentru lavoar",
 "ilk": "2026-12-13",
-"son": "2026-12-13",
-"gorulme": 1,
+"son": "2027-01-02",
+"gorulme": 2,
 "niyet": [
 "genel"
 ],
@@ -18527,6 +18527,754 @@
 "gorulme": 1,
 "niyet": [
 "bilgi"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon lavoar baie": {
+"kelime": "sifon lavoar baie",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon lavoar": {
+"kelime": "sifon lavoar",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon lavoar dedeman": {
+"kelime": "sifon lavoar dedeman",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon lavoar pe blat": {
+"kelime": "sifon lavoar pe blat",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon lavoar negru": {
+"kelime": "sifon lavoar negru",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon lavoar auriu": {
+"kelime": "sifon lavoar auriu",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon lavoar slim": {
+"kelime": "sifon lavoar slim",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon lavoar baie dedeman": {
+"kelime": "sifon lavoar baie dedeman",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon lavoar cu ventil": {
+"kelime": "sifon lavoar cu ventil",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon lavoar bucatarie": {
+"kelime": "sifon lavoar bucatarie",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon lavoar pret": {
+"kelime": "sifon lavoar pret",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon lavoar pentru economie spatiu": {
+"kelime": "sifon lavoar pentru economie spatiu",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon pentru lavoar baie": {
+"kelime": "sifon pentru lavoar baie",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon pentru lavoar pe blat": {
+"kelime": "sifon pentru lavoar pe blat",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon pentru lavoar tip butelie pp alb 40x1 1 4": {
+"kelime": "sifon pentru lavoar tip butelie pp alb 40x1 1 4",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon pentru lavoar dublu": {
+"kelime": "sifon pentru lavoar dublu",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon pentru lavoar tip butelie alama 1 1 4": {
+"kelime": "sifon pentru lavoar tip butelie alama 1 1 4",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon pentru lavoar rea flow brush gold": {
+"kelime": "sifon pentru lavoar rea flow brush gold",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon pentru lavoar din pp cu dop de curatare": {
+"kelime": "sifon pentru lavoar din pp cu dop de curatare",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"sifon pentru lavoar inox": {
+"kelime": "sifon pentru lavoar inox",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"teu alama 1/2": {
+"kelime": "teu alama 1/2",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"teu alama": {
+"kelime": "teu alama",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"teu alama 1 tol": {
+"kelime": "teu alama 1 tol",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"teu alama 3/4": {
+"kelime": "teu alama 3/4",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"teu alama 1": {
+"kelime": "teu alama 1",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"teu alama 1 2 brico depot": {
+"kelime": "teu alama 1 2 brico depot",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"teu alama 1 1/4": {
+"kelime": "teu alama 1 1/4",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"teu alama 1/2 dedeman": {
+"kelime": "teu alama 1/2 dedeman",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"teu alama 1 2 filet exterior": {
+"kelime": "teu alama 1 2 filet exterior",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"teu alama 3 4 dedeman": {
+"kelime": "teu alama 3 4 dedeman",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"teu alama pentru tevi multistrat fi 3 4": {
+"kelime": "teu alama pentru tevi multistrat fi 3 4",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"mufa alama 1/2": {
+"kelime": "mufa alama 1/2",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"mufa alama 3/4": {
+"kelime": "mufa alama 3/4",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"mufa alama 1": {
+"kelime": "mufa alama 1",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"mufa alama": {
+"kelime": "mufa alama",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"mufa alama 1/4": {
+"kelime": "mufa alama 1/4",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"mufa alama 1 2 leroy merlin": {
+"kelime": "mufa alama 1 2 leroy merlin",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"mufa alama 1 2": {
+"kelime": "mufa alama 1 2",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"mufa alama 3 4": {
+"kelime": "mufa alama 3 4",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"mufa alama 1 4": {
+"kelime": "mufa alama 1 4",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"mufa alama 2 toli": {
+"kelime": "mufa alama 2 toli",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventilator baie": {
+"kelime": "ventilator baie",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ventilator baie dedeman": {
+"kelime": "ventilator baie dedeman",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ventilator baie cu senzor de umiditate": {
+"kelime": "ventilator baie cu senzor de umiditate",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventilator baie cu clapeta antiretur": {
+"kelime": "ventilator baie cu clapeta antiretur",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventilator baie leroy merlin": {
+"kelime": "ventilator baie leroy merlin",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ventilator baie hornbach": {
+"kelime": "ventilator baie hornbach",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ventilator baie brico depot": {
+"kelime": "ventilator baie brico depot",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventilator baie cu clapeta antiretur dedeman": {
+"kelime": "ventilator baie cu clapeta antiretur dedeman",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventilator baie silentios": {
+"kelime": "ventilator baie silentios",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventilator baie cu senzor de umiditate dedeman": {
+"kelime": "ventilator baie cu senzor de umiditate dedeman",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventilator baie pret": {
+"kelime": "ventilator baie pret",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"montaj ventilator baie pret": {
+"kelime": "montaj ventilator baie pret",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventilator baie dedeman pret": {
+"kelime": "ventilator baie dedeman pret",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ventilator baie fresh intellivent 2.0 pret": {
+"kelime": "ventilator baie fresh intellivent 2.0 pret",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventilator baie online": {
+"kelime": "ventilator baie online",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cel mai bun ventilator baie": {
+"kelime": "cel mai bun ventilator baie",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"top 10 cel mai bun ventilator de baie": {
+"kelime": "top 10 cel mai bun ventilator de baie",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventilator baie pentru tavan": {
+"kelime": "ventilator baie pentru tavan",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventilator baie pentru aburi": {
+"kelime": "ventilator baie pentru aburi",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventilator baie pentru geam": {
+"kelime": "ventilator baie pentru geam",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventilator pentru baie": {
+"kelime": "ventilator pentru baie",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ventilator pentru baie cu senzor de umiditate": {
+"kelime": "ventilator pentru baie cu senzor de umiditate",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventilator pentru baie dedeman": {
+"kelime": "ventilator pentru baie dedeman",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"ventilator pentru baie aerisire": {
+"kelime": "ventilator pentru baie aerisire",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventilator pentru baie cu senzor": {
+"kelime": "ventilator pentru baie cu senzor",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventilator pentru baie puternic": {
+"kelime": "ventilator pentru baie puternic",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ventilator pentru baie fara geam": {
+"kelime": "ventilator pentru baie fara geam",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false

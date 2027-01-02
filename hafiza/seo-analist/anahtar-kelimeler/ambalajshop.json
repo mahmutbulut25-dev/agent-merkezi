@@ -12359,5 +12359,401 @@
 ],
 "urun_eslesmesi": "kismi",
 "urunumuz_var": false
+},
+"doner box": {
+"kelime": "doner box",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"doner box pui": {
+"kelime": "doner box pui",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"doner box presto": {
+"kelime": "doner box presto",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"doner box kebab": {
+"kelime": "doner box kebab",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"doner box germany": {
+"kelime": "doner box germany",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"doner box kip": {
+"kelime": "doner box kip",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"doner box chicken": {
+"kelime": "doner box chicken",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"doner box lidl": {
+"kelime": "doner box lidl",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"doner box calories": {
+"kelime": "doner box calories",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"doner boxberg": {
+"kelime": "doner boxberg",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"doner box gross": {
+"kelime": "doner box gross",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"doner box online bestellen": {
+"kelime": "döner box online bestellen",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"lidl doner box online bestellen": {
+"kelime": "lidl döner box online bestellen",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"doner box aldi online bestellen": {
+"kelime": "döner box aldi online bestellen",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"ce este doner box": {
+"kelime": "ce este doner box",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"bilgi"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"dispenser servetele": {
+"kelime": "dispenser servetele",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"dispenser servetele baie": {
+"kelime": "dispenser servetele baie",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"dispenser servetele masa": {
+"kelime": "dispenser servetele masa",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"dispenser servetele dedeman": {
+"kelime": "dispenser servetele dedeman",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"dispenser servetele umede": {
+"kelime": "dispenser servetele umede",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"dispenser servetele pliate": {
+"kelime": "dispenser servetele pliate",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"dispenser servetele tork": {
+"kelime": "dispenser servetele tork",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"dispenser servetele perete": {
+"kelime": "dispenser servetele perete",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"dispenser servetele grinch": {
+"kelime": "dispenser servetele grinch",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"dispenser servetele leroy merlin": {
+"kelime": "dispenser servetele leroy merlin",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"servetele dispenser pret": {
+"kelime": "servetele dispenser pret",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"satin_alma"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"dispenser pentru servetele": {
+"kelime": "dispenser pentru servetele",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"dispenser pentru servetele de masa": {
+"kelime": "dispenser pentru servetele de masa",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"dispenser pentru servetele umede": {
+"kelime": "dispenser pentru servetele umede",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"servetele pentru dispenser baie": {
+"kelime": "servetele pentru dispenser baie",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"servetele pentru dispenser tork": {
+"kelime": "servetele pentru dispenser tork",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii noodles": {
+"kelime": "cutii noodles",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii sandwich copii": {
+"kelime": "cutii sandwich copii",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
+},
+"cutii sandwich": {
+"kelime": "cutii sandwich",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii pentru sandwich": {
+"kelime": "cutii pentru sandwich",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "tam",
+"urunumuz_var": true
+},
+"cutii carton pentru sandwich": {
+"kelime": "cutii carton pentru sandwich",
+"ilk": "2027-01-02",
+"son": "2027-01-02",
+"gorulme": 1,
+"niyet": [
+"genel"
+],
+"urun_eslesmesi": "kismi",
+"urunumuz_var": false
 }
 }

@@ -384,3 +384,14 @@ NOT: Betik 24.11 (2. tur) düzeltildi: urun_eslesmesi = tam/kismi/yok, tekil-ço
 | petrecere fotbal / accesorii / decoratiuni / set (01.01, 9 öneri) [puan 8] | ferroshop | satın alma | 3 temalı ürün; bilgi Tumblr 01.01; balon, davetiye ve set yok | eşlendi | 2027-01-01 |
 | pinata copii / cu dulciuri / jumbo (01.01, 5 öneri) [puan 7] | ferroshop | satın alma | 7 piñata modeli; rehber yazısı yayın kaydında görülmedi → sıradaki konu | izle | 2027-01-01 |
 | petrecere printese / safari (01.01) [puan 5] | ferroshop | satın alma | safari ürünü katalogda görülmedi; prenses için sadece taçlı parçalar | izle | 2027-01-01 |
+| dispenser servetele / masa / pentru servetele de masa / pret (02.01, 16 öneri) [puan 8; GSC 17.12: 138 gösterim, 60.] | ambalajshop | satın alma | 5YnZD, lvpKX, aKB1H; bilgi Tumblr 02.01; umede, baie, perete, tork ve mağaza adlılar yok say | eşlendi | 2027-01-02 |
+| cutii sandwich / carton / pentru sandwich (02.01, 4 öneri) [puan 7] | ambalajshop | satın alma | 3B41g (55/65/75 mm); bilgi yayında (Tumblr "Sandviș triunghiular la vitrină") → yeni yazı açma; copii = beslenme kutusu, yok say | eşlendi | 2027-01-02 |
+| cutii noodles (02.01) [puan 6] | ambalajshop | satın alma | vOnKl, GSC5p; bilgi yayında (Tumblr "Cutii noodle: 16 oz sau 26 oz?") → yeni yazı açma | eşlendi | 2027-01-02 |
+| ce este doner box / lidl / aldi / bestellen (02.01, 15 öneri) [puan 2] | ambalajshop | bilgi/yabancı | çoğu hazır yemek ve Almanca arama → doner box hacminin (260/ay) bir kısmı bizim müşterimiz değil | yok say | 2027-01-02 |
+| teu alama / 1/2 / 3/4 / 1 / 1 1/4 · mufa alama 1/2 / 3/4 / 1 (02.01, 21 öneri) [puan 9] | emmar | satın alma/bilgi | 2861, 2862, 2864, 2865, 2870, 2876, 2877; bilgi Tumblr 02.01; mufa 1/4 katalogda görülmedi | eşlendi | 2027-01-02 |
+| sifon lavoar / pe blat / slim / negru / pret (02.01, 20 öneri) [puan 7] | emmar | satın alma | bilgi yayında (WP 30.12) → yeni yazı açma; negru, auriu, slim katalogda doğrulanmadı | eşlendi | 2027-01-02 |
+| ventilator baie / cu clapeta antiretur / senzor umiditate / silentios (02.01, 27 öneri) [puan 9] | emmar | satın alma/bilgi | yazı yok; ürün verisi elle doğrulanacak → sıradaki konu | izle | 2027-01-02 |
+| baloane cifra 1 / 10 / 11 / 12 / 14 / 18 (02.01, 10 öneri) [puan 8] | ferroshop | satın alma | rakam balonları; ölçü, 1 yaş ve aranjman yazıları yayında → yeni yazı açma | eşlendi | 2027-01-02 |
+| set petrecere copii / vesela / farfurii / accesorii (02.01, 10 öneri) [puan 6] | ferroshop | satın alma | hazır set doğrulanmadı; stitch, sonic, minecraft, patrula = lisanslı marka, yok say | izle | 2027-01-02 |
+| cutie cadou bijuterii / set bijuterii (02.01, 4 öneri) [puan 7] | ferroshop | satın alma | bilgi yayında (Blogger aralık, 9 × 9 × 3 cm) → yeni yazı açma | eşlendi | 2027-01-02 |
+| pinata copii / cu dulciuri (güncelleme 02.01) [puan 7] | ferroshop | satın alma | 6 model (7 değil); bilgi Tumblr 02.01 | eşlendi | 2027-01-02 |
