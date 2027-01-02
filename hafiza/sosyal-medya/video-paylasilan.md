@@ -251,3 +251,5 @@
 | 2027-01-01 | ferroshop | ferroshop:https://ferroshop.ro/urun/forma-rotunda-de-copt-pentru-blat-si-prajituri-otel-neagra-o-26-cm-inaltime-48-cm-pachet-6-bucati:2027-01-01 | ✓ 1216841670903111 | ✓ 18107110295409612 |
 | 2027-01-01 | ambalajshop | https://youtube.com/shorts/w1C4lDTtxBQ | ✓ 1717346183105400 | ✓ 18103437587681813 |
 | 2027-01-01 | ambalajshop | https://youtube.com/shorts/AUndWBkXVdU | ✓ 4791306254486945 | ✓ 18087669869410877 |
+| 2027-01-02 | ferroshop | ferroshop:https://ferroshop.ro/urun/punga-cadou-happy-birthday-cu-stele-si-confetti-21-15-8-cm-pachet-12-bucati-4-modele-asortate:2027-01-02 | ✓ 2164075320886574 | ✓ 17978477109194547 |
+| 2027-01-02 | ferroshop | ferroshop:https://ferroshop.ro/urun/banner-la-multi-ani-cu-cifra-18-rosu-negru-si-alb-12-fanioane-de-20-cm-pachet-12-bucati:2027-01-02 | ✓ 2246916482842096 | ✓ 18156654022482120 |
