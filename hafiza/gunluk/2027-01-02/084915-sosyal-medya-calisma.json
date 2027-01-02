@@ -1,0 +1,20 @@
+{
+  "zaman": "2027-01-02 08:49",
+  "agent": "sosyal-medya",
+  "tur": "calisma",
+  "gorev": "gunluk-taslaklar",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 52,
+  "rapor": "FerroShop için 1 taslak hazır: gümüş \"5\" rakamlı folyo balon, 100 cm, 12'li paket, 65,99 RON (KDV dahil).\n\n🎈 Açı: ürün vitrini, 5. yaş günü ve kutlamalar. Metinde ve görselde paketin 12'li olduğu yazıyor.\n⏳ Taslak sırada ürün bilgisi ve görsel denetiminden geçecek. Temiz çıkarsa 19:30'da yayınlanır.\n📅 Bugün cumartesi, AmbalajShop ve Emmar için taslak yok.",
+  "onaylar": [],
+  "eylemler": [
+    "FerroShop · Gümüş folyo balon, 5 rakamı, 100 cm, 12'li → ferroshop: Facebook ✓ (gönderi 1381610295044464_122123997909541729), Instagram ✓ (gönderi 18180511249457421)"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [],
+  "gorsel": [
+    "görsel [ferroshop]: süre=132sn deneme=2 gecti=True atlandi=None sorunlar=[]"
+  ]
+}
