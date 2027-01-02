@@ -1,0 +1,20 @@
+{
+  "zaman": "2027-01-02 14:03",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop-2",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 172,
+  "rapor": "✅ Editörün notuna göre paket makarna yazısını (AmbalajShop, WordPress) düzelttim; onayda aynı dosya adıyla duruyor.\n\n- Sos ve parmezan bölümündeki anlamsız cümle düzeltildi: müşteri parmezanı yemeğin üstüne istediği zaman serper.\n- Tablo altındaki \"katalogda birim yazmıyor, muhtemelen milimetre\" notu çıktı. Yerine yalnızca \"ölçüleri ürün sayfasından kontrol et\" cümlesi kaldı.\n- Aynı türden üç ifadeyi de sadeleştirdim (\"adında mililitre yok\", \"ürün açıklaması belirtmiyor\", \"açıklamaya göre\").\n- Fiyat ve mağaza linki eklenmedi, site adı düz metin olarak duruyor.\n\n⚠️ Editör notu bana yarım ulaştı (\"...dimensiunile pe pagina\" yerinde kesiliyor). Devamında başka madde varsa görmedim.\n\n⚠️ Komut çalıştırma izni reddedildiği için kelime sayısını yeniden ölçemedim. Değişiklikler birkaç cümlelik; yazının yaklaşık 900 kelime sınırının üstünde kaldığını tahmin ediyorum.",
+  "onaylar": [],
+  "eylemler": [],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": [
+    "AmbalajShop · WordPress · Paket makarna hangi kutuya konur → patrona sorulmadı, duzeltilecek/ klasörüne kondu"
+  ]
+}
