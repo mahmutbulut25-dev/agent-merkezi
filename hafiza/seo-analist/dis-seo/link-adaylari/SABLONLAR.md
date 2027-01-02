@@ -287,3 +287,25 @@ selfmade.nase.org (→ §20 EN misafir yazı + bio); mozello, yola, hocoos, webs
 - Site kurucular (mozello 5 ürün, yola 2 sayfa, hocoos, webstarts) ve craft.do: içerik = §1 uzun açıklama YENİDEN yazılmış hâli + ana kategori başlıkları (fiyat/stok YOK) + ambalajshop.ro linkleri.
   Mozello "ürün" alanına fiyat girilmez; ürün yerine kategori kartı. Aynı metin iki platformda kullanılmaz.
 - creators.spotify.com: sadece ses içeriği hazırsa (video ajanının Romence seslendirmesi olan bir rehber); açıklama = §5 bio + link. Ses yoksa ATLA.
+
+## 23) RO HoReCa B2B rehberi (cart200), CEE sektör katalogları (PL/CZ/AT), PT/CZ/LT/EN bülten portalları, mini site/blog platformları — eklendi 02.01.2027
+Kullanan: cart200.ro/furnizori (→ §2 metni; tür "Furnizor"/"Distribuitor", "Producător" SEÇİLMEZ; CUI RO50775666; telefon zorunluysa ATLA); horecaline.pl, opakowania.com.pl (PL);
+gastro-branchenbuch.at (→ §22 DE boilerplate, kategori "Verpackungen"); gastroin.cz, maaxi.cz (CZ); presspoint.pt (PT); ezinios.lt (LT); newsbywire.com, pressreleasepower.com,
+issuewire.com (→ §20 EN bülten); flobid.com, abraa.com (→ §3 EN; pazar "Romania"; ücretli kredi/lead ALINMAZ; fiyat girilmez); heylink, linkie, linkin.bio, instabio (→ §5 bio);
+systeme.io, hubspot CMS, e-monsite, canalblog, hautetfort, pika.page, mataroa.blog, neocities, netlify, gitlab pages, render (→ mini rehber site/blog).
+- Katalog profili = aşağıdaki "firma hakkında" paragrafı + o dilde 3–5 kategori (pudełka na pizzę / krabice na pizzu …). Faaliyet bölgesi: "Rumunia / Rumunsko / Rumänien".
+  Sadece firma profili; ilan (ogłoszenie), teklif, ücretli paket YOK. opakowania.com.pl'de NIP veya ücret istenirse vazgeç.
+- Bülten = §22 kuralı (SADECE gerçek haber; §20 EN metninin o dile çevirisi + boilerplate; uydurma rakam YOK; telefon zorunluysa atla). issuewire yalnız İLK bülten ücretsiz → bir kez.
+- Firma hakkında (boilerplate) — sadece doğrulanmış bilgi:
+  PL: O AmbalajShop.ro: AmbalajShop.ro to sklep internetowy z jednorazowymi opakowaniami dla gastronomii w Rumunii: pudełka na pizzę, papierowe kubki do kawy, pojemniki z tworzywa
+  sztucznego, tektury i aluminium, drewniane sztućce, opakowania dla cukierni oraz torby papierowe. Dostawa na terenie całej Rumunii. Prowadzony przez NOVAPAK AMBALAJE S.R.L., Voluntari, Ilfov. https://ambalajshop.ro
+  CZ: O AmbalajShop.ro: AmbalajShop.ro je internetový obchod s jednorázovými obaly pro gastronomii v Rumunsku: krabice na pizzu, papírové kelímky na kávu, nádoby z plastu, kartonu
+  a hliníku, dřevěné příbory, obaly pro cukrárny a papírové tašky. Doručení po celém Rumunsku. Provozuje NOVAPAK AMBALAJE S.R.L., Voluntari, Ilfov. https://ambalajshop.ro
+  PT: Sobre a AmbalajShop.ro: A AmbalajShop.ro é uma loja online de embalagens descartáveis para restauração na Roménia: caixas para pizza, copos de cartão para café, recipientes de
+  plástico, cartão e alumínio, talheres de madeira, embalagens para pastelarias e sacos de papel. Entrega em toda a Roménia. Gerida pela NOVAPAK AMBALAJE S.R.L., Voluntari, Ilfov. https://ambalajshop.ro
+  LT: Apie AmbalajShop.ro: AmbalajShop.ro – internetinė vienkartinių pakuočių parduotuvė maitinimo įstaigoms Rumunijoje: picų dėžutės, popieriniai kavos puodeliai, plastikiniai,
+  kartoniniai ir aliumininiai indeliai, mediniai stalo įrankiai, pakuotės konditerijos įmonėms ir popieriniai maišeliai. Pristatymas visoje Rumunijoje. Valdo NOVAPAK AMBALAJE S.R.L., Voluntari, Ilfov. https://ambalajshop.ro
+  TR (hepsi): §22 TR metniyle aynı anlam.
+- Mini site/blog platformları: her platformda FARKLI, özgün Romence rehber (blog-yazari ajanının konularından biri: ör. pizza kutusu ölçüleri, pastane ambalajı seçimi, take-away kap türleri)
+  + ilgili ambalajshop.ro kategori linkleri (yazı başına en fazla 2–3 doğal link). Fiyat/stok/istatistik YOK. Sadece link toplayan sayfa YASAK (neocities şartları), kopya metin YOK.
+  Netlify/GitLab/Render: Cloudflare Pages rehber ağıyla aynı şablon; yeni rehber sitesi gerekiyorsa kullanılır, aynı siteyi iki yerde yayınlama (kopya içerik).
