@@ -1,0 +1,21 @@
+{
+  "zaman": "2027-01-02 10:03",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ambalajshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 174,
+  "rapor": "✅ Editörün bulduğu tek hata düzeltildi: AmbalajShop Tumblr kürdan yazısı.\n\n- \"Să torni scobitorile\" (kürdanları dökmek) yerine \"Să ții scobitorile\" (kürdanları tutmak) yazıldı. Cümlenin Türkçesi: \"Kürdanları ocağın ya da lavabonun yanında tutmak: kâğıt nemlenebilir.\"\n- Başka dosyaya ve metnin geri kalanına dokunmadım. Dosya aynı adla onay klasöründe.",
+  "onaylar": [],
+  "eylemler": [
+    "AmbalajShop · Blogger · Çift duvarlı bardak mı, manşon mu? → Blogger (ambalajshop): yayınlandı https://ghidulambalajelor.blogspot.com/2027/01/pahar-cu-perete-dublu-sau-cu-manson-ce.html · Telegram'a duyuruldu https://t.me/ambalajshop_ro/74",
+    "AmbalajShop · Tumblr · Tek tek paketli kürdan nerede verilir? → Tumblr (ambalajshop): yayınlandı https://sfaturideambalare.tumblr.com/post/837683278653931520 · Telegram'a duyuruldu https://t.me/ambalajshop_ro/75"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": []
+}
