@@ -253,3 +253,5 @@
 | 2027-01-01 | ambalajshop | https://youtube.com/shorts/AUndWBkXVdU | ✓ 4791306254486945 | ✓ 18087669869410877 |
 | 2027-01-02 | ferroshop | ferroshop:https://ferroshop.ro/urun/punga-cadou-happy-birthday-cu-stele-si-confetti-21-15-8-cm-pachet-12-bucati-4-modele-asortate:2027-01-02 | ✓ 2164075320886574 | ✓ 17978477109194547 |
 | 2027-01-02 | ferroshop | ferroshop:https://ferroshop.ro/urun/banner-la-multi-ani-cu-cifra-18-rosu-negru-si-alb-12-fanioane-de-20-cm-pachet-12-bucati:2027-01-02 | ✓ 2246916482842096 | ✓ 18156654022482120 |
+| 2027-01-02 | emmar | emmar:https://emmar.ro/produs/filtru-magnetic-pentru-apa-34-ff-3118:2027-01-02 | ✓ 1848814823019335 | ✓ 17939994687241152 |
+| 2027-01-02 | emmar | emmar:https://emmar.ro/produs/temporizator-digital-programabil-8893:2027-01-02 | ✓ 968219553043134 | ✓ 18026741159950174 |

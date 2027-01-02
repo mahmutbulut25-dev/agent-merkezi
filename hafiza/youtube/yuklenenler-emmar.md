@@ -168,3 +168,5 @@
 | 2027-01-01 | ❄️ Iarna: Ai două filete de dimensiuni diferite? \| NIPLU REDUS 245 N 1*34 \| Emmar.ro #Shorts | https://emmar.ro/produs/niplu-redus-245-n-134-8369 |  | https://youtube.com/shorts/S3A3j3mrulI |
 | 2027-01-01 | ❄️ Iarna: Săpunul stă direct pe lavoar? \| Savoniera sticla fixare perete Classic \| Emmar.ro #Shorts | https://emmar.ro/produs/savoniera-sticla-fixare-perete-classic-4655 |  | https://youtube.com/shorts/KvovAHK-9O8 |
 | 2027-01-01 | ❄️ Iarna: Săpunul stă direct pe lavoar? \| Savoniera sticla fixare perete Classic \| Emmar.ro #Shorts | https://emmar.ro/produs/savoniera-sticla-fixare-perete-classic-4655 |  | https://youtube.com/shorts/7AK-y-ChNHk |
+| 2027-01-02 | ❄️ Iarna: Centrală nouă și apă dură acasă? \| Filtru magnetic pentru apa 3/4 FF \| Emmar.ro #Shorts | https://emmar.ro/produs/filtru-magnetic-pentru-apa-34-ff-3118 |  | FB+IG: ✓ 1848814823019335 |
+| 2027-01-02 | ❄️ Iarna: Uzi grădina mereu la ore fixe? \| Temporizator digital programabil \| Emmar.ro #Shorts | https://emmar.ro/produs/temporizator-digital-programabil-8893 |  | FB+IG: ✓ 968219553043134 |
