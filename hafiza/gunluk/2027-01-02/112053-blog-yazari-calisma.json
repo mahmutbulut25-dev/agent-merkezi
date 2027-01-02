@@ -1,0 +1,23 @@
+{
+  "zaman": "2027-01-02 11:20",
+  "agent": "blog-yazari",
+  "tur": "calisma",
+  "gorev": "blog-ferroshop",
+  "kaynak": "takvim",
+  "basarili": true,
+  "sure_sn": 289,
+  "rapor": "✅ FerroShop Tumblr yazısı (“La mulți ani” balonları) editör notuna göre düzeltildi. Aynı dosyada, onaya hazır.\n\n• Giriş artık boy ve adet seçimini ayrı ayrı anlatıyor. 20'li setin hem 25 hem 30 cm olduğu yazıyor.\n• Tablo, katalogda bulduğum “La mulți ani” yazılı latex setlerle tamamlandı: 6'lı, 7'li ve 20'li. Krom görünümlü, pastel hediye desenli, parti şapkalı ve sedefli modeller eklendi.\n• Başlık “Hangi boy, sette kaç balon?” oldu.\n• Fiyat ve mağaza linki yok, FerroShop.ro düz metin olarak geçiyor. Diğer dosyalara dokunmadım.\n\nUzunluğu makineyle saydıramadım (komut çalıştırma izni verilmedi). Gözle tahminim 300-600 kelime sınırının içinde.",
+  "onaylar": [],
+  "eylemler": [
+    "FerroShop · Tumblr · „La mulți ani” yazılı latex balon seçimi → Tumblr (ferroshop): yayınlandı https://mici-idei-de-decor.tumblr.com/post/837688118020915200 · Telegram'a duyuruldu https://t.me/ferroshop_ro/71",
+    "FerroShop · WordPress · Evde baby shower süslemesi (düzeltildi) → WordPress.com (ferroshop): yayınlandı https://petreceresidecor.wordpress.com/2027/01/02/decor-de-baby-shower-acasa-ce-iti-trebuie-si-cat-cumperi-din-fiecare/ · Telegram'a duyuruldu https://t.me/ferroshop_ro/72"
+  ],
+  "tetiklenen": [],
+  "hatalar": [],
+  "notlar": [
+    "🔁 Editör ilk taslakta sorun buldu; yazar düzeltti."
+  ],
+  "gorsel": [
+    "FerroShop · Blogger · Evde balon girlandı yapımı: kaç balon gerekir → patrona sorulmadı, duzeltilecek/ klasörüne kondu"
+  ]
+}
